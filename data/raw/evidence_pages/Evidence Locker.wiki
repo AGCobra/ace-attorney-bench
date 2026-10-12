@@ -1,0 +1,22 @@
+{{EvidenceInfo
+|name        = Evidence locker
+|image       = Evidence locker.png
+|description = Each locker is unlocked using a detective's fingerprint. A light indicates open boxes.
+|type        = Other
+|obtained    = Retrieved from the [[Evidence room|Evidence Room]].
+|episode     = ''[[Rise from the Ashes]]''
+}}A '''locker used in the [[evidence room]]''' at the [[police department]] was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Rise from the Ashes|the murder]] of [[Bruce Goodman]].
+
+== Goodman's murder ==
+:''Main article: [[Rise from the Ashes]]''
+Wright examined the locker and, using [[luminol]] spray, found [[Marshall's Print|a bloody handprint]] that had been wiped. He later also found fingerprints, which revealed that the handprint belonged to [[Jake Marshall]].
+
+== Contents ==
+<gallery>
+Evidence locker contents.png
+</gallery>
+
+{{Stub}}
+{{EvidenceNavBoxPW}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney]]

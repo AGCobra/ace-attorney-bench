@@ -1,0 +1,15 @@
+{{EvidenceInfo
+|name        = Glen's autopsy report
+|image       = Autopsy report.png
+|description = Died of potassium cyanide poisoning. Time of death was between 1:30 and 2:30 PM.
+|type        = Reports
+|obtained    = Submitted as evidence by [[Dick Gumshoe|Detective Gumshoe]].
+|episode     = ''[[Recipe for Turnabout]]''
+}}
+'''[[Glen Elg]]'s [[autopsy report]]''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Recipe for Turnabout|Elg's murder]].
+
+{{Stub}}
+{{EvidenceNavBoxT&T}}
+[[Category:Evidence]]
+[[Category:Autopsy reports]]
+[[Category:Phoenix Wright: Ace Attorney - Trials and Tribulations]]

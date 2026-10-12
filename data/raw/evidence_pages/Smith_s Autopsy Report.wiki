@@ -1,0 +1,27 @@
+{{EvidenceInfo
+|name        = Smith's autopsy report
+|image       = AJ Autopsy Report.png
+|description = The time of death was around 2 AM, April 17. Death caused by single blow to forehead.
+|type        = Reports
+|obtained    = Received during the preliminary hearing.
+|episode     = ''[[Turnabout Trump]]''
+}}
+'''[[Zak Gramarye|Shadi Smith]]'s [[autopsy report]]''' was a piece of evidence in the [[trial]] of [[Phoenix Wright]] for [[Turnabout Trump|Smith's murder]].
+
+==Smith's murder==
+:''Main article: [[Turnabout Trump]]''
+The autopsy report was made available to [[Apollo Justice]] during the preliminary hearing prior to the trial. Justice later used it to disprove [[Olga Orly]]'s claim that she had seen Wright strangle Smith to death, as the cause of death was a blow to the forehead and not strangulation.
+
+==Contents==
+{{Quote||
+* Victim's Name <br> Shadi Smith (Age: ??), Male
+* Estimated Time of Death <br> April 17 <br> Between 1:45 AM and 2:15 AM.
+* Cause of Death <br> Cerebral hemorrhaging resulting from blunt trauma to forehead.}}
+
+{{Stub}}
+
+{{EvidenceNavBoxAJ}}
+
+[[Category:Evidence]]
+[[Category:Autopsy reports]]
+[[Category:Apollo Justice: Ace Attorney]]

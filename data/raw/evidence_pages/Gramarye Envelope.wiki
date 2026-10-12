@@ -1,0 +1,17 @@
+{{EvidenceInfo
+|name        = Gramarye envelope
+|image       = Letter to Trucy HD.png
+|description = Envelope from [[Phoenix Wright|Mr. Wright]]. Do not open until the time is right.
+|type        = Documents
+|obtained    = Received from [[Phoenix Wright]].
+|episode     = ''[[Turnabout Succession]]''
+}}
+[[File:Letter to Trucy.png|thumb|left]]
+A '''[[Troupe Gramarye]] envelope''' was a piece of evidence in [[Apollo Justice]] and [[Phoenix Wright]]'s [[investigation]] into [[Turnabout Succession|the murder]] of [[Drew Misham]].
+
+The sender's company is listed as Gramarye Magic, Inc.
+
+{{Stub}}
+{{EvidenceNavBoxAJ}}
+[[Category:Evidence]]
+[[Category:Apollo Justice: Ace Attorney]]

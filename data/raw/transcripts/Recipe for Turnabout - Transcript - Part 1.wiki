@@ -1,0 +1,6390 @@
+{{Case Tab|Recipe for Turnabout}}
+[[File:AA3Case3art.png|thumb|200px|center]]
+{{Transcript Tab|Recipe for Turnabout}}
+
+<div style="text-align: right;">Episode 3<br>Recipe for Turnabout</div>
+
+
+Judge:<br>
+That's enough! This court sees no reason to further prolong the trial. This case is extremely clear. I see no room for misinterpretation of the facts.
+
+{{Color|#E16935|I-It wasn't me! I swear it wasn't me!}}
+
+Judge:<br>
+The evidence and testimony we have seen and heard are conclusive! The victim was alone at his table when he drank from that poisoned cup of coffee.
+
+{{Color|#E16935|No! You're wrong! I know what I saw...! I saw... I saw...! I saw someone else there! A man. He's the real killer! Why won't anyone believe me?}}
+
+-----
+
+Payne:<br>
+Well... I'd say that pretty much wraps this case up, wouldn't you... ...Mr. Wright!?
+
+Judge:<br>
+This court finds the defendant...
+
+<center>'''Guilty'''</center>
+
+
+Judge:<br>
+The court is adjourned.
+
+-----
+
+<center>{{Color|green|January 6, 10:03 AM<br>Wright & Co. Law Offices}}</center>
+
+
+Maya:<br>
+Ahh! The start of the new year always makes me feel like I can take on the whole world!
+
+Phoenix:<br>
+I bet it does, Maya.
+
+Maya:<br>
+So! I've decided that our resolution should be... Zvarri! "Take on the world!" What do you think?
+
+Phoenix:<br>
+Sure, whatever, Maya... But I think maybe you've had more than enough mistletoe cake.
+
+Maya:<br>
+Never! You've got to eat a lot of cake during New Year's! It's practically a tradition! Like watching the fireworks on TV or playing a board game.
+
+???:<br>
+HEY, PAL!
+
+Phoenix:<br>
+Detective Gumshoe...
+
+Maya:<br>
+Happy New Year, Detective!
+
+Gumshoe:<br>
+Uh... likewise... NOW LISTEN UP, WRIGHT! I WANNA...
+
+Maya:<br>
+Here's to another fruitful year of lawyer-police cooperation!
+
+Gumshoe:<br>
+Um... Yeah... Me too... ALRIGHT, PAL! YOU'VE GOT SOME EXPLAINING TO...
+
+Maya:<br>
+Have you got a holiday present for me, Detective?
+
+Gumshoe:<br>
+A what? Well... I, um... Here, have this. It-It's really nothing much, but...
+
+Maya:<br>
+Yay! Thanks!
+
+Gumshoe:<br>
+LOOK, PAL, WE NEED TO HAVE A TALK. TAKE A SEAT!
+
+Maya:<br>
+Hey! What about Pearly? You haven't forgotten her present, have you?
+
+Gumshoe:<br>
+Ah... N-No... I mean, yes... I mean, no... Are you doing this on purpose?
+
+Maya:<br>
+Ha ha, guess I'm busted. How did you like my first practical joke of the year?
+
+Gumshoe:<br>
+Very funny, pal. Now let's see how funny you think it is when I show you this!
+
+Phoenix:<br>
+What is it? A magazine?
+
+Maya:<br>
+Hey, I wanna see! "Deadly Poisoning Brings Guilty Verdict. Defense Attorney Wright {{Color|#E16935|Trounced}}."
+
+Phoenix:<br>
+Tr-Trounced!? Let me see that! "The defense attorney gave an almost childishly amateur performance yesterday..." What the heck is this!?
+
+Gumshoe:<br>
+It's a report, pal. About you!
+
+Maya:<br>
+Listen to this! "Mr. Wright must take full responsibility for the ruling in this case."
+
+Gumshoe:<br>
+WELL!? And don't tell me you don't remember anything about it!
+
+Phoenix:<br>
+But I don't remember anything about it! When was that issue from anyway?
+
+Gumshoe:<br>
+Umm... December of last year, which I guess makes it last month.
+
+Maya:<br>
+Which makes it old news, you mean.
+
+Phoenix:<br>
+But I wasn't involved in a poisoning case in December!
+
+-----
+
+Maya:<br>
+Hmm, so what do you think this is all about, Nick?
+
+Gumshoe:<br>
+If it wasn't you, pal, then that leaves only one possibility...
+
+Maya:<br>
+No way. You don't mean...
+
+Phoenix:<br>
+A pho...
+
+Maya:<br>
+A {{Color|#E16935|phony}} Nick!?
+
+Phoenix:<br>
+{{Color|#0070C0|(This must be Gumshoe's idea of a joke. Guess he's starting off the year with one, too...)}}
+
+{{Color|#0070C0|Magazine Clipping added to the Court Record.}}
+
+Gumshoe:<br>
+SO!? What are you gonna do about it, pal!?
+
+Phoenix:<br>
+What do you mean, what am I going to do about it?
+
+Maya:<br>
+Well, it's your fault that the judge found the defendant guilty in this case!
+
+Phoenix:<br>
+My fault!? How do you figure that?
+
+Maya:<br>
+Because THE Phoenix Wright is super famous now! Well, maybe only sort of...
+
+Gumshoe:<br>
+Yeah. See what happens when you hotshots start getting too full of yourselves?
+
+Phoenix:<br>
+{{Color|#0070C0|(But I didn't do anything wrong! ...At least, not that I can remember...)}}
+
+Gumshoe:<br>
+You better make this right, pal. Now! And that means taking the case back to court. Got it?
+
+Maya:<br>
+Sounds like we've got our first case of the new year! Let's tackle it with gusto!
+
+Phoenix:<br>
+I don't know... The judge already issued a guilty verdict once in this case. It's not going to be easy to get it overturned.
+
+Maya:<br>
+... I guess that New Year's resolution is going to have to wait until next year.
+
+Gumshoe:<br>
+So you're taking the case, right!? Good! I'm gonna head over to the courthouse then. After that, I'll go back to the precinct. Drop by if you need something, OK pal!?
+
+Phoenix:<br>
+{{Color|#0070C0|(I guess people are starting to know the name "Phoenix Wright". If a client entrusted a case to me based on my reputation... I guess I am kind of responsible. But why would someone want to {{Color|#E16935|impersonate}} me? What sort of a guy would do that?)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Bookshelf
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Difficult-looking legal books stand in a formidable row. They mock me. ...Actually, I've neglected them for so long that they're covered in a layer of dust. I guess I should at least pretend to read them once in a while.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Charley the plant
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Charley. A quite decorative plant. He's sort of a keepsake... something to remember Mia by. Sure, the office is a mess, but I never forget to water this little fella.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Desk
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+It's my desk. I don't get to use it much, so it's still super neat and tidy from when Pearls cleaned it.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Movie poster
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+An old movie poster. Apparently, this was the first movie that made Mia cry when she saw it, a long time ago. Maya watched it recently, and said she cried all night, too! ...Which, I guess, is why it's back up on the wall. I have to check it out one of these days.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Window
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+There is a giant building just outside the window. It's the Gatewater Hotel, a high-class, luxury hotel. The chain is getting so rich that they bought a whole chunk of the next town over... ...and started building a huge theme park. It's going to be called "Gatewater Land". ...I wonder if that bellboy is going to send me a greeting card this year, too?
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = What to do
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+So, what's our first move?
+
+Phoenix:<br>
+I guess we go down to the detention center and talk--
+
+Maya:<br>
+Wait a sec, Nick. This person's behind bars because of you. Whoever it is isn't going to be jumping at the chance to meet you, right?
+
+Phoenix:<br>
+Hey, hey! Let's get one thing straight. It wasn't me, it was a fake me that did this!
+
+Maya:<br>
+Hmm, I wonder if he looks exactly like you... Your phony, Xin Eohp, I mean.
+
+Phoenix:<br>
+{{Color|#0070C0|(I hope not. *shudder* ...And what kind of name for an evil double is Xin Eohp anyway!?)}}
+
+Maya:<br>
+Ah! Nick! I've got it!
+
+Phoenix:<br>
+If you're going to ask whether I've got a twin brother, the answer is no.
+
+Maya:<br>
+...Spoilsport.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Any ideas
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+Did you notice Gumshoe was acting weirder than usual, or was it just me?
+
+Phoenix:<br>
+What do you mean?
+
+Maya:<br>
+I mean, he was really worked up. Like a guy who's just found out he's going to be a dad or something.
+
+Phoenix:<br>
+Yeah, I guess he was acting kind of strange.
+
+Maya:<br>
+Maybe he realized he's got strong feelings for you, Nick!
+
+Phoenix:<br>
+... Considering how we interact, I seriously doubt that, Maya...
+
+Maya:<br>
+Well, if he wasn't nervous because of you...
+
+Phoenix:<br>
+...then maybe it's because of our new {{Color|#E16935|guilty client}}?
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Attorney's Badge
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+So you've still got that badge, I see.
+
+Phoenix:<br>
+Huh!? Well, I'm a lawyer, aren't I?
+
+Maya:<br>
+Yeah, but I guess I just didn't think you'd keep on being one for this long. You have to admit, you've had some close brushes with death because of your job.
+
+Phoenix:<br>
+{{Color|#0070C0|(...I fail to see how being a lawyer is more dangerous than channeling dead people.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Magazine Clipping
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+I can't believe you've got an impersonator.
+
+Phoenix:<br>
+I can't either. *sigh*
+
+Maya:<br>
+Aww, but look on the bright side. Only famous stars have people impersonating them!
+
+Phoenix:<br>
+This isn't funny, Maya. It's not just an impersonation. This guy stole my identity! And someone may have been wrongly convicted as a result.
+
+Maya:<br>
+...Guess you should've gone into showbiz, huh, Nick?
+
+Phoenix:<br>
+{{Color|#0070C0|(...*sigh* I will never understand how your mind works, Maya.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Maya Fey profile
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+So? How's your spirit medium training going?
+
+Maya:<br>
+Well... I stand under the rushing waters of the shower head every day.
+
+Phoenix:<br>
+...That's called "taking a shower". What happened to the rushing waters of a waterfall?
+
+Maya:<br>
+Well, I'm kind of taking a break... I'm having a bit of trouble right now, you know?
+
+Phoenix:<br>
+{{Color|#0070C0|(Last year's incident must still be on her mind... I haven't seen Maya train at all since that time. I think Mia said it's because Maya's at a loss these days...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Mia Fey profile
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Mia helped me out in court again last time.
+
+Maya:<br>
+It's so cool that you get to meet my sis like that.
+
+Phoenix:<br>
+Yeah...
+
+Maya:<br>
+We mediums lose consciousness when we're channeling, so I don't get to see my sis...
+
+Phoenix:<br>
+...I never really thought about it that way. Hey! If you want to meet Mia... ...why don't we just have Pearls call her?
+
+Maya:<br>
+No... I couldn't do that. I'd be too worried about her.
+
+Phoenix:<br>
+{{Color|#0070C0|(I guess Maya's got all sorts of things to think about, too. ...Despite her immaturity saying otherwise.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Godot profile
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+So you still can't remember anything about Godot, huh?
+
+Phoenix:<br>
+I already told you. I have no idea who he is, let alone why he dislikes me so much.
+
+Maya:<br>
+Well he sure seems to have a problem with you for some reason. You'd better watch your back, Nick. Coffee lovers can be quite bitter.
+
+Phoenix:<br>
+You're just making that up, Maya!
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Dick Gumshoe profile
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+Digging up an old case that's already been ruled on... That's not like Gumshoe, is it?
+
+Phoenix:<br>
+No. He barely manages to stay on top of the cases in front of him.
+
+Maya:<br>
+Yeah, he's always busy, and gets dirt pay. I mean, look at that dusty old coat he wears!
+
+Phoenix:<br>
+{{Color|#0070C0|(Did you mean he "gets paid dirt" or do you really think they pay him in gravel?)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Any other evidence
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Do you know anything about this, Maya?
+
+Maya:<br>
+Hmm... Even someone as worldly-wise as me doesn't know everything about everything, Nick. So I, the great Maya, am sad to say I can't tell you much about this object.
+
+Phoenix:<br>
+{{Color|#0070C0|(A simple yes or no, Maya... It's not as if you had to give me a dissertation...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Any other profile
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Do you know anything about this person?
+
+Maya:<br>
+Hmm... Even someone as worldly-wise as me doesn't know everything about everyone, Nick. So I, the great Maya, am sad to say I can't tell you much about this individual.
+
+Phoenix:<br>
+{{Color|#0070C0|(A simple yes or no, Maya... It's not as if you had to give me a dissertation...)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+<center>{{Color|green|January 6<br>Police Station<br>Criminal Affairs Dept.}}</center>
+
+
+Maya:<br>
+It's been ages since we came down to the precinct, huh, Nick?
+
+Phoenix:<br>
+Looks like Gumshoe isn't around.
+
+Maya:<br>
+He's got it so easy, leaving everyone else to do the work!
+
+Phoenix:<br>
+No, he's been out there somewhere. My bet is on the courthouse. He's probably trying to arrange the retrial of this case.
+
+Maya:<br>
+Guess that means we should go to the detention center and chat with our killer, huh?
+
+Phoenix:<br>
+After being convicted without a fair trial, I'm not sure killer is the right label...
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Detective on left
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+That must be one of the detectives. He's mumbling something to himself.
+
+Detective:<br>
+"Don't die running a red light. Die the old-fashioned way -- of old age!" We have a winner! Inject a bit of humor, that's the key.
+
+Phoenix:<br>
+... He must be coming up with slogans for a safety campaign. ...I guess?
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Desks
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+These are the detectives' desks. There are computers and files on each one. Funny, they're a lot tidier than I expected. I guess the detectives don't spend a lot of time at their desks.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Poster
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+A poster of a female police officer... Wait, no. That's the latest "Babes in Uniform" calendar. My bad.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Chief
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+This must be the chief of the detectives here. He's glued to his computer screen.
+
+Chief:<br>
+WHAT! Mask☆DeMasque turned up at the bank? What's he doing!? "Hands up, you scalawags!" "You're under arrest!" Hey! That's our job!
+
+Phoenix:<br>
+{{Color|#0070C0|(Looks like Ron DeLite's opted for a new career.)}}
+
+Detective:<br>
+Quit surfing the net, Chief!
+
+Chief:<br>
+S-Sorry... I was just, um...
+
+Phoenix:<br>
+{{Color|#0070C0|(Things feel pretty tense in here...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Badgers
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+Hey, that's the police mascot, isn't it? It's so cute!
+
+Chief:<br>
+That's the "Blue Badger". It was my idea! I made it! And now, it's the national symbol of the police force!
+
+Phoenix:<br>
+So what's with the pink one? It's new, right?
+
+Maya:<br>
+She's not an "it", Nick. She's a "she", right Chief?
+
+Chief:<br>
+Yup. Meet the "Pink Badger".
+
+Maya:<br>
+So one's called "Blue", and the other's called "Pink", but they're both called "Badger"?
+
+Chief:<br>
+You got it! They're both married.
+
+Maya:<br>
+Umm... Mr. & Mrs. Badger seem to be cuffed together, Chief.
+
+Chief:<br>
+You got it! That's marriage for you!
+
+Phoenix:<br>
+{{Color|#0070C0|(Whoa... A mascot that's deeper than the deepest of deep oceans...)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+<center>{{Color|green|January 6<br>Detention Center<br>Visitor's Room}}</center>
+
+
+Maya:<br>
+This is so nerve-wracking, waiting to meet our new client. I wonder just what kind of person you tricked and got found guilty...?
+
+Phoenix:<br>
+K-Keep it down, Maya! That kind of talk could ruin me!
+
+???:<br>
+Aaaaaaaah! How could you, Mr. Wright!? How could you do this to me!? They put me in solitary! I haven't been able to stop crying.
+
+Phoenix:<br>
+A-Aren't... you...
+
+???:<br>
+Yes, I am! I am totally and utterly let down!
+
+Maya:<br>
+Aah! You're... Are you...?
+
+???<br>
+Don't pretend you don't know me! It's me, Maggey, remember!? Maggey Byrde!
+
+Phoenix:<br>
+Maggey Byrde... Ah! {{Color|#0070C0|(Maggey Byrde... She's the policewoman I defended that one time. She was accused of murdering her lover. He was a cop, too.)}} What are you doing in here!? Didn't I get you acquitt--
+
+Byrde:<br>
+Oh, sure! Very funny! After that fifth-rate defense job, you come in here and start making jokes!?
+
+Maya:<br>
+You better hurry up and tell her what happened, Nick.
+
+-----
+
+Byrde:<br>
+O-Oh... I see...
+
+Phoenix:<br>
+So that's where we stand right now.
+
+Maya:<br>
+I'm sorry you've been caught up in another murder...
+
+Byrde:<br>
+My whole life has been nothing but a whirlwind of bad luck and failures.
+
+Phoenix:<br>
+{{Color|#0070C0|(I vaguely remember her saying the exact same thing last time...)}}
+
+Byrde:<br>
+But I don't mind! What's one more disaster in my life? At least now the real Mr. Wright is here with me. I won't let the world keep me down, sir!
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Surveillance camera
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Smile, you're on candid camera.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Guard
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+This guard monitors the visitor's room. I bet they don't get too many waitresses in here. He looks like he's getting a bit restless.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Maggey Byrde
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+So, how come you're dressed like that, Maggey? Last year you looked so sharp in that police uniform.
+
+Byrde:<br>
+Hmph. I was fired after that... incident last year.
+
+Maya:<br>
+Oh. I'm sorry.
+
+Byrde:<br>
+It's OK. I don't mind one bit. I enjoyed being on the force, but I think it was time for me to move on.
+
+Maya:<br>
+So, what do you do now?
+
+Byrde:<br>
+In the second act of "The Life of Maggey Byrde", I'm playing the role of a waitress!
+
+Maya:<br>
+A waitress!?
+
+Byrde:<br>
+Yes. In a French restaurant. It's a small place, but it's quite fashionable. My charming smile and shapely figure came through for me. And the owner, Mr. Armstrong, hired me straight away, sir.
+
+Phoenix:<br>
+And then you got into this mess straight away, right?
+
+Byrde:<br>
+Yeah, you could put it that way...
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = What happened
+}}
+
+{{NavBox row
+|
+|
+Byrde:<br>
+This whole mess started on the 3rd of last month... And it happened at {{Color|#E16935|Trés Bien}}.
+
+Maya:<br>
+"Treh Bee-an"...?
+
+Byrde:<br>
+Yes. It's a restaurant where good service and a friendly smile are always included!
+
+Maya:<br>
+Oh...
+
+Byrde:<br>
+There were two men at the table, both drinking coffee. And then... One of the men slipped some poison into the victim's cup! The victim took just one sip and was gasping for air! I was so shocked, I passed out.
+
+Maya:<br>
+Hey, hold on there, Maggey.
+
+Byrde:<br>
+What?
+
+Maya:<br>
+You keep calling the guy, "the victim". Didn't you know the guy who was killed?
+
+Byrde:<br>
+Not at all! I'd never even seen the guy before!
+
+Maya:<br>
+Oh...
+
+Phoenix:<br>
+{{Color|#0070C0|(So she wouldn't have a {{Color|#E16935|motive}} to kill him then, I guess...)}} And the other man, the killer. You saw him, right?
+
+Byrde:<br>
+Of course! A good waitress must be attentive to the clientele.
+
+Phoenix:<br>
+So, you saw the killer, but you were found guilty of the crime anyway? How come?
+
+Byrde:<br>
+......... You tell me, Mr. Wright!
+
+Phoenix:<br>
+Ack! {{Color|#0070C0|(Guess the answer to my question is "my {{Color|#E16935|phony}}"... Anyway, she saw the killer. Better see if I can get a {{Color|#E16935|description}} of the guy.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Guilty verdict (appears after "What happened")
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+So, if you saw the murderer, why were you still convicted?
+
+Byrde:<br>
+Because {{Color|#E16935|no one else saw}}.
+
+Maya:<br>
+Saw what?
+
+Byrde:<br>
+The other man. The one who put the poison in the victim's coffee. Everyone testified that way. Mr. Armstrong, the customer... Everyone. "The victim was {{Color|#E16935|sitting alone}} at his table {{Color|#E16935|the whole time}}."
+
+Phoenix:<br>
+But how's that possible?
+
+Byrde:<br>
+I don't know. But nobody, not one person, would believe me, sir. Even Phoenix Wright, my one last hope for a fair trial, failed me. What a pathetic defense! My granny could've done a better job!
+
+Phoenix:<br>
+Look! That wasn't me, OK?
+
+Byrde:<br>
+And then! ...They found something a bit {{Color|#E16935|incriminating}} in my apron pocket.
+
+Maya:<br>
+What?
+
+Byrde:<br>
+A small bottle... of {{Color|#E16935|poison}}.
+
+Maya:<br>
+WHAT!? P-Poison!? It was in your pocket!?
+
+Byrde:<br>
+Well, I passed out when the victim collapsed. The killer must've slipped the poison into my pocket when I was unconscious.
+
+Phoenix:<br>
+And no one else saw this {{Color|#E16935|other guy}}?
+
+Byrde:<br>
+No, sir. That's what everyone said. But I don't see how they could've missed him...
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The other guy (appears after "Guilty verdict")
+}}
+
+{{NavBox row
+|
+|
+Byrde:<br>
+I was the one who took the coffee to the two men.
+
+Phoenix:<br>
+O-Oh...? And what was your impression of them?
+
+Byrde:<br>
+Well... When I first saw them, I kind of thought they might be in the {{Color|#E16935|music industry}}.
+
+Maya:<br>
+In music? How come?
+
+Byrde:<br>
+Well, one of them had some sort of earpiece, and an emo musician's look about him. And there was a sample CD on the table, sir.
+
+Maya:<br>
+An {{Color|#E16935|earpiece}} and a {{Color|#E16935|sample CD}}, huh? Did you get a look at the CD at all?
+
+Byrde:<br>
+It had a {{Color|#E16935|band's name}} written on it. I think it was "{{Color|#E16935|MC}}"-something. They must've been preparing for their debut, I guess.
+
+Phoenix:<br>
+So it was a band's CD. Maybe a promo disc?
+
+Maya:<br>
+Maybe it was "MC Screwdriver"!
+
+Phoenix:<br>
+Get serious, Maya. Would you buy the CD of a group named that?
+
+Byrde:<br>
+Nngh... What was the name of that group again...? "MC Hacksaw..."? No... "MC..."
+
+Maya:<br>
+And what about the killer? What did he look like?
+
+Byrde:<br>
+Well, I, um... I don't really remember. Only that he was a young man. Well-built like the victim, really.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Attorney's Badge
+}}
+
+{{NavBox row
+|
+|
+Byrde:<br>
+That badge! Is it real?
+
+Phoenix:<br>
+Of course it's real!
+
+Byrde:<br>
+That's what they all say. But I've been duped before. Give it to me for a sec!
+
+Phoenix:<br>
+Ah...!
+
+...*chomp!*<br>
+
+Maya:<br>
+She... She bit into it...
+
+Byrde:<br>
+And I left a few teeth marks, too!
+
+Phoenix:<br>
+I can see that...
+
+Byrde:<br>
+I just wish I could remember if that means it's real or a fake.
+
+Phoenix:<br>
+<nowiki>*</nowiki>sigh* {{Color|#0070C0|(I said it was real!)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Magazine Clipping
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Oh, yeah. I need to ask you about this...
+
+Byrde:<br>
+Hey! This article's about my case!
+
+Phoenix:<br>
+Can you tell me anything about the guy who was pretending to be me?
+
+Byrde:<br>
+Yes, sir! It was the morning after I'd been arrested... I met you in the visitor's room here. You were wearing one of your super-sharp suits.
+
+Phoenix:<br>
+Me?
+
+Byrde:<br>
+Yes, you, Mr. Wright.
+
+Phoenix:<br>
+Argh...
+
+Maya:<br>
+Hey, Maggey! Was my evil double Ayam here, too?
+
+Byrde:<br>
+No. I don't remember a phony you, Maya.
+
+Maya:<br>
+Oh... *sigh* It would've been so cool...
+
+Byrde:<br>
+Then you got really worked up and passionate. {{tt|"I'm gonna get you' cleared'a dis crime!" you said.|Changed from ['I'm gonna get you cleared of this crime!' you said.] in the original release}}
+
+Phoenix:<br>
+OK, I get the picture. But you've met me in person before... So how come you didn't realize that guy wasn't the real me?
+
+Byrde:<br>
+... I guess, looking back now, it was a little strange...
+
+Phoenix:<br>
+Only a little?
+
+Byrde:<br>
+Well, OK, so you were a bit taller than normal. And you looked a bit shady. And your voice was a bit weird. Oh, and you had this funny accent. And...
+
+Phoenix:<br>
+So the guy was nothing like me, then!?
+
+Byrde:<br>
+But he had your spiky hair and blue suit.
+
+Phoenix:<br>
+{{Color|#0070C0|(... Is that all it takes for someone to imitate me...?)}}
+
+Maya:<br>
+How about everyone else in the courtroom, like the judge and the observers...? Didn't they realize he was an imposter?
+
+Byrde:<br>
+Everyone had these big question marks on their faces... But it seemed that no one wanted to say anything, sir.
+
+Maya:<br>
+This case just keeps getting weirder and weirder...
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Maya Fey profile
+}}
+
+{{NavBox row
+|
+|
+Byrde:<br>
+Thanks for your help last year!
+
+Maya:<br>
+Aw, it was nothing. I'm glad we got you off the hook.
+
+Byrde:<br>
+I hope you can help me out this year, too!
+
+Maya:<br>
+Yeah, me too. It's be sweet if we could get that verdict overturned.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Dick Gumshoe profile
+}}
+
+{{NavBox row
+|
+|
+Byrde:<br>
+Oh, Detective Gumshoe! He really looked out for me when I was on the force!
+
+Phoenix:<br>
+Have you seen him recently?
+
+Byrde:<br>
+No. He's never been to the restaurant.
+
+Maya:<br>
+Guess he's not a fan of French cuisine, huh? He's an instant noodle type of guy, after all.
+
+Byrde:<br>
+Yeah, he prefers the simple things in life.
+
+Phoenix:<br>
+{{Color|#0070C0|(...Or he's just simply too poor to afford anything else.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Maggey Byrde profile
+}}
+
+{{NavBox row
+|
+|
+Byrde:<br>
+No matter what happens, I never let anything get me down!
+
+Maya:<br>
+You're always so positive, aren't you, Maggey?
+
+Byrde:<br>
+Macho Maggey Byrde, they say! The early Byrde catches the worm! A Byrde in the hand!
+
+Maya:<br>
+Wow! All those phrases are named after you?
+
+Byrde:<br>
+And I never turn my back on anything!
+
+Maya:<br>
+You're always so strong, aren't you, Maggey?
+
+Byrde:<br>
+Macho Maggey Byrde, they say! I'm a tough old Byrde!
+
+Maya:<br>
+"Tough old byrde", Nick! Hee hee! Do you get it?
+
+Phoenix:<br>
+...Yeah, I get it.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Anything else
+}}
+
+{{NavBox row
+|
+|
+Byrde:<br>
+I know I used to be on the police force, sir. But I'm incarcerated, now. So I can't use my connections to help you. All I can tell you about now is info about ex-cons or the clientele of Trés Bien, sir...
+
+Maya:<br>
+Aww, don't let it get you down, Maggey!
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+''After clearing all Talk options and presenting Magazine Clipping:''
+
+Byrde:<br>
+Mr. Wright... Do you think it's possible to get a retrial?
+
+Phoenix:<br>
+Probably. The court ruled in the absence of a genuine defense attorney. So we should be able to get a retrial.
+
+Byrde:<br>
+Um... Mr. Wright...?
+
+Phoenix:<br>
+?
+
+Byrde:<br>
+Do you think we'll win next time? ...Sir?
+
+Phoenix:<br>
+...!
+
+Byrde:<br>
+My life has been a full course meal of bad luck, complete with defeat for dessert. Since I was 6 months old, when I fell from the 9th floor of my apartment building... ...I've been hit by all sorts of vehicles, gotten sick from all sorts of foods... ...failed at almost every test I've taken, experienced almost every kind of disaster... I even landed a phony lawyer when I had the misfortune of being accused of murder. But! I will survive! Because Maggey Byrde always lives to fight another day! And one day, I'll find it! Just you wait and see, sir! I'll find that one, single moment of good luck!
+
+Maya:<br>
+Argh, Xin Eohp is really gonna pay for this!
+
+Phoenix:<br>
+Wh-What are you staring at me like that for...? {{Color|#0070C0|(But Maya's right... Whoever it is that thought it was a good idea to use my name... ...and get an innocent girl convicted of murder had better watch out!)}}
+
+Maya:<br>
+We'll find him! Don't you worry. We'll get Xin Eohp for you!
+
+Byrde:<br>
+Thank you! Oh! I'll tell you where {{Color|#E16935|Trés Bien}} is then!
+
+Phoenix:<br>
+Trés... Ah, right. The restaurant where the murder took place.
+
+Byrde:<br>
+Yes, sir. When you go, please tell Mr. Armstrong I said hi!
+
+Maya:<br>
+Sure! Alright, Nick! Let's go check out this restaurant and its food!
+
+-----
+
+<center>{{Color|green|January 6<br>Trés Bien}}</center>
+
+
+Maya:<br>
+Wow! Look at this place.
+
+Phoenix:<br>
+"Look"? More like "smell"... What is with the suffocating scent of flowers in here...? Then again, girls like that sort of thing, right?
+
+Maya:<br>
+Actually, I'm not all that into it...
+
+Phoenix:<br>
+...
+
+Maya:<br>
+... No one's coming to seat us. Maybe there's no one here.
+
+Phoenix:<br>
+Don't be silly, Maya. This is a restaurant, and it's open for business. HELLO! ANYONE HERE? ... I don't believe it! There really isn't anyone here!
+
+Maya:<br>
+Perfect! Let's get intrusive! If there's no one here, we can take anything we want!
+
+Phoenix:<br>
+{{Color|#0070C0|(Yeah, I suppose we can...)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Cash register
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+Look, it's one of those magical boxes that spits out money.
+
+Phoenix:<br>
+You know, you're the only person who would ever describe a cash register in that way!
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Trinkets
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+Look at all the little trinkets tucked away in here.
+
+Phoenix:<br>
+I bet Mr. Armstrong collected all of these personally. Let's see... A bouquet of flowers, some potpourri, and look! Fine bone china cups!
+
+Maya:<br>
+... I never knew you were so... cultured.
+
+Phoenix:<br>
+Come on, Maya! This is common knowledge! Any Joe Schmoe knows this much!
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Front entrance
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+It's the restaurant's front entrance. There's a sign hanging on the door written in French. It probably says, "Open" or "Closed". It must be one or the other, but I don't know which since I dunno Jacques about French.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Magazine rack
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+It's a rack full of fashion magazines. And they're all in French.
+
+Phoenix:<br>
+Why don't you try wearing something a bit more "chic" something, huh, Maya?
+
+Maya:<br>
+Yeah. I guess I could. I'm always in my acolyte clothes, aren't I? It'd be fun to wear normal clothes every now and then.
+
+Phoenix:<br>
+Hm? There's something stuffed in behind the rack.
+
+Maya:<br>
+...Looks like a sports paper to me. Hey, and look at this! Someone's scribbled a little doodle on one of the pages. "{{Color|#E16935|MC Bomber}}", and one, two, three, four, five zeros... A-A hundred thousand... dollars... maybe?
+
+Phoenix:<br>
+I wonder what "MC Bomber" is supposed to be...? ! {{Color|#0070C0|(This paper! It's from {{Color|#E16935|December 3rd}}...)}} This paper's from {{Color|#E16935|the day of the poisoning}}!
+
+Maya:<br>
+WHAT!?
+
+{{Color|#0070C0|Sports Paper added to the Court Record.}}
+
+Phoenix:<br>
+{{Color|#0070C0|(A paper from the day of the murder... This has got to be a clue! I should see if I can find out some more about this paper...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Magazine rack (subsequent times)
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+It's a rack full of fashion magazines. And they're all in French.
+
+Phoenix:<br>
+Looks like Mr. Armstrong doesn't get any newspapers.
+
+Maya:<br>
+Well, it wouldn't exactly suit the feel of the place, would it?
+
+Phoenix:<br>
+Why don't you try wearing something a bit more "chic" like in these mags, Maya?
+
+Maya:<br>
+Yeah. I'd look stunning in some of those Parisian frocks, huh?
+
+Phoenix:<br>
+{{Color|#0070C0|(We found that sports paper behind this magazine rack earlier... I'd better try to find out everything I can about it...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Table
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+This table's set nicely. It just needs a customer.
+
+Maya:<br>
+What do you think this flower is, Nick?
+
+Phoenix:<br>
+Let's see... Well, it doesn't look like a tulip, and it's not a sunflower, I don't think...
+
+Maya:<br>
+Duh. Even I could've told you that.
+
+Phoenix:<br>
+Well, those are the only kinds of flowers I know. Dagnabit, I'm a lawyer, not a botanist!
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Windows
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Wow! It's a beautiful winter wonderland out there.
+
+Maya:<br>
+Really!? Cool! I love snow! Let me see! Huh? It's not white. It's not even snowing.
+
+Phoenix:<br>
+Got you! I was only kidding, Maya.
+
+Maya:<br>
+Nick! There are lies that are OK to tell, and lies that definitely aren't.
+
+Phoenix:<br>
+{{Color|#0070C0|(...All I did was tell an itty-bitty white lie about nonexistent white snow.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Partition
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+This restaurant has partitions that separate the tables. When you're seated at a table, you can only see the tables to your right or left.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Crime scene
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+This must be the table where the murder occurred.
+
+Maya:<br>
+I guess so, with all this police tape all around it.
+
+Phoenix:<br>
+And that stain must be from the poisoned coffee. Don't go licking the tablecloth, OK, Maya?
+
+Maya:<br>
+Why would I lick it? I'm not a cat, you know!
+
+Phoenix:<br>
+{{Color|#0070C0|(Then why can I picture you doing just that?)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+''Wright & Co. Law Offices''
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Sports Paper
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+Hmm... "MC Bomber"...
+
+Phoenix:<br>
+And don't forget the "100,000", too.
+
+Maya:<br>
+There's something about that name, "MC Bomber".
+
+Phoenix:<br>
+Yeah, It's a pretty unusual name.
+
+Phoenix:<br>
+And don't forget the "100,000", too.
+
+Maya:<br>
+Everyone's worried about bombs these days, I guess.
+
+Phoenix:<br>
+{{Color|#0070C0|I'm not sure that has any bearing on anything related to this case...)}}
+
+Maya:<br>
+Anyway, we should really look into this some more!
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Maggey Byrde profile
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+This is Maggey's second time as a murder suspect, huh?
+
+Phoenix:<br>
+Yeah. The first time was a little over a year ago... She was on the police force back then.
+
+Maya:<br>
+Wasn't she working under Gumshoe? That does it, Nick! We're gonna get her off the hook or I'll give up hamburgers!
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+''Detention Center''
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Sports Paper
+}}
+
+{{NavBox row
+|
+|
+Byrde:<br>
+Oh! A sports paper. Let's see, let's see... Did Gutsen Brawn manage to defend his heavyweight title?
+
+Phoenix:<br>
+Sorry, Maggey. That paper is actually a month old... It's from {{Color|#E16935|the day of the murder}}...
+
+Maya:<br>
+And Gutsen got knocked out yesterday, I'm afraid.
+
+Byrde:<br>
+Oh, no...
+
+Phoenix:<br>
+I found this paper in the magazine rack at Trés Bien.
+
+Byrde:<br>
+Really? That's strange... Trés Bien doesn't get newspapers. Mr. Armstrong says he's not really fond of them.
+
+Maya:<br>
+Then maybe one of the customers left it behind?
+
+Phoenix:<br>
+Anyway, what I want you to take a look at is this scribble here.
+
+Byrde:<br>
+Ah-ha! That's it, sir! "{{Color|#E16935|MC Bomber}}"! That was the name that was written on the CD!
+
+Phoenix:<br>
+{{Color|#0070C0|(Just as I thought...)}}
+
+Maya:<br>
+I guess it wasn't "MC Screwdriver" after all, huh...
+
+Byrde:<br>
+So, that $100,000 must be a down payment for a record deal, right?
+
+Maya:<br>
+If someone gave me $100,000, I'd sing for sure! "The Master of Kurain" or "The Spirit Song" or even "Maya's Theme"!
+
+Phoenix:<br>
+Um, OK, Maya... So, if the sample CD was on the victim's table... That means this newspaper may have {{Color|#E16935|belonged to the victim}}!
+
+Maya:<br>
+You're right!
+
+Phoenix:<br>
+{{Color|#0070C0|(So the victim left this behind on the day of the murder, huh...)}}
+
+Maya:<br>
+I think we better step up the investigation, don't you Nick?
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+''After presenting Sports Paper in Detention Center - Visitor's Room:''
+
+<center>{{Color|green|January 6<br>Trés Bien}}</center>
+
+
+???:<br>
+Oh là là! Bon-JOUR! Welcome to la Trés Bien!
+
+Maya:<br>
+Oh! Hel... lo... ...
+
+Phoenix:<br>
+{{Color|#0070C0|(What happened to Maya? She's frozen stiff...)}}
+
+???:<br>
+Bienvenue! Welcome to my petite restauranté!
+
+Maya:<br>
+Huh? "Bee Avenue"?
+
+???:<br>
+Oh, non, my petite chulip!
+
+Maya:<br>
+Huh? Me?
+
+???:<br>
+Look at z'is face! Like la kitten rejected by its own mother. You are fatigued, non? Alors! You need z'is! An aromatic bath oil mélange of la néroli and la rose. My personal recommendation!
+
+Maya:<br>
+You think I need what...?
+
+???:<br>
+Oui, oui! Just add a couple of drops of z'is mixture to la bath water, and voilá! It will soothe your body and your mind. It's simply fantastique!
+
+Maya:<br>
+Really?
+
+???:<br>
+And for la monsieur!
+
+Phoenix:<br>
+Who? Me?
+
+???:<br>
+Look at z'at face! Like la puppy rejected by life itself! You are fatigued, non? For you, monsieur, I recommend z'is! Oil of bergamot. And maybe a 'int of... Oui, oui! I will add la peppermint and la clary sage for a fragrance exceptionnel! Such an invigorating recipe will bring out your delicious beauty, monsieur!
+
+Phoenix:<br>
+M-My beauty!?
+
+???:<br>
+Alors. If you will be seated, I will bring you la special menu of z'e day!
+
+Phoenix:<br>
+Actually, we're not here to eat. We're lawyers.
+
+???:<br>
+Mais bien sûr! I know z'is already, monsieur. You are la Phoenix Wright, non?
+
+Phoenix:<br>
+Um, yes... You know me?
+
+???:<br>
+Mais, oui oui! I never forget a man who flirts wiz me! Especially in court!
+
+Maya:<br>
+I guess he was cross-examined by our mysterious Xin Eohp...
+
+Phoenix:<br>
+It looks like everyone to do with this case knows who "I" am already.
+
+Maya:<br>
+I wonder what sort of impression Xin Eohp's been leaving on people, don't you?
+
+Armstrong:<br>
+Allow me to introduce myself to you again. I am Jean Armstrong. Enchanté!
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Trés Bien
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+So what does "Trés Bien" mean? I know "trés". That means "three", right?
+
+Armstrong:<br>
+Non, non, non! "Trés Bien" is Français! In English, you would say, "Very Good".
+
+Maya:<br>
+Oh. Very good...
+
+Armstrong:<br>
+Oui, exactement! La atmosphere is trés bien, and la cuisine is trés bien!
+
+Phoenix:<br>
+{{Color|#0070C0|(If the food's good, why aren't there any customers in here?)}}
+
+Armstrong:<br>
+My cuisine is not for all. Some people, z'ey do not appreciate la haute cuisine.
+
+Phoenix:<br>
+{{Color|#0070C0|(I thought everyone liked hot cuisine...)}}
+
+Armstrong:<br>
+Since I 'ave lost Maggey, I do not 'ave enough 'ands.
+
+Phoenix:<br>
+So, you're running this place on your own now?
+
+Armstrong:<br>
+Oui. For la moment. No one 'as answered my advertisement. Oh, poor moi!
+
+Phoenix:<br>
+{{Color|#0070C0|(... Please don't eyeball me while you say that.)}}
+
+Armstrong:<br>
+I am la chef. I am la manager. I am also a trained aromatherapist.
+
+Maya:<br>
+A roaming what?
+
+Armstrong:<br>
+A practitioner d'aromatherapy. La art of soothing la soul wiz z'e delicate floral aromas.
+
+Phoenix:<br>
+{{Color|#0070C0|(Delicate? The smell coming from that bottle earlier was anything but...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = What happened
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+So, could you tell me what you know about the incident?
+
+Armstrong:<br>
+Bien. It makes me sad to remember it, yet I remember it so well. More z'an a month 'as passed since it 'appened.
+
+Phoenix:<br>
+{{Color|#0070C0|(Yeah, I guess it's been about a month since Maggey's sentencing...)}}
+
+Armstrong:<br>
+So. It was z'e third of last month. Just after one in z'e afternoon. A man who was in 'ere for a coffee suddenly became ill.
+
+Phoenix:<br>
+Because of the poison in his coffee?
+
+Armstrong:<br>
+Z'at is la truth as I know it. It was Maggey who took 'is drink to 'im. I was in la kitchen. I 'eard z'e sound of someone collapsing. When I came out to see what it was, 'e was already slumped in 'is chair.
+
+Maya:<br>
+He was dead?
+
+Armstrong:<br>
+Mon dieu! Oui! 'E was dead! Maggey 'ad passed out also.
+
+Phoenix:<br>
+And this man who died... Was he {{Color|#E16935|alone}}?
+
+Armstrong:<br>
+Oui, monsieur. All alone. I know z'at Maggey said z'ere was someone else, but...
+
+Maya:<br>
+I see...
+
+Armstrong:<br>
+La police, z'ey asked me many times. "Are you sure z'ere was no one else at z'e table?" z'ey asked. But I am not z'e only one. La old man said z'e same thing.
+
+Phoenix:<br>
+Old man? What old man?
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Old man (appears after "What happened")
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Um... So who is the old man that you mentioned?
+
+Armstrong:<br>
+At z'e time of la murder, z'ere was {{Color|#E16935|another customer}} in 'ere.
+
+Maya:<br>
+What!? Someone else saw it?
+
+Armstrong:<br>
+Mais, oui! As usual, 'e came alone z'at day. At z'e time of la murder, 'e was 'ere. 'E saw it, too. But 'e said z'e same thing, z'at z'ere was no one else at la victim's table.
+
+Maya:<br>
+But Maggey swears there were two people!
+
+Armstrong:<br>
+Mais, mademoiselle. La lawyer, 'e could not prove z'is, non?
+
+Phoenix:<br>
+About the lawyer. That was me, I suppose?
+
+Armstrong:<br>
+Mais bien sûr!
+
+Phoenix:<br>
+... Wow! He's the first person who's said it wasn't me.
+
+Maya:<br>
+Don't kid yourself, Nick! Hmph. Now who's the one making stuff up!?
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Maggey's motive (appears after presenting Maggey Byrde profile)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+When Maggey took the coffee over to the victim... ...did anything happen?
+
+Armstrong:<br>
+Ou... Oui. I-I suppose you could say so.
+
+Phoenix:<br>
+So what happened?
+
+Armstrong:<br>
+Non. It was, er... It was nothing.
+
+Maya:<br>
+Look, Maggey says she didn't even know the guy! But she's still been indicted for murder! The prosecution must have come up with some kind of {{Color|#E16935|motive}}!
+
+Armstrong:<br>
+Oui. It is true.
+
+Phoenix:<br>
+If there was anything at all between Maggey and the victim, it could be relevant.
+
+Maya:<br>
+So please! Tell us anything you know.
+
+<center>'''3 PSYCHE-LOCKS'''</center>
+
+
+Phoenix:<br>
+{{tt|{{Color|#0070C0|(Psyche-Locks!?)}}|Changed from [A Psyche-Lock!?] in the original release}}
+
+Maya:<br>
+No way! What are we going to do, Nick?
+
+Phoenix:<br>
+We'll just have to remov... WHAT THE!?
+
+Maya:<br>
+Wh-What's wrong?
+
+Phoenix:<br>
+The Magatama... It's gone!
+
+Maya:<br>
+Huh?
+
+Phoenix:<br>
+I had it in my pocket, but... It has {{Color|#E16935|vanished}} into thin air!
+
+Maya:<br>
+WHAT!?
+
+Phoenix:<br>
+{{Color|#0070C0|({{tt|But I could {{Color|#E16935|see}} the Psyche-Locks.|Changed from [But I could see the Psyche-Lock.] in the original release}} Maybe that means the Magatama's nearby...?)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Maggey's motive (subsequent times)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Maggey wouldn't just have put poison in the coffee of some guy she didn't even know. If she's really guilty, there must have been something between her and the victim.
+
+<center>'''3 PSYCHE LOCKS'''</center>
+
+
+Armstrong:<br>
+N-Non. It was nothing. I am sure. Qué será, será. Perhaps Maggey 'ad another reason.
+
+Phoenix:<br>
+{{Color|#0070C0|(What's Maggey's motive got to do with this chef? Why is he hiding things from me? And another thing... Where did I drop the Magatama? The fact that I can {{Color|#E16935|see}} the lock ''[sic]'' must mean it's nearby.)}}
+
+Maya:<br>
+I only loaned it to you, you know. So you better find it, Nick! OK?
+
+Phoenix:<br>
+{{Color|#0070C0|(...And here I thought it was mine to keep!)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Attorney's Badge
+}}
+
+{{NavBox row
+|
+|
+Armstrong:<br>
+Please, monsieur. Z'ere is no need to show me z'at. You are Mon. Phoenix Wright, z'e worst defense lawyer in town.
+
+Phoenix:<br>
+{{Color|#0070C0|(I think I can imagine how he formed this completely wrong impression of me...)}} Um, the last time we met, did I show you this badge?
+
+Armstrong:<br>
+Oui. You flashed it to everyone in la restaurant!
+
+Maya:<br>
+Looks like Xin Eohp is a bigger fan of flashing stuff than you are, Nick!
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Magazine Clipping
+}}
+
+{{NavBox row
+|
+|
+Armstrong:<br>
+I am not a lawyer myself. I do not wish to speak out of turn. But your defense in court z'at day was a little, how you say, "lacking", per'aps?
+
+Phoenix:<br>
+<nowiki>*</nowiki>sigh*
+
+Armstrong:<br>
+Even a Frenchman who cannot speak any English could 'ave done a better job! You were very cool, though. Oh, oui, oui! So 'andsome.
+
+Maya:<br>
+Wow, I wonder just how bad the defense could've been...
+
+Armstrong:<br>
+Every time you opened your mouth, z'e 'ole courthouse stirred.
+
+Phoenix:<br>
+{{Color|#0070C0|(Oh, man. That is something I don't want to imagine...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Sports Paper
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+We found this sports paper in the magazine rack here.
+
+Armstrong:<br>
+One of my customers must 'ave left it behind.
+
+Maya:<br>
+Do you have any idea which customer it was?
+
+Armstrong:<br>
+Z'e only ideas I 'ave, mademoiselle, I save for my kitchen!
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Maya Fey profile
+}}
+
+{{NavBox row
+|
+|
+Armstrong:<br>
+Oh là, là! You 'ave such a pretty smile, my petite chulip!
+
+Maya:<br>
+Who, me?
+
+Armstrong:<br>
+Oui. La smile is the most important thing for us girls, n'est-ce pas?
+
+Maya:<br>
+Um... Sure!
+
+Armstrong:<br>
+If you want a job 'ere, it is yours, precious!
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Mia Fey profile
+}}
+
+{{NavBox row
+|
+|
+Armstrong:<br>
+Mon dieu! What beauty!
+
+Maya:<br>
+That's my sister!
+
+Armstrong:<br>
+Ah, oui? Another delight! But you 'ave a certain je ne sais quois z'at I do not sense from your sister.
+
+Maya:<br>
+I do?
+
+Armstrong:<br>
+So throw your head 'ead 'igh! Thrust out your feminine features! Do not lose 'eart, ma fille! You are a woman! A woman extraordinaire!
+
+Maya:<br>
+Do I look like I need cheering up or something?
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Maggey Byrde profile
+}}
+
+{{NavBox row
+|
+|
+Armstrong:<br>
+Maggey was a policewoman once, n'est-ce pas?
+
+Phoenix:<br>
+Yes. But she had to quit for, um, reasons beyond her control.
+
+Armstrong:<br>
+Oui, oui. She was la suspect in la murder investigation, non?
+
+Maya:<br>
+Oh... You know about that?
+
+Armstrong:<br>
+Z'at is why I gave to 'er la perfume for la 'appiness.
+
+Phoenix:<br>
+Happiness perfume?
+
+Armstrong:<br>
+Oui. Blended from bergamot, like I 'ave given to you before.
+
+Phoenix:<br>
+But she's been arrested again. And found guilty this time.
+
+Armstrong:<br>
+Z'is is true. 'Er natural aroma of un'appiness must 'ave been very strong.
+
+Phoenix:<br>
+{{Color|#0070C0|(Just admit it! Your perfume doesn't work!)}}
+
+Armstrong:<br>
+I am not surprised she was la prime suspect. After {{Color|#E16935|something like z'at}} took place before my very eyes.
+
+Maya:<br>
+Something like what?
+
+Phoenix:<br>
+{{Color|#0070C0|(What's this guy talking about!?)}}
+
+Maya:<br>
+Does this mean... Maggey did {{Color|#E16935|have a motive}}?
+
+Phoenix:<br>
+We've got to ask this guy for more info, stat!
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Jean Armstrong profile
+}}
+
+{{NavBox row
+|
+|
+Armstrong:<br>
+It is 'ard to imagine, I know, but I was an apprentice for five years in la gay Paris.
+
+Maya:<br>
+Wow! In Paris!?
+
+Armstrong:<br>
+It was something la chef z'ere said to me z'at made me decide to open my own restaurant.
+
+Phoenix:<br>
+What was it?
+
+Armstrong:<br>
+Z'at awful man said to me, "You must train for another ten years!" Oh! It was such a shock! So unexpected! But you would 'ave to be a fool to do z'is, non?
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Anything else
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Um, about this...
+
+Armstrong:<br>
+Félicitations! Mais... qu'est-ce que c'est?
+
+Phoenix:<br>
+Ack! Um... Je... Je no comprehend...
+
+Maya:<br>
+Nick! Don't just make something up!
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+''After clearing all Talk options:''
+
+Phoenix:<br>
+Um, Mr. Armstrong... Could I just confirm something with you again? The table where the victim was sitting... Was anyone else sitting there?
+
+Armstrong:<br>
+... Z'at is a question you will 'ave to ask 'im yourselves.
+
+Maya:<br>
+Huh? "'Im"?
+
+Armstrong:<br>
+La old man spends all of 'is time dans la parc.
+
+Phoenix:<br>
+La p-parc? Oh, a park? What park's that?
+
+Armstrong:<br>
+Behind la restaurant. It is called, "{{Color|#E16935|Vitamin Square}}".
+
+Maya:<br>
+Thank you!
+
+Armstrong:<br>
+Je vous en prie, my dear!
+
+Maya:<br>
+Let's go check out this Vitamin Square right now, Nick!
+
+-----
+
+<center>{{Color|green|January 6<br>Vitamin Square}}</center>
+
+
+Maya:<br>
+So this is Vitamin Square.
+
+Phoenix:<br>
+Yeah. I see where they get the name from now. The fruits scream "VITAMINS!" at you.
+
+Maya:<br>
+Hey, Nick! That's the guy, right? Isn't that the old man Mr. Armstrong was talking about?
+
+Phoenix:<br>
+That grouchy-looking grandpa?
+
+Maya:<br>
+He's throwing seeds out for the pigeons.
+
+Phoenix:<br>
+Maya, he's not throwing seeds for them, he's throwing seeds AT them!
+
+Old Man:<br>
+...
+
+Phoenix:<br>
+{{Color|#0070C0|(Ugh... My grumpiness-threat level has just been raised to red...)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Sandbox
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+I used to love sandboxes like you wouldn't believe!
+
+Phoenix:<br>
+Really? You?
+
+Maya:<br>
+Sure. Finding iron filings in the sand with a magnet was my favorite thing to do.
+
+Phoenix:<br>
+Iron filings? Wow... That's too exciting for words.
+
+Maya:<br>
+It was my ambition to collect every single shred of iron in the sandbox. I was such a kid back then!
+
+Phoenix:<br>
+So, did you manage to get all the iron?
+
+Maya:<br>
+No, I never did. I think I came close, though. Come to think of it, I still have all the iron filings I found way back when. You want them?
+
+Phoenix:<br>
+No.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Fruit attractions
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+This place is so fruity!
+
+Phoenix:<br>
+That's not a bad thing. Besides, I love apples. They're among my favorites.
+
+Maya:<br>
+Then that apple slide is perfect for you!
+
+Phoenix:<br>
+... And what is so "perfect" about it?
+
+Maya:<br>
+Oh come on. Don't be a stick in the mud! Slide down it a few times. Go on! Woo!
+
+Phoenix:<br>
+No way! I'd get covered in sand if I slid down that slide. Anyone can see that.
+
+Maya:<br>
+Yeah, you're right. Otherwise, I'd give it a try, too.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Pigeons
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+Hey, look. Pigeons!
+
+Phoenix:<br>
+Yeah. And heaps of them, too.
+
+Maya:<br>
+Did you know that pigeons are a symbol of peace?
+
+Phoenix:<br>
+That's a dove, not a pigeon.
+
+Maya:<br>
+... Poor things. Just because they're gray means they can't be symbols of peace and harmony?
+
+Phoenix:<br>
+You're over-thinking this one by just a smidge, Maya.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Magazine on orange-themed seat
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+Ooh, there's a magazine here.
+
+Phoenix:<br>
+It's a magazine full of job listings.
+
+Old Man:<br>
+You disgusting rogue, picking up something someone else threw away!
+
+Phoenix:<br>
+"Threw away"? Did you throw this away? Are you looking for a job?
+
+Old Man:<br>
+Kah! That's none of your business!
+
+Phoenix:<br>
+Sorry! I guess I'll take the magazine with me then.
+
+Old Man:<br>
+I don't want anyone else having it! Give it back!
+
+Phoenix:<br>
+{{Color|#0070C0|(Too bad. Now that you want it so bad, I don't want to give it up!)}}
+
+{{Color|#0070C0|Job Listings added to the Court Record.}}
+
+Old Man:<br>
+Hey! That's mine!
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Closer orange-themed seat (after examining magazine on orange-themed seat)
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+Looking at this orange reminds me...
+
+Phoenix:<br>
+Of what?
+
+Maya:<br>
+That you're supposed to eat a lot of them to ward off colds in the winter. You can't have fun during the holidays if you're sick in bed, you know.
+
+Phoenix:<br>
+You don't have to tell me twice.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = What you saw
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Um... Excuse me.
+
+Old Man:<br>
+...
+
+Phoenix:<br>
+Would you mind if I had a word with you?
+
+Old Man:<br>
+Yes!
+
+Phoenix:<br>
+I just want to ask you a couple of questions...
+
+Old Man:<br>
+What's the matter with you!? Can't you see I'm busy? So you don't like my seeds, eh, pigeons!?
+
+Phoenix:<br>
+{{Color|#0070C0|(He's really chucking those seeds at them! That's got to hurt!)}}
+
+Old Man:<br>
+Go on! Eat this!
+
+Phoenix:<br>
+{{Color|#0070C0|(*sigh*)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Maggey Byrde
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Excuse me, sir. Can I ask you about Maggey Byrde?
+
+Old Man:<br>
+I don't know any Maggey Byrde!
+
+Maya:<br>
+Yes, you do. Maggey. The waitress at Trés Bien.
+
+Old Man:<br>
+Kah! It's a disgrace, I tell you. An utter disgrace!
+
+Maya:<br>
+A disgrace?
+
+Old Man:<br>
+An innocent young girl revealing herself like that!
+
+Phoenix:<br>
+Revealing!? You mean her uniform?
+
+Old Man:<br>
+The youth of today! They don't have any shame! No shame, I tell you! Not one ounce! Whatever happened to the old bushido values of Japan, like honor and modesty?
+
+Maya:<br>
+What about me? I'm not wearing anything revealing.
+
+Old Man:<br>
+You!? Your problem is you lack any sense of grace!
+
+Maya:<br>
+Talk about hitting a girl where it hurts...
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Trés Bien
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Do you go to Trés Bien a lot?
+
+Old Man:<br>
+Hmph! That miserable excuse for a restaurant? That garbage they serve in there's not food. Where's the sushi? The tempura? The rice!?
+
+Phoenix:<br>
+Trés Bien is a French restaurant, sir...
+
+Old Man:<br>
+Where do you think we are, boy? In Paris!? I want real food, not those snooty snacks! And what about those shameless girls!?
+
+Phoenix:<br>
+You mean the waitresses?
+
+Old Man:<br>
+You can see all the way up to their... their... Yes! The waitresses! They're practically naked! It's a disgrace, isn't it? Well, isn't it!?
+
+Phoenix:<br>
+Listen, it's not my restaurant.
+
+Old Man:<br>
+Kah! It's a miserable excuse for a restaurant, that place! Miserable!
+
+Phoenix:<br>
+{{Color|#0070C0|(He certainly knows the place. He must be {{Color|#E16935|a regular}}! But if he hates it so much, why does he keep going?)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Trés Bien regular (appears after "Trés Bien")
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+Are you a regular at that restaurant, sir?
+
+Old Man:<br>
+...
+
+Maya:<br>
+It's just, if you dislike it so much, why would you keep going there?
+
+Old Man:<br>
+...
+
+Phoenix:<br>
+Sir?
+
+Old Man:<br>
+There you are, you filthy pigeons! You want food? Ha-ha! Take that!
+
+Maya:<br>
+He must be hiding something, right?
+
+Phoenix:<br>
+If he is, I should be able to see a {{Color|#E16935|Psyche-Lock}}... Oh, wait... I don't exactly have the Magatama right now, huh...
+
+Maya:<br>
+Remember, Nick. That Magatama is only on loan. You better find it or else!
+
+Phoenix:<br>
+{{Color|#0070C0|(If Pearls ever gets wind of this, I'm going to be in a world of pain...)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Anything
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Um, excuse me, sir. Could I just ask you about this...
+
+Old Man:<br>
+... Hmm, ha-hmm, hmm...
+
+Phoenix:<br>
+Sir?
+
+Old Man:<br>
+Here you go, boy! How does some pigeon feed sound to you!?
+
+Phoenix:<br>
+{{Color|#0070C0|(This wasn't exactly what I was hoping to get out of this guy...)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+''Detention Center''
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Job Listings
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+Um, Maggey...
+
+Byrde:<br>
+Oh, are you looking for some part-time work, Maya? Why don't you take a job at the restaurant? I bet Mr. Armstrong would hire you.
+
+Maya:<br>
+Really? Me?
+
+Byrde:<br>
+It's pretty cool being a waitress, you know. And in the kitchen, you'll get to see all of the chef's greatest secrets!
+
+Maya:<br>
+What secrets...?
+
+Byrde:<br>
+You can't make it obvious, but just spy on him for a bit. You'll see. It's interesting.
+
+Maya:<br>
+Wow! I can't wait to get my apron on now!
+
+Phoenix:<br>
+Yeah, he has a pretty intense aroma, too.
+
+Maya:<br>
+So did Mr. Armstrong really not see the killer...?
+
+Byrde:<br>
+Apparently not. Well, he's in the kitchen all the time, so I guess it's possible that he didn't.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Jean Armstrong profile
+}}
+
+{{NavBox row
+|
+|
+Byrde:<br>
+Oh, so you met the owner, Mr. Armstrong!
+
+Phoenix:<br>
+He's, um... Oh, how can I put this... pretty unique, huh?
+
+Byrde:<br>
+He has a really intense aura. As a chef and as a person.
+
+Phoenix:<br>
+Yeah, he has a pretty intense aroma, too.
+
+Maya:<br>
+So did Mr. Armstrong really not see the killer...?
+
+Byrde:<br>
+Apparently not. Well, he's in the kitchen all the time, so I guess it's possible that he didn't.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+''Trés Bien''
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Cash register (after presenting Job Listings)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+It's really tight behind the cash register counter. Can Mr. Armstrong even get in there? And if he got in... could he get out again?
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Trinkets (after presenting Job Listings)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+There's a bunch of little trinkets on a shelf by the door. I bet Mr. Armstrong collected all of these personally.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Magazine rack (after presenting Job Listings)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+It's a rack full of fashion magazines. And they're all in French. Ugh. All the clothes in these are absolutely atrocious! ...Some of them have been circled in red. ... I really hope Mr. Armstrong is not thinking of buying those.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Table (after presenting Job Listings)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Mr. Armstrong must be a pretty big neat-freak. He already has this table ready to go. Now if only the food in this place was edible...
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Windows (after presenting Job Listings)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+It looks pretty cold out there on the streets. Peaceful, though. It's nice that people can take it easy after the holiday rush.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Crime scene (after presenting Job Listings)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+This must be the table where the poisoning occurred. The stain tells the story well. The whole area is still cordoned off with police tape. I guess it must still be under investigation.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Job Listings
+}}
+
+{{NavBox row
+|
+|
+Armstrong:<br>
+Mademoiselle!
+
+Maya:<br>
+Y-Yes?
+
+Armstrong:<br>
+Are you looking for la job?
+
+Maya:<br>
+What!? N-No, no. I was just...
+
+Armstrong:<br>
+Let me see. Your style is un peu différent, but you 'ave a good face.
+
+Maya:<br>
+...Different?
+
+Armstrong:<br>
+Félicitations! You 'ave passed! I will 'ire you! Bien! Come wiz me. I will teach you everyz'ing I know!
+
+Maya:<br>
+N-Nick! HEEEEEELP!
+
+Phoenix:<br>
+{{Color|#0070C0|(I don't know whether to laugh or feel bad for Maya... Maybe I should do both...?)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+''Vitamin Square''
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Sandbox
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+When I think back to when I was young... ...I wonder what I found so great about playing in a sandbox. Maybe I'll come back here in the middle of the night one of these days to relive it. ... On second thought, being arrested by Gumshoe would be too embarrassing to bear.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Fruit attractions
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+You don't see many parks like this anymore. What a great place for kids to play. But that old man's the only one here, chucking his seeds at the pigeons.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Pigeons
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+The pigeons are so busy pecking at the seeds, they don't notice anything else. Seeing those birds eat with such intense focus... ...reminds me of Maya when she's scarfing down a burger.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Closer orange-themed seat
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+This is where I found that job listings magazine before. A guy like me carrying around a magazine like that kind of gives the wrong impression. I guess I better give it back to that old man once this investigation's over.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Maggey Byrde
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Excuse me, sir. Can I ask you about Maggey Byrde?
+
+Old Man:<br>
+I don't know any Maggey Byrde!
+
+Phoenix:<br>
+Yes, you do. You know, the waitress at Trés Bien.
+
+Old Man:<br>
+Hmph! If you ask me It's a disgrace! Th-That's what it is! An innocent young girl revealing herself like that!
+
+Phoenix:<br>
+So, you didn't like that kind of thing, then?
+
+Old Man:<br>
+... Wh-What are you trying to say about me, boy!? Explain yourself!
+
+Phoenix:<br>
+Um, nothing! I'm not saying anything about you...
+
+Old Man:<br>
+I know your kind! You young ones with your spiky hair and your fancy suits! That heads of yours is over-flowing with filthy ideas!
+
+Phoenix:<br>
+{{Color|#0070C0|(...I know someone who needs to learn some stress management.)}}
+
+Old Man:<br>
+Get out of here, you young brat!
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Trés Bien regular
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+So, you are a regular at that restaurant, right, sir?
+
+Old Man:<br>
+...
+
+Phoenix:<br>
+You're always complaining about the place, so why do you go there?
+
+Old Man:<br>
+...
+
+Phoenix:<br>
+Sir?
+
+Old Man:<br>
+There you are, you filthy pigeons! You want food? Ha-ha! Take that!
+
+Phoenix:<br>
+{{Color|#0070C0|(Something's not right about this guy... But If he's hiding something, I should be able to see a Psyche-Lock.)}} Oh, wait... {{Color|#0070C0|(I don't exactly have the Magatama right now, huh... I need to find it before I can get anywhere with this old man.)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+''After presenting Job Listings in Trés Bien:''
+
+<center>{{Color|green|January 6<br>Detention Center<br>Visitor's Room}}</center>
+
+
+Phoenix:<br>
+Looks like they have Maggey in questioning. I guess I've asked her pretty much everything... I'll come back if there's anything else I need to ask her later.
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Guard
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+This guard monitors the visitor's room. There's nothing for him to do right now, so he's catching some vertical z's.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+''After presenting Job Listings in Trés Bien:''
+
+<center>{{Color|green|January 6<br>Wright & Co. Law Offices}}</center>
+
+
+Phoenix:<br>
+Poor Maya. It looks like Mr. Armstrong's really taken a shine to her. I suppose I'll just have to let her work at the restaurant for a while. I'll go pick her up from Trés Bien once things have cooled off.
+
+-----
+
+''After presenting Job Listings in Trés Bien:''
+
+<center>{{Color|green|January 6<br>Police Station<br>Criminal Affairs Dept.}}</center>
+
+
+Gumshoe:<br>
+Well, pal!? Have you found the evidence yet!? The one that's gonna find her innocent!?
+
+Phoenix:<br>
+Um, no. Not yet. We've only just started our investigation.
+
+Gumshoe:<br>
+Well, whatever you need to know, I'll give you the dirt on it. I'm putting off all my other cases for now, pal!
+
+Phoenix:<br>
+{{Color|#0070C0|(Gumshoe's really fired up about this...)}}
+
+Gumshoe:<br>
+Oh, yeah! One more thing! The retrial's been approved. Court's sitting at 10 AM tomorrow. And Godot's gonna be the prosecutor...
+
+Phoenix:<br>
+{{Color|#0070C0|(Oh. ... Him.)}}
+
+Gumshoe:<br>
+Now, listen up, pal! If Maggey's found guilty again...
+
+Phoenix:<br>
+Y-Yes...?
+
+Gumshoe:<br>
+Um... I'll... I'll make sure you get locked up good for it, got it!?
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Detective on left
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+That must be one of the detectives. He's mumbling something to himself.
+
+Detective:<br>
+"Hitting the gas is like hitting the fast-forward button on your life." No. That's too obscure. You don't really get the "you'll die before your time" idea. I need something more direct. Something a bit more light-hearted. Something like, "Hitting the gas is your passport to paradise!"
+
+Phoenix:<br>
+... He must be coming up with slogans for a safety campaign. ...I guess?
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Chief
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+This must be the chief of the detectives here. He's glued to his computer screen.
+
+Chief:<br>
+WHAT!? Poisoned coffee waitress gets a retrial!? I knew it! I knew there was something funny about the taste of this coffee! OK! Who brought me this coffee today? Hands up!
+
+Phoenix:<br>
+{{Color|#0070C0|(Yeesh! Have a little faith in your subordinates!)}}
+
+Detective:<br>
+Quit surfing the net, Chief!
+
+Chief:<br>
+S-Sorry... I was just, um...
+
+Phoenix:<br>
+{{Color|#0070C0|(Things feel pretty tense in here...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Badgers
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+No matter what, whenever I come here, that mascot's there to greet me.
+
+Chief:<br>
+You got that right. That's the "Blue Badger". It was my idea! I made it! And now, it's the national symbol of the police force!
+
+Phoenix:<br>
+So what's with the pink one? It's new, right?
+
+Chief:<br>
+Yup. Meet the "Pink Badger".
+
+Phoenix:<br>
+So one's called "Blue", and the other's called "Pink", but they're both called "Badger"?
+
+Chief:<br>
+You got it! They're married.
+
+Phoenix:<br>
+{{Color|#0070C0|(So should I expect to see Baby Badger next time I'm here...?)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Maggey Byrde
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+So the guilty party was Maggey Byrde, huh?
+
+Gumshoe:<br>
+Yeah...
+
+Phoenix:<br>
+Back when she was on the police force... ...you were her mentor when she was a rookie, right?
+
+Gumshoe:<br>
+Yeah, I kept a close eye on her. I-I mean, not too close. You know.
+
+Phoenix:<br>
+...
+
+Gumshoe:<br>
+...... ......... Hey, what's with the funny looks, pal? I was with her... It wasn't anything like... Look! Sure, I was her boss when she was doing her training. But that was it. Nothing happened.
+
+Phoenix:<br>
+{{Color|#0070C0|(Gumshoe sure is sweating up a storm over nothing... ...Ah, so that's it! Our big ol' Gumshoe has a little ol' crush on Maggey!)}}
+
+Gumshoe:<br>
+I... I don't like her or anything! I... I was... Aaaargh!
+
+Phoenix:<br>
+{{Color|#0070C0|(Note to self: Gossip with Maya about this later!)}}
+
+Gumshoe:<br>
+Look, pal! Don't tell anyone, OK!? You've gotta keep it a secret, got it!?
+
+Phoenix:<br>
+S-Sure... And would you mind not guessing what I'm thinking all the time?
+
+Gumshoe:<br>
+Hey, tell your face, pal, not me. You'd have to be blind not to see what's on your mind.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The victim
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+So I was wondering... Could you fill me in on the victim?
+
+Gumshoe:<br>
+Glen Elg, he was a computer programmer.
+
+Phoenix:<br>
+I see. A programmer...
+
+Gumshoe:<br>
+He was just a regular Joe working for a small-time computer firm. Maggey never had any contact with the guy before that day. ...And all she did was take him his coffee on the day of the murder, pal.
+
+Phoenix:<br>
+{{Color|#0070C0|(Yeah, Maggey also claimed to have {{Color|#E16935|never seen the guy before}}...)}} Did the victim go to the restaurant often?
+
+Gumshoe:<br>
+Not according to the chef. Said it was the first time he'd seen the guy.
+
+Phoenix:<br>
+{{tt|{{Color|#0070C0|(A programmer... and a first-time customer at that...)}}|Changed from [A programmer... and a first-time customer...] in the original release}} What possible reason could Maggey have had to kill a guy like that?
+
+Gumshoe:<br>
+That's what I thought. But a motive was still somehow established in her trial.
+
+Phoenix:<br>
+You're kidding! What was her supposed "motive"?
+
+Gumshoe:<br>
+Sorry, pal. I'm real busy. I haven't even got enough time to sift through these papers. Look into it yourself, OK?
+
+Phoenix:<br>
+{{Color|#0070C0|(What could this {{Color|#E16935|motive}} have been...?)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The investigation
+}}
+
+{{NavBox row
+|
+|
+Gumshoe:<br>
+This isn't really a proper investigation. I'm kind of working on it by myself.
+
+Phoenix:<br>
+O-Oh, that's right...
+
+Gumshoe:<br>
+The judge already ruled on the case, and all the evidence is in already. The only problem is with Maggey's testimony.
+
+Phoenix:<br>
+Yeah... Doesn't sound very good for us, huh?
+
+Gumshoe:<br>
+Look, pal. I've got a mountain of papers on this case to look over before tomorrow. So I'm just gonna say this... Maggey Byrde's no liar. She's... She's... OK, so she's a bit out there, and a bit off base sometimes. But she was a good cop.
+
+Phoenix:<br>
+{{Color|#0070C0|(That's not exactly complimentary, you know!)}} So what do you think really happened? And just how contradictory is her testimony?
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Contradictions (appears after "The investigation")
+}}
+
+{{NavBox row
+|
+|
+Gumshoe:<br>
+The biggest problem with Maggey's testimony is the {{Color|#E16935|number of people}} at the table.
+
+Phoenix:<br>
+Yeah. My thoughts exactly. Maggey still insists {{Color|#E16935|there was another guy}} sitting with the victim.
+
+Gumshoe:<br>
+Right. But get this... Everyone else in the place says the guy was alone. Even the chef. And then there's that {{Color|#E16935|CD}}...
+
+Phoenix:<br>
+{{Color|#0070C0|(CD? Oh, yeah. She did mention something about a CD...)}}
+
+-----
+
+Byrde:<br>
+And there was a sample CD on the table, sir.
+
+-----
+
+Gumshoe:<br>
+But our guys turned that place upside down. {{Color|#E16935|There was no CD}}.
+
+Phoenix:<br>
+What?
+
+Gumshoe:<br>
+Not on the table. Not anywhere in the whole restaurant, pal.
+
+Phoenix:<br>
+But didn't Maggey say the victim was wearing an {{Color|#E16935|earpiece}}, too?
+
+Gumshoe:<br>
+Yeah, but that was for the portable {{Color|#E16935|radio}} in the front pocket of his hoodie.
+
+Phoenix:<br>
+A radio? He didn't have a CD player?
+
+Gumshoe:<br>
+You got it. Your phony never explained that contradiction at all.
+
+Phoenix:<br>
+{{Color|#0070C0|(Come to think of it... The owner of Trés Bien didn't mention that CD either. I don't know why, but I get the feeling Mr. Armstrong's got something to hide...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The charming chef (appears after presenting Jean Armstrong profile)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+So what exactly is it that caught your attention about the chef at Trés Bien?
+
+Gumshoe:<br>
+It's, um... kind of hard to say... The guy's probably not even connected with the case anyway...
+
+Phoenix:<br>
+Hey, come on, Detective. Didn't you say you'd give me the dirt on anything?
+
+Gumshoe:<br>
+Well, this sort of stuff is kinda... unimportant, gossipy stuff, you know pal? Look, how about this? You go to Trés Bien and investigate the place yourself. And if you find out anything suspicious about the guy... you report back to me, OK?
+
+Phoenix:<br>
+Um... Don't suppose I get a choice in this, huh? {{Color|#0070C0|(Guess I better find out more about the {{Color|#E16935|chef}} and {{Color|#E16935|Trés Bien}}; then report back to Gumshoe.)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Attorney's Badge
+}}
+
+{{NavBox row
+|
+|
+Gumshoe:<br>
+Is that thing real, pal?
+
+Phoenix:<br>
+Why does everybody keep asking me that?
+
+Gumshoe:<br>
+I wonder what this phony of yours is like...
+
+Phoenix:<br>
+He had Maggey found guilty of murder. Doesn't that tell you? {{Color|#0070C0|(I've got to track this creep down!)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Magazine Clipping
+}}
+
+{{NavBox row
+|
+|
+Gumshoe:<br>
+I wasn't at the trial myself. But I asked this one detective I know how your defense was.
+
+Phoenix:<br>
+And what did he say?
+
+Gumshoe:<br>
+He started off by saying, "I'm at a complete loss for words..." But he must have found some quick because he went on about how bad you were for an hour.
+
+Phoenix:<br>
+But...
+
+Gumshoe:<br>
+He said you sucked so much, it seemed like you were {{Color|#E16935|trying to get Maggey found guilty}}!
+
+Phoenix:<br>
+{{Color|#0070C0|(It looked like I was "trying to get Maggey found guilty"...?)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Sports Paper
+}}
+
+{{NavBox row
+|
+|
+Gumshoe:<br>
+What's that? A sports paper?
+
+Phoenix:<br>
+Yeah. I found it in the magazine rack at Trés Bien.
+
+Gumshoe:<br>
+It's dated {{Color|#E16935|the same day as the murder}}. You may be onto something here.
+
+Phoenix:<br>
+And take a look at this. See this writing here?
+
+Gumshoe:<br>
+"MC Bomber"... Hey!
+
+Phoenix:<br>
+What is it?
+
+Gumshoe:<br>
+I've heard that name somewhere before. Yeah, "MC Bomber"...
+
+Phoenix:<br>
+{{Color|#0070C0|(Wow, he actually seems to be thinking for once!)}}
+
+Gumshoe:<br>
+Ack, it's no good. I can't remember...
+
+Phoenix:<br>
+{{Color|#0070C0|(...And he goes back to being the Gumshoe we all know and love.)}}
+
+Gumshoe:<br>
+Hey, pal. I'm gonna borrow this paper for a bit, OK? I wanna get a {{Color|#E16935|handwriting}} analysis done on this scribble.
+
+Phoenix:<br>
+{{Color|#0070C0|(Handwriting, huh? It'd be good to know more about that, in any case...)}}
+
+Gumshoe:<br>
+Thanks, pal! I bet this'll turn out to be interesting clue!
+
+{{Color|#0070C0|Sports Paper given to Detective Gumshoe.}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Maya Fey profile
+}}
+
+{{NavBox row
+|
+|
+Gumshoe:<br>
+Hey! So how come she's not with you today?
+
+Phoenix:<br>
+She's working down at the restaurant right now.
+
+Gumshoe:<br>
+Working, huh? Yeah, it's tough being broke. I would know.
+
+Phoenix:<br>
+Um... OK...?
+
+Gumshoe:<br>
+Next time I see her, I'll show her how to make the world's best instant noodles. We low earners have to stick together! It's the only way!
+
+Phoenix:<br>
+{{Color|#0070C0|(Um... Why is he shaking my hand with such enthusiasm...?)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Mia Fey profile
+}}
+
+{{NavBox row
+|
+|
+Gumshoe:<br>
+She cross-examined me once, you know.
+
+Phoenix:<br>
+What? Mia did?
+
+Gumshoe:<br>
+Yeah. That was us. The big guns locking horns. Witness versus lawyer! It was a battle of cunning tactics and tricks.
+
+Phoenix:<br>
+{{Color|#0070C0|(But the witness isn't supposed to play any tricks...)}}
+
+Gumshoe:<br>
+I can't believe she's gone...
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Godot profile
+}}
+
+{{NavBox row
+|
+|
+Gumshoe:<br>
+That's the guy who's gonna be the prosecutor in Maggey's retrial tomorrow.
+
+Phoenix:<br>
+O-Oh, really?
+
+Gumshoe:<br>
+He was working on a bunch of more important cases at the moment... ...but he canceled them all just so he could take you on, pal.
+
+Phoenix:<br>
+{{Color|#0070C0|(Why's that guy so determined to see me fail?)}}
+
+Gumshoe:<br>
+You sure attract a lot of attention, huh? Too bad it's all the wrong kind.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Dick Gumshoe profile
+}}
+
+{{NavBox row
+|
+|
+Gumshoe:<br>
+I'm such a loser. I had high hopes for Maggey. I was gonna make her the best detective there ever was. But then all the sudden she was charged with murder and arrested. I never saw it coming. I never imagined they'd find her guilty. I hate myself for not being able to do anything.
+
+Phoenix:<br>
+It's OK, Detective Gumshoe. We still have a chance to make this right.
+
+Gumshoe:<br>
+... You know what? You're not such a bad guy after all, pal.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Maggey Byrde profile
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Have you gone to see Maggey?
+
+Gumshoe:<br>
+Of course I have! But I... I wasn't much good at consoling her. I'm... I'm not very good with words.
+
+Phoenix:<br>
+Oh...
+
+Gumshoe:<br>
+Yeah. I guess I must've looked a bit down. Maggey was really supportive of me. It was great to have someone to talk to.
+
+Phoenix:<br>
+{{Color|#0070C0|(Did he go for her, or for himself...?)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Jean Armstrong profile
+}}
+
+{{NavBox row
+|
+|
+Gumshoe:<br>
+The chef of Trés Bien, huh? You know what that chef said to me? "Oh là là! Your body is full of la toxins." And then he gave me this bottle.
+
+Phoenix:<br>
+What's in it?
+
+Gumshoe:<br>
+I don't know. The label says, "Juniper". I'm under orders to put a few drops of it in my bath every day.
+
+Phoenix:<br>
+Under orders?
+
+Old Man:<br>
+Yeah. You know, {{Color|#E16935|there's something about the lady}}... I mean, guy.
+
+Phoenix:<br>
+Huh!? You {{Color|#E16935|can't stop thinking}} about him!?
+
+Gumshoe:<br>
+Not like that, pal! Gimme a break! He's not my type. I mean, I can't stop thinking that he's involved with this case somehow!
+
+Phoenix:<br>
+{{Color|#0070C0|(Sounds like he knows a little something more about our charming chef.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Anything else
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+What do you make of this...?
+
+Gumshoe:<br>
+Sorry, pal. All I can think about is Maggey at the moment. ... ...... N-No! I didn't mean it like that! I meant...
+
+Phoenix:<br>
+{{Color|#0070C0|(You don't have to explain... Really...)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+''After clearing all Talk options and presenting Sports Paper in Police Station - Criminal Affairs Dept.:''
+
+<center>{{Color|green|January 6<br>Trés Bien}}</center>
+
+
+Phoenix:<br>
+The scent of flowers sure is strong. It's almost making me dizzy... Oh, um... Hello. {{Color|#0070C0|(Who was that just now? A customer? She had sort of a dark aura about her...)}}
+
+???:<br>
+Ah! Welcome! Bee avenue!
+
+Phoenix:<br>
+{{Color|#0070C0|(Wow. What a cute voice.)}}
+
+Maya:<br>
+Oh, it's just you, Nick.
+
+Phoenix:<br>
+M-Maya!
+
+Maya:<br>
+Well? How do I look?
+
+Phoenix:<br>
+... Maybe you should quit being a spirit medium...
+
+Maya:<br>
+Maybe. But it's kind of boring being a waitress. I mean, you're my first ever customer.
+
+Phoenix:<br>
+{{Color|#0070C0|(Then who was that woman I just saw?)}}
+
+Maya:<br>
+Oh, oh! Since you're here, you might as well have something to eat!
+
+Phoenix:<br>
+... I am kind of hungry, actually.
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Waitress
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+So, how do you like your new job, Maya?
+
+Maya:<br>
+I never knew there was so much for a waitress to do! Take people's orders, bringing them their food, make coffee, work the cash register... Of course, we need a customer before I can do any of that.
+
+Phoenix:<br>
+Yeah, it's a nice-looking restaurant. It's a shame more people don't come.
+
+Maya:<br>
+Don't forget about the ultra cute waitress! Check out my "gimme a tip" smile!
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Lunch special
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+Hey, Nick! Why don't you order something? The chef's preparing a tasty lunch set at the moment. Or so he says.
+
+Phoenix:<br>
+How much is it?
+
+Maya:<br>
+It's the {{Color|#E16935|Twin-T set}}. So it's 20 dollars, of course.
+
+Phoenix:<br>
+The Twin-T set? I believe I'll be taking a pass. It's kind of expensive.
+
+Maya:<br>
+What!? But you can't! Come on, Nick! It's not every day I get to be a waitress! I want to try carrying plates and working the cash register!
+
+Phoenix:<br>
+How about cleaning the toilets? That should keep you busy.
+
+Maya:<br>
+Yeah, right! Maybe later.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Anything
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+About this...
+
+Maya:<br>
+Sorry, Nick! I'm a waitress now. I've got a pile of work waiting for little ol' me.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+''After clearing all Talk options:''
+
+Phoenix:<br>
+Um... About the lunch...
+
+Maya:<br>
+Oh! A fine choice, sir.
+
+Phoenix:<br>
+No. I, um...
+
+Maya:<br>
+KITCHEN! A LUNCH SPECIAL, PLEASE! WITH ALL THE EXTRAS: DRINK, SIDE SALAD, DESSERT, AND GIFT!
+
+Phoenix:<br>
+I don't need any of that!
+
+Maya:<br>
+Just a moment, please, sir.
+
+Phoenix:<br>
+{{Color|#0070C0|(Maya's really getting into this! So how much is this set lunch, then? 20 dollars, huh? But with the drink, side salad, and dessert, it's... 45 dollars!?)}} Hey, wait a sec! Maya!
+
+Maya:<br>
+Sorry to keep you waiting, sir! Here you are, our deluxe {{Color|#E16935|Fortify}} lunch set!
+
+Phoenix:<br>
+Whoa!
+
+Maya:<br>
+A dish inspired by lobster and abalone fricassée with balsamic vinaigrette. Bon appétit!
+
+Phoenix:<br>
+Um, thanks...?
+
+Maya:<br>
+Come on, Nick! Hurry up and try it already!
+
+Phoenix:<br>
+{{Color|#0070C0|(Lobster, huh? Alright... Down the hatch it goes...)}} ... Urp!
+
+Maya:<br>
+Well?
+
+Phoenix:<br>
+Are you hungry, Maya?
+
+Maya:<br>
+I'm starving!
+
+Phoenix:<br>
+Here. It's yours.
+
+Maya:<br>
+Really!? ... Urp!
+
+Phoenix:<br>
+Remember, Maya. My wallet doesn't print money, so you'd better polish off that plate!
+
+Maya:<br>
+... I-I've just remembered! I've got to clean the toilets!
+
+Phoenix:<br>
+Hey! {{Color|#0070C0|(You can't be in that much of a hurry to clean the toilets!)}}
+
+{{Color|#0070C0|Trés Bien Lunch Special added to the Court Record.}}
+
+-----
+
+Phoenix:<br>
+How does that guy manage to make good food taste so bad?
+
+Maya:<br>
+Hey, Nick... You want to take a peek at the kitchen?
+
+Phoenix:<br>
+{{Color|#0070C0|(The kitchen, huh? Not a bad idea.)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Kitchen
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Hmm, now what was it that Maggey said again? "In the kitchen, you'll get to see all of the chef's greatest secrets!"
+
+Maya:<br>
+In the kitchen? Mmm. That sounds tasty!
+
+Phoenix:<br>
+Hey, wait up! Maya!
+
+Maya:<br>
+What is it? I'm pretty busy right now.
+
+Phoenix:<br>
+Weren't you going to show me around?
+
+Maya:<br>
+Tsk. There goes my plan to find some cool clue and show it off in your face...
+
+Phoenix:<br>
+{{Color|#0070C0|(I'd better conduct the search in the {{Color|#E16935|kitchen}} myself!)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+''After clearing "Kitchen" Talk option in Trés Bien:''
+
+<center>{{Color|green|January 6<br>Trés Bien<br>Kitchen}}</center>
+
+
+Maya:<br>
+And here it is! The famous Trés Bien kitchen! It's my first time in here too, actually.
+
+Phoenix:<br>
+... There is a weird atmosphere in here, that's for sure.
+
+Maya:<br>
+Mr. Armstrong will be back soon, so we'd better search quickly! Chop, chop!
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Mirror
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+Now THIS is one large mirror! I bet this is where he makes himself look pretty.
+
+Phoenix:<br>
+There's a book on the dresser. "{{Color|#E16935|Claurice Armstrong's Bedtime Literature}}".
+
+Maya:<br>
+Not exactly Pulitzer Prize material, is it?
+
+Phoenix:<br>
+It looks like a {{Color|#E16935|collection of poems}} he's written.
+
+Maya:<br>
+Poems? Cool! Read one out! And say it in your best French accent... with intensity! OK?
+
+Phoenix:<br>
+OK, um... Here's one. Ahem! It's called, "{{Color|#E16935|Printemps}}". "Zee two of zem, like actors from a film. Zee coffee still undrunk. Sweet nothings over too soon, on zat sad Sunday morning. Zee foolish cocktail so delicious. Take zee last sip of your tea and I know what I will do. I must lie to you. I must."
+
+Maya:<br>
+Huh? That's it!?
+
+Phoenix:<br>
+Yup. That's a poem for you.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Oil bottles
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+What's this? It looks like a treasure chest or something.
+
+Maya:<br>
+Wow! Look at all these little bottles!
+
+Phoenix:<br>
+Oh! They're aromatherapy oils! He's got so many, they're overflowing onto the floor...
+
+Maya:<br>
+Let's see... 1, 2, 3... ...98, 99, 100! They're all the same, too. Hey, wait a minute...
+
+Phoenix:<br>
+What is it?
+
+Maya:<br>
+There's one bottle that's different from all the others.
+
+Phoenix:<br>
+Well what do you know. And it doesn't have a label either.
+
+Maya:<br>
+And... *sniff* It doesn't smell.
+
+Phoenix:<br>
+{{Color|#0070C0|(So what's that {{Color|#E16935|liquid}} inside then, I wonder?)}}
+
+Maya:<br>
+Hey, Nick, we should borrow this. I mean, look how many bottles he's got. He won't miss one, will he?
+
+{{Color|#0070C0|Small Bottle added to the Court Record.}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Oil bottles (subsequent times)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+What's this? It looks like a treasure chest or something.
+
+Maya:<br>
+Wow! Look at all these little bottles!
+
+Phoenix:<br>
+Oh! They're aromatherapy oils! He's got so many, they're overflowing onto the floor...
+
+Maya:<br>
+Let's see... 1, 2, 3... ...98, 99, 100! They're all the same, too.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Lace curtains
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+What are these lace curtains for?
+
+Maya:<br>
+I don't know. But they give the place a real homey feel, don't they? Hmm... Lace curtains... You know, if I was a cooking pot, I'd be perfectly happy to sit on a shelf under those.
+
+Phoenix:<br>
+{{Color|#0070C0|(How do you respond to something like that!?)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Table
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+Now I know for sure I'm in a French restaurant. I've never heard of most of these seasonings. Hey, Nick! This container has... oyster sauce? What's that?
+
+Phoenix:<br>
+{{Color|#0070C0|(Isn't that used in Chinese food...?)}} Ack! Look! Right there on the counter!
+
+Maya:<br>
+My Magatama! What's it doing there!?
+
+Phoenix:<br>
+{{Color|#0070C0|(What indeed...)}}
+
+{{Color|#0070C0|Magatama put into pocket.}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Table (subsequent times)
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+Now I know for sure I'm in a French restaurant. I've never heard of most of these seasonings. Hey, Nick! This container has... oyster sauce? What's that?
+
+Phoenix:<br>
+{{Color|#0070C0|(Isn't that used in Chinese food...?)}}
+
+Maya:<br>
+And look at these knives. They look really sharp!
+
+Phoenix:<br>
+I'd like to see how one of those slices through a cheesecake.
+
+Maya:<br>
+A cheesecake? You don't exactly need a sharp knife for one of those, Nick.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Stove
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+Mmm. That smells good. Something's bubbling away nicely in that pot. It must be the lobster and abalone fricassée with balsamic vinaigrette.
+
+Phoenix:<br>
+Isn't that what I just ate for lunch?
+
+Maya:<br>
+Maybe... What you ate is the only French dish I know the name of.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+''After examining oil bottles in Trés Bien - Kitchen:''
+
+<center>{{Color|green|January 6<br>Police Station<br>Criminal Affairs Dept.}}</center>
+
+
+Gumshoe:<br>
+Hey, you're just in time!
+
+Phoenix:<br>
+What is it, Detective Gumshoe?
+
+Gumshoe:<br>
+The lab got back to me about that newspaper you gave me.
+ 
+Phoenix:<br>
+{{Color|#0070C0|(He must mean this sports paper with the memo scribbled on it...)}} So? What did they say? Did the analysis turn up anything?
+
+Gumshoe:<br>
+They said the doodle was written by the victim, Glen Elg. No doubt about it.
+
+Phoenix:<br>
+{{Color|#0070C0|(I expected as much...)}}
+
+Gumshoe:<br>
+The victim took the paper with him to the restaurant on the day of the murder. That's our best interpretation of the facts at the moment.
+
+{{Color|#0070C0|Sports Paper refiled into the Court Record.}}
+
+Gumshoe:<br>
+"{{Color|#E16935|MC Bomber}}"... I get the feeling I've heard that name somewhere before... Oh, well. I guess it'll come back to me. Don't forget to report back to me with whatever you find in the restaurant, OK, pal?
+
+Phoenix:<br>
+{{Color|#0070C0|(Since when did I start taking orders from Gumshoe...? Although... I get the feeling there's {{Color|#E16935|something I need to show him}}...)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Armstrong's secret (appears after presenting Small Bottle)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+So what's Mr. Armstrong's {{Color|#E16935|secret}}?
+
+Gumshoe:<br>
+You ever had lunch at Trés Bien, pal?
+
+Phoenix:<br>
+Um... Yes...
+
+Gumshoe:<br>
+So, how was it?
+
+Phoenix:<br>
+To put it nicely... it was inedible.
+
+Gumshoe:<br>
+Hey, don't worry about being nice around me, pal. You and I both know the reason that place is so empty is because of the food. I mean, the place is clean, and he's got a girl like Maggey as a waitress, so...
+
+Phoenix:<br>
+Yeah... I guess it's probably the food.
+
+Gumshoe:<br>
+The real scoop on the guy is he's up to his ears in {{Color|#E16935|debt}}.
+
+Phoenix:<br>
+Really? How much does he owe?
+
+Gumshoe:<br>
+This is a copy of his loan contract. He's about {{Color|#E16935|half a million}} in the red.
+
+Phoenix:<br>
+H-Half a million? Are we talking dollars?
+
+Gumshoe:<br>
+Yeah. Hey, if it was Sterling, he'd really be in trouble!
+
+Phoenix:<br>
+Sorry. That figure just took me by surprise.
+
+Gumshoe:<br>
+Yeah, this case is full of surprises. And I'd be willing to bet that chef's got something to do with most of them. That's my hunch.
+
+{{Color|#0070C0|Jean's Loan Contract added to the Court Record.}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Armstrong's secret (subsequent times)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+So what's Mr. Armstrong's {{Color|#E16935|secret}}?
+
+Gumshoe:<br>
+You ever had lunch at Trés Bien, pal?
+
+Phoenix:<br>
+Um... Yes...
+
+Gumshoe:<br>
+So, how was it?
+
+Phoenix:<br>
+To put it nicely... it was inedible.
+
+Gumshoe:<br>
+Hey, don't worry about being nice around me, pal. You and I both know the reason that place is so empty is because of the food. I mean, the place is clean, and he's got a girl like Maggey as a waitress, so...
+
+Phoenix:<br>
+Yeah... I guess it's probably the food.
+
+Gumshoe:<br>
+The real scoop on the guy is he's up to his ears in {{Color|#E16935|debt}}.
+
+Phoenix:<br>
+Really? How much does he owe?
+
+Gumshoe:<br>
+This is a copy of his loan contract. He's about {{Color|#E16935|half a million}} in the red.
+
+Phoenix:<br>
+H-Half a million? Are we talking dollars?
+
+Gumshoe:<br>
+Yeah. Hey, if it was Sterling, he'd really be in trouble!
+
+Phoenix:<br>
+Sorry. That figure just took me by surprise.
+
+Gumshoe:<br>
+Yeah, this case is full of surprises. And I'd be willing to bet that chef's got something to do with most of them. That's my hunch.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Sports Paper
+}}
+
+{{NavBox row
+|
+|
+Gumshoe:<br>
+So according to the boys down at the lab, the doodles were probably made by the victim.
+
+Phoenix:<br>
+Probably?
+
+Gumshoe:<br>
+Analyzing this kind of writing is difficult since it's done with a fiber-tipped pen. But don't worry! I'll vouch for it.
+
+Phoenix:<br>
+{{Color|#0070C0|(Why would Gumshoe have to vouch for it? Can't it stand on its own?)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Small Bottle
+}}
+
+{{NavBox row
+|
+|
+Gumshoe:<br>
+You got one of those aroma bottles too, huh?
+
+Phoenix:<br>
+Only this one doesn't smell.
+
+Gumshoe:<br>
+Huh? I don't get you...
+
+Phoenix:<br>
+This was mixed in with all the other aromatherapy bottles, but it's not the same. It doesn't even look the same, wouldn't you agree?
+
+Gumshoe:<br>
+A cologne bottle that doesn't smell, huh? Smells like a skunk to me, pal! Mind letting me borrow that bottle for a while? I wanna send it to the lab for analysis.
+
+Phoenix:<br>
+{{Color|#0070C0|(The victim was {{Color|#E16935|poisoned}}, so the contents of this bottle are pretty important...)}}
+
+{{Color|#0070C0|Small Bottle given to Detective Gumshoe.}}
+
+Gumshoe:<br>
+I had a lunch there was something funny about that chef.
+
+Phoenix:<br>
+You suspect Jean Armstrong?
+
+Gumshoe:<br>
+I've got that guy's number. I know what his {{Color|#E16935|secret}} is.
+
+Phoenix:<br>
+{{Color|#0070C0|(That must be the same secret Gumshoe was talking about before.)}}
+
+Gumshoe:<br>
+I guess I'd better fill you in on the details. About this Armstrong guy's secret, I mean...
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Jean's Loan Contract
+}}
+
+{{NavBox row
+|
+|
+Gumshoe:<br>
+It's for half a million dollars, pal! That's... um... half a million dollar bills!
+
+Phoenix:<br>
+{{Color|#0070C0|(What was the "um" in there for!?)}} Is there really that much money tied up in this case?
+
+Gumshoe:<br>
+I can't give you an answer on that, pal. Not without the case file in front of me. But I'll tell you this... That Armstrong guy would've done anything for cash. He was desperate, you know?
+
+Phoenix:<br>
+No, I don't. But I think I sort of get the picture.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+''After examining table in Trés Bien - Kitchen:''
+
+<center>{{Color|green|January 6<br>Vitamin Square}}</center>
+
+
+Phoenix:<br>
+Hmm, the old guy's not here anymore. {{Color|#0070C0|(Drat. And I still have some unanswered questions for him.)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Motor scooter
+}}
+
+{{NavBox row
+|
+|
+''Leads to:''<br>
+"A scooter, huh?"
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+A scooter, huh? Who'd leave it right in the middle of the park like this? The wheel guard and the light are busted... I guess it must have been in an accident. It's totally wrecked.
+
+???:<br>
+Gwoaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaar! Hey! Whad'youse think youse doin' wit my bike!?
+
+Phoenix:<br>
+N-No! I was just...
+
+???:<br>
+Gwoaaaaaaaaaaaar! Youse been messin' with my new ride? Is that what youse been doin'!?
+
+Phoenix:<br>
+N-New ride? Isn't that kind of an old model?
+
+???:<br>
+Gwoar! Youse gonna pay for dis!
+
+Phoenix:<br>
+It-It wasn't me! I was just passing by.
+
+???:<br>
+Ey! Den who'z de one tat covered my saddle in crap!? Huh? Gwoar! Youse gonna pay, you' catch my drift!?
+
+Phoenix:<br>
+No! Wait a sec! I'm not a pigeon! So I couldn't have done it!
+
+???:<br>
+A wise guy, eh? I atta beat you so hard, it'll feel like youse were smoochin' the express train!
+
+Phoenix:<br>
+{{Color|#0070C0|(Uh-oh!)}}
+
+???:<br>
+Youse better watch your back! This ain't over! I'm gonna round up a group of lawyers and den youse gonna pay!
+
+Phoenix:<br>
+Um... Actually... I'm a lawyer myself...
+
+???:<br>
+Whad'youse say?
+
+Phoenix:<br>
+I'm Phoenix Wright, attorney at law.
+
+???:<br>
+Gwoaaaaaaaah ha ha ha hah! Ha ha ha ha hah! Phoenix Wright? Youse sayin' YOU' Phoenix Wright?
+
+Phoenix:<br>
+Um, yeah... I am.
+
+???:<br>
+So you' a wiseguy too, huh? Cause I'M Phoenix Wright. The one and only!
+
+Phoenix:<br>
+WHAT!?
+
+???:<br>
+Outta my way! I gotta cruise.
+
+Phoenix:<br>
+{{Color|#0070C0|(H-He's gone...)}} Surely that guy wasn't my {{Color|#E16935|phony}}... was he...? ... He wasn't anything like me!! {{Color|#0070C0|(Guess I better make a note of the scooter...)}}
+
+{{Color|#0070C0|Scooter added to the Court Record.}}
+
+???:<br>
+Kah! Pathetic!
+
+Phoenix:<br>
+Oh, it's you.
+
+Old Man:<br>
+A few threats from a little brat like that... ...and you look like a pigeon that's got seeds in its eyes.
+
+Phoenix:<br>
+Have you been here the whole time then?
+
+Old Man:<br>
+I was in that strawberry. I had some thinking to do.
+
+Phoenix:<br>
+{{Color|#0070C0|(More like you had some cowering to do!)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Trés Bien regular
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Are you a regular at that restaurant, sir?
+
+Old Man:<br>
+...
+
+Phoenix:<br>
+It's just if you dislike it so much, why would you keep going there?
+
+Old Man:<br>
+...
+
+Phoenix:<br>
+Sir?
+
+Old Man:<br>
+There you are, you filthy pigeons! You want food? Ha-ha! Take that!
+
+<center>'''3 PSYCHE-LOCKS'''</center>
+
+
+Phoenix:<br>
+{{Color|#0070C0|(I knew it... This old guy has got something to hide. But what could it be?)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Trés Bien regular (subsequent times, before breaking Psyche-Locks)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Why are you a regular at a restaurant that you clearly hate, sir?
+
+Old Man:<br>
+Take that, pigeons! See how you like these seeds!
+
+<center>'''3 PSYCHE-LOCKS'''</center>
+
+
+Phoenix:<br>
+{{Color|#0070C0|(It's no good. I'm gonna have to break his Psyche-Lock. I just can't figure out what he would be hiding. I mean, I'm only asking him why he goes to a particular restaurant.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Trés Bien regular (after breaking Psyche-Locks)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Um... Sir...
+
+Old Man:<br>
+Yes, it's true! I was there for the young girl. Fine, so I'm a dirty, wicked, sinful old devil!
+
+Phoenix:<br>
+No, no... I didn't mean it like that...
+
+Old Man:<br>
+I even get one of those lousy cups of javaccino every time. For 8 dollars! All because of the serving girl! Punish me! Lock me up!
+
+Phoenix:<br>
+Really, that's not what I'm here for.
+
+Old Man:<br>
+You'll be the same! Another 20 years and you'll understand what it's like! You'll know how painful it is to be an old man like me!
+
+Phoenix:<br>
+No, really. Listen, sir...
+
+Old Man:<br>
+Stop calling me that! I have a name you know, boy! So show some respect, hmm!? I'm Victor Kudo.
+
+Phoenix:<br>
+S-Sorry... Mr. Kudo.
+
+Kudo:<br>
+You young ones think you know it all, don't you? Well, I'm not saying another word! I won't tell you anything more!
+
+Phoenix:<br>
+{{Color|#0070C0|(This guy was in the restaurant at the time of the incident. Which means I have to hear his testimony, one way or another!)}}
+
+Kudo:<br>
+Hmph!
+
+Phoenix:<br>
+{{Color|#0070C0|({{tt|I don't believe this... I even broke his Psyche-Locks and everything...|Changed from [I don't believe this... I even broke his Psyche-Lock and everything...] in the original release}} I guess I'll have to try to get him when he's in a better mood.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Any option (after breaking Psyche-Locks, then clearing "Trés Bien regular" Talk option)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Mr. Kudo! Please! This is really important.
+
+Kudo:<br>
+Hmm, ha-hmm, hmm... Hmm, pi-pi-pigeon, hmm... Kah!
+
+Phoenix:<br>
+{{Color|#0070C0|(Ack. He's really giving me the cold shoulder now. But this guy's an important {{Color|#E16935|witness}}. I can't afford to lose his testimony. There must be {{Color|#E16935|a way to soften him up}}...)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Magatama (after clearing "Trés Bien regular" Talk option)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+<center>'''3 PSYCHE-LOCKS'''</center>
+<center>{{Color|#E16935|-- Trés Bien regular --}}</center>
+
+Phoenix:<br>
+It's time you told me the truth. Why are you a regular at a restaurant that you dislike so much?
+
+Old Man:<br>
+Isn't it obvious!? People only have one reason to go to restaurants. To eat!
+
+Phoenix:<br>
+To eat? Is that the whole truth?
+
+Old Man:<br>
+Wh-What do you mean!?
+
+Phoenix:<br>
+I don't think you go to that restaurant for the food at all.
+
+Old Man:<br>
+You insolent brat! How dare you accuse me! What proof have you got!?
+
+Phoenix:<br>
+{{color|green|I can tell that not you nor anyone else in the world would go to that place for its food.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Lunch Special
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+''Leads to:''<br>
+"The proof is in the pudding. Or in this case, the lunch menu."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present anything else
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+Phoenix:<br>
+Well?
+
+Old Man:<br>
+Take this!
+
+Phoenix:<br>
+Argh!
+
+Old Man:<br>
+You're a disgrace! An idiot! A clot! A fool! You're only worthy of this pigeon feed!
+
+Phoenix:<br>
+Ow! {{Color|#0070C0|(Looks like that evidence wasn't it!)}} L-Listen...
+
+''Leads back to:''<br>
+"I don't think you go to that restaurant for the food at all."
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+The proof is in the pudding. Or in this case, the lunch menu.
+
+Old Man:<br>
+That's the Twin-T set!
+
+Phoenix:<br>
+The food at Trés Bien is terrible. And expensive.
+
+Old Man:<br>
+You're wrong. It's cheap.
+
+Phoenix:<br>
+Huh?
+
+Old Man:<br>
+I'm rich. I inherited money when I was a boy. Yes, I'm stinking rich! I haven't done a jot of work since I was born. Other than feeding the pigeons.
+
+Phoenix:<br>
+{{Color|#0070C0|(What a load of crock!)}}
+
+Old Man:<br>
+The taste's another story, but the price... It's nothing to me.
+
+Phoenix:<br>
+So, you're saying that you go there because you've got money to burn?
+
+Old Man:<br>
+Exactly! I have so much cash, I go for a swim in my money vault every day!
+
+Phoenix:<br>
+Unfortunately, that's a lie.
+
+Old Man:<br>
+What!?
+
+Phoenix:<br>
+{{color|green|You don't have money to burn. You're flat broke!}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Job Listings
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+''Leads to:''<br>
+"This is yours, right?"
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present anything else
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+Old Man:<br>
+Disrespectful youth!
+
+Phoenix:<br>
+Uh?
+
+Old Man:<br>
+Take this! The finest seeds money can buy! Ha-ha!
+
+Phoenix:<br>
+Ouuuch! {{Color|#0070C0|(These seeds really hurt when they land in your eyes!)}}
+
+Old Man:<br>
+I'm rich, I tell you! Never worked in my life! As rich as they come!
+
+Phoenix:<br>
+I don't believe you. You're lying to me.
+
+''Leads back to:''<br>
+"What!?"
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+This is yours, right?
+
+Old Man:<br>
+My magazine!
+
+Phoenix:<br>
+Why would a rich retiree be looking for a job?
+
+Old Man:<br>
+I-I-I was... Argh! So what!?
+
+<center>'''1 LOCK BROKEN'''</center>
+
+
+Old Man:<br>
+So I was looking for a job! I'm buying a lot at the moment. I need spending money.
+
+Phoenix:<br>
+Oh?
+
+Old Man:<br>
+I don't go to that restaurant for food. I just go for the javaccino.
+
+Phoenix:<br>
+Yeah... I think you mean a cappuccino. Anyway, how much does a cappuccino cost there?
+
+Old Man:<br>
+Eight dollars.
+
+Phoenix:<br>
+{{Color|#0070C0|(Those had better be some golden beans!)}}
+
+Old Man:<br>
+What's your problem? You think a poor man would be better off drinking dishwater, do you? Is that it!?
+
+Phoenix:<br>
+N-No. I wasn't thinking that. I was wondering if the coffee there is really that great... 
+
+Old Man:<br>
+No, it's not. But... But anyway! Yes! That place has free newspapers to read every day.
+
+Phoenix:<br>
+Newspapers?
+
+Old Man:<br>
+Exactly. They don't want me hanging around at home, so I go there.
+
+Phoenix:<br>
+I'm sorry, sir... {{color|green|But there are no free papers to read at Trés Bien!}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Sports Paper
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+''Leads to:''<br>
+"Take a look at this."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present anything else
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+Phoenix:<br>
+Well?
+
+Old Man:<br>
+You like seeds, do you, boy?
+
+Phoenix:<br>
+Sorry?
+
+Old Man:<br>
+If you like them so much, then how about them seeds!? Now eat up, boy! You heard me!
+
+Phoenix:<br>
+Ow! Oooow! {{Color|#0070C0|(Well, oww! That was no good... Oww!)}}
+
+Old Man:<br>
+Well, boy? How do you like them seeds, hmm?
+
+''Leads back to:''<br>
+"But anyway! Yes! That place has free newspapers to read every day."
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+Take a look at this.
+
+Old Man:<br>
+What is it?
+
+Phoenix:<br>
+It's a newspaper I found behind the magazine rack at Trés Bien.
+
+Old Man:<br>
+So? What of it?
+
+Phoenix:<br>
+This was the only paper there. And it's dated more than {{Color|#E16935|one month}} ago!
+
+Old Man:<br>
+Wh-What!?
+
+Phoenix:<br>
+Do you see what I'm getting at here? That restaurant doesn't get newspapers. This is just one that a customer happened to leave behind!
+
+Old Man:<br>
+Ah... Aaaaaargh!
+
+<center>'''1 LOCK BROKEN'''</center>
+
+
+Phoenix:<br>
+Tell me, why are you so determined to hide the truth?
+
+Old Man:<br>
+I-I'm not hiding anything!
+
+Phoenix:<br>
+{{Color|#0070C0|(I'm going to have to put this guy out of his misery.)}} Listen... {{color|green|The real reason why you go so much to Trés Bien is...}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Maya Fey or Maggey Byrde profile
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+''Leads to:''<br>
+"Wh-What are you asking me about that girl for?"
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present anything else
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+Phoenix:<br>
+Well?
+
+Old Man:<br>
+Ah ha ha! You're wrong, you're wrong!
+
+Phoenix:<br>
+Uh-oh. He's gone silly.
+
+Old Man:<br>
+You're so stupid! Ha ha ha!
+
+Phoenix:<br>
+{{Color|#0070C0|(It's not the food, it's not the coffee, and it's not the newspapers... What else is there?)}}
+
+''Leads back to:''<br>
+"Tell me, why are you so determined to hide the truth?"
+}}
+{{Boxes end}}
+
+Old Man:<br>
+Wh-What are you asking me about that girl for?
+
+Phoenix:<br>
+She was the waitress at Trés Bien.
+
+Old Man:<br>
+Ah!
+
+Phoenix:<br>
+Therefore, the answer to the mystery... ...of why an old man would drink expensive coffee at a terrible restaurant... ...is the waitress!
+
+Old Man:<br>
+Argh! B-But I don't recognize that face!
+
+Phoenix:<br>
+And you are probably telling the truth here. Because you weren't looking at the girl's face... But at her outfit!
+
+Old Man:<br>
+<nowiki>*</nowiki>gulp*
+
+Phoenix:<br>
+That's the truth, isn't it? You became a regular at the restaurant because of the waitress's uniform! That uniform is all you can think about, isn't it?
+
+Old Man:<br>
+Uh... uh... I-I can't take it...
+
+Phoenix:<br>
+To you, that waitress was your...
+
+Old Man:<br>
+Enough! Please! No more! Stop saying that word! Stop saying, "waitress"! Stop it, stop it, stop it!
+
+<center>'''1 LOCK BROKEN'''</center>
+<center>{{Color|blue|Unlock Successful}}</center>
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+''Criminal Affairs Dept.''
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Victor Kudo profile
+}}
+
+{{NavBox row
+|
+|
+Gumshoe:<br>
+He looks like one of those grouchy old man types.
+
+Phoenix:<br>
+Yeah.
+
+Gumshoe:<br>
+It's OK, though. I don't mind guys like that. But, if he's involved with this case somehow, that's a different story.
+
+Phoenix:<br>
+Um... sure.
+
+Gumshoe:<br>
+Here's a tip for you, pal. If you wanna get information out of a guy like that... ...you're gonna have to find his {{Color|#E16935|weakness}} and try to get under his skin.
+
+Phoenix:<br>
+{{Color|#0070C0|(His {{Color|#E16935|weakness}}? I wonder what that might be...)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+''Trés Bien''
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Victor Kudo profile
+}}
+
+{{NavBox row
+|
+|
+''Leads to:''<br>
+"Oh, it's that old man... Is he still feeding the pigeons?"
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+Maya:<br>
+Oh, it's that old man... Is he still feeding the pigeons?
+
+Phoenix:<br>
+Yeah. He "fed" me as well. I got a bunch of those seeds in my eyes.
+
+Maya:<br>
+Ooh, ouch!
+
+Phoenix:<br>
+Hey, Maya. Would you mind coming with me for a while?
+
+Maya:<br>
+Huh? Me? Why?
+
+Phoenix:<br>
+There's something I really want to ask that old man.
+
+Maya:<br>
+Sure, OK. I'll just get changed.
+
+Phoenix:<br>
+No, hang on! Can't you... go like that?
+
+Maya:<br>
+... I guess...?
+
+-----
+
+''Vitamin Square''
+
+Phoenix:<br>
+Um, sir...
+
+Kudo:<br>
+Hmph! You again? ...
+
+Maya:<br>
+?
+
+Kudo:<br>
+Hmm... Well, well... I see...
+
+Maya:<br>
+Uh, Nick. His eyes are burning into me!
+
+Phoenix:<br>
+It's OK. I think it's going pretty well.
+
+Kudo:<br>
+... Kah!
+
+Phoenix:<br>
+Huh?
+
+Kudo:<br>
+You're still just a little child! Run along and play on the slide, alright?
+
+Maya:<br>
+P-Play on the slide?
+
+Phoenix:<br>
+{{Color|#0070C0|(Argh! We were so close! Just a little more and he would've spilled...)}}
+
+Kudo:<br>
+Hmm, ha-hmm, hmm... Hmm, pi-pi-pigeon, hmm... Kah!
+
+Phoenix:<br>
+{{Color|#0070C0|(How can we crack this guy?)}}
+
+???:<br>
+Um, excuse me please, sir...
+
+Kudo:<br>
+Quiet! Can't you see I'm feeding... the... pige...
+
+Phoenix:<br>
+Mia!?
+
+Kudo:<br>
+Well...
+
+Mia:<br>
+If you don't mind, sir... I'd really love to talk with you.
+
+Kudo:<br>
+Yes. Yes, yes. Of course. Certainly. I'm Victor. Victor Kudo.
+
+Phoenix:<br>
+{{Color|#0070C0|(Even from beyond the grave... Wow...)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = What you saw
+}}
+
+{{NavBox row
+|
+|
+Mia:<br>
+About the incident...
+
+Kudo:<br>
+You mean, the man who died after drinking the javaccino?
+
+Phoenix:<br>
+{{Color|#0070C0|(It's like he's a different person...)}}
+
+Kudo:<br>
+It was quite a shock! Even for me. He was a strange-looking boy. The girl took the javaccino over to him, you see.
+
+Mia:<br>
+And... was the customer alone?
+
+Kudo:<br>
+Definitely! He was the only person at the table. Then he took one sip of his javaccino, and...
+
+Mia:<br>
+And?
+
+Kudo:<br>
+And he said something like, "Uaaaargh!" and then collapsed. Dead.
+
+Mia:<br>
+Oh, how terrifying!
+
+Kudo:<br>
+You're so good at listening, aren't you? I'll tell you anything. Whatever you want to know! Hee hee hee.
+
+Phoenix:<br>
+{{Color|#0070C0|(He certainly seems to be telling the truth now. But it looks like Mr. Kudo didn't see this {{Color|#E16935|other man}}, either.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Trés Bien
+}}
+
+{{NavBox row
+|
+|
+Mia:<br>
+Do you like the food at Trés Bien?
+
+Kudo:<br>
+Well, of course! I'm really quite a sophisticated man. I was a young businessman once, you know. I set up a casino in London!
+
+Mia:<br>
+Really? How interesting!
+
+Kudo:<br>
+Eating the food at that restaurant really takes me back to my days in France.
+
+Mia:<br>
+What a lovely story.
+
+Phoenix:<br>
+{{Color|#0070C0|(London's in England, not France!)}}
+
+Kudo:<br>
+Oh, yes! France is wonderful. I'd love to show you around the city some time! It-It's too much! I can't take it! I want... France!
+
+Mia:<br>
+Ha ha ha!
+
+Phoenix:<br>
+{{Color|#0070C0|(I can't believe Mia's laughing at the guy... *sigh*)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Trés Bien regular
+}}
+
+{{NavBox row
+|
+|
+Mia:<br>
+You visit Trés Bien a lot, don't you?
+
+Kudo:<br>
+Of course! I mean, yes. I'd like to come and see you there. Heh heh heh.
+
+Mia:<br>
+{{tt|Really? Oh, you flatter me so!|Changed from [Really? Oh, you're so flattering!] in the original release}} The owner would be delighted to welcome you, I'm sure.
+
+Kudo:<br>
+Be careful of that chef, my dear!
+
+Phoenix:<br>
+The chef? You mean Mr. Armstrong?
+
+Kudo:<br>
+That's right. The man's an {{Color|#E16935|ex-con}}.
+
+Phoenix:<br>
+He... He's an {{Color|#E16935|ex-con}}!?
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Armstrong's record (appears after "Trés Bien regular")
+}}
+
+{{NavBox row
+|
+|
+''Leads to:''<br>
+"Whatever did Mr. Armstrong do!?"
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+Mia:<br>
+Whatever did Mr. Armstrong do!?
+
+Kudo:<br>
+Oh, no! Those eyes! I can't take this!
+
+Phoenix:<br>
+{{Color|#0070C0|(Mia's really got this guy eating out of her hand...)}}
+
+Kudo:<br>
+He steals things. From his customers.
+
+Phoenix:<br>
+From his customers?
+
+Kudo:<br>
+Gloves, handkerchiefs... Little things, mainly. He's a pilferer! So you be careful around him, my dear.
+
+Mia:<br>
+Are you sure about this?
+
+Kudo:<br>
+Of course! He was arrested for it once. I was there when it happened, having my javaccino.
+
+Phoenix:<br>
+{{Color|#0070C0|(He really is a regular!)}}
+
+Kudo:<br>
+Let me write you a little haiku about it.
+
+Phoenix:<br>
+A haiku?
+
+Kudo:<br>
+A Japanese poem. It'll explain all you need to know about that chef.
+
+{{Color|#0070C0|Victor's Note added to the Court Record.}}
+
+Kudo:<br>
+If he takes anything again, you let me know! If it's not too expensive, I'll buy you a replacement!
+
+Phoenix:<br>
+{{Color|#0070C0|(Poor guy. He couldn't do enough for Mia.)}}
+
+Mia:<br>
+OK, Phoenix. That's about as much as I can do to help.
+
+Phoenix:<br>
+Thanks, Mia. We got some really important information thanks to you.
+
+Mia:<br>
+Honestly! I can't believe Maya called me for something like this!
+
+-----
+
+''Criminal Affairs Dept.''
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Maya Fey profile
+}}
+
+{{NavBox row
+|
+|
+Gumshoe:<br>
+You're looking upbeat, as usual.
+
+Maya:<br>
+And you're looking tired as usual, Detective Gumshoe!
+
+Gumshoe:<br>
+Yeah. That's life, huh? One guy's got it all, and one guy's got squat.
+
+Maya:<br>
+Is it just me or did the room get darker all of a sudden...? You know, Detective. This is the year of the, um... gum!
+
+Gumshoe:<br>
+I-It is?
+
+Maya:<br>
+Yeah. ...I think.
+
+Gumshoe:<br>
+Gum, huh? This is gonna be a great year for this ol' Gumshoe then, right?
+
+Maya:<br>
+Look at that. He perked up in no time!
+
+Phoenix:<br>
+Maya... Don't mess with him like that.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+''After clearing "Armstrong's secret" Talk option in Police Station - Criminal Affairs Dept. and clearing "Armstrong's record" Talk option in Vitamin Square:''
+
+<center>{{Color|green|January 6<br>Trés Bien}}</center>
+
+
+Maya:<br>
+I guess it's about time to wrap up today's investigation.
+
+Phoenix:<br>
+Had enough of being a waitress?
+
+Maya:<br>
+Yeah. Plus, no one came to the restaurant...
+
+Armstrong:<br>
+Oh là là! Mademoiselle Maya! Non! 'Ow can you leave like z'is!?
+
+Maya:<br>
+I-I'm sorry...
+
+Phoenix:<br>
+{{Color|#0070C0|(That reminds me. Mr. Armstrong had a Psyche-Lock or three, didn't he? I'm going to have to break those...)}} Mr. Armstrong. I hope you won't mind, but I'd like to have another word with you...
+
+Armstrong:<br>
+Volontiers! Of course!
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Maggey's motive
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+When Maggey took the coffee over to the victim... ...did anything happen?
+
+Armstrong:<br>
+M-Monsieur... I cannot...
+
+Phoenix:<br>
+Maggey wouldn't just have put poison in the coffee of some guy she didn't even know. If she's really guilty, there must have been something between her and the victim.
+
+<center>'''3 PSYCHE-LOCKS'''</center>
+
+
+Armstrong:<br>
+N-Non. It was nothing. I am sure.
+
+Phoenix:<br>
+{{Color|#0070C0|(Somehow... I've gotta get this guy to spill the beans on everything he knows.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Maggey's motive (after breaking Psyche-Locks)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Mr. Armstrong. You said that the victim {{Color|#E16935|had a winning lottery ticket for half a million dollars}}. How did you know he had something like that in the first place?
+
+Armstrong:<br>
+Z'e man... 'E was listening to la radio wi'z 'is earpiece.
+
+Phoenix:<br>
+{{Color|#0070C0|(Hmm, Maggey said something about that, too.)}}
+
+Armstrong:<br>
+La winning number was announced on la news, I think. All of a sudden, 'e exploded! "Yes! 'Alf a million!" 'e shouted.
+
+Phoenix:<br>
+And the ticket?
+
+Armstrong:<br>
+Oui. 'E 'ad all of 'is tickets spread out on la table. I... I was so desperately in need of money, so I...
+
+Phoenix:<br>
+Put the {{Color|#E16935|poison}} in his coffee?
+
+Armstrong:<br>
+Non, non, non, non, non! Oh, non, you naughty man! I simply 'elped myself to one of 'is tickets.
+
+Maya:<br>
+What?
+
+Armstrong:<br>
+La victim collapsed, and Maggey passed out. I thought to myself, "Pourquoi pas?" 'E 'ad so many of zem.
+
+Phoenix:<br>
+{{Color|#0070C0|(Yeah, but only one of them was the winning ticket, right?)}}
+
+Maya:<br>
+How could you do that, Mr. Armstrong!? Maggey was arrested because of you!
+
+Armstrong:<br>
+Non! Z'is is not true!
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Winning ticket (appears after "Maggey's motive")
+}}
+
+{{NavBox row
+|
+|
+''Leads to:''<br>
+"I did not take it! La ticket for 'alf a million, I mean."
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Job Listings
+}}
+
+{{NavBox row
+|
+|
+Armstrong:<br>
+Oh lá lá! You are looking for la job also?
+
+Phoenix:<br>
+N-No!
+
+Armstrong:<br>
+Oui, oui. Your looks are un peu, unusual, shall we say? But I love your style!
+
+Phoenix:<br>
+I look "unusual"?
+
+Armstrong:<br>
+It will suit you perfectly, la uniform of la waitress!
+
+Phoenix:<br>
+{{Color|#0070C0|(I just knew it...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Lunch Special
+}}
+
+{{NavBox row
+|
+|
+Armstrong:<br>
+Oh lá lá! So you 'ave eaten my lunch, oui? Tell me, monsieur. Did you enjoy la lunch I prepared for you?
+
+Phoenix:<br>
+It was a... unique and... wild mixture of flavors.
+
+Maya:<br>
+That was the first time I ever had lobster, you know!
+
+Armstrong:<br>
+Lobster? Z'ere was no lobster in my lunch...
+
+Maya:<br>
+Huh? But, it said, "lobster" right on the menu.
+
+Armstrong:<br>
+Mademoiselle Maya. Please, you must read la menu more carefully. It says, "A dish inspired by lobster and abalone fricassée with a balsamic vinaigrette.
+
+Maya:<br>
+Oh. It's only inspired, is it?
+
+Armstrong:<br>
+Oui. Inspired by z'ese ingredients, but not per'aps made from z'em, n'est-ce pas?
+
+Maya:<br>
+Well, guess that's the way the cookie crumbles, Nick.
+
+Phoenix:<br>
+{{Color|#0070C0|(The way the lunch tasted, it's probably 99% perspiration and 1% inspiration.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Magatama
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+<center>'''3 PSYCHE-LOCKS'''</center>
+<center>{{Color|#E16935|-- Maggey's Motive --}}</center>
+
+Armstrong:<br>
+Wh-What is 'appening? I do not like zis 'orrible feeling.
+
+Phoenix:<br>
+I have to know the truth. What happened that day?
+
+Armstrong:<br>
+... Alors, alors! I will confess everything! Just don't 'urt me!
+
+Phoenix:<br>
+Huh? {{Color|#0070C0|(Well that was a new world record!)}}
+
+Armstrong:<br>
+It was a {{Color|#E16935|lottery ticket}}.
+
+Phoenix:<br>
+A lottery ticket?
+
+Armstrong:<br>
+La man who died 'ere 'ad a lottery ticket. For 'alf a million dollars!
+
+Phoenix:<br>
+H-HALF A MILLION!?
+
+Armstrong:<br>
+Oui. But after la incident, z'is ticket... It {{Color|#E16935|disappeared}}!
+
+Phoenix:<br>
+{{Color|#0070C0|(The ticket {{Color|#E16935|disappeared}}...?)}}
+
+Armstrong:<br>
+Z'is was la motive z'at la prosecution gave for Maggey. Z'ey said z'at she poisoned the man to get ze 'alf a million dollar lottery ticket.
+
+Phoenix:<br>
+Why didn't you tell me about this sooner?
+
+Armstrong:<br>
+Mais, alors...
+
+Phoenix:<br>
+You've been trying to hide this information about the lottery ticket from me. And I want to know the {{Color|#E16935|reason}} why!
+
+Armstrong:<br>
+Non, monsieur! You doubt me? But I 'ave confessed to you everything I know!
+
+Phoenix:<br>
+Mr. Armstrong. The half a million dollar lottery ticket... I think I know who took it. {{color|green|I think the winning ticket was stolen by this person.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Jean Armstrong profile
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+''Leads to:''<br>
+"Mr. Armstrong! I believe there is a very high probability that it was you."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present anything else
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+Phoenix:<br>
+Well? How about it?
+
+Armstrong:<br>
+Ça va?
+
+Phoenix:<br>
+Excuse me?
+
+Armstrong:<br>
+It means, "'Ow are you?"
+
+Phoenix:<br>
+Oh. Um... I'm fine, thanks.
+
+Armstrong:<br>
+Bien. I am 'appy to 'ear it.
+
+Phoenix:<br>
+... {{Color|#0070C0|(Doesn't sound like I'm doing so fine with this Psyche-Lock though...)}}
+
+Armstrong:<br>
+Poor Maggey, she was tempted by la evil, non?
+
+Phoenix:<br>
+{{Color|#0070C0|(No! If it was really Maggey, then you'd have no reason to hide the facts from me!)}}
+
+''Leads back to:''<br>
+"Mr. Armstrong."
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+Mr. Armstrong! I believe there is a very high probability that it was you.
+
+Armstrong:<br>
+Aaaaaaaaaaaaaaaah!
+
+<center>'''1 LOCK BROKEN'''</center>
+
+
+Phoenix:<br>
+{{Color|#0070C0|(Wow! That is one piercing scream, even for a man like him...)}}
+
+Armstrong:<br>
+Mais pourquoi moi!? Why!? You 'ave no evidence! I am not Mask☆DeMasque! I'm not z'e kind of person who steals z'e property of others.
+
+Phoenix:<br>
+Sorry to disappoint you, Mr. Armstrong, but I have evidence to the contrary. {{color|green|I present to you, proof that you have stolen from others in the past!}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Victor's Note
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+''Leads to:''<br>
+"What is z'is!? A poem? Oh, monsieur, you know me so well! I adore poems!"
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present anything else
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+Armstrong:<br>
+Oui. Per'aps duck would be nice. A terrine, maybe?
+
+Phoenix:<br>
+Sorry?
+
+Armstrong:<br>
+I was just thinking about my lunch menu. Terrine de canard. What do you think?
+
+Phoenix:<br>
+Th-That sounds lovely...
+
+Armstrong:<br>
+Alors, Au revoir, monsieur. I must go to buy la ingredients.
+
+Phoenix:<br>
+{{Color|#0070C0|(I guess my evidence is a bit of a lame duck...)}}
+
+''Leads back to:''<br>
+"I am not Mask☆DeMasque! I'm not z'e kind of person who steals z'e property of others."
+}}
+{{Boxes end}}
+
+Armstrong:<br>
+What is z'is!? A poem? Oh, monsieur, you know me so well! I adore poems!
+
+Phoenix:<br>
+Please, read it. And put some feeling into it.
+
+Armstrong:<br>
+"Convicted before, a wicked man... or woman, repeat offender"...
+
+Phoenix:<br>
+I'm sorry to have to bring it up, Mr. Armstrong... ...but you have been arrested for stealing from your customers before, haven't you?
+
+Armstrong:<br>
+Mon dieu! Le mensonge! You are z'e liar!
+
+Phoenix:<br>
+You deny it?
+
+Armstrong:<br>
+Do not make la false accusations, s'il vous plaît! So do you 'ave any proof? {{color|green|I want to see la incontestable proof that I 'ave ever stolen from one of my customers!}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Magatama
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+''Leads to:''<br>
+"It seems old habits die hard, Mr. Armstrong."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present anything else
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+Armstrong:<br>
+♪Im~bécile, im~bécile, U ar an im~bécile...♪
+
+Phoenix:<br>
+Wh-What are you singing?
+
+Armstrong:<br>
+Just one of my favorite chansons. It is called, "Imbécile". It is French. Come, monsieur. Sing together w'iz me. ♪Im~bécile, im~bécile, U ar an im~bécile...♪
+
+Phoenix:<br>
+{{Color|#0070C0|(Armstrong's definitely {{Color|#E16935|stolen from his customers}} before... I just need to find the right evidence to prove it...)}}
+
+''Leads back to:''<br>
+"So do you 'ave any proof?"
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+It seems old habits die hard, Mr. Armstrong.
+
+Armstrong:<br>
+Wh-What is z'at?
+
+Phoenix:<br>
+This is my Magatama. And I found it in your kitchen.
+
+Armstrong:<br>
+Nooooon!
+
+<center>'''1 LOCK BROKEN'''</center>
+
+
+Phoenix:<br>
+{{Color|#0070C0|(Wow, that scream just about broke some windows...)}}
+
+Armstrong:<br>
+Oui... oui... I-I 'ave a weakness for la little trinkets and la figurines. My 'and, it just slips out. I cannot stop it.
+
+Phoenix:<br>
+You've stolen handkerchiefs, gloves, and other things from your customers, right?
+
+Armstrong:<br>
+Oui! It is la truth! I am just a timid little girl inside, monsieur. A timid little girl! Besides, z'is time, it was not la small trinket, oui? It was 500,000 dollars! Mais, non! Why would I steal it? I 'ave no need for such money.
+
+Phoenix:<br>
+Really now?
+
+Armstrong:<br>
+Oh, monsieur. What is it?
+
+Phoenix:<br>
+Isn't it true that you're in some pretty serious trouble? {{color|green|And that you are in desperate need of a large amount of cash?}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Jean's Loan Contract
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+''Leads to:''<br>
+"This restaurant is deep in the red, isn't it?"
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present anything else
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+Phoenix:<br>
+Well, Mr. Armstrong!?
+
+Armstrong:<br>
+Mais, monsieur. It is not I who is in trouble. Is it you, non?
+
+Phoenix:<br>
+Huh?
+
+Armstrong:<br>
+Une petite question...
+
+Phoenix:<br>
+Wh-What?
+
+Armstrong:<br>
+It means, "a little question". Together now, w'iz me! Une petite question.
+
+Phoenix:<br>
+Oon put it keschon.
+
+Armstrong:<br>
+Bravo, monsieur! Oh, you are a dream! Excellent!
+
+Phoenix:<br>
+{{Color|#0070C0|(We're definitely not on the same page here... let alone book...)}}
+
+Armstrong:<br>
+Is z'at all...?
+
+''Leads back to:''<br>
+"Besides, z'is time, it was not la small trinket, oui? It was 500,000 dollars!"
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+This restaurant is deep in the red, isn't it?
+
+Armstrong:<br>
+Ah!
+
+Phoenix:<br>
+You have a loan... to the tune of half a million dollars! That lottery ticket would have wiped out your debts.
+
+Armstrong:<br>
+Gnnngh...
+
+Phoenix:<br>
+Well, Mr. Armstrong!? What do you have to say for yourself now!?
+
+Armstrong:<br>
+Ah... Aaaaaaaah!
+
+<center>'''1 LOCK BROKEN'''</center>
+<center>{{Color|blue|Unlock Successful}}</center>
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Jean's Loan Contract or Victor's Note
+}}
+
+{{NavBox row
+|
+|
+Armstrong:<br>
+Pardon, pardon. W'izout my reading glasses, I cannot see z'is. I do not read English well.
+
+Maya:<br>
+He's not even looking at it.
+
+Phoenix:<br>
+{{Color|#0070C0|(We better find a way to make him look, then.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Maya Fey profile
+}}
+
+{{NavBox row
+|
+|
+Armstrong:<br>
+Mademoiselle Maya! 'Ow are you finding my restaurant?
+
+Maya:<br>
+I think I've got the hang of it now... But I think it's time for me to...
+
+Armstrong:<br>
+Oh lá lá, non! You are quitting already? It will be a new record for z'e shortest period of employment ever!
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Glen Elg profile
+}}
+
+{{NavBox row
+|
+|
+Armstrong:<br>
+Ah, la dead man. 'E was la first in my restaurant.
+
+Maya:<br>
+No way! You mean, the first customer you ever had!?
+
+Armstrong:<br>
+Non, non, non. It was z'e first time I've 'ad a dead man in my restaurant. Such a s'ame to lose a customer after only 'is first meal 'ere!
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Victor Kudo profile
+}}
+
+{{NavBox row
+|
+|
+Armstrong:<br>
+Ah, z'is old man. 'E is a regular 'ere. My specialty of cappuccino and cold water is one of 'is favorites.
+
+Phoenix:<br>
+Was he here at the time of the incident?
+
+Armstrong:<br>
+Oui. 'E was 'ere. I am sure of it. When la incident 'appened, z'e old man was 'ere.
+
+Maya:<br>
+...?
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+Armstrong:<br>
+I did not take it! La ticket for 'alf a million, I mean.
+
+Maya:<br>
+But you just told us you did! You said you took a ticket!
+
+Armstrong:<br>
+Mais non, ma fille! It was not...
+
+???:<br>
+That's enough.
+
+Maya:<br>
+Huh? AAAAAAAAAH! Mr. Godot!
+
+Phoenix:<br>
+What in the heck are you doing here!?
+
+Godot:<br>
+Urgh! This is without doubt... the worst coffee I have ever tasted, Mr. Armstrong.
+
+Phoenix:<br>
+{{Color|#0070C0|(He came in here for coffee!? Does his craving for coffee know no bounds!?)}}
+
+Godot:<br>
+Perhaps Mr. Armstrong stole one of the victim's tickets on the day in question.
+
+Armstrong:<br>
+I am la air'ead, non? Just a pretty little girl who everyone is laughing at.
+
+Maya:<br>
+But, in that case, Maggey shouldn't be the only one under suspicion...
+
+Godot:<br>
+He had the {{Color|#E16935|wrong ticket}}.
+
+Phoenix:<br>
+...What?
+
+Godot:<br>
+Mr. Armstrong made off with {{Color|#E16935|the winning ticket's pretty neighbor}}.
+
+Maya:<br>
+So... the ticket he took was {{Color|#E16935|worthless}}?
+
+Godot:<br>
+Not quite. He did win something. A dollar.
+
+Armstrong:<br>
+You see! I am just a pretty face! W'izout my looks, I 'ave nothing!
+
+Phoenix:<br>
+So... What happened to the winning ticket, then? The one he meant to steal.
+
+Godot:<br>
+Indeed. What did happen to it? I don't like spoiling myself by watching trailers, so... ...we'll just wait and see how the movie turns out tomorrow, won't we?
+
+Maya:<br>
+Nngh...
+
+Armstrong:<br>
+Voilà! You two! Time to laugh at la pretty little air'ead!
+
+Phoenix:<br>
+{{Color|#0070C0|(Looks like I won't be needing this note anymore.)}}
+
+{{Color|#0070C0|Victor's Note thrown into the trash.}}
+
+Phoenix:<br>
+Looks like we've got a new mystery now. Namely, where did the winning ticket go?
+
+Maya:<br>
+I've got a bad feeling about this.
+
+Phoenix:<br>
+Well, anyway. We can't let Maggey suffer any longer for this. And certainly not again.
+
+<div style="text-align: right;">To be continued.</div>
+
+-----
+-----
+-----
+
+{{NavBox
+|bgcolor = black
+|fgcolor = wheat
+|name    = Nothing to examine during investigation
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+No clues here.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = black
+|fgcolor = wheat 
+|name    = Exit Magatama session
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+{{Color|#0070C0|(I don't think I have enough evidence yet... I should investigate and gather some more clues before I try again...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = black
+|fgcolor = wheat
+|name    = Too many errors during Magatama session
+}}
+
+{{NavBox row
+|
+|
+<center>{{Color|#E16935|...Mr. Nick... ...If you push yourself any more, your soul will shatter... ...Please calm down, collect your thoughts, and try again...}}</center>
+
+
+Phoenix:<br>
+{{Color|#0070C0|(Nnrgh! I've made too many mistakes!)}}
+}}
+{{Boxes end}}
+
+[[Category:Transcripts]]
+[[Category:Phoenix Wright: Ace Attorney - Trials and Tribulations]]

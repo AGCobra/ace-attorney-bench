@@ -1,0 +1,65 @@
+{{CharacterTab|Money}}
+{{Expand}}
+{{Character
+|image      = Money Portrait.png
+|occupation = Performing [[Berry Big Circus|circus]] animal
+|status     = Alive ([[Turnabout for the Ages|Apr. 6, 2019]])
+|eyes       = Brown
+|hair       = Brown
+|friends    = '''[[Acro]]''' (arrested) <br> '''[[Simeon Saint]]''' (arrested)
+|affiliates = '''[[Berry Big Circus]]''' (home) <br> '''[[Regina Berry]]''' <br> '''[[Moe]]''' <br> '''[[Benjamin Woodman]]''' (theft victim) <br> '''[[Max Galactica]]''' (theft victim) <br> '''[[Phoenix Wright]]''' (theft victim) <br> '''[[Dick Gumshoe]]''' (theft victim)
+|alias      = That monkey{{tt|*|by Phoenix Wright}} <br> Rich ape{{tt|*|by Phoenix Wright}} <br> Filthy monkey{{tt|*|by ''Trilo Quist''}} <br> Ring snatching monkey{{tt|*|by ''Trilo Quist''}} <br> Cute little monkey{{tt|*|by Regina Berry}} <br> Monkey-brain{{tt|*|by Phoenix Wright}}
+|japanese   = ルーサー<br>(''Rūsā'')
+|chinese    = 盧瑟<br>(''Lúsè'')
+|french     = Money
+|spanish    = Money
+|italian    = Money
+|debut      = ''[[Turnabout Big Top]]''
+|latam=Plata|ptbr=Bufunfa}}
+{{EvidenceInfo
+|name        = Money the Monkey
+|image       = Money Portrait.png
+|description = A monkey who takes care of [[Acro]]. Habitually gathers all sorts of shiny objects.
+|type        = Other
+|obtained    = Retrieved from [[Acro's Room]].
+|episode     = ''[[Turnabout Big Top]]''
+}}
+{{Quote|Money|Oooo-Ooooh!|''[[Turnabout Big Top]]''}}
+
+'''Money''' is a monkey performing at the [[Berry Big Circus]] who is unnaturally strong. He was known to drag shiny items away to [[Acro's room]], such as [[Phoenix Wright]]'s [[attorney's badge]], [[Regina Berry]]'s costume, and even a giant bronze bust of [[Max Galactica]] holding platinum cards.
+
+==A primate thief==
+{{Main article|Turnabout Big Top}}
+Money's fascination with shiny objects indirectly lead to a murder when he stole a bust of [[Max Galactica]] that was displayed in the circus [[cafeteria]]. He took it back, as with all his stolen objects, to Acro's room. Acro then used it as part of a plot to kill [[Regina Berry]], towards whom he harbored a deep resentment. He would lure the girl [[lodging house plaza|underneath]] his window and then drop the bust on her head, killing her. Unfortunately, the plan took an unexpected turn when [[Russell Berry]], the circus ringmaster and Regina's father, turned up in her place. Unable to see out of his window, Acro dropped the bust and killed Russell.
+
+When Phoenix Wright and [[Maya Fey]] visited the Berry Big Circus to investigate the death of the ringmaster, they eventually encountered Money in the [[Big Top]]. The primate leaped upon the lawyer and stole his attorney's badge, much to Wright's dismay. Regina appeared, laughing at Wright's dumbfounded expression. She told him that the monkey's name was Money and that she would help him get his badge back, although he should probably ask [[Moe]] for help since even she had "Money problems". Moe was able to direct Wright to Acro's room, where the lawyer retrieved his badge, along with an engagement ring that [[Benjamin Woodman|"Trilo Quist"]] planned to use to propose to Regina. [[Dick Gumshoe]] later revealed that he was also a victim of the thieving primate, having had his wristwatch stolen.
+
+Wright was eventually able to work out Money's indirect role in the murder and that Acro was the culprit.
+
+==A new partner==
+{{Released}}
+:''Main articles: [[The Captive Turnabout]] & [[Turnabout for the Ages]]''
+Money was eventually adopted by [[Simeon Saint]], an assistant animal tamer at the Berry Big Circus. The two could normally be seen with one another, with the monkey appearing on Saint's shoulder. When Saint was revealed to have been manipulating other people to murder each other, Money was among the circus animals who attacked him in anger.
+
+==Name==
+* '''<u>Japanese</u> - Rūsā (ルーサー):'''
+**His name is the Japanese word for "monkey" (猿, ''saru'') backwards.
+* '''<u>English</u> - Money:'''
+**The name "'''Money'''" was likely chosen for its similarity to "monkey". His name thus allows for both currency-based puns and the confusion certain characters suffer over whether currency or a primate is being discussed. This includes the [[judge]] who, after "Trilo" refers to Money as a "filthy monkey", asks the puppet not to slander "innocent [[wikipedia:Fiat money|fiats]]" in his court.
+* '''<u>Latin American Spanish</u> - Plata:'''
+**"'''Plata'''" is the Spanish term for silver, and is often used as a slang term for money. It also fits with his obssession with shiny objects.
+* '''<u>Brazilian Portuguese</u> - Bufunfa:'''
+**"'''Bufunfa'''" is a common Brazilian slang term for money.
+
+===Unofficial===
+*'''<u>[https://jacutemsabao.bitbucket.io/index.html Brazilian Portuguese]</u> - Prata:<ref name="BrazilPatch3">[https://jacutemsabao.bitbucket.io/nomes.html "Nomes - Jacutem Sabão"]. [https://jacutemsabao.bitbucket.io/ Advogados de Primeira]. Retrieved on 2022-03-21.</ref>'''
+**Adaptation of the international name, using the word "''prata''" (silver), also used for money in Brazil, like "''me dá 5 pratas''" (''give me 5 bucks''). It also harks back to his obsession with shiny objects. It also a pun on ''<u>pr</u>im<u>ata</u>'' (ape).
+==References==
+<references/>{{CharacterJFA}}{{EvidenceNavBoxJFA}}
+{{CharacterAAI2}}
+[[Category:Evidence]]
+[[Category:Characters]]
+[[Category:Male characters]]
+[[Category:Animals]]
+[[Category:Phoenix Wright: Ace Attorney - Justice for All]]
+[[Category:Ace Attorney Investigations 2: Prosecutor's Gambit]]

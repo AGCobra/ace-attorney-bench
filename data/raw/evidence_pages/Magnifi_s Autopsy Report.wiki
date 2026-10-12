@@ -1,0 +1,22 @@
+{{EvidenceInfo
+|name        = Magnifi's autopsy report
+|image       = AJ Autopsy Report.png
+|description = Cause of death: single gunshot to the head. Estimated time of death: 11:00-11:30 PM.
+|type        = Reports
+|obtained    = Received during the preliminary hearing.
+|episode     = ''[[Turnabout Succession]]''
+}}
+'''[[Magnifi Gramarye]]'s [[autopsy report]]''' was a piece of evidence in the [[trial]] of [[Zak Gramarye]] for [[Turnabout Succession|Magnifi Gramarye's murder]].
+
+==Contents==
+{{Quote||
+* Victim's Name <br> Magnifi Gramarye (Age: 67), Male
+* Estimated Time of Death <br> April 13, 11:00 - 11:30 PM.
+* Cause of Death <br> Loss of blood from bullet wound.
+* Remarks <br> Malignant tumor confirmed in victim's liver.}}
+
+{{Stub}}
+{{EvidenceNavBoxAJ}}
+[[Category:Evidence]]
+[[Category:Autopsy reports]]
+[[Category:Apollo Justice: Ace Attorney]]

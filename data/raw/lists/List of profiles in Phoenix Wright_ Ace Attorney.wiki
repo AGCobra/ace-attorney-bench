@@ -1,0 +1,345 @@
+This page contains a list of the character profiles in [[Phoenix Wright]]'s [[court record]] for each case in ''[[Phoenix Wright: Ace Attorney]]''.
+
+==''[[The First Turnabout]]''==
+{{Profile
+|image       = Mia Fey (Trilogy).png{{!}}100px
+|name        = Mia Fey
+|age         = 27
+|gender      = Female
+|description = Chief Attorney at [[Fey & Co. Law Offices|Fey &amp; Co.]]. [[Phoenix Wright|My]] boss, and a very good defense attorney.
+}}
+{{Profile
+|image       = Larry Butz Mugshot.png{{!}}100px
+|name        = Larry Butz
+|age         = 23
+|gender      = Male
+|description = The defendant in this case. A likeable guy who was my friend in grade school.
+}}
+{{Profile
+|image       = Cindy Stone.png{{!}}100px
+|name        = Cindy Stone
+|age         = 22
+|gender      = Female
+|description = The victim in this case. A model, she lived in an apartment by herself. 
+}}
+{{Profile
+|image       = Mugshot-payne.png{{!}}100px
+|name        = Winston Payne
+|age         = 52
+|gender      = Male
+|description = The prosecutor for this case. Lacks presence. Generally bad at getting his points across.
+}}
+{{Profile
+|image       = Frank Sahwit Mugshot.png{{!}}100px
+|name        = Frank Sahwit
+|age         = 36{{tt|*|44 in Japanese releases from 2005 onwards}}
+|gender      = Male
+|description = Discovered Ms. Stone's body. Newspaper salesman who saw Larry flee the scene.
+}}
+
+==''[[Turnabout Sisters]]''==
+{{Profile
+|image        = Mia Fey (Trilogy).png{{!}}100px
+|name         = Mia Fey
+|age          = 27
+|gender       = Female
+|description  = Chief Attorney at [[Fey & Co. Law Offices|Fey &amp; Co.]]. [[Phoenix Wright|My]] boss, and a very good defense attorney.
+|description2 = The victim. Chief attorney at Fey & Co. Law Offices, and an excellent defense lawyer.
+}}
+{{Profile
+|image        = Maya Fey Mugshot.png{{!}}100px
+|name         = Maya Fey
+|age          = 17
+|gender       = Female
+|description  = Mia's little sister. Found bent over her sister's body, crying.
+|description2 = The defendant. Mia's little sister, and a [[Kurain Channeling Technique|spirit medium]] in training.
+|description3 = Mia's little sister. Currently training to become a spirit medium.
+}}
+{{Profile
+|image       = Dick Gumshoe Mugshot.png{{!}}100px
+|name        = Dick Gumshoe
+|age         = 30
+|gender      = Male
+|description = Detective at the [[Criminal Affairs Department|local precinct]]. In charge of the initial investigation.
+}}
+{{Profile
+|image       = Edgeworth1 HD.png{{!}}100px
+|name        = Miles Edgeworth
+|age         = 24
+|gender      = Male
+|description = A gifted prosecutor, and a ruthless man who'd do anything to get a "guilty" verdict.
+}}
+{{Profile
+|image        = April May Mugshot HD.png{{!}}100px
+|name         = April May
+|age          = 23
+|gender       = Female
+|description  = An eye witness to the events. Testifies that she saw Maya commit the murder.
+|description2 = Stayed with [[Redd White|someone else]] in the [[Gatewater Hotel|hotel]] on the night of the murder. [[Wiretap|Tapped]] Mia's phone.
+}}
+{{Profile
+|image       = Marvin Grossberg Mugshot.png{{!}}100px
+|name        = Marvin Grossberg
+|age         = 64
+|gender      = Male
+|description = A veteran defense attorney, and Mia's mentor.
+}}
+{{Profile
+|image        = Bellboy Mugshot.png{{!}}100px
+|name         = Bellboy
+|age          = 26
+|gender       = Male
+|description  = Bellboy at the [[Gatewater Hotel]].
+|description2 = Delivered room service to Miss May at the time of the murder. Also checked her in.
+}}
+{{Profile
+|image       = Redd White Mugshot.png{{!}}100px
+|name        = Redd White
+|age         = 39
+|gender      = Male
+|description = An eye witness. CEO of the information gathering company, [[Bluecorp]].
+}}
+
+==''[[Turnabout Samurai]]''==
+{{Profile
+|image       = Maya Fey Mugshot.png{{!}}100px
+|name        = Maya Fey
+|age         = 17
+|gender      = Female
+|description = [[Mia Fey|Mia]]'s little sister. Currently training to become a [[Kurain Channeling Technique|spirit medium]].
+}}
+{{Profile
+|image       = Edgeworth1 HD.png{{!}}100px
+|name        = Miles Edgeworth
+|age         = 24
+|gender      = Male
+|description = A gifted prosecutor, and a ruthless man who'd do anything to get a "guilty" verdict.
+}}
+{{Profile
+|image       = Dick Gumshoe Mugshot.png{{!}}100px
+|name        = Dick Gumshoe
+|age         = 30
+|gender      = Male
+|description = Detective at the [[Criminal Affairs Department|local precinct]]. In charge of the initial investigation.
+}}
+{{Profile
+|image       = Will Powers Mugshot.png{{!}}100px
+|name        = Will Powers
+|age         = 23
+|gender      = Male
+|description = The defendant. Action star who plays the [[Steel Samurai|title role]] in "[[The Steel Samurai: Warrior of Neo Olde Tokyo|The Steel Samurai]]" TV Show.
+}}
+{{Profile
+|image       = OldbagMug.png{{!}}100px
+|name        = Security Lady
+|age         = ??
+|gender      = Female
+|description = Security guard at [[Global Studios]]. Claims she saw Powers heading to the scene.
+}}
+{{Profile
+|image       = Jack Hammer.png{{!}}100px
+|name        = Jack Hammer
+|age         = 37
+|gender      = Male
+|description = The victim. A former big name action star. Played the role of the [[Evil Magistrate]].
+}}
+{{Profile
+|image       = Penny Nichols Mugshot.png{{!}}100px
+|name        = Assistant
+|age         = 18
+|gender      = Female
+|description = Name: [[Penny Nichols]]. Assistant at Global Studios in charge of large props and set pieces.
+}}
+{{Profile
+|image       = Sal Manella Mugshot.png{{!}}100px
+|name        = The Director
+|age         = 32
+|gender      = Male
+|description = Name: [[Sal Manella]]. Creator of "The Steel Samurai." Present on the day of the crime.
+}}
+{{Profile
+|image       = Cody Hackins Mugshot.png{{!}}100px
+|name        = Cody Hackins
+|age         = 7
+|gender      = Male
+|description = A big fan of the Steel Samurai. Present at the studio on the day of the crime.
+}}
+{{Profile
+|image       = Dee Vasquez Mugshot 2019.png{{!}}100px
+|name        = Dee Vasquez
+|age         = 34
+|gender      = Female
+|description = High-ranking producer at Global Studios. Present on the day of the crime.
+}}
+
+==''[[Turnabout Goodbyes]]''==
+{{Profile
+|image       = Maya Fey Mugshot.png{{!}}100px
+|name        = Maya Fey
+|age         = 17
+|gender      = Female
+|description = [[Mia Fey|Mia]]'s little sister. Currently training to become a [[Kurain Channeling Technique|spirit medium]].
+}}
+{{Profile
+|image        = Edgeworth1 HD.png{{!}}100px
+|name         = Miles Edgeworth
+|age          = 24
+|gender       = Male
+|description  = A gifted prosecutor, and a ruthless man who'd do anything to get a "guilty" verdict.
+|description2 = A gifted prosecutor. The defendant in this case.
+}}
+{{Profile
+|image       = Dick Gumshoe Mugshot.png{{!}}100px
+|name        = Dick Gumshoe
+|age         = 30
+|gender      = Male
+|description = Detective at the [[Criminal Affairs Department|local precinct]]. In charge of the initial investigation.
+}}
+{{Profile
+|image        = Lotta Hart Mugshot.png{{!}}100px
+|name         = Lotta Hart
+|age          = 22
+|gender       = Female
+|description  = Claims to be a research student. She's [[Gourd Lake Woods|camped out]] to photograph shooting stars.
+|description2 = Claims to be an investigative photographer. Trying to photograph [[Gourdy]].
+}}
+{{Profile
+|image       = Larry Butz Mugshot.png{{!}}100px
+|name        = Larry Butz
+|age         = 23
+|gender      = Male
+|description = A friend and former classmate. Also [[Phoenix Wright|my]] [[The First Turnabout|first client]]. Often the cause of trouble.
+}}
+{{Profile
+|image       = Marvin Grossberg Mugshot.png{{!}}100px
+|name        = Marvin Grossberg
+|age         = 64
+|gender      = Male
+|description = A veteran defense attorney, and Mia's mentor.
+}}
+{{Profile
+|image       = Robert Hammond.png{{!}}100px
+|name        = Robert Hammond
+|age         = 48
+|gender      = Male
+|description = The victim in this case. Also, the defense attorney in the [[DL-6 Incident]].
+}}
+{{Profile
+|image       = Misty Fey.png{{!}}100px
+|name        = Misty Fey
+|age         = 46
+|gender      = Female
+|description = Mia and Maya's mother, and a spirit medium. Disappeared after the DL-6 Incident.
+}}
+{{Profile
+|image       = HD Gregory.png{{!}}100px
+|name        = Gregory Edgeworth
+|age         = Deceased
+|gender      = Male
+|description = Victim in the DL-6 Incident, 15 years ago. A defense attorney and Miles's father.
+}}
+{{Profile
+|image       = Manfred von Karma HD Mugshot.png{{!}}100px
+|name        = Manfred von Karma
+|age         = 65
+|gender      = Male
+|description = Veteran prosecutor who hasn't lost a case in his 40-year career. Edgeworth's mentor.
+}}
+{{Profile
+|image        = Yanni Yogi Mugshot.png{{!}}100px
+|name         = Old Caretaker
+|name2        = Yanni Yogi
+|age          = ??
+|age2         = 52
+|gender       = Male
+|description  = Caretaker of the [[boat rental shop]] in [[Gourd Lake|Gourd Lake Park]]. Thinks he runs a restaurant.
+|description2 = Suspect in the DL-6 Incident. Former court bailiff, now runs a boat rental shop.
+}}
+
+==''[[Rise from the Ashes]]''==
+{{Profile
+|image       = Edgeworth1 HD.png{{!}}100px
+|name        = Miles Edgeworth
+|age         = 24
+|gender      = Male
+|description = A gifted prosecutor, and a ruthless man who'd do anything to get a "guilty" verdict.
+}}
+{{Profile
+|image       = Dick Gumshoe Mugshot.png{{!}}100px
+|name        = Dick Gumshoe
+|age         = 30
+|gender      = Male
+|description = Detective at the [[Criminal Affairs Department|local precinct]]. In charge of the initial investigation.<ref>This is an error, as Gumshoe is not in charge of the investigation in this particular case.</ref>
+}}
+{{Profile
+|image        = Ema Skye Mugshot.png{{!}}100px
+|name         = Ema Skye
+|age          = 16
+|gender       = Female
+|description  = High School Junior and self-styled scientific investigator.
+|description2 = High School Junior and self-styled scientific investigator. Client, sister of Lana Skye.
+}}
+{{Profile
+|image        = Lana Skye Mugshot.png{{!}}100px
+|name         = Lana Skye
+|age          = 29
+|gender       = Female
+|description  = The defendant. Ema's sister, and Chief Prosecutor for the district.
+|description2 = The defendant and Chief Prosecutor for the district. Wounded on her right hand.
+}}
+{{Profile
+|image       = Angel Starr Mugshot.png{{!}}100px
+|name        = Angel Starr
+|age         = 31
+|gender      = Female
+|description = Mysterious lunchlady. Witness to the murder, known as the "Cough-Up Queen."
+}}
+{{Profile
+|image       = Jake Marshall Mugshot.png{{!}}100px
+|name        = Jake Marshall
+|age         = 33
+|gender      = Male
+|description = A patrolman investigating the incident at the [[Prosecutor's Office]]. Thinks he's a cowboy.
+}}
+{{Profile
+|image       = Bruce Goodman.png{{!}}100px
+|name        = Bruce Goodman
+|age         = 36
+|gender      = Male
+|description = The victim and a good man. Detective in charge of homicide in [[Criminal Affairs Department|Criminal Affairs, Div. 1]].
+}}
+{{Profile
+|image       = Damon Gant Mugshot.png{{!}}100px
+|name        = Damon Gant
+|age         = 65
+|gender      = Male
+|description = District Chief of Police. Though he might not seem it, he's top dog in the [[Police department|P.D.]].
+}}
+{{Profile
+|image       = Mike Meekins Mugshot.png{{!}}100px
+|name        = Mike Meekins
+|age         = 22
+|gender      = Male
+|description = Patrolman with General Affairs. Suspected of killing Goodman in the [[evidence room]].
+}}
+{{Profile
+|image       = Joe Darke Mugshot.png{{!}}100px
+|name        = Joe Darke
+|age         = Deceased
+|gender      = Male
+|description = Serial killer responsible for the [[SL-9 Incident]] two years ago. Was given the death penalty.
+}}
+{{Profile
+|image       = Mugshot-neil.png{{!}}100px
+|name        = Neil Marshall
+|age         = Deceased
+|gender      = Male
+|description = Prosecutor murdered two years ago in the SL-9 incident. Jake Marshall's brother.
+}}
+{{CharacterPW}}
+
+==Notes==
+<references/>
+
+[[Category:Profiles|Phoenix Wright: Ace Attorney, List of Profiles in]]
+[[Category:Phoenix Wright: Ace Attorney]]

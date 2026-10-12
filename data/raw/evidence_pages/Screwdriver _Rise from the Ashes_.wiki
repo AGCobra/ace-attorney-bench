@@ -1,0 +1,20 @@
+{{EvidenceInfo
+|name        = Screwdriver
+|image       = Screwdriver.png
+|description = Evidence from a past case of [[Miles Edgeworth|Edgeworth]]'s. Brought back to [[Room 1202|his office]] by [[Damon Gant|Gant]]'s request.
+|type        = Other
+|obtained    = Received from [[Miles Edgeworth]].
+|episode     = ''[[Rise from the Ashes]]''
+}}
+:<small>''This article is about the screwdriver featured in ''[[Rise from the Ashes]]''. For the ''[[The Return of the Great Departed Soul]]'' version named "Andrew", see [[Screwdriver (The Return of the Great Departed Soul)|here]].''</small>
+
+A '''screwdriver''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Rise from the Ashes|the murder]] of [[Bruce Goodman]].
+
+The screwdriver was involved in an incident labeled "AI-16" and resolved half a year beforehand. Incidentally, [[Turnabout Sisters|around that time]], Wright had found a similar blue screwdriver in [[April May]]'s [[Gatewater Hotel|hotel room]]. However, it has not been explicitly stated whether the two screwdrivers are one and the same.
+
+== Goodman's murder ==
+:''Main article: [[Rise from the Ashes]]''
+[[Miles Edgeworth]] explained that he had entered the [[evidence room]] at [[Damon Gant]]'s request to retrieve the screwdriver and bring it back to the [[Prosecutor's Building]], and showed Wright his [[Parking Stub|parking stub]] to prove it. This story was eventually used to show how Damon Gant had moved the body to the Prosecutor's Building: by hiding the body in the trunk of Edgeworth's car.{{Stub}}
+{{EvidenceNavBoxPW}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney]]

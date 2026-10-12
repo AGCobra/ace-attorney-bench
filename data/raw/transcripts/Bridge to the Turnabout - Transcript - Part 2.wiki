@@ -1,0 +1,4941 @@
+{{Case Tab|Bridge to the Turnabout}}
+[[File:AA3Case5artA.png|thumb|200px|center]]
+{{Transcript Tab|Bridge to the Turnabout}}
+
+<center>{{Color|green|February 9, 9:47 AM<br>District Court<br>Defendant Lobby No. 1}}</center>
+
+
+Iris:<br>
+Oh my... Mr. Laurice feels that way about... me...?
+
+Edgeworth:<br>
+Apparently... he isn't aware of your real secret at all.
+
+Iris:<br>
+... ......
+
+Edgeworth:<br>
+This is no time to be embarrassed!
+
+Iris:<br>
+I-I'm sorry! I'm just... hardly accustomed to that sort of thing.
+
+Edgeworth:<br>
+Worry not... And in any case, whatever it was that he saw on the night of the incident... Mark my words, I will drag it out him!
+
+Iris:<br>
+Does that mean... Mr. Laurice is the witness today...?
+
+Edgeworth:<br>
+...No. I believe that nun... will be the first to take the stand.
+
+Iris:<br>
+Sister Bikini...
+
+Edgeworth:<br>
+She claims to have seen the very instant in which you carried out the crime.
+
+Iris:<br>
+...
+
+Edgeworth:<br>
+I just want to ask you one last time. It really wasn't you who killed Ms. Elise Deauxnim, correct?
+
+Iris:<br>
+... That is correct. It wasn't me.
+
+Edgeworth:<br>
+...Very well, then.
+
+Iris:<br>
+Um... Mr. Edgeworth?
+
+Edgeworth:<br>
+...Yes?
+
+Iris:<br>
+You are a prosecutor... aren't you? Are you sure about this? If your true identity is revealed...
+
+Edgeworth:<br>
+{{tt|Don't worry. I've made the necessary arrangements.|Changed from [Don't worry. ...I've taken the necessary steps.] in the original release}}
+
+Iris:<br>
+{{tt|I-I see...|Changed from [Y-You have...?] in the original release}}
+
+Edgeworth:<br>
+...Iris. It is a prosecutor's job to doubt people.
+
+Iris:<br>
+...
+
+Edgeworth:<br>
+But right now... I am a defense attorney. A defense attorney's job is to believe in people, and to believe until the bitter end. {{tt|That's what my friend told me once.|Changed from [That's what a friend of mine told me once.] in the original release}}
+
+Iris:<br>
+Mr. Edgeworth...
+
+Edgeworth:<br>
+{{tt|I simply ask that you watch and decide for yourself...|Changed from [You may pass judgment on me from the defendant's chair. You are the one to decide...] in the original release}} {{tt|...whether or not I am fit to do the task I have been entrusted.|Changed from [...whether or not I am able to do the task I have been entrusted.] in the original release}}
+
+Iris:<br>
+... ...Very well, sir. I leave my defense in your capable hands.
+
+-----
+
+<center>{{Color|green|February 9, 10:00 AM<br>District Court<br>Courtroom No. 7}}</center>
+
+
+Judge:<br>
+Court is now in session for the trial of Sister Iris of Hazakura Temple.
+
+Edgeworth:<br>
+The defense is ready, Your Honor.
+
+Judge:<br>
+...The defense does indeed appear to be ready... However, the same cannot be said for the prosecution in this case.
+
+Edgeworth:<br>
+...Indeed.
+
+Judge:<br>
+I'm not sure I like such blatant waste of this court's time. An empty prosecutor's chair can only mean... ...that the prosecutor has no confidence in their ability to prove their case. It would seem this case is already over before it had a chance to begin. I am ready to announce my verdict at this time. This court finds the defendant...
+
+???:<br>
+[[File:Objection.gif]]
+
+???:<br>
+The prosecution... stands ready.
+
+Judge:<br>
+A-And you are...?
+
+von Karma:<br>
+Franziska von Karma... Prosecuting prodigy.
+
+Judge:<br>
+V-Von Karma, you say...? Perchance, you wouldn't be of any relation to the legendary prosecutor Manfred von Karma?
+
+von Karma:<br>
+... Legends are a thing of the past. I am a Von Karma. That is all. Upon a special request, I flew in today for the purposes of prosecuting this case.
+
+Judge:<br>
+Y-You did!? Then... you must be quite a big shot, eh! By the way, Mr. Edgeworth...
+
+Edgeworth:<br>
+Yes, Your Honor?
+
+Judge:<br>
+I'm almost certain that I've seen you somewhere before. Or am I just imagining things? You look very much like a prosecutor I met once...
+
+Edgeworth:<br>
+...I believe you are imagining things, Your Honor.
+
+Judge:<br>
+Ms. von Karma? Do you have anything to say?
+
+von Karma:<br>
+... There is no such weakling as this man among those of the Prosecutor's Office.
+
+Judge:<br>
+There... there isn't...? But I'm sure... once before, in this courtroom... Ack!
+
+von Karma:<br>
+...I told you, there is no such weakling!
+
+Judge:<br>
+Wh-What is that!? A whip!? I'm not sure I care for such a thing in my courtroom! B-Bailiff! Remove that whip, at...
+
+Edgeworth:<br>
+[[File:Holdit.gif]]
+
+Edgeworth:<br>
+...I have no objection to the whip.
+
+Judge:<br>
+Y-You don't...?
+
+Edgeworth:<br>
+The prosecution can wield a whip or drink seventeen cups of coffee... But there is still only one truth. That is what I stand here to prove today!
+
+von Karma:<br>
+This promises to be interesting... Miles Edgeworth. ...I had expected to face Phoenix Wright here today. But looking at you now... ...maybe this is what I have been waiting for all this time. Miles Edgeworth! I will not allow this chance to crush you slip through my fingers!
+
+Edgeworth:<br>
+...I see you brought your flair for the histrionic.
+
+Judge:<br>
+Allow me to add to the things I'm not sure about... People acting bizarrely in my court! Uwa-hah!
+
+von Karma:<br>
+...The stage is set. Now continue with the proceedings, Your Honor.
+
+Judge:<br>
+Very well. Ms. von Karma, please give an outline of this case. With as little whipping as possible!
+
+von Karma:<br>
+The murder victim is the famed picture book author, Ms. Elise Deauxnim. Her body was found in the Hazakura Temple courtyard. She had been stabbed through the torso by a ceremonial sword from a golden statue.
+
+Judge:<br>
+The sword in this picture... is the weapon in question, correct...? ...Very well. The court accepts this photo of the crime scene.
+
+{{Color|#0070C0|Crime Photo added to the Court Record.}}
+
+von Karma:<br>
+There is no mistake. This was the doing of Sister Iris. After all... there is a {{Color|#E16935|witness}} to her crime.
+
+Judge:<br>
+...Very well. Please bring this witness to the stand!
+
+Edgeworth:<br>
+{{Color|#0070C0|(And so it begins... My first and my last trial... as a defense attorney!)}}
+
+-----
+
+von Karma:<br>
+...Witness. State your name and occupation. Please.
+
+Judge:<br>
+H-Hold on here! I'm not sure about being not sure if I care for this at all! Witness! Please stand up nice and straight!
+
+Edgeworth:<br>
+If I recall correctly... {{tt|...there are a few milk crates in the Defendant's Lobby for our back pain-plagued witness.|Changed from [...there are a few milk crates in the defendant's lobby for witnesses with bad backs.] in the original release}}
+
+Judge:<br>
+Bailiff! Fetch a crate for this poor lady, please!
+
+-----
+
+von Karma:<br>
+...Once again. Your name and occupation, please.
+
+Bikini:<br>
+Little old me? Well, I'm the head nun of Hazakura Temple on Eagle Mountain. My name is Bikini. You got it? Bikini. Nice to meet everyone.
+
+Judge:<br>
+... But you don't appear to be wearing a bikini right now... Uwah!
+
+von Karma:<br>
+...The courtroom is the garden of holy judgment. Those with lechery in their hearts should leave this sanctuary at once!
+
+Judge:<br>
+Y-You want me to leave!?
+
+Bikini:<br>
+No need to get your bikinis in a twist! Let me tell you, I'm a sight to behold in summer! Wha ha ha! Ha ha ha! Ha ha!
+
+Edgeworth:<br>
+In any case... Witness. I hear that you saw the crime take place on the night in question.
+
+Bikini:<br>
+That's right! I can still hardly believe it myself, to be honest. There's no way dear little Iris could do anything like that...
+
+Judge:<br>
+Let us hear what you have to say then. First, tell us aboot your own movements that night, eh!
+
+-----
+
+<center>{{Color|blue|Witness Testimony}}</center>
+<center>{{Color|#E16935|-- The Night of the Murder --}}</center>
+
+Bikini:<br>
+That night I was helping an acolyte with her training in the Inner Temple. But...<br>
+Well, as you can see, my back likes to act up. Violently.<br>
+So, I left Iris to help the acolyte, and returned to Hazakura Temple.<br>
+There's no bath at the Inner Temple, you see, and I needed a long, hot soak.<br>
+It was after I had finished, just as I was heading back... that's when I saw it!
+
+-----
+
+Judge:<br>
+Hmm... So it was simply coincidence that you found yourself returning to Hazakura Temple?
+
+Bikini:<br>
+...Yes, you could say that. If my back hadn't been in so much pain, I would have stayed at the Inner Temple.
+
+Edgeworth:<br>
+{{Color|#0070C0|(That sounds like a pretty important statement she just made...)}}
+
+von Karma:<br>
+There is only one problem with this testimony that I can see... And you're not about to fall at the first hurdle, now are you, Miles Edgeworth?
+
+Edgeworth:<br>
+...
+
+Judge:<br>
+Mr. Edgeworth. ...Please begin your cross-examination.
+
+-----
+
+<center>{{Color|red|Cross Examination}}</center>
+<center>{{Color|#E16935|-- The Night of the Murder --}}</center>
+
+Bikini:<br>
+{{Color|green|That night I was helping an acolyte with her training in the Inner Temple. But...}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Edgeworth:<br>
+[[File:Holdit.gif]]
+
+Edgeworth:<br>
+What is this Inner Temple...?
+
+Bikini:<br>
+Well, see, conversing with the spirits is what we train people to do, right?
+
+Judge:<br>
+We'll be the ones asking you the questions, madam.
+
+Bikini:<br>
+...In order to do that, a place strong in spiritual power is required. There's a small temple across Dusky Bridge, called the Inner Temple.  Acolytes must spend an entire night there to undergo intense training.
+
+Edgeworth:<br>
+And how exactly do you help with this process...?
+
+Bikini:<br>
+It is all quite exacting. It can't be performed without a nun supervising.
+
+von Karma:<br>
+Like a tutor, watching to make sure a spoiled child studies.
+
+Edgeworth:<br>
+{{Color|#0070C0|(A tutor with a whip, in your case.)}} If that is the case... ...then why did you return to Hazakura Temple, where the murder took place?
+}}
+{{Boxes end}}
+
+Bikini:<br>
+{{Color|green|Well, as you can see, my back likes to act up. Violently.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Edgeworth:<br>
+[[File:Holdit.gif]]
+
+Edgeworth:<br>
+Violently...?
+
+Bikini:<br>
+That's right. It's no laughing matter, especially in winter! I can't hold anything heavier than a knife and fork during the cold months! Just being alive is like strict training! Wah ha ha! Wha ha! Wah ha ha!
+
+Edgeworth:<br>
+On the night of the murder, was this fabulous back of yours hurting again...?
+
+Bikini:<br>
+That's right. Raging like a bull in a pigpen. I almost fainted once or twice! I just knew that unless I warmed it up, it was going to finally finish me off!
+}}
+{{Boxes end}}
+
+Bikini:<br>
+{{Color|green|So, I left Iris to help the acolyte, and returned to Hazakura Temple.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Edgeworth:<br>
+[[File:Holdit.gif]]
+
+Edgeworth:<br>
+You "left Iris to help"... With what?
+
+Bikini:<br>
+What do you think? The acolyte's training, of course. It was just past 10 PM, so we were starting to enter into the training exercises proper.
+
+Judge:<br>
+Wasn't it your place to remain with the disciple?
+
+Bikini:<br>
+Well, the job is simply to watch over the acolyte so that they don't pass away.
+
+Edgeworth:<br>
+Just to confirm this point again, that night... ...you met Iris in the Inner Temple, correct?
+
+Bikini:<br>
+Yes, yes. She's a gentle, honest girl. She's never once failed to follow my directions.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Iris's Testimony
+}}
+
+{{NavBox row
+|
+|
+Edgeworth:<br>
+[[File:Objection.gif]]
+
+Edgeworth:<br>
+...Witnesses have to undergo their own trials, I'm afraid. The defendant's fate rests on their powers of observation and memory, after all.
+
+Bikini:<br>
+Well, well, well. Don't worry! I'm more than up to the task! I'm a woman of faith, after all. The head honcho of Hazakura Temple.
+
+Edgeworth:<br>
+In that case, Ms. Honcho... I'd like you to explain something for me. The discrepancy between your testimony and that of the defendant, Iris. She claims that after ringing the lights out bell, she went back and stayed in her room. ...Which means! She did not go to the Inner Temple at all!
+
+Bikini:<br>
+N... No...! She said that...?
+
+von Karma:<br>
+[[File:Objection.gif]]
+
+von Karma:<br>
+A defendant or a witness... Who is more likely to lie, do you suppose? The defendant is simply lying to cover her back!
+
+Edgeworth:<br>
+[[File:Objection.gif]]
+
+Edgeworth:<br>
+But that is completely illogical. The murder was committed in the courtyard of Hazakura Temple. Claiming that she "{{Color|#E16935|went to the Inner Temple}}" would make for a much better alibi.
+
+von Karma:<br>
+...!
+
+Bikini:<br>
+But that is odd... Whatever the reason... I can't believe that she would lie...!
+
+Judge:<br>
+Hmm... she does indeed have honest eyes! Uwaaaah!
+
+von Karma:<br>
+...All people lie. That is my belief.
+
+Judge:<br>
+Why am I the only one being whipped in here...!? Anyway! Neither the witness nor the defendant have any reason to lie! Which means... We must call your memory into question...
+
+Bikini:<br>
+Dear, dear, dear. You're older than me and yet you want to play that game, do you?
+
+Judge:<br>
+A-Ah, well, that isn't exactly what I...
+
+Bikini:<br>
+My memory is perfect! Crystal clear! Especially in winter!
+
+Judge:<br>
+Then... I suppose it's too early to end this cross-examination, eh. Mr. Edgeworth. If you are going to question the memory of this witness... ...you will need to show me a more decisive piece of evidence.
+
+Edgeworth:<br>
+...Understood, Your Honor. {{Color|#0070C0|(I was naïve to think that alone would do the trick.)}}
+
+Judge:<br>
+Then please add your comments aboot Iris to the testimony... And let us return to the cross-examination.
+
+''Changes statement from "So, I left Iris to help the acolyte, and returned to Hazakura Temple." to "Iris came to the Inner Temple. She was dressed exactly as she had been at dinner."''
+}}
+{{Boxes end}}
+
+Bikini:<br>
+{{Color|green|Iris came to the Inner Temple. She was dressed exactly as she had been at dinner.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Edgeworth:<br>
+[[File:Holdit.gif]]
+
+Edgeworth:<br>
+Are you sure that you're not making a mistake...?
+
+Bikini:<br>
+...You, young man, need to get your estimation of me up from the floor!
+
+Edgeworth:<br>
+Nngh...!
+
+Bikini:<br>
+Iris always wears the same clothes. The smallest thing out of place would have stood out like a sore thumb to me! You're making a mistake, thinking I made a mistake!
+
+Judge:<br>
+...An excellent finish there, witness.
+
+Edgeworth:<br>
+{{Color|#0070C0|(Still, I have to wonder...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Iris's Hood
+}}
+
+{{NavBox row
+|
+|
+Edgeworth:<br>
+[[File:Objection.gif]]
+
+''Leads to:''<br>
+"...Witness. Let's get one thing straight."
+}}
+{{Boxes end}}
+
+Bikini:<br>
+{{Color|green|There's no bath at the Inner Temple, you see, and I needed a long, hot soak.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Edgeworth:<br>
+[[File:Holdit.gif]]
+
+Edgeworth:<br>
+...So you returned to the Hazakura Temple in order to take a bath?
+
+Bikini:<br>
+My back is to blame for everything. It's a "do or be done in" kind of world, after all.
+
+Edgeworth:<br>
+How long were you in the bath for, if you don't mind me asking?
+
+Bikini:<br>
+... My my my, what a filthy little rogue you are! I know what's on your mind!
+
+Edgeworth:<br>
+...?
+
+Bikini:<br>
+I bet your next question is going to be, "Where exactly did you wash?" Ah, THIS is why you have to watch the young ones...
+
+Edgeworth:<br>
+W-What are you going on about!? I was... Gwah!
+
+von Karma:<br>
+...Pathetic, Miles Edgeworth.
+
+Judge:<br>
+The lowest of the low.
+
+Edgeworth:<br>
+{{Color|#0070C0|(Is there some sort of "Kick Me" sign stuck to the defense's bench!?)}}
+
+Bikini:<br>
+Anyway, I couldn't afford to be away from my post for too long, you understand, so...
+}}
+{{Boxes end}}
+
+Bikini:<br>
+{{Color|green|It was after I had finished, just as I was heading back... that's when I saw it!}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Edgeworth:<br>
+[[File:Holdit.gif]]
+
+Edgeworth:<br>
+The crime took place in the courtyard, correct...?
+
+Bikini:<br>
+When you go from my room to the Main Hall... ...you have to take a winding hallway from which you can see the courtyard.
+
+von Karma:<br>
+That's right. In other words... ...it was pure coincidence that the witness saw the crime taking place before her eyes. There was no complicated set-up in this case!
+
+Judge:<br>
+Hmm... That certainly seems to be true.
+}}
+{{Boxes end}}
+
+Edgeworth:<br>
+{{Color|#0070C0|(There is indeed {{Color|#E16935|only one}} problem with this testimony. If I can clearly point out what it is, then I can begin to quantify... ...just how good this witness's memory and observation skills are.)}}
+
+-----
+
+Edgeworth:<br>
+...Witness. Let's get one thing straight. The defendant whom you claim to have met... ...she was wearing this "Demon-Warding Hood", correct?
+
+Bikini:<br>
+Of course! That is a very important piece of clothing, I'll have you know! Wha ha ha! Wha ha ha! Ha ha... Wait a minute...
+
+von Karma:<br>
+[[File:Objection.gif]]
+
+von Karma:<br>
+H-Hold it right there! Why do you have that...!?
+
+Edgeworth:<br>
+That's the question of the day, now isn't it... Ms. von Karma? I'll have you know that this hood was given to someone as a gift that night. Before the lights out bell was rung.
+
+von Karma:<br>
+W... What!?
+
+Edgeworth:<br>
+...You know where I'm going with this, don't you? If the witness had seen the defendant as she claims... {{tt|...then the Iris she saw should have been missing this very hood!|Changed from [...the defendant couldn't have been wearing this very hood!] in the original release}}
+
+Bikini:<br>
+Well well well!
+
+Edgeworth:<br>
+{{Color|#0070C0|(It's not a bad feeling at all, exposing contradictions like this... Now I understand that happy look on Wright's face every time he does it...)}}
+
+Judge:<br>
+Order! Order in the court! Witness, your response... Wuahaaa!
+
+von Karma:<br>
+...Sister. This hood... You have spare ones around the temple, don't you?
+
+Bikini:<br>
+Spares... Well... I do tend to make too many of them.
+
+Judge:<br>
+I see... A stockpile. A surplus of hoods, eh?
+
+Bikini:<br>
+Each nun is only given one hood. This should be the only hood that Iris owned...
+
+Judge:<br>
+Hmm... Then this is quite strange! Waaaah!
+
+von Karma:<br>
+If there was a surplus of hoods, then she could have worn one of those! ...There is no contradiction here!
+
+Judge:<br>
+Hmm...
+
+Edgeworth:<br>
+{{Color|#0070C0|(I'm sorry to break this to you, Ms. von Karma... but you won't get away that easily. Discrepancies such as this will sow seeds in any human heart. The seeds of doubt.)}}
+
+Judge:<br>
+...Witness. While I don't wish to call your testimony into doubt... ...you must give every detail with precision.
+
+Bikini:<br>
+I-I'm not sure I'm comfortable going along with this...
+
+von Karma:<br>
+Sister. You shall continue with your testimony. Tell us what you saw after finishing your bath, on your way back to the Inner Temple!
+
+Edgeworth:<br>
+{{Color|#0070C0|(Those seeds of doubt are sprouting in the judge's heart. They just need a little more stimulation to bear fruit... {{Color|#E16935|Contradictory}} stimulation.)}}
+
+-----
+
+<center>{{Color|blue|Witness Testimony}}</center>
+<center>{{Color|#E16935|-- After My Bath --}}</center>
+
+Bikini:<br>
+I finished my bath around 11, and I thought I should return to the Inner Temple.<br>
+And as I was walking back... I heard a noise from the courtyard. I took a look and...<br>
+Iris was...! Oh, Mystic Elise! And with that sword, of all things!<br>
+Mystic Elise was staying in the corner room, which faces out onto the courtyard.<br>
+The stabbing I saw must have occurred after she was pushed out of her window.
+
+-----
+
+Judge:<br>
+You saw a truly terrible sight, didn't you...? If I was in your place... ...then it would be much like Ms. von Karma whipping Mr. Edgeworth in two in court! And me, seeing it all from this very chair! ...Er, well, something like that.
+
+Edgeworth:<br>
+{{Color|#0070C0|(This judge... His imagination is about as vivid and creative as Detective Gumshoe...)}}
+
+von Karma:<br>
+I would look the fool if I commented on such foolishness. Anyway, this case is mine... Miles Edgeworth!
+
+Edgeworth:<br>
+Calling everyone by their full name... Can't you do something about that habit of yours?
+
+-----
+
+<center>{{Color|red|Cross Examination}}</center>
+<center>{{Color|#E16935|-- After My Bath --}}</center>
+
+Bikini:<br>
+{{Color|green|I finished my bath around 11, and I thought I should return to the Inner Temple.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Edgeworth:<br>
+[[File:Holdit.gif]]
+
+Edgeworth:<br>
+...How far is it from your room to the Inner Temple?
+
+Bikini:<br>
+Let me think a moment... About twenty minutes, on these stumps of mine. It's about 15 minutes to Dusky Bridge from Hazakura Temple. The Inner Temple is just beyond the bridge.
+
+von Karma:<br>
+Still, you never made it back there that night, did you?
+
+Bikini:<br>
+T-That's right... I was heading along the walkway toward the Main Hall...
+}}
+{{Boxes end}}
+
+Bikini:<br>
+{{Color|green|And as I was walking back... I heard a noise from the courtyard. I took a look and...}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Edgeworth:<br>
+[[File:Holdit.gif]]
+
+Edgeworth:<br>
+You say you heard a noise...?
+
+Bikini:<br>
+"Thump"... Just like that.
+
+von Karma:<br>
+...That could only be the sound of the victim falling.
+
+Bikini:<br>
+It's very quiet in the temple, you know. You can even hear the snow falling from the branches. "Thump"... Just like that.
+
+Judge:<br>
+But then, couldn't this noise you heard have been snow falling to the ground?
+
+Bikini:<br>
+... I never thought of that. Wah ha ha. Wha ha ha. Ha ha...
+
+Judge:<br>
+Hoh hoh. Hoh hoh. Hoh hoh... Uaaaaaah!
+
+von Karma:<br>
+The next one to laugh gets a whipping!
+
+Bikini:<br>
+Well. Whatever the source of the sound, I looked over at the courtyard and...
+}}
+{{Boxes end}}
+
+Bikini:<br>
+{{Color|green|Iris was...! Oh, Mystic Elise! And with that sword, of all things!}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Edgeworth:<br>
+[[File:Holdit.gif]]
+
+Edgeworth:<br>
+...This is the second time that the witness has testified to seeing the defendant. But... some doubt remains in these claims.
+
+Bikini:<br>
+Hey, just what does that mean!? Just because you're a good-looking young man doesn't give you the right to...
+
+Edgeworth:<br>
+The murderer who stabbed the victim with the sword... Sister Bikini, try to recall exactly who it was you saw! As clearly as you can!
+
+Bikini:<br>
+Hmm... Well. You're a handsome young man, so I'll forgive you. ... Oh! Now that you mention it... There was something awfully strange about her... Something that has been bugging me all this time!
+
+Edgeworth:<br>
+...Please, don't keep us in suspense.
+
+Bikini:<br>
+Her hood!
+
+von Karma:<br>
+Her hood...?
+
+Bikini:<br>
+That's right! ...It's coming back to me... Iris... She wasn't wearing her hood! I thought something was out of place, but... It all makes sense now, doesn't it? After all, she'd given that hood away to someone, right?
+
+Edgeworth:<br>
+...Urk!
+
+von Karma:<br>
+Hah... You've dug your own grave, Miles Edgeworth!
+
+Judge:<br>
+What do you say, Mr. Edgeworth? Is this testimony important?
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = It's not important
+}}
+
+{{NavBox row
+|
+|
+Edgeworth:<br>
+{{Color|#0070C0|(...This line of questioning is only going to tear the wound open further.)}} These statements are as useless as the investigations of a certain detective. ...There is no need to record them.
+
+Judge:<br>
+Hmm...
+
+Judge:<br>
+Very well. ...Please, continue with your testimony.
+
+von Karma:<br>
+Hmph...
+
+''Leads back to cross-examination''
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = It's important
+}}
+
+{{NavBox row
+|
+|
+Edgeworth:<br>
+{{Color|#0070C0|(This may initially appear to put me at a disadvantage... But, I can't see any other leads at the moment...)}} ...Your Honor. I would like these new statements to be added to the testimony.
+
+von Karma:<br>
+Heh... Miles Edgeworth.
+
+von Karma:<br>
+If you want to hang yourself, you need only to ask. I'll gladly lend you my whip!
+
+Judge:<br>
+Witness. Add that statement to your testimony.
+
+Bikini:<br>
+...No problem.
+
+''Adds statement "Now that you mention it... Iris didn't have her hood on."''
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press (after adding statement)
+}}
+
+{{NavBox row
+|
+|
+Edgeworth:<br>
+[[File:Holdit.gif]]
+
+Edgeworth:<br>
+...This is the second time that the witness has testified to seeing the defendant. But... some doubt remains in these claims.
+
+Bikini:<br>
+Hey, just what does that mean!? Just because you're a good-looking young man doesn't give you the right to...
+
+Edgeworth:<br>
+The murderer who stabbed the victim with the sword... Sister Bikini, try to recall exactly who it was you saw! As clearly as you can!
+
+Bikini:<br>
+Hmm... Well. You're a handsome young man, so I'll forgive you.
+}}
+{{Boxes end}}
+
+Bikini:<br>
+{{Color|green|Now that you mention it... Iris didn't have her hood on.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Edgeworth:<br>
+[[File:Holdit.gif]]
+
+Edgeworth:<br>
+You are sure about that...?
+
+Bikini:<br>
+Yes. After all, we always wear the same clothes. Ah! I don't mean because we're poor, you understand? It's our style. Yes, that's it!
+
+Edgeworth:<br>
+...There's absolutely no need to explain yourself.
+
+Bikini:<br>
+Anyway! She looked different from normal, so that really stuck out.
+
+von Karma:<br>
+Like me holding a whippet puppy instead of my whip.
+
+Edgeworth:<br>
+{{Color|#0070C0|(At least then it might bite you and not someone else...)}}
+
+Bikini:<br>
+Iris didn't have her hood on. I'm sure of it!
+
+Judge:<br>
+...Very well. Now, please tell us aboot the victim, eh.
+}}
+{{Boxes end}}
+
+Bikini:<br>
+{{Color|green|Mystic Elise was staying in the corner room, which faces out onto the courtyard.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Edgeworth:<br>
+[[File:Holdit.gif]]
+
+Edgeworth:<br>
+The room the victim was staying in overlooked the courtyard, correct?
+
+Judge:<br>
+Which means... the victim's room was on the second floor?
+
+Bikini:<br>
+No, no. Hazakura Temple is a single story building. But the mountain itself slopes downward... ...which elevates the Main Gate side of the temple and the guest rooms in the back... ...to about the height of a two story building.
+
+Judge:<br>
+I see... And the victim was staying in one of these elevated rooms, correct?
+
+Bikini:<br>
+Yes... I should know. I'm the one who carried her things to her room, after all...
+}}
+{{Boxes end}}
+
+Bikini:<br>
+{{Color|green|The stabbing I saw must have occurred after she was pushed out of her window.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Edgeworth:<br>
+[[File:Holdit.gif]]
+
+Edgeworth:<br>
+What makes you so sure of all this...?
+
+Bikini:<br>
+It's just like I told you earlier... "I heard a noise from the courtyard." OK? "Thump"... Just like that.
+
+von Karma:<br>
+You're one smart sister, I'll give you that. The autopsy report states that... ...the victim's body was covered in {{Color|#E16935|bruises}}... ...indicating a {{Color|#E16935|fall}} from around 10 feet in height.
+
+Judge:<br>
+Hmm... It appears that the witness was not mistaken then.
+
+Bikini:<br>
+Yep. Yep. I'm more than just a pretty face. Especially in winter! I'm a woman of faith, after all. The head honcho of Hazakura Temple.
+
+Edgeworth:<br>
+{{Color|#0070C0|(There's only two of them working there...!)}}
+
+von Karma:<br>
+What's wrong, Miles Edgeworth? No snappy comeback remark?
+
+Edgeworth:<br>
+...
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Elise's Autopsy Report
+}}
+
+{{NavBox row
+|
+|
+Edgeworth:<br>
+[[File:Objection.gif]]
+
+''Leads to:''<br>
+"...Impressive logic. That's what I'd like to say, anyway."
+}}
+{{Boxes end}}
+
+Edgeworth:<br>
+{{Color|#0070C0|(...It doesn't feel like she is lying. This is very powerful testimony, too. She claims to have seen the instant in which the defendant stabbed the victim... There are only two things I can believe in right now... My client, Iris, and my own abilities as a defense attorney.)}}
+
+-----
+
+Edgeworth:<br>
+...Impressive logic. That's what I'd like to say, anyway.
+
+Bikini:<br>
+Oh please, do! My brain is something else... especially in winter!
+
+Edgeworth:<br>
+However... I think you are overlooking one thing. ...Ms. von Karma. Would you be so kind as to take another look at the autopsy report?
+
+von Karma:<br>
+T-The autopsy report...?
+
+Edgeworth:<br>
+The victim did fall from a height of 10 feet. ...However. This fall... was {{Color|#E16935|after}} she was killed.
+
+von Karma:<br>
+Ah...!
+
+Judge:<br>
+T-That's right! It says "after death" right here!
+
+Edgeworth:<br>
+The scene the witness claims to have seen is contradictory! If the defendant stabbed and killed the victim there in the courtyard... ...how did the victim then go on to take a ten foot fall!?
+
+von Karma:<br>
+Aaah!
+
+Judge:<br>
+O-Order! Order! The victim was killed and then fell! If that is the case... ...then the victim must have been killed in {{Color|#E16935|her room}}... Don't you agree?
+
+von Karma:<br>
+Th-That is the logical conclusion... Yes, that's right! The victim must have been stabbed by the defendant in her own room! And she was then thrown out of her window down into the courtyard below!
+
+Edgeworth:<br>
+[[File:Objection.gif]]
+
+Edgeworth:<br>
+Were there any signs of a struggle in Ms. Deauxnim's room...?
+
+von Karma:<br>
+...!
+
+Edgeworth:<br>
+She was stabbed with a sword! That would leave a blood stain, wouldn't you agree?
+
+Judge:<br>
+W-Well, Ms. von Karma? Was there any blood...? Waaaaaah!
+
+von Karma:<br>
+...No traces of blood were found in the victim's room.
+
+Judge:<br>
+...Your whip has just caused traces of blood to be found on my glorious playoff beard. However! If there was no blood in the room, then your claim that... Waaaaah!
+
+von Karma:<br>
+I'm sure there's no need for me to go over this... ...as I'm sure Your Honor is well aware... ...of when a stab wound produces the most blood.
+
+Judge:<br>
+When it produces the most blood...?
+
+von Karma:<br>
+Very little blood is actually lost at the moment of a blade's insertion. If you want to talk about when the most blood would be lost from a body... ...that would be {{Color|#E16935|when the blade is removed}}.
+
+Edgeworth:<br>
+Indeed. With the weapon still in place... ...it acts like a {{Color|#E16935|lid}} on the wound.
+
+Judge:<br>
+That's true... With the weapon still in the body, there wouldn't be much bleeding... A perfectly reasonable line of thinking!
+
+von Karma:<br>
+We have come to a conclusion then! The victim was thrown out of the window with the sword still in place... This removes all of the contradictions!
+
+Judge:<br>
+Order! Order! Order! I must admit that this is a probable version of events!
+
+Edgeworth:<br>
+{{Color|#0070C0|(I'd expect no less from Franziska von Karma... She locates and takes control of every vital point!)}}
+
+von Karma:<br>
+...Hmph...
+
+Judge:<br>
+It seems... ...that we need a clearer testimony from the witness. Remove all supposition on your part and tell us only the truth, please! Witness! Please! Remain standing on the crate!
+
+Bikini:<br>
+Don't go selling me short now! The weight of winter snow has bent me out of shape! ...Especially my back and my mood!
+
+von Karma:<br>
+Sister. Please, give us your testimony. I will give you a vigorous massage once we are finished here.
+
+Edgeworth:<br>
+{{Color|#0070C0|(...With the whip?)}}
+
+Bikini:<br>
+...Oh, boy. Alright, alright...
+
+-----
+
+<center>{{Color|blue|Witness Testimony}}</center>
+<center>{{Color|#E16935|-- Further Details --}}</center>
+
+Bikini:<br>
+When I looked across at the scene, the sword was already in place.<br>
+Thinking about it now, I didn't actually see her stab Mystic Elise.<br>
+I've never seen so much blood before...<br>
+That's when I fainted. You can't blame me, can you?<br>
+And when I awoke... Mystic Ami was... stabbing Mystic Elise through the back!
+
+-----
+
+Judge:<br>
+Hmm... This all confirms Ms. von Karma's theory...
+
+von Karma:<br>
+Von Karmas strive for nothing but perfection. Putting together such facts is nothing for me! You should know that, Miles Edgeworth!
+
+Edgeworth:<br>
+{{Color|#0070C0|("Perfection" is an impossibility, Franziska von Karma... And I'm here to teach you just that...)}}
+
+-----
+
+<center>{{Color|red|Cross Examination}}</center>
+<center>{{Color|#E16935|-- Further Details --}}</center>
+
+Bikini:<br>
+{{Color|green|When I looked across at the scene, the sword was already in place.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Edgeworth:<br>
+[[File:Holdit.gif]]
+
+Edgeworth:<br>
+At that time... was the victim bleeding?
+
+Bikini:<br>
+Well... I was very shocked to be seeing all this, of course... So I'm not entirely sure... But I don't think I saw any blood. Not then.
+
+von Karma:<br>
+...I'm sure that you didn't. The weapon was acting as a plug in the wound.
+
+Edgeworth:<br>
+In any case... Let's be clear on one very important point. Did you actually see the instant in which the victim was stabbed!?
+}}
+{{Boxes end}}
+
+Bikini:<br>
+{{Color|green|Thinking about it now, I didn't actually see her stab Mystic Elise.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Edgeworth:<br>
+[[File:Holdit.gif]]
+
+Edgeworth:<br>
+...Think carefully. This is very important.
+
+Bikini:<br>
+It's Iris we are talking about here! I'm thinking for all I'm worth! ... No, when I looked over, the sword was already in Mystic Elise's body.
+
+Judge:<br>
+Hmmmmmm...
+
+Edgeworth:<br>
+{{Color|#0070C0|(It might not be  conclusive, but... ...this testimony supports her theory.)}}
+
+von Karma:<br>
+The victim was stabbed in her room and then dropped into the courtyard... ...I think this proves it rather well, Miles Edgeworth.
+}}
+{{Boxes end}}
+
+Bikini:<br>
+{{Color|green|I saw the instant in which the blade, plunged in to the hilt, was smoothly drawn out.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Edgeworth:<br>
+[[File:Holdit.gif]]
+
+Edgeworth:<br>
+"Smoothly", you say... You're saying you saw the sword smoothly slide out?
+
+Bikini:<br>
+That's right...
+
+Bikini:<br>
+The whole thing happened right next to the gold statue of Mystic Ami. Mystic Elise was on the ground, and Iris was stooped over her. The sword was buried up to the hilt. When Iris stood up, the sword in her hand just slid out of Mystic Elise's body. It slid out from that gaping wound...! Aaaah...
+
+Judge:<br>
+It goes without saying... that if the sword was removed there would be bleeding.
+
+von Karma:<br>
+...Nothing out of place here.
+
+Edgeworth:<br>
+{{Color|#0070C0|(Is that really the case...? I can't help but feel that something about this testimony is very {{Color|#E16935|out of place}}... That {{Color|#E16935|something which couldn't possibly have happened}}... appears to have happened.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Shichishito
+}}
+
+{{NavBox row
+|
+|
+Edgeworth:<br>
+[[File:Objection.gif]]
+
+''Leads to:''<br>
+"Sister Bikini. You are a reliable witness..."
+}}
+{{Boxes end}}
+
+Bikini:<br>
+{{Color|green|I've never seen so much blood before...}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Edgeworth:<br>
+[[File:Holdit.gif]]
+
+Edgeworth:<br>
+...So you're saying that you saw the victim's blood?
+
+Bikini:<br>
+T-That's right! Some of it had splattered onto Iris, too...
+
+von Karma:<br>
+When the defendant was arrested, she was meditating in her room. And her blood-flecked clothing was neatly folded in the corner.
+
+Edgeworth:<br>
+Wh-What!? {{Color|#0070C0|(Her clothes were blood-flecked as well...?)}}
+
+Judge:<br>
+Hmmm... That seems quite conclusive to me...
+
+Edgeworth:<br>
+{{Color|#0070C0|(What should I do...? Press this point further?)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Stop here
+}}
+
+{{NavBox row
+|
+|
+Edgeworth:<br>
+{{Color|#0070C0|(I can't afford to make things look any worse for the defendant. I'll bide my time for now.)}}
+
+Judge:<br>
+...Witness. Please continue your testimony. From after you witnessed the victim bleeding!
+
+''Leads back to cross-examination''
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press further
+}}
+
+{{NavBox row
+|
+|
+Edgeworth:<br>
+Going back to your previous statement... ...you said that you saw little bleeding when the victim was stabbed. But now... you say you saw the victim bleeding...?
+
+Bikini:<br>
+Well, well. I say that what I saw is what I saw.
+
+Judge:<br>
+W-What did you see?
+
+Bikini:<br>
+Maybe I didn't see the poor woman get stabbed... But I saw the girl {{Color|#E16935|pull the sword out}} of her, plain as day.
+
+Edgeworth:<br>
+{{Color|#E16935|Pulling the sword out}}...?
+
+Bikini:<br>
+Well, it wasn't exactly pulling... It was more like it "came out".
+
+Judge:<br>
+Witness! You will add this statement to your testimony!
+
+Bikini:<br>
+Oh... Was that important...!?
+
+Edgeworth:<br>
+{{Color|#0070C0|(More important than you can imagine...)}}
+
+''Adds statement "I saw the instant in which the blade, plunged in to the hilt, was smoothly drawn out."''
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press (after adding statement)
+}}
+
+{{NavBox row
+|
+|
+Edgeworth:<br>
+[[File:Holdit.gif]]
+
+Edgeworth:<br>
+Was the bleeding caused by the killer removing the sword...?
+
+Bikini:<br>
+No mistaking it! I remember it all, clear as day!
+
+Edgeworth:<br>
+...Don't you think that's a bit odd?
+
+von Karma:<br>
+What do you mean, Miles Edgeworth?
+
+Edgeworth:<br>
+Why would the killer pull out the sword?
+
+von Karma:<br>
+What...?
+
+Edgeworth:<br>
+If all she wanted to do was place the weapon in the hand of the gold statue... ...then there was no reason to remove it from the body. All that would've accomplished is causing the victim to bleed unnecessarily. ...Your thoughts, Ms. von Karma?
+
+von Karma:<br>
+T-That's...
+
+Judge:<br>
+Indeed... It is strange, now that you mention it.
+
+Edgeworth:<br>
+{{Color|#0070C0|(I'm going to need to find an answer to this mystery, too...)}}
+
+von Karma:<br>
+A-Anyway! The witness saw something terrible! ...So what did you do after that, witness?
+}}
+{{Boxes end}}
+
+Bikini:<br>
+{{Color|green|That's when I fainted. You can't blame me, can you?}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Edgeworth:<br>
+[[File:Holdit.gif]]
+
+Edgeworth:<br>
+Now, on to what the killer did next... You saw none of it? Correct?
+
+Bikini:<br>
+Well... I was unconscious...
+
+von Karma:<br>
+How long were you out for?
+
+Bikini:<br>
+I don't know... 10, maybe 20 minutes...? A young man with a very prickly looking head woke me up. ...By stepping on me, actually.
+
+Judge:<br>
+Hmm... I'm not sure I like that method of resuscitation!
+
+Bikini:<br>
+Well, I wasn't asking for mouth-to-mouth, or anything of the sort... ...but I would've welcomed a more gentle awakening right about then, let me tell you.
+
+Edgeworth:<br>
+...I shall have words with the offender personally. What did you see upon awakening...?
+}}
+{{Boxes end}}
+
+Bikini:<br>
+{{Color|green|And when I awoke... Mystic Ami was... stabbing Mystic Elise through the back!}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Edgeworth:<br>
+[[File:Holdit.gif]]
+
+Edgeworth:<br>
+By "Mystic Ami", you are referring to the golden statue, correct?
+
+Bikini:<br>
+Just stabbing someone with the Shichishito, a sacred treasure, is terrible enough.
+
+Bikini:<br>
+But to then make Mystic Ami hold the blade...!
+
+von Karma:<br>
+Truly, a heinous, despicable crime.
+
+Edgeworth:<br>
+It is easy to despise something. Anyone can do it. However, there is something that cannot be done so easily...
+
+von Karma:<br>
+Whatever it is, I'm sure it's doubly hard for you. Anyway, what is the problem?
+
+Edgeworth:<br>
+Exactly why would the killer set up this gruesome scene? Can anyone explain the reasoning behind that?
+
+von Karma:<br>
+...!
+
+Judge:<br>
+Hmmmmm... No, I don't think I can.
+
+von Karma:<br>
+... There isn't always a logical reason behind why someone acts!
+
+Bikini:<br>
+That's true, so true. In early spring, for example, I often find myself...
+
+Edgeworth:<br>
+{{Color|#0070C0|("There isn't always"... That phrase might come in handy someday.)}}
+}}
+{{Boxes end}}
+
+Edgeworth:<br>
+{{Color|#0070C0|(There are too many unnatural elements in this case... Why was it necessary to use the Shichishito from the Ami statue as a weapon? Why was the weapon finally placed back in the hand of the statue? If I can expose the flaws in this testimony, perhaps then I will begin to find the truth.)}}
+
+-----
+
+Edgeworth:<br>
+Sister Bikini. You are a reliable witness... At least, I'd like to think so. But there are too many contradictions here.
+
+Bikini:<br>
+W-What do you mean? You make it sound as though I'm a liar! But... You're a handsome young man, so I'll forgive you.
+
+von Karma:<br>
+What contradictions are you talking about?
+
+Edgeworth:<br>
+In the scene that the witness claims to have seen... ...the weapon was thrust up to its {{Color|#E16935|hilt}} into the victim. Furthermore... the killer withdrew the weapon {{Color|#E16935|smoothly}} from the body. ...However! Both of these are complete impossibilities!
+
+Judge:<br>
+What do you mean...? Please, explain you... Uwaaaaah!
+
+von Karma:<br>
+Explain yourself!
+
+Edgeworth:<br>
+To start with... Do you think it would be possible to stab someone to the hilt with this? No matter how I look at the defendant, she doesn't appear strong enough for that.
+
+von Karma:<br>
+[[File:Objection.gif]]
+
+von Karma:<br>
+"Doesn't appear"...? What meaningless dribble! I, too, may appear to be weak and frail... But I can crush men under my heel and make them weep, should I so choose!
+
+Judge:<br>
+The objection stands! I wept a little back there, I must admit.
+
+Edgeworth:<br>
+[[File:Objection.gif]]
+
+Edgeworth:<br>
+...That isn't the only issue here. If this sword was truly stabbed into the body up to the hilt... Well, just look at all the branches on it. It certainly wouldn't come out smoothly.
+
+von Karma:<br>
+T-That's...
+
+Edgeworth:<br>
+We also have the problem of the amount of bleeding. It's true that when a blade is left in a body, it acts as a "plug" of sorts. However! When the weapon is shaped like this, it's an entirely different story. The wound would be too large for the blade to completely stop from bleeding!
+
+von Karma:<br>
+[[File:Objection.gif]]
+
+von Karma:<br>
+T-That's nothing more than conjecture! In reality, the victim was stabbed with the Shichishito. Even a weapon of this nature... ...may still sometimes slide out smoothly, and may still sometimes stop the blood loss!
+
+Edgeworth:<br>
+[[File:Objection.gif]]
+
+Edgeworth:<br>
+I'm not finished. There is still one more... {{Color|#E16935|conclusive contradiction}}.
+
+Judge:<br>
+Y-You've still got more!?
+
+Edgeworth:<br>
+...This one is simple. If this sword really was thrust in all the way to the {{Color|#E16935|hilt}}... ...why is there only blood on the {{Color|#E16935|tip}} of it?
+
+von Karma:<br>
+Ah...!
+
+Edgeworth:<br>
+If this witness is telling the truth... Then there should be blood along the {{Color|#E16935|entire length}} of the sword!
+
+von Karma:<br>
+Noooooo!
+
+Judge:<br>
+Order! Order! Ord-- Whaaaaaaaa!
+
+von Karma:<br>
+Bravo... Miles Edgeworth. Raising this many contradictions from a single piece of evidence! All the other attorneys I know could maybe manage one, if that!
+
+Judge:<br>
+But what does this all mean!? You have proven contradictions regarding the murder weapon, but...
+
+Edgeworth:<br>
+...Having come this far, there can only be one answer.
+
+von Karma:<br>
+And that is...?
+
+Edgeworth:<br>
+The weapon used to kill the victim... ...was not the Shichishito!
+
+Judge:<br>
+W-Whaaaaaaaaat!?
+
+von Karma:<br>
+A foolishly foolish idea born from the foolish mind of a foolhardy foolish fool.
+
+Edgeworth:<br>
+Let's examine this again. What was it that made us think this sword was the murder weapon?
+
+Bikini:<br>
+W-Well... It's because Mystic Ami was holding it...
+
+Edgeworth:<br>
+...Exactly. However! If you reflect on this, that is the only basis we have to assume such a thing. The impression left by the scene was just too strong. That is what influenced us. It influenced us to believe that the Shichishito was the {{Color|#E16935|murder weapon}}!
+
+Judge:<br>
+Order! Order! Order! Waaaaaaaaah!
+
+von Karma:<br>
+So maybe the Shichishito was not the murder weapon. Even if that is the case... it changes nothing, Miles Edgeworth! The Sister here saw everything! She saw the defendant stab the victim with a {{Color|#E16935|sword-like object}}.
+
+Judge:<br>
+Hmmmmmm... That's true! Your response, Mr. Edgeworth?
+
+Edgeworth:<br>
+... If that is so... I would like the prosecution to answer the obvious question it raises.
+
+Judge:<br>
+The obvious... question?
+
+Edgeworth:<br>
+...Yes. Namely... Where did the {{Color|#E16935|real murder weapon}} disappear to?
+
+von Karma:<br>
+...!
+
+Edgeworth:<br>
+It goes without saying that the police searched the Main Hall and the surrounding area. ...Perhaps the prosecution can enlighten us as to if a "sword-like object" was found.
+
+von Karma:<br>
+T-That's...
+
+Judge:<br>
+Answer the question, Ms. von Karma!
+
+von Karma:<br>
+... No evidence of that kind was found.
+
+Judge:<br>
+Hmmmmm... Another mystery to throw onto the pile! A trial without a murder weapon is a tricky beast!
+
+Bikini:<br>
+Excuse me... Could I say something...? I just remembered something, actually...
+
+von Karma:<br>
+...What is it, Sister?
+
+Bikini:<br>
+I was just thinking... It's possible... ...that just maybe... what actually happened was... it was just over there...
+
+Judge:<br>
+... What exactly are you going on aboot here?
+
+Bikini:<br>
+The murder weapon, I mean! Maybe... I think I might know where the sword was disposed of!
+
+Edgeworth:<br>
+You what!?
+
+von Karma:<br>
+Well then... I think we need to hear testimony from you one more time, Sister.
+
+Edgeworth:<br>
+{{Color|#0070C0|(Impossible...! What else... What else could this old woman have seen!?)}}
+
+-----
+
+<center>{{Color|blue|Witness Testimony}}</center>
+<center>{{Color|#E16935|-- Location of the Weapon --}}</center>
+
+Bikini:<br>
+I saw the murder at around 11 PM...<br>
+And after asking that it be reported, I went out to the Main Gate.<br>
+And there... I saw tracks! Tracks that indicated the {{Color|#E16935|snowmobile}} had been used!<br>
+It takes 15 minutes to walk to Dusky Bridge, but less than 5 using one of those!<br>
+Maybe they threw the weapon into Eagle River and came back while I was knocked out?<br>
+...Iris could have done that. She can drive a snowmobile after all...
+
+-----
+
+Judge:<br>
+Hmmmmmm... Witness. Please, tell us everything you know right away next time.
+
+Bikini:<br>
+Well. I'm not in the best of shape. What with my back and my age, you know.
+
+von Karma:<br>
+Quite... There were indeed snowmobile tracks in front of the Main Gate. Here is a photograph.
+
+Judge:<br>
+A snowmobile, eh... I see. Well, it certainly is an interesting theory...
+
+von Karma:<br>
+The tracks begin in front of Hazakura Temple... ...and run all the way to Dusky Bridge!
+
+{{Color|#0070C0|Tracks Photo added to the Court Record.}}
+
+von Karma:<br>
+...That solves your pesky little problem, yes? The Eagle River's current is quite swift, meaning that it doesn't freeze over in winter. Making it the perfect place to dispose of the murder weapon!
+
+Edgeworth:<br>
+{{Color|#0070C0|(Did she really go to the river to dispose of the murder weapon...?)}}
+
+Judge:<br>
+Mr. Edgeworth! ...Your cross-examination, please.
+
+-----
+
+<center>{{Color|red|Cross Examination}}</center>
+<center>{{Color|#E16935|-- Location of the Weapon --}}</center>
+
+Bikini:<br>
+{{Color|green|I saw the murder at around 11 PM...}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Edgeworth:<br>
+[[File:Holdit.gif]]
+
+Edgeworth:<br>
+...You are sure about the time?
+
+Bikini:<br>
+Yes... I was worried about it, after all.
+
+Judge:<br>
+Why was that?
+
+Bikini:<br>
+Because I have a strong sense of responsibility. Especially at this time of year. The acolyte was being doused in freezing water at the time... I couldn't very well take it easy in the bath all night now, could I? So at 11, I decided to leave Hazakura Temple.
+
+Edgeworth:<br>
+{{Color|#0070C0|(Her estimation of the time seems reliable, at least.)}}
+
+von Karma:<br>
+Please continue, Sister.
+}}
+{{Boxes end}}
+
+Bikini:<br>
+{{Color|green|And after asking that it be reported, I went out to the Main Gate.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Edgeworth:<br>
+[[File:Holdit.gif]]
+
+Edgeworth:<br>
+You asked Phoenix Wright to report the crime, correct?
+
+Bikini:<br>
+Right, right, the one who trampled me.
+
+Edgeworth:<br>
+{{Color|#0070C0|(It seems she is the type to hold a grudge...)}}
+
+Bikini:<br>
+There isn't a phone in the Main Hall, so I sent him to the bridge.
+
+von Karma:<br>
+Phoenix Wright... He didn't even have his cell phone on him?
+
+Edgeworth:<br>
+He had forgotten it at home, apparently.
+
+von Karma:<br>
+What a naïve boy, as always! Not only do I always carry my phone, but I always have my whip in hand, too!
+
+Bikini:<br>
+Anyway, I was really scared... And it was taking him a while to get back... So I thought I'd go out by the Main Gate for a spell.
+}}
+{{Boxes end}}
+
+Bikini:<br>
+{{Color|green|And there... I saw tracks! Tracks that indicated the snowmobile had been used!}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Edgeworth:<br>
+[[File:Holdit.gif]]
+
+Edgeworth:<br>
+As I recall, there was a snowmobile outside the Main Gate when I visited.
+
+Bikini:<br>
+That's it. That's the only one we have. It'll run no matter how much snow falls!
+
+Edgeworth:<br>
+Now, you're certain the snowmobile was there at the Main Gate when you arrived?
+
+Bikini:<br>
+Yes, of course. It was parked in front of the gate.
+
+von Karma:<br>
+So... she had already gone, discarded the murder weapon, and returned by that time.
+
+Edgeworth:<br>
+{{Color|#0070C0|(...I'm not sure if this is really relevant... What should I do...?)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press further
+}}
+
+{{NavBox row
+|
+|
+Edgeworth:<br>
+{{Color|#0070C0|(...I need answers to every possible doubt.)}} The snowmobile in question... Was it still warm at that time?
+
+Bikini:<br>
+Huh? Huh? Huh? Huh? What do you mean? What do you mean?
+
+Judge:<br>
+What do you mean, eh?
+
+von Karma:<br>
+What do you mean, Miles Edgeworth!?
+
+Edgeworth:<br>
+{{Color|#0070C0|(...I'm playing to a slow crowd here.)}} It goes without saying that using a snowmobile will heat its engine. If it was still warm, then it means it was recently used.
+
+Bikini:<br>
+Ah! I see! I never thought of that!
+
+Judge:<br>
+Hmmm, that's right! I overlooked that, too!
+
+von Karma:<br>
+...Of course you did.
+
+Edgeworth:<br>
+Then answer the question please, witness.
+
+Bikini:<br>
+... I don't often go around touching hot engines...
+
+Edgeworth:<br>
+...Hmm.
+
+Bikini:<br>
+However... Now that you mention it... There {{Color|#E16935|wasn't any snow on it}}.
+
+Judge:<br>
+Snow...?
+
+Bikini:<br>
+Yes. For some reason, only the snowmobile wasn't covered in snow...
+
+Edgeworth:<br>
+{{Color|#0070C0|(There wasn't any snow on it!? Curses!)}}
+
+Judge:<br>
+It seems highly likely that the killer did use the snowmobile then, eh!
+
+von Karma:<br>
+How long does it take to get to Dusky Bridge by snowmobile?
+
+''Leads back to cross-examination''
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Stop here
+}}
+
+{{NavBox row
+|
+|
+Edgeworth:<br>
+{{Color|#0070C0|(It looks very likely that the snowmobile is related to this case. I can't help but think that Iris used it... But for what...? I'd better hold off on this... for now.)}}
+
+Judge:<br>
+...Well then, witness.
+
+Judge:<br>
+How long does it take to reach the bridge by snowmobile?
+
+''Leads back to cross-examination''
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+Bikini:<br>
+{{Color|green|It takes 15 minutes to walk to Dusky Bridge, but less than 5 using one of those!}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Edgeworth:<br>
+[[File:Holdit.gif]]
+
+Edgeworth:<br>
+In that case... why didn't you use it yourself? You could've spared yourself some walking.
+
+Bikini:<br>
+Ah! There's a reason for that! Have we got a moment for me to explain?
+
+Judge:<br>
+I think that's why the question was asked in the first place...
+
+Bikini:<br>
+...It was about a month ago. I was driving my beloved little snowmobile, happy as can be. I'd fetched some water and was heading back when I went and crashed into a tree! The tree and my back both went crunch. Just like that. Crunch.
+
+Judge:<br>
+Hmm... Crunch.
+
+Bikini:<br>
+...I haven't been able to find the courage to ride anything since then... Anyway, the killer must have used it!
+}}
+{{Boxes end}}
+
+Bikini:<br>
+{{Color|green|Maybe they threw the weapon into Eagle River and came back while I was knocked out?}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Edgeworth:<br>
+[[File:Holdit.gif]]
+
+Edgeworth:<br>
+Refresh our memory. How long were you knocked out for...?
+
+Bikini:<br>
+Like I said, somewhere between 10 to 20 minutes.
+
+von Karma:<br>
+It's possible to get to the bridge and back in 10 minutes using the snowmobile...
+
+Edgeworth:<br>
+...I have to concede that is more than enough time.
+
+von Karma:<br>
+Is that all you wish to concede, Miles Edgeworth?
+
+Edgeworth:<br>
+...
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Tracks Photo
+}}
+
+{{NavBox row
+|
+|
+Edgeworth:<br>
+[[File:Objection.gif]]
+
+''Leads to:''<br>
+"I admit this photograph proves something."
+}}
+{{Boxes end}}
+
+Bikini:<br>
+{{Color|green|...Iris could have done that. She can drive a snowmobile after all...}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Edgeworth:<br>
+[[File:Holdit.gif]]
+
+Edgeworth:<br>
+While it would have been possible, time-wise... ...one element remains out of place here.
+
+Judge:<br>
+Oh? And what would this mystery element be?
+
+Edgeworth:<br>
+The killer's reasoning, Your Honor. "Why did the killer do all of this?" Why go to the Eagle River to dispose of the murder weapon when there are other methods?
+
+Judge:<br>
+Hmm... Too many unanswered questions! Your response, Ms. von Karma? Waaaaaaaah!
+
+von Karma:<br>
+Turning to me for help over the slightest thing! Why don't you think for yourself once in a while? ...Your Honor.
+
+Judge:<br>
+Whaaaaat!?
+
+Edgeworth:<br>
+{{Color|#0070C0|(She's as over the top as always...)}}
+
+von Karma:<br>
+A-Anyway... Whatever the reason, the fact remains that the defendant could have done this! The murder weapon was disposed of in the river! Another point to me, Miles Edgeworth!
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Tracks Photo
+}}
+
+{{NavBox row
+|
+|
+Edgeworth:<br>
+[[File:Objection.gif]]
+
+''Leads to:''<br>
+"I admit this photograph proves something."
+}}
+{{Boxes end}}
+
+Edgeworth:<br>
+{{Color|#0070C0|(Another mystery to feed the fire... "Was there any reason to go and throw away the murder weapon"...? Luckily, there is surely a problem with this testimony. Now all I have to do is start poking holes in this flawed account...)}}
+
+-----
+
+Edgeworth:<br>
+I admit this photograph proves something. It proves that the snowmobile was used on the night of the murder.
+
+von Karma:<br>
+You've finally accepted the inevitable, it seems... Miles Edgeworth.
+
+Edgeworth:<br>
+However... If what the witness says is true, why is there only {{Color|#E16935|one}} set of tracks?
+
+von Karma:<br>
+What do you mean...?
+
+Edgeworth:<br>
+Iris left Hazakura Temple, threw the weapon into the river, and then returned. If this was the case, then naturally there should be {{Color|#E16935|two}} sets of tracks in the snow! Those from heading out to the bridge, and those from coming back.
+
+Bikini:<br>
+... Ah...! You're right!
+
+von Karma:<br>
+Hmph... You are forgetting one thing, Miles Edgeworth.
+
+Edgeworth:<br>
+...?
+
+von Karma:<br>
+On the night of the murder, it was snowing. The tracks leading to the bridge were {{Color|#E16935|erased by the snowfall}}. This removes your precious contradiction, now doesn't it!
+
+Judge:<br>
+I see! While she was at the river, the snow stopped... ...leaving just the return tracks in the snow.
+
+von Karma:<br>
+What do you have to say now, Miles Edgeworth!
+
+Edgeworth:<br>
+{{Color|#0070C0|(Is there a flaw in her theory...? This idea that {{Color|#E16935|the snowfall covered one set}} of tracks...?)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = It's flawless.
+}}
+
+{{NavBox row
+|
+|
+Edgeworth:<br>
+...The tracks leading to the bridge were covered by the snow.
+
+Edgeworth:<br>
+I do not have any evidence that can dispute this claim.
+
+von Karma:<br>
+...In which case, the rest is simple. Sister. Who was the only person who {{Color|#E16935|could have driven}} the snowmobile that night?
+
+Bikini:<br>
+Well... that would be...!
+
+von Karma:<br>
+...You can't hide it. I already know the answer.
+
+Bikini:<br>
+......... It could only be Iris.
+
+Judge:<br>
+A-And the reason being...!?
+
+Bikini:<br>
+There is only one key for the snowmobile.
+
+von Karma:<br>
+A key... that the defendant is responsible for!
+
+Edgeworth:<br>
+Whaaaaat!?
+
+Judge:<br>
+Order! Order! Now I don't feel like a clueless Puck Bunny! I understand everything! If the defendant did indeed use the snowmobile... ...which means that Iris is most definitely the murder--
+
+Edgeworth:<br>
+[[File:Holdit.gif]]
+
+Edgeworth:<br>
+...Your Honor! Please, wait a moment.
+
+Judge:<br>
+What is it, Mr. Edgeworth?
+
+Edgeworth:<br>
+There is one gaping hole in Ms. von Karma's claim!
+
+Judge:<br>
+... I'm not sure if I care for your response, Mr. Edgeworth. Next time, bring up whatever issues you have earlier. Do you understand!?
+
+Edgeworth:<br>
+Nngh... {{Color|#0070C0|(I should have noticed it sooner...!)}}
+
+''Leads to:''<br>
+"The tracks to the river were covered by snow... What a nice theory."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = There is a contradiction.
+}}
+
+{{NavBox row
+|
+|
+''Leads to:''<br>
+"The tracks to the river were covered by snow... What a nice theory."
+}}
+{{Boxes end}}
+
+Edgeworth:<br>
+The tracks to the river were covered by snow... What a nice theory. However, Ms. von Karma... That is impossible.
+
+von Karma:<br>
+... Would you care to explain... ...why there is a rude index finger currently pointed in my general direction?
+
+Edgeworth:<br>
+...No need. The evidence will do all of the talking for me.
+
+Judge:<br>
+On the night of the murder the killer went to, and returned from, Dusky Bridge... ...in order to dispose of the murder weapon. The outgoing tracks were erased by snow. ...Or so claims Ms. von Karma. Mr. Edgeworth! Present your evidence to the contrary, eh! {{Color|green|Evidence that the outgoing tracks were not covered by snow!}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Weather Data
+}}
+
+{{NavBox row
+|
+|
+Edgeworth:<br>
+[[File:Takethat.gif]]
+
+Edgeworth:<br>
+Witness! Please tell us again what time it was when you witnessed the crime.
+
+Bikini:<br>
+Like I said! It was around 11.
+
+Edgeworth:<br>
+...Of course, this means that the weapon was thrown away after that time, correct? On that note... Please take a look at this data. It is the weather report for Eagle Mountain on the night of the murder.
+
+Judge:<br>
+The... weather report...?
+
+Edgeworth:<br>
+Snow started to fall at 7 PM... But it stopped at around {{Color|#E16935|10:50}}.
+
+von Karma:<br>
+...!
+
+Edgeworth:<br>
+Therefore! When the Sister witnessed the crime at 11 PM... ...the snow had already {{Color|#E16935|stopped falling}}! It is impossible for any tracks made after that time to have been covered up!
+
+von Karma:<br>
+Aaah!
+
+Judge:<br>
+O-Order! Order!
+
+Judge:<br>
+Very well then... It looks like Ms. von Karma's claim has been... snowed in. Waaaaaah!
+
+von Karma:<br>
+...It's too soon to be closing this trial due to snow! Miles Edgeworth! How pathetic of you to rely on the weather of all things!
+
+Edgeworth:<br>
+...
+
+von Karma:<br>
+Answer me this, then! When is a weather report ever correct!?
+
+Judge:<br>
+Ah, no, no no... You've got it all wrong. This isn't a forecast... This is... actual data... Gyaaaaah!
+
+von Karma:<br>
+Forecast, data, all weather reports have some {{Color|#E16935|inaccuracies}}! It may have still been snowing in the vicinity well past 11 PM!
+
+Judge:<br>
+Hmmmm... It's true. We cannot be totally sure, eh!
+
+Edgeworth:<br>
+W-What!? {{Color|#0070C0|(How did she pull that off!?)}}
+
+Judge:<br>
+"It had {{Color|#E16935|stopped snowing}} at Hazakura Temple when the murder took place." ...You need to provide conclusive evidence of this.
+
+Edgeworth:<br>
+{{Color|#0070C0|(I've come this far... There's no turning back now.)}} ...Very well. I, too, cannot allow any doubt to remain concerning this testimony.
+
+von Karma:<br>
+Hah... You can't back down, can you? Such a perfectionist, Miles Edgeworth!
+
+Judge:<br>
+Very well then... Mr. Edgeworth! {{color|green|Where is your evidence that it had already stopped snowing when the victim was killed!?}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Crime Photo
+}}
+
+{{NavBox row
+|
+|
+Edgeworth:<br>
+[[File:Takethat.gif]]
+
+''Leads to:''<br>
+"Ultimately, it all comes down to one point."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present anything else
+}}
+
+{{NavBox row
+|
+|
+Edgeworth:<br>
+[[File:Takethat.gif]]
+
+Judge:<br>
+... Your response, Ms. von Karma?
+
+von Karma:<br>
+It looks like... It is still snowing in your heart, too. Shivering in the cold, you are closing your eyes to the truth...
+
+Edgeworth:<br>
+...!
+
+Judge:<br>
+And to think you just arrived after a long, tiring flight from Germany. That was poetry. Pure poetry.
+
+Edgeworth:<br>
+{{Color|#0070C0|(This evidence is only going to freeze my case solid.)}}
+
+von Karma:<br>
+Respond! Miles Edgeworth.
+
+Edgeworth:<br>
+Even if it is snowing in my heart... At the time of the murder... it had already stopped snowing at Hazakura Temple!
+
+''Leads back to:''<br>
+"Very well then... Mr. Edgeworth!"
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Crime Photo
+}}
+
+{{NavBox row
+|
+|
+Edgeworth:<br>
+[[File:Takethat.gif]]
+
+''Leads to:''<br>
+"Ultimately, it all comes down to one point."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present anything else
+}}
+
+{{NavBox row
+|
+|
+Edgeworth:<br>
+[[File:Takethat.gif]]
+
+Edgeworth:<br>
+Here is the evidence! What do you have to say, Your Honor...?
+
+Judge:<br>
+... ...This reminds me of when I was a little hockey goon in training... When I was a child, I hoped for school to be canceled due to heavy snowfall. Perhaps, Mr. Edgeworth, it would've been better for you had court been snowed in. ...That's all this evidence says to me, in any case.
+
+Edgeworth:<br>
+... Nothing else...?
+
+Judge:<br>
+Nothing else.
+
+von Karma:<br>
+Oh dear... You seem to have missed, Miles Edgeworth.
+
+Edgeworth:<br>
+Nngh...!
+
+Edgeworth:<br>
+{{Color|#0070C0|(According to the witness's testimony, the incident occurred {{Color|#E16935|after 11 PM}}... In which case... ...there has to be evidence that can undeniably prove something doesn't match up!)}}
+
+''Leads back to:''<br>
+"On the night of the murder the killer went to, and returned from, Dusky Bridge..."
+}}
+{{Boxes end}}
+
+Edgeworth:<br>
+Ultimately, it all comes down to one point. That being... Whether or not it was snowing in that {{Color|#E16935|courtyard}} when the victim was stabbed...
+
+von Karma:<br>
+That's right. But proving that is...
+
+Edgeworth:<br>
+Incredibly easy.
+
+von Karma:<br>
+...!
+
+Edgeworth:<br>
+If we want to know whether it was snowing or not, this photo will tell us everything. Of course, I am referring to the photo of the crime scene. As you can see... everything is covered with snow. ...With just {{Color|#E16935|one exception}}.
+
+von Karma:<br>
+And that is...?
+
+Edgeworth:<br>
+The victim herself, {{Color|#E16935|Ms. Elise Deauxnim}}! Why is there no snow on top of her...? The answer is simple! It had stopped snowing when she was killed, that's why!
+
+von Karma:<br>
+Gnnngh!
+
+Edgeworth:<br>
+In other words! If the killer really did go to the Eagle River to dispose of the murder weapon... ...then in this photograph, there should be two sets of tracks!
+
+von Karma:<br>
+Aaaaah!
+
+Judge:<br>
+Order! Order! Just what are you... Gyahaah!
+
+von Karma:<br>
+J-Just what are you suggesting, Miles Edgeworth!?
+
+Edgeworth:<br>
+{{Color|#0070C0|(To be honest... I am not entirely sure myself. But...)}} This is simply what all of the facts point to. That night... someone used the snowmobile to leave Hazakura Temple. From the tracks left, it can be understood that they were heading for Dusky Bridge. At that time... it was still snowing. 
+
+von Karma:<br>
+{{tt|Of course it was. Because those tracks were erased by the snow.|Changed from [Of course it was. Because those tracks were gone.] in the original release}}
+
+Edgeworth:<br>
+Then when this person returned to Hazakura Temple... ...the snow had stopped. Thus, the return tracks remained.
+
+Judge:<br>
+Hmmmmm...
+
+Bikini:<br>
+Can I say something? This all sounds a bit fishy to me...
+
+von Karma:<br>
+...What does, Sister?
+
+Bikini:<br>
+There is only one key for the snowmobile.
+
+Edgeworth:<br>
+...!
+
+von Karma:<br>
+Furthermore, on the night in question, we know that the defendant had it! The key was found in her room after the murder!
+
+Bikini:<br>
+...Which can only mean, that night... Iris used the snowmobile to go to the {{Color|#E16935|Inner Temple}}...
+
+Edgeworth:<br>
+{{Color|#0070C0|(But... Iris said that she {{Color|#E16935|never went there}}... I should probably press on this point some more when I get the chance...)}}
+
+Bikini:<br>
+The snowmobile can't cross the suspension bridge... So, she must have left it on the Hazakura side of the bridge and crossed on foot.
+
+Judge:<br>
+...That sounds right.
+
+Bikini:<br>
+But... What's odd is, when I left Iris and returned to Hazakura Temple... I {{Color|#E16935|didn't see anything}} near Dusky Bridge.
+
+von Karma:<br>
+Y-You must have just failed to see it, Sister.
+
+Bikini:<br>
+Maybe... But when I made it back to Hazakura Temple... ...it was there, by the Main Gate... The snowmobile, I mean. I know what I saw. It was covered in snow, too...
+
+Edgeworth:<br>
+B-But that... isn't possible!
+
+Judge:<br>
+Order! Order! Order in the court! ...What does this all mean?
+
+von Karma:<br>
+...Nngh...
+
+Edgeworth:<br>
+So then what was the snowmobile used for...? It wasn't taken by the defendant when she went to the Inner Temple. If it had been, then the witness {{Color|#E16935|couldn't possibly have seen it by the gate}}. Furthermore... it wasn't used by the killer to dispose of the murder weapon. If that was the case, there should be {{Color|#E16935|two}} sets of tracks in this photo. All we know is this... After it stopped snowing... someone used the snowmobile to return to Hazakura Temple!
+
+Judge:<br>
+Hmmmmmm...
+
+Edgeworth:<br>
+{{Color|#0070C0|(I never thought a simple snowmobile could cause so much trouble...)}}
+
+Judge:<br>
+... {{tt|I think we've learned all we can from this witness...|Changed from [I think we've arrived at this point due to the witness...] in the original release}}
+
+Bikini:<br>
+Yes, yes. I've nothing more to add. I've told you everything -- everything that I know.
+
+Judge:<br>
+{{tt|But then... that still leaves us with the same problem.|Changed from [Well then... That still leaves us with the same problem.] in the original release}} If only there was someone... A witness who could testify to having seen the snowmobile!
+
+Edgeworth:<br>
+{{Color|#0070C0|(A {{Color|#E16935|witness}}, huh...)}}
+
+Judge:<br>
+Was there no one out, walking perhaps, near Dusky Bridge on that night?
+
+Bikini:<br>
+... I don't think that's likely. It was cold enough to freeze your ears off. Only an idiot would go out wandering in that. ...Unless they had something really important to do.
+
+Judge:<br>
+Hmmmm... That's a shame.
+
+Edgeworth:<br>
+{{Color|#0070C0|(Hold on... Something is coming to me... An idiot may well have gone wandering out on that sub-arctic night!)}} ...Your Honor! {{tt|Actually... there just might be one individual who may be of help to us.|Changed from [I actually have an idea... There may be one individual able to help us.] in the original release}}
+
+Judge:<br>
+R-Really!?
+
+von Karma:<br>
+...You know of someone who might have seen the snowmobile on the night of the murder...?
+
+Edgeworth:<br>
+I don't know for sure if he saw it or not... But there are two things about him that do come to mind.
+
+Judge:<br>
+Which are...?
+
+Edgeworth:<br>
+First... that he saw "{{Color|#E16935|something incredible}}" on the night of the murder.
+
+von Karma:<br>
+...And the second being?
+
+Edgeworth:<br>
+This individual that I am thinking of went wandering outside on that cold night... In other words, he is our kind of idiot.
+
+Judge:<br>
+{{Color|green|Mr. Edgeworth! Who is this idiot you're talking aboot!?}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Larry Butz profile
+}}
+
+{{NavBox row
+|
+|
+Edgeworth:<br>
+[[File:Takethat.gif]]
+
+''Leads to:''<br>
+"This guy must be a product of "Jean-Luc de Laduc's Guide To Obnoxious French Painting"..."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present anything else
+}}
+
+{{NavBox row
+|
+|
+Edgeworth:<br>
+[[File:Takethat.gif]]
+
+Judge:<br>
+Just what is the meaning of this, Mr. Edgeworth...? Are you saying that... this is the person who was near Dusky Bridge that night?
+
+Edgeworth:<br>
+I-I did think so, however... Aaah!
+
+von Karma:<br>
+You're the wandering idiot, Miles Edgeworth!
+
+Edgeworth:<br>
+Cool off before you try to take me on again! Ungh...! {{Color|#0070C0|(What was I thinking!? This is the perfect chance to drag {{Color|#E16935|him}} onto the stand!)}}
+
+Judge:<br>
+Hmmmm... Mr. Edgeworth. This individual... Did they really see the snowmobile that night?
+
+''Leads back to:''<br>
+"I don't know for sure if he saw it or not..."
+}}
+{{Boxes end}}
+
+Judge:<br>
+This guy must be a product of "Jean-Luc de Laduc's Guide To Obnoxious French Painting"...
+
+Edgeworth:<br>
+This is Larry Butz... The student of the victim, Elise Deauxnim.
+
+Judge:<br>
+Her student...? Interesting. Why was he wandering on the night of the murder?
+
+Edgeworth:<br>
+T-That's... {{Color|#0070C0|(I could tell them all about his designs for Iris... But it may cost us his credibility as a witness... Before I even call him.)}} He is, after all, an artist. He was, perhaps, searching for something in the snowy scenery that would move him. ...Although I cannot guarantee that this is the reason.
+
+von Karma:<br>
+And so...? This unfortunate, unreliable-looking man... What exactly was it that he saw?
+
+Edgeworth:<br>
+I intend to extract that from him, right here in this courtroom.
+
+Judge:<br>
+Summon this youth as a witness immediately!
+
+von Karma:<br>
+... I have no choice, do I?
+
+Edgeworth:<br>
+I believe he is in the gallery for this trial. It will not take long to summon him.
+
+Judge:<br>
+...Very well.
+
+Edgeworth:<br>
+{{Color|#0070C0|(Larry... You may have escaped me yesterday... But today I'm going to get everything out of you!)}}
+
+Judge:<br>
+...The court will now adjourn for a 20 minute break. Ms. von Karma, please see to preparing the next witness.
+
+von Karma:<br>
+...Understood, Your Honor.
+
+Judge:<br>
+Good... Well then! Court is now in recess!
+
+<div style="text-align: right;">To be continued.</div>
+
+-----
+
+<center>{{Color|green|February 9, 11:15 AM<br>District Court<br>Defendant Lobby No. 1}}</center>
+
+
+Iris:<br>
+Excuse me... Mr. Edgeworth? I'm not really sure what to say...
+
+Edgeworth:<br>
+Iris. We only have 20 minutes. There are two things which I need to ask you before we reconvene.
+
+Iris:<br>
+...Alright. I'll help you any way I can.
+
+Edgeworth:<br>
+First, about that night. You really didn't go to the Inner Temple, correct? The last witness claims to have met and talked with you in the Training Hall. Either you or Sister Bikini... ...is lying.
+
+Iris:<br>
+... Mr. Edgeworth. It is just as I said yesterday. Until the incident occurred... I was in my own room, in Hazakura Temple.
+
+Edgeworth:<br>
+...Very well. The second thing, then. That night, the temple snowmobile was used in between the time Sister Bikini... ...returned to the Main Hall and when she bore witness to the murder. Sometime between 10:30 and 11 PM that night. Were you the one who used the snowmobile?
+
+Iris:<br>
+... There is only one key for the snowmobile. The only person who could have used it... was me.
+
+Edgeworth:<br>
+So it was you...! But... why? ...What made you go out to Dusky Bridge?
+
+Iris:<br>
+... I'm sorry, Mr. Edgeworth.
+
+<center>'''5 PSYCHE-LOCKS'''</center>
+
+
+Edgeworth:<br>
+Iris...
+
+Iris:<br>
+I can't... tell you about that... yet.
+
+Edgeworth:<br>
+"{{Color|#E16935|Yet}}"...?
+
+Iris:<br>
+Not until her safety is confirmed...
+
+Edgeworth:<br>
+Her?
+
+Iris:<br>
+The safety of the acolyte...
+
+Edgeworth:<br>
+{{Color|#0070C0|(The "{{Color|#E16935|acolyte}}", huh... She's must be talking about {{Color|#E16935|Maya}}...)}} ... Iris. Look me in the eye and tell me the truth. Did you kill Elise Deauxnim?
+
+Iris:<br>
+... No matter who or what may come... I could never take a life.
+
+Edgeworth:<br>
+... {{Color|#0070C0|(As I thought... no {{Color|#E16935|Psycholocks}}...)}} ...Very well. It is my job to get to the truth. You'll discover this for yourself soon enough.
+
+-----
+
+<center>{{Color|green|February 9, 11:36 AM<br>District Court<br>Courtroom No. 7}}</center>
+
+
+Judge:<br>
+...Court will now reconvene. Ms. von Karma. Where is the witness...?
+
+von Karma:<br>
+During the break, a man was detained for suspicious behavior in the gallery.
+
+Edgeworth:<br>
+Suspicious behavior...?
+
+von Karma:<br>
+He was sketching something... Very intensely.
+
+Judge:<br>
+Dare I ask what the witness was sketching when he was detained?
+
+von Karma:<br>
+He drew a terrifying woman, armed with a demonic face and a vicious whip.
+
+Judge:<br>
+... I can only presume that his intention was to capture you-- ...Aaaah!
+
+von Karma:<br>
+Anyway, it's time to drag this pathetic excuse for an artist before the court! Laurice Deauxnim! I hope you're ready... Get in here!
+
+Edgeworth:<br>
+{{Color|#0070C0|(It would seem that whip is going to see plenty more use today...)}}
+
+-----
+
+Butz:<br>
+Ouch!
+
+von Karma:<br>
+...Your sketch is in contempt of this court!
+
+Butz:<br>
+H-Hey! I was just artistically rendering... Ou-Ouch!
+
+von Karma:<br>
+You tried to run away from the bailiff who was trying to hand you your subpoena, correct?
+
+Butz:<br>
+L-Look! I'm nothing but a fledgling artist, training out in the mountains! I'm only down here in the city because I ran out of green paint. Well, to use the technical term for the color, "viridian".
+
+Edgeworth:<br>
+...Larry... This isn't an art store, now is it...?
+
+Butz:<br>
+I know! I graduated junior high, OK!? Look. Art is all about working in the fields, isn't it?
+
+Judge:<br>
+Working in the fields...?
+
+Edgeworth:<br>
+I presume he wanted to say "field work"... I hope.
+
+Butz:<br>
+Th-That's it! Thanks, buddy!
+
+Edgeworth:<br>
+{{Color|#0070C0|(It's kind of sad that I was able to understand his mangled train wreck of a sentence...)}}
+
+Butz:<br>
+I just happened to stop in here and found a wonderful new model!
+
+von Karma:<br>
+...
+
+Butz:<br>
+So see!? I've got nothing to do with this trial! At all! I expect all of your faces to be red when you realize this mistake! Bright red! Or, to use the technical term, "crimson lake". ...Ou-Ou-Ouch! Ou-Ou-Ou-Ouch! Ouch!
+
+Judge:<br>
+Ou-Ou-Ou-Ouch! Ouch! Ou-Ouch!
+
+von Karma:<br>
+Stop your pathetic blabbing and testify like a man!
+
+Judge:<br>
+Refrain from whipping me, Ms. von Karma! Cross-whipping is as bad as cross-checking. Witness! That was all your fault! Testify, now!
+
+Butz:<br>
+Waaaah... This is almost too much for me...!
+
+-----
+
+<center>{{Color|blue|Witness Testimony}}</center>
+<center>{{Color|#E16935|-- What I Saw --}}</center>
+
+Butz:<br>
+I was at that lodge out in the mountains, looking up at the stars that night.<br>
+I walked to the bridge a number of times, but...<br>
+I didn't see a s-snowmobile!<br>
+{{tt|I didn't see anyone at the bridge that night either!|Changed from [I didn't meet anyone at the bridge that night!] in the original release}}<br>
+The girl I was waiting for didn't show up... My teacher died on me...<br>
+I'm all alone now. Aren't I, Edgeyyyyy...!?
+
+-----
+
+Judge:<br>
+Witness! Please refrain from talking directly to the lawyers during your testimony!
+
+Butz:<br>
+I-I'm just a nobody! Nothing but a small, worthless man, aren't I!? And why wasn't I asked for my name and occupation... or anything else...!?
+
+Judge:<br>
+... Mr. Edgeworth. This man seems to have quite a severe inferiority complex.
+
+Edgeworth:<br>
+...He's recently been the cause of numerous incidents. I think he's finally realized for himself... ...just how much of a nuisance he has been to other people!
+
+Butz:<br>
+Yeah, that's right! I'm behind everything, every case! Watch out, OK! Just touching me will make you eternally unhappy!
+
+Judge:<br>
+...Well then, let us proceed with the cross-examination. With no touching, thank you. We can delve into other details at a later time.
+
+-----
+
+<center>{{Color|red|Cross Examination}}</center>
+<center>{{Color|#E16935|-- What I Saw --}}</center>
+
+Butz:<br>
+{{Color|green|I was at that lodge out in the mountains, looking up at the stars that night.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Edgeworth:<br>
+[[File:Holdit.gif]]
+
+Edgeworth:<br>
+...
+
+Judge:<br>
+What ever is the matter, Mr. Edgeworth?
+
+Edgeworth:<br>
+This one single statement is so full of contradictions... For a moment there, I thought I was going to collapse.
+
+Judge:<br>
+Hmm...
+
+von Karma:<br>
+So, witness? Any idea as to where these contradictions in your testimony lie? Depending on your answer... I may let my whip have its way.
+
+Butz:<br>
+OK, give me a minute... Well, it was snowing that night so I couldn't possibly have seen the stars. That run-down shack is hardly a "lodge", is it...? And even if the stars could be seen, it isn't like I was there to look at them, right?
+
+Edgeworth:<br>
+...
+
+von Karma:<br>
+See? You can do it if you try.
+
+Butz:<br>
+Heh heh heh... Ou-Ou-Ou-Ouch!
+
+von Karma:<br>
+...There is only one issue here. What you saw at Dusky Bridge.
+}}
+{{Boxes end}}
+
+Butz:<br>
+{{Color|green|I walked to the bridge a number of times, but...}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Edgeworth:<br>
+[[File:Holdit.gif]]
+
+Edgeworth:<br>
+"A number of times"...? How many?
+
+Butz:<br>
+Maybe... five times? I went once every twenty minutes.
+
+Edgeworth:<br>
+Which means... ...you spent almost two hours at Heavenly Hall that night?
+
+Butz:<br>
+You bet! Real love is about waiting with your heart in your hands!
+
+Judge:<br>
+Love, you say...?
+
+Edgeworth:<br>
+It was this man's intention to summon the defendant to the small shack. ...Using this blackmail letter.
+
+Judge:<br>
+B-Blackmail...!?
+
+Butz:<br>
+No, no! That was simply a product of overflowing love... A-Agh!
+
+von Karma:<br>
+You huffy, puffy, loosey-goosey excuse for a whimpering whining wuss of a witness!
+
+Judge:<br>
+So... what did you see? I hope for your sake you saw a snowmobile... You huffy, puffy, loosey-goosey excuse for a whimpering whining wuss of a witness, eh!
+
+Butz:<br>
+Um... well... You see...
+
+Edgeworth:<br>
+{{Color|#0070C0|(Being called those names doesn't seem to bother him at all...)}}
+}}
+{{Boxes end}}
+
+Butz:<br>
+{{Color|green|I didn't see a s-snowmobile!}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Edgeworth:<br>
+[[File:Holdit.gif]]
+
+Edgeworth:<br>
+...Larry! You really didn't see it?
+
+Butz:<br>
+H-H-Hey! No need to hit your desk! I can hear you! ...I didn't see it! I didn't see a s-s-snowmobile!
+
+Edgeworth:<br>
+... Larry. Say "snowmobile" for me, please?
+
+Butz:<br>
+S-S-S-Snowmobile.
+
+Edgeworth:<br>
+If you truly have nothing to hide... ...then why are you stammering like you just flew over a cuckoo's nest!?
+
+Butz:<br>
+Sh-Shut up! W-W-What is this!? I don't know! Don't ask me!
+
+Edgeworth:<br>
+{{Color|#0070C0|(It seems that I'll need to start from a more obvious contradiction. I'm going to strike the blow that will finally get him to spill the beans!)}}
+}}
+{{Boxes end}}
+
+Butz:<br>
+{{tt|{{Color|green|I didn't see anyone at the bridge that night either!}}|Changed from [I didn't meet anyone at the bridge that night!] in the original release}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Edgeworth:<br>
+[[File:Holdit.gif]]
+
+Edgeworth:<br>
+You didn't meet anyone?
+
+Butz:<br>
+That's right. Because I've got nothing to do with this! And I'm just here to buy some viridian paint, OK!? Come on, I expect to see those crimson lake faces! Now!
+
+Judge:<br>
+... It would appear that simply pressing him isn't going to be enough, Mr. Edgeworth.
+
+Edgeworth:<br>
+...Indeed.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Phoenix Wright profile
+}}
+
+{{NavBox row
+|
+|
+Edgeworth:<br>
+[[File:Objection.gif]]
+
+''Leads to:''<br>
+"Larry Butz..."
+}}
+{{Boxes end}}
+
+Edgeworth:<br>
+{{Color|#0070C0|(It seems that he's going to claim to have nothing to do with this to the end. I don't want this guy to cost us any more time... I need to slice through his obvious contradictions and keep things moving along...)}}
+
+-----
+
+Edgeworth:<br>
+Larry Butz... I can understand why you might want to throw your old life away. You're pretty pathetic, and you cause all sorts of trouble...
+
+Butz:<br>
+I'm sorry...!
+
+Edgeworth:<br>
+But... Having realized just how much of a nuisance you have been... ...that could be considered a step in the right direction.
+
+Butz:<br>
+Edgey! Are you... trying to console me?
+
+Judge:<br>
+It certainly doesn't sound that way to me.
+
+Edgeworth:<br>
+However... I cannot forgive you for simply turning away from the incidents you create!
+
+Butz:<br>
+Waaah... You're totally pinning this on me...
+
+Edgeworth:<br>
+...Now then. Let us talk about the night of the murder. Sister Bikini, after seeing the murder take place, asked Phoenix Wright to report it. Thus, he headed for the public phone by the bridge... There, he happened across {{Color|#E16935|a certain nefarious individual}}! You, Larry Butz!
+
+Butz:<br>
+... That's right. Me, in the flesh.
+
+Judge:<br>
+Hmm... Listen carefully, witness. It doesn't matter if you change your name. So long as you remain pretty pathetic, you will continue to cause these incidents! That reality will not change!
+
+Butz:<br>
+B-But...! What do you want me to do, then!?
+
+Edgeworth:<br>
+{{tt|Larry. What you need to change is your inner self. But for now...|Changed from [Larry. What you need to change is your inner self.] in the original release}} "What you saw that night"... {{tt|Testifying truthfully about this one issue is all I need from you.|Changed from [Testify truthfully! That is all you can do for now.] in the original release}}
+
+Butz:<br>
+... Edgey... I... I think... I've finally woken up! ... Well. I guess I could still be sleeping... But anyway! I'll do it! I'll testify! ... Well. I'm not sure this'll go especially well...
+
+Judge:<br>
+I'll ask again, then, witness. What did you see on the night of the murder?
+
+-----
+
+<center>{{Color|blue|Witness Testimony}}</center>
+<center>{{Color|#E16935|-- What I Saw, Pt. 2 --}}</center>
+
+Butz:<br>
+I went to the shack at around 9, so it would have been about 10:30 PM...<br>
+I was lying under my bedding when a white flash almost blinded me!<br>
+I looked out the window... and Dusky Bridge was on fire!<br>
+There was still some thunder, but I went right away to check it out.<br>
+That's when I ran into Nick.
+
+-----
+
+Judge:<br>
+Hmmmm... You certainly saw quite a lot, didn't you?
+
+von Karma:<br>
+So... what happened to the bridge after it caught on fire?
+
+Butz:<br>
+It was like me after a three-day stint chasing a girl... It totally burnt out. Like, almost totally gone. ...I mean, trying to cross the burning remains was what caused Nick to fall.
+
+von Karma:<br>
+W-What did you say!?
+
+Edgeworth:<br>
+{{tt|Oh, don't worry... It's nothing life-threatening. He just caught a cold.|Changed from [Oh, don't worry... nothing life-threatening. He just caught a cold.] in the original release}}
+
+von Karma:<br>
+{{tt|...I never know with that man if he should be called lucky or unlucky...|Changed from [As always, hard to know if he should be called lucky or unlucky...] in the original release}}
+
+Judge:<br>
+Now, Mr. Edgeworth! Please commence your cross-examination.
+
+-----
+
+<center>{{Color|red|Cross Examination}}</center>
+<center>{{Color|#E16935|-- What I Saw, Pt. 2 --}}</center>
+
+Butz:<br>
+{{Color|green|I went to the shack at around 9, so it would have been about 10:30 PM...}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Edgeworth:<br>
+[[File:Holdit.gif]]
+
+Edgeworth:<br>
+What did you do out there in the cold for an hour and a half?
+
+Butz:<br>
+Well, if you really must know... I was busy being excited. I guess.
+
+Judge:<br>
+Hmmmmm... "Excited"? Dare I even ask...?
+
+Butz:<br>
+I set the meeting time as {{Color|#E16935|10:00 PM}}, right? But I couldn't wait. And I thought she might come early, too.
+
+Edgeworth:<br>
+...Well, it appears she didn't come at all, in the end.
+
+von Karma:<br>
+Because they never arranged to meet in the first place, did they?
+
+Butz:<br>
+Shut up! Don't go picking my fond memories apart! Anyway, I was getting a little worried. I thought maybe Iris had lost her way. So every twenty minutes or so, I went out to the bridge. But I didn't see anything particularly suspicious... I didn't have anything else to do, so I went back to the shack to wait for her.
+}}
+{{Boxes end}}
+
+Butz:<br>
+{{Color|green|I was lying under my bedding when a white flash almost blinded me!}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Edgeworth:<br>
+[[File:Holdit.gif]]
+
+Edgeworth:<br>
+This "light" was, of course...
+
+Butz:<br>
+Lightning. Like... KERPOW! Like a slap from Naomi, honestly! A big bada-boom! Hagaaaaah!
+
+von Karma:<br>
+...Or a little like that?
+
+Butz:<br>
+Waaah! That's more like a punch from Miranda!
+
+Judge:<br>
+Witness, did you actually see the lightning hit the bridge?
+
+Butz:<br>
+Well, I was a bit startled by the flash of light, so...
+}}
+{{Boxes end}}
+
+Butz:<br>
+{{Color|green|I looked out the window... and Dusky Bridge was on fire!}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Edgeworth:<br>
+[[File:Holdit.gif]]
+
+Edgeworth:<br>
+Seeing that, what did you do?
+
+Butz:<br>
+What do you think!? I was burning up as well! From the fire in my heart!
+
+von Karma:<br>
+And that's why you went to take a look at the bridge?
+
+Butz:<br>
+Well. To be honest... It was freezing cold, so at first I thought, "Forget it. I'm not leaving my covers." But it had pretty much stopped snowing... So, I dunno, I changed my mind.
+
+Judge:<br>
+Hmmmmmm. I'm not sure I care for the "forget it" attitude you had at first, witness.
+}}
+{{Boxes end}}
+
+Butz:<br>
+{{Color|green|There was still some thunder, but I went right away to check it out.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Edgeworth:<br>
+[[File:Holdit.gif]]
+
+Edgeworth:<br>
+You said "right away"... But exactly how long after the strike was that?
+
+Butz:<br>
+Hmm... The lightning fell, and then the bridge caught on fire... Maybe around five minutes? I mean. I suddenly thought, "Gotta go check this out!"
+
+von Karma:<br>
+How far is this small shack you were in from the bridge?
+
+Butz:<br>
+Hold on... Well, it had pretty much stopped snowing... I guess about a five-minute walk?
+
+Edgeworth:<br>
+And how did Dusky Bridge look when you got there?
+
+Butz:<br>
+Like I had recovered a piece of my childhood. I mean, not even the bonfires kids make during school camping trips can compare!
+
+Edgeworth:<br>
+{{Color|#0070C0|(...Well? Should I press him for a little more info?)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Not right now.
+}}
+
+{{NavBox row
+|
+|
+Edgeworth:<br>
+{{Color|#0070C0|(I don't think we can expect any more relevant information... Probably best to turn to other leads.)}}
+
+Judge:<br>
+...Witness. Please continue your testimony.
+
+''Leads back to cross-examination''
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Why didn't you call anyone?
+}}
+
+{{NavBox row
+|
+|
+Edgeworth:<br>
+...Larry. Let me ask you one thing.
+
+Butz:<br>
+What is it, Edgey? What's with the serious face?
+
+Edgeworth:<br>
+Why didn't you call anyone?
+
+Butz:<br>
+{{tt|Huh? What do you mean?|Changed from [Eh? What do you mean?] in the original release}}
+
+Edgeworth:<br>
+Normally... when faced with a "towering inferno", one would try and tell someone. There is a public phone right by Dusky Bridge, correct?
+
+Butz:<br>
+... Well, of course I thought of doing that.
+
+Judge:<br>
+So then... let's hear why you didn't!
+
+Butz:<br>
+H-Huh? Yeah, OK. A reason... My reason... It isn't that I didn't try to tell anyone... I just didn't have time to, OK?
+
+''Changes statement from "That's when I ran into Nick." or "I thought I'd never get another chance to see something so big burning!" to "I arrived at the bridge, and Nick showed up less than a minute later."''
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Why did you go to the bridge?
+}}
+
+{{NavBox row
+|
+|
+Edgeworth:<br>
+So you suddenly thought to "check out" the bridge...? Does this mean that you initially had no intention of doing so?
+
+Butz:<br>
+W-Well... Yeah, I guess it does... It was really cold... I didn't really want to go out there.
+
+Edgeworth:<br>
+If that's the case... Why did you change your mind? I would like to hear your reasoning.
+
+Judge:<br>
+In which case... please give testimony to that effect, witness!
+
+Butz:<br>
+M-My reasoning... OK... Reasoning, is it...?
+
+''Changes statement from "That's when I ran into Nick." or "I arrived at the bridge, and Nick showed up less than a minute later." to "I thought I'd never get another chance to see something so big burning!"''
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+Butz:<br>
+{{Color|green|That's when I ran into Nick.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Edgeworth:<br>
+[[File:Holdit.gif]]
+
+Edgeworth:<br>
+How did Phoenix Wright look when you met him?
+
+Butz:<br>
+Hmm... He looked like a beaten up mule. He was dead tired. I mean, he had run all the way from Hazakura Temple. He simply stood, staring at me, breathing hard for a moment.
+
+von Karma:<br>
+How far is it to Hazakura Temple from the bridge?
+
+Butz:<br>
+On his legs... a 15 minute run, I'd say.
+
+Judge:<br>
+...And that's when the murder was reported?
+
+Butz:<br>
+That's right! And then he took a fall from the bridge!
+}}
+{{Boxes end}}
+
+Butz:<br>
+{{Color|green|I arrived at the bridge, and Nick showed up less than a minute later.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Edgeworth:<br>
+[[File:Holdit.gif]]
+
+Edgeworth:<br>
+You claim to have arrived at the bridge at the same time as Wright?
+
+Butz:<br>
+Y-Yeah! I thought, "I'd better tell someone about this." But then Nick came up yelling about murder! It totally made me forget about the bridge. The fire was pretty much out by then, anyway.
+
+Edgeworth:<br>
+{{Color|#0070C0|(What's this feeling...? I suddenly have a terrible case of unease...!)}}
+
+von Karma:<br>
+It was after contacting the police that Phoenix Wright fell from the bridge, correct?
+
+Butz:<br>
+Yeah. That's pretty much it. More or less.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Weather Data
+}}
+
+{{NavBox row
+|
+|
+Edgeworth:<br>
+[[File:Objection.gif]]
+
+''Leads to:''<br>
+"Your very existence being a contradiction, I'm not sure if you can grasp this or not..."
+}}
+{{Boxes end}}
+
+Butz:<br>
+{{Color|green|I thought I'd never get another chance to see something so big burning!}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Edgeworth:<br>
+[[File:Holdit.gif]]
+
+Edgeworth:<br>
+...So you decided to go and see what was happening?
+
+Butz:<br>
+That's right! We're talking about a massive suspension bridge burning to high heaven! That's not something you see every day. A real spec... specule... ... Like, really special?
+
+Edgeworth:<br>
+{{Color|#0070C0|(Can we really trust a witness who is unable to pronounce "spectacle"?)}}
+
+Judge:<br>
+Life seems to love hitting this poor witness below the belt...
+
+Butz:<br>
+Well, my motto is to "hit life back as hard as I can." A-Agah!
+
+von Karma:<br>
+...I'll give you a few hits too, if you'd like. With my whip.
+}}
+{{Boxes end}}
+
+Edgeworth:<br>
+{{Color|#0070C0|(...He told me about the burning bridge yesterday. But there's still something that doesn't quite fit... It looks like... ...despite his change of heart, Larry still isn't telling us the whole truth.)}}
+
+-----
+
+Edgeworth:<br>
+Your very existence being a contradiction, I'm not sure if you can grasp this or not...
+
+Butz:<br>
+What the hey, Edgey!? You make me sound like some sort of alien!
+
+Edgeworth:<br>
+But your testimony is conclusively contradictory. The problem here... is {{Color|#E16935|time}}.
+
+Butz:<br>
+I've never been the best timekeeper, you know. "Three minutes after Billy leaves on foot, you follow him on your bicycle. How long does it take for you to catch up with him?" Terrible at those.
+
+Edgeworth:<br>
+...This is much more simple. You saw the lightning strike Dusky Bridge... ...and immediately went to see what had happened. ...Is this correct?
+
+Butz:<br>
+Yeah... Well, I wasted about five minutes first, but more or less.
+
+Edgeworth:<br>
+...I have the weather data from the night of the murder here. According to this, the lightning fell at {{Color|#E16935|10:45 PM}}. You say it takes {{Color|#E16935|less than five minutes}} from the shack to Dusky Bridge. Meaning you probably got there at around {{Color|#E16935|11 PM}}.
+
+Butz:<br>
+...That all sounds about right, I guess. And then Nick showed up and did his falling act.
+
+Edgeworth:<br>
+That is impossible.
+
+von Karma:<br>
+...What do you mean?
+
+Edgeworth:<br>
+11 PM is {{Color|#E16935|when the murder occurred}} in Hazakura Temple. Thus... Wright was still there, in the {{Color|#E16935|courtyard}}. There is no way that Larry could have encountered him at Dusky Bridge at that time!
+
+von Karma:<br>
+...!
+
+Butz:<br>
+Ah! Excuse me! I-I have an {{Color|#E16935|objection}}!
+
+Judge:<br>
+You do?
+
+Butz:<br>
+Edgey! How many times do I have to say this!? I'm not Larry! I'm Laurice Deauxnim! Gyaaah!
+
+von Karma:<br>
+...It has not been proven that the murder occurred at 11 PM. The Sister only said, "around 11". ...In which case! It could have been earlier than that!
+
+Edgeworth:<br>
+...Watch your footing there, Ms. Franziska von Karma. The slope ahead is slippery! For there is still no way that Wright could have been at Dusky Bridge at 11 PM!
+
+von Karma:<br>
+And why not!?
+
+Edgeworth:<br>
+It is clearly written here in the weather data report. It took {{Color|#E16935|around 30 minutes}} for the bridge to burn out. Therefore! The bridge must have been burning until at least {{Color|#E16935|11:15 PM}}!
+
+Judge:<br>
+Which means... what, exactly?
+
+Edgeworth:<br>
+Wright {{Color|#E16935|did not see}} the bridge as it was burning that night. {{tt|In fact, he did not arrive on the scene until after the flames had died down!|Changed from [He did not arrive there until after the flames had died down!] in the original release; extra space between [had] and [died] in the Trilogy release}} ...Larry! You arrived at the bridge at {{Color|#E16935|11 PM}}. {{tt|But Wright did not make it there until {{Color|#E16935|at least 11:15}}...|Changed from [Wright did not make it there until at least 11:15...] in the original release}} {{tt|I suggest you to stop hiding things and just tell us the whole truth. Now, then...|Changed from [Are you still trying to hide something from us!?] in the original release}} What happened during these {{Color|#E16935|missing 15 minutes}}!?
+
+Butz:<br>
+Urk... {{tt|I... I feel like I just got brutally woken up by toilet splashback...|Changed from [I... I feel like I just woke up...] in the original release}} I guess I was still sleeping after all! Ha ha ha! Pinch me!
+
+Judge:<br>
+Order! Order! Order! Ordaaaaaaaaagh!
+
+von Karma:<br>
+...So there was a missing 15 minutes prior to meeting Phoenix Wright. I hardly see that as much of a problem!
+
+Butz:<br>
+Yeah! Not much of a problem at all!
+
+Edgeworth:<br>
+Really...? The bridge is burning before your eyes, and there is a phone right next to it. Why, then, did you not report the accident?
+
+Judge:<br>
+{{tt|Yes, witness! Why didn't you!? Were you there simply to watch the bridge burn?|Changed from [Did you simply... watch the bridge burn?] in the original release}}
+
+Edgeworth:<br>
+{{tt|And therein lies the problem.|Changed from [That is the problem here...] in the original release}} {{tt|For even after the bridge had {{Color|#E16935|burnt out}}, he was still there!|Changed from [Even after the bridge burnt out, he was still there!] in the original release}} {{tt|Staring into space, this witness didn't even attempt to fulfill his civic duty!|Changed from [He simply stood there and didn't report anything.] in the original release}}
+
+von Karma:<br>
+Th-That's what it sounds like...
+
+Edgeworth:<br>
+{{tt|Ah, but this is Larry we are talking about, and even he is incapable of being so stupid.|Changed from [This might be Larry we are talking about, but even he is incapable of being so stupid.] in the original release}} {{tt|Which means there has to be a {{Color|#E16935|reason}} for his inaction!|Changed from [There has to be a reason for his inaction!] in the original release}}
+
+Butz:<br>
+... Edgey... I think it's about time I got serious with you, dude.
+
+Edgeworth:<br>
+...Just as I thought, you've been playing with us all this time.
+
+Butz:<br>
+Listen... I'm... I'm going to tell you everything! Are you sure you want to hear it all!?
+
+Edgeworth:<br>
+Y-Yes...
+
+Butz:<br>
+I may reeeeally say it this time! Everything! Kahaah!
+
+von Karma:<br>
+...Then say it!
+
+Judge:<br>
+Very well... I have a terribly bad feeling aboot this; however... ...let's have the witness finally give us the whole truth. Now... for this 15 minute gap, what where you doing, witness!?
+
+-----
+
+<center>{{Color|blue|Witness Testimony}}</center>
+<center>{{Color|#E16935|-- The Missing 15 Minutes --}}</center>
+
+Butz:<br>
+I'm a Deauxnim. I'm an artist! What do you think I was doing?<br>
+Sketching! In front of the bridge! I was whipped up into a frenzy of art!<br>
+The shock and awe that I was feeling... I transferred it all directly onto the page!<br>
+...Before I realized it, the flames had gone out and then he came running up.<br>
+
+-----
+
+Judge:<br>
+Hmmmmm... I suppose artists can be strange folk...
+
+Butz:<br>
+That's right! I'm willing to sacrifice everything in order to draw the perfect sketch!
+
+Edgeworth:<br>
+{{Color|#0070C0|(...Including the truth, from the sound of it!)}}
+
+Judge:<br>
+Mr. Edgeworth. Has this removed the last of your doubts?
+
+Edgeworth:<br>
+Not at all, Your Honor. One very large doubt still remains.
+
+Judge:<br>
+And what would that be?
+
+Edgeworth:<br>
+This is a surprisingly believable story, especially considering the source... So why did he think he needed to hide it from us until now? I intend to drag the reason out of him!
+
+Butz:<br>
+Hah ha ha! You'll regret this, Edgey!
+
+-----
+
+<center>{{Color|red|Cross Examination}}</center>
+<center>{{Color|#E16935|-- The Missing 15 Minutes --}}</center>
+
+Butz:<br>
+{{Color|green|I'm a Deauxnim. I'm an artist! What do you think I was doing?}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Edgeworth:<br>
+[[File:Holdit.gif]]
+
+Edgeworth:<br>
+Tell us, Larry...
+
+Butz:<br>
+My name is Laurice! Get it right! Mistakes like that are what keep you from being popular with the ladies like I am!
+
+Judge:<br>
+... Just who exactly are you!?
+
+Butz:<br>
+I'm Laurice Deauxnim! Apprentice extraordinaire!
+
+Edgeworth:<br>
+That's what he calls himself, in any case.
+
+Judge:<br>
+...Then you are... an artist?
+
+Butz:<br>
+Of course! I'm an artist, the real thing!
+
+Edgeworth:<br>
+Yet again, that's what he calls himself.
+
+von Karma:<br>
+...Names mean nothing. There is only one issue I care to discuss. What were you doing?
+
+Edgeworth:<br>
+{{Color|#0070C0|(That is a very big issue, indeed.)}}
+}}
+{{Boxes end}}
+
+Butz:<br>
+{{Color|green|Sketching! In front of the bridge! I was whipped up into a frenzy of art!}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Edgeworth:<br>
+[[File:Holdit.gif]]
+
+Edgeworth:<br>
+S-Sketching!? The burning bridge?
+
+Butz:<br>
+The burning bridge and everything that came with it!
+
+Edgeworth:<br>
+... What? "Came with it"...?
+
+Butz:<br>
+You want to hear this from my lips, do you, Edgey!? Y-You'll regret this! That sketch of mine is... Gaaah!
+
+von Karma:<br>
+...Enough. Just take that ridiculous sketch of yours out already, witness!
+
+Butz:<br>
+... W-W-W-What are you talking about? I don't know what you mean!
+
+Judge:<br>
+That does indeed appear to be the fastest solution. ...I'll leave it to you, Mr. Edgeworth.
+
+Edgeworth:<br>
+{{Color|#0070C0|(What should I do...? I've got a terrible feeling that the instant this sketch is revealed... ...the entire world may be changed by what is depicted there...!)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Leave it alone
+}}
+
+{{NavBox row
+|
+|
+Edgeworth:<br>
+...I cannot recommend looking at the sketch. His "works of art" are a force of nature best measured on the Richter scale.
+
+Butz:<br>
+That's right! They'll shake your heart to pieces!
+
+Judge:<br>
+Hmmmm... This courtroom has yet to meet earthquake standards! I think we'd better pass! ...In which case, let us turn to other leads.
+
+''Leads back to cross-examination''
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Look at the sketch
+}}
+
+{{NavBox row
+|
+|
+Edgeworth:<br>
+...Larry. I wonder if you could show us your sketch. Please?
+
+Butz:<br>
+... Well, well... Even I couldn't have imagined it'd turn out like this.
+
+Edgeworth:<br>
+...Imagined what?
+
+Butz:<br>
+That Laurice Deauxnim's debut would take place here, today, like this! Ou-Ou-Ou-Ou-Ouch!
+
+von Karma:<br>
+Show it! Now!
+
+Butz:<br>
+OK... But steel yourselves! This... is the world of Laurice Deauxnim!
+
+Judge:<br>
+... Ah. Um... Well... So this... this is Dusky Bridge, correct? Q-Quite a large bridge, isn't it? Your response, Ms. von Karma?
+
+von Karma:<br>
+Y-Yes, well... I-It's a better drawing than I expected.
+
+Butz:<br>
+Isn't it? Isn't it? I struggled to reproduce those flames. I really did!
+
+Judge:<br>
+...Yes, I'm sure you did. ...
+
+von Karma:<br>
+......
+
+Butz:<br>
+......
+
+Edgeworth:<br>
+{{Color|#0070C0|(Nngh... This is going to get ugly... No one has the bravery to bring it up, it seems... This... mysterious flying object...)}} ...Larry.
+
+Butz:<br>
+What?
+
+Edgeworth:<br>
+The burning bridge is fine. But... What is that unfortunate looking figure...?
+
+Butz:<br>
+Ah. You spotted that? I thought you might.
+
+Edgeworth:<br>
+However much I might want to ignore it... I can't.
+
+Butz:<br>
+It's Iris, of course! Iris! I wish she'd take better care of herself. We have to plan for our future, you know! What would've happened to her if she had injured herself flying like that...?
+
+Edgeworth:<br>
+... Larry, please. Answer this next question honestly.
+
+Butz:<br>
+OK.
+
+Edgeworth:<br>
+Are you REALLY claiming to have seen this? Are you claiming to have seen the silhouette of the defendant... ...flying over a bridge that was engulfed in flames...?
+
+Butz:<br>
+Yep. That's what I saw. That's why I drew it! I'm an artist! A real artist!
+
+Edgeworth:<br>
+Are...!
+
+von Karma:<br>
+You...!
+
+Judge:<br>
+High! The girl... She's really high up in this picture!
+
+-----
+
+Judge:<br>
+Uwaaah! What was that for!?
+
+von Karma:<br>
+...This is all a bad dream. I was hitting you on the cheek to test that theory!
+
+Judge:<br>
+Please whip your own cheek from now on if you wish to test your wild theories! A-Anyway! No court of law will ever acknowledge... ...that p-p-people can f-f-fly!
+
+von Karma:<br>
+...Actually, there is some precedent for this.
+
+Butz:<br>
+She was flying pretty high, my sweet Iris. She was about 30 feet above the bridge, at least! It was really something to see!
+
+Judge:<br>
+Th-This has to be some kind of m-m-mistake! ...Mr. Edgeworth, please bring the witness back down to earth!
+
+Edgeworth:<br>
+What? Me...!?
+
+Judge:<br>
+This witness is your friend, is he not?
+
+von Karma:<br>
+"Accessory to foolishness..." ...Miles Edgeworth.
+
+Judge:<br>
+Let us get back to the cross-examination! By force, if necessary! Mr. Edgeworth, I expect you to expose the obvious contradiction here!
+
+Edgeworth:<br>
+Y-Yes, Your Honor... {{Color|#0070C0|(Looks like I've got another reason to remember this moron...)}}
+
+Butz:<br>
+...Well, what did you think of my debut piece?
+
+Judge:<br>
+Get that thing away from me!
+
+{{Color|#0070C0|Larry's Sketch added to the Court Record.}}
+
+Judge:<br>
+Now, hurry up and cross-examine him!
+
+''Adds statement "I saw Iris flying! Her white hood fluttering!"''
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press (after adding statement)
+}}
+
+{{NavBox row
+|
+|
+Edgeworth:<br>
+[[File:Holdit.gif]]
+
+Edgeworth:<br>
+...Could the reason you were so excited be...?
+
+Butz:<br>
+What do you think!? My girlfriend was flying through the sky! Almost 30 feet above the bridge! I felt like I might start flying myself.
+
+Edgeworth:<br>
+{{Color|#0070C0|(If only you'd be so kind as to fly out of all of our lives...!)}}
+
+Butz:<br>
+Anyway! I completely lost myself when I was drawing this scene!
+}}
+{{Boxes end}}
+
+Butz:<br>
+{{Color|green|I saw Iris flying! Her white hood fluttering!}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Edgeworth:<br>
+[[File:Holdit.gif]]
+
+Edgeworth:<br>
+Just where did you see this sight from!?
+
+Butz:<br>
+Hey! No need to shout... When I was lying in bed in that run-down shack... The crack of the lightning bolt made me realize that the bridge was burning. I just watched it for a while from there, thinking how nicely it was burning! Then after about five minutes, I saw it.
+
+von Karma:<br>
+The defendant "flying"...?
+
+Butz:<br>
+That's right! That's when I decided to go to the bridge!
+
+Judge:<br>
+...I see. That all makes sense. Aside from the sketch itself...
+
+Edgeworth:<br>
+{{Color|#0070C0|(Yes... This sketch doesn't make any sense... I just need to convince the artist that his work is ludicrous.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Iris's Hood
+}}
+
+{{NavBox row
+|
+|
+Edgeworth:<br>
+[[File:Objection.gif]]
+
+''Leads to:''<br>
+"Larry. What did you really see that night...?"
+}}
+{{Boxes end}}
+
+Butz:<br>
+{{Color|green|The shock and awe that I was feeling... I transferred it all directly onto the page!}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Edgeworth:<br>
+[[File:Holdit.gif]]
+
+Edgeworth:<br>
+The burning bridge moved you that much, did it? ...I find that hard to believe.
+
+Butz:<br>
+You moron, Edgey! You don't understand me at all! If I see an abandoned cat, I find myself passing by it with tears in my eyes! I am a man overflowing with irresponsible kindness! And I use my irresponsible kindness to fill the pages of my notebook!
+
+von Karma:<br>
+An artist, using a notebook... It's so pathetic, it makes me want to cry myself. I command you to go buy at least a proper sketch pad!
+
+Butz:<br>
+W-W-What has that got to do with anything!?
+
+Judge:<br>
+I'm not sure if I care for an artist using a notebook for sketching. Proceed, witness.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press (after adding statement)
+}}
+
+{{NavBox row
+|
+|
+Edgeworth:<br>
+[[File:Holdit.gif]]
+
+Edgeworth:<br>
+You transfered everything "directly onto the page"...? And that is this sketch here?
+
+Butz:<br>
+Yep! Sensational, isn't it? Or should that be scandalous? ...It put my mind at ease, anyway.
+
+von Karma:<br>
+It did?
+
+Butz:<br>
+That's right! The reason she didn't come to me, even though I waited for her... ...Was because she was trapped on the other side of the bridge!
+
+Judge:<br>
+...
+
+Butz:<br>
+Could it be that Iris... ...undertook that dangerous, despereate flight in order to reach me...!? That's gotta be it! Alright! Go, me! Nice ooooooouch!
+
+von Karma:<br>
+...Continue. Please.
+}}
+{{Boxes end}}
+
+Butz:<br>
+{{Color|green|...Before I realized it, the flames had gone out and then he came running up.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Edgeworth:<br>
+[[File:Holdit.gif]]
+
+Edgeworth:<br>
+You forgot the passage of time to that extent, did you?
+
+Butz:<br>
+Well... Once I get caught up in something, I tend to forget everything else...
+
+Edgeworth:<br>
+{{Color|#0070C0|(That's true... He's always  been that way. I guess he's not lying about that, at least.)}}
+
+von Karma:<br>
+Phoenix Wright appeared on the scene after 11:15... If he was drawing until then, that dispels all doubts.
+
+Judge:<br>
+Aside from doubts of his humanity, eh...
+}}
+{{Boxes end}}
+
+Edgeworth:<br>
+{{Color|#0070C0|(There is a {{Color|#E16935|big clue}} waiting for me in this cross-examination... This testimony does nothing less than mock the court... But I am sure that there is a vital kernel of {{Color|#E16935|truth}} hidden in it somewhere!)}}
+
+-----
+
+Edgeworth:<br>
+Larry. What did you really see that night...? Not that I particularly care.
+
+Butz:<br>
+In your position, that's just being irresponsible! I... I drew exactly what I saw! I'll give you a whole dollar that it's the truth!
+
+Edgeworth:<br>
+If that is truly the case... Then there is one thing that we can say for certain.
+
+Judge:<br>
+What might that be...?
+
+Edgeworth:<br>
+That the person who flew over the bridge... ...could not have been the defendant, Iris!
+
+Butz:<br>
+W-W-What!? What do you mean? I don't understand!? Uwaaagh!
+
+von Karma:<br>
+A foolhardy folly of a foolish statement by an equally foolishly foolhardy fool. How, exactly, can you make this claim?
+
+Edgeworth:<br>
+...Tell us, Larry. According to this picture... ...the individual whom you say you saw was wearing a hood. Correct?
+
+Butz:<br>
+Of course she was! That run-down shack is quite a way from the bridge... The hood is what told me that this floating angel was my Iris! The hood is my darling Iris! And Iris is my darling hood! Waaah!
+
+von Karma:<br>
+It seems there are bigger fools in this world than the one at the defense's bench.
+
+Edgeworth:<br>
+...Larry, there's something you need to be made aware of. On the night of the murder... Iris wasn't wearing her hood. She had given it to Wright as a gift! Are you going to change your story now? Perhaps suggest it was Wright who took flight!?
+
+Butz:<br>
+W-What are you talking about!?
+
+Edgeworth:<br>
+...I think you understand what I mean just fine.
+
+Butz:<br>
+Why...? Why did Nick have Iris's hood!?
+
+Edgeworth:<br>
+{{tt|What...?|Changed from [Eh...?] in the original release}}
+
+Butz:<br>
+Edgey! What's going on with Iris and Nick!? Why you, Niiiiiick! You dooooooog!
+
+-----
+
+Judge:<br>
+I do believe... ...that this unbelievably mysterious sketch... ...is destined to disappear, discredited and discarded. Straight into the garbage.
+
+Butz:<br>
+...Hah... Hah ha ha ha ha ha ha ha! Hah ha ha ha ha ha ha ha! Hagaaah!
+
+von Karma:<br>
+...What is it now, witness?
+
+Butz:<br>
+It feels like... I've been waiting 25 years for this very day to come! Edgey! Today is the day I get to completely stupefy you!
+
+Edgeworth:<br>
+W-What...!?
+
+Judge:<br>
+What is the meaning of your outburst, witness!?
+
+Butz:<br>
+...I hate to have to do this, but I have some {{Color|#E16935|definitive evidence}}.
+
+Edgeworth:<br>
+"Definitive"...?
+
+von Karma:<br>
+"Evidence"...?
+
+Butz:<br>
+Iris did indeed come flying over the burning bridge! And I, Laurice Deauxnim... ...shall prove it!
+
+Judge:<br>
+I didn't expect to ask this again... But we shall be needing your testimony once again. Tell us anything you know concerning the defendant as depicted in this sketch... And show us your evidence that this nightmare was actually a reality!
+
+Butz:<br>
+...OK. I hope you're ready, Edgey! Because I'm going to feed you a whopping serving of pain!
+
+Edgeworth:<br>
+{{Color|#0070C0|(...You've been serving us a whopping serving of pain this whole time. Trust me.)}}
+
+-----
+
+<center>{{Color|blue|Witness Testimony}}</center>
+<center>{{Color|#E16935|-- Proof That Iris Flew! --}}</center>
+
+Butz:<br>
+When I reached Dusky Bridge she was already gone...<br>
+I was so worried! So I frantically searched all over for her!<br>
+That led to me finding a beautiful {{Color|#E16935|crystal sphere}}, half-buried in the snow!<br>
+I'm sure that Iris was simply wearing a spare hood.<br>
+After all, no one else could have lost a crystal sphere that night.<br>
+
+-----
+
+Judge:<br>
+A c-crystal sphere...!?
+
+Butz:<br>
+This one. Pretty, isn't it? But finders keepers!
+
+von Karma:<br>
+That sphere... Where did you find it?
+
+Butz:<br>
+Let me see... Around here, somewhere? Looks about right.
+
+Edgeworth:<br>
+And it was half-buried in the snow...?
+
+Butz:<br>
+It had pretty much stopped snowing by then... But there was still some falling as I walked to the bridge.
+
+Judge:<br>
+Hmmmm... The court accepts this crystal sphere!
+
+Butz:<br>
+...That's mine, OK!? I want it back afterward!
+
+Judge:<br>
+{{tt|Hmm... There's something on it...|Changed from [There's something on it, isn't there...] in the original release}}
+
+von Karma:<br>
+...?
+
+Judge:<br>
+{{tt|Oh my... It's blood!|Changed from [Oh my... It's a blood stain!] in the original release}}
+
+Edgeworth:<br>
+{{tt|{{Color|#0070C0|(What!? {{Color|#E16935|Blood}}...!?)}}|Changed from [What!? A blood stain...!?] in the original release}}
+
+{{Color|#0070C0|Crystal Sphere added to the Court Record.}}
+
+Butz:<br>
+You ready, Edgey!? By tomorrow morning, you'll be calling me "Master Larry"! Yeah, I like the sound of that! No one's going to push me around anymore!
+
+Edgeworth:<br>
+{{Color|#0070C0|(...Didn't you want to be called "Laurice Deauxnim" only a few minutes ago!?)}}
+
+-----
+
+<center>{{Color|red|Cross Examination}}</center>
+<center>{{Color|#E16935|-- Proof That Iris Flew! --}}</center>
+
+Butz:<br>
+{{Color|green|When I reached Dusky Bridge she was already gone...}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Edgeworth:<br>
+[[File:Holdit.gif]]
+
+Edgeworth:<br>
+...So, you went to the burning bridge?
+
+Butz:<br>
+That's right! To meet Iris! She actually flew to get to me! The least I could do was meet her halfway!
+
+Judge:<br>
+But... the defendant was not at the bridge when you got there, you say?
+
+Butz:<br>
+I guess she went back to Hazakura Temple. She's a girl, after all. She must have wanted to look her best.
+
+Edgeworth:<br>
+{{Color|#0070C0|(It must be lovely to live in the fantasyland of Larry's mind... Actually, it's so depressing that I can't even work up the energy to point...)}}
+
+Judge:<br>
+So... what did you do next?
+}}
+{{Boxes end}}
+
+Butz:<br>
+{{Color|green|I was so worried! So I frantically searched all over for her!}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Edgeworth:<br>
+[[File:Holdit.gif]]
+
+Edgeworth:<br>
+So you searched all over for her?
+
+Butz:<br>
+She was flying pretty high, you know. I thought maybe she slipped on her landing and got hurt. Hey! It was more than possible! Also, when I headed out to the shack the first time, I was snacking on a banana. I was pretty sure I threw the peel away somewhere around there, so, you know...
+
+Edgeworth:<br>
+... {{Color|#0070C0|(Can one guy really be this stupid?)}} So, did you find any signs of her so-called "landing"?
+
+Butz:<br>
+Hmm... I don't really remember. I kept on falling over myself, and kinda lost it for a while there.
+
+Judge:<br>
+You... fell over yourself?
+
+Butz:<br>
+Yeah. The snow was deep, and there was even a banana peel out there!
+
+Edgeworth:<br>
+... {{Color|#0070C0|(Yup. There's stupid, and then there's Larry Butz.)}}
+
+Judge:<br>
+The short of it is that you didn't find any signs of her "landing", correct? Then what happened next?
+}}
+{{Boxes end}}
+
+Butz:<br>
+{{Color|green|That led to me finding a beautiful crystal sphere, half-buried in the snow!}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Edgeworth:<br>
+[[File:Holdit.gif]]
+
+Edgeworth:<br>
+"Half-buried"...?
+
+Butz:<br>
+It was sitting in the snow, with a little gathered on top of it. It was very hard to spot, actually. I mean, it was dark out, too.
+
+Judge:<br>
+I'm impressed... You did well to find it!
+
+Butz:<br>
+No matter what you may think when you look at me, I'm a pro. A genius security guard. I used a penlight I "borrowed" from my company to help in my search... And it sparkled really brightly, as if it was saying, "Here I am!" to me.
+
+Edgeworth:<br>
+It does indeed look very much like the crystal sphere on Iris's hood... But need I remind you that she was not wearing her hood that night?
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Victim's Staff, Photo of Elise, or Elise Deauxnim profile
+}}
+
+{{NavBox row
+|
+|
+Edgeworth:<br>
+[[File:Objection.gif]]
+
+''Leads to:''<br>
+"...Larry."
+}}
+{{Boxes end}}
+
+Butz:<br>
+{{Color|green|I'm sure that Iris was simply wearing a spare hood.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Edgeworth:<br>
+[[File:Holdit.gif]]
+
+Edgeworth:<br>
+Each nun is assigned their own hood! And they are assigned only one!
+
+Butz:<br>
+I don't know anything about that, OK! And Iris is special, alright dude!? Even if she did steal a spare hood... I'll forgive her!
+
+Edgeworth:<br>
+{{Color|#0070C0|(This is getting us nowhere... Our destination for the day, it seems.)}}
+
+Judge:<br>
+However... this crystal sphere was found near the bridge. That is a fact. If it didn't come from a hood, where could it have come from?
+
+Edgeworth:<br>
+{{Color|#0070C0|(That is the question I aim to answer.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Victim's Staff, Photo of Elise, or Elise Deauxnim profile
+}}
+
+{{NavBox row
+|
+|
+Edgeworth:<br>
+[[File:Objection.gif]]
+
+''Leads to:''<br>
+"...Larry."
+}}
+{{Boxes end}}
+
+Butz:<br>
+{{Color|green|After all, no one else could have lost a crystal sphere that night.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Edgeworth:<br>
+[[File:Holdit.gif]]
+
+Edgeworth:<br>
+Let me confirm this one last time, Larry. The reasons you thought that this was "Iris"... ...are the {{Color|#E16935|hood}} and this {{Color|#E16935|crystal sphere}}, correct?
+
+Butz:<br>
+That's right! My gut is never wrong! I met that old Bikini the next morning... And her crystal sphere was still there, safe and sound!
+
+Judge:<br>
+Indeed... She was wearing it in this very room, earlier today.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Victim's Staff, Photo of Elise, or Elise Deauxnim profile
+}}
+
+{{NavBox row
+|
+|
+Edgeworth:<br>
+[[File:Objection.gif]]
+
+''Leads to:''<br>
+"...Larry."
+}}
+{{Boxes end}}
+
+Edgeworth:<br>
+{{Color|#0070C0|(This case isn't going to end without a fight... Exposing the obvious contradictions in this testimony will be easy... But I fear that all that awaits us are further mysteries!)}}
+
+-----
+
+Edgeworth:<br>
+...Larry. That night... There was someone. {{Color|#E16935|Someone who lost a crystal sphere}}.
+
+Butz:<br>
+Th-There was...? Who!? Who was this stupid idiot!?
+
+Edgeworth:<br>
+Ms. Elise Deauxnim! The mentor to a stupid idiot!
+
+von Karma:<br>
+The victim...!?
+
+Edgeworth:<br>
+I have a photo of her here. And on the end of her staff, you can see a familiar looking crystal sphere.
+
+Butz:<br>
+H-Hey...! That's my photograph! ...Give it back! Ou-Ou-Ouuuuch!
+
+von Karma:<br>
+...A crystal sphere like that is quite easy to find. I have one just like it on my broach.
+
+Edgeworth:<br>
+{{Color|#0070C0|(They look nothing alike!)}} In any case... please take a look at this. This is the victim's staff, found at the scene of the crime!
+
+Judge:<br>
+...Aaaaah! The crystal sphere... It's gone!
+
+Butz:<br>
+W-W-W-W... What!? What!? What!? What!? WHAAAAAAAAAAT!?
+
+Judge:<br>
+J-Just what does this mean!?
+
+Edgeworth:<br>
+If anyone jumped... or flew across the bridge that night... ...it certainly was not Iris! After all... She was not wearing her hood! More importantly... ...the crystal sphere found at the "landing site" was not hers either!
+
+Judge:<br>
+T-That means... The one who flew... ...and dropped the sphere... was the victim, Ms. Elise Deauxnim!?
+
+von Karma:<br>
+[[File:Objection.gif]]
+
+von Karma:<br>
+A fool alongside another fool, on a fool's errand to reach a foolish conclusion! First of all, this "sketch", which I prefer to call a "scribble", is ridiculous! People cannot fly! ...Thus, it is rejected!
+
+Butz:<br>
+Y-You can't do that! I saw it! With my own two-- Eyeeeeeeiiiz!
+
+von Karma:<br>
+...And this crystal sphere. This is nothing more than a red herring!
+
+Edgeworth:<br>
+You honestly believe that...?
+
+von Karma:<br>
+Give it some thought, and I'm sure you'll realize it as well, Miles Edgeworth! Elise Deauxnim was in her room on the night of the murder. There was no reason for her to go to Dusky Bridge! Therefore, this sphere cannot be related to this case. That is all.
+
+Edgeworth:<br>
+[[File:Objection.gif]]
+
+Edgeworth:<br>
+...Ms. Franziska von Karma. The only people who will accept that explanation... are scatterbrains and clowns!
+
+Butz:<br>
+Why are you pointing at me!?
+
+Edgeworth:<br>
+The victim's crystal sphere was found near the bridge on the night of her murder. Yet you expect us to believe this has nothing to do with the case!?
+
+von Karma:<br>
+[[File:Objection.gif]]
+
+von Karma:<br>
+That crystal sphere... It was probably thrown away at the bridge after the murder.
+
+Judge:<br>
+{{Color|#E16935|After the murder}}?
+
+von Karma:<br>
+There is {{Color|#E16935|blood}} on the crystal sphere, isn't there? This naturally suggests that it was thrown away {{Color|#E16935|after}} the murder took place. The killer placed it there to throw the investigation off the scent... {{tt|Which is the exact same reason that he drew that ridiculous sketch!|Changed from [The same reason that he drew that ridiculous sketch!] in the original release}}
+
+Butz:<br>
+... ...... What...? You mean... I'm the killer!? No waaaagh!
+
+von Karma:<br>
+{{tt|All joking aside...|Changed from [Enough joking...] in the original release}} Just when did this crystal sphere appear near the foot of the bridge? Unless this can be proven in some way, I refuse to believe this is related to the case!
+
+Edgeworth:<br>
+{{Color|#0070C0|(She makes a valid point... There is no evidence that Elise Deauxnim left Hazakura Temple that night. ...However, if somehow this crystal sphere... ...can be proven to have been dropped {{Color|#E16935|before}} the victim was killed... ...then this case is going to transform into something else entirely!)}}
+
+Judge:<br>
+Your response, Mr. Edgeworth? I want your final opinion on the disposition of this crystal sphere! If it is not related to the case, then this witness who you called... ...will have been nothing more than a monumental waste of time!
+
+von Karma:<br>
+Prepare yourself for some very appropriate punishment, Miles Edgeworth.
+
+Edgeworth:<br>
+{{Color|#0070C0|(Can I prove it...? Can I prove that the crystal sphere was dropped {{Color|#E16935|before}} the murder took place...?)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Yes, I can.
+}}
+
+{{NavBox row
+|
+|
+Edgeworth:<br>
+{{Color|#0070C0|("{{Color|#E16935|Can I prove it...?}}" That isn't the issue. To simply "{{Color|#E16935|prove it}}". That's the only option! That's what he'd do... That's the way Phoenix Wright would do this!)}}
+
+''Leads to:''<br>
+"...Your Honor. Allow me to prove something to you."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = No, it is impossible.
+}}
+
+{{NavBox row
+|
+|
+Edgeworth:<br>
+{{Color|#0070C0|(No matter how I look at it, it's not possible... It is certainly strange that the crystal sphere was found near the bridge. But perhaps it is just a curve ball from the killer.)}}
+
+von Karma:<br>
+Well, well... Miles Edgeworth seems to have nothing further to say.
+
+Judge:<br>
+Hmmmmmm... Then I am left with no choice. The court sees no reason...
+
+Butz:<br>
+[[File:Holdit.gif]]
+
+Butz:<br>
+What is this!? Hey, Edgey! You're a defense attorney, aren't you!? If it was Nick standing where you are right now...
+
+Edgeworth:<br>
+...!
+
+Butz:<br>
+If it was Nick, do you think he'd give up!? No! He'd find the truth, no matter what it took! No matter how crazy it seemed!
+
+Edgeworth:<br>
+... {{Color|#0070C0|(Wright... At this moment, I'm standing where you should be. Which means there's only one thing to do! Think like you!)}}
+
+''Leads to:''<br>
+"...Your Honor. Allow me to prove something to you."
+}}
+{{Boxes end}}
+
+Edgeworth:<br>
+...Your Honor. Allow me to prove something to you. I will prove that this crystal sphere is a vital link to solving this case!
+
+Judge:<br>
+You will do what!?
+
+von Karma:<br>
+That look in your eyes... You remind me of Phoenix Wright when he is cornered.
+
+Edgeworth:<br>
+That should come as no surprise. {{Color|#0070C0|(Because right now, I am Phoenix Wright, and I am indeed cornered...!)}}
+
+Judge:<br>
+I order you to present your evidence, Mr. Edgeworth! {{Color|green|Evidence that proves that the crystal sphere was indeed dropped before the murder!}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Crime Photo or Crystal Sphere
+}}
+
+{{NavBox row
+|
+|
+Edgeworth:<br>
+[[File:Takethat.gif]]
+
+''Leads to:''<br>
+"This crystal sphere... It was half-buried in the snow, correct?"
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present anything else
+}}
+
+{{NavBox row
+|
+|
+Edgeworth:<br>
+[[File:Takethat.gif]]
+
+Judge:<br>
+...Your response, Ms. von Karma?
+
+von Karma:<br>
+Birds of a feather flock together... Are you familiar with this phrase? Miles Edgeworth! I think one such bird is calling for its fellow now!
+
+Butz:<br>
+Go, go, Edgey! Do it! Prove it! Win! Win! Win!
+
+Edgeworth:<br>
+{{Color|#0070C0|(His cheering... It's as though I'm listening to the ominous caws of ravens!)}}
+
+Judge:<br>
+...So, Mr. Edgeworth. What will you do from here?
+
+Edgeworth:<br>
+O-One more chance, Your Honor. I can't turn back after coming all this way. {{Color|#0070C0|(The {{Color|#E16935|time of the murder}} and {{Color|#E16935|when the crystal sphere was dropped}}... I need to find proof that the latter happened first!)}}
+
+''Leads back to:''<br>
+"I order you to present your evidence, Mr. Edgeworth!"
+}}
+{{Boxes end}}
+
+Edgeworth:<br>
+This crystal sphere... It was half-buried in the snow, correct?
+
+Butz:<br>
+That's right. If it hadn't stopped snowing then it would have been game over. ...The snow would have totally covered it!
+
+Edgeworth:<br>
+...That's all I needed to hear from you, Larry. ...Your testimony makes one thing quite clear.
+
+Judge:<br>
+W-What...?
+
+Edgeworth:<br>
+When the crystal sphere was dropped, {{Color|#E16935|it was snowing}}, even if it was ever so slightly...
+
+von Karma:<br>
+Snowing...?
+
+Edgeworth:<br>
+On the other hand, let us look at the scene of the murder. As proven earlier today... there is {{Color|#E16935|no snow}} on the victim's body.
+
+Judge:<br>
+Ah...!
+
+Edgeworth:<br>
+...Therefore! The crystal sphere must have been dropped {{Color|#E16935|before}} the murder!
+
+von Karma:<br>
+Wha... Whaaaaat!?
+
+Judge:<br>
+Order! Order! Order!
+
+Edgeworth:<br>
+On the night of the murder the victim did indeed go to Dusky Bridge! {{tt|And there, something occurred that caused the staff's crystal sphere to come loose!|Changed from [And there, something occurred that caused this crystal sphere to come loose!] in the original release}}
+
+Judge:<br>
+What... What could that have been!?
+
+Edgeworth:<br>
+This sphere... There is some {{Color|#E16935|blood}} on it, isn't there?
+
+von Karma:<br>
+...!
+
+Edgeworth:<br>
+Allow me to raise a certain possibility at this junction! The real crime scene was {{Color|#E16935|near the foot of Dusky Bridge}}!
+
+von Karma:<br>
+[[File:Objection.gif]]
+
+von Karma:<br>
+The murder didn't take place in the Hazakura Temple courtyard...!? Only a fool would suggest such a foolish piece of absolute foolishness!
+
+Edgeworth:<br>
+Just who is the fool? And which part is so foolish, Ms. von Karma?
+
+von Karma:<br>
+Have you been paying any attention this whole time, Miles Edgeworth!? The Sister saw everything! She saw the victim being killed by the defendant in the Hazakura Temple courtyard!
+
+Edgeworth:<br>
+[[File:Objection.gif]]
+
+Edgeworth:<br>
+...That's not exactly true, now is it? To put it more precisely, what she saw was... ...the murder weapon {{Color|#E16935|being removed}} from the victim's body.
+
+von Karma:<br>
+Th-That's the same thing!
+
+Edgeworth:<br>
+...No, it isn't!
+
+von Karma:<br>
+!
+
+Edgeworth:<br>
+...You said it yourself.
+
+-----
+
+von Karma:<br>
+Very little blood is actually lost... ...at the moment of a blade's insertion. If you want to talk about when the most blood would be lost from a body... ...that would be {{Color|#E16935|when the blade is removed}}.
+
+-----
+
+Edgeworth:<br>
+If that statement is the truth... ...then Dusky Bridge could very easily be the scene of the murder. The murder weapon was not removed! Thus, there was no bleeding!
+
+von Karma:<br>
+[[File:Objection.gif]]
+
+von Karma:<br>
+You are forgetting one vital thing, Miles Edgeworth! Elise Deauxnim's body was found in {{Color|#E16935|Hazakura Temple}}! On foot it takes 15 minutes to travel from Dusky Bridge to Hazakura Temple. You mean to suggest someone carried the body all that way!?
+
+Edgeworth:<br>
+{{Color|#0070C0|(I've made it this far... The only place to take this is to the end! {{tt|I just need to prove that my version of the events is also perfectly {{Color|#E16935|plausible}}.|Changed from [I just need to prove the possibility it happened as I presume...!] in the original release}})}}
+
+Judge:<br>
+Now, if the defense is ready, the court would like to have an explanation. {{Color|green|Please show us the method by which the victim's body was carried to Hazakura Temple!}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Tracks Photo
+}}
+
+{{NavBox row
+|
+|
+Edgeworth:<br>
+[[File:Takethat.gif]]
+
+''Leads to:''<br>
+"On that snowy night..."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present anything else
+}}
+
+{{NavBox row
+|
+|
+Edgeworth:<br>
+[[File:Takethat.gif]]
+
+Edgeworth:<br>
+{{Color|#0070C0|(No... That isn't it... I'm on the wrong {{Color|#E16935|track}} here. I need to charge on through this... Even if it makes things {{Color|#E16935|look bad}} for my client...!)}}
+
+Judge:<br>
+...Try again, Mr. Edgeworth. And this time, without the scary glare, if you don't mind!
+
+''Leads back to:''<br>
+"Now, if the defense is ready, the court would like to have an explanation."
+}}
+{{Boxes end}}
+
+Edgeworth:<br>
+On that snowy night... ...there is one way that a body could have been moved. The snowmobile.
+
+von Karma:<br>
+Ah...!
+
+Edgeworth:<br>
+As we know... the snowmobile was used that night. It was explained as having been used to dispose of the murder weapon... But it could also have been used to carry a body!
+
+Judge:<br>
+Order! Order! Order! Gyaaaaah!
+
+von Karma:<br>
+This... This is completely unacceptable, Miles Edgeworth! You've dug yourself into your own grave!
+
+Edgeworth:<br>
+What do you mean!?
+
+von Karma:<br>
+The only one who could have used the snowmobile was the defendant. She's the one who moved the body! Doesn't that put the final nail in your coffin...?
+
+Edgeworth:<br>
+Heh... You're too late... Franziska von Karma. And in fact, the defense has proven something else entirely. We have shown that this case requires further investigation!
+
+von Karma:<br>
+W-What!?
+
+Edgeworth:<br>
+...Where was the victim, Elise Deauxnim really killed? ...If her body was moved, whatever for? And finally... Just what does this image mean?
+
+von Karma:<br>
+Do you even need to think about that!? Such a creature could never see the truth, let alone describe it!
+
+Edgeworth:<br>
+[[File:Objection.gif]]
+
+Edgeworth:<br>
+...This witness certainly sits on one of the lowest possible branches of humanity. However! He would never utter a lie that could hurt a girl with whom he is enamored! He drew this, so it is {{Color|#E16935|something that actually happened}}. The defense stands firm on this point.
+
+Butz:<br>
+Ed-Edgey! Thank you...!
+
+Judge:<br>
+...That settles it, then. I cannot give a verdict under these circumstances.
+
+von Karma:<br>
+Grrr... Grrrrrr!
+
+Edgeworth:<br>
+{{Color|#0070C0|(Wright... I seem to have fulfilled my part in this...)}} It is just as I thought. Franziska von Karma... You make a wonderful partner.
+
+von Karma:<br>
+Excuse me...?
+
+Edgeworth:<br>
+There was one reason, and one alone, for me being here. To expose the darkness lurking in this case, and then pass it on to Wright!
+
+Butz:<br>
+R-Really? That's what this was all about? You could have just told me that from the very beginning! Then I wouldn't have had Franzy whipping me all... Daaaaaayyyowch!
+
+von Karma:<br>
+Miles Edgeworth... I don't care about what you were here to do! This was my chance to finally grind you under my heel!
+
+Edgeworth:<br>
+{{tt|A shame that your chance seems to have slipped you by.|Changed from [A shame that your chance seems to have slipped by you.] in the original release}}
+
+Butz:<br>
+What a shame, Franzzzyyyyyyyy!
+
+von Karma:<br>
+...This is all your fault! Such a terrible witness... You are an affront to all the legal system stands for!
+
+Butz:<br>
+Ouuuouuuouooooouuuuuououuooououooouuuuouoouuch!
+
+von Karma:<br>
+I demand satisfaction!
+
+Judge:<br>
+...I cannot believe that the witness's testimony relates to an actual event. However, there has to be some sort of answer for the questions it raises. Have his words here today been the truth or lies? Next time we gather in this courtroom... ...those are the matters that shall be addressed! I am counting on thorough investigations by both the defense and the prosecution.
+
+Edgeworth:<br>
+{{Color|#0070C0|(And with this... The rest is up to you... Wright...)}}
+
+von Karma:<br>
+...
+
+Judge:<br>
+Court is now adjourned!
+
+<div style="text-align: right;">To be continued.</div>
+
+-----
+-----
+-----
+
+{{NavBox
+|bgcolor = black
+|fgcolor = wheat
+|name    = Presenting wrong evidence during testimony
+}}
+
+{{NavBox row
+|
+|
+Edgeworth:<br>
+[[File:Objection.gif]]
+
+Edgeworth:<br>
+Your Honor! What do you think of the witness's statement!?
+
+Judge:<br>
+I don't think there is a problem with it.
+
+Edgeworth:<br>
+Hmph... You say that with such gusto that I suppose I must agree that is all there is to it.
+
+Judge:<br>
+... Don't get smart with me! Get smart with this penalty!
+
+Edgeworth:<br>
+{{Color|#0070C0|(It would appear that even I can make mistakes...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = black
+|fgcolor = wheat
+|name    = Presenting wrong evidence during testimony
+}}
+
+{{NavBox row
+|
+|
+Edgeworth:<br>
+[[File:Objection.gif]]
+
+Edgeworth:<br>
+This evidence clearly reveals the contradiction in that statement, Your Honor!
+
+Judge:<br>
+Unfortunately, I'm afraid I can't accept that.
+
+Edgeworth:<br>
+Well done, Your Honor.
+
+Judge:<br>
+W-What?
+
+Edgeworth:<br>
+I was only testing you just now.
+
+Judge:<br>
+... Well then, why don't you try testing this penalty, too!?
+
+Edgeworth:<br>
+{{Color|#0070C0|(It looks like I shouldn't have spoken in haste...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = black
+|fgcolor = wheat
+|name    = Presenting wrong evidence during testimony
+}}
+
+{{NavBox row
+|
+|
+Edgeworth:<br>
+[[File:Objection.gif]]
+
+Edgeworth:<br>
+That statement contradicts the data provided by this piece of evidence!
+
+Judge:<br>
+It does? How do you mean?
+
+Edgeworth:<br>
+Forgive me, Your Honor, but you yourself just said that it does!
+
+Judge:<br>
+... Don't try to play mind games with me!
+
+Edgeworth:<br>
+{{Color|#0070C0|(Curses... It appears I have yet to adjust to being on this side of the courtroom.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = black
+|fgcolor = wheat
+|name    = Too many penalties
+}}
+
+{{NavBox row
+|
+|
+Judge:<br>
+That's enough! This court sees no reason to further prolong this trial. Nor is there any need for more time to decide the case against the defendant. This case is extremely clear. I see no room for misinterpretation of the facts. This court finds the defendant, Iris of Hazakura Temple...
+
+<center>'''Guilty'''</center>
+
+
+Judge:<br>
+The accused will surrender to the court immediately... ...to be held pending trial at a higher court within a month from today's date. That is all. The court is adjourned!
+}}
+{{Boxes end}}
+
+[[Category:Transcripts]]
+[[Category:Phoenix Wright: Ace Attorney - Trials and Tribulations]]

@@ -1,0 +1,14 @@
+{{EvidenceInfo
+|name        = Clothing box
+|image       = Clothing Box.png
+|description = There is a hole that looks like a bullet hole about 8 inches off the ground.
+|type        = Evidence
+|obtained    = Retrieved from the [[Side Room]].
+|episode     = ''[[Reunion, and Turnabout]]''
+}}
+A '''clothing box''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Reunion, and Turnabout|the murder]] of [[Turner Grey]].
+
+{{Stub}}
+{{EvidenceNavBoxJFA}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Justice for All]]

@@ -1,0 +1,18 @@
+:''This article is about the piece of evidence in ''[[The Stolen Turnabout]]''. For other pieces of evidence with the same name, see [[Blackmail Letter (disambiguation)]].''
+
+{{EvidenceInfo
+|name = Blackmail letter
+|image = Green envelope.png
+|description = Written with a fountain pen. Found in [[Ron DeLite|Ron]]'s [[Mask☆DeMasque's Hideout|room]]. Click [[Blackmail Letter (The Stolen Turnabout)#Contents|here]] to read. <br> ↳ Found in Ron DeLite's room. Written by [[Kane Bullard|Bullard]]. Click [[Blackmail Letter (The Stolen Turnabout)#Contents|here]] to read.
+|type = Documents
+|obtained = Found in [[Mask☆DeMasque's Hideout|DeMasque's Hideout]].
+|episode = ''[[The Stolen Turnabout]]''
+}}
+A '''blackmail letter''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[The Stolen Turnabout|the murder]] of [[Kane Bullard]]. Originally sent by Bullard to [[Luke Atmey]], the latter then proceeded to send it to [[Ron DeLite]] as part of a plot to kill Bullard and frame DeLite. It was originally thought the addressee's "identity" was [[Mask☆DeMasque]]'s true identity, but it was later discovered by Wright that the blackmail leter was made to expose Luke Atmey's blackmailing tendencies.
+
+==Contents==
+{{Quote||"Blackmail Letter"<br><br>If you don't want your true<br>identity revealed to the world,<br>come to [[KB Security|KB security]] at 1:00 AM<br>on October 12th and bring<br>$50,000.<br><br>If you don't, I'll take<br>that red diamond you received<br>the other day instead.}}
+{{Stub}}
+{{EvidenceNavBoxT&T}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Trials and Tribulations]]

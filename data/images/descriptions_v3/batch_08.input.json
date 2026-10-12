@@ -1,0 +1,66 @@
+[
+ {
+  "file": "Dead Puhray.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Dead_Puhray-34162a98.png",
+  "size": "4240x2560",
+  "tiles": [
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Dead_Puhray-34162a98/r1c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Dead_Puhray-34162a98/r1c2.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Dead_Puhray-34162a98/r1c3.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Dead_Puhray-34162a98/r1c4.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Dead_Puhray-34162a98/r1c5.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Dead_Puhray-34162a98/r2c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Dead_Puhray-34162a98/r2c2.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Dead_Puhray-34162a98/r2c3.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Dead_Puhray-34162a98/r2c4.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Dead_Puhray-34162a98/r2c5.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Dead_Puhray-34162a98/r3c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Dead_Puhray-34162a98/r3c2.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Dead_Puhray-34162a98/r3c3.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Dead_Puhray-34162a98/r3c4.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Dead_Puhray-34162a98/r3c5.png"
+  ],
+  "role": [
+   "evidence detail (what the Check screen shows)"
+  ],
+  "court_record_item": [
+   "Crime Photo (Zeh'lot)"
+  ],
+  "game": [
+   "Spirit of Justice"
+  ],
+  "candidates": []
+ },
+ {
+  "file": "Buff research notes.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Buff_research_notes-2859af80.png",
+  "size": "4240x2560",
+  "tiles": [
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Buff_research_notes-2859af80/r1c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Buff_research_notes-2859af80/r1c2.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Buff_research_notes-2859af80/r1c3.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Buff_research_notes-2859af80/r1c4.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Buff_research_notes-2859af80/r1c5.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Buff_research_notes-2859af80/r2c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Buff_research_notes-2859af80/r2c2.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Buff_research_notes-2859af80/r2c3.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Buff_research_notes-2859af80/r2c4.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Buff_research_notes-2859af80/r2c5.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Buff_research_notes-2859af80/r3c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Buff_research_notes-2859af80/r3c2.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Buff_research_notes-2859af80/r3c3.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Buff_research_notes-2859af80/r3c4.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Buff_research_notes-2859af80/r3c5.png"
+  ],
+  "role": [
+   "evidence detail (what the Check screen shows)"
+  ],
+  "court_record_item": [
+   "Research Notes"
+  ],
+  "game": [
+   "Spirit of Justice"
+  ],
+  "candidates": []
+ }
+]

@@ -1,0 +1,14 @@
+{{EvidenceInfo
+|name        = Paint marks
+|image       = Paint stain.png
+|description = Completely dry. [[Urn Box|The box]] of the [[Sacred Urn]] fits in the gap perfectly. <br> ↳ When [[Adrian Andrews|Adrian]] dropped the urn's box 2 weeks ago she also knocked over some paint.
+|type        = Other
+|obtained    = Obtained in [[Lordly Tailor]]'s [[Basement Warehouse]].
+|episode     = ''[[The Stolen Turnabout]]''
+}}
+'''Paint marks''' were a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[The Stolen Turnabout|the murder]] of [[Kane Bullard]].
+
+{{Stub}}
+{{EvidenceNavBoxT&T}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Trials and Tribulations]]

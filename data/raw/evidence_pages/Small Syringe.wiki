@@ -1,0 +1,14 @@
+{{EvidenceInfo
+|name        = Small syringe
+|image       = Syringe.png
+|description = Used for administering insulin shots. Has been washed and shows no signs of use.
+|type        = Evidence
+|obtained    = Submitted as evidence by [[Klavier Gavin|Prosecutor Gavin]].
+|episode     = ''[[Turnabout Succession]]''
+}}
+A '''small syringe''' was a piece of evidence in the [[trial]] of [[Zak Gramarye]] for [[Turnabout Succession|the murder]] of [[Magnifi Gramarye]].
+
+{{Stub}}
+{{EvidenceNavBoxAJ}}
+[[Category:Evidence]]
+[[Category:Apollo Justice: Ace Attorney]]

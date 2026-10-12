@@ -1,0 +1,14 @@
+{{EvidenceInfo
+|name        = Grand Prix photo
+|image       = Generic Photo.png
+|description = Bronze statue taken from the cafeteria before the crime. Click [[Media:Max Bust.png|here]] for details.
+|type        = Photographs
+|obtained    = Retrieved from the [[Big Top|Big Top]] - [[Cafeteria]].
+|episode     = ''[[Turnabout Big Top]]''
+}}
+A '''photograph of a bust of [[Max Galactica]]''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Turnabout Big Top|the murder]] of [[Russell Berry]].
+
+{{Stub}}
+{{EvidenceNavBoxJFA}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Justice for All]]

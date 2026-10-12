@@ -1,0 +1,15 @@
+{{EvidenceInfo
+|name        = Victor's testimony
+|image       = GenericPaper (T&T).png
+|description = "When the incident occurred, [[Victor Kudo|I]] broke the vase at my seat. I'm sorry."
+|type        = Documents
+|obtained    = Received from the [[Judge]].
+|episode     = ''[[Recipe for Turnabout]]''
+}}
+'''Testimony given by [[Victor Kudo]]''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Recipe for Turnabout|the murder]] of [[Glen Elg]].
+
+{{Stub}}
+{{EvidenceNavBoxT&T}}
+[[Category:Evidence]]
+[[Category:Statements]]
+[[Category:Phoenix Wright: Ace Attorney - Trials and Tribulations]]

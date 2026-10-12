@@ -1,0 +1,15 @@
+{{EvidenceInfo
+|name        = Juan's autopsy report
+|image       = Autopsy report.png
+|description = Time of death: 8:15 PM. Cause: Strangled with a scarf, then stabbed with a knife.
+|type        = Reports
+|obtained    = Submitted as evidence by [[Dick Gumshoe|Detective Gumshoe]].
+|episode     = ''[[Farewell, My Turnabout]]''
+}}
+'''[[Juan Corrida]]'s [[autopsy report]]''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Farewell, My Turnabout|Corrida's murder]].
+
+{{Stub}}
+{{EvidenceNavBoxJFA}}
+[[Category:Evidence]]
+[[Category:Autopsy reports]]
+[[Category:Phoenix Wright: Ace Attorney - Justice for All]]

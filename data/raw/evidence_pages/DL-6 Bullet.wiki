@@ -1,0 +1,31 @@
+:''This article is about the piece of evidence in ''[[Turnabout Goodbyes]]'' used to kill [[Gregory Edgeworth]] during the [[DL-6 Incident]]. For similarly-named evidence, see [[Bullet (disambiguation)]].''
+{{EvidenceInfo
+|name        = DL-6 bullet
+|image       = Dl6bullet.png
+|description = Taken from [[Gregory Edgeworth]]'s heart. Still bears clear ballistic markings.
+|type        = Evidence
+|obtained    = Retrieved from the [[Records Room]].
+|episode     = ''[[Turnabout Goodbyes]]''
+}}
+{{Quote|Phoenix Wright| I can link that bullet in your shoulder to the DL-6 Incident... And here's my final proof!
+|'''[[Turnabout Goodbyes]]'''}}
+
+
+
+A '''bullet from the [[DL-6 Incident]]''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Turnabout Goodbyes|the murders]] of [[Robert Hammond]] and [[Gregory Edgeworth]].
+
+==Gregory Edgeworth's murder==
+: ''Main article: [[DL-6 Incident]]''
+The bullet was shot in [[Gregory Edgeworth]]'s heart during the DL-6 Incident and took his life. After the initial DL-6 trial, the bullet was stored in the [[Records Room|records room]] for 15 years, with the ballistic markings still intact.
+
+==Final proof==
+:''Main article: [[Turnabout Goodbyes]]''
+[[Manfred von Karma]] attempted to remove the bullet, alongside much more evidence used in the DL-6 Incident, out of the records room one day before the final trial of [[Robert Hammond]]'s murder. Von Karma was confronted by [[Phoenix Wright]] and [[Maya Fey]], who were conducting their own investigation of DL-6. Von Karma attacked the two with a stun gun after Wright presented [[Letter from the Safe|evidence proving he instructed Yanni Yogi to commit murder]]. Fey, however, was able to grab the bullet before she was knocked unconscious.
+
+During the DL-6 retrial, Wright presented the bullet, much to von Karma's shock, to prove that the bullet in the prosecutor's shoulder had a link to DL-6. Wright suggested that the bullet in von Karma's shoulder be removed, and that the ballistic markings on the bullet be compared to the one that took Gregory Edgeworth's life. This was enough to drive von Karma in a corner, where he [[Breakdown|screamed loudly and cursed the names of both Gregory]] and his son [[Miles Edgeworth|Miles]] and admitted his guilt as the real murderer in the DL-6 Incident.
+
+One day later, Wright presented the bullet to Fey to reassure her and show that she was indeed useful in their case, as she was able to obtain the decisive evidence to find Miles innocent.
+
+{{EvidenceNavBoxPW}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney]]

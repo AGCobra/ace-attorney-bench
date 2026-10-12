@@ -1,0 +1,15 @@
+:''This article is about the piece of evidence in ''[[The Lost Turnabout]]''. For other pieces of evidence with the same name, see [[Cell Phone (disambiguation)]].''
+{{EvidenceInfo
+|name        = Cell phone
+|image       = Cell Phone.png
+|description = [[Phoenix Wright|I]] found this in my pocket, but I don't remember what it means or how it got there. <br> ↳ [[Maggey Byrde|Maggey]] found this in [[Exposé Park|the park]]. She got in contact with [[Richard Wellington|its owner]], but they never showed.
+|type        = Other <br> ↳ Evidence
+|obtained    = One of [[Phoenix Wright|my]] possessions. <br> ↳ Received from Maggey Byrde.
+|episode     = ''[[The Lost Turnabout]]''
+}}
+A '''cell phone''' was a piece of evidence in the [[trial]] of [[Maggey Byrde]] for [[The Lost Turnabout|the murder]] of [[Dustin Prince]].
+
+{{Stub}}
+{{EvidenceNavBoxJFA}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Justice for All]]

@@ -1,0 +1,117 @@
+[
+ {
+  "file": "Landscape Painter in Sound.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Landscape_Painter_in_Sound-a38801b8.png",
+  "size": "2120x1280",
+  "tiles": [
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Landscape_Painter_in_Sound-a38801b8/r1c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Landscape_Painter_in_Sound-a38801b8/r1c2.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Landscape_Painter_in_Sound-a38801b8/r1c3.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Landscape_Painter_in_Sound-a38801b8/r2c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Landscape_Painter_in_Sound-a38801b8/r2c2.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Landscape_Painter_in_Sound-a38801b8/r2c3.png"
+  ],
+  "role": [
+   "evidence detail (what the Check screen shows)"
+  ],
+  "court_record_item": [
+   "Postcard"
+  ],
+  "game": [
+   "Apollo Justice"
+  ],
+  "candidates": []
+ },
+ {
+  "file": "TurnaboutAcademyPicture1.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/TurnaboutAcademyPicture1-d86415e4.png",
+  "size": "2120x1280",
+  "tiles": [
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/TurnaboutAcademyPicture1-d86415e4/r1c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/TurnaboutAcademyPicture1-d86415e4/r1c2.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/TurnaboutAcademyPicture1-d86415e4/r1c3.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/TurnaboutAcademyPicture1-d86415e4/r2c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/TurnaboutAcademyPicture1-d86415e4/r2c2.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/TurnaboutAcademyPicture1-d86415e4/r2c3.png"
+  ],
+  "role": [
+   "evidence detail (what the Check screen shows)"
+  ],
+  "court_record_item": [
+   "School Camera Photo"
+  ],
+  "game": [
+   "Dual Destinies"
+  ],
+  "candidates": []
+ },
+ {
+  "file": "Poker table.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Poker_table-cd9cff06.png",
+  "size": "2120x1280",
+  "tiles": [
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Poker_table-cd9cff06/r1c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Poker_table-cd9cff06/r1c2.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Poker_table-cd9cff06/r1c3.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Poker_table-cd9cff06/r2c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Poker_table-cd9cff06/r2c2.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Poker_table-cd9cff06/r2c3.png"
+  ],
+  "role": [
+   "evidence detail (what the Check screen shows)"
+  ],
+  "court_record_item": [
+   "Chip Photo"
+  ],
+  "game": [
+   "Apollo Justice"
+  ],
+  "candidates": []
+ },
+ {
+  "file": "MagnifiDead.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/MagnifiDead-6d71e411.png",
+  "size": "2120x1280",
+  "tiles": [
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/MagnifiDead-6d71e411/r1c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/MagnifiDead-6d71e411/r1c2.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/MagnifiDead-6d71e411/r1c3.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/MagnifiDead-6d71e411/r2c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/MagnifiDead-6d71e411/r2c2.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/MagnifiDead-6d71e411/r2c3.png"
+  ],
+  "role": [
+   "evidence detail (what the Check screen shows)"
+  ],
+  "court_record_item": [
+   "Crime Photo"
+  ],
+  "game": [
+   "Apollo Justice"
+  ],
+  "candidates": []
+ },
+ {
+  "file": "Dead Clay.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Dead_Clay-93841e2e.png",
+  "size": "2120x1280",
+  "tiles": [
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Dead_Clay-93841e2e/r1c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Dead_Clay-93841e2e/r1c2.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Dead_Clay-93841e2e/r1c3.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Dead_Clay-93841e2e/r2c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Dead_Clay-93841e2e/r2c2.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Dead_Clay-93841e2e/r2c3.png"
+  ],
+  "role": [
+   "evidence detail (what the Check screen shows)"
+  ],
+  "court_record_item": [
+   "Terran's Autopsy Report"
+  ],
+  "game": [
+   "Dual Destinies"
+  ],
+  "candidates": []
+ }
+]

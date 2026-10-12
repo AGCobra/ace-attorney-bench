@@ -1,0 +1,14 @@
+{{EvidenceInfo
+|image       = Sample HD.png
+|description = Replica of something, held by [[Romein LeTouse|Mr. LeTouse]]. Apparently the focus of his investigation. <br> ↳ [[Borginian cocoon|Borginia Cocoon]] replica, held by Mr. LeTouse. <br> ↳ Replica of a cocoon from which a remedy for "[[incuritis]]" may be extracted.
+|type        = Evidence
+|obtained    = Received at [[Klavier Gavin|Prosecutor Gavin]]'s [[Prosecutor Gavin's office|Office]].
+|episode     = ''[[Turnabout Serenade]]''
+}}
+[[File:Sample.png|thumb|left]]
+A '''replica of a [[Borginian cocoon]]''' was a piece of evidence in [[Apollo Justice]]'s [[investigation]] into [[Turnabout Serenade|the murder]] of [[Romein LeTouse]].
+
+{{Stub}}
+{{EvidenceNavBoxAJ}}
+[[Category:Evidence]]
+[[Category:Apollo Justice: Ace Attorney]]

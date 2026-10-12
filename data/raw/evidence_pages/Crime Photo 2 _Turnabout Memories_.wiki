@@ -1,0 +1,15 @@
+:''This article is about the piece of evidence in ''[[Turnabout Memories]]''. For other pieces of evidence with the same name, see [[Crime Photo 2 (disambiguation)]]. For similarly-named evidence, see [[Crime photo]].''
+{{EvidenceInfo
+|name        = Crime photo 2
+|image       = Generic Photo.png
+|description = [[Doug Swallow|The victim]]'s watch stopped at the time of death. Click [[Media:WatchPhoto.png|here]] for details.
+|type        = Photographs
+|obtained    = Submitted as evidence by [[Winston Payne|Prosecutor Payne]].
+|episode     = ''[[Turnabout Memories]]''
+}}
+The '''second of [[Crime Photo 1 (Turnabout Memories)|two]] [[crime photo]]s''' that were evidence in the [[trial]] of [[Phoenix Wright]] for [[Turnabout Memories|the murder]] of [[Doug Swallow]].
+
+{{Stub}}
+{{EvidenceNavBoxT&T}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Trials and Tribulations]]

@@ -1,0 +1,150 @@
+{{Released}}
+{{Expand|Requires info on: MASON System, Logic, Mind Chess, Mood Matrix, Divination Séance, & Witch trial.}}
+:{{Controls}}
+The following is a complete '''list of game mechanics''' in the ''[[Ace Attorney]]'' series that are not universally relevant to all episodes in the series. This includes forensic [[investigation]] techniques that rely on the touchscreen of the [[Nintendo DS]] as well as techniques that simply did not carry over to every episode. The list includes game mechanics used during [[trial]]s as well as in [[investigation]]s.
+
+==Detection==
+In ''[[Farewell, My Turnabout]]'' and ''[[Bridge to the Turnabout]]'', [[Phoenix Wright]] uses an electronic detection tool to find evidence in a presumed crime scene. This mode is similar to "Examine", but a gauge reading "CHECK" appears at the top of the screen and the letters light up in succession as the cursor is brought closer to metal (with the metal detector) or electric current (with the frequency detector), accompanied by appropriately pitched beeping sounds.
+
+===Frequency detector===
+[[File:Frequency.png|thumb|left|Frequency detector.]]
+In ''[[Farewell, My Turnabout]]'', [[Dick Gumshoe]] gives Wright a '''frequency detector''' that he made as a kid. The frequency detector reacts to electric currents; Wright uses this to sweep for bugs in [[Juan Corrida]]'s hotel room and finds one on a large bear doll. The doll turns out to be from [[Matt Engarde]]; Wright confronts him and finds that he hired an [[Shelly de Killer|assassin]] to kill Corrida.
+
+[[Wendy Oldbag]] also uses the frequency detector to sweep for bugs at the [[Gatewater Hotel]], at [[Miles Edgeworth]]'s request. Edgeworth also uses it at Corrida's house to find spy cameras Engarde had sent to find out about [[Celeste Inpax]]'s suicide note. In ''[[Rise from the Ashes]]'', the frequency detector appears in the evidence room of the Los Angeles [[police department]].
+
+===Metal detector===
+:''Main article: [[Metal Detector]]''
+[[File:Metal detector.png|thumb|left|Metal detector.]]
+In ''[[Turnabout Goodbyes]]'', Gumshoe offers Wright a selection of three of his Secret Weapons to investigate the area around a [[Yanni Yogi|boat caretaker's]] shack,: a [[Metal Detector|metal detector]] of his own design,<ref>'''Gumshoe''': "Alright, sir, lemme explain how the metal detector works! it lets you know how close or far away I am from a metallic object through its beeps and fancy gauge. It's my own design!"
+
+[[Ace Attorney Investigations 2: Prosecutor's Gambit|''Ace Attorney Investigations 2: Prosecutor's Gambit'']]. [[Capcom]]. Episode: [[The Captive Turnabout|''The Captive Turnabout'']] (in English). 2024.</ref> a police dog named [[Missile]], and a [[Fishing Pole|fishing pole]]. Wright uses the metal detector to find an empty [[Air Tank|air tank]] from [[Larry Butz]]'s [[Samurai Dog]]s stand. The same metal detector was also used in the trial to prove that a bullet was lodged in the shoulder of [[Manfred von Karma]], which made von Karma [[Breakdown|confess to killing]] [[Gregory Edgeworth]].
+
+In ''[[Rise from the Ashes]]'', the metal detector appears in the evidence room of the [[police department]]. In ''Bridge to the Turnabout'', Gumshoe gives Wright the metal detector again to look for clues in the back yard of [[Hazakura Temple]], in which [[Misty Fey|Elise Deauxnim's]] body was found. [[Victim's Staff|Deauxnim's cane]] was found to double as a sword, the blade concealed inside the cane.
+
+In ''[[The Captive Turnabout]]'', Gumshoe uses the metal detector in the [[Prison (Los Angeles)|prison]]'s [[yard]] to find a missing weight from [[Mr. Saint's Trick|a nearby contraption]] used during a recent [[Berry Big Circus|animal show]]. He then uses it to find the murder weapon, [[Bodhidharma Kanis]]'s old knife, which was hidden by making [[Ally]] the alligator swallow it.
+
+==Magatama==
+:''Main article: [[Magatama]]''
+[[File:Magatama.png|thumb|right|Maya Fey's magatama.]]
+Starting in ''[[Reunion, and Turnabout]]'', Phoenix Wright uses [[Maya Fey]]'s magatama to see the presence of secrets in individuals as [[Psyche-Lock]]s. He then undergoes a process in which he questions the witness until all of the locks are broken. The witness then gives in and tells Wright what they know (although information can still be purposefully omitted).
+
+==Bracelet==
+:''Main article: [[Bracelet]]''
+[[File:Bracelet.png|thumb|left|Apollo Justice's bracelet.]]
+Apollo Justice uses his bracelet to aid him in seeing nervous habits unconsciously performed by others when they are hiding information. In court, Justice uses this ability by focusing on a suspicious part of a testimony and then looking for the nervous habit. The bracelet reacts to body heat, fitting perfectly to the wearer's wrist, so that when someone with the special ability found in the Gramarye line sees a person's tension, they tense up as well. This causes the bracelet to feel tight on their wrist, giving them the hint to look for a tic. In ''Apollo Justice: Ace Attorney'', Justice only uses his bracelet during [[trial|cross-examinations]]. However, in ''[[Phoenix Wright: Ace Attorney - Dual Destinies]]'', the ability is expanded to being used during [[investigation]]s, and is activated in much the same way as Phoenix Wright's magatama. In the [[courtroom]], [[Simon Blackquill]] does not allow Apollo Justice to use his bracelet during cross-examinations (by setting [[Taka]] on him), but he makes a special exception in ''[[Turnabout for Tomorrow]]''.
+
+==MASON System==
+:''Main article: [[MASON System]]''
+In ''[[Apollo Justice: Ace Attorney]]'', the MASON System is a simulation of four events that happened in the [[Death of Magnifi Gramarye|past]], and [[Turnabout Trump|the]] [[Death of Drew Misham|present]]. As [[Phoenix Wright]] is a guide through the simulation, he is the only playable character at that time.
+
+==Logic==
+:''Main article: [[Logic]]''
+
+[[File:Ace_Attorney_Investigations_Logic_Pieces.png|right]]
+{{quote|Miles Edgeworth|(Now, to touch the Logic Button and recall the facts.)|''[[Turnabout Visitor]]''}}
+
+In ''[[Ace Attorney Investigations: Miles Edgeworth]]'' and ''[[Ace Attorney Investigations 2: Prosecutor's Gambit]]'', Edgeworth obtains pieces of logic throughout his investigations and then proceeds to find answers or further logic by connecting the pieces. This is done by the player through the logic button.
+
+==Little Thief==
+:''Main article: [[Little Thief]]''
+[[File:Little Thief (AAI2).png|thumb|left|Little Thief.]]
+Little Thief is a simulation device used by [[Kay Faraday]] to investigate a crime scene in detail by entering information such as data, people, places, weapons, and other objects related to the crime scene. She will begin by making a recreation based on the data known, and when contradictions are pointed out, she adds the data necessary to resolve the contradiction. Faraday uses this to investigate the [[stadium]] and the [[haunted house]] remotely in ''[[The Kidnapped Turnabout]]'', as well as to re-create a crime scene that had been set on fire in ''[[Turnabout Ablaze]]''. After she reunites with Edgeworth in ''[[Ace Attorney Investigations 2: Prosecutor's Gambit]]'', Faraday uses it again to investigate the stage that was created for the [[Berry Big Circus|Berry Big]] animal show in the prison's yard in ''[[The Captive Turnabout]]'', and later to re-create the [[Happy Family Home|orphanage]] entrance in the filming lot near [[Bigg Building]], to investigate the scene of the crime that happened there years ago in ''[[Turnabout for the Ages]]''. Faraday also introduces a new feature of the Little Thief, where it can switch between different reproductions of the scene at different points in time.
+
+==Mind Chess==
+:''Main article: [[Mind Chess]]''
+
+==Mood Matrix==
+:''Main article: [[Mood Matrix]]''
+
+==Divination Seance==
+:''Main article: [[Divination Séance]]''
+
+==Forensic investigation techniques==
+When first introduced, the following tools required the use of the [[Nintendo DS]] or [[Nintendo 3DS]] touchscreen. Nowadays, depending on the system, they can operated more conventionally, although the [[Nintendo Switch]]'s touchscreen does allow a more direct approach.
+
+===Luminol and atroquinine indicator===
+:''Main article: [[Luminol]]''
+[[File:Luminol.png|thumb|left|Luminol spray.]]
+[[File:Idnumber.png|thumb|right|Luminol turns a bright blue upon reacting to blood.]]
+In ''[[Rise from the Ashes]]'', ''[[Turnabout Serenade]]'', ''[[A Turnabout Forsaken]]'', ''[[Turnabout Reclaimed]]'', ''[[The Rite of Turnabout]]'', and ''[[Turnabout Revolution]]'', [[Ema Skye]] introduces the use of [[luminol]] for finding traces of blood on objects. In ''[[Rise from the Ashes]]'', it can be used in any location by selecting the luminol spray and pressing "Spray" (X), and then using the stylus to spray on suspicious objects. In other cases, luminol use is restricted to specific areas.
+
+In ''[[Turnabout Succession]]'', [[Apollo Justice]] and [[Phoenix Wright]] use an indicator for the lethal poison [[atroquinine]]. This operates almost identically with the usage of the luminol spray in ''[[Turnabout Serenade]]''. The poison is found on various places in the [[Drew Misham|victim]]'s residence as well as an envelope that the victim sent.
+
+===Fingerprint powder===
+:''Main article: [[Fingerprint powder]]''
+
+{{Quote|Ema Skye|The oil left by the print absorbs the aluminum powder, so you just dust it on... ...and blow it off!|''[[Turnabout Corner]]''}}
+[[File:DD Fingerprint Powder.png|thumb|left|A fingerprint powder set.]]
+In ''[[Rise from the Ashes]]'', ''[[Turnabout Corner]]'', ''[[Turnabout for the Ages]]'', ''[[The Magical Turnabout]]'', and ''[[Turnabout Revolution]]'', Skye introduces '''[[fingerprint powder]]'''. When the protagonist comes across an object with possibly important fingerprint evidence, a close-up of the area is seen and then the fingerprint dusting mode begins. The Nintendo DS stylus is then used to dust an area of the touchscreen, which appears green with blue grid lines, with powder, and then the player blows into the microphone to blow off the powder. Powder in contact with oil from fingertip contact will stick, forming the fingerprint. The print is then compared with the fingerprint profiles of characters relevant to the case at hand. In ''[[Rise from the Ashes]]'', the player may choose a fingerprint to dust at one point.
+
+In ''[[The Magical Turnabout]]'' and ''[[Turnabout Revolution]]'', pieces of evidence that have unidentified fingerprints are viewed as 3D objects, which can be rotated and moved as needed to show the area where the powder must be applied. Only a finite amount of powder may be applied at one time, but that amount can be easily replenished by blowing the excess powder away. Unlike the cases from previous games, button controls can be used in substitution or conjunction with touch controls and the microphone. Once a print has been uncovered, it must be selected manually, and if it is clear enough, matched with the available data to see who it belongs to.
+
+In ''[[The Cosmic Turnabout]]'' and ''Turnabout Reclaimed'', fingerprint powder is used by other non-playable characters, rather than the protagonist. Fingerprint powder is also used in ''[[Turnabout Time Traveler]]'', albeit for the different purpose of fully revealing the writing of a shoddily-ripped page.
+
+===Jar===
+:''Main article: [[Unstable Jar]]''
+[[File:Vase.png|thumb|left|The unstable jar.]]
+In ''[[Rise from the Ashes]]'', Wright must piece a [[Unstable Jar|jar]] back together to use it as evidence. Using the bottom piece as a reference, there are eight locations on which the eight pieces fit. Going through each location one by one, Wright must find the fragment that fits each location using the left and right buttons and turn the fragment to the correct orientation using the buttons to the sides of the display.
+
+The ninth and final piece is later found in the safe in [[Damon Gant]]'s [[Chief's office|office]].
+
+===Safes===
+[[File:Printsafe.png|thumb|right|The keypad for Pal Meraktis's safe.]]
+In ''[[Rise from the Ashes]]'' and ''[[Turnabout Corner]]'', the player must input a code into a '''safe''' to break into it. Gant's safe is cracked with his ID number, 7777777, while [[Pal Meraktis]]'s safe is cracked by dusting for fingerprints on the buttons and entering the numbers in the correct order.
+
+Gant's safe contains evidence from the [[SL-9 Incident]] that he kept as "insurance" in case his involvement in the incident threatened to be fully exposed. Phoenix Wright opens the safe and finds a piece of [[Neil Marshall]]'s vest and the final piece of a jar that he was putting together. Both serve as crucial evidence in the trial of [[Lana Skye]] in the murder of [[Bruce Goodman]].
+
+Meraktis's safe contains patient information for [[Wocky Kitaki]]; in particular, the information includes the failure of Meraktis to remove a bullet from Kitaki's chest, which he claimed earlier had been a success. This would cause the events of ''[[Turnabout Corner]]'' to unfold. [[Alita Tiala]] confronts Meraktis, and Meraktis chokes her. Believing that he just killed her, he steals [[Guy Eldoon]]'s noodle cart and goes to dump the body into a river, but Tiala wakes up and shoots Meraktis.
+
+===Footprint analysis===
+{{Quote|Apollo Justice|(Plaster, here comes Justice! *sigh*)|''[[Turnabout Corner]]''}}[[File:Footprintsyey.png|thumb|left|The drying process.]]
+In ''[[Turnabout Corner]]'', Justice uses a '''footprint analysis kit''' to record footprints and shoe prints as evidence. He pours plaster into the print with the touchscreen (if he runs out of plaster, he must restart the process). Then, he uses a dryer to dry the plaster, aimed with the stylus. After that, the print is covered with ink with a roller, also aimed with the stylus, and then the cast is pressed onto paper to give an image of the print on the paper. The print is compared with known shoe prints of relevant characters.
+
+Footprint analysis is used several times to find out who had been traveling on foot in [[People Park]]. As it rained on the day of the murder of [[Pal Meraktis]], the ground had many shoe prints to analyze.
+
+In one instance, footprint analysis is used to find a toeprint. The print is suspected to belong to [[Alita Tiala]], but since toe prints are not recorded, Justice must use other evidence to verify his suspicions.
+
+[[File:Footprintes.png|thumb|right|Footprint detector.]]
+Ema Skye also used a footprint detector to aid Edgeworth in his investigation into an [[The Kidnapped Turnabout|apparent kidnapping]].
+
+===X-Ray analyzer===
+{{Quote|Ema Skye|It has a real name, but it's much more complicated: the X-Ray Spectralization... something. How am I supposed to remember all that?|''[[Turnabout Succession]]''}}[[File:Xraythingy.png|thumb|left|X-Ray analyzer.]]
+<gallery type="slideshow" position="right">
+Xrayshot.png|The analyzer in-use
+X-Ray Analyzer - Lottery ticket "BIG WINNER!".png|"Big winner!" ticket
+X-Ray Analyzer - Lottery ticket "TRY AGAIN!".png|"Try again!" ticket
+X-Ray Analyzer - Lottery ticket "YOU LOSE!".png|"You lose!" ticket
+</gallery>
+The '''X-Ray Analyzer''' is used in ''[[Turnabout Succession]]'' to look at the contents of letters without opening them. It features an X-ray display, a layer view display that shows the depth at which the machine is scanning for an image, and a dial that can be turned to change the depth of the layer view. The display is rubbed with the stylus to make displays on layers persist as the depth is changed, thereby allowing the user to be able to see the contents of a piece of paper in full. The rays used are cited to be at a wavelength of 0.05 microns.
+
+Justice uses it on a lottery ticket; the result on the ticket depends on the extent of the player's use of the fast-forward function of the game, showing a win if the function was not used much and a loss otherwise.
+
+Justice then uses the machine on letters addressed to the victim, and then he uses it on the victim's paintings to find that the victim has been following his career.
+
+==Non-standard trial procedures==
+===Video footage===
+[[File:Blue tape.png|thumb|right|A video tape.]]
+Several cases in the series involve the use of '''video footage'''. In ''[[Rise from the Ashes]]'', ''[[Turnabout Serenade]]'', ''[[Turnabout Ablaze]]'', ''[[The Captive Turnabout]]'', and ''[[The Magical Turnabout]]'', videotapes are presented as evidence, and the protagonist must pinpoint instances in the footage that show critical events to prove his point. In ''[[Rise from the Ashes]]'', ''[[Turnabout Serenade]]'', and ''[[The Captive Turnabout]]'', the footage can be played, paused, rewound, and put on fast-forward with the buttons on the touchscreen, and locations of an event of interest can be selected with the stylus. For the two videos in ''[[Turnabout Ablaze]]'', only a few still frames are shown in-game, but otherwise the notion of selecting locations of interest stays the same; the mechanics are therefore more like the practice of pointing out areas of interest in photographs, a mechanic that is present throughout the series. At one point in ''[[The Magical Turnabout]]'', two pieces of footage must also be switched between as needed to pinpoint a key difference between them.
+
+Videotapes are also acquired as evidence in ''[[Farewell, My Turnabout]]'' and ''[[Turnabout Visitor]]'', but neither are examined in those cases. Video evidence also appears in ''[[The Cosmic Turnabout]]'', ''[[Turnabout for Tomorrow]]'', and ''[[Turnabout Reclaimed]]'', but any gameplay that would distinguish these appearances from standard proceedings is gone.
+
+===Audio mixer===
+[[File:Soundequipment.png|thumb|left|Audio mixer.]]
+[[File:Audiomixer.png|thumb|right|Audio mixer in-use.]]
+In ''[[Turnabout Serenade]]'', Justice uses an audio mixer to search for peculiarities in two song performances during a [[Gavinners]] concert. First, he searches for a mistake that occurred during a performance of "[[Guilty Love]]" that has [[Klavier Gavin]] upset. Later, in court, he searches for the sound of the gunshot that led to the death of [[Romein LeTouse]] during the performance of "[[The Guitar's Serenade]]", then later searches for a lack of a harmony piano part in the second verse of the same performance to prove that [[Machi Tobaye]] set off an igniter in Gavin's [[Prosecutor Gavin's Guitar|guitar]].
+
+The mixer has five channels, each of which records a different performer. Each channel's volume can be adjusted by dragging the respective slider. Like the videotape, there are buttons on the touchscreen for playing, pausing, rewinding and fast-forwarding. Each song is divided into four sections and Justice must set the video to the correct section and select the channel that contains the sound of interest.
+
+The latter instance invalidates the alibi of [[Daryan Crescend|one of the band members]].
+
+===Jury===
+:''Main article: [[Jurist System]]''
+[[File:Jurist6.png|thumb|right|Display for Jurist No. 6.]]
+At the end of ''[[Turnabout Succession]]'', the six-panel jury decides the verdict. The player takes control of [[Lamiroir|Jurist No. 6]] and either presses the buttons with the stylus or presses left for "Not Guilty", right for "Guilty" and "X" to confirm.
+
+===Witch trials===
+:''Main article: [[Witch trial]]''
+
+== References ==
+<references/>
+[[Category:Gameplay]]

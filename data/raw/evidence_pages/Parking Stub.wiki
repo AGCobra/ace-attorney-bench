@@ -1,0 +1,16 @@
+{{EvidenceInfo
+|name        = Parking stub
+|image       = Parking ticket.png
+|description = Record of parking in the [[Prosecutor's office|Prosecutor's Office]] [[Underground parking lot|lot]]. Entered lot at 5:12 PM.
+|type        = Other
+|obtained    = Received from [[Miles Edgeworth]].
+|episode     = ''[[Rise from the Ashes]]''
+}}
+A '''parking ticket stub''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Rise from the Ashes|the murder]] of [[Bruce Goodman]].
+
+== Goodman's murder ==
+:''Main article: [[Rise from the Ashes]]''
+[[Miles Edgeworth]] explained that he had entered the [[evidence room]] to retrieve a [[screwdriver]] at [[Damon Gant]]'s request and bring it back to the [[Prosecutor's Building]], and showed Wright his parking stub to prove it. This story was eventually used to show how Damon Gant had moved the body to the Prosecutor's Building: by hiding the body in the trunk of Edgeworth's car.{{Stub}}
+{{EvidenceNavBoxPW}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney]]

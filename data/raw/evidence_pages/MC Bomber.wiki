@@ -1,0 +1,24 @@
+{{EvidenceInfo
+|image       = MC Bomber.png
+|description = Found at [[Tender Lender]]. A sample disc with the name written in marker. <br> ↳ Found at Tender Lender. Contains a computer virus program. <br> ↳ A computer virus made by [[Glen Elg]]. Potentially worth million of dollars.
+|type        = Other
+|obtained    = Found at [[Tender Lender]].
+|episode     = ''[[Recipe for Turnabout]]''
+}}
+'''MC Bomber''' is a computer virus created by [[Glen Elg]] for the sole purpose of paying off his debt to [[Furio Tigre]]. It was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Recipe for Turnabout|Elg's murder]].
+
+==Elg's debt and death==
+:''Main article: [[Recipe for Turnabout]]''
+Suffering from a serious gambling problem, Glen Elg soon found himself borrowing $50,000 from the loan shark Furio Tigre, which quickly ballooned to $100,000 due to Tigre's high interest rates. In order to pay off this huge debt, Elg programmed MC Bomber to use as collateral. Unbeknownst to Elg, Tigre had [[Viola's Medical Papers|debts of his own]] amounting to $1 million, and so was depending on the programmer being unable to pay off his debts, leaving him with no recourse but to give him the virus, which would fetch several million dollars on the black market.
+
+Unfortunately for Tigre, Elg miraculously won $500,000 in a lottery during their meeting at [[Trés Bien]], meaning that he could pay off his own debt without having to hand over the virus. Desperate for MC Bomber in order to pay off his own debts, Tigre killed Elg by poisoning his coffee with potassium cyanide and framing [[Maggey Byrde]], the restaurant's waitress, for the crime. He then posed as the famous defense attorney [[Phoenix Wright]], took on Byrde's case, and intentionally lost in court. Luckily for Byrde, the real Wright found out about a trial he had no memory of being in and appealed the case. During his [[investigation]], Wright found the MC Bomber virus at Tigre's [[Tender Lender|loan company]], which helped him piece together what had really happened. He was eventually able to clear Byrde's name and prove that Tigre was the true culprit.
+
+However, the virus had already been sold and purchased by a group of criminals. They threatened to release it if the law enforcement leaders did not give into their demands. MC Bomber caused trouble for every public office in the city, including the [[Criminal Affairs Department]].
+
+==Name==
+* The virus's name in the original [[Japan]]ese version translates as "Cleaning Bomber".
+* Its English name comes from the American rapper [[wikipedia:MC Hammer|MC Hammer]]. This is emphasized by it being initially thought to be a music disc and that [[Maya Fey]] refers to it as "MC Screwdriver" and "MC Hacksaw".
+
+{{EvidenceNavBoxT&T}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Trials and Tribulations]]

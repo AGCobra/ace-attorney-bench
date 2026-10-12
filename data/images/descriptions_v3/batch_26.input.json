@@ -1,0 +1,231 @@
+[
+ {
+  "file": "Good Gravy.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Good_Gravy-fc946c43.png",
+  "size": "1920x1080",
+  "tiles": [
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Good_Gravy-fc946c43/r1c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Good_Gravy-fc946c43/r1c2.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Good_Gravy-fc946c43/r2c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Good_Gravy-fc946c43/r2c2.png"
+  ],
+  "role": [
+   "evidence detail (what the Check screen shows)"
+  ],
+  "court_record_item": [
+   "Hanging Scroll"
+  ],
+  "game": [
+   "Trials and Tribulations"
+  ],
+  "candidates": []
+ },
+ {
+  "file": "Bloody robe.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Bloody_robe-0be62d0e.png",
+  "size": "1920x1080",
+  "tiles": [
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Bloody_robe-0be62d0e/r1c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Bloody_robe-0be62d0e/r1c2.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Bloody_robe-0be62d0e/r2c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Bloody_robe-0be62d0e/r2c2.png"
+  ],
+  "role": [
+   "evidence detail (what the Check screen shows)"
+  ],
+  "court_record_item": [
+   "Maya's Costume"
+  ],
+  "game": [
+   "Justice for All"
+  ],
+  "candidates": []
+ },
+ {
+  "file": "Evidence list full.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Evidence_list_full-58c6d354.png",
+  "size": "312x312",
+  "tiles": [],
+  "role": [
+   "evidence icon"
+  ],
+  "court_record_item": [
+   "Evidence List"
+  ],
+  "game": [
+   "Phoenix Wright: Ace Attorney"
+  ],
+  "candidates": [
+   {
+    "file": "Photo of the Crime.png",
+    "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/candidates/Photo_of_the_Crime-507550ef.png",
+    "size": "512x512",
+    "tiles": []
+   },
+   {
+    "file": "Seven-Year-Old Photos.png",
+    "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/candidates/Seven-Year-Old_Photos-d67febbe.png",
+    "size": "512x512",
+    "tiles": []
+   },
+   {
+    "file": "Seven-Year-Old Video.png",
+    "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/candidates/Seven-Year-Old_Video-df9a18f9.png",
+    "size": "512x512",
+    "tiles": []
+   }
+  ]
+ },
+ {
+  "file": "Kurukuruteimap.jpg",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Kurukuruteimap-0393528a.png",
+  "size": "1855x960",
+  "tiles": [
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Kurukuruteimap-0393528a/r1c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Kurukuruteimap-0393528a/r1c2.png"
+  ],
+  "role": [
+   "evidence detail (what the Check screen shows)"
+  ],
+  "court_record_item": [
+   "Backstage Diagram"
+  ],
+  "game": [
+   "Spirit of Justice"
+  ],
+  "candidates": []
+ },
+ {
+  "file": "Hazakura area.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Hazakura_area-971a42c5.png",
+  "size": "1280x717",
+  "tiles": [
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Hazakura_area-971a42c5/r1c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Hazakura_area-971a42c5/r1c2.png"
+  ],
+  "role": [
+   "evidence detail (what the Check screen shows)"
+  ],
+  "court_record_item": [
+   "Hazakura Temple Map"
+  ],
+  "game": [
+   "Trials and Tribulations"
+  ],
+  "candidates": []
+ },
+ {
+  "file": "Inner Sanctum map.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Inner_Sanctum_map-b35e21d8.png",
+  "size": "1855x960",
+  "tiles": [
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Inner_Sanctum_map-b35e21d8/r1c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Inner_Sanctum_map-b35e21d8/r1c2.png"
+  ],
+  "role": [
+   "evidence detail (what the Check screen shows)"
+  ],
+  "court_record_item": [
+   "Inner Sanctum Diagram"
+  ],
+  "game": [
+   "Spirit of Justice"
+  ],
+  "candidates": []
+ },
+ {
+  "file": "Penrose Theater stage map.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Penrose_Theater_stage_map-e7946e91.png",
+  "size": "1855x960",
+  "tiles": [
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Penrose_Theater_stage_map-e7946e91/r1c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Penrose_Theater_stage_map-e7946e91/r1c2.png"
+  ],
+  "role": [
+   "evidence detail (what the Check screen shows)"
+  ],
+  "court_record_item": [
+   "Stage Diagram"
+  ],
+  "game": [
+   "Spirit of Justice"
+  ],
+  "candidates": []
+ },
+ {
+  "file": "Amara's tomb map.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Amara_s_tomb_map-824e0196.png",
+  "size": "1855x960",
+  "tiles": [
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Amara_s_tomb_map-824e0196/r1c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Amara_s_tomb_map-824e0196/r1c2.png"
+  ],
+  "role": [
+   "evidence detail (what the Check screen shows)"
+  ],
+  "court_record_item": [
+   "Tomb Diagram"
+  ],
+  "game": [
+   "Spirit of Justice"
+  ],
+  "candidates": []
+ },
+ {
+  "file": "Circusmap.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Circusmap-b81dd7c4.png",
+  "size": "1280x717",
+  "tiles": [
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Circusmap-b81dd7c4/r1c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Circusmap-b81dd7c4/r1c2.png"
+  ],
+  "role": [
+   "evidence detail (what the Check screen shows)"
+  ],
+  "court_record_item": [
+   "Circus Map"
+  ],
+  "game": [
+   "Justice for All"
+  ],
+  "candidates": []
+ },
+ {
+  "file": "Fey manor guidemap.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Fey_manor_guidemap-cbe91537.png",
+  "size": "1280x716",
+  "tiles": [
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Fey_manor_guidemap-cbe91537/r1c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Fey_manor_guidemap-cbe91537/r1c2.png"
+  ],
+  "role": [
+   "evidence detail (what the Check screen shows)"
+  ],
+  "court_record_item": [
+   "Guidemap (Fey Manor)"
+  ],
+  "game": [
+   "Justice for All"
+  ],
+  "candidates": []
+ },
+ {
+  "file": "Gatewaterimperial.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Gatewaterimperial-1dd34010.png",
+  "size": "1280x720",
+  "tiles": [
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Gatewaterimperial-1dd34010/r1c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Gatewaterimperial-1dd34010/r1c2.png"
+  ],
+  "role": [
+   "evidence detail (what the Check screen shows)"
+  ],
+  "court_record_item": [
+   "Hotel Guidemap"
+  ],
+  "game": [
+   "Justice for All"
+  ],
+  "candidates": []
+ }
+]

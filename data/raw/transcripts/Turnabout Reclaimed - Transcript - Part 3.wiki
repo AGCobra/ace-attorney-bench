@@ -1,0 +1,5093 @@
+{{CaseTabIT|Turnabout Reclaimed}}
+[[File:TurnaboutReclaimed.png|center|400px]]
+{{Transcript Tab|Turnabout Reclaimed}}
+
+<center>{{Color|green|July 21, 1:13 PM<br>Wright Anything Agency}}</center>
+
+
+Athena:<br>
+<nowiki>*</nowiki>siiiiiiiiiiiiiiiigh*
+
+Trucy:<br>
+That was a big sigh, Athena.
+
+Apollo:<br>
+Did you... lose the case?
+
+Phoenix:<br>
+No, we won. The defendant was found not guilty. 
+
+Apollo:<br>
+Huh? Then why are you so dejected?
+
+Trucy:<br>
+Daddy... were you being mean to her?
+
+Apollo:<br>
+What?! Picking on the new kid? Not cool, Mr. Wright. Not cool...
+
+Phoenix:<br>
+Wait a minute! Talk about false accusations! We were able to prove the defendant's innocence... 
+
+Athena:<br>
+...But then Sasha got arrested instead. 
+
+Trucy:<br>
+So that's what happened. That's too bad... 
+
+Apollo:<br>
+So what are you two going to do now?
+
+Phoenix:<br>
+...We're going to get to the bottom of this. I don't believe for a second that Sasha did what they're accusing her of. 
+
+Athena:<br>
+I-I don't believe it, either! I won't give up! Boss, let's go see Sasha and tell her we want to represent her!
+
+Phoenix:<br>
+Right now, I imagine she's still being questioned by the police. Let's get started on the investigation first, and look for proof of her innocence. 
+
+Athena:<br>
+Sounds like a plan!
+
+Trucy:<br>
+Just leave the office to me and Polly, Daddy.
+
+Apollo:<br>
+If there's anything I can do to help, just say the word!
+
+Phoenix:<br>
+Thanks. If you could organize the evidence and clean the office, that'd be great. 
+
+Apollo:<br>
+...I meant, anything I could do as a lawyer...
+
+{{Color|#0070C0|Unnecessary evidence given to Apollo.}}     
+
+Phoenix:<br>
+{{Color|#0070C0|(That takes care of that. Time to head to the scene of the crime!)}}     
+
+-----
+
+<center>{{Color|green|July 21<br>Shipshape Aquarium - Orca Pool}}</center>
+
+
+Athena:<br>
+Huh? There's no water in this pool. Orlaaa! Where are youuu?
+
+Orla:
+<center>...Fweet...</center>
+
+
+Phoenix:<br>
+I can hear her at the bottom of the pool. Maybe there's some water down there. 
+
+Athena:<br>
+Orla sounds so sad. Maybe she misses Sasha.
+
+???:<br>
+Careful, there! You shouldn't get right up to the edge like that! 
+
+Fulbright:<br>
+You don't want to end up like the victim! Besides, the police are still conducting their investigation here. Don't go poking around!
+
+Athena:<br>
+Detective Fulbright...! Grrr!
+
+Fulbright:<br>
+Is something wrong, Ms. Lawyer? You look angry. 
+
+Athena:<br>
+I object to you arresting Ms. Buckler!
+
+Phoenix:<br>
+Detective, I'd like to ask you some questions about the case, if you don't mind.
+
+Fulbright:<br>
+Go right ahead!
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Why arrest Buckler?
+}}
+
+{{NavBox row
+|
+|
+Athena:<br>
+Ms. Buckler is one-hundred-percent innocent, so why did you arrest her?!
+
+Fulbright:<br>
+I understand your desire to believe in her. But the fact remains that she's suspicious! Right now, there are investigators on the scene, so you can come in as you please... ...but ordinarily, a {{Color|#E16935|security card}} is required to enter this orca pool room. The victim and Sasha Buckler were the only ones who possessed this card. And yesterday, the day of the incident, there's proof the suspect's card was used.
+
+{{Color|#0070C0|Security Card added to the Court Record.}}
+
+Athena:<br>
+O-Objection! Somebody else could have used Ms. Buckler's card!
+
+Fulbright:<br>
+Oh, my! I guess that would be one possible explanation...
+
+Athena:<br>
+Hee hee! Didn't I sound just like a {{Color|#E16935|lawyer}} right there?
+
+Phoenix:<br>
+...Yeah. {{Color|#0070C0|(We'd kinda be in trouble if you didn't...)}}
+
+Fulbright:<br>
+Except! The suspect confirmed she entered the room at the time the record states. She said she was here from 3:00 to 6:00 AM on July 20th. Apparently, she was giving the orca pool room a good {{Color|#E16935|cleaning}}.
+
+Phoenix:<br>
+Cleaning, in the middle of the night?
+
+Fulbright:<br>
+Yes, she said that a lot of the heavy-duty cleaning is done at night. The suspect also admits that she was fighting with the owner before his murder. What's more, nobody saw the victim again after he met with the suspect. 
+
+Athena:<br>
+O-Objection...! Um, there must be something I can object to in there somewhere...
+
+Phoenix:<br>
+Save your objections for tomorrow's trial. By the way, Detective Fulbright, do you think Ms. Buckler's questioning is over?
+
+Fulbright:<br>
+No, not yet. But I told the guy in charge to take it easy on her... 
+
+Athena:<br>
+Why? Is something wrong?
+
+Fulbright:<br>
+...Oops! Forget I said anything. It doesn't concern you two anyway. 
+
+Phoenix:<br>
+But it does concern us. We intend to represent Ms. Buckler. 
+
+Fulbright:<br>
+What? You do? In that case, I have a favor to ask. Could you get this medicine to her?
+
+Phoenix:<br>
+Medicine...? Looks like a prescription from Hickfield Clinic... {{Color|#0070C0|(I've spent some time at that hospital, myself.)}}
+
+Fulbright:<br>
+We confiscated it from her home when we were doing a search. I can't get away here, so if you could make sure she gets it, that would be great. 
+
+Athena:<br>
+Medicine, huh...? Does Ms. Buckler have some illness?
+
+Fulbright:<br>
+Um... I think that's the kind of question you'd better ask her. In justice we trust! Now I need to get back to the investigation.
+
+{{Color|#0070C0|Prescription Bag added to the Court Record.}}
+
+Phoenix:<br>
+We can give it to her as soon as they let us talk to her. {{Color|#0070C0|(And we have to return her calendar to her as well. If we can't see Sasha or investigate, we should question people at the aquarium...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Why arrest Buckler? (subsequent times)
+}}
+
+{{NavBox row
+|
+|
+Athena:<br>
+Ms. Buckler is one-hundred-percent innocent, so why did you arrest her?!
+
+Fulbright:<br>
+I understand your desire to believe in her. But the fact remains that she's suspicious! Right now, there are investigators on the scene, so you can come in as you please... ...but ordinarily, a {{Color|#E16935|security card}} is required to enter this orca pool room. The victim and Sasha Buckler were the only ones who possessed this card. And yesterday, the day of the incident, there's proof the suspect's card was used.
+
+Athena:<br>
+O-Objection! Somebody else could have used Ms. Buckler's card!
+
+Fulbright:<br>
+Oh, my! I guess that would be one possible explanation...
+
+Athena:<br>
+Hee hee! Didn't I sound just like a {{Color|#E16935|lawyer}} right there?
+
+Phoenix:<br>
+...Yeah. {{Color|#0070C0|(We'd kinda be in trouble if you didn't...)}}
+
+Fulbright:<br>
+Except! The suspect confirmed she entered the room at the time the record states. She said she was here from 3:00 to 6:00 AM on July 20th. Apparently, she was giving the orca pool room a good {{Color|#E16935|cleaning}}.
+
+Phoenix:<br>
+Cleaning, in the middle of the night?
+
+Fulbright:<br>
+Yes, she said that a lot of the heavy-duty cleaning is done at night. The suspect also admits that she was fighting with the owner before his murder. What's more, nobody saw the victim again after he met with the suspect. 
+
+Athena:<br>
+O-Objection...! Um, there must be something I can object to in there somewhere...
+
+Phoenix:<br>
+Save your objections for tomorrow's trial.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Fish
+}}
+
+{{NavBox row
+|
+|
+Fulbright:<br>
+Are you trying to bribe me?! What a heinous act! I'll bring justice down upon you!
+
+Phoenix:<br>
+This is food for the penguin. I wasn't trying to give it to you. 
+
+Athena:<br>
+What kind of a person gives fish as a bribe?!
+
+Fulbright:<br>
+Oh, you'd be surprised. All kinds of people try to buy the police's favor... A politician once even sent me some raw meat as a bribe.
+
+Phoenix:<br>
+Raw meat? So what did you do with it?
+
+Fulbright:<br>
+It goes without saying! I returned it to him, and then I arrested him! The meat was rotten by the time he got it back, though... 
+
+Phoenix:<br>
+{{Color|#0070C0|(Must've been a pretty rotten day for the politician altogether...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Prescription Bag
+}}
+
+{{NavBox row
+|
+|
+Fulbright:<br>
+Please give that to Sasha Buckler! It's very important that she has it!
+
+Athena:<br>
+You're pretty considerate, aren't you, even to a suspect.
+
+Fulbright:<br>
+Of course! I treat everyone justly and fairly, no matter who they are!
+
+Phoenix:<br>
+In that case, you'll share the prosecution's information with us, right? It's only fair.
+
+Fulbright:<br>
+Hmm. You've got a point there, but... Hmmmmmmmm... Quite the pickle...
+
+Athena:<br>
+...His heart is filled with confusion. I don't think we'll get him to listen now.
+
+Phoenix:<br>
+Yeah... I didn't really think that was going to work...
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+''Wright Anything Agency''
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = What to do
+}}
+
+{{NavBox row
+|
+|
+Trucy:<br>
+So Sasha Buckler got arrested, huh?
+
+Phoenix:<br>
+Yeah. Do you know Sasha?
+
+Trucy:<br>
+One of my magician friends told me about her. He said she was a great performer. He said she was like a different person when she gets on stage. 
+
+Phoenix:<br>
+Yeah, well... she does wear a mustache during her act...
+
+Trucy:<br>
+What? A mustache? Maybe I should wear a mustache, too. Or cat whiskers...
+
+Phoenix:<br>
+Well, if you think that will help your act, I say go for it.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Any ideas?
+}}
+
+{{NavBox row
+|
+|
+Trucy:<br>
+Remember, investigation and questioning people are a lawyer's two main tools! Even if you've already checked a place, you might find something new if you look again. 
+
+Phoenix:<br>
+Well, listen to you! You sound like a regular little lawyer lady all of a sudden. 
+
+Trucy:<br>
+Well, you haven't worked as a lawyer for a long time. I'm worried about you! It's just like magic. If you don't keep practicing, you get rusty.
+
+Athena:<br>
+You have a good point there, Trucy. So we lawyers have to keep mowing the prosecutors down, to stay sharp?
+
+Phoenix:<br>
+I guess that's one way of putting it.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Attorney's Badge
+}}
+
+{{NavBox row
+|
+|
+Trucy:<br>
+Congratulations on your big comeback, Daddy! You look sharp in your suit! ...But I'm a little sad, too. Now I'm the only entertainer left in our agency...
+
+Phoenix:<br>
+That's not true. We still have Apollo.
+
+Athena:<br>
+I bet Apollo could be a first-rate talent in no time!
+
+Trucy:<br>
+Oh, you're right! He'd be great as my magician's assistant, for example.
+
+Phoenix:<br>
+Yeah, we're all basically entertainers here when we don't have a legal case to work on.
+
+Athena:<br>
+R-Really?! I'd better start working on an act, then!
+
+Phoenix:<br>
+{{Color|#0070C0|(I was just kidding.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Swashbuckler Flyer or Swashbuckler Video
+}}
+
+{{NavBox row
+|
+|
+Trucy:<br>
+That Swashbuckler Spectacular at Shipshape Aquarium is my number-one competition!
+
+Phoenix:<br>
+Oh, is it, now?
+
+Trucy:<br>
+They talk about that show a lot at the Wonder Bar. I've been studying up on their format, you know. 
+
+Phoenix:<br>
+I think your magic show is pretty great just as it is. 
+
+Trucy:<br>
+Thanks, Daddy! But I'd like to do an underwater magic show someday, too. For example, I'd love to do one of those underwater escape acts!
+
+Phoenix:<br>
+Absolutely not! Too dangerous!
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Fish
+}}
+
+{{NavBox row
+|
+|
+Trucy:<br>
+You want me to do that magic trick where I instantly turn a whole fish into just bones?
+
+Phoenix:<br>
+You mean that "magic trick" where you EAT the fish?
+
+Trucy:<br>
+How about the trick where I turn a fish into a dish?
+
+Phoenix:<br>
+Now you're just rhyming words. 
+
+Trucy:<br>
+I can turn a fish into a fist, too!
+
+Phoenix:<br>
+...I'm starting to wonder how far you're going to run with this one. 
+
+Trucy:<br>
+There are unlimited possibilities when it comes to my Magic Panties trick!
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Anything else 
+}}
+
+{{NavBox row
+|
+|
+Trucy:<br>
+Ooh! Did you buy that for me to do a magic trick with?!
+
+Phoenix:<br>
+Sorry, but this is evidence. I'll have Apollo buy you something instead.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+''Aqua Tunnel or Pub O' Danger (before clearing "Why arrest Buckler?" Talk option in Shipshape Aquarium - Orca Pool)''
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = What to do
+}}
+
+{{NavBox row
+|
+|
+Athena:<br>
+I can't believe it! Just when we prove Orla innocent, Sasha gets arrested! I'll never forgive that Prosecutor Blackquill and Detective Fulbright! This stress on my heart is just too much!
+
+Phoenix:<br>
+{{Color|#0070C0|(Poor Athena. She's really upset...)}} We'd better do some more investigating if we want to save Sasha. Let's check the orca pool room again and question everybody involved.
+
+Athena:<br>
+Gee, Mr. Wright! You sure know how to stay calm in a crisis! I can top that! LOOK HOW CALM I CAN BE!
+
+Phoenix:<br>
+{{Color|#0070C0|(Yes, the very definition of "calm," I'd say...)}} Good for you. Now let's get back to the investigation.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Any ideas?
+}}
+
+{{NavBox row
+|
+|
+Athena:<br>
+I had a thought. How about if I try getting on Taka's good side? Then maybe he wouldn't attack when that awful Prosecutor Blackquill told him to!
+
+Phoenix:<br>
+{{Color|#0070C0|(Not sure it's that simple, but, anyway...)}} How are you going to get on his good side?
+
+Athena:<br>
+Well, if I made myself smell like meat, he'd start to like me! The way to a bird's heart is through his nose, right?
+
+Phoenix:<br>
+I'd rather you didn't smell like meat while you were standing next to me at the bench.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = "The Killer Killer Whale"
+}}
+
+{{NavBox row
+|
+|
+Athena:<br>
+It's just horrible! How could Ms. DePlume write such mean things about Orla?! This awful book made the judge doubt her innocence!
+
+Phoenix:<br>
+Especially since he's a fan of Ms. DePlume's work. 
+
+Athena:<br>
+I read the book, too, you know... I hate to admit it, but it's a real page-turner. It really brought the scenes to life. Ms. DePlume is a powerful writer. She knows how to capture the reader's imagination. ...Maybe I'll ask her to sign the book for me.
+
+Phoenix:<br>
+Well, what do you know. Looks like you really DID become a fan.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+''After clearing "Why arrest Buckler?" Talk option in Shipshape Aquarium - Orca Pool:''
+
+<center>{{Color|green|July 21<br>Shipshape Aquarium - Pub O' Danger}}</center>
+
+
+Athena:<br>
+Huh? {{Color|#E16935|That door}} is open. It was closed yesterday.
+
+Phoenix:<br>   
+Well, you know what we have to do, right?
+
+Athena:<br>
+Of course, Boss! We sneak in and check it out! 
+
+???:<br>
+Hey, you two! Who barges into a person's lab without permission?!
+
+Athena:<br>
+Eeek! We're sorry!
+
+Phoenix:<br>
+My apologies, sir. She insisted... 
+
+Athena:<br>
+Don't throw me under the bus, Mr. Wright!
+
+???:<br>
+The polite thing to do is nock and {{Color|#E16935|ask if you can come in}}! Now, start over!   
+
+Athena:<br>
+Y-Yes, siiir!
+
+<center>*knock, knock*</center>
+
+
+???:<br>
+Come in.
+
+Athena:<br>
+Thank you! Sorry to bother you!
+
+???:<br>
+Now, what can I do for you? Medical problems?
+
+Athena:<br>
+Um, well, yes... I'm not feeling super good at the moment... We're not making any progress on this murder investigation, and--
+
+???:<br>
+...Hey, Miss? Where is the patient? Don't you have your pet with you? ...Oh, wait a minute. That was my last job. This is the aquarium... I was exhausted from all that questioning... I must've fallen asleep.
+
+Phoenix:<br>
+{{Color|#0070C0|(Wh-What's with this guy...?)}}
+
+???:<br>
+...My apologies. I just woke up, and I was a little groggy. 
+
+Crab:<br>
+I'm Dr. Herman Crab. I'm Shipshape Aquarium's resident veterinarian. 
+
+Athena:<br>
+Oh! You're the "{{Color|#E16935|Dr. Crab}}" Mr. Rimes mentioned yesterday!
+
+Phoenix:<br>
+{{Color|#0070C0|(And Rimes also mentioned he hadn't seen Dr. Crab around... I wonder where he was?)}} 
+
+Crab:<br>
+...Son of a gun. This little thing doesn't let me get any sleep.
+
+???:<br>
+<nowiki>*</nowiki>peep!* *peep, peep, peep!*
+
+Athena:<br>
+Aaaaaaaaaaaaaaaaaaw! What a cute little thing! Who is it?
+
+Crab:<br>
+A penguin chick, a member of the Little Penguin species. She lives in my hair. 
+
+Athena:<br>
+Oh, you're so lucky! I wish I had a pet to live in my hair!
+
+Phoenix:<br>
+Athena, no pets allowed in my office. 
+
+Athena:<br>
+Aww, you're no fun... 
+
+Crab:<br>
+If you two don't have any particular business with me, please leave. I have to get ready to make my rounds. ...Back in you go, little one. 
+
+Phoenix:<br>
+Wait! We'd like to ask you a few questions, to save Ms. Buckler!
+
+Crab:<br>
+Hold on... Don't tell me you're the curious pair who defended Orla?
+
+Phoenix:<br>
+That's right. Please let us ask you a little about the case.
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Herman Crab
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Dr. Crab, were you gone from the aquarium yesterday?
+
+Crab:<br>
+That's right. I had some minor business at the {{Color|#E16935|Supermarine Aquarium}}.
+
+Phoenix:<br>
+"S-Supermarine"? That's a funny name for an aquarium.
+
+Athena:<br>
+The Supermarine Aquarium is the nation's biggest dolphin therapy treatment center! I go there, myself. I'm friends with their dolphins!
+
+Phoenix:<br>
+You and Apollo were talking about animal-assisted therapy yesterday, weren't you?
+
+Crab:<br>
+I go to the Supermarine once a month, but I live here, of course.
+
+Phoenix:<br>
+You LIVE here at the aquarium?!
+
+Crab:<br>
+That's right. I have a sleeping bag here, and sometimes I use the nap room. I'm responsible for the health and well-being of all the marine creatures here. If any of them have a sudden medical emergency, I'll be here to help them.
+
+Athena:<br>
+Wow. You're kind of rough around the edges, Dr. Crab, but you care about your work!
+
+Crab:<br>
+...Hey, buddy? Is this young lady trying to pick a fight with me?
+
+Phoenix:<br>
+...I apologize for her, sir. She tends to be too honest. 
+
+Crab:<br>
+Well, you're no paragon of politeness, either, apparently. 
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The penguin chick
+}}
+
+{{NavBox row
+|
+|
+Athena:<br>
+Can we see the penguin chick again?!
+
+Crab:<br>
+Stop! Don't come any closer!
+
+???:<br>
+<nowiki>*</nowiki>peeeeeeep!*
+
+Athena:<br>
+OWWWWW!
+
+Crab:<br>
+I'm sorry she attacked you. She doesn't like anyone but me, I'm afraid. I was the first one she saw when she hatched, so she thinks I'm her parent. She targets people from my hair, so please be careful. 
+
+Phoenix:<br>
+She's just like a little sniper, isn't she?
+
+Crab:<br>
+Exactly. That's why I named her "{{Color|#E16935|Sniper}}." Her mother's name is "{{Color|#E16935|Rifle}}."
+
+Phoenix:<br>
+{{Color|#0070C0|("Sniper" and "Rifle," huh? What a dangerous-sounding mother and daughter.)}}
+
+Athena:<br>
+So this is Rifle's daughter! ...Which means both mother and daughter now hate me. 
+
+Crab:<br>
+Little Penguins are generally belligerent little creatures. It's hard to get them to warm up. But they're nocturnal, so you might be able to touch them during the day.
+
+Phoenix:<br>
+You and Sniper get along well, don't you? Just like Sasha and Orla. 
+
+Crab:<br>
+But unlike Sniper and me, the two of them seem to truly understand one another. This one keeps me awake every night! Looks like I won't sleep until she leaves the nest. 
+
+Phoenix:<br>
+{{Color|#0070C0|(It must be rough for him... but it's pretty cute to watch for us...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = About the murder
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Can you tell me anything about Jack Shipley's murder?
+
+Crab:<br>
+Gah! ...I still can't believe Jack is gone... He's the one who brought me on board. How could he up and die on me?!
+
+Athena:<br>
+Did you and Mr. Shipley get along?
+
+Crab:<br>
+He loved all animals and fish, but I'm not like that. ...But I still took pride in my work as a vet, nonetheless. We got along well enough as business associates. And it's thanks to him my laboratory is what it is today. 
+
+Phoenix:<br>
+It IS a pretty amazing laboratory. 
+
+Crab:<br>
+Ah, you have discerning taste, I see. I could tell you more about my lab, if you'd like.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Dr. Crab's lab (appears after "About the murder")
+}}
+
+{{NavBox row
+|
+|
+Athena:<br>
+This place is just filled with electronics! What are those monitors for?
+
+Crab:<br>
+Essentially, they're {{Color|#E16935|digital medical records}} for all the creatures here. I can also view the feed from the {{Color|#E16935|visitor's corridor security camera}} here. That way, I can see that silly mother penguin when she tries to escape.
+
+Phoenix:<br>
+So you were the one who gave this security footage to the police?
+
+Crab:<br>
+No, I wasn't here yesterday, but I did give my permission for them to take it. And I gave them a statement about Jack and Sasha {{Color|#E16935|arguing}}. 
+
+Athena:<br>
+Oh! So you were the one who witnessed it?
+
+Crab:<br>
+That's right. It was late in the evening of the 19th, maybe about midnight. I saw them fighting near the Aqua Tunnel. I don't know what their argument was about, though. 
+
+Phoenix:<br>
+Are you sure you should be talking to us about this?
+
+Crab:<br>
+I'm not taking sides. I'll give information to anyone who wants it. What you do with that information at Sasha's trial is up to you. 
+
+Athena:<br>
+Wow. You're kind of rough around the edges, Dr. Crab, but you're a pretty nice guy!
+
+Crab:<br>
+Hmph! You ARE trying to pick a fight, aren't you, young lady?!
+
+Athena:<br>
+Aww, isn't that cute! He's easily embarrassed!
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Photo of the Body or Shipley's Autopsy Report
+}}
+
+{{NavBox row
+|
+|
+Crab:<br>
+Son of a gun! How could you die before fulfilling your promise to me?!
+
+Phoenix:<br>
+Mr. Shipley promised you something?
+
+Crab:<br>
+He promised he would make Shipshape Aquarium the greatest aquarium in the world. It was because of that promise that I agreed to become the resident vet here. 
+
+Athena:<br>
+So you were just a regular veterinarian before this?
+
+Crab:<br>
+That's right. Big or small, there is no living creature I cannot treat! Would you like me to examine you?
+
+Athena:<br>
+What?! You can treat people, too? You're amazing, Dr. Crab! 
+
+Crab:<br>
+...I was joking, of course. Ooh, you walked right into that one!
+
+Athena:<br>
+GRRRRRRRRRRR! You're awful, Dr. Crab!
+
+Phoenix:<br>
+{{Color|#0070C0|(Okay, so that makes him... amazingly awful...?)}} 
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Anything else
+}}
+
+{{NavBox row
+|
+|
+Crab:<br>
+Hmm? Don't waste my time with useless nonsense. I'm sleepy, I tell you!
+
+Phoenix:<br>
+{{Color|#0070C0|(He won't even glance at it.)}} 
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+''After clearing all Talk options:''
+
+Sniper:<br>
+<nowiki>*</nowiki>peep*... *peep, peep, peep!*
+
+Crab:<br>
+Huh? Son of a gun. Are you hungry again already? And that silly mother penguin's nowhere to be found again...
+
+Sniper:<br>
+<nowiki>*</nowiki>peep* *peep, peep, peep!*
+
+Crab:<br>
+Gaaaaagh! Would you quit peeping in my ear?! According to her walkie-talkie, Rifle is somewhere around the Aqua Tunnel. If you see her, could you bring her to me? I have to go examine some other creatures...
+
+Athena:<br>
+No sweat! And this time, I'll get her to like me, too!
+
+Phoenix:<br>
+{{Color|#0070C0|(Rifle has escaped again? What is she, she the Houdini of the penguin world?)}} There's no guarantee we'll find her right away but let's head for the Aqua Tunnel.
+
+-----
+
+<center>{{Color|green|July 21<br>Shipshape Aquarium - Aqua Tunnel}}</center>
+
+
+DePlume:<br>
+Aaaaagh! It's you two! The {{Color|#E16935|blue and yellow duo}}! I'm very angry about what you did this morning!
+
+Phoenix:<br>
+{{Color|#0070C0|(Uh-oh. We ran into the sea lion before our penguin...)}}
+
+DePlume:<br>
+I write the truth. And I will find the truth with my own eyes! I won't be bested by the likes of the blue and yellow duo!
+
+Phoenix:<br>
+{{Color|#0070C0|(When did we become the "blue and yellow duo"...?)}}
+
+Widget:<br>
+{{Color|olive|Athena will never give up!}}
+
+Phoenix:<br>
+In that case, I'll leave the questioning to you, Athena.
+
+Athena:<br>
+Thanks a lot, Widget. Well, at least she's a worthy adversary! Okay! Let's do this!
+
+Phoenix:<br>
+Ha ha ha. You'll do great! {{Color|#0070C0|(You know, being the boss isn't half bad.)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Last year's scoop
+}}
+
+{{NavBox row
+|
+|
+Athena:<br>
+Have you been gathering material about last year's incident ever since?
+
+DePlume:<br>
+That is correct. An acquaintance of the victim asked me to look into it, you see. 
+
+Phoenix:<br>
+An acquaintance of the victim? 
+
+DePlume:<br>
+I refuse to divulge any information about my clients. The aquarium is saying it was an accident, but I don't believe that's the truth. It seems to me they're all hiding something -- every last one of them! The only thing I can think is that the killer whale murdered that poor girl. 
+
+Athena:<br>
+But you don't even know if that's true or not! 
+
+DePlume:<br>
+That's enough out of you, yellow girl! As I said, I'm still investigating the matter... Once I learn the truth, I plan to write a sequel to this book.
+
+Phoenix:<br>
+{{Color|#0070C0|(She's completely taken with her "investigation"...)}}
+
+DePlume:<br>
+I came to make a report on the anniversary of the previous trainer's death... ...only to find the aquarium owner murdered! I was deeply shocked.
+
+Phoenix:<br>
+{{Color|#0070C0|(So this incident happened on the exact same date as the last one...? It can't be a coincidence... Anyway, we'd better ask Ms. DePlume about today's trial.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Today's trial (appears after "Last year's scoop")
+}}
+
+{{NavBox row
+|
+|
+Athena:<br>
+So you heard Orla singing, and that's when you realized something was happening?
+
+DePlume:<br>
+Correct! ...Ooh, it's all so galling! I still can't believe the culprit used ME, Norma DePlume! In any case, I swear that killer whale song brings misfortune. First last year, now again...
+
+Athena:<br>
+A fun song like that?! How could it bring misfortune to anyone?!
+
+DePlume:<br>
+You think that barbaric song is "fun"? I'll never understand the tastes of children...
+
+Phoenix:<br>
+...I don't remember that {{Color|#E16935|Swashbuckler Spectacular song}} being all that "barbaric"...
+
+DePlume:<br>
+Well, if you don't remember it, I will gladly sing it for you!
+
+-----
+
+''Anime cutscene''<br>
+DePlume:<br>
+♪ Avast, mateys! Landlubbers, ho! ♪<br>
+♪ Hand o'er all yer gold! ♪<br>
+♪ Pillage, plunder, then feast like kings! ♪<br>
+♪ Them's the joys of pirating! ♪
+
+-----
+
+DePlume:<br>
+...That's how it goes. Now, what is "fun" about those lyrics, pray tell?
+
+Phoenix:<br>
+{{Color|#0070C0|(She seemed to be enjoying it well enough...)}}
+
+Athena:<br>
+Wait a minute! That isn't the Swashbuckler Spectacular song! THIS is the song from the Swashbuckler Spectacular!
+
+-----
+
+''Anime cutscene''<br>
+Athena:<br>
+♪ Oh, we be pirates, we love to sail the seven seas. ♪<br>
+♪ Just a bunch o' scallywags who are as free as free can be. ♪<br>
+♪ We swim through storms and waves, all because, you see ♪<br>
+♪ Grand treasure and adventure's waitin' just for me! ♪
+
+-----
+
+DePlume:<br>
+............What was that? I've never heard that song before.
+
+Athena:<br>
+What? It's the song they use in the Swashbuckler Spectacular! Oh, we be pirates, we love to sail the seven seas. Just a bunch o' scallywags who are as free as free can be. We swim through storms and waves, all because, you see Grand treasure and adventure's waitin' just for me!
+
+DePlume:<br>
+But that can't be! It's completely different from the song a year ago! Avast, mateys! Landlubbers, ho! Hand o'er all yer gold! Pillage, plunder, then feast like kings! Them's the joys of pirating! Unless you show me some proof, I won't believe your song is right!
+
+Athena:<br>
+Grr! She's so stubborn!
+
+Phoenix:<br>
+Well, if it's proof she wants, it's proof she'll get of the Swashbuckler Spectacular song.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Dangerous Animal Control (appears after "Today's trial", then presenting Swashbuckler Video)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Can you tell us about this "{{Color|#E16935|Center for Dangerous Animal Control}}"?
+
+DePlume:<br>
+Just as the name implies, it's an organization that monitors dangerous animals. The center demanded that the aquarium {{Color|#E16935|put the killer whale down}} a year ago.
+
+Athena:<br>
+P-Put her down?!
+
+DePlume:<br>
+But the aquarium owner refused their demand, saying it was an accidental death. But I hardly think a persistent organization like that would just give up and go away. I'm quite sure the power of money helped convince them!
+
+Phoenix:<br>
+What makes you think that?
+
+DePlume:<br>
+Once a month, the owner and the vet disappear from this aquarium. And I came to find out that, each time, a large amount of money was being paid out!
+
+Athena:<br>
+Oh! And you think the money was going to this Center for Dangerous Animal Control?
+
+DePlume:<br>
+...I'm looking into it now. You'll have to wait until my book comes out to see! In any case, I can't catch that man out on anything... ...but that veterinarian is not to be trusted.
+
+Phoenix:<br>
+{{Color|#0070C0|(Dr. Herman Crab... There's still so much we don't know about him...)}}
+
+Athena:<br>
+Well, I don't see Rifle here. What do you want to do next? 
+
+Phoenix:<br>
+I think we'd better stop by the office and discuss a plan of action.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Swashbuckler Video (after clearing "Today's trial" Talk option)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+This recording contains the {{Color|#E16935|Swashbuckler Spectacular song}}. {{tt|In it, you can hear Ms. Buckler and Orla singing together.|Changed from [In it, you can see Ms. Buckler and Orla singing together.] in the original release}}
+
+-----
+
+Orla:<br>
+{{tt|Fwe fwe fweet, fwe fwe fwe fweeet! Fwe fwe fwe fweet, fwe fwe fwe fweet!|Changed from [Fwe fwe fweet. Fwe fwe fwe fweeet! Fwe fwe fwe fweet fwe fwe fweet!] in the original release}}
+
+Buckler:<br>
+We swim through storms and waves, all because, you see Grand treasure and adventure's waitin' just for me!
+
+-----
+
+DePlume:<br>
+<nowiki>!</nowiki> B-But I've never heard this song before!
+
+Athena:<br>
+Huh? But they always sing this song during the Swashbuckler Spectacular... 
+
+DePlume:<br>
+Well, I haven't seen the show recently... A year ago, they used the song that I sang to you. I'd recognize it anywhere! Perhaps that killer whale can sing two songs?
+
+Phoenix:<br>
+According to Ms. Buckler, Orla only knows one song.
+
+DePlume:<br>
+Then... what was that song that I heard...? 
+
+Athena:<br>
+We wish we knew... 
+
+Phoenix:<br>
+{{Color|#0070C0|(The orca sang a song she isn't supposed to know how to sing...?)}}
+
+{{Color|#0070C0|Swashbuckler Video updated in the Court Record.}}
+
+DePlume:<br>
+It's obvious I have a lot more investigating to do on Shipshape Aquarium. And perhaps I'd better look into the {{Color|#E16935|Center for Dangerous Animal Control}} as well... 
+
+Phoenix:<br>
+{{Color|#0070C0|(The Center for Dangerous Animal Control? What's that?)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Swashbuckler Video (after clearing "Today's trial" Talk option; subsequent times)
+}}
+
+{{NavBox row
+|
+|
+DePlume:<br>
+I can't believe it! A song I've never heard before... Of course, I haven't seen the show since the incident a year ago...
+
+Phoenix:<br>
+Why not?
+
+DePlume:<br>
+Because the owner was in the show, and I thought it best he didn't see me. I've been banned from the aquarium, after all. 
+
+Athena:<br>
+Being able to say that with your head held high proves you're somebody who matters!
+
+Phoenix:<br>
+{{Color|#0070C0|(And being able to say that right in front of somebody proves you're a newbie, Athena.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = "The Killer Killer Whale"
+}}
+
+{{NavBox row
+|
+|
+DePlume:<br>
+If it's an autograph you want, I give them out to anyone, no matter who it is. But make sure you've read the entire book before you ask. After all, the worth of a book is not who the writer is or what the cover looks like.
+
+Phoenix:<br>
+{{Color|#0070C0|(Huh. That actually made sense.)}} ...I'll be sure to read it.
+
+Athena:<br>
+I read it! I hate to admit it, but I thought it was very well-written.
+
+DePlume:<br>
+Well, well, yellow girl. I just might have to learn your name.
+
+Athena:<br>
+Really?! It's Athena Cykes!
+
+DePlume:<br>
+I simply wrote "to banana girl" when I signed your book. Because of the yellow, you see.
+
+Athena:<br>
+"B-Banana girl"?! That's the worst one yet!
+
+Phoenix:<br>
+So, do you regret being a fan now?
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+''After clearing "Dangerous Animal Control" Talk option in Shipshape Aquarium - Aqua Tunnel:''
+
+<center>{{Color|green|July 21<br>Wright Anything Agency}}</center>
+
+
+Trucy:<br>
+{{tt|3, 2, 1... Ta-dah!|Changed from [3, 2, 1...... Ta-da!] in the original release}}
+
+Pearl:<br>
+Wow! You pulled Mr. Nick's cell phone from your Magic Panties! That's amazing!
+
+Trucy:<br>
+Hee hee. That's all for Trucy's magic show! Come back and see me next time!
+
+Apollo:<br>
+Great job, Trucy. You never fail to impress. I have no idea how you did that, either.
+
+Phoenix:<br>
+We're back... Oh, Pearls! Stopping by for a visit?
+
+Pearl:<br>
+Hee hee. Hello, Mr. Nick. Are you missing something...?
+
+Phoenix:<br>
+Uh, thanks... {{Color|#0070C0|(From out of the ol' Magic Panties, huh...)}}
+
+Apollo:<br>
+How is the investigation going, Mr. Wright?
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The investigation
+}}
+
+{{NavBox row
+|
+|
+''Leads to:''<br>
+"We don't have much time, but we didn't get a chance to check out the crime scene yet."
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Swashbuckler Video
+}}
+
+{{NavBox row
+|
+|
+Apollo:<br>
+Athena already made me watch it so many times, I remember the whole show. 
+
+Phoenix:<br>
+When this case is over, we should go see the show live. 
+
+Apollo:<br>
+I bet Trucy would like it.
+
+Athena:<br>
+Gee, I sure would like to see a head-to-head between Sasha and Trucy!
+
+Apollo:<br>
+Magician versus pirate, huh? That would be one wild show, I bet. 
+
+Athena:<br>
+And we could join the fray as a band of lawyers! Right, Boss?
+
+Phoenix:<br>
+That would be even wilder than a day in court, I bet...
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+We don't have much time, but we didn't get a chance to check out the crime scene yet.
+
+Apollo:<br>
+I see...
+
+Trucy:<br>
+Oh! Speaking of checking out the crime scene, Daddy... You should bring your {{Color|#E16935|forensics kit}} with you! {{Color|#E16935|Fingerprint powder}} to check for prints, and {{Color|#E16935|luminol testing fluid}} to look for blood!
+
+Athena:<br>
+Wow, Trucy! I didn't know you had stuff like that, too!
+
+Trucy:<br>
+Hee hee! I got them from a detective friend of mine.
+
+Pearl:<br>
+Mr. Nick! I'd like to help you with your investigation! Can I borrow your {{Color|#E16935|forensicking kit}}?
+
+Phoenix:<br>
+I feel bad making you work when you're supposed to be here having fun.
+
+Pearl:<br>
+I don't mind. And I'd like to see Rifle again, too.
+
+Apollo:<br>
+If you have anything for me to do, I'd like to help, too. 
+
+Phoenix:<br>
+Yeah? Thanks. I'll be sure to ask you if anything comes up, then.
+
+Apollo:<br>
+Well, I'll be right here... hanging around watering Charley... if you think of anything!
+
+Phoenix:<br>
+Ha ha. I appreciate that, Apollo. {{Color|#0070C0|(I've got some good kids, here.)}} All right, team, let's do our best! I have faith we can save Sasha all together. 
+
+Athena:<br>
+It sure feels nice to be part of a great group like this! I just want to say that I really love working here, with all of you fabulous people. Thank you for bringing me aboard, Boss!
+
+Phoenix:<br>
+S-Same here, Athena. {{Color|#0070C0|(She's so earnest, she's making me blush.)}}
+
+Athena:<br>
+Okay! Let's all run over to the aquarium!
+
+Pearl:<br>
+I hope I can be of some use with the forensicking kit! 
+
+Phoenix:<br>
+H-Hey, wait up, you two! {{Color|#0070C0|(They left without me...)}}
+
+-----
+
+<center>{{Color|green|July 21<br>Shipshape Aquarium - Orca Pool}}</center>
+
+Fulbright:<br>
+In justice we trust! Good timing! We're done with the crime scene for now... ...and we're just about to examine the show stage. Marlon Rimes helped with the cleaning, so we've got to go talk with him.
+
+Phoenix:<br>
+{{Color|#0070C0|(...I thought he'd be more tight-lipped than this, but hey...)}}
+
+Fulbright:<br>
+You're welcome to look around here now, if you'd like!
+
+Phoenix:<br>
+Thank you. I think we'll do just that.
+
+Fulbright:<br>
+Oh, by the way... If you want to examine the bottom of the pool... ...I recommend using that hoist over by the ladder to get down there.
+
+Phoenix:<br>
+{{Color|#0070C0|(That crane-like thing hanging from the ceiling, right? Got it.)}} 
+
+Fulbright:<br>
+Just stand on the ladder platform, and the police guard will operate it for you. 
+
+Phoenix:<br>
+Thanks. {{Color|#0070C0|(Why couldn't the pool be less deep...?)}}
+
+Fulbright:<br>
+Well, good luck to us both! In justice we trust!
+
+Athena:<br>
+Now that Detective Fulbright's gone, we can do anything we want here!
+
+Phoenix:<br>
+The guard is still here, so keep your voice down when you say stuff like that, Athena...
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Pirate flag
+}}
+
+{{NavBox row
+|
+|
+Athena:<br>
+So Orla pulled this pirate flag and made the stuff fall down, huh?
+
+Phoenix:<br>
+Hey. Doesn't this pirate flag look like a transport {{Color|#E16935|stretcher}} to you? And judging by the size, it's probably for Orla. 
+
+Athena:<br>
+Hey, you're right. There are holes for her flippers, too. 
+
+Phoenix:<br>
+But that pirate flag design... Mr. Shipley sure was into the whole "pirate" thing. 
+
+Athena:<br>
+We need to get serious about the whole "lawyer" thing, too. We can't let Prosecutor Blackquill outdo us!
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Pool 
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+It looks like the water was drained for the police investigation. It seems kind of... sad, somehow, without the water.
+
+Athena:<br>
+When something that was there before is suddenly gone, it has a psychological effect. Like, for example, if all the magic props in the office were suddenly put away neatly. 
+
+Phoenix:<br>
+I don't think that's ever gonna happen as long as Trucy continues to practice magic.
+
+Athena:<br>
+Well, she might not always be interested in magic, you know. She's at the age when young women start to worry about their future. The same thing happened to me, and I ended up becoming a lawyer.
+
+Phoenix:<br>
+{{Color|#0070C0|(I'm pretty sure Trucy will always be interested in magic.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Octopus
+}}
+
+{{NavBox row
+|
+|
+Athena:<br>
+One of the giant octopus's legs has been broken off. 
+
+Phoenix:<br>
+Orla's spikes sure can do a lot of damage. Mr. Shipley must've been really strong to be able to return those hits.
+
+Athena:<br>
+I'm pretty amazing, myself, when it comes to strength! I run every day, and I go mountain climbing, too! I bet I could return Orla's spike... Well, I'll be able to someday, anyway!
+
+Phoenix:<br>
+Do you really have to turn every little thing into a competition?
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Hoist
+}}
+
+{{NavBox row
+|
+|
+Athena:<br>
+Yesterday, I asked around about this orca pool room, you know. They said that this {{Color|#E16935|hoist}} is used to move equipment and even Orla herself. 
+
+Phoenix:<br>
+How do they move Orla?
+
+Athena:<br>
+Hee hee! I thought you'd ask that! Apparently, they use a {{Color|#E16935|stretcher made especially for an orca}}.
+
+Phoenix:<br>
+...Well, what do you know. {{Color|#0070C0|(Athena looks pleased with herself.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Door
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Only the victim and Sasha had security cards for this door. And Sasha was the only one who had entered the room up until the time of discovery.
+
+Athena:<br>
+Hmm... It won't be easy, but we can do this! Kein Problem! Sasha was devastated by Mr. Shipley's death. That means the true culprit has to be somebody else. So, chin up, Boss! Onward and upward!
+
+Phoenix:<br>
+{{Color|#0070C0|(As the boss, shouldn't I be the one giving her a pep talk?)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Outline
+}}
+
+{{NavBox row
+|
+|
+Athena:<br>
+The victim fell to his death and was kept down at the bottom of the pool. But Orla brought him up to the edge of the pool with her {{Color|#E16935|lifesaver trick}}.
+
+Phoenix:<br>
+I wonder if Orla was actually trying to save him? I'm convinced she knocked down the equipment to call for help, too.
+
+Athena:<br>
+Yeah, I bet that's what really happened. Because she loved him...
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Ladder
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+{{Color|#0070C0|(Let's use the hoist to go down to the bottom of the pool...)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Orla
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+This must be Orla's bedroom. There's even a sofa and everything.
+
+Athena:<br>
+Orla! Congratulations on your "not guilty" verdict! But... we have bad news... Now Sasha has been arrested instead.
+
+Orla:<br>
+Fweeeeet...
+
+Phoenix:<br>
+Orla seems sad.
+
+Athena:<br>
+I'm sure she is. I can sense the sadness filling her heart. Don't worry, Orla! We'll save Sasha!
+
+Orla:<br>
+Fweet, fweet!
+
+Athena:<br>
+I think Orla's wishing us good luck!
+
+Phoenix:<br>
+Orla really seems to understand what we're saying.
+
+Athena:<br>
+She can't understand our words, but I bet she can understand our hearts.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Treasure
+}}
+
+{{NavBox row
+|
+|
+Athena:<br>
+Wow! Look at all that treasure! Those jewels and that crown are huge!
+
+Phoenix:<br>
+They sure are. I guess everything is size "large" around here. 
+
+Athena:<br>
+No, everything is size "Orla."
+
+Phoenix:<br>
+{{Color|#0070C0|(I stand corrected.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Skull rock, compass, or map
+}}
+
+{{NavBox row
+|
+|
+Athena:<br>
+A map, a compass... and a spooky, skull-shaped rock! Orla's room is filled with pirate pizzazz!
+
+Phoenix:<br>
+But that skull rock seems out of place. It doesn't go with the other things...
+
+Athena:<br>
+Yeah, it does seem pretty weird to have a big skull rock next to your desk... 
+
+Phoenix:<br>
+Maybe Sasha wasn't finished arranging the set?
+
+Athena:<br>
+When it comes to Orla, Sasha doesn't seem like the type to leave something half done... Her state of mind when she put it there... That could be the key to this mystery! And I bet it's a mystery I can solve! 
+
+Phoenix:<br>
+Never mind that mystery. Let's get back to the investigation.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Lantern
+}}
+
+{{NavBox row
+|
+|
+Athena:<br>
+They called this the "Captain's Cabin" on TV! Every night, by the light of the lantern, Orla pores over her treasures. 
+
+Phoenix:<br>
+Hmm... Sounds more like a miserly housewife going over the family finances...
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+''After examining Orla and treasure:''
+
+Pearl:<br>
+Is this a good time to get started, Mr. Nick?
+
+Phoenix:<br>
+Huh? Started with what?
+
+Pearl:<br>
+This is the crime scene, right? So this should be the perfect place to start {{Color|#E16935|forensicking}}!
+
+Phoenix:<br> 
+{{Color|#0070C0|(She wants to use the forensics kit so badly, she's practically beaming.)}} Okay, let's do it. Forensicking, it is!
+
+Pearl:<br>
+Hooray! I get to help! 
+
+Phoenix:<br>
+All right. We'll need these...
+
+Athena:<br>
+Um... what's with the glasses, Mr. Wright?
+
+Phoenix:<br>
+It's not like they're a fashion statement! We need them to see if there's any blood! All right, Pearls. You spray the luminol wherever I need it, okay?
+
+Pearl:<br>
+Got it, Mr. Nick! I won't miss an inch!
+
+Phoenix:<br>
+Got your glasses on, everybody...? Good. Now to check out the bottom of the pool.
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Spray Orla
+}}
+
+{{NavBox row
+|
+|
+Pearl:<br>
+Oh no! I'm so sorry! I got some on Orla by mistake!
+
+Athena:<br>
+Calm down, Pearly! It's okay!
+
+Phoenix:<br>
+Look! There are luminol reactions on Orla, too.
+
+Athena:<br>
+The poor thing was bleeding yesterday... The luminol must be showing her injuries.
+
+Phoenix:<br>
+But wait a minute. Ms. DePlume said {{Color|#E16935|the blood disappeared when Orla put on her hat}}. 
+
+Athena:<br>
+Huh? So shouldn't her injuries be under her hat?
+
+Phoenix:<br>
+{{Color|#0070C0|(If this blood isn't from Orla's injuries, then what could it be?)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Spray Orla (subsequent times)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+There are luminol reactions on Orla, too.
+
+Athena:<br>
+The poor thing was bleeding yesterday... The luminol must be showing her injuries.
+
+Phoenix:<br>
+But wait a minute. Ms. DePlume said {{Color|#E16935|the blood disappeared when Orla put on her hat}}. 
+
+Athena:<br>
+Huh? So shouldn't her injuries be under her hat?
+
+Phoenix:<br>
+{{Color|#0070C0|(If this blood isn't from Orla's injuries, then what could it be?)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Spray skull rock
+}}
+
+{{NavBox row
+|
+|
+Pearl:<br>
+Look! I see something!
+
+Athena:<br>
+If your deductions are correct, Boss, I guess this luminol reaction means... ...that the victim hit this skull-shaped rock when he fell to his death...
+
+Phoenix:<br>
+I guess so.
+
+{{Color|#0070C0|Skull Rock added to the Court Record.}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Spray skull rock (subsequent times)
+}}
+
+{{NavBox row
+|
+|
+Athena:<br>
+If your deductions are correct, Boss, I guess this luminol reaction means... ...that the victim hit this skull-shaped rock when he fell to his death...
+
+Phoenix:<br>
+I guess so. The luminol doesn't lie, after all.
+}}
+{{Boxes end}}
+
+''After spraying both areas:''
+
+Phoenix:<br>
+I guess that's about it for inside the pool.
+
+Athena:<br>
+Then let me just get a quick photo to remember the occasion by! It's not every day we get to see the bottom of an aquarium pool! Yeah! That's a good shot!
+
+Pearl:<br>
+I'll mark where the luminol reactions were. 
+
+Athena:<br>
+Yay! My first collaborative work with Pearly!
+
+{{Color|#0070C0|Pool Bottom Photo added to the Court Record.}}
+
+Phoenix:<br>
+{{Color|#0070C0|(Huh? I hear something...)}}
+
+Orla:<br>
+Fweet............
+
+Athena:<br>
+Orla...? Boss! Something's wrong with Orla!
+
+Phoenix:<br>
+What?! You're right! She's listless... and she's sinking!
+
+Pearl:<br>
+Oh no! Maybe it's because of that luminol I got on her! Wh-What do we do, Mr. Nick?!
+
+Phoenix:<br>
+We can't do anything for her ourselves! Let's get Dr. Crab!
+
+Athena:<br>
+I'll run and get him!
+
+-----
+
+Crab:<br>
+What's Orla's condition?!
+
+Phoenix:<br>
+She's listless and sinking! Maybe she's unconscious?
+
+Crab:<br>
+The pool is drained. Son of a gun! Who did this?! She'll drown unless we do something. ...Here. Give me a hand.
+
+Phoenix:<br>
+Huh? Us?
+
+Crab:<br>
+No, I meant the Steel Samurai. Of course you! Just help me!
+
+Athena:<br>
+What...? A-All right! What do you want us to do?
+
+Crab:<br>
+There's no time to fill the pool to get her up to the top. Get the orca stretcher! It's a piece of black cloth with a skull and crossbones on it. Looks like a {{Color|#E16935|pirate flag}}. When the stretcher is ready, press the {{Color|#E16935|hoist button}}!  
+
+Phoenix:<br>
+Okay! We're on it!
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Pirate flag
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+So this pirate flag is a stretcher for the orca, huh?!
+
+Athena:<br>
+We can't use it with all this stuff on it! Let's clear it off!
+
+-----
+
+Crab:<br>
+Good! Now push the hoist button and lower the stretcher! The control panel is on {{Color|#E16935|the wall to your right}}! 
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Control panel (after examining pirate flag)
+}}
+
+{{NavBox row
+|
+|
+''Leads to:''<br>
+"Ah! This must be the button to move the hoist...!"
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Orla's condition
+}}
+
+{{NavBox row
+|
+|
+Crab:<br>
+No time for chit-chat! Get going on that stretcher! Both Orla's right- and left-brain hemispheres are completely asleep now! She'll drown if we don't do something!
+
+Phoenix:<br>
+What does the stretcher look like again?
+
+Crab:<br>
+It's a piece of black cloth with a skull and crossbones on it. Looks like a pirate flag. Once the stretcher is ready, press the button on the control panel to move the hoist! And hurry! I have to get back to prepping her!
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+Ah! This must be the button to move the hoist...!
+
+-----
+
+Phoenix:<br>
+Dr. Crab! The stretcher is ready!
+
+Crab:<br>
+Good! Let's get it under Orla!
+
+-----
+
+Crab:<br>
+I'll take it from here. Stand back. I have to treat her immediately... Hmm... There's something in her stomach...
+
+-----
+
+Crab:<br>
+There. I got it all out.
+
+Athena:<br>
+Will Orla be all right, Dr. Crab?!
+
+Crab:<br>
+Yes, she'll be fine. She's just sleeping now. Orcas are mammals, so they won't die if they're out of the water for a little while. But their own weight puts stress on their organs, and their skin starts to dry out. I put some of my special handmade cream on her skin as an emergency measure.
+
+Athena:<br>
+Feel better soon, Orla...
+
+Pearl:<br>
+Oh, if only I hadn't gotten that luminol on her...! 
+
+Crab:<br>
+Luminol? Nah, no problem there. That stuff just washes right off. Orla's condition has nothing to do with you, young lady.
+
+Pearl:<br>
+Really? Then what is wrong with Orla?
+
+Crab:<br>
+I don't need to share that information with you people! It's none of your business. ...I have to get back to my rounds, so I'll leave the rest to the crew. Please keep an eye on Orla while I rouse up some crew members.
+
+Phoenix:<br>
+{{Color|#0070C0|(Dr. Crab sure is acting funny... He seems to be hiding something... Maybe we should check on Orla's condition before the staff get here.)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Ladder
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+{{Color|#0070C0|(I guess we don't need to examine the bottom of the pool again.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Control panel
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+{{Color|#0070C0|(This is the button we used to raise Orla in the stretcher. There's no need to push it now.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Orla
+}}
+
+{{NavBox row
+|
+|
+Athena:<br>
+Orla! Open your eyes!
+
+Phoenix:<br>
+I know how you feel, Athena, but we'd better let Orla rest right now. 
+
+Athena:<br>
+How did this happen? Mr. Wright! We have to examine her ourselves, right now!
+
+Phoenix:<br>
+I wish we could, but we're lawyers, remember?
+
+Athena:<br>
+But there must be something we can do!
+
+Phoenix:<br>
+Well, we can investigate the cause of her condition. {{Color|#0070C0|(Didn't we have evidence that might tell us something about the cause...?)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Hats
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Look at all those pirate hats! Orla must really love those things.
+
+Athena:<br>
+The pirate hat, the star above her eye, and her white mustache are her trademarks! Without those things, she'd look just like any other orca.
+
+Phoenix:<br>
+Even with a hat, she still looks like any other orca to me...
+
+Athena:<br>
+I bet no ordinary orca could do that lifesaver trick! Hmph! How could you lump Orla in with all the other orcas like that, Mr. Wright?!
+
+Phoenix:<br>
+{{Color|#0070C0|(Oops. I forgot how much of a fan Athena is.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Wanted poster
+}}
+
+{{NavBox row
+|
+|
+Athena:<br>
+Hey, there's a poster of Mr. Rimes here.
+
+Phoenix:<br>
+"Wanted," huh? Very piratey. Looks like they list the staff's likes and nicknames and other stats, too.
+
+Athena:<br>
+And there's a reward amount listed, too. 
+
+Phoenix:<br>
+A reward?
+
+Athena:<br>
+Yeah, they have this special event where they give you a prize for tagging a staff member. The bigger the reward listed, the better the prize. The crew tries hard not to get tagged... Sounds like my type of event! I would totally DOMINATE in a game like that!
+
+Phoenix:<br>
+{{Color|#0070C0|(Uh-oh. Her competitive fire is starting to blaze out of control.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Extracted fish
+}}
+
+{{NavBox row
+|
+|
+''Leads to:''<br>
+"We should check out the contents of Orla's stomach... I guess..."
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+We should check out the contents of Orla's stomach... I guess... Hey, I see something mixed in with the fish.
+
+Athena:<br>
+It looks like a medicine capsule. There's something written on it. I think it says... "{{Color|#E16935|3 Zs}}"... What would it be doing in Orla's stomach? 
+
+{{Color|#0070C0|Mysterious Capsule added to the Court Record.}}
+
+Athena:<br>
+I wonder what kind of medicine it is? Let's ask Dr. Crab. It might have something to do with Orla's condition!
+
+Phoenix:<br>
+...Maybe we'd better not ask. He must've noticed it himself, yet he didn't mention it. I think he's hiding something about Orla's condition. If we show him the capsule, he might try to take it away from us.
+
+Athena:<br>
+Yeah, I guess he was acting pretty sketchy. Okay, let's look into it ourselves, then.
+
+Phoenix:<br>
+Good idea. When we get back to the office, we can ask for Apollo's help.
+
+-----
+
+Athena:<br>
+I guess that wraps up our investigation here. Orla still isn't fully awake yet... Oh, here comes some staff! Looks like they're going to put Orla back into the pool.
+
+-----
+
+Phoenix:<br>
+And I guess they're going to fill the pool back up. I bet that will take a while... Well, I guess we can leave Orla in the staff's capable hands now.
+
+Athena:<br>
+...Right! So, where to now?!
+
+Phoenix:<br>
+Let's head to the show stage next. If we're lucky, the police will be done with the place.
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = What to do
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+We're starting to get quite a bit of evidence. I still can't figure out who the culprit is, though...
+
+Athena:<br>
+Maybe we should look for information in other places besides the crime scene! Investigating is key, but questioning people is vital, too! I know! Let's make it a competition to see which of us can find the best evidence! The loser buys the winner a glass of OJ!
+
+Phoenix:<br>
+All right. Fine. {{Color|#0070C0|(Whatever.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Any ideas?
+}}
+
+{{NavBox row
+|
+|
+Athena:<br>
+Why are the Swashbuckler Spectacular songs Ms. DePlume and I know different? I get the feeling it has something to do with this case...
+
+Phoenix:<br>
+Hmm... Why would there be two songs...? It must mean something...
+
+Athena:<br>
+I hate it when I don't know the answer! I'm going to go for a little run to let off steam!
+
+Phoenix:<br>
+Athena, wait! Better not. You might forget what made you want to let off steam in the first place.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Mysterious Capsule
+}}
+
+{{NavBox row
+|
+|
+Athena:<br>
+That's the capsule from Orla's stomach, isn't it? It says "3 Zs" on it. I wonder what this drug does?
+
+Phoenix:<br>
+I don't know, but maybe it had something to do with Orla's mysterious condition.
+
+Athena:<br>
+Who would do such a thing to Orla?! If I get my hands on them, I'll... I'll rip them to shreds, that's what I'll do!!
+
+Phoenix:<br>
+Let's just stick to lawful acts, shall we?
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+''Wright Anything Agency (after examining extracted fish in Shipshape Aquarium - Orca Pool)''
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The investigation
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Would you like to help out with the investigation, Apollo?
+
+Apollo:<br>
+You bet I would! What do you want me to work on?
+
+Phoenix:<br>
+{{Color|#0070C0|(Hmm. Let's see... Do I actually have anything for him to do...?)}}
+
+Apollo:<br>
+Okay... And it's suddenly crickets...
+
+Athena:<br>
+Oh, I know, Boss! Let's have Apollo look at the evidence we collected!
+
+Phoenix:<br>
+Oh, good idea. He might notice something that will help us win the case.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Mysterious Capsule
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Apollo, there's something I'd like your help with.
+
+Apollo:<br>
+You have work for me?! What is it?
+
+Phoenix:<br>
+Could you have this capsule checked out? I think it's some kind of medicine. 
+
+Apollo:<br>
+Sure thing, Mr. Wright! I'll go to a hospital or something and have somebody take a look. Let's see... I'm pretty sure the closest one is Hickfield Clinic.
+
+Phoenix:<br>
+Good luck, Apollo. And thanks. I guess we should head back to the aquarium and check out the show stage.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+<center>{{Color|green|July 21<br>Shipshape Aquarium - Show Stage}}</center>
+
+
+Phoenix:<br>
+{{Color|#0070C0|(So this is where they hold the Swashbuckler Spectacular, huh... Looks like the police are done with their work here.)}}
+
+Rimes:<br>
+Hey! It's you lawyers! How could ya let Sasha get arrested?! Didn't I ask ya to take care of her?!
+
+Phoenix:<br>
+We're sorry we couldn't prevent her from getting arrested... ...but, as her lawyers, we'll do everything we can for her.
+
+Rimes:<br>
+............ Sorry I got upset... If there's anythin' I can do to help Sasha, just say the word. 
+
+Pearl:<br>
+Marlon, you can trust in Mr. Nick. I'm going to do what I can, too, with this {{Color|#E16935|forensicking kit}}! I'm going to cover this whole area with {{Color|#E16935|forensicking}}!
+
+Rimes:<br>
+Thatta girl, Small Fry! You can have free rein of this place!
+
+Phoenix:<br>
+{{Color|#0070C0|(I want to check this place out, but I'd better talk to Mr. Rimes, too.)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Skeleton
+}}
+
+{{NavBox row
+|
+|
+Athena:<br>
+Eeeeek! There's a skeleton adrift!
+
+Phoenix:<br>
+<nowiki>!</nowiki>
+
+Athena:<br>
+Heh heh. It's just a prop. Were you really scared?
+
+Phoenix:<br>
+A little bit... {{Color|#0070C0|(...by your screaming.)}} Is this skeleton an enemy defeated by Orla's pirates?
+
+Athena:<br>
+No, he's an informant named The Skeleton Kid. A dashing, spirited character, neither friend nor foe!
+
+Phoenix:<br>
+So you're saying he's alive in the show?
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Pirate ship
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+This galleon was in the Swashbuckler Spectacular, too, wasn't it?
+
+Athena:<br>
+Look at that cute figurehead! It looks just like Orla!
+
+Phoenix:<br>
+It is cute, but it looks like it's also a cannon.
+
+Athena:<br>
+The enemy lets their guard down and then, blam! Very piratey, don't you think?
+
+Phoenix:<br>
+I thought Orla and Sasha were supposed to be the good guys?
+
+Athena:<br>
+We should do the same thing in court! Lure 'em in and then, blam! Present evidence!
+
+Phoenix:<br>
+I don't think the judge would appreciate any "blamming" in his court.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Water
+}}
+
+{{NavBox row
+|
+|
+Athena:<br>
+Look at this pool! It's huge! So this is where they do the Swashbuckler Spectacular. 
+
+Rimes:<br>
+This show pool is the same depth as the orca pool. They practice the tricks in the orca pool, and then do the real show here. Are ya interested in the Swashbuckler Spectacular?
+
+Athena:<br>
+Oh, of course! I've only seen it on TV, though.
+
+Rimes:<br>
+Well, I'm new here, so I've never even seen it once.
+
+Phoenix:<br>
+Athena is a big fan. She watches the recording over and over. 
+
+Athena:<br>
+I love the show and the ocean! Standing here makes me feel like I'm at the beach!
+
+Phoenix:<br>
+Especially with it open to the sky. You can even hear the sound of the surf nearby. Why don't you take a dip in the pool?
+
+Athena:<br>
+Really?! I can?! In that case...
+
+Rimes:<br>
+What?! What are ya talkin' about?! You can't swim here! 
+
+Phoenix:<br>
+We were just joking.
+
+Athena:<br>
+Right...... O-Of course! I was just joking, too!
+
+Phoenix:<br>
+{{Color|#0070C0|(Don't tell me she was actually going to do it...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Ladder
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+This ladder only goes down to the surface of the water.
+
+Athena:<br>
+Well, it's not like a public pool. Everybody who gets into this pool knows how to swim. Just like in the courtroom! It's sink or swim in there! A newbie could really get hurt. You know, like last time in court... I could've really gotten injured. I was an inch away from getting attacked by a witness. 
+
+Phoenix:<br>
+{{Color|#0070C0|(Yeah... A trial with Apollo can be a pretty dangerous affair...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Hoist
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+We saw this same device in the orca pool room, too, huh?
+
+Athena:<br>
+Yeah, we used it to lift Orla when she was on the stretcher. In the show, Sasha makes her grand entrance by hanging from this thing! Ooh! We should think of a cool, grand entrance for us, too! 
+
+Phoenix:<br>
+I've always wanted to burst into the middle of somebody else's trial with a loud bang!
+
+Athena:<br>
+I've always wanted to crash in through the ceiling! I bet that would really knock the socks off the judge and the gallery!
+
+Phoenix:<br>
+{{Color|#0070C0|(Just what exactly was this girl learning while she was in Europe?)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Sign
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+{{tt|This colorful sign... Did Ms. Buckler make it?|Changed from [This colorful sign... Did Ms. Bucker [sic] make it?] in the original release}}
+
+Rimes:<br>
+Wow! How did ya know? Yeah, that sign is for the new show. Before she went to clean, she painted it and left it to dry. She told me to keep an eye on it while I was takin' care of the orca. 
+
+Athena:<br>
+Huh? Isn't that the {{Color|#E16935|skull rock}} there on the right?
+
+Phoenix:<br>
+Mr. Rimes, is the skull rock a part of the set for the new show?
+
+Rimes:<br>
+Yeah, I guess so.
+
+Phoenix:<br>
+{{Color|#0070C0|(If they were going to use it in the show, what's it doing in the orca pool?)}}
+
+{{Color|#0070C0|Skull Rock updated in the Court Record.}}
+
+Athena:<br>
+This sign is so eye-catching, with all those twinkling stars!
+
+Rimes:<br>
+I think they're supposed to be starfish. It's for the pirate show, after all.
+
+Phoenix:<br>
+{{Color|#0070C0|(Hmm... A few of them look more like leaves to me...)}}
+
+{{Color|#0070C0|Handmade Sign added to the Court Record.}}
+
+Rimes:<br>
+Sasha put so much effort into makin' this sign for the new show... No wonder she was mad about what happened...
+
+Phoenix:<br>
+{{Color|#0070C0|(Huh? I wonder what he's talking about? I'd better ask...}} 
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Sign (subsequent times)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+{{tt|This colorful sign... Did Ms. Buckler make it?|Changed from [This colorful sign... Did Ms. Bucker [sic] make it?] in the original release}}
+
+Rimes:<br>
+Wow! How did ya know? Yeah, that sign is for the new show. Before she went to clean, she painted it and left it to dry. She told me to keep an eye on it while I was takin' care of the orca. 
+
+Athena:<br>
+Huh? Isn't that the {{Color|#E16935|skull rock}} there on the right?
+
+Phoenix:<br>
+Mr. Rimes, is the skull rock a part of the set for the new show?
+
+Rimes:<br>
+Yeah, I guess so.
+
+Phoenix:<br>
+{{Color|#0070C0|(If they were going to use it in the show, what's it doing in the orca pool?)}}
+
+Athena:<br>
+This sign is so eye-catching, with all those twinkling stars!
+
+Rimes:<br>
+I think they're supposed to be starfish. It's for the pirate show, after all.
+
+Phoenix:<br>
+{{Color|#0070C0|(Hmm... A few of them look more like leaves to me...)}}
+
+Rimes:<br>
+Sasha put so much effort into makin' this sign for the new show... No wonder she was mad about what happened...
+
+Phoenix:<br>
+{{Color|#0070C0|(Huh? I wonder what he's talking about? I'd better ask...)}} 
+}}
+{{Boxes end}}
+
+''After examining water and sign:''
+
+Phoenix:<br>
+{{Color|#0070C0|(We've examined pretty much everything here, but...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Helping with cleaning
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+I hear you helped Sasha with the cleaning, Mr. Rimes.
+
+Rimes:<br>
+Well, not really "helped." I was just takin' care of the orca here while she cleaned. Sasha felt bad for making Orla stay up so late, so she asked me to give her a snack. It was a little bit less than her ordinary meals, but she seemed satisfied. Oh, yeah. And I put Orla on the {{Color|#E16935|transport stretcher}}, too.
+
+Phoenix:<br>
+Transport stretcher?
+
+Rimes:<br>
+See that {{Color|#E16935|hoist}} up there on the right? The stretcher can be suspended from it. This stage show is right next to the orca pool room... ...and we use the hoist to move the orca or cargo between the two areas. 
+
+Phoenix:<br>
+So the rail we saw in the orca pool room runs all the way here, huh?
+
+Rimes:<br>
+Why? Did ya wanna take a ride?
+
+Athena:<br>
+Aerial investigation, huh? Sounds good to me! 
+
+Phoenix:<br>
+No, no. That's okay. {{Color|#0070C0|(I like my investigations on sweet terra firma.)}}
+
+Rimes:<br>
+Actually, the hoist can only be operated from the orca pool room.
+
+Phoenix:<br>
+{{Color|#0070C0|(Oh, that's right. I remember seeing the hoist control panel in there...)}}
+
+Rimes:<br>
+So, I'm sorry, but I can't give ya a ride without somebody on the other end. 
+
+Phoenix:<br>
+No need to be sorry. {{Color|#0070C0|(Whew... Dodged that bullet...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = About the murder
+}}
+
+{{NavBox row
+|
+|
+Athena:<br>
+If it wasn't Ms. Buckler or Orla... who else could've killed Mr. Shipley?
+
+Rimes:<br>
+Well, I know Sasha is innocent, but I'm not so sure about the orca... 
+
+Phoenix:<br>
+What? But we proved her innocence in court this morning. 
+
+Rimes:<br>
+But a few days ago, that orca attacked Sasha right here in the show pool! I saw that orca take Sasha's body into her mouth and squeeze her chest!
+
+Phoenix:<br>
+{{Color|#0070C0|(Her chest...?)}}
+
+Athena:<br>
+They were probably practicing the {{Color|#E16935|lifesaver trick}}. 
+
+Rimes:<br>
+But Sasha was being crushed so bad, she couldn't even blow the whistle. I wanted to help her right away, but... I hate to admit it, but I froze. I... I'm a weak man. I can't protect anyone...
+
+Phoenix:<br>
+I doubt there are many people who would pit themselves against an orca.
+
+Rimes:<br>
+Everybody tried to talk her out of it, but she wouldn't give up on practicin'. When we said Orla could kill her, she said she trusted Orla!
+
+Athena:<br>
+Yeah... While everybody else seems to think Orla is a killer... 
+
+Rimes:<br>
+How can ya trust a creature that can't speak? You can't even know what it's thinkin'.
+
+Athena:<br>
+But with orcas and dolphins, you can have communication of the heart.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The new show (appears after examining sign)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+You say Ms. Buckler was mad... Was it because of the new show?
+
+Rimes:<br>
+Ugh... Me and my big mouth. Okay, but ya never heard it from me! There was a rumor that the captain wasn't gonna let Sasha be in the new show. 
+
+Athena:<br>
+Whaaaaaaat?! But why not?!
+
+Rimes:<br>
+I dunno. It was just a rumor. I don't know if it was true...
+
+Phoenix:<br>
+So Mr. Shipley was going to do the show all by himself?
+
+{{Color|#0070C0|Swashbuckler Flyer updated in the Court Record.}}
+
+Athena:<br>
+I can't even imagine the show without Ms. Buckler! It would be like, "Where's the beef?"
+
+Phoenix:<br>
+{{Color|#0070C0|(Is she trying to say it would be like bones without any meat on them...?)}}
+
+Rimes:<br>
+Sasha wanted to go back to the old Swashbuckler Spectacular. But now that the captain's gone... who knows what's gonna happen with the show...
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The new show (subsequent times)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+You say Ms. Buckler was mad... Was it because of the new show?
+
+Rimes:<br>
+Ugh... Me and my big mouth. Okay, but ya never heard it from me! There was a rumor that the captain wasn't gonna let Sasha be in the new show. 
+
+Athena:<br>
+Whaaaaaaat?! But why not?!
+
+Rimes:<br>
+I dunno. It was just a rumor. I don't know if it was true...
+
+Phoenix:<br>
+So Mr. Shipley was going to do the show all by himself?
+
+Athena:<br>
+I can't even imagine the show without Ms. Buckler! It would be like, "Where's the beef?"
+
+Phoenix:<br>
+{{Color|#0070C0|(Is she trying to say it would be like bones without any meat on them...?)}}
+
+Rimes:<br>
+Sasha wanted to go back to the old Swashbuckler Spectacular. But now that the captain's gone... who knows what's gonna happen with the show...
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Calendar
+}}
+
+{{NavBox row
+|
+|
+Rimes:<br>
+That's Sasha's calendar. ...Sorry I didn't tell ya sooner.
+
+Phoenix:<br>
+Well, I guess you were worried about Ms. Buckler. It's understandable.
+
+Rimes:<br>
+I dunno why she was supposed to meet with the captain... ...but I know she definitely didn't kill him. She'd never do anythin' like that. 
+
+Athena:<br>
+We know that. And we're going to prove it in court!
+
+Rimes:<br>
+If ya mess up, I'm gonna write a rap dissin' you two! And even before it comes out on CD, I'm gonna play it all over the place!
+
+Phoenix:<br>
+...What does "dissing" mean?
+
+Athena:<br>
+To "diss" somebody means to insult them or put them down. It's short for "disrespect." 
+
+Phoenix:<br>
+...Ouch. That's harsh.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+''After clearing all Talk options and examining water:''
+
+Pearl:<br>
+Mr. Nick! I found some peculiar fingerprints.
+
+Phoenix:<br>
+{{Color|#0070C0|(Pearls! I almost forgot she's been "forensicking" for me all this time.)}}
+
+Pearl:<br>
+Oh! Who's that?
+
+Phoenix:<br>
+Prosecutor Blackquill! What are you doing here?!
+
+Blackquill:<br>
+............Just some business to attend to.
+
+Fulbright:<br>
+Prosecutor Blackquill insisted, so I brought him along to get a little exercise.
+
+Athena:<br>
+Is it business with us...?
+
+Blackquill:<br>
+...No, not you. My business is with that animal keeper there. Marlon Rimes... You will be a witness for the prosecution tomorrow.
+
+Rimes:<br>
+Ya gotta be kiddin'! Why would I wanna testify against Sasha?!
+
+Blackquill:<br>
+What you "want" does not matter. ...Now, come along.
+
+Rimes:<br>
+But if I leave, who's gonna feed the orca? The other animal keepers are too scared to go near her now.
+
+Pearl:<br>
+Um, maybe I can help? I'm concerned about Orla's health... and this way, I can stay close and look after her. I can feed her and do a telecast, too, if you need me to! I'll do anything to help!
+
+Phoenix:<br>
+{{Color|#0070C0|(Sounds like Pearls wants to do something nice for Orla and make sure she's okay.)}}
+
+Rimes:<br>
+Small Fry! Are you trippin'? That orca is... dangerous, ya know. 
+
+Pearl:<br>
+Hee hee. I'll be fine. I'm just happy to help. Oh! But I don't have a TV phone... I won't be able to contact you if I have to do a telecast... Marlon, may I please borrow yours?
+
+Rimes:<br>
+What? ...Sure, Small Fry. Anythin' for you! Especially when you're goin' out of your way to help like this. I dunno if I'm gonna testify, but I guess I can at least hear what the police have to say.
+
+Fulbright:<br>
+Thanks for your cooperation! Now, justice will be served... with a strategy meeting!
+
+Athena:<br>
+Grrr! C'mon, Mr. Wright! Let's get back to our investigation!
+
+Blackquill:<br>
+............Hmph. How sad. The police have already investigated all there is to investigate. Your efforts are a waste of time.
+
+Phoenix:<br>
+Nothing we do to try and save our client is a waste of time, Prosecutor Blackquill. 
+
+Blackquill:<br>
+Today, the orca. Tomorrow, Sasha Buckler. You intend to save them both? Hmph. You say you "believe" in your clients, but isn't money really your true motivation? Why not admit you're only doing this for your own benefit? I could understand that much more readily than your empty, righteous talk. 
+
+Athena:<br>
+Our own benefit?! That's not why we're doing it!
+
+Phoenix:<br>
+Now, Athena. Try not to let him get to you.
+
+Fulbright:<br>
+All right! We should be off, Prosecutor Blackquill! In justice we trust!
+
+Athena:<br>
+Grrr! I've never been so insulted! Be right back! I need some water to wash away the anger.
+
+Phoenix:<br>
+{{Color|#0070C0|(Uh-oh. She hit Prosecutor Blackquill with that water... He doesn't seem to care, though.)}}
+
+Pearl:<br>
+Hmm... I guess prosecutors these days are more about harsh monochrome than fancy frills...
+
+Phoenix:<br>
+Oh, wait! What about those {{Color|#E16935|peculiar fingerprints}} you said you found, Pearls?
+
+Pearl:<br>
+Hee hee. I'll tell you all about them!
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Water
+}}
+
+{{NavBox row
+|
+|
+Athena:<br>
+Wow! This pool is about the same size as the orca pool! This is where they do the Swashbuckler Spectacular.
+
+Phoenix:<br>
+You're a big fan, aren't you, Athena? You watch that recording every chance you get. 
+
+Athena:<br>
+I get so excited watching the pirates do battle! It makes me want to put just as much passion into our battles in court!
+
+Phoenix:<br>
+That's what I like to hear.
+
+Athena:<br>
+Maybe I should get a pirate outfit to wear in the courtroom? 
+
+Phoenix:<br>
+I don't think you have to go quite that far.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Sign
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+This colorful sign... So Sasha was the one who made it, right?
+
+Athena:<br>
+Yup. Before she went to clean, she apparently painted it and left it to dry. There's a picture of that {{Color|#E16935|skull rock}} for the new show on the right.
+
+Phoenix:<br>
+{{Color|#0070C0|(If they were going to use it in the show, what's it doing in the orca pool?)}}
+
+Athena:<br>
+It's really eye-catching, with all those twinkling starfish!
+
+Phoenix:<br>
+I don't think you can say "twinkling" when you're talking about starfish... Besides, a few of them look more like leaves to me.
+
+Athena:<br>
+Oh, you're right. Maybe Sasha forgot to finish painting them?
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Peculiar prints
+}}
+
+{{NavBox row
+|
+|
+''Leads to:''<br>
+"So tell me about this big discovery you made."
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+So tell me about this big discovery you made.
+
+Pearl:<br>
+Well, I don't know if it's a "big" discovery, but... ...I found some odd fingerprints on the {{Color|#E16935|pool ladder}} over there. 
+
+Phoenix:<br>
+Okay... So what's so peculiar about them?
+
+Pearl:<br>
+Well, they're on the {{Color|#E16935|left side}} of the ladder, but they're {{Color|#E16935|right-hand prints}}. Wouldn't a person usually hold the left side of a ladder with their left hand? Plus, I think they were made from above by grasping the ladder with the right hand. 
+
+Phoenix:<br>
+Hmm... Now that you mention it, that IS strange. I wonder whose prints they are?
+
+Pearl:<br>
+I compared them with the prints on file, and they turned out to be Marlon's.
+
+Phoenix:<br>
+{{Color|#0070C0|(How did he manage to leave prints in such an awkward position?)}}
+
+Pearl:<br>
+So, Mr. Nick, was I helpful? 
+
+Phoenix:<br>
+Yes, you were. Thank you very much, Pearls. {{Color|#0070C0|(I don't know if they're related to the case yet, but I'll keep them in mind...)}}
+
+{{Color|#0070C0|Ladder Prints added to the Court Record.}}
+
+Athena:<br>
+Hee hee. I bet Detective Fulbright doesn't know about these prints! I imagine their search wasn't as thorough here as it was at the crime scene.
+
+Phoenix:<br>
+You're probably right. I'm sure they checked everything at the actual crime scene. But I guess they can't do forensics on every inch of the rest of the aquarium.
+
+Athena:<br>
+But we could, thanks to Pearly! And now we have a new piece of information!
+
+Pearl:<br>
+Ooh, you're embarrassing me, Athena!
+
+Rifle:<br>
+<nowiki>*</nowiki>kree!*
+
+Athena:<br>
+Hey, it's Rifle! We've got to catch her!
+
+Pearl:<br>
+Don't worry. She's being a good girl right here on my lap. 
+
+Phoenix:<br>
+Ha ha! Well, I'm glad she's been found. {{Color|#0070C0|(I forgot we were looking for her, actually.)}}
+
+Athena:<br>
+............ Yeah, thanks again to Pearly... 
+
+Phoenix:<br>
+{{Color|#0070C0|(I think somebody's jealous...)}}
+
+Pearl:<br>
+Well, I think I'll go talk to the staff about Orla. 
+
+Phoenix:<br>
+All right. Good luck, Pearls! And thanks again!
+
+Phoenix:<br>
+Well, I guess we're done with things here. What do you want to do next?
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = If Mysterious Capsule was presented in Wright Anything Agency
+}}
+
+{{NavBox row
+|
+|
+Athena:<br>
+They ought to be done with Sasha by now, too.
+
+Phoenix:<br>
+True. Let's stop by the detention center and let her know we can take on her defense.
+
+''Leads to:''<br>
+"July 21<br>Detention Center - Visitor's Room"
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = If Mysterious Capsule was not presented in Wright Anything Agency
+}}
+
+{{NavBox row
+|
+|
+Athena:<br>
+How about if we have Apollo check out our mystery evidence?
+
+Phoenix:<br>
+{{Color|#0070C0|(Oh, that's right. We haven't done that yet.)}} Good idea. Let's stop by the office.
+
+-----
+
+<center>{{Color|green|July 21<br>Wright Anything Agency}}</center>
+
+
+Apollo:<br>
+Oh, you're back! How is the investigation going?
+
+Phoenix:<br>
+It's going pretty well, but there are still things we need answers to.
+
+Apollo:<br>
+Let me know if there's anything I can do to help!
+
+-----
+
+''After presenting Mysterious Capsule:''<br>
+
+Athena:<br>
+I wonder if they'll let us see Sasha now?
+
+Phoenix:<br>
+It has been quite a while. Let's stop by the detention center and see. We have something to deliver to her, too, don't forget.
+
+''Leads to:''<br>
+"July 21<br>Detention Center - Visitor's Room"
+}}
+{{Boxes end}}
+
+-----
+
+<center>{{Color|green|July 21<br>Detention Center - Visitor's Room}}</center>
+
+
+Athena:<br>
+All right, Boss! Chin up! We have to lift Sasha's spirits!
+
+Phoenix:<br>
+Ha ha ha! I like your enthusiasm! 
+
+Buckler:<br>
+Ahoy there, me hearties! Thank ye for comin'! Arr! I be in good spirits! Worry not about me!
+
+Athena:<br>
+............She's trying to cheer us up.
+
+Buckler:<br>
+Well, that went over like a lead balloon... I was trying to make up for all your trouble. 
+
+Phoenix:<br>
+Maybe the two of you need to take it easy. {{Color|#0070C0|(I guess they both had the same idea.)}}
+
+Athena:<br>
+We came to let you know that we can take on your defense, if you'll have us!
+
+Buckler:<br>
+WHAAAAAAAAAT?! ............!
+
+Phoenix:<br>
+I-Is something wrong? {{Color|#0070C0|(Why is she hiding from us?)}}
+
+Buckler:<br>
+P-Prosecutor Blackquill said... ...th-that you two would... abandon me... But here you are... t-to my rescue...! That's why... I-I'm so happy...!
+
+Phoenix:<br>
+{{Color|#0070C0|(It sounds like she's crying back there.)}}
+
+Athena:<br>
+O-Of course we wouldn't abandon you...! Uuuuuugh... Sasha...! Don't cry!
+
+Phoenix:<br>
+{{tt|Maybe the two of you need to take it easy. {{Color|#0070C0|(Great, now I've got crying in stereo...)}}|Changed from [Maybe the two of you need to take it easy. (Great, now I have crybabies in stereo...)] in the original release}}
+
+Buckler:<br>
+Okay! I'm all right now! Thank you for taking on my case! 
+
+Athena:<br>
+We're glad to do it!
+
+Phoenix:<br>
+Well, now that you're smiling again, we have a few questions to ask you.
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = About the murder
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+On the night before the murder, did you enter the orca pool room alone?
+
+Buckler:<br>
+That's right. On July 20th, from 3:00 to 6:00 AM, I was there cleaning and organizing. The captain and I were actually supposed to clean together starting at 4:00 AM, but... ...we got in a fight. I couldn't face him, so I went an hour early and started cleaning. 
+
+Athena:<br>
+What does the orca pool room cleaning involve?
+
+Buckler:<br>
+Well, first we have to move Orla to the {{Color|#E16935|show stage pool}} before we get started.
+
+Phoenix:<br>
+{{Color|#0070C0|(Mr. Rimes mentioned he took care of Orla in the show stage pool.)}}
+
+Buckler:<br>
+After Orla was moved, I drained the pool and rearranged the equipment and props. 
+
+Phoenix:<br>
+And did the captain ever show up?
+
+Buckler:<br>
+4:00 AM came and went, but he never showed. I bet he was mad at me... I wish I'd apologized to him, instead of being all prickly and angry like a scorpionfish...
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Orla (before presenting Prescription Bag)
+}}
+
+{{NavBox row
+|
+|
+Athena:<br>
+I'm glad we could prove Orla's innocence, but we didn't know you would get arrested.
+
+Buckler:<br>
+Ha ha ha. As long as Orla is safe, I'm happy. I'm so glad I found you two! You guys are the best!
+
+Athena:<br>
+I'm glad you found us, too! YOU'RE the best, Sasha!
+
+Buckler:<br>
+I never imagined Orla's tricks would ever be used to commit a crime...
+
+Phoenix:<br>
+Could you tell us more about the {{Color|#E16935|lifesaver trick}}?
+
+Buckler:<br>
+Yeah, sure! There's a little speaker on the captain's clothes and on the training dummies. That speaker can emit sound waves. When a trick command is issued with the whistle... ...Orla uses the sound waves as a guide to find the person she's supposed to rescue. 
+
+Phoenix:<br>
+I see. Does anybody else know about how that trick works? 
+
+Buckler:<br>
+The entire crew knows about it. But it takes quite a bit of practice to be able to command the lifesaver trick. It wouldn't be easy to do for anybody who wasn't a trainer. 
+
+Phoenix:<br>
+{{Color|#0070C0|(And that's why they suspected Sasha...)}}
+
+Buckler:<br>
+And Orla can only perform one trick per signal. In other words, she can't perform two tricks at a time.
+
+{{Color|#0070C0|Whistle updated in the Court Record.}}
+
+Phoenix:<br>
+{{Color|#0070C0|(Wait... So she can't do the singing trick and the lifesaver trick at the same time...? So what was that song Ms. DePlume heard?)}}
+
+Athena:<br>
+Oh, Mr. Wright! I just remembered! We have to return something to Sasha.
+
+Phoenix:<br>
+Oh, yeah. You're right. {{Color|#0070C0|(I have it right here in evidence... And we have to give Sasha that item Detective Fulbright gave us, too.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Orla (before presenting Prescription Bag; subsequent times)
+}}
+
+{{NavBox row
+|
+|
+Athena:<br>
+I'm glad we could prove Orla's innocence, but we didn't know you would get arrested.
+
+Buckler:<br>
+Ha ha ha. As long as Orla is safe, I'm happy. I'm so glad I found you two! You guys are the best!
+
+Athena:<br>
+I'm glad you found us, too! YOU'RE the best, Sasha!
+
+Buckler:<br>
+I never imagined Orla's tricks would ever be used to commit a crime...
+
+Phoenix:<br>
+Could you tell us more about the {{Color|#E16935|lifesaver trick}}?
+
+Buckler:<br>
+Yeah, sure! There's a little speaker on the captain's clothes and on the training dummies. That speaker can emit sound waves. When a trick command is issued with the whistle... ...Orla uses the sound waves as a guide to find the person she's supposed to rescue. 
+
+Phoenix:<br>
+I see. Does anybody else know about how that trick works? 
+
+Buckler:<br>
+The entire crew knows about it. But it takes quite a bit of practice to be able to command the lifesaver trick. It wouldn't be easy to do for anybody who wasn't a trainer. 
+
+Phoenix:<br>
+{{Color|#0070C0|(And that's why they suspected Sasha...)}}
+
+Buckler:<br>
+And Orla can only perform one trick per signal. In other words, she can't perform two tricks at a time.
+
+Phoenix:<br>
+{{Color|#0070C0|(Wait... So she can't do the singing trick and the lifesaver trick at the same time...? So what was that song Ms. DePlume heard?)}}
+
+Athena:<br>
+Oh, Mr. Wright! I just remembered! We have to return something to Sasha.
+
+Phoenix:<br>
+Oh, yeah. You're right. {{Color|#0070C0|(I have it right here in evidence... And we have to give Sasha that item Detective Fulbright gave us, too.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Orla (after presenting Prescription Bag)
+}}
+
+{{NavBox row
+|
+|
+Athena:<br>
+I'm glad we could prove Orla's innocence, but we didn't know you would get arrested.
+
+Buckler:<br>
+Ha ha ha. As long as Orla is safe, I'm happy. I'm so glad I found you two! You guys are the best!
+
+Athena:<br>
+I'm glad you found us, too! YOU'RE the best, Sasha!
+
+Buckler:<br>
+I never imagined Orla's tricks would ever be used to commit a crime...
+
+Phoenix:<br>
+Could you tell us more about the {{Color|#E16935|lifesaver trick}}?
+
+Buckler:<br>
+Yeah, sure! There's a little speaker on the captain's clothes and on the training dummies. That speaker can emit sound waves. When a trick command is issued with the whistle... ...Orla uses the sound waves as a guide to find the person she's supposed to rescue. 
+
+Phoenix:<br>
+I see. Does anybody else know about how that trick works? 
+
+Buckler:<br>
+The entire crew knows about it. But it takes quite a bit of practice to be able to command the lifesaver trick. It wouldn't be easy to do for anybody who wasn't a trainer. 
+
+Phoenix:<br>
+{{Color|#0070C0|(And that's why they suspected Sasha...)}}
+
+Buckler:<br>
+And Orla can only perform one trick per signal. In other words, she can't perform two tricks at a time.
+
+{{Color|#0070C0|Whistle updated in the Court Record.}}
+
+Phoenix:<br>
+{{Color|#0070C0|(Wait... So she can't do the singing trick and the lifesaver trick at the same time...? So what was that song Ms. DePlume heard?)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Orla (after presenting Prescription Bag; subsequent times)
+}}
+
+{{NavBox row
+|
+|
+Athena:<br>
+I'm glad we could prove Orla's innocence, but we didn't know you would get arrested.
+
+Buckler:<br>
+Ha ha ha. As long as Orla is safe, I'm happy. I'm so glad I found you two! You guys are the best!
+
+Athena:<br>
+I'm glad you found us, too! YOU'RE the best, Sasha!
+
+Buckler:<br>
+I never imagined Orla's tricks would ever be used to commit a crime...
+
+Phoenix:<br>
+Could you tell us more about the {{Color|#E16935|lifesaver trick}}?
+
+Buckler:<br>
+Yeah, sure! There's a little speaker on the captain's clothes and on the training dummies. That speaker can emit sound waves. When a trick command is issued with the whistle... ...Orla uses the sound waves as a guide to find the person she's supposed to rescue. 
+
+Phoenix:<br>
+I see. Does anybody else know about how that trick works? 
+
+Buckler:<br>
+The entire crew knows about it. But it takes quite a bit of practice to be able to command the lifesaver trick. It wouldn't be easy to do for anybody who wasn't a trainer. 
+
+Phoenix:<br>
+{{Color|#0070C0|(And that's why they suspected Sasha...)}}
+
+Buckler:<br>
+And Orla can only perform one trick per signal. In other words, she can't perform two tricks at a time.
+
+Phoenix:<br>
+{{Color|#0070C0|(Wait... So she can't do the singing trick and the lifesaver trick at the same time...? So what was that song Ms. DePlume heard?)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Reason for the fight (appears after presenting Prescription Bag)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Why were you arguing with Mr. Shipley?
+
+Buckler:<br>
+The captain knew about my heart condition, and he was worried about me. So he said he wouldn't put me in the new show. See? I'm not in the new flyer. 
+
+Athena:<br>
+Oh, you're right! It's just Orla and the new adversary, Redstache.
+
+Buckler:<br>
+I was so upset and frustrated... I was still crying when I went to do the cleaning. And I cried for quite a while before I drained the pool, too. But then, you know what? Orla did a trick to try and cheer me up. She acted out the scene where she defeats the giant octopus by spiking a ball at it! She spiked that ball so hard, she even ended up breaking off one of the octopus's legs. 
+
+Phoenix:<br>
+...What a dramatic way to cheer up a friend.
+
+Buckler:<br>
+So that's why we argued, because he wasn't going to put me in the new show. But I was determined to be in the show yesterday. It was July 20th, you see... The anniversary of the death of the trainer before me... ...Azura Summers.
+
+Phoenix:<br>
+...The person Norma DePlume wrote about in her book. 
+
+Buckler:<br>
+I wanted to explain to the audience that it was an accident, not murder. That's why I wanted... that's why I NEEDED to be in that show so bad... So during the cleaning, I moved the skull rock to the orca pool.
+
+Athena:<br>
+What? But why?
+
+Buckler:<br>
+It was a key prop. I figured the new show couldn't go on without it. I thought they'd be forced to switch back to the old show. 
+
+Phoenix:<br>
+{{Color|#0070C0|(Wow... That was pretty extreme...)}}
+
+{{Color|#0070C0|Skull Rock updated in the Court Record.}}
+
+Phoenix:<br>
+{{Color|#0070C0|(So Sasha moved the skull rock to the orca pool at the time of the cleaning... And if there's blood on that rock... ...then that must mean that the victim's death occurred after the rock was moved.)}} Around what time did you finish up the cleaning?
+
+Buckler:<br>
+It was about 6:00 AM.
+
+Phoenix:<br>
+{{Color|#0070C0|(So that places suspicion on whoever met with the victim after 6:00 AM...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Reason for the fight (subsequent times)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Why were you arguing with Mr. Shipley?
+
+Buckler:<br>
+The captain knew about my heart condition, and he was worried about me. So he said he wouldn't put me in the new show. See? I'm not in the new flyer. 
+
+Athena:<br>
+Oh, you're right! It's just Orla and the new adversary, Redstache.
+
+Buckler:<br>
+I was so upset and frustrated... I was still crying when I went to do the cleaning. And I cried for quite a while before I drained the pool, too. But then, you know what? Orla did a trick to try and cheer me up. She acted out the scene where she defeats the giant octopus by spiking a ball at it! She spiked that ball so hard, she even ended up breaking off one of the octopus's legs. 
+
+Phoenix:<br>
+...What a dramatic way to cheer up a friend.
+
+Buckler:<br>
+So that's why we argued, because he wasn't going to put me in the new show. But I was determined to be in the show yesterday. It was July 20th, you see... The anniversary of the death of the trainer before me... ...Azura Summers.
+
+Phoenix:<br>
+...The person Norma DePlume wrote about in her book. 
+
+Buckler:<br>
+I wanted to explain to the audience that it was an accident, not murder. That's why I wanted... that's why I NEEDED to be in that show so bad... So during the cleaning, I moved the skull rock to the orca pool.
+
+Athena:<br>
+What? But why?
+
+Buckler:<br>
+It was a key prop. I figured the new show couldn't go on without it. I thought they'd be forced to switch back to the old show. 
+
+Phoenix:<br>
+{{Color|#0070C0|(Wow... That was pretty extreme...)}}
+
+Phoenix:<br>
+{{Color|#0070C0|(So Sasha moved the skull rock to the orca pool at the time of the cleaning... And if there's blood on that rock... ...then that must mean that the victim's death occurred after the rock was moved.)}} Around what time did you finish up the cleaning?
+
+Buckler:<br>
+It was about 6:00 AM.
+
+Phoenix:<br>
+{{Color|#0070C0|(So that places suspicion on whoever met with the victim after 6:00 AM...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Azura Summers (appears after "Reason for the fight")
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+So Azura Summers was the trainer before you?
+
+Buckler:<br>
+That's right! She was a year older than me. She taught me all about how to command Orla. 
+
+Phoenix:<br>
+{{Color|#0070C0|(I bet Azura and Sasha were like sisters to one another.)}}
+
+Buckler:<br>
+She was the one who taught me the signals for the singing and lifesaver tricks, too. After she died... I swore on this charm... I vowed to become a great trainer someday, just like Azura!
+
+Phoenix:<br>
+What is that charm?
+
+Buckler:<br>
+It's a keepsake to remember Azura by. She always wore it. She told me once that she and her boyfriend had matching charms... I never found out who he was, so I couldn't give this one to him... I've had it ever since.
+
+Phoenix:<br>
+You're keeping the memory of Ms. Summers alive.
+
+Buckler:<br>
+The captain always carried around a memento of Azura, too: her {{Color|#E16935|walkie-talkie}}.
+
+Phoenix:<br>
+{{Color|#0070C0|(Huh? Did the victim have a walkie-talkie on him? Maybe I should show Sasha the victim's photos and see what she has to say.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The ship's doctor? (appears after "Azura Summers", then presenting Photo of the Body)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+What did you mean by "protect Orla from the ship's doctor"?
+
+Buckler:<br>
+You know, Herman Crab. Ever since the accident a year ago, he's been completely different. When Azura died, he said he was going to "{{Color|#E16935|euthanize the orca}}"! Before that, he always used to say that euthanizing animals was a despicable act! 
+
+Athena:<br>
+Euthanize the orca...? That's horrible...
+
+Buckler:<br>
+They all thought that Azura's death was the orca's fault. Nobody believed in her but me... The ship's doctor always keeps {{Color|#E16935|poison to euthanize the orca with}} on hand. And if Orca had been pronounced guilty in yesterday's trial, he would've used it!
+
+Phoenix:<br>
+He was going to put her down right away? 
+
+Buckler:<br>
+That ship's doctor was close with both the captain and Azura, you know... I think he hates Orla...
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Calendar
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+This is your calendar, isn't it, Sasha?
+
+Buckler:<br>
+Huh? No, mine's at the aquarium. 
+
+Phoenix:<br>
+Yeah? Mr. Rimes said he found this one in the nap room. 
+
+Buckler:<br>
+Huh. I didn't think anybody else at the aquarium used a calendar like that...
+
+Phoenix:<br>
+{{Color|#0070C0|(The owner of this calendar had a meeting scheduled with the victim. This mystery person might be the killer! We'd better find the calendar's owner...)}}
+
+{{Color|#0070C0|Calendar updated in the Court Record.}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Calendar (subsequent times)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+This is your calendar, isn't it, Sasha?
+
+Buckler:<br>
+Huh? No, mine's at the aquarium. 
+
+Phoenix:<br>
+Yeah? Mr. Rimes said he found this one in the nap room. 
+
+Buckler:<br>
+Huh. I didn't think anybody else at the aquarium used a calendar like that...
+
+Phoenix:<br>
+{{Color|#0070C0|(The owner of this calendar had a meeting scheduled with the victim. This mystery person might be the killer! We'd better find the calendar's owner...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = "The Killer Killer Whale"
+}}
+
+{{NavBox row
+|
+|
+Buckler:<br>
+Grr! That lady! Do you know what kind of terrible things she wrote about Orla?!
+
+Phoenix:<br>
+So you knew about this book?
+
+Buckler:<br>
+Yeah. I wish I didn't, but all kinds of people kept showing it to me. I tell you, I've haddock enough of that woman and her book! 
+
+Phoenix:<br>
+{{Color|#0070C0|(Ah, okay. I see what you did there...)}} So what do you think about what happened that day?
+
+Buckler:<br>
+...It must've been some kind of accident. I believe in Orla's innocence.
+
+Athena:<br>
+I can sense you really do believe in her, from the bottom of your heart. Well, we believe in her, too! 
+
+Phoenix:<br>
+That's right. After all, she was proven "not guilty" in this case, too. We believe in the both of you.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Prescription Bag
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Detective Fulbright asked us to give you this medicine.
+
+Buckler:<br>
+Arr! That bilge-suckin' blaggard had the spine to send me a gift?! Dread Pirate Nostache! Don't stand there gapin' like a weak li'l minnow! Have at ye! 
+
+Athena:<br>
+Ooh, a real swashbuckling battle! ...Arr! If it be a fight ye want, a fight ye shall have!
+
+Phoenix:<br>
+Could you two please not drop into show mode out of the blue?! 
+
+Buckler:<br>
+Okay, sorry about that. ...Yeah, I'll take that medicine.
+
+Phoenix:<br>
+{{Color|#0070C0|(She's acting kind of funny...)}} What is the medicine for, by the way?
+
+Buckler:<br>
+Ugh... Well, I guess I can't keep it a secret from you two... I... I suffer from a {{Color|#E16935|heart condition}}. 
+
+Athena:<br>
+A h-heart condition...? Then you'd better get to the hospital right away!
+
+Phoenix:<br>
+Take it easy, Athena. She's in detention, remember?
+
+Buckler:<br>
+Don't worry. it's not as serious as it sounds. They can fix it with surgery...
+
+Athena:<br>
+NOT SERIOUS?! A heart condition is a heart condition! Don't tell us not to worry!
+
+Buckler:<br>
+Yeah, I'm sorry... The captain was just as mad at me the day before yesterday... We both got so worked up, at one point, it was like a shark-eat-shark situation. 
+
+Phoenix:<br>
+{{Color|#0070C0|(Whew. That sounds scary...)}} Do you mind if I ask more about that fight?
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Prescription Bag (subsequent times)
+}}
+
+{{NavBox row
+|
+|
+Buckler:<br>
+<nowiki>!</nowiki> How did you...?
+
+Phoenix:<br>
+Detective Fulbright gave it to us.
+
+Buckler:<br>
+Arr! That bilge-suckin' blaggard had the spine to send me a gift?! 
+
+Phoenix:<br>
+Whaaaaaaat?! S-Sasha...?
+
+Buckler:<br>
+Dread Pirate Nostache! Don't stand there gapin' like a weak li'l minnow! Have at ye! 
+
+Athena:<br>
+Arr! If it be a fight ye want, a fight ye shall have!
+
+Phoenix:<br>
+Could you two please not drop into show mode out of the blue?! 
+
+Buckler:<br>
+Oops! Sorry about that. Now what were we talking about? Orla...?
+
+Phoenix:<br>
+{{Color|#0070C0|(...Hmm. I get the feeling Sasha was trying to divert the topic away from that medicine...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Photo of the Body (after clearing "Azura Summers" Talk option)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+The victim didn't appear to have a walkie-talkie with him at the time of his death. 
+
+Buckler:<br>
+Huh? But I talked to the captain on his walkie-talkie before I started the cleaning.
+
+Phoenix:<br>
+But there's no walkie-talkie shown in these crime scene photos. 
+
+Buckler:<br>
+I don't understand it... The captain always kept that walkie-talkie with him...
+
+Athena:<br>
+Maybe the culprit took it away?
+
+Phoenix:<br>
+{{Color|#0070C0|(Hmm. Maybe... But what would be the point of that? I'd better organize the data I have on the victim in the Court Record...)}}
+
+{{Color|#0070C0|Shipley's Autopsy Report and Photo of the Body consolidated.}}
+
+Buckler:<br>
+The captain always kept that walkie-talkie by his side. It was the walkie-talkie Azura used right up until her death. In the middle of the show, the orca brought Azura up to the surface in her mouth. She left tooth marks in Azura's walkie-talkie... The captain said he always kept that walkie-talkie with him so he'd never forget...
+
+Phoenix:<br>
+{{Color|#0070C0|(So the walkie-talkie was really important to the victim...)}}
+
+Buckler:<br>
+But... now the captain is dead, too... I'm the only one left who can protect Orla from the ship's doctor!
+
+Phoenix:<br>
+{{Color|#0070C0|(Protect Orla from the ship's doctor? I wonder what Sasha means?)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+''After clearing all Talk options and presenting Calendar:''
+
+Phoenix:<br>
+{{Color|#0070C0|(I guess we'd better look into Dr. Crab a little more.)}}
+
+Athena:<br>
+Boss, let's go see Dr. Crab!
+
+Phoenix:<br>
+I was just thinking the same thing. We have a lot of questions to ask him.
+
+-----
+
+''Before clearing all Talk options and presenting Calendar in Detention Center - Visitor's Room:''
+
+<center>{{Color|green|July 21<br>Shipshape Aquarium - Pub O' Danger}}</center>
+
+
+Athena:<br>
+Dr. Crab! We found Rifle!
+
+<center>............</center>
+
+
+Athena:<br>
+No answer.
+
+Phoenix:<br>
+I guess nobody's here. Why don't we come back later?
+
+-----
+
+<center>{{Color|green|July 21<br>Shipshape Aquarium - Pub O' Danger}}</center>
+
+
+Phoenix:<br>
+Oh, it's Pearls... and Rifle. What are you doing here?
+
+Pearl:<br>
+Rifle came in here, so I followed her.
+
+Phoenix:<br>
+{{Color|#0070C0|(Oh, that's right. We were supposed to deliver Rifle to him. I completely forgot.)}} 
+
+Pearl:<br>
+Oh! Rifle!
+
+<center>Gaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaagh! What are you doing? Stop that!</center>
+
+
+Crab:<br>
+You silly mother penguin! What if you injured my spectacular, genius brain?!
+
+Phoenix:<br>
+D-Dr. Crab...? Are you all right?
+
+Crab:<br>
+Huh? Oh. It's you people. I see you brought Rifle for me. 
+
+Phoenix:<br>
+Uh... Rifle was really laying into you...
+
+Crab:<br>
+Well, she hates me because she thinks I took her baby away from her.
+
+Sniper:<br>
+Peep!
+
+Rifle:<br>
+<nowiki>*</nowiki>kree!* *kree!* *kree, kree!*
+
+Phoenix:<br>
+{{Color|#0070C0|(Gee, Rifle looks so... happy... Is she actually playing with Sniper...?)}} 
+
+Rifle:<br>
+<nowiki>*</nowiki>kree, kree, kree!* *kree, kree!* *kree, kree, kree!*
+
+Crab:<br>
+Aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaagh! Stop all this cacophony!
+
+Athena:<br>
+The biological parent and the caregiver parent, locked in a struggle over the child...
+
+Crab:<br>
+<nowiki>*</nowiki>panting* Do you think you could hold this silly mother penguin down for me?
+
+Pearl:<br>
+All right! I will try!
+
+Rifle:<br>
+<nowiki>*</nowiki>kree*... *kree, kree!*
+
+Phoenix:<br>
+Um, what are you doing? {{Color|#0070C0|(I think Rifle just threw something up.)}} 
+
+Crab:<br>
+Oh, I'm getting food for Sniper out of Rifle. Mother penguins stock up food for their babies in their stomachs. They break it down in there so that it's easier for the baby to eat.
+
+Athena:<br>
+Wow. You sure know a lot about animals. 
+
+Crab:<br>
+...You're trying to pick a fight with me again, aren't you, young lady? Yes, I know a lot about animals. I am a licensed veterinarian. Hmm... Rifle certainly is in a bad mood, even for her.
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Rifle's condition
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Is Rifle okay?
+
+Crab:<br>
+...Hold on. I'm checking her now. Girl in the strange outfit... Could you turn Rifle over on her back, please?
+
+Pearl:<br>
+All right. Rifle, I'm just going to turn you over, okay?
+
+Crab:<br>
+Hmm? What's this? The bottom of her feet are pink. 
+
+Athena:<br>
+Oh, no! Wh-What kind of sickness is that?! We have to get her to a doctor!
+
+Phoenix:<br>
+Athena, get a hold of yourself. Dr. Crab is a veterinarian, remember?
+
+Crab:<br>
+...It's just something she stepped in, by the looks of it. It's her stomach that's the problem. There's still something in there... Here we go!
+
+Rifle:<br>
+<nowiki>*</nowiki>kree, kree*... *KREEEEEEE!*
+
+Crab:<br>
+...Hmm. Looks like she swallowed something odd. I know this penguin will eat anything, but where did she pick up something like this? Son of a gun... I'll have to talk to Marlon about her care... 
+
+Athena:<br>
+Dr. Crab, may we see what was in Rifle's stomach?
+
+Crab:<br>
+Huh? Please be quiet. I'm busy right now.
+
+Athena:<br>
+Busy? But you're just staring at that weird machine. 
+
+Crab:<br>
+I'm checking to see when Rifle ingested the foreign object!
+
+Athena:<br>
+He just keeps looking at that machine. He won't even glance our way.
+
+Phoenix:<br>
+{{Color|#0070C0|(Now I'm really curious to know more about his monitoring system.)}} 
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Monitoring system (appears after "Rifle's condition")
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Could you tell us about the monitoring system you have here?
+
+Crab:<br>
+It's a collection of electronic medical records for all the creatures here. With this system and the camera footage, I can monitor the creatures 24/7. I won't tell you any more than that. It's private, company business.
+
+Phoenix:<br>
+But medical records are usually just a history of past medical exams and data. I never heard of any that could monitor 24/7. 
+
+Crab:<br>
+............Good point, Mr. Lawyer. I can see there's no fooling you.
+
+Phoenix:<br>
+But why would you want to fool me?
+
+<center>'''2 PSYCHE-LOCKS'''</center>
+
+
+Phoenix:<br>
+{{Color|#0070C0|(This guy's going to be a tough nut to crack.)}}
+
+Crab:<br>
+............I have my reasons.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The charm (appears after "Rifle's condition")
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+{{Color|#0070C0|(Huh? This looks like the charm Sasha had...)}} Dr. Crab, do you know anything about this charm?
+
+Crab:<br>
+Charm...? Hey! Leave that alone! That belonged to Azura! What was Azura's charm doing in Rifle's stomach...?!
+
+Phoenix:<br>
+{{Color|#0070C0|(That's odd... When Sasha was telling us about the charm earlier... ...Sasha said that she had {{Color|#E16935|Azura's charm}}. But that charm is still at the detention center... Hey, wait a minute! Didn't Sasha say Azura and her boyfriend had {{Color|#E16935|matching charms}}? So this second charm must be the one that belongs to Azura's boyfriend.)}} Dr. Crab, is it possible this charm belongs to Azura's boyfriend...?
+
+Crab:<br>
+I refuse to talk about such personal details of the deceased. Subject closed!
+
+Phoenix:<br>
+A-All right... {{Color|#0070C0|(He sure is touchy when it comes to Azura...)}}
+
+{{Color|#0070C0|Charm added to the Court Record.}}
+
+Phoenix:<br>
+Azura Summers... Yesterday was the anniversary of her death, wasn't it?
+
+Crab:<br>
+...That's right. She was killed by the orca. 
+
+Athena:<br>
+Do you really think Orla killed her? I... I don't believe it!
+
+Crab:<br>
+Who can say if the orca did it on purpose? But the fact remains that she killed Azura. I was right there, the day of her death a year ago... I saw the orca bite Azura with my own eyes.
+
+Athena:<br>
+But... is that really the whole truth of what happened...?
+
+Phoenix:<br>
+I guess only Orla knows what really happened... both a year ago and this time...
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The charm (subsequent times)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+{{Color|#0070C0|(Huh? This looks like the charm Sasha had...)}} Dr. Crab, do you know anything about this charm?
+
+Crab:<br>
+Charm...? Hey! Leave that alone! That belonged to Azura! What was Azura's charm doing in Rifle's stomach...?!
+
+Phoenix:<br>
+{{Color|#0070C0|(That's odd... When Sasha was telling us about the charm earlier... ...Sasha said that she had {{Color|#E16935|Azura's charm}}. But that charm is still at the detention center... Hey, wait a minute! Didn't Sasha say Azura and her boyfriend had {{Color|#E16935|matching charms}}? So this second charm must be the one that belongs to Azura's boyfriend.)}} Dr. Crab, is it possible this charm belongs to Azura's boyfriend...?
+
+Crab:<br>
+I refuse to talk about such personal details of the deceased. Subject closed!
+
+Phoenix:<br>
+A-All right... {{Color|#0070C0|(He sure is touchy when it comes to Azura...)}}
+
+Phoenix:<br>
+Azura Summers... Yesterday was the anniversary of her death, wasn't it?
+
+Crab:<br>
+...That's right. She was killed by the orca. 
+
+Athena:<br>
+Do you really think Orla killed her? I... I don't believe it!
+
+Crab:<br>
+Who can say if the orca did it on purpose? But the fact remains that she killed Azura. I was right there, the day of her death a year ago... I saw the orca bite Azura with my own eyes.
+
+Athena:<br>
+But... is that really the whole truth of what happened...?
+
+Phoenix:<br>
+I guess only Orla knows what really happened... both a year ago and this time...
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Magatama
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:PWAADD Take that!.png|260px]]
+
+<center>'''2 PSYCHE-LOCKS'''</center>
+<center>{{Color|#E16935|-- The Monitoring System --}}</center>
+
+Phoenix:<br>
+I want you to tell me about the monitoring system here.
+
+Crab:<br>
+You don't let up, either, do you, Mr. Lawyer? They're just electronic medical records and feeds from security cameras. With these, I can monitor all of the animals 24/7. 
+
+Phoenix:<br>
+...And I say that's not true. {{Color|green|I have proof that you can't monitor the animals 24/7 with this system.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Security Footage
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:PWAADD Take that!.png|260px]]
+
+''Leads to:''<br>
+"The security camera doesn't begin recording until 10 AM."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present anything else
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:PWAADD Take that!.png|260px]]
+
+Phoenix:<br>
+This is the evidence that you can't monitor the animals 24/7!
+
+Crab:<br>
+The only thing that evidence proves is that you are mistaken, Mr. Lawyer. 
+
+Phoenix:<br>
+Ugh... {{Color|#0070C0|(I guess I got it wrong.)}} But I still say it can't be true. And that's because...
+
+''Leads back to:''<br>
+"I have proof that you can't monitor the animals 24/7 with this system."
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+The security camera doesn't begin recording until 10 AM. If that's the case, how could you possibly monitor the animals 24/7?!
+
+Crab:<br>
+Okay. You got me. I guess that was a pretty weak explanation.
+
+<center>'''1 LOCK BROKEN'''</center>
+
+
+Crab:<br>
+You're right. I guess I can't monitor the animals 24/7. But if I see anything unusual on the camera feeds, I can spring to action right away. And if I can examine an animal, I can usually tell exactly what is going on with them. 
+
+Phoenix:<br>
+{{Color|#0070C0|(Wow. He's really confident in his abilities.)}} But I still say you can't do that 24/7. 
+
+Crab:<br>
+But I'm here at the aquarium most of the time. And I can go anywhere at any time to examine an animal.
+
+Phoenix:<br>
+Anywhere? I say that's not true, either. {{Color|green|I have proof that there's a place you can't go!}} 
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Security Card
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:PWAADD Take that!.png|260px]]
+
+''Leads to:''<br>
+"The only people who have access to the orca pool room are the owner and Sasha."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present anything else
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:PWAADD Take that!.png|260px]]
+
+Crab:<br>
+...Do me a favor and come back later, would you? I'm going to get a little more sleep. 
+
+Phoenix:<br>
+W-Wait! {{Color|#0070C0|(I guess I got it wrong...)}} 
+
+Crab:<br>
+I'm telling you, I can go anywhere at any time to examine an animal. Why are you trying to argue that I can't?
+
+Phoenix:<br>
+Because I know it can't be true. 
+
+''Leads back to:''<br>
+"I have proof that there's a place you can't go!"
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+The only people who have access to the orca pool room are the owner and Sasha. So how can you say you monitor all of the animals?
+
+Crab:<br>
+Son of a gun. So you knew about the security card, did you?
+
+<center>'''1 LOCK BROKEN'''</center>
+<center>{{Color|blue|Unlock Successful}}</center>
+
+
+Crab:<br>
+Yes, tighter security was imposed on the orca a year ago as a precaution. Due to Sasha's objections, I wasn't allowed to have a card.
+
+Phoenix:<br>
+{{Color|#0070C0|(I guess she was trying to protect Orla from him...)}} So you're monitoring the animals with a system that's "private, company business." But I have to insist you tell me about this monitoring system. 
+
+Crab:<br>
+Now YOU'RE trying to pick a fight with me?! Very well. I suppose it's only fitting that the spoils go to the victor. I'll tell you about Shipshape Aquarium's ecological data organization system.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Monitoring system (after breaking Psyche-Locks)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+So what does that machine you were using do?
+
+Crab:<br>
+It's a {{Color|#E16935|system of ecological data organization}} developed in Europe. I call it the {{Color|#E16935|TORPEDO}}! What do you think? Pretty impressive name, isn't it?
+
+Athena:<br>
+"Torpedo"? As in "Man the battle stations!" and all that?
+
+Crab:<br>
+No, no! It's the name I gave to this data organization system. "TORPEDO." It stands for "{{Color|#E16935|TeleObservation Realtime PErtinent Data Organizer}}." 
+
+Phoenix:<br>
+{{tt|{{Color|#0070C0|(Okaaay... But is it SuPer-Admin Restricted Desktop Access password-protected?)}}|Changed from [Quite a name... I wonder if it's super admin restricted desktop access pass-protected.] in the original release}}
+
+Crab:<br>
+The TORPEDO collects data through sensors placed on or near the subjects. Temperature, heartbeat, vocalizations, etc. It gathers this information 24 hours a day. All of this data is then sent to my terminal and these monitors. 
+
+Athena:<br>
+Wow! This TORPEDO sounds amazing! Does Rifle have a sensor on her, too?
+
+Crab:<br>
+Yes, she does. Where and what kind of sensor is attached depends on the animal. The penguins have theirs attached to the ID tag at the base of their flipper. The TORPEDO doesn't tell me where Rifle is when she escapes, though. It's hard to attach sensors to the orca or fish, so theirs are on the tanks themselves. Places where the creatures don't normally live, like the show stage, don't have sensors. ...Okay, here we go. It's telling me the time Rifle swallowed the foreign object... "Approximately 4:00 AM on July 20th"... What an odd time...
+
+Phoenix:<br>
+{{Color|#0070C0|(That was when Sasha was doing the cleaning.)}}
+
+Athena:<br>
+Maybe that's why she wouldn't take my fish, because she was full from the night before. But at least Orla ate it, so that's okay.
+
+Crab:<br>
+Orla ate another animal's food? That's odd. She's never done that before. And then she had that episode, too... I'd better take a look at her data... ...Huh? She didn't eat anything from the evening of the 19th to yesterday afternoon. 
+
+Phoenix:<br>
+So Rifle had a late-night snack, but Orla went hungry, huh?
+
+Crab:<br>
+It appears so... But let's see... She's been eating normally since yesterday afternoon. ...Come to think of it, Jack was supposed to feed Orla yesterday morning... Maybe he died before he had the chance...
+
+Phoenix:<br>
+{{Color|#0070C0|(I'm worried about Orla's condition. I'd better remember this TORPEDO data...)}}
+
+{{Color|#0070C0|TORPEDO Data added to the Court Record.}}
+
+Phoenix:<br>
+{{Color|#0070C0|(Hmm... I still wonder why he wouldn't tell us about the TORPEDO...)}} 
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Monitoring system (after breaking Psyche-Locks; subsequent times)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+So what does that machine you were using do?
+
+Crab:<br>
+It's a {{Color|#E16935|system of ecological data organization}} developed in Europe. I call it the {{Color|#E16935|TORPEDO}}! What do you think? Pretty impressive name, isn't it?
+
+Athena:<br>
+"Torpedo"? As in "Man the battle stations!" and all that?
+
+Crab:<br>
+No, no! It's the name I gave to this data organization system. "TORPEDO." It stands for "{{Color|#E16935|TeleObservation Realtime PErtinent Data Organizer}}." 
+
+Phoenix:<br>
+{{tt|{{Color|#0070C0|(Okaaay... But is it SuPer-Admin Restricted Desktop Access password-protected?)}}|Changed from [Quite a name... I wonder if it's super admin restricted desktop access pass-protected.] in the original release}}
+
+Crab:<br>
+The TORPEDO collects data through sensors placed on or near the subjects. Temperature, heartbeat, vocalizations, etc. It gathers this information 24 hours a day. All of this data is then sent to my terminal and these monitors. 
+
+Athena:<br>
+Wow! This TORPEDO sounds amazing! Does Rifle have a sensor on her, too?
+
+Crab:<br>
+Yes, she does. Where and what kind of sensor is attached depends on the animal. The penguins have theirs attached to the ID tag at the base of their flipper. The TORPEDO doesn't tell me where Rifle is when she escapes, though. It's hard to attach sensors to the orca or fish, so theirs are on the tanks themselves. Places where the creatures don't normally live, like the show stage, don't have sensors. ...Okay, here we go. It's telling me the time Rifle swallowed the foreign object... "Approximately 4:00 AM on July 20th"... What an odd time...
+
+Phoenix:<br>
+{{Color|#0070C0|(That was when Sasha was doing the cleaning.)}}
+
+Athena:<br>
+Maybe that's why she wouldn't take my fish, because she was full from the night before. But at least Orla ate it, so that's okay.
+
+Crab:<br>
+Orla ate another animal's food? That's odd. She's never done that before. And then she had that episode, too... I'd better take a look at her data... ...Huh? She didn't eat anything from the evening of the 19th to yesterday afternoon. 
+
+Phoenix:<br>
+So Rifle had a late-night snack, but Orla went hungry, huh?
+
+Crab:<br>
+It appears so... But let's see... She's been eating normally since yesterday afternoon. ...Come to think of it, Jack was supposed to feed Orla yesterday morning... Maybe he died before he had the chance...
+
+Phoenix:<br>
+{{Color|#0070C0|(I'm worried about Orla's condition. I'd better remember this TORPEDO data...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Why hide the TORPEDO? (appears after "Monitoring system")
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Dr. Crab, why did you want to hide the existence of the TORPEDO system? 
+
+Crab:<br>
+...Well, it's a safe system that has been approved for use in other countries... ...but it hasn't been legally approved in this country yet. That's why I always carry this terminal around with me. It's not something I want the police poking their nose into...
+
+Athena:<br>
+You mean... you're breaking the law?!
+
+Crab:<br>
+Which is why I was keeping it a secret. It would create a problem for the aquarium. I had Jack's permission. He felt the animals' care was more important than the legality. But we wanted to shield the rest of the staff, so we kept it a secret.
+
+Athena:<br>
+But breaking the law is breaking the law!
+
+Crab:<br>
+...But, in some cases, lives can be saved by breaking the law. Do we simply allow the lives of our animals to be lost while we wait for laws to change? 
+
+Athena:<br>
+............Ugh. Now you're twisting things around...
+
+Phoenix:<br>
+I'd like to use this evidence during the trial tomorrow. But it may result in you and Shipshape Aquarium being brought up on charges...
+
+Crab:<br>
+Well, I followed my own convictions, and I have no regrets. You're only doing your job. I can't blame you for that, Mr. Lawyer. 
+
+Phoenix:<br>
+...I appreciate that.
+
+<center>*peep, peep, peep.* *peep, peep, peep.*</center>
+
+
+Phoenix:<br>
+What's that sound? Another penguin...?
+
+Crab:<br>
+............That's my ringtone. 
+
+Athena:<br>
+Gee, Dr. Crab sure likes cute things.
+
+Phoenix:<br>
+...Maybe he wanted it to sound like Sniper?
+
+Crab:<br>
+Hello? Crab speaking... Son of a gun! You people again?! Stop harassing this aquarium! Orla was found not guilty! Why on earth should she be put down?! Huh? Come there on the 26th and explain? Fine. Just let me write it down in my... Son of a gun! Where did my {{Color|#E16935|calendar}} go?
+
+Phoenix:<br>
+{{Color|#0070C0|(His calendar! Could he be talking about THAT calendar...?)}}
+
+Crab:<br>
+...I realize that. If it comes to that, I'll use that drug to {{Color|#E16935|euthanize}} her.
+
+Phoenix:<br>
+<nowiki>!</nowiki>
+
+Athena:<br>
+Mr. Wright! He s-said, "euthanize her"!
+
+Phoenix:<br>
+We'd better ask him more about this. {{Color|#0070C0|(And I should try presenting that calendar to him, too.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Why hide the TORPEDO? (subsequent times)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Dr. Crab, why did you want to hide the existence of the TORPEDO system? 
+
+Crab:<br>
+...Well, it's a safe system that has been approved for use in other countries... ...but it hasn't been legally approved in this country yet. That's why I always carry this terminal around with me. It's not something I want the police poking their nose into...
+
+Athena:<br>
+You mean... you're breaking the law?!
+
+Crab:<br>
+Which is why I was keeping it a secret. It would create a problem for the aquarium. I had Jack's permission. He felt the animals' care was more important than the legality. But we wanted to shield the rest of the staff, so we kept it a secret.
+
+Athena:<br>
+But breaking the law is breaking the law!
+
+Crab:<br>
+...But, in some cases, lives can be saved by breaking the law. Do we simply allow the lives of our animals to be lost while we wait for laws to change? 
+
+Athena:<br>
+............Ugh. Now you're twisting things around...
+
+Phoenix:<br>
+I'd like to use this evidence during the trial tomorrow. But it may result in you and Shipshape Aquarium being brought up on charges...
+
+Crab:<br>
+Well, I followed my own convictions, and I have no regrets. You're only doing your job. I can't blame you for that, Mr. Lawyer. 
+
+Phoenix:<br>
+...I appreciate that.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Euthanasia (appears after "Why hide the TORPEDO?")
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Who was that phone call from?
+
+Crab:<br>
+Son of a gun. You heard that?
+
+Phoenix:<br>
+{{Color|#0070C0|(Who didn't hear that?)}}
+
+Crab:<br>
+It was the Center for Dangerous Animal Control, calling with a demand. They said that the orca may have been found not guilty this time... ...but that if she ever attacked a human again, we would have to put her down. 
+
+Athena:<br>
+Put her down?! But that's horrible! Did you agree to their demand?
+
+Crab:<br>
+...Animals sometimes do attack humans. And, of course, humans sometimes do kill animals to protect themselves. If it comes to that, yes, as a veterinarian, I am prepared to carry out {{Color|#E16935|euthanization}}... ...using this poison.
+
+Phoenix:<br>
+{{Color|#0070C0|(Huh?! That capsule... It has the same letters on it as the one that was in Orla's stomach! Did Dr. Crab... try to kill Orla...?)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Calendar (after clearing "Why hide the TORPEDO?" Talk option)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Dr. Crab, isn't this your calendar?
+
+Crab:<br>
+<nowiki>!</nowiki> Yes, it's mine. What are you doing with it?
+
+Phoenix:<br>
+Mr. Rimes found it in the nap room. 
+
+Crab:<br>
+Oh... I must've forgotten it there when I tried to get some rest... 
+
+Athena:<br>
+It sure is a cute calendar. I guess you're crazy about penguins?
+
+Crab:<br>
+Somebody gave it to me, okay?! Now, please don't tell anybody about it. It's embarrassing. Azura designed this calendar. This one here is a prototype. She designed a calendar for this year, and then she died before it went on sale... 
+
+Athena:<br>
+Were you and Ms. Summers... romantically involved?
+
+Crab:<br>
+What?! What gave you that idea?!
+
+Athena:<br>
+It's just that I sensed... sadness in your heart when you talked about the calendar...
+
+Crab:<br>
+Of course we weren't romantically involved! I don't believe in romantic feelings!
+
+Phoenix:<br>
+{{Color|#0070C0|(He looks shaken, though...)}} By the way, did you meet Mr. Shipley at 7:00 AM on July 20th, as scheduled?
+
+Crab:<br>
+............No. We were supposed to meet, but Jack didn't show up.
+
+Phoenix:<br>
+{{Color|#0070C0|(Is that really true? Sasha finished cleaning the orca pool room at 6:00 AM. If Dr. Crab managed to get in the pool room somehow and meet with the victim... ...then he would have had the opportunity to kill Mr. Shipley!)}}
+
+{{Color|#0070C0|Calendar updated in the Court Record.}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Calendar (after clearing "Why hide the TORPEDO?" Talk option; subsequent times)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Dr. Crab, isn't this your calendar?
+
+Crab:<br>
+<nowiki>!</nowiki> Yes, it's mine. What are you doing with it?
+
+Phoenix:<br>
+Mr. Rimes found it in the nap room. 
+
+Crab:<br>
+Oh... I must've forgotten it there when I tried to get some rest... 
+
+Athena:<br>
+It sure is a cute calendar. I guess you're crazy about penguins?
+
+Crab:<br>
+Somebody gave it to me, okay?! Now, please don't tell anybody about it. It's embarrassing. Azura designed this calendar. This one here is a prototype. She designed a calendar for this year, and then she died before it went on sale... 
+
+Athena:<br>
+Were you and Ms. Summers... romantically involved?
+
+Crab:<br>
+What?! What gave you that idea?!
+
+Athena:<br>
+It's just that I sensed... sadness in your heart when you talked about the calendar...
+
+Crab:<br>
+Of course we weren't romantically involved! I don't believe in romantic feelings!
+
+Phoenix:<br>
+{{Color|#0070C0|(He looks shaken, though...)}} By the way, did you meet Mr. Shipley at 7:00 AM on July 20th, as scheduled?
+
+Crab:<br>
+............No. We were supposed to meet, but Jack didn't show up.
+
+Phoenix:<br>
+{{Color|#0070C0|(Is that really true? Sasha finished cleaning the orca pool room at 6:00 AM. If Dr. Crab managed to get in the pool room somehow and meet with the victim... ...then he would have had the opportunity to kill Mr. Shipley!)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Charm
+}}
+
+{{NavBox row
+|
+|
+Crab:<br>
+That charm... Azura always wore it. It meant a lot to her.
+
+Phoenix:<br>
+Azura Summers... The trainer who died a year ago, right?
+
+Athena:<br>
+Was Ms. Summers special to you, Dr. Crab?
+
+Crab:<br>
+Hmm? What are you talking about? 
+
+Athena:<br>
+Oh, I'm sorry! I just thought I sensed a hint of romantic feelings...
+
+Crab:<br>
+She was my co-worker. Nothing more than that. Now, if you ask me any more inane questions, I will lose my patience!
+
+Athena:<br>
+Sorry about that. I guess I touched a nerve. 
+
+Phoenix:<br>
+It seems everybody here at the aquarium loved Azura Summers. 
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = TORPEDO Data
+}}
+
+{{NavBox row
+|
+|
+Crab:<br>
+Ah, you're interested in my TeleObservation Realtime PErtinent Data Organizer?
+
+Phoenix:<br>
+Your "TORPEDO," huh? So it allows you to gather data and observe all the animals?
+
+Athena:<br>
+Gee, Dr. Crab. The names you pick all seem to have something to do with weapons. 
+
+Crab:<br>
+Well, I do make a hobby of collecting air guns in my spare time. I picked "Sniper" and "Rifle" from a list of over one hundred gun name candidates.
+
+Phoenix:<br>
+What were some of the other names on the list?
+
+Crab:<br>
+"Grenade" and "Launcher." "Revol" and "Ver." Things like that. 
+
+Athena:<br>
+Couldn't you come up with anything a little cuter?! 
+
+Crab:<br>
+What? But those names are so cool! The young lady apparently just doesn't understand the masculine spirit.
+
+Phoenix:<br>
+Oh, well... You know... {{Color|#0070C0|(Apparently, I don't, either.)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+''After clearing all Talk options and correctly presenting Calendar:''
+
+Phoenix:<br>
+Please let me ask you one more question, Dr. Crab. 
+
+Crab:<br>
+What is it, Mr. Lawyer? You look so grave. 
+
+Phoenix:<br>
+I heard something disturbing from the writer Norma DePlume...
+
+-----
+
+DePlume:<br>
+The center demanded that the aquarium {{Color|#E16935|put the killer whale down}} a year ago. 
+
+Athena:<br>
+P-Put her down?!
+
+DePlume:<br>
+But the aquarium owner refused their demand, saying it was an accidental death. But I hardly think a persistent organization like that would just give up and go away. I'm quite sure the power of money helped convince them! 
+
+Phoenix:<br>
+What makes you think that?
+
+DePlume:<br>
+Once a month, the owner and the vet disappear from this aquarium. And I came to find out that, each time, a large amount of money was being paid out!
+
+-----
+
+Phoenix:<br>
+I think Shipshape Aquarium might be keeping some kind of secret... ...and that it has something to do with the recent murder!
+
+Crab:<br>
+............!
+
+<center>'''5 PSYCHE-LOCKS'''</center>
+
+
+Phoenix:<br>
+{{Color|#0070C0|(F-Five Psyche-Locks?!)}}
+
+Crab:<br>
+That writer... She just has to stick her nose in everyone's business. Son of a gun... I should have dealt with it all more carefully... 
+
+Phoenix:<br>
+{{Color|#0070C0|(How am I ever going to remove all those locks?)}}
+
+???:<br>
+[[File:AA5 Holdit.png|260px]]
+
+Phoenix:<br>
+{{Color|#0070C0|(H-Huh?!)}}
+
+Fulbright:<br>
+Sorry to interrupt, but Prosecutor Blackquill wants Dr. Crab. 
+
+Phoenix:<br>
+D-Detective Fulbright! 
+
+Crab:<br>
+You again? You couldn't possibly have any more questions for me! 
+
+Fulbright:<br>
+Well, you see, we're having a little problem... We were going to call the animal keeper as a witness for the prosecution... ...but he's being very stubborn and refusing to testify. And so we thought we'd ask you to be a witness in tomorrow's trial!
+
+Crab:<br>
+...Hmph. Did you really, now? Well, I'm not taking sides. I'll tell what I know. No more, no less.
+
+Fulbright:<br>
+That would be fine! Now, if you would please come along with me!
+
+Crab:<br>
+Well, it looks like we'll have to continue our talk at the trial tomorrow.
+
+Phoenix:<br>
+I don't know what secret you and this aquarium are hiding... ...but I'll uncover it if it'll help save Ms. Buckler.
+
+Crab:<br>
+Give it your best shot, then. I'll see you tomorrow.
+
+Athena:<br>
+Well, it looks like we'll be going up against Dr. Crab in tomorrow's trial. 
+
+Phoenix:<br>
+I bet he'll be one tough customer. 
+
+Athena:<br>
+Okay, we'd better get our evidence organized for tomorrow!
+
+Phoenix:<br>
+{{Color|#0070C0|(I'll have Athena hold on to the evidence I don't think I'll need in court.)}}
+
+{{Color|#0070C0|Evidence has been re-organized.}}
+
+<center>............... ............Beep.</center>
+
+
+Phoenix:<br>
+Hello?
+
+Apollo:<br>
+{{Color|green|Mr. Wright! I went to Hickfield Clinic!}}
+
+Phoenix:<br>
+A-Apollo, use your indoor voice.
+
+Apollo:<br>
+{{Color|green|S-Sorry about that! Anyway, I found out a lot, so I wanted to tell you right away! It turns out that mysterious capsule is a powerful {{Color|#E16935|sleeping drug}}. Apparently, the brand name is "3 Zs."}}
+
+Phoenix:<br>
+Okay, yeah. It says "3 Zs" right on it.
+
+Apollo:<br>
+{{Color|green|And they said the Shipshape Aquarium vet recently bought a large quantity from them!}}
+
+Phoenix:<br>
+The vet...! {{Color|#0070C0|(Dr. Herman Crab...)}}
+
+Apollo:<br>
+{{Color|green|"3 Zs" is supposed to be for people. But Dr. Crab told them it would work on other mammals, like orcas and dolphins, too.}}
+
+Phoenix:<br>
+{{Color|#0070C0|(So Dr. Crab's "euthanization poison"... was actually sleeping pills...? When Orla almost drowned today... was it because she'd been given sleeping pills...?)}}
+
+{{Color|#0070C0|"3 Zs" Sleeping Pill updated in the Court Record.}}
+
+Apollo:<br>
+{{Color|green|And I found out more than just about that capsule! Dr. Hickfield himself gave me some information. Shipshape Aquarium had someone on their staff named {{Color|#E16935|Azura Summers}}, right?}}
+
+Phoenix:<br>
+Yeah, the one who died a year ago. 
+
+Apollo:<br>
+{{Color|green|Well, Azura Summers was getting a certain medication from Hickfield Clinic last year... ...the same {{Color|#E16935|heart medication}} as Sasha Buckler!}} 
+
+Phoenix:<br>
+Really?! {{Color|#0070C0|(Azura Summers had the same heart condition as Sasha...?)}} Nice work, Apollo. Thank you. We'll be coming back to the office soon.
+
+Apollo:<br>
+{{Color|green|Okay. Trucy and I will be here!}}
+
+Phoenix:<br>
+Well, we'd better get back to the office and get ready for tomorrow. What are you going to do, Pearls?
+
+Pearl:<br>
+I thought I'd stay overnight here and be with Orla and Rifle. I'll be ready for a telecast during the trial tomorrow! Good luck to both of you! 
+
+Athena:<br>
+Thanks, Pearly!! That way, when we prove Sasha's innocent she can see Orla right away!
+
+Phoenix:<br>
+{{Color|#0070C0|(I'd love to see Sasha and Orla back together again, both free and clear! But before that can happen, I have to prove Sasha's innocence!)}}
+
+<div style="text-align: right;">To be continued</div>
+
+-----
+
+''Wright Anything Agency (before clearing all Talk options and correctly presenting Calendar in Shipshape Aquarium - Pub O' Danger):''
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Charm
+}}
+
+{{NavBox row
+|
+|
+Trucy:<br>
+That looks like an old charm. Is it yours?
+
+Phoenix:<br>
+No, it's evidence. But I have a charm of my own, actually.
+
+Trucy:<br>
+You do? Better keep it safe, then.
+
+Athena:<br>
+You're talking about that locket, right? The pendant you keep in your pocket? ...The one with Trucy's picture in it?
+
+Phoenix:<br>
+Ha ha. So you knew about that, huh? I'm a little embarrassed, so don't tell Trucy about it, okay?
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+-----
+-----
+
+{{NavBox
+|bgcolor = black
+|fgcolor = wheat
+|name    = Nothing to examine during investigation (any point other than when Orla must be rescued)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+{{Color|#0070C0|(Nothing special here.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = black
+|fgcolor = wheat
+|name    = Nothing to examine during investigation (when Orla must be rescued)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+{{Color|#0070C0|(This is no time to be examining this!)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = black
+|fgcolor = wheat
+|name    = Area already examined (during chapter "Revisiting the Orca Pool")
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+{{Color|#0070C0|(I guess we already examined this area, but let's take another look around.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = black
+|fgcolor = wheat
+|name    = Area already examined (during chapter "The Show Stage")
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+{{Color|#0070C0|(We already checked this out, but another round wouldn't hurt.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = black
+|fgcolor = wheat
+|name    = Exit Magatama session
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+{{Color|#0070C0|(I think I have enough evidence, but maybe I'd better think about it a little more.)}}
+}}
+{{Boxes end}}
+
+[[Category:Transcripts]]
+[[Category:Phoenix Wright: Ace Attorney - Dual Destinies]]

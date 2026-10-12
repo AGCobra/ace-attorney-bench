@@ -1,0 +1,11 @@
+{"Simon Blade.png": {
+ "tiles_read": {"r1c1.png": "", "r1c2.png": "", "r1c3.png": "", "r2c1.png": "", "r2c2.png": "GYXA\nADDER", "r2c3.png": "GYXA\nGYXA\nGYXA"},
+ "candidates_checked": {"Dead Rohl.png": {"same": false, "reason": "Different scene: a man lying on a blue floor beside a cart and toppled lantern"}},
+ "use": "Simon Blade.png",
+ "use_tiles_read": {},
+ "kind": "drawing",
+ "description": "An illustrated scene viewed through a wide, rounded-corner window with a gray metal frame and pink inner trim, set in a gray wall; diagonal light streaks cross the glass. Inside a gray room, a man with short black hair stands at center with his back to the viewer, wearing a long black coat with silver trim and a large gray circular emblem on the back. A long sword blade with red stains on its tip extends horizontally to the left from in front of him, across a rectangular window showing pale blue sky; a faint pink downward-pointing triangle floats near the blade. At upper left, a gray robotic arm with a ribbed segment and a thin probe reaches down from the ceiling, and a red bar holds a split silver ring. Below left, a metal cart holds an open cardboard box containing a gray cylindrical part, a yellow-handled screwdriver, a pink cable, and a white tubular object wrapped in bands with black X and line marks, with an orange-red rounded end bearing curved silver pipes and a red-stained tip at the left end. Under the cart is a red box labeled \"ADDER\" (first letter cut off). To the right, a round window with a yellow geometric lattice shows blue sky; below it stand three blue metal cases of decreasing height, each with a handle and a blue sticker reading \"GYXA\" with a red star. At far right are stacked yellow blocks.",
+ "legibility": "partial",
+ "unreadable": "The first letter of the label on the red box under the cart is hidden by the cart, leaving only \"ADDER\".",
+ "lyrics": false
+}}

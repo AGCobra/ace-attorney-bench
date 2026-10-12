@@ -1,0 +1,49 @@
+{{expand|Written from in-game perspective. Needs to be rewritten in chronological order, including a description of what happened to it before the events of ''Rise from the Ashes''.}}
+{{EvidenceInfo
+|name        = Unstable jar
+|image       = <gallery>
+               Unstable Jar (English Trilogy) 5.png|Repaired
+               Unstable Jar (English Trilogy) 4.png|Broken
+               </gallery>
+|description = Jar pieced back together from fragments found at [[Evidence room|the crime scene]]. A piece is missing. <br> ↳ Evidence from the [[SL-9 Incident]]. Final fragment found in [[Damon Gant|Chief Gant]]'s [[Chief's office|safe]]. [[Neil Marshall|Blood]] traces. <br> ↳ Final fragment found in Chief Gant's safe. "[[Ema Skye|Ema]]" is written on the surface in blood.
+|type        = Evidence
+|obtained    = Retrieved from the [[Evidence room|Evidence Room]].
+|episode     = ''[[Rise from the Ashes]]''
+}}
+An '''unstable jar''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Rise from the Ashes|the murder]] of [[Bruce Goodman]].
+
+==Goodman's murder==
+:''Main article: [[Rise from the Ashes]]''
+[[File:Blue Badger Jar.png|thumb|The jar viewed from an angle that makes it look like the [[Blue Badger]].]]
+Wright found the jar in pieces in the [[evidence room]] during his investigation into Goodman's murder and repaired it. He later found the final fragment in [[Damon Gant]]'s [[Chief's office|safe]], although [[Dick Gumshoe]] refused to give it to him until its connection to the murder was proven. Wright successfully fit the fragment into the jar, proving its connection to the case. He then used it and the strip of cloth to prove to Gumshoe that Gant was hiding evidence from the [[SL-9 Incident]].
+
+The following day was the final [[trial]] day of [[Lana Skye]] for Goodman's murder. Wright argued that a drawing by a young [[Ema Skye]] on the back of [[Evidence List|an evidence list]] that seemed to depict the [[Blue Badger]] was actually of the unstable jar from a different angle. This meant that the scene on the other part of the drawing, which appeared to depict of [[Neil Marshall]]'s murder, had occurred on Gant's side of [[Chief's office|the office]], rather than Lana's side. The jar was later used as evidence by Wright to show the location of a message supposedly left by Marshall.
+
+Later, during the middle session of the trial, Wright used the jar to tie Gant to the forgery, as the fragment with lines was found in his safe. Not only that, but the evidence list with the part of the drawing that showed two men fighting was found in his desk. Wright later used the jar as evidence in the final trial session to prove that the jar couldn't have been broken during the events that occurred before Marshall's death, as the message wouldn't have been written the way it was if it were broken. He went on to use it to prove that Lana hadn't managed to wipe away the entire message, allowing him to deduce that Gant had arrived on the scene first. Edgeworth later stated that Gant most likely fabricated the message on the jar before breaking it to make Lana believe that Ema was the murderer.
+==Contents==
+<gallery widths="185">
+File:Unstable Jar (English Trilogy) 1.png|Message (incomplete) (restored)
+File:Unstable Jar (English Trilogy) 2.png|Message (complete) (restored)
+File:Unstable Jar (English Trilogy) 3.png|Message (complete) (broken)
+File:Broken Piece.png|The broken piece that was in Gant's safe
+File:Unstable Jar (English Trilogy) 6.png|Full vase picture
+File:Unstable Jar (English Trilogy) 5.png|Unstable jar icon (restored)
+File:Unstable Jar (English Trilogy) 4.png|Unstable jar icon (broken)
+</gallery>
+
+===Japanese version===
+<gallery widths="185">
+File:Unstable Jar (Japanese Trilogy) 1.png|Message (incomplete) (restored)
+File:Unstable Jar (Japanese Trilogy) 2.png|Message (complete) (restored) - This is the kanji of Ema's first name in Japanese "宝月 '''茜'''", '''Akane''' Hōzuki
+File:Unstable Jar (Japanese Trilogy) 3.png|Message (complete) (broken)
+File:Unstable Jar (Japanese Trilogy) 7.png|The broken piece that was in Gant's safe
+File:Unstable Jar (Japanese Trilogy) 6.png|Full vase picture
+File:Unstable Jar (Japanese Trilogy) 5.png|Unstable jar icon (restored)
+File:Unstable Jar (Japanese Trilogy) 4.png|Unstable jar icon (broken)
+</gallery>
+
+{{Stub}}
+{{EvidenceNavBoxPW}}
+
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney]]

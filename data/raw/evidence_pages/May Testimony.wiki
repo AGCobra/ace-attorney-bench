@@ -1,0 +1,18 @@
+{{EvidenceInfo
+|name        = May testimony
+|image       = Envelope.png
+|description = "[[Mia Fey|The victim]] dodged an attack then ran to the right, but she was caught and struck."
+|type        = Documents
+|obtained    = Received from Miss [[April May]].
+|episode     = ''[[Turnabout Sisters]]''
+}}
+'''Testimony given by [[April May]]''' regarding what she saw at the time of [[Mia Fey]]'s murder was a piece of evidence in [[Phoenix Wright]]'s [[Turnabout Sisters|investigation]] into said incident.
+
+==Role in Mia Fey murder investigation==
+:''Main article: [[Turnabout Sisters]]''
+After the first trial day, Wright sifted through May's testimony, but the only useful information was that Fey had dodged an attack before running to the right and being struck. Wright would later present this information in the second trial day to contradict [[Redd White]]'s statement regarding the victim running to the left. It would later be revealed that both of their statements were correct, as White had killed Mia and from his perspective, she would have been running to his left.
+
+{{EvidenceNavBoxPW}}
+[[Category:Evidence]]
+[[Category:Statements]]
+[[Category:Phoenix Wright: Ace Attorney]]

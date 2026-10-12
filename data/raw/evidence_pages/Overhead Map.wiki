@@ -1,0 +1,22 @@
+{{EvidenceInfo
+|name        = Overhead map
+|image       = Generic Photo.png
+|description = Overhead map of [[Gourd Lake]]. Click [[Media:PWAA-Overhead_Photo-HD.png|here]] for details.
+|type        = Maps
+|obtained    = Submitted as evidence by [[Dick Gumshoe|Detective Gumshoe]].
+|episode     = ''[[Turnabout Goodbyes]]''
+}}An '''overhead map''' of [[Gourd Lake]] was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Turnabout Goodbyes|the murder]] of [[Robert Hammond]].
+
+== Hammond's murder ==
+:''Main article: [[Turnabout Goodbyes]]''
+[[Dick Gumshoe]] submitted the map into the [[court record]] to explain what happened on the day of the murder.
+
+== Contents ==
+<gallery>
+PWAA-Overhead_Photo-HD.png
+</gallery>
+
+{{Stub}}
+{{EvidenceNavBoxPW}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney]]

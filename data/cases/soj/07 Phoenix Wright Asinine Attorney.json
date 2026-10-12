@@ -1,0 +1,1401 @@
+{
+ "game": "soj",
+ "game_title": "Phoenix Wright: Ace Attorney - Spirit of Justice",
+ "case_index": 7,
+ "case": "Phoenix Wright: Asinine Attorney",
+ "transcript_pages": [
+  "Phoenix Wright: Asinine Attorney - Transcript"
+ ],
+ "case_info": {
+  "defense": "Phoenix Wright",
+  "assistants": "Maya Fey",
+  "prosecutor": "Miles Edgeworth"
+ },
+ "court_record": [
+  {
+   "kind": "evidence",
+   "name": "Attorney's Badge",
+   "names": [
+    "Attorney's Badge"
+   ],
+   "descriptions": [
+    "My all-important badge. Proof of my profession."
+   ],
+   "images": [
+    "Aa5badge.png"
+   ]
+  },
+  {
+   "kind": "evidence",
+   "name": "Article on Channeling",
+   "names": [
+    "Article on Channeling"
+   ],
+   "descriptions": [
+    "A newspaper article about spirit channeling, It features an interview with a bona fide spirit medium, Pearls."
+   ],
+   "images": [
+    "DD Document.png"
+   ]
+  },
+  {
+   "kind": "evidence",
+   "name": "Scroll",
+   "names": [
+    "Scroll"
+   ],
+   "descriptions": [
+    "A tourism scroll for the Kingdom of Khura'in. It includes a special feature on the crown princess, Rayfa."
+   ],
+   "images": [
+    "Notice.png"
+   ]
+  },
+  {
+   "kind": "profile",
+   "name": "Maya Fey",
+   "names": [
+    "Maya Fey"
+   ],
+   "descriptions": [
+    "A practitioner of the Kurain Channeling Technique. I'm supposed to go sightseeing with her and Pearls today."
+   ],
+   "age": "28",
+   "images": [
+    "Maya28.png"
+   ]
+  },
+  {
+   "kind": "profile",
+   "name": "Pearl Fey",
+   "names": [
+    "Pearl Fey"
+   ],
+   "descriptions": [
+    "Maya's cousin and a spirit medium from Kurain Village. She came all the way to Khura'in to do some sightseeing."
+   ],
+   "age": "18",
+   "images": [
+    "Pearlnewshot.png"
+   ]
+  },
+  {
+   "kind": "profile",
+   "name": "Ahlbi Ur'gaid",
+   "names": [
+    "Ahlbi Ur'gaid"
+   ],
+   "descriptions": [
+    "A young boy who works as a tour guide. He's supposed to be showing us around today."
+   ],
+   "age": "9",
+   "images": [
+    "Bokuto Mugshot.png"
+   ]
+  },
+  {
+   "kind": "profile",
+   "name": "Rayfa Padma Khura'in",
+   "names": [
+    "Rayfa Padma Khura'in"
+   ],
+   "descriptions": [
+    "The crown princess of the Kingdom of Khura'in. She's still in training and can't channel spirits yet."
+   ],
+   "age": "14",
+   "images": [
+    "Leifa mugshot.png"
+   ]
+  },
+  {
+   "kind": "profile",
+   "name": "Miles Edgeworth",
+   "names": [
+    "Miles Edgeworth"
+   ],
+   "descriptions": [
+    "The district's chief prosecutor and my childhood friend, though I'm not sure what he's doing here in Khura'in..."
+   ],
+   "age": "35",
+   "images": [
+    "Edgeworthnewshot.png"
+   ]
+  }
+ ],
+ "generic_wrong_present": [],
+ "cross_exams": [
+  {
+   "id": "soj-07-01",
+   "number": 1,
+   "title": "Is She Really The Princess?",
+   "witnesses": [
+    "Pearl",
+    "Ahlbi"
+   ],
+   "in_benchmark": false,
+   "modes": [],
+   "gimmicks": [
+    "dialogue_choice",
+    "multi_step_present"
+   ],
+   "solution_kinds": [
+    "present"
+   ],
+   "solutions": [
+    {
+     "action": "present",
+     "statement": 7,
+     "item": "Article on Channeling"
+    }
+   ],
+   "has_hidden_statements": true,
+   "attorney": "Phoenix",
+   "court_record": [
+    {
+     "kind": "evidence",
+     "name": "Article on Channeling",
+     "display_name": "Article on Channeling",
+     "description": "A newspaper article about spirit channeling, It features an interview with a bona fide spirit medium, Pearls.",
+     "version": 0,
+     "images": [
+      {
+       "file": "DD Document.png",
+       "name": "Article on Channeling",
+       "path": "data/images/DD_Document-92e1503a.png",
+       "kind": "document",
+       "description": "A single white sheet with a curled lower-right corner, bearing a small shield emblem at the top and about eight lines of text, all blurred and illegible.",
+       "lyrics": false
+      }
+     ],
+     "icon": "data/images/DD_Document-92e1503a.png"
+    },
+    {
+     "kind": "evidence",
+     "name": "Scroll",
+     "display_name": "Scroll",
+     "description": "A tourism scroll for the Kingdom of Khura'in. It includes a special feature on the crown princess, Rayfa.",
+     "version": 0,
+     "images": [
+      {
+       "file": "Notice.png",
+       "name": "Scroll",
+       "path": "data/images/Notice-02816e56.png",
+       "kind": "object",
+       "description": "A rolled-up purple scroll with a faint geometric pattern, tied in the middle with a red cord knot. It has dark knobbed end caps, and white paper shows at the lower end.",
+       "lyrics": false
+      }
+     ],
+     "icon": "data/images/Notice-02816e56.png",
+     "tags": [
+      "3d_object"
+     ]
+    },
+    {
+     "kind": "profile",
+     "name": "Maya Fey",
+     "display_name": "Maya Fey",
+     "description": "A practitioner of the Kurain Channeling Technique. I'm supposed to go sightseeing with her and Pearls today.",
+     "age": "28",
+     "version": 0,
+     "images": [
+      {
+       "file": "Maya28.png",
+       "name": "Maya Fey",
+       "path": "data/images/Maya28-8ce4b896.png",
+       "kind": "person",
+       "description": "Portrait of a young woman with long straight black hair, bangs, gray eyes and a gentle smile, with a purple ornament visible at the top of her head and a white garment with a pink collar.",
+       "lyrics": false
+      }
+     ],
+     "icon": "data/images/Maya28-8ce4b896.png"
+    },
+    {
+     "kind": "profile",
+     "name": "Pearl Fey",
+     "display_name": "Pearl Fey",
+     "description": "Maya's cousin and a spirit medium from Kurain Village. She came all the way to Khura'in to do some sightseeing.",
+     "age": "18",
+     "version": 0,
+     "images": [
+      {
+       "file": "Pearlnewshot.png",
+       "name": "Pearl Fey",
+       "path": "data/images/Pearlnewshot-0a0b0576.png",
+       "kind": "person",
+       "description": "A young woman with brown hair in two looped buns on top, a purple bead hair ornament on top and a purple bead at the end of a side lock, gray eyes and a soft smile, wearing a light purple garment.",
+       "lyrics": false
+      }
+     ],
+     "icon": "data/images/Pearlnewshot-0a0b0576.png"
+    },
+    {
+     "kind": "profile",
+     "name": "Ahlbi Ur'gaid",
+     "display_name": "Ahlbi Ur'gaid",
+     "description": "A young boy who works as a tour guide. He's supposed to be showing us around today.",
+     "age": "9",
+     "version": 0,
+     "images": [
+      {
+       "file": "Bokuto Mugshot.png",
+       "name": "Ahlbi Ur'gaid",
+       "path": "data/images/Bokuto_Mugshot-3dc74179.png",
+       "kind": "person",
+       "description": "A young boy with short black hair and a small orange topknot cap, green eyes, a small red diamond mark on his forehead, and a gentle smile, wearing a purple collar with a colorful patterned strap.",
+       "lyrics": false
+      }
+     ],
+     "icon": "data/images/Bokuto_Mugshot-3dc74179.png"
+    },
+    {
+     "kind": "profile",
+     "name": "Rayfa Padma Khura'in",
+     "display_name": "Rayfa Padma Khura'in",
+     "description": "The crown princess of the Kingdom of Khura'in. She's still in training and can't channel spirits yet.",
+     "age": "14",
+     "version": 0,
+     "images": [
+      {
+       "file": "Leifa mugshot.png",
+       "name": "Rayfa Padma Khura'in",
+       "path": "data/images/Leifa_mugshot-8dc846c2.png",
+       "kind": "person",
+       "description": "A young woman with long black hair in looped side braids tied with white ribbons, green eyes, a small red mark on her forehead, red marks on her cheeks, and a gold tiara, wearing a white, green and gold high-collared robe; her expression is stern.",
+       "lyrics": false
+      }
+     ],
+     "icon": "data/images/Leifa_mugshot-8dc846c2.png"
+    },
+    {
+     "kind": "profile",
+     "name": "Miles Edgeworth",
+     "display_name": "Miles Edgeworth",
+     "description": "The district's chief prosecutor and my childhood friend, though I'm not sure what he's doing here in Khura'in...",
+     "age": "35",
+     "version": 0,
+     "images": [
+      {
+       "file": "Edgeworthnewshot.png",
+       "name": "Miles Edgeworth",
+       "path": "data/images/Edgeworthnewshot-eae93656.png",
+       "kind": "person",
+       "description": "Head portrait of a man with grey, parted hair and thin rectangular glasses, stern serious expression, wearing a white cravat and a dark red suit, on grey.",
+       "lyrics": false
+      }
+     ],
+     "icon": "data/images/Edgeworthnewshot-eae93656.png"
+    }
+   ],
+   "testimony": [
+    {
+     "speaker": "Pearl",
+     "text": "I am Her Benevolence, Princess Rayfa."
+    },
+    {
+     "speaker": "Ahlbi",
+     "text": "I object! The real princess would never refer to herself as \"Her Benevolence\"!"
+    },
+    {
+     "speaker": "Pearl",
+     "text": "But doesn't my hairstyle look kind of like the princess's?"
+    },
+    {
+     "speaker": "Ahlbi",
+     "text": "I object! The real princess wouldn't say something like that!"
+    },
+    {
+     "speaker": "Ahlbi",
+     "text": "And the real princess is taller, too!"
+    }
+   ],
+   "statements": [
+    {
+     "index": 1,
+     "speaker": "Pearl",
+     "text": "I am Her Benevolence, Princess Rayfa.",
+     "press": [
+      {
+       "label": "Press",
+       "dialogue": [
+        {
+         "speaker": "Phoenix",
+         "text": "Hold it!"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "Umm... Pearls, er, I mean, Your Benevolence? Are you sure you're Princess Rayfa?"
+        },
+        {
+         "speaker": "Pearl",
+         "text": "Y-Yes, there can be no mistake. I'm talking about myself, after all."
+        },
+        {
+         "speaker": "Edgeworth",
+         "text": "I would remind the witness... ...that I know you personally. And this is the first time I have ever heard that you are Rayfa, Princess of Khura'in."
+        },
+        {
+         "speaker": "Pearl",
+         "text": "That's because I've just kepet it a secret until now!"
+        },
+        {
+         "speaker": "Edgeworth",
+         "text": "...A secret, you say? ....................."
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "(Edgeworth, please... For once in your life, go with me on this!)"
+        },
+        {
+         "speaker": "Pearl",
+         "text": "Suffice to say, I'm Rayfa! Can't we just leave it at that?! So go ahead, Mr. Terrorist. Hurry up and abduct me already!"
+        }
+       ],
+       "solves": false
+      }
+     ],
+     "present": [],
+     "other": []
+    },
+    {
+     "index": 2,
+     "speaker": "Ahlbi",
+     "text": "I object! The real princess would never refer to herself as \"Her Benevolence\"!",
+     "press": [
+      {
+       "label": "Press",
+       "dialogue": [
+        {
+         "speaker": "Phoenix",
+         "text": "Hold it!"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "I think I know what this is all about. You won't allow one of your customers to fall into the clutches of a bad guy, right, Ahlbi?"
+        },
+        {
+         "speaker": "Ahlbi",
+         "text": "That's right! It's a tour guide's solemn duty to protect his customers. I'd never let them fall into a terrorist's hands!"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "Even if that's what your customer wants?"
+        },
+        {
+         "speaker": "Ahlbi",
+         "text": "When you agree to become someone's guide... ...they may sometimes want to go somewhere dangerous or do something dangerous. But you must not listen -- even if the customer demands it! After all, a good tour guide's motto is \"safety first\"! And right now, I'm thinking of Miss Pearl's safety above everything else!"
+        },
+        {
+         "speaker": "Pearl",
+         "text": "Ahlbi... I'm happy that you'd do that for me, but..."
+        },
+        {
+         "speaker": "Ahlbi",
+         "text": "I'm going to keep you safe, Miss Pearl! I keep my customers safe no matter what -- be it fire, flood or whatever!"
+        },
+        {
+         "speaker": "Pearl",
+         "text": "Oh, Ahlbi... You're my hero."
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "(Okaaaaay... This is starting to sound like a mushy preteen drama.) ...All right, I understand, Ahlbi. But I'm going to keep pushing for her statements."
+        },
+        {
+         "speaker": "Ahlbi",
+         "text": "I don't care how good of a lawyer you are, sir, I won't let those dangerous statements stand!"
+        }
+       ],
+       "solves": false
+      }
+     ],
+     "present": [],
+     "other": []
+    },
+    {
+     "index": 3,
+     "speaker": "Pearl",
+     "text": "But doesn't my hairstyle look kind of like the princess's?",
+     "press": [
+      {
+       "label": "Press",
+       "dialogue": [
+        {
+         "speaker": "Phoenix",
+         "text": "Hold it!"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "Well, I don't think anyone here could say that there ISN'T somewhat of a resemblance."
+        },
+        {
+         "speaker": "Pearl",
+         "text": "I know, right? I've seen Princess Rayfa on TV... ...and her hairstyle is just like mine."
+        },
+        {
+         "speaker": "Ahlbi",
+         "text": "You saw her on TV? You mean you saw yourself?"
+        },
+        {
+         "speaker": "Pearl",
+         "text": "Oh! That's what I meant!"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "........."
+        },
+        {
+         "speaker": "Maya",
+         "text": "Even just watching from the sidelines is making me nervous."
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "Yeah, Pearls really is a terrible liar."
+        },
+        {
+         "speaker": "Pearl",
+         "text": "By even the slightest resemblance in hairstyles... ...you should be able to tell that I'm the real Rayfa!"
+        }
+       ],
+       "solves": false
+      }
+     ],
+     "present": [],
+     "other": []
+    },
+    {
+     "index": 4,
+     "speaker": "Ahlbi",
+     "text": "I object! The real princess wouldn't say something like that!",
+     "press": [
+      {
+       "label": "Press",
+       "dialogue": [
+        {
+         "speaker": "Phoenix",
+         "text": "Hold it!"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "Could you please explain what you mean, Ahlbi?"
+        },
+        {
+         "speaker": "Ahlbi",
+         "text": "Like, it doesn't make any sense! If she were the real princess... ...she wouldn't compare her hairstyle to herself!"
+        },
+        {
+         "speaker": "Pearl",
+         "text": "Wh-What I meant was... I'm trying to hide my identity by not having the exact same hairstyle. But when I do my royal priestess duties, I make sure to style it the right way."
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "Hold it!"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "How about we just leave it at that, okay? (The cat's already halfway out of the bag. If I let her keep talking, it's all over.)"
+        },
+        {
+         "speaker": "Judge",
+         "text": "Let's have the witnesses continue their testimony."
+        }
+       ],
+       "solves": false
+      }
+     ],
+     "present": [],
+     "other": []
+    },
+    {
+     "index": 5,
+     "speaker": "Ahlbi",
+     "text": "And the real princess is taller, too!",
+     "press": [
+      {
+       "label": "Press",
+       "dialogue": [
+        {
+         "speaker": "Phoenix",
+         "text": "Hold it!"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "Princess Rayfa is... taller, you say? Tell me, have you ever actually met the royal priestess?"
+        },
+        {
+         "speaker": "Ahlbi",
+         "text": "I have! But I was shocked when I saw her on TV the other day! Her Benevolence was on \"The Plumed Punisher: Warrior of Neo Twilight Realm\"!"
+        },
+        {
+         "speaker": "Edgeworth",
+         "text": "The Plumed Punisher? And what, pray tell, is that?"
+        },
+        {
+         "speaker": "Ahlbi",
+         "text": "Allow me to explain! \"The Plumed Punisher: Warrior of Neo Twilight Realm\" is a hit action-hero show! She's a champion of justice who battles her nemesis Dhurke in Neo Twilight Realm. She has these special attacks called \"Plumed Punisher Kick\" and \"Plumed Punisher Punch\"!"
+        },
+        {
+         "speaker": "Edgeworth",
+         "text": "Objection!"
+        },
+        {
+         "speaker": "Edgeworth",
+         "text": "That setting and that story sound so familiar... And that theme song......... Ah! The Steel Samurai! Your show is a complete rip--"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "Objection!"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "Now, now, Edgeworth... I'm sure you have plenty to say on the matter, but we're still in the middle of a trial."
+        },
+        {
+         "speaker": "Edgeworth",
+         "text": "...Nngrgh..."
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "Now then, Ahlbi... You were saying that Princess Rayfa was on that TV show?"
+        },
+        {
+         "speaker": "Ahlbi",
+         "text": "Yes! She played herself in that special episode! She was being relentlessy pursued by the evil minions of the dreadful rebel Dhurke! Fleeing their terrible onslaught, she cried out for help!"
+        },
+        {
+         "speaker": "Maya",
+         "text": "Oh, I saw that episode..."
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "And the Princess Rayfa in the show... Did she seem different from what you remembered?"
+        },
+        {
+         "speaker": "Ahlbi",
+         "text": "She did! It had been some time since I'd seen her... ...so I was surprised by how her formerly undeveloped figure had, umm... ...How can I put this? ...Blossomed?"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "B... Blossomed? ...As in, \"matured,\" so to speak?"
+        },
+        {
+         "speaker": "Ahlbi",
+         "text": "Yes! That! She had become quite the looker... ...and was about 5'7\" tall!"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "(...That was definitely NOT the real Princess Rayfa.) ...Ahlbi, could you please add that statement to your testimony?"
+        },
+        {
+         "note": "Changes statement from \"And the real princess is taller, too!\" to \"The real princess is taller and more slender. In fact, I'd say she's about 5'7\" tall!\"",
+         "action": {
+          "replace": [
+           {
+            "from": 5,
+            "to": 6
+           }
+          ],
+          "type": "testimony_change"
+         }
+        }
+       ],
+       "solves": false
+      }
+     ],
+     "present": [],
+     "other": []
+    },
+    {
+     "index": 6,
+     "speaker": "Ahlbi",
+     "text": "The real princess is taller and more slender. In fact, I'd say she's about 5'7\" tall!",
+     "press": [
+      {
+       "label": "Press",
+       "dialogue": [
+        {
+         "speaker": "Phoenix",
+         "text": "Hold it!"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "Five feet seven inches? That's quite a change."
+        },
+        {
+         "speaker": "Ahlbi",
+         "text": "My uncle said it was probably a growth spurt. He even said that sometimes, it seems like teenagers get taller overnight! So, I guess that's what happened with the princess."
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "Umm... That's not exactly how it works, you know..."
+        },
+        {
+         "speaker": "Ahlbi",
+         "text": "I sure hope I have a growth spurt soon. I bet you want yours to come soon, too, huh, Miss Pearl?"
+        },
+        {
+         "speaker": "Pearl",
+         "text": "I... I think I've already missed the boat."
+        },
+        {
+         "speaker": "Maya",
+         "text": "Poor Pearly. She's really self-conscious about her height."
+        }
+       ],
+       "solves": false
+      }
+     ],
+     "present": [
+      {
+       "label": "Present Scroll",
+       "dialogue": [
+        {
+         "speaker": "Phoenix",
+         "text": "Objection!"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "I'm sorry, Ahlbi, but you made a statement that contradicts the evidence."
+        },
+        {
+         "speaker": "Ahlbi",
+         "text": "I did?!"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "For whatever reason, this scroll contains the latest info on Princess Rayfa. And as you can see... ...it clearly states that she is 4'10\" tall."
+        },
+        {
+         "speaker": "Ahlbi",
+         "text": "Huh?! B-But what about the Princess Rayfa I saw on TV?"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "She was probably just an actress, Ahlbi... In any case... The height listed in this scroll and the height of the young lady here are about the same. Isn't that right, Pearls?"
+        },
+        {
+         "speaker": "Pearl",
+         "text": "Y-Yes! That's right! I'm exactly 4'10\" tall!"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "You see? Therefore... ...based on the matching heights, she must be Princess Rayfa!"
+        },
+        {
+         "speaker": "Edgeworth",
+         "text": "Objection!"
+        },
+        {
+         "speaker": "Edgeworth",
+         "text": ".........Do you really expect this court to believe that, Mr. Wright?"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "What do you mean?"
+        },
+        {
+         "speaker": "Edgeworth",
+         "text": "And Pearls, you should know better than to exaggerate like that."
+        },
+        {
+         "speaker": "Pearl",
+         "text": "Huh?!"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "...What are you getting at, Mr. Edgeworth?"
+        },
+        {
+         "speaker": "Edgeworth",
+         "text": "...Tell me, Pearls. Are you really 4'10\"?"
+        },
+        {
+         "speaker": "Pearl",
+         "text": "Oh, uhhh... Y-Yes! Yes, I am! After all, I'm already eighteen years old!"
+        },
+        {
+         "speaker": "Edgeworth",
+         "text": ".........Ahlbi. How tall are you?"
+        },
+        {
+         "speaker": "Ahlbi",
+         "text": "I'm 4'8\"! I grew a whole inch and a half recently!"
+        },
+        {
+         "speaker": "Pearl",
+         "text": "U-Uh-oh..."
+        },
+        {
+         "speaker": "Edgeworth",
+         "text": "...Heh. Could it be any clearer? Ahlbi is 4'8\", which means... ...one look at the two of them should make it painfully clear... ...that Pearls couldn't possibly be 4'10\"!"
+        },
+        {
+         "speaker": "Pearl",
+         "text": "Eeeeeek!"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "Nooooooooo!"
+        },
+        {
+         "speaker": "Judge",
+         "text": "H-Have you been exaggerating your height, young lady?!"
+        },
+        {
+         "speaker": "Pearl",
+         "text": "Ooooooh... This is so embarassing. I was shocked to learn that I was shorter than a fourteen-year-old. So yes, I exaggerated my height."
+        },
+        {
+         "speaker": "Judge",
+         "text": "You mustn't lie in the Hall of Justice. If this were a real trial, you could be charged with the crime of perjury."
+        },
+        {
+         "speaker": "Pearl",
+         "text": "Ooh... Can't a girl dream a little?"
+        },
+        {
+         "speaker": "Ahlbi",
+         "text": "Three inches is more than \"a little\"..."
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "(Still... If it's just a matter of a few inches, then maybe...)"
+        },
+        {
+         "speaker": "Edgeworth",
+         "text": "You've made quite the blunder, Mr. Wright... ...though it seems you're still oblivious to this little fact. Allow me to enlighten you: The evidence you presented contradicts with your own claim."
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "It does?"
+        },
+        {
+         "speaker": "Edegworth",
+         "text": "Yes, look closely at this scroll. It includes a photo of Princess Rayfa, but the young lady on the witness stand... ...looks nothing like her."
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "Urk! (I should've known he'd point that out!)"
+        },
+        {
+         "speaker": "Rebel",
+         "text": "Hmm, you're right. The girl on the stand doesn't have tattoos on her face."
+        },
+        {
+         "speaker": "Edgeworth",
+         "text": "Need I say any more? The claim that the young lady on the stand is Princess Rayfa doesn't hold water."
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "......... (What are you doing, Edgeworth? Can't you see we're trying our hardest to buy some time here?! Why do you have to be so contrary at a time like this?!)"
+        },
+        {
+         "speaker": "Judge",
+         "text": "Well, Mr. Wright? Would you care to respond?"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "(*sigh* Now what?)"
+        },
+        {
+         "speaker": "Maya",
+         "text": "Nick, I think you know what you have to do. Bluff like you've never bluffed before! We've gotta keep this trial going any way we can!"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "E-Easier said than done. Umm... The defense is sticking to its claim that the girl on the stand is Princess Rayfa!"
+        },
+        {
+         "speaker": "Edgeworth",
+         "text": "...Very well, Mr. Wright. Then please tell this court on what you're basing this claim."
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "Oh, uh... The girl in this photo isn't actually the princess."
+        },
+        {
+         "speaker": "Judge",
+         "text": "Hmm... Very well, then... Who is the girl in the picture?"
+        },
+        {
+         "choices": [
+          {
+           "label": "Her identical twin",
+           "dialogue": [
+            {
+             "speaker": "Phoenix",
+             "text": "The girl in the picture is... ...Princess Rayfa's identical twin!"
+            },
+            {
+             "speaker": "Judge",
+             "text": "...But they look nothing alike."
+            },
+            {
+             "speaker": "Edgeworth",
+             "text": "If they were identical twins... ...Pearls would not have to work so hard to claim to be Princess Rayfa. After all, the very definition of identical twins is a pair of siblings who look exactly alike."
+            },
+            {
+             "speaker": "Phoenix",
+             "text": "...Ah, a very good point."
+            },
+            {
+             "speaker": "Judge",
+             "text": "Your assertion, on the other hand, was a very bad one."
+            },
+            {
+             "speaker": "Phoenix",
+             "text": "P-Please! Can I try that one again?"
+            },
+            {
+             "note": "Leads back to: \"Who is the girl in the picture?\"",
+             "action": {
+              "type": "goto",
+              "target": "Who is the girl in the picture?"
+             }
+            }
+           ],
+           "penalty": false
+          },
+          {
+           "label": "Her long-lost sister",
+           "dialogue": [
+            {
+             "speaker": "Phoenix",
+             "text": "The girl in the picture is Princess Rayfa's long-lost sister."
+            },
+            {
+             "speaker": "Judge",
+             "text": "Long-lost... sister?"
+            },
+            {
+             "speaker": "Phoenix",
+             "text": "Yes, the girl on the stand was abducted at an early age, so they grew up separately. And that's why the one who remained had to serve as the royal priestess. That's the honest truth."
+            },
+            {
+             "speaker": "Judge",
+             "text": "I'd think that a royal abduction such as that would have shaken the entire kingdom. But I do not recall ever hearing of such an event."
+            },
+            {
+             "speaker": "Phoenix",
+             "text": ".........Ha ha ha. Yeah, it's a pretty big stretch, isn't it?"
+            },
+            {
+             "speaker": "Judge",
+             "text": "...Well, it's no stretch to say this penalty is well-deserved."
+            },
+            {
+             "speaker": "Phoenix",
+             "text": "...Urk. Let me try that again."
+            },
+            {
+             "note": "Leads back to: \"Who is the girl in the picture?\"",
+             "action": {
+              "type": "goto",
+              "target": "Who is the girl in the picture?"
+             }
+            }
+           ],
+           "penalty": true
+          },
+          {
+           "label": "Her body double",
+           "dialogue": [
+            {
+             "note": "Leads to: \"The girl in the picture has been posing as the princess for public appearances.\"",
+             "action": {
+              "type": "goto",
+              "target": "The girl in the picture has been posing as the princess for public appearances."
+             }
+            }
+           ],
+           "penalty": false
+          }
+         ]
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "The girl in the picture has been posing as the princess for public appearances. But she is merely her body double."
+        },
+        {
+         "speaker": "Judge",
+         "text": ".........Come again? ...I think you had better explain yourself, Mr. Wright."
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "What? Haven't you ever heard of a body double? They stand in for important figures during public appearances. Using one is a way to protect the real person from assassination attempts and the such."
+        },
+        {
+         "speaker": "Judge",
+         "text": "Yes... I know the function of a body double."
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "Look, what I'm saying is, the girl on the stand is the actual, real Princess Rayfa!"
+        },
+        {
+         "speaker": "Judge",
+         "text": "Wh-Wh-Whaaaaaat?! ...Are you mad? That is just not possible!"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "You may not believe it, but it's the honest truth. Her body double has been appearing in her stead while she lived in safety in America. And that is why the truth was never revealed until just now!"
+        },
+        {
+         "speaker": "Maya",
+         "text": "Whoa, really?! Is this true, Pearly?!"
+        },
+        {
+         "speaker": "Pearl",
+         "text": "Y-Y-Yes! Of course it is! I've just kept it a secret all this time!"
+        },
+        {
+         "speaker": "Edgeworth",
+         "text": "You've really crossed the line this time, Mr. Wright!"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "If you don't believe it, prove me wrong. ...With evidence, of course."
+        },
+        {
+         "speaker": "Edgeworth",
+         "text": "...Ngrk. Who would've thought to prepare evidence against such an idiotic claim?!"
+        },
+        {
+         "speaker": "Ahlbi",
+         "text": "Hold it!"
+        },
+        {
+         "speaker": "Ahlbi",
+         "text": "I'm sorry, Mr. Wright, but if you won't admit you're wrong, then you leave me no choice!"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "...!"
+        },
+        {
+         "speaker": "Ahlbi",
+         "text": "The girl in the photo has the facial tattoos that identify her as a princess. All the royals have tattoos like that. But look at Miss Pearl. She doesn't have a single tattoo on her face!"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "Umm... Th-That's because it would give away the fact that she's the real deal."
+        },
+        {
+         "speaker": "Ahlbi",
+         "text": "Then you've got no way to prove she's royalty, do you?! And if you've got nothing that can prove that... ...then you can't prove that she's the royal priestess, either!!!"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": ".....................N... NOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO\n\nOOOOOOOOOOOOOOOOOOOOOOOOOOOOO! (Ahlbi's just crushed my entire argument!)"
+        },
+        {
+         "speaker": "Maya",
+         "text": "Going beyond the call of duty to protect a customer... He's a real professional, all right."
+        },
+        {
+         "speaker": "Edgeworth",
+         "text": "That was a fine counterargument, Ahlbi. Now, if you would please add it to your testimony."
+        },
+        {
+         "note": "Changes statement from \"The real princess is taller and more slender. In fact, I'd say she's about 5'7\" tall!\" to \"There's no way this imposter can prove her royal lineage.\"",
+         "action": {
+          "replace": [
+           {
+            "from": 6,
+            "to": 7
+           }
+          ],
+          "type": "testimony_change"
+         }
+        }
+       ],
+       "correct": false,
+       "progress": true,
+       "items": [
+        "Scroll"
+       ]
+      }
+     ],
+     "other": [],
+     "hidden": true,
+     "replaces": 5
+    },
+    {
+     "index": 7,
+     "speaker": "Ahlbi",
+     "text": "There's no way this imposter can prove her royal lineage.",
+     "press": [
+      {
+       "label": "Press",
+       "dialogue": [
+        {
+         "speaker": "Phoenix",
+         "text": "Hold it!"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "Royal lineage, huh..."
+        },
+        {
+         "speaker": "Ahlbi",
+         "text": "That's right. The royal bloodline goes all the way back to the great Holy Mother! All of Her Holiness's descendants are royalty. That's why only members of the royal family are able to channel spirits!"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "Does that mean that the spirit mediums of Kurain Village are of the same bloodline?"
+        },
+        {
+         "speaker": "Maya",
+         "text": "Hmm, I wonder... I guess it's possible. It'd be neat of Pearly and I were descendants of the Holy Mother, too."
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "(...Now to return to chipping away at Ahlbi's testimony any way I can.)"
+        }
+       ],
+       "solves": false
+      }
+     ],
+     "present": [
+      {
+       "label": "Present Article on Channeling",
+       "dialogue": [
+        {
+         "speaker": "Phoenix",
+         "text": "Objection!"
+        },
+        {
+         "note": "Leads to: \"You said I've got no way to prove she's royalty, right?\"",
+         "action": {
+          "type": "solve",
+          "target": "You said I've got no way to prove she's royalty, right?"
+         }
+        }
+       ],
+       "correct": true,
+       "progress": false,
+       "items": [
+        "Article on Channeling"
+       ]
+      }
+     ],
+     "other": [],
+     "hidden": true,
+     "replaces": 6
+    }
+   ],
+   "lead_in": [
+    {
+     "speaker": "Judge",
+     "text": "Hmm... I must say, this is the most confused and absurd testimony I have ever heard."
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "(Pearls isn't fooling anyone... I'm afraid this is going to end before it begins.)"
+    },
+    {
+     "speaker": "Judge",
+     "text": "The defense may now cross-examine the witnesses."
+    }
+   ],
+   "pre_testimony": [
+    {
+     "speaker": "???",
+     "text": "...Heh heh heh. The security here's a joke. All I had to do was disguise myself as the bailiff and waltz right in!"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "Huh?"
+    },
+    {
+     "speaker": "???",
+     "text": "Nobody move, if ya know what's good for ya! I'm giving the orders now... got it?!"
+    },
+    {
+     "speaker": "Judge",
+     "text": "............Y-... YIIIIIIIIIKES!"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "Hold it!"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "Wh-What do you think you're doing?!"
+    },
+    {
+     "note": "*BANG*"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "AAAH! (He's not kidding around!)"
+    },
+    {
+     "speaker": "???",
+     "text": "I SAID, nobody move! .........I'm here to protest the perverted state of our kingdom's judicial system. But you people'll probably call me a terrorist or something."
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "A t-t-terrorist?"
+    },
+    {
+     "speaker": "Judge",
+     "text": "Oh, my... Are you one of those rebels?!"
+    },
+    {
+     "speaker": "Edgeworth",
+     "text": "........."
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "(What's going on here?)"
+    },
+    {
+     "speaker": "Maya",
+     "text": ".........G-Get ready, Nick. Here we go."
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "I-I don't think I'm ready for this..."
+    },
+    {
+     "speaker": "Edgeworth",
+     "text": "...So tell me, terrorist, what are your demands?"
+    },
+    {
+     "speaker": "Rebel",
+     "text": "It's simple. I want the royal priestess, Rayfa Padma Khura'in... ...handed over to me immediately!"
+    },
+    {
+     "speaker": "Judge",
+     "text": "WHAAAT?!"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "P-Princess Rayfa...? What do you want with her?"
+    },
+    {
+     "speaker": "Rebel",
+     "text": "Her Divination Séances! They're the root cause of our judicial system's perversion! So I'm sure you understand what needs to be done to save our kingdom..."
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "...*gulp* (This is going south fast.)"
+    },
+    {
+     "speaker": "Rebel",
+     "text": "Now, bring me the royal priestess or else!"
+    },
+    {
+     "speaker": "Edgeworth",
+     "text": "Objection!"
+    },
+    {
+     "speaker": "Edgeworth",
+     "text": "Hmph! As if we would kowtow to the likes of you!"
+    },
+    {
+     "speaker": "Judge",
+     "text": "B-But Prosecutor Edgeworth... If we do not comply, we endanger the lives of everyone here in this courtroom."
+    },
+    {
+     "speaker": "Edgeworth",
+     "text": "Even so, we cannot simply hand over the princess without a fight. She is the future queen of this kingdom. That cannot be allowed to stand! I, for one, am ready to battle this terrorist... whatever the cost!"
+    },
+    {
+     "speaker": "Judge",
+     "text": "Hmm... You make a good case, but..."
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "(I hope you have some sort of plan for defeating him, Edgeworth, because I don't...) So... What are we going to do?"
+    },
+    {
+     "speaker": "Rebel",
+     "text": "You will hand over the royal priestess, now!"
+    },
+    {
+     "speaker": "???",
+     "text": "Hold it!"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "(Pearls...?)"
+    },
+    {
+     "speaker": "Judge",
+     "text": "And you are...?"
+    },
+    {
+     "speaker": "Pearl",
+     "text": ".........I-I... ...I am Princess Rayfa! Now, take me away if you must, Mr. Terrorist!"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": ".........Huh?"
+    },
+    {
+     "speaker": "Rebel",
+     "text": "What's going on here?"
+    },
+    {
+     "speaker": "Maya",
+     "text": "N-Nick! What is Pearly doing?! It looks like she's trying to save Princess Rayfa by taking her place!"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "P-Pearls, what do you think you're doing...?"
+    },
+    {
+     "speaker": "Pearl",
+     "text": "Mr. Nick! .................."
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "! (I get it now. We can't turn Princess Rayfa over to this terrorist... ...but we also can't let anyone here come to harm. That's why Pearls is pretending to be the princess. Could this be her bid to buy us some time?)"
+    },
+    {
+     "speaker": "Judge",
+     "text": "I'm sorry, but... YOU are Princess Rayfa? I was about to say I hardly recognize you, but... ...I do not recognize you in the least! Who on earth are you?!"
+    },
+    {
+     "speaker": "Pearl",
+     "text": "As I said, I'm Princess Rayfa! Take me away, Mr. Terrorist. Then you'll let everyone go, right?"
+    },
+    {
+     "speaker": "Rebel",
+     "text": "Yes, b-but..."
+    },
+    {
+     "speaker": "Edgeworth",
+     "text": "Your Magistry. What is going on here?"
+    },
+    {
+     "speaker": "Judge",
+     "text": "Well, umm... I haven't the foggiest."
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "(Hmm... Maybe I can spell it out with some hand signals... Come on, Edgeworth... Work with me here! We need to buy ourselves some time!)"
+    },
+    {
+     "speaker": "Edgeworth",
+     "text": ".........Mr. Wright. Now is really not the time for your shenanigans."
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "(Argh! How can one person be so dense!) Th-The young lady there... She speaks the truth!"
+    },
+    {
+     "speaker": "Rebel",
+     "text": "So this little lady really is Princess Rayfa? I don't know... She looks different from that picture I saw. Then again, she looks about the right age and height... Hmm..."
+    },
+    {
+     "speaker": "???",
+     "text": "Objection!"
+    },
+    {
+     "speaker": "Ahlbi",
+     "text": "Now hold on just a minute!"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "A-Ahlbi? What are YOU doing up there...?"
+    },
+    {
+     "speaker": "Ahlbi",
+     "text": "This girl's not the royal priestess, I tell you!"
+    },
+    {
+     "speaker": "Judge",
+     "text": "And just what is your business here?"
+    },
+    {
+     "speaker": "Ahlbi",
+     "text": "I-I-I'm Miss Pearl's tour guide! As such, I can't allow anything bad to happen to her! She's a valued customer! So I beg of you, Your Magistry... allow me to explaaaaaain!!!"
+    },
+    {
+     "speaker": "Judge",
+     "text": "Explain...? Oh, you mean you wish to testify? Hmm... What do you think Prosecutor Edgeworth? It has been one unexpected turn after another today, and I'm at a loss for what to do."
+    },
+    {
+     "speaker": "Edgeworth",
+     "text": ".........I'm afraid we have no choice. We must resolve the issue at hand, immediately. We must determine whether or not this young lady really is Princess Rayfa."
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "What? (But when the truth comes out, the terrorist will demand we turn over the real princess!)"
+    },
+    {
+     "speaker": "Edgeworth",
+     "text": "...I'm warning you now, Mr. Wright. I have no intention of playing along with your silly games. This ridiculous farce ends now."
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "(I guess one man really CAN be that dense...)"
+    },
+    {
+     "speaker": "Judge",
+     "text": "Hmm... Very well. Let us... umm... Let us have the tour guide and the self-proclaimed princess testify."
+    }
+   ],
+   "resolution": [
+    {
+     "speaker": "Phoenix",
+     "text": "You said I've got no way to prove she's royalty, right? Well, actually, that's not true -- because I've got a piece of conclusive evidence right here."
+    },
+    {
+     "speaker": "Ahlbi",
+     "text": "You do?!"
+    },
+    {
+     "speaker": "Edgeworth",
+     "text": "What did you just say?"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "It's written right here in this scroll. It basically says that the ability to channel spirits is proof of royalty in this kingdom."
+    },
+    {
+     "speaker": "Edgeworth",
+     "text": "...Ah."
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "But the girl in the picture is incapable of channeling spirits. I believe you are aware of this, are you not, Your Magistry?"
+    },
+    {
+     "speaker": "Judge",
+     "text": "Wh-Why, yes... The royal priestess is only capable of performing the Divination Séance as of yet."
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "Because she's only a body double, after all. But the real Princess Rayfa -- or the girl known as Pearl Fey... ...is very much capable of channeling spirits."
+    },
+    {
+     "speaker": "Judge",
+     "text": "She is?!"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "Yes! And there is no greater proof than that that she has royal blood in her veins!"
+    },
+    {
+     "speaker": "Judge",
+     "text": "I-Is this true, Mr. Wright?"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "Of course, Your Magistry. Pearls. Can you prove you're royalty by channeling someone's spirit?"
+    },
+    {
+     "speaker": "Pearl",
+     "text": "Y-Yes... but who should I channel?"
+    },
+    {
+     "speaker": "Judge",
+     "text": "......How about my father? He was the presiding judge before me. I have a portrait of him hanging in my office. I'll have the bailiff fetch it at once."
+    }
+   ]
+  }
+ ]
+}

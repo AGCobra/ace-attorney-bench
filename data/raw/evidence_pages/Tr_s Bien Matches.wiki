@@ -1,0 +1,18 @@
+{{EvidenceInfo
+|name        = Trés Bien matches
+|image       = Matchbook.png
+|description = Matches used for advertising. Found lying in [[Tender Lender]].
+|type        = Other
+|obtained    = Found at [[Tender Lender]].
+|episode     = ''[[Recipe for Turnabout]]''
+}}
+A box of '''[[Trés Bien]] matches''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Recipe for Turnabout|the murder]] of [[Glen Elg]].
+
+==A clue==
+:''Main article: [[Recipe for Turnabout]]''
+Intended for use as an advertisement for [[Jean Armstrong]]'s [[France|French]] restaurant Trés Bien, Wright found one such box at [[Tender Lender]], a loan company owned by [[Furio Tigre]]. Their presence created a link between the two locations, thereby allowing Wright to discover that Armstrong owed Tigre a lot of money, and thus had been forced into helping the loan shark cover up Elg's murder.
+
+{{Stub}}
+{{EvidenceNavBoxT&T}}
+[[Category:Evidence|Tres Bien Matches]]
+[[Category:Phoenix Wright: Ace Attorney - Trials and Tribulations]]

@@ -1,0 +1,17 @@
+{{EvidenceInfo
+|name        = Bloody Writing Analysis
+|image       = Bloody Writing Analysis.png
+|description = A report that proves that the writing was done in [[Candice Arme|Detective Arme]]'s blood.
+|episode     = ''[[Turnabout Countdown]]''
+}}
+An '''analysis of bloody writing''' found underneath a [[Bomb Transport Case|bomb transport case]] found in the ruins of [[Courtroom No. 4]] was a piece of evidence in the [[trial]] of [[Juniper Woods]] for the bombing of the aforementioned courtroom, [[Turnabout Countdown|the murder]] of [[Candice Arme]], and the assault of [[Apollo Justice]].
+
+Although the blood used to create the message was initially believed to belong to Apollo Justice, the analysis revealed that the majority of it actually belonged to Candice Arme.
+
+==Contents==
+{{Quote||DNA analysis definitively proves the blood of the writing to be that of the victim, Candice Arme, age 27. <br> <br> However, the lines that were added after were found to be written in the blood of Apollo Justice, age 23.}}
+
+{{Stub}}
+{{EvidenceNavBoxDD}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Dual Destinies]]

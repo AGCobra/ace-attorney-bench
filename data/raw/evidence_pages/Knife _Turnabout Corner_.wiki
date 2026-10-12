@@ -1,0 +1,22 @@
+:''This article is about the piece of evidence in ''[[Turnabout Corner]]''. For other pieces of evidence with the same name, see [[Knife (disambiguation)]].''
+{{EvidenceInfo
+|name        = Knife
+|image       = Wocky's shiv HD.png
+|description = Also known as a "shiv". Found at [[People Park|the crime scene]] bearing [[Wocky Kitaki|Wocky]]'s prints.
+|type        = Evidence
+|obtained    = Retrieved from [[People Park]].
+|episode     = ''[[Turnabout Corner]]''
+}}
+A '''knife''' was a piece of evidence in [[Apollo Justice]]'s [[investigation]] into [[Turnabout Corner|the murder]] of [[Pal Meraktis]].
+
+== Pal Meraktis's murder ==
+:''Main article: [[Turnabout Corner]]''
+[[File:Wocky's shiv.png|thumb|left]]
+The shiv was found stuck in the ground right by Meraktis's body. It was later dusted for prints by Justice with help from [[Ema Skye]], and confirmed to have been handled by Wocky, the defendant. It was then added to the court record. Afterwards, it would be revealed in court that Wocky had been seen throwing the shiv by [[Wesley Stickler]].
+
+It was later used to get information about what Wocky did on the night of the crime.
+
+{{Stub}}
+{{EvidenceNavBoxAJ}}
+[[Category:Evidence]]
+[[Category:Apollo Justice: Ace Attorney]]

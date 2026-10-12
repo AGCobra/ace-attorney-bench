@@ -1,0 +1,18 @@
+{{EvidenceInfo
+|name        = Spy camera
+|image       = Spy Camera.png
+|description = Set to record [[Juan Corrida|the victim]]'s [[Corrida's hotel room|room]] from 8 PM for 1 hour. Was running at time of murder.
+|type        = Evidence
+|obtained    = Retrieved from [[Juan Corrida|Corrida]]'s [[Corrida's hotel room|Hotel Room]].
+|episode     = ''[[Farewell, My Turnabout]]''
+}}
+A '''spy camera''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Farewell, My Turnabout|the murder]] of [[Juan Corrida]].
+
+==Rival surveillance==
+{{Main article|Farewell, My Turnabout}}
+The spy camera was found by Wright inside a [[Stuffed Bear|stuffed bear]] that Corrida had received as a gift. After some investigation by Detective [[Dick Gumshoe]], it was discovered that [[Matt Engarde]] had bought the camera, and Wright used it as evidence to break Engarde's [[Psyche-Lock]]s. During Engarde's trial for Corrida's murder, the camera was used to prove, along with a [[transmitter]] and the bear, that Engarde knew about the supposed [[Celeste's Suicide Note|suicide note]] left by [[Celeste Inpax]]. Later, it was revealed that the footage recorded by this camera was on a [[Video Tape (Farewell, My Turnabout)|video tape]] in the possession of [[Shelly de Killer]]; said footage consisted of de Killer killing Corrida, with the assassin being unaware that he was being recorded by Engarde with the intent of blackmailing him. However, Wright was able to reveal this in court, causing de Killer to break his contract with Engarde and make him his next target.
+
+{{EvidenceNavBoxJFA}}
+
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Justice for All]]

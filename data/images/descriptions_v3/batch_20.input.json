@@ -1,0 +1,170 @@
+[
+ {
+  "file": "Gregcrimescene.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Gregcrimescene-f6eeef5c.png",
+  "size": "1920x1080",
+  "tiles": [
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Gregcrimescene-f6eeef5c/r1c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Gregcrimescene-f6eeef5c/r1c2.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Gregcrimescene-f6eeef5c/r2c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Gregcrimescene-f6eeef5c/r2c2.png"
+  ],
+  "role": [
+   "evidence detail (what the Check screen shows)"
+  ],
+  "court_record_item": [
+   "DL-6 Incident Photo"
+  ],
+  "game": [
+   "Phoenix Wright: Ace Attorney"
+  ],
+  "candidates": []
+ },
+ {
+  "file": "Unstable Jar (English Trilogy) 1.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Unstable_Jar_English_Trilogy_1-8e36533c.png",
+  "size": "1920x1080",
+  "tiles": [
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Unstable_Jar_English_Trilogy_1-8e36533c/r1c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Unstable_Jar_English_Trilogy_1-8e36533c/r1c2.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Unstable_Jar_English_Trilogy_1-8e36533c/r2c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Unstable_Jar_English_Trilogy_1-8e36533c/r2c2.png"
+  ],
+  "role": [
+   "evidence detail (what the Check screen shows)"
+  ],
+  "court_record_item": [
+   "Unstable Jar"
+  ],
+  "game": [
+   "Phoenix Wright: Ace Attorney"
+  ],
+  "candidates": []
+ },
+ {
+  "file": "GuiltyPhoto.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/GuiltyPhoto-fe4bcc24.png",
+  "size": "1920x1080",
+  "tiles": [
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/GuiltyPhoto-fe4bcc24/r1c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/GuiltyPhoto-fe4bcc24/r1c2.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/GuiltyPhoto-fe4bcc24/r2c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/GuiltyPhoto-fe4bcc24/r2c2.png"
+  ],
+  "role": [
+   "evidence detail (what the Check screen shows)"
+  ],
+  "court_record_item": [
+   "Crime Photo"
+  ],
+  "game": [
+   "Trials and Tribulations"
+  ],
+  "candidates": []
+ },
+ {
+  "file": "Unstable Jar (English Trilogy) 2.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Unstable_Jar_English_Trilogy_2-21ddcfb2.png",
+  "size": "1920x1080",
+  "tiles": [
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Unstable_Jar_English_Trilogy_2-21ddcfb2/r1c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Unstable_Jar_English_Trilogy_2-21ddcfb2/r1c2.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Unstable_Jar_English_Trilogy_2-21ddcfb2/r2c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Unstable_Jar_English_Trilogy_2-21ddcfb2/r2c2.png"
+  ],
+  "role": [
+   "evidence detail (what the Check screen shows)"
+  ],
+  "court_record_item": [
+   "Unstable Jar"
+  ],
+  "game": [
+   "Phoenix Wright: Ace Attorney"
+  ],
+  "candidates": []
+ },
+ {
+  "file": "Hallway Samurai.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Hallway_Samurai-d7a91790.png",
+  "size": "1920x1080",
+  "tiles": [
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Hallway_Samurai-d7a91790/r1c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Hallway_Samurai-d7a91790/r1c2.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Hallway_Samurai-d7a91790/r2c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Hallway_Samurai-d7a91790/r2c2.png"
+  ],
+  "role": [
+   "evidence detail (what the Check screen shows)"
+  ],
+  "court_record_item": [
+   "Lotta's Photo"
+  ],
+  "game": [
+   "Justice for All"
+  ],
+  "candidates": []
+ },
+ {
+  "file": "Shin Mitsurugi.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Shin_Mitsurugi-e98aad9c.png",
+  "size": "1920x1080",
+  "tiles": [
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Shin_Mitsurugi-e98aad9c/r1c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Shin_Mitsurugi-e98aad9c/r1c2.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Shin_Mitsurugi-e98aad9c/r2c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Shin_Mitsurugi-e98aad9c/r2c2.png"
+  ],
+  "role": [
+   "evidence detail (what the Check screen shows)"
+  ],
+  "court_record_item": [
+   "DL-6 Incident Photo"
+  ],
+  "game": [
+   "Phoenix Wright: Ace Attorney"
+  ],
+  "candidates": []
+ },
+ {
+  "file": "Larry's Bridge Sketch.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Larry_s_Bridge_Sketch-1f1aef23.png",
+  "size": "1920x1080",
+  "tiles": [
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Larry_s_Bridge_Sketch-1f1aef23/r1c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Larry_s_Bridge_Sketch-1f1aef23/r1c2.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Larry_s_Bridge_Sketch-1f1aef23/r2c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Larry_s_Bridge_Sketch-1f1aef23/r2c2.png"
+  ],
+  "role": [
+   "evidence detail (what the Check screen shows)"
+  ],
+  "court_record_item": [
+   "Larry's Sketch"
+  ],
+  "game": [
+   "Trials and Tribulations"
+  ],
+  "candidates": []
+ },
+ {
+  "file": "The Magician's Grand Prix.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/The_Magician_s_Grand_Prix-0aa81d7d.png",
+  "size": "1920x1080",
+  "tiles": [
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/The_Magician_s_Grand_Prix-0aa81d7d/r1c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/The_Magician_s_Grand_Prix-0aa81d7d/r1c2.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/The_Magician_s_Grand_Prix-0aa81d7d/r2c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/The_Magician_s_Grand_Prix-0aa81d7d/r2c2.png"
+  ],
+  "role": [
+   "evidence detail (what the Check screen shows)"
+  ],
+  "court_record_item": [
+   "Grand Prix Photo"
+  ],
+  "game": [
+   "Justice for All"
+  ],
+  "candidates": []
+ }
+]

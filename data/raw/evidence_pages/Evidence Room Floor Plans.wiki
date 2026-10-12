@@ -1,0 +1,23 @@
+{{EvidenceInfo
+|name        = Evidence room floor plans
+|image       = Generic Photo.png
+|description = Scene of the stabbing of a detective at the [[Police department|P.D.]] Click [[Media:Evidenceroomfloorplans.PNG|here]] for details.
+|type        = Maps
+|obtained    = Received from Detective [[Dick Gumshoe]].
+|episode     = ''[[Rise from the Ashes]]''
+}}
+The '''floor plans for the [[evidence room]]''' at the [[police department]] was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Rise from the Ashes|the murder]] of [[Bruce Goodman]].
+
+== Goodman's murder ==
+:''Main article: [[Rise from the Ashes]]''
+Wright received a copy of the floor plans from Detective [[Dick Gumshoe]] after entering.
+
+==Contents==
+<gallery>
+Evidenceroomfloorplans.PNG
+</gallery>
+
+{{Stub}}
+{{EvidenceNavBoxPW}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney]]

@@ -1,0 +1,117 @@
+[
+ {
+  "file": "Snow and lantern.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Snow_and_lantern-b602dcb8.png",
+  "size": "2120x1280",
+  "tiles": [
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Snow_and_lantern-b602dcb8/r1c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Snow_and_lantern-b602dcb8/r1c2.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Snow_and_lantern-b602dcb8/r1c3.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Snow_and_lantern-b602dcb8/r2c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Snow_and_lantern-b602dcb8/r2c2.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Snow_and_lantern-b602dcb8/r2c3.png"
+  ],
+  "role": [
+   "evidence detail (what the Check screen shows)"
+  ],
+  "court_record_item": [
+   "Inner Sanctum Photo"
+  ],
+  "game": [
+   "Spirit of Justice"
+  ],
+  "candidates": []
+ },
+ {
+  "file": "Ahlbi's photo.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Ahlbi_s_photo-f0899c07.png",
+  "size": "2120x1280",
+  "tiles": [
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Ahlbi_s_photo-f0899c07/r1c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Ahlbi_s_photo-f0899c07/r1c2.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Ahlbi_s_photo-f0899c07/r1c3.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Ahlbi_s_photo-f0899c07/r2c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Ahlbi_s_photo-f0899c07/r2c2.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Ahlbi_s_photo-f0899c07/r2c3.png"
+  ],
+  "role": [
+   "evidence detail (what the Check screen shows)"
+  ],
+  "court_record_item": [
+   "Channeling Photo"
+  ],
+  "game": [
+   "Spirit of Justice"
+  ],
+  "candidates": []
+ },
+ {
+  "file": "Ninetails 6.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Ninetails_6-421e33b2.png",
+  "size": "2120x1280",
+  "tiles": [
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Ninetails_6-421e33b2/r1c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Ninetails_6-421e33b2/r1c2.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Ninetails_6-421e33b2/r1c3.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Ninetails_6-421e33b2/r2c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Ninetails_6-421e33b2/r2c2.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Ninetails_6-421e33b2/r2c3.png"
+  ],
+  "role": [
+   "evidence detail (what the Check screen shows)"
+  ],
+  "court_record_item": [
+   "Amazing Nine-Tails Glossy"
+  ],
+  "game": [
+   "Dual Destinies"
+  ],
+  "candidates": []
+ },
+ {
+  "file": "Ingadedrip.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Ingadedrip-996bcf98.png",
+  "size": "2120x1280",
+  "tiles": [
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Ingadedrip-996bcf98/r1c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Ingadedrip-996bcf98/r1c2.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Ingadedrip-996bcf98/r1c3.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Ingadedrip-996bcf98/r2c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Ingadedrip-996bcf98/r2c2.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Ingadedrip-996bcf98/r2c3.png"
+  ],
+  "role": [
+   "evidence detail (what the Check screen shows)"
+  ],
+  "court_record_item": [
+   "Tomb Crime Photo"
+  ],
+  "game": [
+   "Spirit of Justice"
+  ],
+  "candidates": []
+ },
+ {
+  "file": "Turnabout Ritual.jpg",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Turnabout_Ritual-8ad66980.png",
+  "size": "2120x1280",
+  "tiles": [
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Turnabout_Ritual-8ad66980/r1c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Turnabout_Ritual-8ad66980/r1c2.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Turnabout_Ritual-8ad66980/r1c3.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Turnabout_Ritual-8ad66980/r2c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Turnabout_Ritual-8ad66980/r2c2.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Turnabout_Ritual-8ad66980/r2c3.png"
+  ],
+  "role": [
+   "evidence detail (what the Check screen shows)"
+  ],
+  "court_record_item": [
+   "Inner Sanctum Photo"
+  ],
+  "game": [
+   "Spirit of Justice"
+  ],
+  "candidates": []
+ }
+]

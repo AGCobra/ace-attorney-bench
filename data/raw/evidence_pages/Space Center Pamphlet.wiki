@@ -1,0 +1,12 @@
+{{EvidenceInfo
+|name        = Space Center pamphlet
+|image       = Space Center Pamphlet.png
+|description = A pamphlet for visitors to [[Cosmos Space Center|the Space Center]]. It includes a diagram of [[Boarding Lounge 1|the boarding lounge]]. <br> ↳ It includes a diagram of the boarding lounge and a cross-section view of the Space Center. (3 pages.) <br> (''[[The Cosmic Turnabout]]'') <hr/> It includes a diagram of [[Boarding Lounge 1|the boarding lounge]] and a cross-section view of [[Cosmos Space Center|the Space Center]]. (3 pages.) <br> (''[[Turnabout for Tomorrow]]'')
+|episode     = ''[[The Cosmic Turnabout]]'' <br> ''[[Turnabout for Tomorrow]]''
+}}
+A '''[[Cosmos Space Center]] pamphlet''' was a piece of evidence in [[Apollo Justice]] and [[Phoenix Wright]]'s [[investigation]] into [[The Cosmic Turnabout|the]] [[Turnabout for Tomorrow|murders]] of [[Clay Terran]] and [[Metis Cykes]].
+
+{{Stub}}
+{{EvidenceNavBoxDD}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Dual Destinies]]

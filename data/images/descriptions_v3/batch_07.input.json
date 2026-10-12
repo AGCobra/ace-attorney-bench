@@ -1,0 +1,66 @@
+[
+ {
+  "file": "Amaraisgaran.jpg",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Amaraisgaran-14536255.png",
+  "size": "4240x2560",
+  "tiles": [
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Amaraisgaran-14536255/r1c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Amaraisgaran-14536255/r1c2.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Amaraisgaran-14536255/r1c3.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Amaraisgaran-14536255/r1c4.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Amaraisgaran-14536255/r1c5.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Amaraisgaran-14536255/r2c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Amaraisgaran-14536255/r2c2.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Amaraisgaran-14536255/r2c3.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Amaraisgaran-14536255/r2c4.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Amaraisgaran-14536255/r2c5.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Amaraisgaran-14536255/r3c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Amaraisgaran-14536255/r3c2.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Amaraisgaran-14536255/r3c3.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Amaraisgaran-14536255/r3c4.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Amaraisgaran-14536255/r3c5.png"
+  ],
+  "role": [
+   "evidence detail (what the Check screen shows)"
+  ],
+  "court_record_item": [
+   "Channeling Photo"
+  ],
+  "game": [
+   "Spirit of Justice"
+  ],
+  "candidates": []
+ },
+ {
+  "file": "Dead Rohl.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Dead_Rohl-0b9fca9d.png",
+  "size": "4240x2560",
+  "tiles": [
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Dead_Rohl-0b9fca9d/r1c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Dead_Rohl-0b9fca9d/r1c2.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Dead_Rohl-0b9fca9d/r1c3.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Dead_Rohl-0b9fca9d/r1c4.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Dead_Rohl-0b9fca9d/r1c5.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Dead_Rohl-0b9fca9d/r2c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Dead_Rohl-0b9fca9d/r2c2.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Dead_Rohl-0b9fca9d/r2c3.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Dead_Rohl-0b9fca9d/r2c4.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Dead_Rohl-0b9fca9d/r2c5.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Dead_Rohl-0b9fca9d/r3c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Dead_Rohl-0b9fca9d/r3c2.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Dead_Rohl-0b9fca9d/r3c3.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Dead_Rohl-0b9fca9d/r3c4.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Dead_Rohl-0b9fca9d/r3c5.png"
+  ],
+  "role": [
+   "evidence detail (what the Check screen shows)"
+  ],
+  "court_record_item": [
+   "Crime Photo"
+  ],
+  "game": [
+   "Spirit of Justice"
+  ],
+  "candidates": []
+ }
+]

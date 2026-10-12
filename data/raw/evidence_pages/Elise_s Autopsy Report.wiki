@@ -1,0 +1,20 @@
+{{EvidenceInfo
+|name        = Elise's autopsy report
+|image       = Autopsy report.png
+|description = Time: 10 - 11 PM. Cause: loss of blood from stab in back. Body fell 10 ft. after death.
+|type        = Reports
+|obtained    = Received from [[Dick Gumshoe|Detective Gumshoe]].
+|episode     = ''[[Bridge to the Turnabout]]''
+}}
+'''[[Elise Deauxnim]]'s [[autopsy report]]''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Bridge to the Turnabout|Deauxnim's murder]].
+
+==Role in Iris' trial==
+{{Main article|Bridge to the Turnabout}}
+In his role as acting defense attorney while [[Phoenix Wright]] was recovering in hospital, [[Miles Edgeworth]] was given this report by Detective [[Dick Gumshoe]]. He would eventually use it in court to prove that the injuries sustained to Deauxnim's body, which were consistent with falling from a height, had occurred post-mortem. After Wright took over, he would later use the autopsy report to prove that Deauxnim could not have been stabbed with her back to the [[Inner Temple]] [[garden]]'s [[Stone Lantern|stone lantern]].
+
+{{Stub}}
+{{EvidenceNavBoxT&T}}
+
+[[Category:Evidence]]
+[[Category:Autopsy reports]]
+[[Category:Phoenix Wright: Ace Attorney - Trials and Tribulations]]

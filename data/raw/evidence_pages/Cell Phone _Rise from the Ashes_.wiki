@@ -1,0 +1,20 @@
+:''This article is about the piece of evidence initially labeled as "Cell Phone" in ''[[Rise from the Ashes]]''. For other pieces of evidence with the same name, see [[Cell Phone (disambiguation)]].''
+{{EvidenceInfo
+|name        = Cell phone <br> ↳ Lana's Cell Phone
+|image       = Lana phone.png
+|description = Property of [[Lana Skye]]. Last call made at 5:18 on the day of the murder. <br> ↳ Property of Lana Skye. Last call made to her sister [[Ema Skye|Ema]] at 5:18 on the day of the murder. <br> ↳ The word "muffler" was overheard during a call made to Ema at 5:18.
+|type        = Evidence
+|obtained    = Retrieved from the [[Underground parking lot|Underground Parking Lot]].
+|episode     = ''[[Rise from the Ashes]]''
+}}
+A '''cell phone belonging to [[Lana Skye]]''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Rise from the Ashes|the murder]] of [[Bruce Goodman]].
+
+== Goodman's murder ==
+:''Main article: [[Rise from the Ashes]]''
+Wright found the phone by the car where the body was found. He later examined it and tried dialing the last number called, although [[Jake Marshall]] interrupted him and revealed it belonged to [[Lana Skye]].
+
+Later, during the trial, [[Angel Starr]] revealed that she had said the word "muffler" while talking to Ema on the phone. This fact was later used to show why the cloth in the car's muffler, seen in another photo that Starr had taken, was important to the case.
+{{stub}}
+{{EvidenceNavBoxPW}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney]]

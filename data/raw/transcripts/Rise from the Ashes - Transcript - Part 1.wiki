@@ -1,0 +1,4952 @@
+{{Case Tab|Rise from the Ashes}}
+[[File:Case5art.png|thumb|200px|center]]
+{{Transcript Tab6|Rise from the Ashes}}
+
+<div style="text-align: right;">Episode 5<br>Rise from the Ashes</div>
+
+-----
+
+Phoenix:<br>
+It's been two months since Maya left the office... Two months without a single trial. I've had offers... But none I took. That is... until the day that girl showed up.
+
+-----
+
+<center>{{Color|green|February 22, 10:02 AM<br>Wright & Co. Law Offices}}</center>
+
+
+Phoenix:<br>
+{{Color|#0070C0|(Why do I come here to the office every day? It's not like I want to work...)}}
+
+???:<br>
+There you are! Finally! Where have you been!? My sister's trial is tomorrow!
+
+Phoenix:<br>
+... ... Um... who are you?
+
+???:<br>
+It doesn't matter who I am! It only matters who YOU are! {{tt|The famous defense attorney, Mia Fey!|Changed from [You're the famous defense attorney, Mia Fey!] in the original release}}
+
+Phoenix:<br>
+...
+
+???:<br>
+...
+
+Phoenix:<br>
+...
+
+???:<br>
+Oh, uh... You're not Mia Fey, are you?
+
+Phoenix:<br>
+I'm sorry, but Ms. Mia Fey no longer... works here.
+
+???:<br>
+So you are...? The coffee boy?
+
+Phoenix:<br>
+I'm Phoenix Wright... A defense attorney.
+
+???:<br>
+Wright... Wright... Wait! You're THE Phoenix Wright!? The Phoenix Wright from {{Color|#E16935|the Edgeworth murder case}}!?
+
+Phoenix:<br>
+Um, yes, that's correct. {{Color|#0070C0|(It wasn't Edgeworth who was murdered, though...)}}
+
+???:<br>
+That's a relief then! You're better than nobody!
+
+Phoenix:<br>
+I'm sorry... I'm afraid I'm not taking cases right now.
+
+???:<br>
+But, you are Phoenix Wright, right? The undefeated defense attorney?
+
+Phoenix:<br>
+Look, I'm not accepting any new cases. I'm sorry, but you'll have to try elsewhere.
+
+???:<br>
+Please! I'm out of time!
+
+Phoenix:<br>
+But...
+
+???:<br>
+Please, you have to help! I-it's my sister!
+
+Phoenix:<br>
+...! {{Color|#0070C0|(Maya...? Could it be...?)}} ... Okay. I'll hear you out.
+
+???:<br>
+R-really!? Thank you so much! My name's Ema, Ema Skye. I'm a scientific investigator.
+
+Phoenix:<br>
+{{Color|#0070C0|(Scientific investigator?)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Bookshelf
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Difficult-looking legal books stand in a formidable row. They mock me. I tried reading one, and it made my head hurt. When I closed it, it slipped out of my hand. Then my foot hurt too.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Charley the plant
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Mia's plant, "Charley." I've been taking care of him in Maya's absence.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Mia's desk
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Mia's desk. I sit here even less now that I've stopped taking cases. I ought to at least dust it off once in a while.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Movie poster
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+There's a poster of the Steel Samurai on the wall. Maya stuck it up here on the day that she left. I didn't have the heart to take it down.
+
+Ema:<br>
+...
+
+Phoenix:<br>
+I do sometimes get strange looks from the clients, though.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Window
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Looks like it's cleaning day again at the hotel across the way. I hear they're planning a second branch outside the city. Egads! The bellboy was staring right at me.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Ema
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Ema, was it? So you're a "scientific investigator"?
+
+Ema:<br>
+Yes! That's right! Is... something wrong?
+
+Phoenix:<br>
+No, it's just, you seem kind of, er, jumpy. Or maybe just... young?
+
+Ema:<br>
+Young? I'll be sixteen years old this year!
+
+Phoenix:<br>
+Oh, I see... wait! Only sixteen!?
+
+Ema:<br>
+I'm set to be formally assigned to Forensics in three more years. My work is becoming quite well known... At my age, no less!
+
+Phoenix:<br>
+Um, so what exactly is your current position, then?
+
+Ema:<br>
+Well, legally speaking... I guess you'd call me an "Eleventh Grader." But I'm ready to do my job! At my age, no less!
+
+Phoenix:<br>
+{{Color|#0070C0|(Great, another future professional in training...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The case
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+So what's this about a case? You said the trial's tomorrow?
+
+Ema:<br>
+My sister didn't do it! She wouldn't stab someone with a knife! She wouldn't!
+
+Phoenix:<br>
+So... it's a murder case.
+
+Ema:<br>
+I don't care if there's a witness who saw her do it! She didn't do it! I know she didn't do it! It's a scientific fact!
+
+Phoenix:<br>
+And... there's a witness.
+
+Ema:<br>
+J-just talk to her! You have to talk to her!
+
+Phoenix:<br>
+Right... I suppose I will.
+
+Ema:<br>
+I promised her I'd bring Mia Fey, but...
+
+Phoenix:<br>
+{{Color|#0070C0|(That's interesting... How would she know {{Color|#E16935|Mia?}})}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Sci. Investigator (appears after "Ema")
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+So, you want to be a scientific investigator when you grow up, then?
+
+Ema:<br>
+E-excuse me? I'm not a child, I'll have you know!
+
+Phoenix:<br>
+Still, it's good to have a goal. Albeit a very unusual one.
+
+Ema:<br>
+I believe investigations should be done scientifically! Don't you?
+
+Phoenix:<br>
+Uh, yeah. {{Color|#0070C0|(Sure can't fault her for a lack of enthusiasm.)}}
+
+Ema:<br>
+If this case is handled scientifically, I'm sure my sister's name will be cleared!
+
+Phoenix:<br>
+Your sister...?
+
+Ema:<br>
+I've been doing research, you know! I'm developing a new scientific method of case investigation! I'll show you when I'm done!
+
+Phoenix:<br>
+I'm looking forward to it. {{Color|#0070C0|(Guess I should get down to the Detention Center and talk to her sister.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Relation to Mia (appears after "The case")
+}}
+
+{{NavBox row
+|
+|
+Ema:<br>
+My sister asked for her specifically. Mia Fey... was a few years below her in school.
+
+Phoenix:<br>
+{{Color|#0070C0|(So she went to the same school as Mia.)}}
+
+Ema:<br>
+She always told me to go to Mia if I ever needed a defense attorney... And, well... I need one.
+
+Phoenix:<br>
+Um, incidentally, Mia is a woman.
+
+Ema:<br>
+Mia... Yeah, I thought it was a little strange when I saw you, too.
+
+Phoenix:<br>
+Well, it's nice of you to help your sister out like this. You must be close.
+
+Ema:<br>
+...
+
+Phoenix:<br>
+?
+
+Ema:<br>
+Well... Actually, when she gets like she is now, I kind of hate her.
+
+Phoenix:<br>
+{{Color|#0070C0|(Huh?)}}
+
+Ema:<br>
+But... But she's my only family.
+
+Phoenix:<br>
+Your only family? What about your parents?
+
+Ema:<br>
+They died in a car accident when I was little.
+
+Phoenix:<br>
+Oh... I'm sorry.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Attorney's Badge
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+See this? It's my Attorney's Badge.
+
+Ema:<br>
+Ahh! Well! I've never seen a real one before.
+
+Phoenix:<br>
+{{Color|#0070C0|(You're the first one who's actually been interested in mine, believe me.)}}
+
+Ema:<br>
+Its composition is mostly silver. The gold plating is flaking a bit.
+
+Phoenix:<br>
+{{Color|#0070C0|(She analyzed it. Scientifically...)}}
+
+Ema:<br>
+There doesn't appear to be any corrosion due to sulfides. I'd give you $50.00 for it.
+
+Phoenix:<br>
+Sorry, but it's not for sale. Yet...
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+<center>{{Color|green|February 22<br>Detention Center<br>Visitor's Room}}</center>
+
+
+Ema:<br>
+...
+
+Phoenix:<br>
+{{Color|#0070C0|(Hmm, I wonder what's wrong with Ema? She got quiet all of a sudden as soon as we arrived.)}}
+
+???:<br>
+Guard... I thought I told you I didn't want visitors.
+
+Guard:<br>
+S-s-s-sorry, ma'am! It's j-j-just, your sister...
+
+???:<br>
+No excuses! Or did you not want a raise this year, hmm?
+
+Guard:<br>
+U-u-u-understood, ma'am!
+
+Phoenix:<br>
+{{Color|#0070C0|(Wh-wh-wh-what was that all about?)}}
+
+Ema:<br>
+H-hi, Lana.
+
+???:<br>
+Funny. I seem to remember specifically telling you NOT to come here. Perhaps my memory is failing?
+
+Ema:<br>
+L-look... I didn't want to come here either, okay? But your trial's tomorrow and you still don't have a defense attorney!
+
+???:<br>
+I'll be the one in court tomorrow. This has nothing to do with you, Ema. Isn't that right, Mr. Wright?
+
+Phoenix:<br>
+Hey! How do you know me?
+
+???:<br>
+Mia mentioned you. I've heard... quite a bit.
+
+Phoenix:<br>
+Er, I'm sorry. What exactly is it that you do...?
+
+???:<br>
+My name is Lana, Lana Skye.
+
+Lana:<br>
+I'm Chief Prosecutor for this district.
+
+Phoenix:<br>
+Y-you're a prosecutor!? {{Color|#0070C0|(Two sisters... one a lawyer. Could this be a coincidence? Ema... Lana... I mean, they're just like...)}}
+
+Ema:<br>
+Is something wrong, Mr. Wright?
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Surveillance camera
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Smile for the camera...
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Security guard
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+This guard monitors the visitor's room. He's frozen in fear of the frigid Miss Lana. I'm feeling a bit chilly myself.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The case
+}}
+
+{{NavBox row
+|
+|
+Lana:<br>
+There's something you should know from the start.
+
+Phoenix:<br>
+W-which is?
+
+Lana:<br>
+The suspect in this case has confessed to the crime.
+
+Phoenix:<br>
+Huh?
+
+Ema:<br>
+W-wait! But the suspect... The suspect is...!
+
+Lana:<br>
+Me. I did it. Well, Mr. Wright?
+
+Phoenix:<br>
+Well... why don't you begin by telling me exactly what happened.
+
+Lana:<br>
+The crime took place yesterday, February 21, at {{Color|#E16935|5:15 PM}}.
+
+Phoenix:<br>
+That's quite specific.
+
+Lana:<br>
+It was in the witness's deposition. A witness clearly saw me committing the crime.
+
+Phoenix:<br>
+Uh... My, that was a bit of bad luck, wasn't it?
+
+Lana:<br>
+The crime took place in the underground parking lot at the Prosecutor's Office. The body was found in the trunk of my subordinate's car.
+
+Phoenix:<br>
+The Prosecutor's Office, huh? {{Color|#0070C0|(In your subordinate's car trunk? Classy...)}}
+
+Lana:<br>
+I was arrested on the spot. Caught red-handed, as it were.
+
+Phoenix:<br>
+{{tt|{{Color|#0070C0|(Well, that's just great...)}}|Changed from [My, my...] in the original release}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The victim
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+So, who was the victim?
+
+Lana:<br>
+An investigator with the Police Department. I suppose the correct term is "Detective."
+
+Ema:<br>
+A detective...?
+
+Lana:<br>
+Death was due to a loss of blood. He was stabbed once in the stomach.
+
+Phoenix:<br>
+By... you?
+
+Lana:<br>
+Death wasn't immediate, but the wound was fatal.
+
+Phoenix:<br>
+I see...
+
+Lana:<br>
+Allow me to repeat myself, Mr. Wright. The victim was a detective. You know what that means, don't you?
+
+Phoenix:<br>
+Uh oh!
+
+Ema:<br>
+What? Mr. Wright? What does it mean?
+
+Phoenix:<br>
+Well, it means...
+
+Lana:<br>
+The police department will consider it a matter of pride to have me found guilty. They will use any means at their disposal to do so.
+
+Phoenix:<br>
+{{Color|#0070C0|(This case gets worse and worse with everything I learn.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Lana
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+So, you're the Chief Prosecutor?
+
+Lana:<br>
+That is correct. I'm responsible for overseeing every trial handled by prosecutors in this district. I make sure the prosecutors have what they need to do the job, and manage every aspect. Those are my responsibilities, in a nutshell.
+
+Phoenix:<br>
+{{Color|#0070C0|(That's an awfully large nutshell.)}}
+
+Lana:<br>
+Still, I'm a little surprised. I would think you'd recognize the district's Chief Prosecutor, Mr. Wright.
+
+Phoenix:<br>
+Huh?
+
+Lana:<br>
+In fact, it seems impossible you wouldn't...
+
+Ema:<br>
+Um... Lana? What happened to your hand?
+
+Lana:<br>
+Oh, this? I cut myself by accident. When I stabbed him, that is.
+
+Ema:<br>
+Huh?
+
+Lana:<br>
+I'm not very good at being a criminal, I suppose.
+
+Phoenix:<br>
+{{Color|#0070C0|(How am I supposed to defend this!? Time to change the subject... Wait, she was in the class ahead of Mia, wasn't she...?)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Relation to Mia (appears after "Lana")
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Um, you were in school with Mia, correct? A few years above her?
+
+Lana:<br>
+... Ema told you that, too, did she?
+
+Ema:<br>
+W-well, why not? I did drag him all the way here from his office!
+
+Lana:<br>
+Although it seems he has very little in common with Mia...
+
+Phoenix:<br>
+{{Color|#0070C0|(Hey!)}}
+
+Lana:<br>
+It was in law school. I was in my third year, and she was auditing the class. She was different than the other students.
+
+Phoenix:<br>
+Different?
+
+Lana:<br>
+She was strong... She'd do anything to become a defense attorney. Anything. That... was probably why she was attracted to me.
+
+Phoenix:<br>
+E-excuse me!?
+
+Ema:<br>
+Intellectually attracted! Lana was top of her class in school.
+
+Lana:<br>
+I was the best there was.
+
+Phoenix:<br>
+Oh...
+
+Ema:<br>
+I'm doing pretty good in school too, by the way!
+
+Phoenix:<br>
+{{Color|#0070C0|(It sounds a bit different when Ema says it...)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Attorney's Badge
+}}
+
+{{NavBox row
+|
+|
+Lana:<br>
+Your badge looks new.
+
+Phoenix:<br>
+I polish it daily.
+
+Lana:<br>
+In a few years, the gold plating will flake off. Then we'll see the real you.
+
+Phoenix:<br>
+{{Color|#0070C0|(Gah! What ever happened to innocent small talk!?)}}
+
+Lana:<br>
+Give it three years. Then we'll see what you have become.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+''After clearing all Talk options:''
+
+Lana:<br>
+Well, Mr. Wright?
+
+Phoenix:<br>
+E-excuse me?
+
+Lana:<br>
+As you can plainly see, I am admitting my guilt. I think it's safe to say... there's no way you can take this case. None.
+
+Ema:<br>
+B-but, Lana!
+
+Lana:<br>
+...
+
+Ema:<br>
+{{tt|Why... Why are you doing this to me?|Changed from [You... you were always this way, weren't you?] in the original release}} You never think of anyone but yourself.
+
+Lana:<br>
+...!
+
+Ema:<br>
+I know you didn't do it, Lana, I know! So... So how can you say you did!?
+
+Lana:<br>
+...
+
+Ema:<br>
+If I lose you... I'll be all alone! I... I hate you, Lana!
+
+Lana:<br>
+... Mr. Wright?
+
+Phoenix:<br>
+Y-yes?
+
+Lana:<br>
+I believe our discussion here is ended. The rest... I leave to you.
+
+Phoenix:<br>
+...! Um... you mean, you're requesting my services as your defense?
+
+Lana:<br>
+Don't lose any sleep over it. Your client has confessed, after all. The case is over.
+
+Phoenix:<br>
+Right... I'll do what I can to get to the bottom of this.
+
+Lana:<br>
+...
+
+Phoenix:<br>
+{{Color|#0070C0|(Lana has confessed to the crime, yes... But something doesn't fit. It's that look in Ema's eyes. There's something else going on here... and I'm going to find out what!)}}
+
+-----
+
+''Wright & Co. Law Offices''
+
+Ema:<br>
+I'm sorry, Mr. Wright.
+
+Phoenix:<br>
+Huh? About what?
+
+Ema:<br>
+My sister... She's not always like that you know.
+
+Phoenix:<br>
+... I just never expected to be defending another prosecutor again.
+
+Ema:<br>
+She's changed a lot. She used to be so gentle, always smiling. Everybody liked her.
+
+Phoenix:<br>
+I see... {{Color|#0070C0|(Sorry, but I'm having trouble imagining that.)}} What happened to her?
+
+Ema:<br>
+I don't know for certain myself... I think maybe she... Well, maybe not.
+
+Phoenix:<br>
+{{Color|#0070C0|(Sounds like there's something there that defies a simple scientific explanation.)}} Let's go check out this underground parking at the Prosecutor's Office, shall we?
+
+Ema:<br>
+O-Okay!
+
+-----
+
+<center>{{Color|green|February 22<br>Prosecutor's Office<br>Underground Parking Lot}}</center>
+
+
+Phoenix:<br>
+So this is the lot where it all happened?
+
+Ema:<br>
+Looks like they're still investigating...
+
+Phoenix:<br>
+{{Color|#0070C0|(Funny that my first visit to the Prosecutor's Office should be like this...)}}
+
+Ema:<br>
+Hey everyone! Keep up the good work!
+
+Phoenix:<br>
+H-hey! What are you thinking?
+
+Ema:<br>
+Well, they are going to be my coworkers three years from now after all. No harm in saying hello...
+
+Phoenix:<br>
+Actually, there is. You know attorneys aren't supposed to examine crime scenes? I'm trying to not stand out too much, here, see?
+
+???:<br>
+Hey there! You 'specting to go unnoticed here, pardner?
+
+Ema:<br>
+P-Pardner?
+
+???:<br>
+What do we have here? Looks like a bambina got loose from the ranch and is up to no good! Folks gotta learn to keep them dogies tied down, pardner.
+
+Ema:<br>
+M-Mr. Marshall!
+
+Phoenix:<br>
+{{Color|#0070C0|(Marshall? Looks more like a sheriff to me...)}}
+
+???:<br>
+Lookie here, Bambina. I know how you feel. But this is my gang's gold strike, see?
+
+Ema:<br>
+Strike...?
+
+???:<br>
+{{tt|This is our claim, our territory... with a mother lode of evidence.|Changed from [This is our claim, our territory. And the goldmine is... evidence.] in the original release}} If you're fixin' to mess with what's ours... You'll regret it, pardner! You know what dreams the cacti out in the desert dream? You want to?
+
+Phoenix:<br>
+{{Color|#0070C0|(What's this guy talking about!?)}}
+
+???:<br>
+You head along home now. Happy trails, Bambina!
+
+Phoenix:<br>
+...
+
+Ema:<br>
+...
+
+Phoenix:<br>
+Was that uh, hombre, a friend of yours?
+
+Ema:<br>
+Uh... kind of... sort of... Yeah. He's a detective.
+
+Phoenix:<br>
+{{Color|#0070C0|(Who thinks he's a sheriff from the Wild West it seems.)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Security room
+}}
+
+{{NavBox row
+|
+|
+Ema:<br>
+Look! A stylish, glass-walled room! Very nice.
+
+Phoenix:<br>
+You could see the whole parking lot from in there.
+
+Ema:<br>
+It says "SECURITY." Perhaps it's a cafe?
+
+Phoenix:<br>
+Huh?
+
+Ema:<br>
+"Cafe Security"... Yeah, that must be it. Let's check it out later!
+
+Phoenix:<br>
+Um. I hate to break it to you, but I think that's probably just a security guard office.
+
+Ema:<br>
+... You know, I scored a 97 on my science test the other day!
+
+Phoenix:<br>
+{{Color|#0070C0|(Too bad they don't have a test for common sense.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Entrance
+}}
+
+{{NavBox row
+|
+|
+Ema:<br>
+This is where the cars leave the lot.
+
+Phoenix:<br>
+The arrow on the ground makes it look more like an entrance.
+
+Ema:<br>
+What are you talking about? It's plainly an exit!
+
+Phoenix:<br>
+Well, maybe it's both. Kind of a dual purpose?
+
+Ema:<br>
+Ah hah! The theory of relativity!
+
+Phoenix:<br>
+What? Uh...
+
+Ema:<br>
+I've got to write this down. Ah! Hey, hey, Mr. Wright! Maybe you know... Was Mr. Relativity, German? Or was he British?
+
+Phoenix:<br>
+Mr. Relativity? Are you sure that was his name?
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Door
+}}
+
+{{NavBox row
+|
+|
+Ema:<br>
+Look! A door! This must mean something!
+
+Phoenix:<br>
+I'm not sure that doors "mean" anything.
+
+Ema:<br>
+No! It won't open! A mysterious lock!
+
+Phoenix:<br>
+I fail to see what's mysterious about it.
+
+Ema:<br>
+Mr. Wright... You need to learn to enjoy life more.
+
+Phoenix:<br>
+Let's finish our investigation first, shall we?
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = (Step)ladder
+}}
+
+{{NavBox row
+|
+|
+Ema:<br>
+Ah hah! A ladder.
+
+Phoenix:<br>
+Um... That's a stepladder.
+
+Ema:<br>
+What's the difference? In scientific terms, please.
+
+Phoenix:<br>
+S-scientific, huh?
+
+Ema:<br>
+Look at the basic nature of things, Mr. Wright.
+
+Phoenix:<br>
+{{Color|#0070C0|(This all seems so horribly familiar somehow...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Phone
+}}
+
+{{NavBox row
+|
+|
+Ema:<br>
+Here, a phone. Let's see if it works...
+
+Phoenix:<br>
+Hey. Don't touch stuff we don't need to be touching.
+
+Ema:<br>
+... I can't hear anything! My ears! No, my ears! Maybe it's due to the barometric pressure...
+
+Phoenix:<br>
+{{Color|#0070C0|(What is she babbling about?)}}
+
+Ema:<br>
+Hey!? What did you just say?
+
+Phoenix:<br>
+See? You can hear just fine. The phone's broken!
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Wall
+}}
+
+{{NavBox row
+|
+|
+Ema:<br>
+This wall is in our way.
+
+Phoenix:<br>
+It's got a faucet for water.
+
+Ema:<br>
+Wait! I know! This "wall" is merely a facade, hiding the truth... This is no wall, but a water tank!!!
+
+Phoenix:<br>
+{{Color|#0070C0|(I fail to see how it makes any difference either way...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Oil drum
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+An oil drum. Looks like it's filled with water.
+
+Ema:<br>
+I-it's heavy! I can't even budge it!
+
+Phoenix:<br>
+The drum over here is on its side.
+
+Ema:<br>
+Wait! I know! I'll hide in here and do a stake-out!
+
+Phoenix:<br>
+I think you'll probably just get arrested. {{Color|#0070C0|(In fact, you may not even have to hide in the drum to get arrested.)}}
+
+Ema:<br>
+What? I'm not suspicious!
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Wallet
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+What's this? A wallet? Um, excuse me! Officer!
+
+Ema:<br>
+W-w-waaaait! What are you doing, Mr. Wright!?
+
+Phoenix:<br>
+What am I doing? I just found this wallet, so I'm handing it over to the police...
+
+Ema:<br>
+I don't believe it! This is real basic: anything at a crime scene is evidence! Let's be scientific about this, please! Just put it in your pocket.
+
+Phoenix:<br>
+H-how is that scientific? {{Color|#0070C0|(Sounds like theft to me!)}}
+
+{{Color|#0070C0|Wallet hastily stuffed into pocket.}}
+
+Ema:<br>
+I'm called to duty already, and at my tender age! Here, I'll teach you the trick to examining evidence in detail, okay?
+
+Phoenix:<br>
+{{Color|#0070C0|(By the way her eyes are sparkling I can tell she's been waiting for this...)}}
+
+Ema:<br>
+Okay, okay, now. Look at {{Color|#E16935|the Court Record}}! You have to be sure to examine evidence carefully on all sides! Now. Let's start examining! From every angle!
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Pan to side with button
+}}
+
+{{NavBox row
+|
+|
+''Leads to:''<br>
+"Oh look! I think there might be a clue there."
+}}
+{{Boxes end}}
+
+Ema:<br>
+Oh look! I think there might be a clue there. {{tt|You should check it out! With a press of [the {{Color|#E16935|A Button}} / Enter]!|Changed from [You should check it out! Press the Examine button.] in the original release}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine button
+}}
+
+{{NavBox row
+|
+|
+''Leads to:''<br>
+"This... This is an ID card."
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+This... This is an {{Color|#E16935|ID card}}. {{tt|(Sergeant Bruce Goodman, ID # 5842189...)|Changed from [(Detective Bruce Goodman, ID # 5842189...)] in the original release}}
+
+Ema:<br>
+See? Well? Isn't scientific investigation useful?
+
+Phoenix:<br>
+I guess... Though I don't see what "science" has to do with it.
+
+{{Color|#0070C0|Goodman's ID added to the Court Record.}}
+
+Ema:<br>
+Let's be sure to examine every piece of evidence we find!
+
+Phoenix:<br>
+{{Color|#0070C0|(I guess I've got to be on my toes from now on...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Anywhere on right side view
+}}
+
+{{NavBox row
+|
+|
+Ema:<br>
+Well, no time to waste! Let's get hunting for clues! Hmm... I wonder what this is?
+
+???:<br>
+Well, pardner. Looks like you got no intention of going home quietly.
+
+Phoenix:<br>
+{{Color|#0070C0|(The sheriff!)}}
+
+???:<br>
+Like I said before, this here's our claim. You'd best be moseying along. Unless you're fixing to bite the bullet.
+
+Phoenix:<br>
+{{Color|#0070C0|(Gah! Scary!)}}
+
+Ema:<br>
+C-could you just tell us one thing...? Who owns that car?
+
+???:<br>
+Well, well. The little filly's got a good nose on her! You want to know who rides that red mustang with the body in her saddle, eh?
+
+Ema:<br>
+Please!
+
+???:<br>
+No problem, pardner. 'Bout time for vittles anyway. Get yourself to the saloon up on the 12th floor of the Prospector's Office. Might just find you a cervesa you like.
+
+Phoenix:<br>
+{{Color|#0070C0|(Prospector's Office? Where does this guy think he is? And when, for that matter!?)}}
+
+Ema:<br>
+Note to self: look up vittles, saloon, cervesa.
+
+Phoenix:<br>
+{{Color|#0070C0|(Maybe we should check out room 1202... the High Prosecutor's Office!)}}
+
+-----
+
+???:<br>
+In any case, stay away from the car. You can look around here all you like, just keep your paws off our claim.
+
+Phoenix:<br>
+{{Color|#0070C0|(Right... great.)}}
+
+Ema:<br>
+Great! Maybe there are some clues around here, Mr. Wright! Let's check it out!
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine evidence
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Attorney's Badge
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Back side
+}}
+
+{{NavBox row
+|
+|
+Ema:<br>
+So this is what the back of the badge looks like! And I always thought it had a safety pin!
+
+Phoenix:<br>
+Each badge has a number carved into it. That way, you can tell which attorney it belongs to.
+
+Ema:<br>
+You mean you couldn't lend your badge to anyone?
+
+Phoenix:<br>
+No, I'd be found out right away.
+
+Ema:<br>
+Well that's no fun!
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Goodman's ID
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Identification
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+A name and ID number are written here. "Detective Bruce Goodman, ID# 5842189"
+
+Ema:<br>
+I wonder why they only use numbers for IDs.
+
+Phoenix:<br>
+What else would they use?
+
+Ema:<br>
+Letters, silly! They're the reason we have a written language in the first place!
+
+Phoenix:<br>
+True...
+
+Ema:<br>
+"Detective: Gruce Goodman, ID: YABADAB" See? Wouldn't that be better?
+
+Phoenix:<br>
+"YABADAB"? Well, it does have a certain ring to it...
+
+Ema:<br>
+Exactly my point! Tee-hee!
+
+Phoenix:<br>
+{{Color|#0070C0|(It doesn't take much to amuse her.)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+''After examining wallet and anywhere on right side view:''
+
+???:<br>
+Excuse me? Were you two all set?
+
+Ema:<br>
+Us?
+
+Phoenix:<br>
+{{Color|#0070C0|(What's this? She couldn't be...)}}
+
+Ema:<br>
+Y-you're selling lunches? Here? This is a crime scene!
+
+???:<br>
+Hello! Half n' Half, was it?
+
+Ema:<br>
+Oh. Uh, thanks.
+
+???:<br>
+And you, sir?
+
+Phoenix:<br>
+Y-yes?
+
+???:<br>
+Some Crunchy Goodness coming at you!
+
+Phoenix:<br>
+Uh... thanks. {{Color|#0070C0|(Interesting way of doing business.)}}
+
+???:<br>
+This area is off limits to anyone without clearance. Especially passers-by. Or are you officers?
+
+Ema:<br>
+Uh... no, but you... You don't exactly look like the type to have clearance.
+
+???:<br>
+Well, that's hardly a way to greet someone! Even if my days as the "Cough-up Queen" are over...
+
+Phoenix:<br>
+C-cough-up? Huh?
+
+Ema:<br>
+You know, I'm feeling kind of full. Maybe I'll pass on lunch...
+
+???:<br>
+I'm quite connected to this case, you see. The images are burned into my eyes, you might say. Yes, all the sordid secrets...
+
+Ema:<br>
+Secrets...?
+
+???:<br>
+Dear me. You are a slow one, aren't you? I'm referring to the murder. The stabbing of that detective.
+
+Phoenix:<br>
+Whaaaat!?
+
+-----
+
+Lana:<br>
+A witness clearly saw me committing the crime.
+
+-----
+
+Ema:<br>
+You mean you're the witness my sister was talking about?
+
+Phoenix:<br>
+Please! Cough-up Queen! Tell us what happened!
+
+Angel:<br>
+The name is Angel Starr. Don't you go forgetting it. Or before you know it I'll have you whimpering at my heels.
+
+Phoenix:<br>
+Y-y-yes, ma'am! {{Color|#0070C0|(Yipes! She means it!)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The case
+}}
+
+{{NavBox row
+|
+|
+Angel:<br>
+Somehow... I knew. Yesterday was a day of destiny... I knew something was going to happen... Just like I know that the Daily Special on Friday every week is salmon.
+
+Phoenix:<br>
+Destiny...? Was yesterday special for some reason?
+
+Angel:<br>
+You're a defense attorney, right? You should know then. You should know the foul misdeeds of the evil ones who haunt this den of inequity!
+
+Ema:<br>
+E-evil ones?
+
+Angel:<br>
+Prosecutors! They have no qualms at all about blackening the name of innocents! And yesterday they paid homage to the most evil one of all! They gave an award for "King of Prosecutors"... What a farce!
+
+Ema:<br>
+So, she's saying... There was some sort of prosecutor's convention yesterday.
+
+Angel:<br>
+I was almost compelled to lace their lunches with something foul...
+
+Ema:<br>
+Do you have a personal grievance against prosecutors, or something? Or is there some kind of scientific evidence of this, um, "evil"?
+
+Angel:<br>
+Young miss... Mock me at your own risk! You'll soon find out why they call me the "Cough-up Queen"!
+
+Ema:<br>
+Ew!
+
+Angel:<br>
+The most heinous of all the evil ones, the one they awarded yesterday... It was in his car that they found the body! Proof that he devours the evilest lunches of all!
+
+Ema:<br>
+R-really!?
+
+Phoenix:<br>
+{{Color|#0070C0|(Really what? I'm totally confused... One thing's clear. This lunch lady has a thing against prosecutors.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = What you witnessed
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+So, what exactly was it that you witnessed, Ms. Starr?
+
+Angel:<br>
+It was a fascinating spectacle, to be sure! I now feel I know what they say when they talk about a "woman's wrath." To see Lana Skye wield that knife so...
+
+Phoenix:<br>
+<nowiki>!</nowiki>
+
+Angel:<br>
+Her knife flashed in anger, bringing him to a sad end. It was truly a sight to see.
+
+Ema:<br>
+Y-you mean you saw the very moment of the crime!?
+
+Angel:<br>
+The sound of his silvery ties to this world being cruelly cut still rings in my ears. And the rhythmic beat of Lana Skye's knife...
+
+Phoenix:<br>
+Wait a second! You know Lana Skye?
+
+Angel:<br>
+Hmph. Of course. It's quite a feat... becoming Chief Prosecutor. How many lunchboxes of sin did she pack to make that journey, I wonder!
+
+Ema:<br>
+She... always travels light.
+
+Phoenix:<br>
+{{Color|#0070C0|(Now why would this pretty lunch lady know the Chief Prosecutor's name?)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Angel
+}}
+
+{{NavBox row
+|
+|
+Ema:<br>
+Um... Could we ask you a bit about yourself, Ms. Starr?
+
+Angel:<br>
+I come here every day to sell lunches. I import only the freshest and best from the Far East. For some reason, the box lunches are a hit here.
+
+Ema:<br>
+Why not make the lunches here rather than import them?
+
+Angel:<br>
+Did you say something?
+
+Ema:<br>
+N-no...
+
+Angel:<br>
+Only true connoisseurs can understand... The kind you can only tell someone who has tried General Tso's Trilobite lunch set.
+
+Ema:<br>
+Ah... Nevermind... You win.
+
+Phoenix:<br>
+{{Color|#0070C0|(I don't even want to appreciate part of a trilobite's flavor.)}}
+
+Angel:<br>
+Anyway, I come here every day to sell lunches. My boyfriend works in the security room here at the Prosecutor's Office.
+
+Ema:<br>
+Y-your boyfriend?
+
+Angel:<br>
+See the security room over there?
+
+Phoenix:<br>
+The glass-walled booth?
+
+Angel:<br>
+I sell my lunches and, since I'm here anyway, I drop in to see him.
+
+Phoenix:<br>
+{{Color|#0070C0|(Since you're here anyway... I guess selling lunches is more important than romance.)}}
+
+Ema:<br>
+So, to scientifically analyze the data available so far... You, Ms. Starr, are a lunch vendor with an ulterior motive for coming here!
+
+Phoenix:<br>
+{{Color|#0070C0|(Useful analysis. Not.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Prosecutor's Office (appears after "The case" and "What you witnessed")
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Did you have a bad experience with a prosecutor, Ms. Starr? I sense some... hostility.
+
+Angel:<br>
+Hostility? Hah! Perhaps. Prosecutors are all alike. And the bigger they get, the worse they smell. Kind of like 10-day old clams in the chowder.
+
+Phoenix:<br>
+{{Color|#0070C0|(I wonder if Ms. Starr was involved in some sort of legal trouble in the past?)}}
+
+Ema:<br>
+That'd be a sure cause of food poisoning! Scientifically speaking, of course. I mean, now you're talking "Cough-up Queen"!
+
+Phoenix:<br>
+{{Color|#0070C0|(I thought she was just a lunch vendor, but now I'm not so sure...)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Attorney's Badge
+}}
+
+{{NavBox row
+|
+|
+Angel:<br>
+A defense attorney must be able to fight... How about you? Do you think you can win? How about tackling Lunchland's Pickle Supreme lunchbox!?
+
+Ema:<br>
+Wow! It's really crunchy!
+
+Phoenix:<br>
+{{Color|#0070C0|(A box of pickles...? Kind of a sad lunch if you ask me.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Goodman's ID
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+About this card...
+
+Angel:<br>
+... Lunchland vendors only accept cash. No cards. Especially not a card belonging to someone else!
+
+Phoenix:<br>
+No, no, this isn't a credit card. It's an ID card. It belongs to a detective...
+
+Angel:<br>
+And you're showing this to me, the lunch lady, why? That's like showing a fine honeyed ham to a detective!
+
+Phoenix:<br>
+{{Color|#0070C0|(Why do I always feel like I'm being mocked?)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+''Wright & Co. Law Offices''
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Anything else
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Here, see this?
+
+Ema:<br>
+Ahh! I've noticed that defense attorneys have a tendency to want to show people things.
+
+Phoenix:<br>
+{{Color|#0070C0|(What is this? A behavioral study of lawyers?)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+''Before clearing all Talk options in Prosecutor's Office - Underground Parking Lot:''
+
+<center>{{Color|green|February 22<br>High Prosecutor's Office<br>Room 1202}}</center>
+
+
+Ema:<br>
+This... this is quite the place.
+
+Phoenix:<br>
+You can say that again.
+
+Ema:<br>
+But, you know Mr. Wright, you could do your office up like this too! All you need is money and a little design sense...
+
+Phoenix:<br>
+I'm not doing so well in either of those areas.
+
+Ema:<br>
+In any case, it looks like the prosecutor is out.
+
+Phoenix:<br>
+Let's come back later.
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Jacket
+}}
+
+{{NavBox row
+|
+|
+Ema:<br>
+There's a jacket framed on the wall like a painting! The fabric is high-grade cashmere... Italian styling... Silk ruffles, turquoise buttons, and a gold thread collar. I'm guessing it's worth around $5,000.
+
+Phoenix:<br>
+F-five thousand dollars!?
+
+Ema:<br>
+Speaking of which, your suit would be about...
+
+Phoenix:<br>
+Th-that's enough of that. I don't need my life appraised thank you very much.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Window
+}}
+
+{{NavBox row
+|
+|
+Ema:<br>
+Whoa! What a view! It must be nice to have an office on the 12th floor.
+
+Phoenix:<br>
+I guess you would feel... important.
+
+Ema:<br>
+Incidentally... Were you to jump out this window, the time until impact with the ground would be... ... Got it! Approximately 3.23 seconds!
+
+Phoenix:<br>
+{{Color|#0070C0|(That's handy to know...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Bookshelf
+}}
+
+{{NavBox row
+|
+|
+Ema:<br>
+Whoa! These are all case files!? They're stacked up to the ceiling! There's even a ladder...
+
+Phoenix:<br>
+With them already packed in so tight like that... what's he going to do when he gets new case files?
+
+Ema:<br>
+... Splendid, Mr. Wright! What an unusual observation!
+
+Phoenix:<br>
+{{Color|#0070C0|(I think that was a compliment...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Sofa
+}}
+
+{{NavBox row
+|
+|
+Ema:<br>
+Ooh! What a soft and comfy sofa! It makes you want to say, "sofa, so good!"
+
+Phoenix:<br>
+...
+
+Ema:<br>
+"Sofa"... "So far"...?
+
+Phoenix:<br>
+Yeah, I got it. {{Color|#0070C0|(I'm glad she's not an aspiring comedienne...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Trophy
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+What's this? It looks like a shield of some kind... It's broken. Maybe it's made out of chocolate, and he took a bite out of it.
+
+Ema:<br>
+It appears to be made out of bronze with gold plating. It's not worth much. $70 tops.
+
+Phoenix:<br>
+{{Color|#0070C0|(This girl has a thing about pricing everything, doesn't she?)}}
+
+Ema:<br>
+I wonder what that big "K" means? Mysterious...
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Bouquet
+}}
+
+{{NavBox row
+|
+|
+Ema:<br>
+Wow! What an amazing bouquet!
+
+Phoenix:<br>
+No kidding. Hey, there's a card on it... "Back from the Dead -- Wendy" {{Color|#0070C0|("Wendy?"... I've heard that name somewhere before.)}}
+
+Ema:<br>
+And here beside it... A giant Steel Samurai! Wow, I want one!
+
+Phoenix:<br>
+Huh? There's something written on the bottom of his foot. "Between a rock and a hard place. -- Wendy"
+
+Ema:<br>
+Is the prosecutor in this office named "Wendy"?
+
+Phoenix:<br>
+Um... I don't think so.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Desk
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+A work desk. It's quite tidy, as one might expect.
+
+Ema:<br>
+What a nice desk! Easy to use, and easy on the eyes! It's polished so high I can see my own reflection.
+
+Phoenix:<br>
+I'd prefer not to have to look at myself while I work...
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Tea set
+}}
+
+{{NavBox row
+|
+|
+Ema:<br>
+Oooh! Cute! What a pretty tea set!
+
+Phoenix:<br>
+I go more for the instant tea bags myself.
+
+Ema:<br>
+Amazing! The drawer below is filled with packets of tea leaves! They're all sorted by place of origin and flavor! Look at this Royal blend! What an exquisitely splendid concoction!
+
+Phoenix:<br>
+{{Color|#0070C0|(There's such a thing as taking a hobby too far...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Chessboard
+}}
+
+{{NavBox row
+|
+|
+Ema:<br>
+Hey, a chessboard!
+
+Phoenix:<br>
+I'm not too up on my chess but it looks like Blue's in a bit of a tight spot.
+
+Ema:<br>
+The Red Knights have surrounded the Blue Pawn...
+
+Phoenix:<br>
+Huh?
+
+Ema:<br>
+Those horses are mounted knights. Their swords have really sharp "edges!" And check out that poor pawn, his head is kind of spiky... Kind of reminds me of you.
+
+Phoenix:<br>
+{{Color|#0070C0|(Yeah, I know, but isn't the point to surround the King?)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+''After clearing all Talk options in Prosecutor's Office - Underground Parking Lot:''
+
+<center>{{Color|green|February 22<br>High Prosecutor's Office<br>Room 1202}}</center>
+
+
+Ema:<br>
+This is the kind of room that just screams "I can do the job." Quite a change from your office, really.
+
+Phoenix:<br>
+Thanks.
+
+Ema:<br>
+Look, look! There's a trophy or something here!
+
+Phoenix:<br>
+{{Color|#0070C0|(A {{Color|#E16935|trophy}}? What, that shield?)}}
+
+Ema:<br>
+It takes real nerve to display stuff like this. Whoever's office this is, he must be a real stuck-up jerk!
+
+???:<br>
+{{tt|Phoenix Wright...|Changed from [Mr. Phoenix Wright...] in the original release}} You never tire of prying into other people's business, do you?
+
+Phoenix:<br>
+{{Color|#0070C0|(That voice...!)}} Long time, no see, Edgeworth.
+
+Ema:<br>
+Huh? Aaaaaaaaaaaaah! M-M-Mr. Edgeworth!
+
+Phoenix:<br>
+...! You know him from somewhere?
+
+Ema:<br>
+O-of course! I'm his biggest fan! My sister introduced us once, and...
+
+Phoenix:<br>
+{{tt|{{Color|#0070C0|(Right... her sister is the Chief Prosecutor, after all.)}}|Changed from [Right... her sister was the Chief Prosecutor, after all.] in the original release}}
+
+Edgeworth:<br>
+Well? What brings you here? I'll warn you... I've been known to be a real stuck-up jerk...
+
+Ema:<br>
+N-no! Did I...? No! It was just, Mr. Wright here, he...
+
+Phoenix:<br>
+Hey! Don't blame me!
+
+Ema:<br>
+W-we're just here to investigate a murder case!
+
+Edgeworth:<br>
+Murder...?
+
+Ema:<br>
+A body was found in this nasty, bright red sports car in the parking lot...
+
+Edgeworth:<br>
+Hmm? That would be {{Color|#E16935|my car}}. What of it?
+
+Ema:<br>
+{{tt|Whaaaaaaaaaaaat!? Y-y-y-your car!?|Changed from [Whaaaaaaaaaaaa!? Y-y-y-your car!?] in the original release}}
+
+Phoenix:<br>
+{{Color|#0070C0|(I'll say one thing, she certainly can scream.)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Jacket
+}}
+
+{{NavBox row
+|
+|
+Ema:<br>
+Wow! This jacket is even lacier than his usual ones! This must be his lucky trial jacket!
+
+Phoenix:<br>
+Lucky jacket, right... I've never seen him wear it.
+
+Ema:<br>
+I'm sure there's a story behind why it's in a frame! Maybe I'll be naughty... and take a picture!
+
+Phoenix:<br>
+{{Color|#0070C0|(She's getting way too excited bout this.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Bookshelf
+}}
+
+{{NavBox row
+|
+|
+Ema:<br>
+Whoa! These are all case files!? They're stacked up to the ceiling! There's even a ladder...
+
+Phoenix:<br>
+Odd... I thought Edgeworth wasn't good with heights.
+
+Ema:<br>
+He must have someone get them for him.
+
+Phoenix:<br>
+{{Color|#0070C0|(Strange... Why did I just picture Detective Gumshoe?)}}
+
+Ema:<br>
+He must study these case reports so closely... He's so cool!
+
+Phoenix:<br>
+You wouldn't say that if you saw him sweating bullets up on that ladder.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Sofa
+}}
+
+{{NavBox row
+|
+|
+Ema:<br>
+Mr. Edgeworth has such a comfy sofa!
+
+Phoenix:<br>
+Sofas like this make me want to curl up and take a nap.
+
+Ema:<br>
+I bet he pours over his case files here until the wee hours of the morning... Then he takes off his jacket, rolls up his sleeves... And goes to sleep using his arms as a pillow!
+
+Phoenix:<br>
+{{Color|#0070C0|(I don't believe it. She's actually daydreaming about Edgeworth working...)}}
+
+Ema:<br>
+I bet in the morning he has sofa hair, and little creases in his cheek from the seams! He's so cool!
+
+Phoenix:<br>
+Sofa-hair is cool!?
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Trophy
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+I've been wondering... what the heck is this?
+
+Ema:<br>
+It has a big "{{Color|#E16935|K}}" on it.
+
+Edgeworth:<br>
+<nowiki>*</nowiki>mumbles* of Prosecutors...
+
+Phoenix:<br>
+Huh? What's that?
+
+Edgeworth:<br>
+It's the "King of Prosecutors" trophy.
+
+Ema:<br>
+K-K-K... "King of Prosecutors"!?
+
+Edgeworth:<br>
+It's a great honor. They send that shield to the best prosecutor each year. What! So?
+
+Phoenix:<br>
+So that "{{Color|#E16935|K}}"... that's...
+
+Ema:<br>
+"{{Color|#E16935|K}}" stands for "{{Color|#E16935|King}}"?
+
+Edgeworth:<br>
+Yeah, you got a problem with that? I didn't design the thing!
+
+Ema:<br>
+"King of Prosecutors"... Kind of like "Employee of the Month," only better!
+
+{{Color|#0070C0|King of Prosecutors Trophy added to the Court Record.}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Trophy (subsequent times)
+}}
+
+{{NavBox row
+|
+|
+Ema:<br>
+So that's the "King of Prosecutors" shield, huh?
+
+Phoenix:<br>
+Well done, Edgeworth. You must be proud to be the King of Prosecutors!
+
+Ema:<br>
+Congratulations! King! Of! Prosecutors!
+
+Edgeworth:<br>
+Please, stop saying that.
+
+Phoenix:<br>
+{{Color|#0070C0|(That still doesn't explain one thing... Why is the tip of this shield broken off?)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Bouquet
+}}
+
+{{NavBox row
+|
+|
+Ema:<br>
+My, my, my! What an amazing bouquet! Just right for Mr. Edgeworth.
+
+Phoenix:<br>
+No kidding. Hey, there's a card on it... "Back from the Dead -- Wendy" {{Color|#0070C0|("Wendy?"... I've heard that name somewhere before.)}}
+
+Ema:<br>
+And here beside it... A giant Steel Samurai! Wow, I want one!
+
+Phoenix:<br>
+Huh? There's something written on the bottom of his foot. "Between a rock and a hard place. -- Wendy"
+
+Ema:<br>
+Wendy? Is she Mr. Edgeworth's fiancee?
+
+Phoenix:<br>
+Um... I don't think so.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Desk
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+A work desk. It's quite tidy, as one might expect.
+
+Ema:<br>
+What a nice desk! Easy to use, and easy on the eyes! It's polished so well I can see my own reflection.
+
+Phoenix:<br>
+{{Color|#0070C0|(Strange... Why did I just picture Detective Gumshoe?)}}
+
+Ema:<br>
+Maybe I'll take that name plaque as a souvenir.
+
+Phoenix:<br>
+Don't. He'll sue you.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Chessboard
+}}
+
+{{NavBox row
+|
+|
+Ema:<br>
+Hey, a chessboard!
+
+Phoenix:<br>
+I'm not too up on my chess but it looks like Blue's in a bit of a tight spot.
+
+Ema:<br>
+The Red Knights have surrounded the Blue Pawn...
+
+Phoenix:<br>
+Huh?
+
+Ema:<br>
+Those horses are mounted knights. Their swords have really sharp "edges!" And check out that poor pawn, his head is kind of spiky... Kind of reminds me of you. Mr. Edgeworth must be an avid chess player! What's wrong, Mr. Wright?
+
+Phoenix:<br>
+{{Color|#0070C0|(Edges... surrounding a pawn with spiky hair... Nah... It's nothing.)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The case
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+So, the body was found in your car?
+
+Edgeworth:<br>
+Go ahead, say it, Wright. You think I did it, don't you? After you went through all that trouble to help me last year, no less.
+
+Ema:<br>
+N-no, we don't think you did it! I mean, it was my sister who stabbed him... Uh, wait, no, she didn't do that! I mean...
+
+Edgeworth:<br>
+Wait... So you're the Chief Prosecutor's little sister, then?
+
+Ema:<br>
+Y-yes sir! Ema Skye! It, uh... It's nice to meet you again!
+
+Phoenix:<br>
+{{Color|#0070C0|(Now that didn't sound forced at all...)}}
+
+Edgeworth:<br>
+Ah, now I remember. You've... really grown. I'll admit, it was a surprise to me, too. To think that my own car would become the scene of a murder. More surprising still... {{tt|I'm being forced to prove my superior's guilt.|Changed from [Now I'm forced to prove my superior's guilt.] in the original release}}
+
+Phoenix:<br>
+I can understand... W-wait! ...What did you say!?
+
+Edgeworth:<br>
+Lana Skye is the Chief Prosecutor... the top prosecutor in the district. She can't prosecute herself, so I'll be the prosecutor at the trial tomorrow.
+
+Ema:<br>
+You!? Mr. Edgeworth...
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Edgeworth
+}}
+
+{{NavBox row
+|
+|
+Edgeworth:<br>
+To be honest... It's a bit of a miracle I'm still here at all.
+
+Phoenix:<br>
+What do you mean?
+
+Edgeworth:<br>
+Rumors. You've heard the rumors about me, haven't you?
+
+Phoenix:<br>
+{{Color|#0070C0|(Miles Edgeworth... It's hard to remember a time when there WEREN'T rumors about this guy... Forging evidence, arranging false testimony, illegal searches, you name it...)}}
+
+Edgeworth:<br>
+Thanks to you, my innocence was established in the trial at the end of last year. However, there are some who say I'm the one responsible for the current incident.
+
+Phoenix:<br>
+Wh-what? That's crazy!
+
+Edgeworth:<br>
+Hmph. Some people need very little excuse to think ill of others. It's a fact of life. Impossible to stop.
+
+Ema:<br>
+But...
+
+Edgeworth:<br>
+Some of them even go so far as to present me with toys like this... They think it's funny.
+
+Phoenix:<br>
+{{Color|#0070C0|(Toys? That {{Color|#E16935|bronze shield}}? There's got to be a story behind that one...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Lana Skye (appears after "The case")
+}}
+
+{{NavBox row
+|
+|
+Edgeworth:<br>
+Chief prosecutor Skye? Yes... We first worked together on a case two years ago. It was my first big case.
+
+Ema:<br>
+That's right, I remember.
+
+Phoenix:<br>
+{{Color|#0070C0|(Two years ago... I wasn't even a lawyer yet.)}}
+
+Edgeworth:<br>
+Since then, I always felt that she was looking out for me... It appears I was mistaken.
+
+Ema:<br>
+M-mistaken!? Why? I mean, I know she's not the warmest person... But I'm sure she felt some responsibility for you!
+
+Edgeworth:<br>
+Then... why? Why did she stab someone in the trunk of my car? Not only that... She stabbed him with my knife.
+
+Ema:<br>
+Wha... Whaaaaaat!? Mr. Edgeworth! Your knife was the murder weapon!?
+
+Edgeworth:<br>
+{{tt|To be specific, it was the knife I keep in the toolbox in the trunk of my car.|Changed from [To be specific, it was the knife kept in the toolbox in the trunk of my car.] in the original release}}
+
+{{Color|#0070C0|Edgeworth's Knife added to the Court Record.}}
+
+Phoenix:<br>
+Um... Edgeworth?
+
+Edgeworth:<br>
+What?
+
+Phoenix:<br>
+Are you sure you didn't do it?
+
+Edgeworth:<br>
+...
+
+Phoenix:<br>
+{{Color|#0070C0|(C'mon, can't he take a joke?)}}
+
+Ema:<br>
+You have a strange sense of humor, Mr. Wright!
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Lana Skye (subsequent times)
+}}
+
+{{NavBox row
+|
+|
+Edgeworth:<br>
+Chief prosecutor Skye? Yes... We first worked together on a case two years ago. It was my first big case.
+
+Ema:<br>
+That's right, I remember.
+
+Phoenix:<br>
+{{Color|#0070C0|(Two years ago... I wasn't even a lawyer yet.)}}
+
+Edgeworth:<br>
+Since then, I always felt that she was looking out for me... It appears I was mistaken.
+
+Ema:<br>
+M-mistaken!? Why? I mean, I know she's not the warmest person... But I'm sure she felt some responsibility for you!
+
+Edgeworth:<br>
+Then... why? Why did she stab someone in the trunk of my car? Not only that... She stabbed him with my knife.
+
+Ema:<br>
+Wha... Whaaaaaat!? Mr. Edgeworth! Your knife was the murder weapon!?
+
+Edgeworth:<br>
+{{tt|To be specific, it was the knife I keep in the toolbox in the trunk of my car.|Changed from [To be specific, it was the knife kept in the toolbox in the trunk of my car.] in the original release}}
+
+Phoenix:<br>
+Um... Edgeworth?
+
+Edgeworth:<br>
+What?
+
+Phoenix:<br>
+Are you sure you didn't do it?
+
+Edgeworth:<br>
+...
+
+Phoenix:<br>
+{{Color|#0070C0|(C'mon, can't he take a joke?)}}
+
+Ema:<br>
+You have a strange sense of humor, Mr. Wright!
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The day of the crime (appears after "Edgeworth" and presenting Prosecutor Trophy)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Could you tell me more about yesterday... the day of the murder?
+
+Edgeworth:<br>
+Yesterday was the annual cleaning day at the Prosecutor's Office.
+
+Ema:<br>
+Cleaning day?
+
+Edgeworth:<br>
+Working with the Police Department, we sort and file all evidence for solved cases. We call it "{{Color|#E16935|evidence transferral}}."
+
+Ema:<br>
+Wiping your hands of old cases, in other words.
+
+Edgeworth:<br>
+Oh, and another thing... A ceremony was held at the Police Department. There's an annual review and awards for outstanding police officers and prosecutors.
+
+Phoenix:<br>
+And that's when you got the shield?
+
+Edgeworth:<br>
+I was at the police department yesterday afternoon... I got back here at {{Color|#E16935|5:12}}.
+
+Phoenix:<br>
+That's... very precise.
+
+Ema:<br>
+People like myself and Mr. Edgeworth pride ourselves on our precision, Mr. Wright.
+
+Edgeworth:<br>
+No, I place little faith in my memory. The only thing I trust is solid evidence.
+
+{{Color|#0070C0|Edgeworth's Parking Stub added to the Court Record.}}
+
+Edgeworth:<br>
+This is the parking stub from the underground lot.
+
+Phoenix:<br>
+{{Color|#0070C0|(The murder took place around {{Color|#E16935|5:15}}...)}}
+
+Ema:<br>
+So the murder happened right after you got back.
+
+Edgeworth:<br>
+What, Wright? I'd appreciate it if you'd direct that suspicious glare elsewhere.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The day of the crime (subsequent times)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Could you tell me more about yesterday... the day of the murder?
+
+Edgeworth:<br>
+Yesterday was the annual cleaning day at the Prosecutor's Office.
+
+Ema:<br>
+Cleaning day?
+
+Edgeworth:<br>
+Working with the Police Department, we sort and file all evidence for solved cases. We call it "{{Color|#E16935|evidence transferral}}."
+
+Ema:<br>
+Wiping your hands of old cases, in other words.
+
+Edgeworth:<br>
+Oh, and another thing... A ceremony was held at the Police Department. There's an annual review and awards for outstanding police officers and prosecutors.
+
+Phoenix:<br>
+And that's when you got the shield?
+
+Edgeworth:<br>
+I was at the police department yesterday afternoon... I got back here at {{Color|#E16935|5:12}}.
+
+Phoenix:<br>
+That's... very precise.
+
+Ema:<br>
+People like myself and Mr. Edgeworth pride ourselves on our precision, Mr. Wright.
+
+Edgeworth:<br>
+No, I place little faith in my memory. The only thing I trust is solid evidence. This is the parking stub from the underground lot.
+
+Phoenix:<br>
+{{Color|#0070C0|(The murder took place around {{Color|#E16935|5:15}}...)}}
+
+Ema:<br>
+So the murder happened right after you got back.
+
+Edgeworth:<br>
+What, Wright? I'd appreciate it if you'd direct that suspicious glare elsewhere.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Attorney's Badge
+}}
+
+{{NavBox row
+|
+|
+Edgeworth:<br>
+I once dreamed of being a defense attorney, a long time ago.
+
+Ema:<br>
+What? You wanted to be a defense attorney, Mr. Edgeworth?
+
+Edgeworth:<br>
+Yet, my path is laid out clearly before me... I have no time to reflect on what might have been.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Goodman's ID
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Say, Edgeworth, I was wondering about this...
+
+Ema:<br>
+M-Mr. Wright!
+
+Phoenix:<br>
+Huh? What?
+
+Ema:<br>
+Are you sure you should be showing that to Mr. Edgeworth?
+
+Phoenix:<br>
+Oh. {{Color|#0070C0|(He'll take it for sure, won't he.)}}
+
+Ema:<br>*sigh* I wish I could be on the same side as Mr. Edgeworth... But then my sister would be found guilty!
+
+Phoenix:<br>
+{{Color|#0070C0|(If she sighs any deeper I'm going to start getting depressed...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Prosecutor Trophy
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+{{tt|So, basically, this says you were the best of the best last year, huh?|Changed from [So, in other words, you were the best of the best this year, huh?] in the original release}}
+
+Edgeworth:<br>
+You can take that foolish grin elsewhere, Wright. I lost a day of work to receive that travesty.
+
+Ema:<br>
+Huh? Why's that?
+
+Edgeworth:<br>
+{{tt|I had to go to {{Color|#E16935|the Police Department}} to receive that broken shield.|Changed from [I had to go to the Police Department ceremony to receive that broken shield.] in the original release}}
+
+Phoenix:<br>
+The Police Department?
+
+Edgeworth:<br>
+{{tt|Yes. Right next to the Police Station downtown. You've been THERE, haven't you?|Changed from [Yes. Right next to the Police Station downtown. You've been there, correct?] in the original release}}
+
+Phoenix:<br>
+Where Detective Gumshoe works? Yeah.
+
+Ema:<br>
+Um, I was wondering something about your shield... Why is it broken?
+
+Edgeworth:<br>
+What does it matter? I've got more important things to worry about.
+
+Ema:<br>
+Oh. Right...
+
+Phoenix:<br>
+{{Color|#0070C0|(He doesn't seem too concerned about his award, for better or for worse.)}}
+
+Edgeworth:<br>
+Yesterday was a very busy day for the Prosecutor's Office.
+
+Ema:<br>
+Maybe... we should ask him more about yesterday?
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Anything else
+}}
+
+{{NavBox row
+|
+|
+Edgeworth:<br>
+It's against my policy to discuss evidence with the defense. Especially with you.
+
+Ema:<br>
+He doesn't like you much, does he, Mr. Wright?
+
+Phoenix:<br>
+{{Color|#0070C0|(Nah. With Edgeworth it's never personal... It's all about winning tomorrow.)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine evidence
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Edgeworth's Knife
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Bloodstain
+}}
+
+{{NavBox row
+|
+|
+Ema:<br>
+This must be the victim's blood, right?
+
+Phoenix:<br>
+Either that, or Edgeworth cut himself peeling an apple. What's Edgeworth doing with a knife like this anyway?
+
+Ema:<br>
+Hey! Maybe he spends his weekends roughing it in the wild!
+
+Phoenix:<br>
+Edgeworth? In the wild? I think my fruit-peeling theory is more likely.
+
+Ema:<br>
+Are you kidding? I always pictured him as an outdoorsman!
+
+Phoenix:<br>
+{{Color|#0070C0|(Now there's a scary thought...)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Prosecutor Trophy
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Plaque on underside
+}}
+
+{{NavBox row
+|
+|
+Ema:<br>
+Hey, check it out! There's a metal plate here!
+
+Phoenix:<br>
+Hm. It looks like the names of all the previous recipients are engraved on it.
+
+Ema:<br>
+Wow. One guy's listed a bunch of times! "von Karma"... I guess he must be a foreigner?
+
+Phoenix:<br>
+Uh, yeah. That's probably it.
+
+Ema:<br>
+Well wherever he's from, he must have been an amazing prosecutor! I'd like to meet this Mr. "von Karma" sometime!
+
+Phoenix:<br>
+{{Color|#0070C0|(When she says it, his name does have kind of a ring to it...)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Parking Stub
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Timestamp
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+"Miles Edgeworth - 17:12"... This is dated the day of the crime.
+
+Ema:<br>
+The murder took place three minutes after Edgeworth parked his car. If only he was held up at a couple extra lights... he wouldn't have been caught up in this whole affair.
+
+Phoenix:<br>
+Perhaps.
+
+Ema:<br>
+It just goes to show you never know what'll happen when you run a yellow light.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+''After clearing all Talk options:''
+
+???:<br>
+Um...! Excuse me! But is Mr. Edgeworth, uh... anywhere on the premises?
+
+Edgeworth:<br>
+I'm Edgeworth. What is it?
+
+Officer:<br>
+I'm here, sir, at the request of the Chief, sir! I've got your report, sir!
+
+Edgeworth:<br>
+Report? What? Did you find new evidence in the case against Chief Prosecutor Skye!?
+
+Phoenix:<br>
+{{Color|#0070C0|(I don't like the way this conversation is going at all...)}}
+
+Officer:<br>
+Er... Skye, sir? No, sir! No name of that kind, sir! Not in this report, sir!
+
+Edgeworth:<br>
+...!
+
+Phoenix:<br>
+{{Color|#0070C0|(I think I just heard Edgeworth's lid blow.)}}
+
+Ema:<br>
+Mr. Edgeworth's lid isn't on very tight, is it?
+
+Edgeworth:<br>
+I made a clear request to the Police Department, did I not? I need to focus on the trial tomorrow, so don't bring me anything unrelated!
+
+Officer:<br>
+Sir! But, but sir! I'm just following orders, sir! They told me to bring this to you! I wasn't aware of the peculiars of your arrangement with us, sir!
+
+Edgeworth:<br>
+Give me your name!
+
+Meekins:<br>
+U-uh, yes... yes, Sir! M-M-Meekins, sir. Officer Meekins!
+
+Edgeworth:<br>
+Right. Officer Meekins? Take your report and leave. And good luck with that raise next month.
+
+Meekins:<br>
+<nowiki>*</nowiki>whimper* B-but, sir, I d-didn't know!
+
+Phoenix:<br>
+{{Color|#0070C0|(Poor guy. Looks like he was absent on the day they gave out brains and good luck.)}}
+
+Edgeworth:<br>
+Wright.
+
+Phoenix:<br>
+Y-yes, sir!? {{Color|#0070C0|(Gah! He caught me off guard!)}}
+
+Edgeworth:<br>
+As you can see, I'm busy. You may leave now.
+
+Ema:<br>
+L-let's do as he says, Mr. Wright!
+
+Edgeworth:<br>
+The victim was a detective from the same department as that patrolman just now. Go down to the Police Department. You can ask more there.
+
+Phoenix:<br>
+U-uh... Thanks. {{Color|#0070C0|(He seems to have finally calmed down at least.)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Trophy
+}}
+
+{{NavBox row
+|
+|
+Edgeworth:<br>
+I'm busy preparing for tomorrow. And I'm not in the mood for idle banter. Especially not with you.
+
+Ema:<br>
+L-let's go, Mr. Wright!
+
+Phoenix:<br>
+{{Color|#0070C0|(Fine. I'll just have to talk to him when he perks up.)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Any option
+}}
+
+{{NavBox row
+|
+|
+Edgeworth:<br>
+I'm busy preparing for tomorrow. And I'm not in the mood for idle banter. Especially not with you.
+
+Ema:<br>
+L-let's go, Mr. Wright!
+
+Phoenix:<br>
+{{Color|#0070C0|(Fine. I'll just have to talk to him when he perks up.)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Anything
+}}
+
+{{NavBox row
+|
+|
+Edgeworth:<br>
+I'm busy preparing for tomorrow. And I'm not in the mood for idle banter. Especially not with you.
+
+Ema:<br>
+L-let's go, Mr. Wright!
+
+Phoenix:<br>
+{{Color|#0070C0|(Fine. I'll just have to talk to him when he perks up.)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+''Underground Parking Lot''
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Anything else
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Could you take a look at this?
+
+Angel:<br>
+You!
+
+Phoenix:<br>
+Y-yes!?
+
+Angel:<br>
+You said you wanted some hot tea, right?
+
+Phoenix:<br>
+Uh, no, but thanks. {{Color|#0070C0|(She didn't even look at me.)}}
+
+Ema:<br>
+Mmm! You must have to brew the leaves a long time to get rich flavor like this!
+
+Angel:<br>
+We "pre-infuse" the leaves with steam before brewing.
+
+Ema:<br>
+I knew it! So that's the secret to their aroma! Exquisite!
+
+Phoenix:<br>
+{{Color|#0070C0|(The only thing I'm smelling here is wasted time...)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+<center>{{Color|green|February 22<br>Police Department<br>Entrance}}</center>
+
+
+Ema:<br>
+Whew... We're finally here. {{tt|Why would they put the Police Department so far away from the Prosecutor's Office?|Changed from [Why would they put the detectives so far away from the Prosecutor's Office?] in the original release}}
+
+Phoenix:<br>
+{{tt|Beats me. That took almost 30 minutes by taxi... and traffic wasn't even that bad.|Changed from [That took almost 30 minutes by taxi... and traffic wasn't even that bad.] in the original release}} {{tt|The Police Department, huh... I've only ever been to Criminal Affairs next door... Hm?|Changed from [This is my first time to the Police Department, actually. ?] in the original release}} Hold on, what's that?
+
+Ema:<br>
+Disturbing! Why does it undulate like that?
+
+Phoenix:<br>
+Oh, wait I know. This is the "Blue Badger." They're trying to make him the police mascot.
+
+Ema:<br>
+{{tt|Wow, Mr. Wright! You sure know a lot about the police!|Changed from [Wow, Mr. Wright! You know a lot about the Police Department!] in the original release}} Still, he does seem familiar, somehow...
+
+Phoenix:<br>
+Forget the Blue Badger! Who's that next to him!?
+
+Ema:<br>
+Someone appears to be... dancing with the Blue Badger... Uh oh. He noticed me.
+
+Phoenix:<br>
+He sure is running over here fast...
+
+Gumshoe:<br>
+H-h-h-hey, pal! W-w-w-what're you doin' here!?
+
+Phoenix:<br>
+That's my line, Detective Gumshoe. Specifically, why were you dancing over there?
+
+Gumshoe:<br>
+What!? Um, well...
+
+Phoenix:<br>
+{{Color|#0070C0|(Well, at least he doesn't seem to be busy. This is our chance to get information!)}}
+
+Gumshoe:<br>
+Hey! I'll have you know I'm a very busy man, pal.
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Bulletin board
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+The usual wanted posters are hanging up on the bulletin board here. «Do you know this face!? If you do, dial 911!»
+
+Ema:<br>
+You know, Mr. Wright, I've always thought it was kind of funny... I've never seen anyone who looked like the people in these posters. They hardly even look human!
+
+Phoenix:<br>
+... {{Color|#0070C0|(She has a point...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Blue Badger
+}}
+
+{{NavBox row
+|
+|
+Ema:<br>
+Uh, I was wondering about that...
+
+Gumshoe:<br>
+What? The Dancing Blue Badger? It's my masterpiece!
+
+Phoenix:<br>
+You made this, Detective Gumshoe?
+
+Gumshoe:<br>
+The chief threw together some designs and I just did my thing, pal.
+
+Ema:<br>
+N-nice work...
+
+Gumshoe:<br>
+It's battery-powered, so it can go anywhere! There's no switch, so it just dance dance dances until the batteries die!
+
+Ema:<br>
+Poor Blue Badger... fated to dance until he drops.
+
+{{Color|#0070C0|Blue Badger added to the Court Record.}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Blue Badger (subsequent times)
+}}
+
+{{NavBox row
+|
+|
+Ema:<br>
+Uh, I was wondering about that...
+
+Gumshoe:<br>
+What? The Dancing Blue Badger? It's my masterpiece!
+
+Phoenix:<br>
+You made this, Detective Gumshoe?
+
+Gumshoe:<br>
+The chief threw together some designs and I just did my thing, pal.
+
+Ema:<br>
+N-nice work...
+
+Gumshoe:<br>
+It's battery-powered, so it can go anywhere! There's no switch, so it just dance dance dances until the batteries die!
+
+Ema:<br>
+Poor Blue Badger... fated to dance until he drops.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Entrance sign
+}}
+
+{{NavBox row
+|
+|
+Ema:<br>
+I always get excited when I come to the police station.
+
+Phoenix:<br>
+Why is that?
+
+Ema:<br>
+It just feels like I've jumped into a movie.
+
+Phoenix:<br>
+Huh?
+
+Ema:<br>
+You know, with all the police and criminals.
+
+Phoenix:<br>
+W-well, I don't know if this is all that exciting.
+
+Ema:<br>
+Sure it is! Look at those two officers over there. They're probably talking about the latest bust!
+
+Phoenix:<br>
+... Funny, I thought they were talking about the weather.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Glass doors
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+The detectives in there look pretty busy.
+
+Ema:<br>
+Just imagine! Right now... Behind those doors...! A police drama in action!
+
+Phoenix:<br>
+... {{Color|#0070C0|(Somehow the thought fails to excite me...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Officers
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Look, that patrolman is saluting the other guy. He must be a detective!
+
+Police:<br>
+And then I said "hey, you do that, your soup will get cold, buddy."
+
+Patrolman:<br>
+Th-That's hilarious, sir! I laughed so hard I cried!
+
+Ema:<br>
+... I guess he wasn't saluting, he was wiping tears from his eyes.
+
+Phoenix:<br>
+They make a good pair.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Banner
+}}
+
+{{NavBox row
+|
+|
+Ema:<br>
+The banner here is announcing the "Crime Fighting Campaign."
+
+Phoenix:<br>
+Nice slogan...
+
+Ema:<br>
+I wonder if they'll be selling fingerprinting sets.
+
+Phoenix:<br>
+I don't think it's that kind of campaign.
+
+Ema:<br>
+What family wouldn't want a set at home? It's good for finding out who snuck into the cookie jar.
+
+Phoenix:<br>
+I think most families can figure that out without the extra help.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Police car
+}}
+
+{{NavBox row
+|
+|
+Ema:<br>
+Mr. Wright! Do you know why patrol cars are painted black and white?
+
+Phoenix:<br>
+No idea. Why?
+
+Ema:<br>
+Well, I think they're designed after a panda!
+
+Phoenix:<br>
+A panda...?
+
+Ema:<br>
+Not that I have scientific proof. It's just a theory.
+
+Phoenix:<br>
+Um... do you mind me asking how you came up with that theory?
+
+Ema:<br>
+It was when I was on a school trip! I saw a patrol car and it came to me! We had just been at the zoo, see...
+
+Phoenix:<br>
+... What about zebras? Or did they not have those at your zoo?
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The case
+}}
+
+{{NavBox row
+|
+|
+Gumshoe:<br>
+I'll give you one word of advice, pal. You'd better not agree to defend the suspect in this case.
+
+Ema:<br>
+Wh... Why not?
+
+Gumshoe:<br>
+Huh? Well... It's just that the Chief Prosecutor has confessed to the crime. She says she summoned the detective to the Prosecutor's Office and... she killed him.
+
+Ema:<br>
+But, what if she's not telling the truth!?
+
+Gumshoe:<br>
+Yes, well... no! C'mon, pal! There's plenty of evidence against her!
+
+Ema:<br>
+B-but what if the evidence was faked?
+
+Gumshoe:<br>
+Hey, pal. Can I speak to you for a second?
+
+Phoenix:<br>
+Huh? Me?
+
+Gumshoe:<br>
+Why is this little girl so peeved at me?
+
+Phoenix:<br>
+{{tt|She's a relative of the suspect. She's Lana Skye's sister.|Changed from [She's a relative of the suspect. Lana Skye's sister.] in the original release}}
+
+Gumshoe:<br>
+Whoa!!! The Chief Prosecutor's little sister!?
+
+Ema:<br>
+Just, please investigate this case carefully, okay? Scientifically!
+
+Gumshoe:<br>
+Yessir! Oh, by the way. You might want to keep your voices down. You don't want to be overheard using words like "faked"...
+
+Ema:<br>
+Huh?
+
+Gumshoe:<br>
+It's just... it's a sensitive issue with us these days.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The investigation
+}}
+
+{{NavBox row
+|
+|
+Ema:<br>
+So... what are you doing here, Detective Gumshoe?
+
+Gumshoe:<br>
+Me? Oh, well... nothing, really. They kicked me out of Criminal Affairs...
+
+Phoenix:<br>
+Detective Gumshoe! What did you do this time?
+
+Gumshoe:<br>
+Whaddya mean, "this time"!?
+
+Ema:<br>
+Then, what happened? I know things are busy right now... I mean... with my sister's case and all...
+
+Gumshoe:<br>
+It's true. We've never had a Chief Prosecutor murder anyone before! Only the highest-ranked people are being let into Criminal Affairs now... The lowest ranking guy in there is our chief of detectives. They're not letting any of us rank-and-file detectives in at all.
+
+Ema:<br>
+None of you?
+
+Phoenix:<br>
+{{Color|#0070C0|(I know this is an important trial, but isn't that a little odd?)}}
+
+Gumshoe:<br>
+So, anyway, I thought I'd spend the day getting the badger dance down pat.
+
+Ema:<br>
+Um... Isn't there anything else you could be doing?
+
+Gumshoe:<br>
+The Chief of Police himself is directing this investigation, pal. And Officer Marshall was assigned to the underground parking lot.
+
+Ema:<br>
+Officer Marshall...
+
+Phoenix:<br>
+{{Color|#0070C0|(Now that I think about it, Ema did seem to know that Marshall guy.)}}
+
+Gumshoe:<br>
+A patrolman in charge of a crime scene... It's unheard of, pal!
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Bruce Goodman (appears after presenting Goodman's ID)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+So... this ID card belonged to the victim?
+
+Gumshoe:<br>
+He was a detective, like myself. Detective Bruce Goodman.
+
+Ema:<br>
+Hmm... Don't you think it's strange? I mean, why would the victim's ID card be lying on the ground where we found it?
+
+Gumshoe:<br>
+Well, Detective Goodman should have been at the Police Department yesterday. There was an evidence transferal for a case he handled two years ago.
+
+Ema:<br>
+{{Color|#E16935|Evidence transferal}}... Mr. Edgeworth mentioned that too. But... Detective Goodman was killed at the Prosecutor's Office...
+
+Gumshoe:<br>
+Well, that's the thing... It's hard to say this, but... Word is that {{Color|#E16935|Chief Prosecutor Skye}} called him out there, to the parking lot.
+
+Phoenix:<br>
+{{Color|#0070C0|(And Lana's confessing as much...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = {{tt|Edgeworth's troubles|Changed from [Rumors at law] in the original release}} (appears after presenting Prosecutor Trophy, and Edgeworth's Knife or Parking Stub)
+}}
+
+{{NavBox row
+|
+|
+Gumshoe:<br>
+He's in a tough spot, again...
+
+Phoenix:<br>
+"Again"...?
+
+Gumshoe:<br>
+Well, it all started with the murder of that defense attorney, Hammond.
+
+Ema:<br>
+{{tt|But Mr. Edgeworth was found innocent!|Changed from [But Edgeworth was found innocent!] in the original release}}
+
+Gumshoe:<br>
+{{tt|Listen, pal, there have always been rumors about Mr. Edgeworth.|Changed from [Listen, pal, there have always been rumors about Edgeworth.] in the original release}} Forging evidence, making deals with witnesses... Nothing outright, but there were always whispered rumors. Ever since he was accused of murder, no one's whispering. They're practically shouting!
+
+Ema:<br>
+But... but there's no evidence against him!
+
+Gumshoe:<br>
+Well, Mr. Edgeworth has always had unusually strong ties to the department higher-ups. It's only natural that people would be suspicious.
+
+Phoenix:<br>
+{{Color|#0070C0|(I had no idea he was under the gun...)}}
+
+Gumshoe:<br>
+Anyway, this latest case has started a new rumor. People say the only reason he took this case... is because he's aiming for the Chief Prosecutor position himself!
+
+Phoenix:<br>
+W-what!?
+
+Gumshoe:<br>
+But I know the truth, pal! Nobody wants to be the one who has to prosecute the chief prosecutor! Mr. Edgeworth is biting the bullet on this one! He's doing this for all of us!
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Attorney's Badge
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Detective... here's my attorney's badge.
+
+Gumshoe:<br>
+You show this to me every time we meet, pal. Real men show their police badge. 'Nuff said!
+
+Ema:<br>
+I wish had a badge... Even an ID card would be nice...
+
+Phoenix:<br>
+{{Color|#0070C0|(Wait... Speaking of ID cards, I found that {{Color|#E16935|detective's card}}, didn't I...?)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Goodman's ID
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Um, Detective Gumshoe? What can you tell me about this?
+
+Gumshoe:<br>
+Huh? Hey, pal! This is a detective's ID card! You can't just keep that! You have to turn it in to the police! It's people like you that get me into so much trouble all the time!
+
+Phoenix:<br>
+{{Color|#0070C0|(Meaning Detective Gumshoe must drop his card a lot.)}}
+
+Gumshoe:<br>
+Hmm... let's see... "{{Color|#E16935|Bruce Goodman}}"... Goodman... Sounds familiar... ... Nah, my mistake.
+
+Ema:<br>
+{{tt|But, didn't you work together with him in Criminal Affairs?|Changed from [But, don't you work together with him in Criminal Affairs?] in the original release}}
+
+Gumshoe:<br>
+Whoa!!! Now I remember! Bruce Goodman! He's {{Color|#E16935|the victim}}!
+
+Phoenix:<br>
+{{Color|#0070C0|(That's what I thought...)}}
+
+Ema:<br>
+Can you tell us more, Detective Gumshoe?
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Goodman's ID (subsequent times)
+}}
+
+{{NavBox row
+|
+|
+Gumshoe:<br>
+This ID card belongs to the victim, Detective Bruce Goodman. You can do just about anything these days with a card and the right secret number... scary!
+
+Phoenix:<br>
+It's only scary because you keep dropping your card, Detective Gumshoe.
+
+Gumshoe:<br>
+I forget my secret number a lot, too. It's scary! But... but I'm me, after all! And what could be wrong with that!?
+
+Phoenix:<br>
+{{Color|#0070C0|(I think I'll stay out of this conversation.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Prosecutor Trophy
+}}
+
+{{NavBox row
+|
+|
+Gumshoe:<br>
+Hey, that's it! That's the "King of Prosecutors" award that Mr. Edgeworth got yesterday!
+
+Phoenix:<br>
+Were you at the awards ceremony, Detective Gumshoe?
+
+Gumshoe:<br>
+Of course, pal! I got an award for diligence, myself.
+
+Phoenix:<br>
+Ah... congratulations.
+
+Ema:<br>
+I was wondering, why is the award a shield? And... why is it broken?
+
+Gumshoe:<br>
+Oh, there's a reason. Um... I'll tell you what it is later.
+
+Phoenix:<br>
+{{Color|#0070C0|(Apparently, he's forgotten.)}}
+
+Gumshoe:<br>
+But, I was proud of Mr. Edgeworth for winning that award. {{tt|Even with all the naysayers in the Prosecutor's Office.|Changed from [He's even got naysayers in the Prosecutor's Office.] in the original release}}
+
+Phoenix:<br>
+{{tt|{{Color|#0070C0|("Naysayers"? Must be because of the rumors...)}}|Changed from [Yeah, we've heard about the rumors...] in the original release}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Edgeworth's Knife or Parking Stub
+}}
+
+{{NavBox row
+|
+|
+Gumshoe:<br>
+Found in Mr. Edgeworth's car, stabbed with Mr. Edgeworth's knife, huh... What would drive Chief Prosecutor Skye to do such a thing?
+
+Ema:<br>
+...
+
+Gumshoe:<br>
+W-wait, I didn't mean... I mean, sure, of course someone else really did it! Someone who must have, um... Someone who must have a grudge against Mr. Edgeworth!
+
+Phoenix:<br>
+{{Color|#0070C0|(The car and the knife do seem a little too well-organized to be a coincidence.)}}
+
+Ema:<br>
+Poor Mr. Edgeworth... What could have happened?
+
+Phoenix:<br>
+{{Color|#0070C0|(We have to find out a little more about what's going on with Edgeworth...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Anything else
+}}
+
+{{NavBox row
+|
+|
+Gumshoe:<br>
+As a detective, I have to keep my mouth shut on that one. I know better than to go blabbing on about things I don't know about...
+
+Phoenix:<br>
+No, I wouldn't want you to do that either...
+
+Gumshoe:<br>
+Good. 
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+''After clearing all Talk options and examining Blue Badger:''
+
+Gumshoe:<br>
+... And that's all I know about that. I'm not officially on the case, you know.
+
+Ema:<br>
+Thank you!
+
+Phoenix:<br>
+Why aren't you handling the case, Detective Gumshoe? We met the guy who is... what was his name? The guy in the parking lot...
+
+Gumshoe:<br>
+That'd be Officer Marshall. He was appointed directly by the Chief of Police...
+
+Phoenix:<br>
+Officer Marshall... Is he some kind of Wild West sheriff or something?
+
+Gumshoe:<br>
+No, Jake Marshall's just a regular officer... From West LA.
+
+Phoenix:<br>
+For a moment there, I wasn't sure.
+
+Gumshoe:<br>
+Look, pal, let me try to make things a little easier for you. Show them this and they'll let you examine the crime scene... maybe.
+
+{{tt|{{Color|#0070C0|Detective Gumshoe's Letter of Introduction added to the Court Record.}}|Changed from [Letter of Introduction from Detective Gumshoe added to the Court Record.] in the original release}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine evidence
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Letter of Introduction
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Crossed-out writing
+}}
+
+{{NavBox row
+|
+|
+Ema:<br>
+{{tt|Hey, look here! It looks like something's been crossed out.|Changed from [Hey, look here! It looks like something's been erased.] in the original release}}
+
+Phoenix:<br>
+Maybe it was a letter or something to Detective Gumshoe.
+
+Ema:<br>
+Let's see... "Annual bonus: $20." Um... I think a couple zeros are missing.
+
+Phoenix:<br>
+No, that sounds about right. {{Color|#0070C0|(At least in that detective's case...)}}
+
+Ema:<br>
+... Maybe I should rethink my career as an investigator.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+{{Color|#0070C0|(I'll be surprised if this gets us anywhere...)}}
+
+Gumshoe:<br>
+Just act like you're supposed to be there, and nobody will look at you twice, pal!
+
+-----
+
+<center>{{Color|green|February 22<br>Prosecutor's Office<br>Underground Parking Lot}}</center>
+
+
+Phoenix:<br>
+{{Color|#0070C0|(Looks like the investigation is still going...)}}
+
+???:<br>
+I have to be getting back to the shop...
+
+???:<br>
+Sorry... Looks like I'll be stuck in this pit 'til the sun sleeps.
+
+???:<br>
+I'll see you in my dreams tonight, then, baby.
+
+Angel:<br>
+Oh! Still here?
+
+Ema:<br>
+Ah, h-hello.
+
+Angel:<br>
+Why the surprised looks? Didn't I mention...? I've got a boyfriend in Criminal Affairs, too.
+
+Phoenix:<br>
+{{Color|#0070C0|(What happened to the security guard!?)}}
+
+Marshall:<br>
+Hey! What's wrong, Bambina? You're lookin' like a dogie that's lost its herd!
+
+Phoenix:<br>
+{{Color|#0070C0|(Jake Marshall... Strange guy to put in charge of a crime scene.)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Anywhere
+}}
+
+{{NavBox row
+|
+|
+Marshall:<br>
+If you want to take a closer look, you'll have to deal with me first, pardner.
+
+Phoenix:<br>
+Huh...
+
+Marshall:<br>
+A duel at sunset... The winner leaves the loser in the dust and takes all. The blood law of the gunman!
+
+Ema:<br>
+Note to self: jurisdiction squabbles are settled by dueling.
+
+Phoenix:<br>
+{{Color|#0070C0|(I think one body per murder case is enough, thanks.)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Any option
+}}
+
+{{NavBox row
+|
+|
+Ema:<br>
+There's something I wanted to ask you!
+
+Marshall:<br>
+The scene of the crime... a cold grave for men who've lost their dreams... And me? I watch over them as they sleep... dreaming of the desert's harsh judgment. ...
+
+Ema:<br>
+He's asleep.
+
+Phoenix:<br>
+Well... should we show this hopeless case something to catch his interest?
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Attorney's Badge, Goodman's ID, Prosecutor Trophy, or Parking Stub
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Officer Marshall? Could you take a look at this?
+
+Marshall:<br>
+Whoa, pardner! If you're fixing to draw on me, you best be ready for a shootout! You ready to become food for the vultures, compadre?
+
+Ema:<br>
+Are you ready, Mr. Wright?
+
+Phoenix:<br>
+{{Color|#0070C0|(Somehow I don't think he's going to help us.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Letter of Introduction
+}}
+
+{{NavBox row
+|
+|
+''Leads to:''<br>
+"Would you mind reading this for me?"
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Anything else
+}}
+
+{{NavBox row
+|
+|
+Marshall:<br>
+Alright, compadre! Count to three!
+
+Phoenix:<br>
+Huh?
+
+Marshall:<br>
+You gotta do that if you're going to draw evidence on someone. That's what we do in Texas.
+
+Phoenix:<br>
+Remind me never to visit Texas.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+Would you mind reading this for me?
+
+Marshall:<br>
+What's this? I warn you, fan letters to me go right in the spittoon!
+
+Phoenix:<br>
+It's a letter of introduction from Detective Gumshoe. May we investigate?
+
+Marshall:<br>
+Gumshoe...? Ah, that old cowdog? Hmm... He holding a birthday party or something?
+
+Phoenix:<br>
+Huh?
+
+Marshall:<br>
+Look, where it should say letter of "introduction"... It says "invitation."
+
+Phoenix:<br>
+Ah... I think he just miswrote it. {{tt|{{Color|#0070C0|(Wait, why am I getting all defensive here!?)}}|Changed from [Great, Detective Gumshoe. I owe you one...] in the original release}}
+
+Marshall:<br>
+No worries. This proves it's from Detective Gumshoe, better than a blood test. Guess I'd better let you in, then.
+
+Ema:<br>
+Th-thank you, Officer Marshall!
+
+Phoenix:<br>
+{{Color|#0070C0|({{tt|Oh, that's right... He's a "patrolman," not a "detective"...|Changed from [Officer Marshall isn't a 'detective'... he's a 'patrolman'...] in the original release}} {{tt|Which reminds me...|Changed from [That reminds me of something...] in the original release}})}}
+
+Ema:<br>
+{{tt|Hey, wait a sec!|Changed from [That is odd!] in the original release}} Isn't a crime scene supposed to be handled by a detective or higher?
+
+Marshall:<br>
+Well, folks. The clues are calling! Welcome to our gold strike. Be like the settler! Strike out for lands unknown! Manifest Destiny! Let's have a hootenanny!
+
+Ema:<br>
+Note to self: police investigations are like settling land. Well, Mr. Wright, what do you say!?
+
+Phoenix:<br>
+{{Color|#0070C0|(I say I won't be needing this anymore...)}}
+
+{{Color|#0070C0|Detective Gumshoe's Letter of Introduction crumpled and discarded.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Cell phone
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+That looks like a cell phone.
+
+Ema:<br>
+Scientific analysis would suggest this belonged to the victim! I can't think of anyone else it could belong to...
+
+Phoenix:<br>
+{{Color|#0070C0|(What's so scientific about that!?)}} Should we check it out?
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Check it out
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+{{Color|#0070C0|(Right! Let's check it out.)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine strap
+}}
+
+{{NavBox row
+|
+|
+Ema:<br>
+Man, what a boring strap!
+
+Phoenix:<br>
+What's wrong with it? Everyone has different tastes, you know.
+
+Ema:<br>
+Here, check out mine. It's a Pink Princess strap! These are hard to come by, you know.
+
+Phoenix:<br>
+{{Color|#0070C0|({{tt|I see the series is as popular as ever with the kids...|Changed from [I see he's as popular as ever with the kids...] in the original release}})}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine side button
+}}
+
+{{NavBox row
+|
+|
+''Leads to:''<br>
+"Hmm. This phone's still on the redial screen."
+}}
+{{Boxes end}}
+
+Ema:<br>
+{{tt|Hmm. This phone's still on the redial screen.|Changed from [Hmm. The display is still on the redial button.] in the original release}}
+
+Phoenix:<br>
+Redial...?
+
+Ema:<br>
+Um, Mr. Wright? Most phones keep a record of all the calls you've made and received. {{tt|You just press the blue button to display the last number you called.|Changed from [You just press the blue button to dial the last number you called.] in the original release}} Convenient, isn't it? I'm surprised you didn't know about it.
+
+Phoenix:<br>
+Sorry to disappoint you, but even I know about things like "redial."
+
+Ema:<br>
+Huh? Oh, I'm sorry! It's just, you never know with people from your generation.
+
+Phoenix:<br>
+{{Color|#0070C0|(Whatever... Let's check this phone out.)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine redial button
+}}
+
+{{NavBox row
+|
+|
+''Leads to:''<br>
+"Now, to see who the owner of this phone called last..."
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+{{tt|{{Color|#0070C0|(Now, to see who the owner of this phone called last...)}}|Changed from [Now, I wonder who the owner of this phone called last...] in the original release}}
+
+Ema:<br>
+Note to self: a defense attorney doesn't think first, he just pushes the button.
+
+Cellular:<br>
+<center>{{Color|#E16935|*beep*}}</center>
+{{color|green|...}}
+
+Phoenix:<br>
+Hey! That song! I know that!
+
+Marshall:<br>
+Hey! What's going on over there?
+
+Cellular:<br>
+<center>{{Color|#E16935|*beep*}}</center>
+
+
+Phoenix:<br>
+Ah! Oh, s-sorry.
+
+Marshall:<br>
+I see you, pardner! You pressed redial on that there phone, didn't you?
+
+Phoenix:<br>
+Uh, well, yeah...
+
+Ema:<br>
+Whose phone is this, anyway? It was on the ground over there...
+
+Marshall:<br>
+Whose is it? That belongs to Chief Prospector Skye.
+
+Ema:<br>
+What? It's my sister's!?
+
+Marshall:<br>
+She apparently dropped it when she was taken into custody, right after the crime. Look... the last call was made right when the murder occurred! Looks like she was fixing to call someone. Except she only spoke for a few seconds, according to this.
+
+Phoenix:<br>
+Who did she call!?
+
+Marshall:<br>
+No idea. Sorry, pardner. Now, I got a question for you, pardner. I heard a phone ring just now... one of those new-fangled ring-tunes.
+
+Phoenix:<br>
+Oh? That? Oh... I'm sorry, that was my phone.
+
+Marshall:<br>
+W-w-what!? Your phone!?
+
+Phoenix:<br>
+Yeah, uh, it's kind of strange, but... Someone called me right as we picked up the other phone, a wrong number...
+
+Marshall:<br>
+... I hope you're not lying... They shoot you for that in Texas, pardner!
+
+Phoenix:<br>
+{{Color|#0070C0|(Uh oh, I've incited the wrath of the Lone Star patrolman...)}}
+
+{{Color|#0070C0|Cell Phone added to the Court Record.}}
+
+''Leads back to examination''
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Forget it
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+On second thought, let's not.
+
+Ema:<br>
+What!? Why not? I mean, don't you want to know whose it is?
+
+Phoenix:<br>
+Probably one of the detectives dropped it.
+
+Ema:<br>
+Come on! No detective would be that dumb!
+
+Phoenix:<br>
+{{Color|#0070C0|(I don't know. One detective in particular comes to mind.)}}
+
+''Leads back to examination''
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = "A" sign
+}}
+
+{{NavBox row
+|
+|
+Ema:<br>
+"{{Color|#E16935|A Block}}"... This area is reserved for prosecutors.
+
+Phoenix:<br>
+Defense attorneys are relegated to "{{Color|#E16935|B Block}}."
+
+Ema:<br>
+I dream of the day when I will be able to park my car here! I'll go over to B Block to buy my hamburgers from you, Mr. Wright.
+
+Phoenix:<br>
+I'm not planning on giving up my job that soon...
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Red car
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+This appears to be the car where the body was found. {{Color|#0070C0|(It looks like the lock on the trunk is busted.)}}
+
+-----
+
+Lana:<br>
+The crime took place in the underground parking lot at the Prosecutor's Office. The body was found in the trunk of my subordinate's car.
+
+-----
+
+Ema:<br>
+Quite a luxury car. It just screams "I have money to burn."
+
+Phoenix:<br>
+Yeah. Prosecutors get the big bucks.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Rope
+}}
+
+{{NavBox row
+|
+|
+Ema:<br>
+This rope... is it...?
+
+Phoenix:<br>
+Yep. They laid it in the outline of the victim's body.
+
+Ema:<br>
+... So wait...The victim must have died when the killer closed the trunk on him!
+
+Phoenix:<br>
+... {{Color|#0070C0|(You have got to be the only person I know that would come to that conclusion.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Trunk
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+What's this? Looks like a note of some sort.
+
+Ema:<br>
+Look! Something's written on it!
+
+Phoenix:<br>
+You're right. Let's see... "6-7S 12/2"...
+
+Ema:<br>
+There's a name printed on the paper above that... "Goodman."
+
+Phoenix:<br>
+{{Color|#0070C0|(Maybe it fell out of his pocket when he was killed.)}}
+
+Ema:<br>
+Well? So? What does it mean, Mr. Wright?
+
+Phoenix:<br>
+How am I supposed to know?
+
+Ema:<br>
+Note to self: for deductive reasoning, go to Edgeworth, not Wright.
+
+Phoenix:<br>
+{{Color|#0070C0|(I'm sure Edgeworth wouldn't know what this means either.)}}
+
+{{Color|#0070C0|Goodman's Note added to the Court Record.}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Trunk (subsequent times)
+}}
+
+{{NavBox row
+|
+|
+Ema:<br>
+So the note was in here...
+
+Phoenix:<br>
+It must have fallen out of Detective Goodman's pocket.
+
+Ema:<br>
+And? And? what does it mean? Mr. Wright!
+
+Phoenix:<br>
+I have no idea.
+
+Ema:<br>
+Note to self: for deductive reasoning, go to Edgeworth, not Wright.
+
+Phoenix:<br>
+{{Color|#0070C0|(I'm sure Edgeworth would be just as confused...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Fence
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+"{{Color|#E16935|B Block}}" is through there. That's where the visitors park.
+
+Ema:<br>
+I can see the Lunchland car over there...far in the distance.
+
+Phoenix:<br>
+Hey, you're right. I like the cute design on the door. {{Color|#0070C0|(I can see... a cartoon cow munching down on a juicy looking steak.)}}
+
+Ema:<br>
+... Doesn't that strike you as a little... creepy?
+
+Phoenix:<br>
+Just don't think too deeply about it and you'll be fine.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The victim
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Officer Marshall? Could you tell us more about the victim?
+
+Marshall:<br>
+... Good men always die young. Remember that, pardner.
+
+Phoenix:<br>
+Um... could you be a little more specific?
+
+Ema:<br>
+Bruce Goodman... He was a detective, right?
+
+Marshall:<br>
+Well, well, aren't you a feisty dogie there now. Detective Goodman was stabbed here at 5:15... The smiling Madonna told me the tale...
+
+Phoenix:<br>
+{{Color|#0070C0|(I think he means the witness, Ms. Angel Starr.)}}
+
+Marshall:<br>
+One stab to the chest. A fine piece of work. This here's the autopsy report.
+
+{{tt|{{Color|#0070C0|Goodman's Autopsy Report added to the Court Record.}}|Changed from [Autopsy Report added to the Court Record.] in the original release}}
+
+Ema:<br>
+Was my sister involved with the victim in any way?
+
+Marshall:<br>
+Funny you should mention that, Bambina. Chief Prospector Skye and Detective Goodman... had nothing in common at all.
+
+Ema:<br>
+Nothing in common...?
+
+Marshall:<br>
+They apparently worked together on a case a few years back.
+
+Phoenix:<br>
+{{Color|#0070C0|(So... there's no motive!)}}
+
+Marshall:<br>
+Goodman wasn't a particularly gifted detective. That's one reason why he didn't do much work with the Chief Prospector...
+
+Ema:<br>
+But, my sister called the victim here on the day of the murder, right? Here... to this parking lot?
+
+Marshall:<br>
+So it seems. Like calling an unarmed man to a shootout at high noon.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The victim (subsequent times)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Officer Marshall? Could you tell us more about the victim?
+
+Marshall:<br>
+... Good men always die young. Remember that, pardner.
+
+Phoenix:<br>
+Um... could you be a little more specific?
+
+Ema:<br>
+Bruce Goodman... He was a detective, right?
+
+Marshall:<br>
+Well, well, aren't you a feisty dogie there now. Detective Goodman was stabbed here at 5:15... The smiling Madonna told me the tale...
+
+Phoenix:<br>
+{{Color|#0070C0|(I think he means the witness, Ms. Angel Starr.)}}
+
+Marshall:<br>
+One stab to the chest. A fine piece of work. This here's the autopsy report.
+
+Ema:<br>
+Was my sister involved with the victim in any way?
+
+Marshall:<br>
+Funny you should mention that, Bambina. Chief Prospector Skye and Detective Goodman... had nothing in common at all.
+
+Ema:<br>
+Nothing in common...?
+
+Marshall:<br>
+They apparently worked together on a case a few years back.
+
+Phoenix:<br>
+{{Color|#0070C0|(So... there's no motive!)}}
+
+Marshall:<br>
+Goodman wasn't a particularly gifted detective. That's one reason why he didn't do much work with the Chief Prospector...
+
+Ema:<br>
+But, my sister called the victim here on the day of the murder, right? Here... to this parking lot?
+
+Marshall:<br>
+So it seems. Like calling an unarmed man to a shootout at high noon.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Marshall
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Um, I don't mean any offense, but... Officer Marshall, you're a patrolman, right? Not a detective.
+
+Marshall:<br>
+You callin' me out? They shoot you for that in Texas.
+
+Phoenix:<br>
+Huh?
+
+Marshall:<br>
+I was one of them fancy-shoed "Detectives" till two years ago, to tell ya the truth.
+
+Phoenix:<br>
+Oh, really? {{Color|#0070C0|(Now he tells me!)}}
+
+Ema:<br>
+But, you're a patrolman now. So how can you be in charge of a crime scene?
+
+Marshall:<br>
+Nothing gets by you, does it, Bambina?
+
+Phoenix:<br>
+So, why are you in charge?
+
+Marshall:<br>
+No reason. We're just short on hands right now. I'm keeping an eye out in the meantime.
+
+Ema:<br>
+That's odd, though. Detective Gumshoe was saying he had nothing to do... nothing important, at least.
+
+Marshall:<br>
+He's nothing but a sad ol' cowdog, that can't find his tail. Maybe it's because he runs with that Edgeworth, eh?
+
+Phoenix:<br>
+Edgeworth...?
+
+Marshall:<br>
+That cowdog's been kicked out of this cattle run... by order of the Chief of Police. Just, he don't realize it yet.
+
+Phoenix:<br>
+{{Color|#0070C0|(Detective Gumshoe, kicked out of the investigation!?)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Lana Skye (appears after "The victim" and examining cell phone)
+}}
+
+{{NavBox row
+|
+|
+Ema:<br>
+So there's no connection between Detective Goodman and my sister!
+
+Marshall:<br>
+That's correct, but... There's a goldmine of evidence against her...
+
+Phoenix:<br>
+...!
+
+Marshall:<br>
+And the prospector tomorrow is none other than Edgeworth himself... I'm afraid your sister's fate is decided, Bambina. Many condolences.
+
+Ema:<br>
+Officer Marshall!
+
+Marshall:<br>
+Yeah, Bambina?
+
+Ema:<br>
+H-how can you say that! You and my sister, you were...
+
+Phoenix:<br>
+{{Color|#0070C0|(Is there something between this cop and her sister that I don't know about?)}}
+
+Marshall:<br>
+...! I apologize, Bambina. Something must have gotten to me. Maybe it's that dry wind that's a-blowin' through the Prospector's Office.
+
+Phoenix:<br>
+{{Color|#0070C0|(Dry wind or ill will, someone's up to something here... but who?)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Office atmosphere (appears after "Lana Skye")
+}}
+
+{{NavBox row
+|
+|
+Marshall:<br>
+Suspicions about Mr. Edgeworth have been flying around for nearly two years now.
+
+Phoenix:<br>
+{{tt|Forged evidence and arranging testimonies, you mean?|Changed from [Forged evidence... arranging testimonies, you name it.] in the original release}}
+
+Marshall:<br>
+He was unbeatable because he did whatever it took to win. Unbeatable that is, until he met you.
+
+Ema:<br>
+But rumors are just... rumors, aren't they? These are prosecutors we're talking about! Evidence is everything to them!
+
+Marshall:<br>
+If you follow the rumors about Edgeworth to their source, you find one person... But... they're off limits. Untouchable, you might say.
+
+Phoenix:<br>
+One person? Who?
+
+Marshall:<br>
+{{tt|Hate to say this, but... It's your sister, Bambina. Chief Prospector Lana Skye.|Changed from [Bambina... It's your sister. Chief Prospector Lana Skye.] in the original release}}
+
+Ema:<br>
+What!? My sister...?
+
+Marshall:<br>
+Edgeworth couldn't rustle all those cattle by himself. Some people load their guns with bullets, some people load them with "deals."
+
+Phoenix:<br>
+What, you're saying Edgeworth was making deals to win trials?
+
+Marshall:<br>
+"Where there's gunshots, there's bound to be bullets." That's what the old-timers say. There's a big ol' secret hidden around here somewhere. Everyone knows it.
+
+Phoenix:<br>
+{{Color|#0070C0|(Is that why Detective Gumshoe was taken off the case...? Did they target him because he was closest to Edgeworth?)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Attorney's Badge
+}}
+
+{{NavBox row
+|
+|
+Marshall:<br>
+I see your badge. Looks pretty... round. Our badge is a star, a lone star, shining in the nighttime sky. A beam of light, illuminating evildoers who come in the dark of night!
+
+Ema:<br>
+Note to self: evildoers are weak against starlight.
+
+Phoenix:<br>
+{{Color|#0070C0|(Hey, that's a sheriff's badge!)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Goodman's ID
+}}
+
+{{NavBox row
+|
+|
+Marshall:<br>
+What's that? Some kind of police passport?
+
+Phoenix:<br>
+This is Detective Goodman's ID card. Strangely enough... We found it a good distance away from the crime scene.
+
+Marshall:<br>
+Good distance, in this rat hole? If you want distance, get yourself to Texas!
+
+Ema:<br>
+Texas...
+
+Marshall:<br>
+This is a tiny little crime scene, in a tiny little town, with tiny little evidence. What difference does a few yards make, compadre?
+
+Ema:<br>
+Note to self: if you encounter suspicious evidence, think of Texas. There's no better way to study than to hang out with the pros!
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Prosecutor Trophy
+}}
+
+{{NavBox row
+|
+|
+Marshall:<br>
+Ah, a toy shield! Suits the boy well. What exactly could you shield with that? A toy knight, maybe?
+
+Ema:<br>
+Officer Marshall, don't you have anything good to say about Mr. Edgeworth?
+
+Phoenix:<br>
+You don't like him, right? We get the point.
+
+Marshall:<br>
+You know, when I was a detective, I got one of these...
+
+Ema:<br>
+Hmm... Let me guess... Did it have a "{{Color|#E16935|K}}" for "{{Color|#E16935|King of Detectives}}" on it?
+
+Phoenix:<br>
+Hey, they could use the same shield over and over.
+
+Ema:<br>
+Note to self: the Prosecutor's Office and Criminal Affairs are surprisingly cheap.
+
+Marshall:<br>
+You know it! They've gotten cheaper with every passing year, I tell you.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Parking Stub
+}}
+
+{{NavBox row
+|
+|
+Marshall:<br>
+5:12 PM... The prospector's bright red steed came in at a trot, real slow like.
+
+Ema:<br>
+A... trot?
+
+Marshall:<br>
+My Madonna tells me the crime occurred three minutes later... So it seems the Chief Prospector was lying in wait! Maybe... waiting for her prince to ride in on his bright red horse...
+
+Phoenix:<br>
+{{Color|#0070C0|(So what you mean is... The killer intended to use Edgeworth's car all along!)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Cell Phone
+}}
+
+{{NavBox row
+|
+|
+Ema:<br>
+My sister's cell phone.
+
+Marshall:<br>
+The last time it was used was 5:18... Right after Goodman was killed. Maybe she was canceling her date for the night?
+
+Ema:<br>
+...
+
+Phoenix:<br>
+{{Color|#0070C0|(Why did Lana make that call...?)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine evidence
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Cell Phone
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Redial button
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+{{Color|#0070C0|(There's no need to push this again.)}}
+
+Ema:<br>
+What's wrong? You look like I do during finals!
+
+Phoenix:<br>
+Never mind. It's nothing.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+''After clearing all Talk options and examining trunk:''
+
+Ema:<br>
+So, well, how are we doing, Mr. Wright?
+
+Phoenix:<br>
+{{tt|I guess we've got some clues...|Changed from [I guess we got some clues...] in the original release}} We have an autopsy report, a note from the victim, and a cell phone...
+
+Ema:<br>
+So... you think we'll be okay?
+
+Phoenix:<br>
+Well, the only thing still bothering me is that Lana is confessing to the crime. She says she did it!
+
+Ema:<br>
+No problem! I can guarantee that she's not the criminal.
+
+Phoenix:<br>
+Oh by the way, Ema?
+
+Ema:<br>
+Yes?
+
+Phoenix:<br>
+I know that song your phone plays when it rings...
+
+Ema:<br>
+What...?
+
+Cellular:<br>
+{{Color|green|...}}
+<center>{{Color|#E16935|*beep*}}</center>
+
+
+Phoenix:<br>
+It's the Steel Samurai theme song, isn't it? That popular TV show... for kids?
+
+Ema:<br>
+...!
+
+Phoenix:<br>
+The phone that just rang wasn't mine... It was yours. At 5:18, just after the murder took place... Your sister called you, didn't she, Ema?
+
+Ema:<br>
+I... I'm sorry!
+
+Phoenix:<br>
+Can you tell me what you talked about?
+
+Ema:<br>
+I... She hung up right away.
+
+Phoenix:<br>
+I see...
+
+{{tt|{{Color|#0070C0|Cell Phone updated in the Court Record.}}|Changed from [Cell Phone added to [sic] the Court Record.] in the original release}}
+
+Phoenix:<br>
+{{Color|#0070C0|(A detective is murdered, and the suspect is the top prosecutor in the district. I've got a bad feeling about this... Like... maybe I still don't know everything that went on here...)}}
+ 
+<div style="text-align: right;">To be continued.</div>
+
+-----
+-----
+-----
+
+{{NavBox
+|bgcolor = black
+|fgcolor = wheat
+|name    = Nothing to examine during investigation
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+No clues here.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = black
+|fgcolor = wheat
+|name    = Examine insignificant area on evidence
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+No clues here.
+}}
+{{Boxes end}}
+
+[[Category:Transcripts]]
+[[Category:Phoenix Wright: Ace Attorney]]

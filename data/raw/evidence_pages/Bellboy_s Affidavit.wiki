@@ -1,0 +1,18 @@
+{{EvidenceInfo
+|name        = Bellboy's affidavit
+|image       = Envelope.png
+|description = Describes [[Redd White|the man]] who stayed with [[April May|Miss May]] in [[Gatewater Hotel|the hotel]] on the night of the murder.
+|type        = Documents
+|obtained    = Received from [[Bellboy|the bellboy]].
+|episode     = ''[[Turnabout Sisters]]''
+}}
+An '''affidavit by the [[Gatewater Hotel]] [[bellboy]]''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Turnabout Sisters|the murder]] of [[Mia Fey]].
+
+== Mia Fey's murder ==
+:''Main article: [[Turnabout Sisters]]''
+Wright received the affidavit from the bellboy after showing him [[Photograph (DL-6 Incident - Exhibit B)|a photograph]] of [[Redd White|the man]] who was with [[April May]]. After the bellboy confirmed it, he wrote the affidavit for Wright to use. He later showed it to Miss May.
+{{Stub}}
+{{EvidenceNavBoxPW}}
+[[Category:Evidence]]
+[[Category:Statements]]
+[[Category:Phoenix Wright: Ace Attorney]]

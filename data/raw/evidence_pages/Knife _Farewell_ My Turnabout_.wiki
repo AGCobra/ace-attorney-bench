@@ -1,0 +1,15 @@
+:''This article is about the piece of evidence in ''[[Farewell, My Turnabout]]''. For other pieces of evidence with the same name, see [[Knife (disambiguation)]].''
+{{EvidenceInfo
+|name        = Knife
+|image       = Bloody Knife.png
+|description = Bears [[Juan Corrida|the victim]]'s blood and [[Matt Engarde|Engarde]]'s fingerprints. In the grip, "[[Gatewater Imperial Hotel|Gatewater]]" is engraved.
+|type        = Weapons
+|obtained    = Submitted as evidence by [[Dick Gumshoe|Detective Gumshoe]].
+|episode     = ''[[Farewell, My Turnabout]]''
+}}
+A '''knife''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Farewell, My Turnabout|the murder]] of [[Juan Corrida]].
+
+{{Stub}}
+{{EvidenceNavBoxJFA}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Justice for All]]

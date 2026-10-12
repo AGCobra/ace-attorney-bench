@@ -1,0 +1,25 @@
+:''This article is about the piece of evidence in ''[[Turnabout Samurai]]''. For similar pieces of evidence, see [[Guidemap (disambiguation)]].''
+
+{{EvidenceInfo
+|name        = Guidemap
+|image       = Generic Photo.png
+|description = Guidemap to [[Global Studios]]. Click [[Media:Globalstudiomap.png|here]] for details.
+|type        = Maps
+|obtained    = Retrieved at [[Studio - main gate|the front entrance]] of [[Global Studios|the studio]].
+|episode     = ''[[Turnabout Samurai]]''
+}}
+A '''guidemap''' of [[Global Studios]] was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Turnabout Samurai|the murder]] of [[Jack Hammer]].
+
+== Hammer's murder ==
+:''Main article: [[Turnabout Samurai]]''
+Wright added the guidemap to the [[court record]] after [[Maya Fey]] got one for him. Later, [[Dick Gumshoe]] used it to explain why only [[Will Powers]] could have killed Hammer in the trial. Then, on the second day of the trial, Wright used it to show where the true scene of the crime was.
+
+== Contents ==
+<gallery>
+Globalstudiomap.png
+</gallery>
+
+{{Stub}}
+{{EvidenceNavBoxPW}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney]]

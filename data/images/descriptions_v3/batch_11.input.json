@@ -1,0 +1,117 @@
+[
+ {
+  "file": "Amararayfa.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Amararayfa-15ed7b7b.png",
+  "size": "2120x1280",
+  "tiles": [
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Amararayfa-15ed7b7b/r1c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Amararayfa-15ed7b7b/r1c2.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Amararayfa-15ed7b7b/r1c3.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Amararayfa-15ed7b7b/r2c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Amararayfa-15ed7b7b/r2c2.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Amararayfa-15ed7b7b/r2c3.png"
+  ],
+  "role": [
+   "evidence detail (what the Check screen shows)"
+  ],
+  "court_record_item": [
+   "Woman's Photo"
+  ],
+  "game": [
+   "Spirit of Justice"
+  ],
+  "candidates": []
+ },
+ {
+  "file": "5-6 Orca Pool Photo.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/5-6_Orca_Pool_Photo-68d18d77.png",
+  "size": "2120x1280",
+  "tiles": [
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/5-6_Orca_Pool_Photo-68d18d77/r1c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/5-6_Orca_Pool_Photo-68d18d77/r1c2.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/5-6_Orca_Pool_Photo-68d18d77/r1c3.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/5-6_Orca_Pool_Photo-68d18d77/r2c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/5-6_Orca_Pool_Photo-68d18d77/r2c2.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/5-6_Orca_Pool_Photo-68d18d77/r2c3.png"
+  ],
+  "role": [
+   "evidence detail (what the Check screen shows)"
+  ],
+  "court_record_item": [
+   "Pool Bottom Photo"
+  ],
+  "game": [
+   "Dual Destinies"
+  ],
+  "candidates": []
+ },
+ {
+  "file": "Rayfa dance photo.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Rayfa_dance_photo-5b58e3d4.png",
+  "size": "2120x1280",
+  "tiles": [
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Rayfa_dance_photo-5b58e3d4/r1c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Rayfa_dance_photo-5b58e3d4/r1c2.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Rayfa_dance_photo-5b58e3d4/r1c3.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Rayfa_dance_photo-5b58e3d4/r2c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Rayfa_dance_photo-5b58e3d4/r2c2.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Rayfa_dance_photo-5b58e3d4/r2c3.png"
+  ],
+  "role": [
+   "evidence detail (what the Check screen shows)"
+  ],
+  "court_record_item": [
+   "Dance of Devotion Photo"
+  ],
+  "game": [
+   "Spirit of Justice"
+  ],
+  "candidates": []
+ },
+ {
+  "file": "Phantom escaping.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Phantom_escaping-ce6b3cf2.png",
+  "size": "2120x1280",
+  "tiles": [
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Phantom_escaping-ce6b3cf2/r1c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Phantom_escaping-ce6b3cf2/r1c2.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Phantom_escaping-ce6b3cf2/r1c3.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Phantom_escaping-ce6b3cf2/r2c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Phantom_escaping-ce6b3cf2/r2c2.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Phantom_escaping-ce6b3cf2/r2c3.png"
+  ],
+  "role": [
+   "evidence detail (what the Check screen shows)"
+  ],
+  "court_record_item": [
+   "Seven-Year-Old Video"
+  ],
+  "game": [
+   "Dual Destinies"
+  ],
+  "candidates": []
+ },
+ {
+  "file": "Pterodactyl.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Pterodactyl-04e46514.png",
+  "size": "2120x1280",
+  "tiles": [
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Pterodactyl-04e46514/r1c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Pterodactyl-04e46514/r1c2.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Pterodactyl-04e46514/r1c3.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Pterodactyl-04e46514/r2c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Pterodactyl-04e46514/r2c2.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Pterodactyl-04e46514/r2c3.png"
+  ],
+  "role": [
+   "evidence detail (what the Check screen shows)"
+  ],
+  "court_record_item": [
+   "Larry's Drawing"
+  ],
+  "game": [
+   "Spirit of Justice"
+  ],
+  "candidates": []
+ }
+]

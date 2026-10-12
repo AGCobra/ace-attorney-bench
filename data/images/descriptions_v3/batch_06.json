@@ -1,0 +1,21 @@
+{"Deadprofessor.png": {
+ "tiles_read": {"r1c1.png": "", "r1c2.png": "", "r1c3.png": "[illegible]", "r1c4.png": "[illegible]", "r1c5.png": "", "r2c1.png": "", "r2c2.png": "[illegible]", "r2c3.png": "[illegible]", "r2c4.png": "[illegible]", "r2c5.png": "", "r3c1.png": "", "r3c2.png": "", "r3c3.png": "", "r3c4.png": "", "r3c5.png": ""},
+ "candidates_checked": {},
+ "use": "Deadprofessor.png",
+ "use_tiles_read": {},
+ "kind": "photo",
+ "description": "A photograph with a white border, set on a black background, showing a library or study room with a blue floor. On the left, a large window with three panes looks out onto green trees and a lawn, with diagonal light streaks across the glass; a grey open book lies face-down on the floor at the base of the window. To the right of the window stands a pale stone column, and behind it tall bookshelves filled with colorful books (yellow, red, white, tan) run along the back wall; a light-blue ladder leans against the shelves on the right. In the center, a grey-haired man in a yellow short-sleeved shirt with breast pockets lies on his back, arms spread wide, eyes closed. A tag or pendant on a red cord sits on his chest. His upper body and the area above him are buried under a large heap of scattered books (blue, pink, yellow, purple, white, green), and his legs, in brown socks, are visible among the books behind him. A red blood stain is on the back of his head on the floor. Near his left hand (viewer's left) lies an open book with a red cover, and a green-covered open book lies beyond his right arm. Between his head and his right hand lies a white book splattered and smeared with red and dark-brown stains. In the lower-right corner, white chalk-like outlines are drawn on the floor. A few book spines and covers carry small markings that are not readable, and the wristwatch on his left wrist is dark green.",
+ "legibility": "none",
+ "unreadable": "Small markings on book spines/covers (blue book, pink book, shelf spines, grey book by window) are stylized squiggles, not readable even at full resolution.",
+ "lyrics": false},
+"Canceled.png": {
+ "tiles_read": {"r1c1.png": "", "r1c2.png": "ANCELED (partial, cut off)", "r1c3.png": "", "r1c4.png": "", "r1c5.png": "", "r2c1.png": "C", "r2c2.png": "CANCELED", "r2c3.png": "Troupe Gra (partial)", "r2c4.png": "", "r2c5.png": "", "r3c1.png": "M (partial)", "r3c2.png": "Magica", "r3c3.png": "Troupe Gram\nal Me", "r3c4.png": "ramarye\nenager", "r3c5.png": "rie"},
+ "candidates_checked": {},
+ "use": "Canceled.png",
+ "use_tiles_read": {},
+ "kind": "document",
+ "description": "Text:\nCANCELED\nTroupe Gramarye\nMagical Menagerie\n\nA poster with a red theater-curtain background showing five illustrated magicians in top hats: a large central older man with a grey mustache and goatee in a black top hat with white band and a black cape, white-gloved hands spread wide; at upper left a man in a half-purple, half-green top hat holding up gold coins, with half his face covered by a white mask; below him a young man in a yellow top hat and yellow cape holding a pink object; at right a mustached man in a pink top hat and pink cape with a blue club symbol; and at upper right a woman with braided brown hair in a blue top hat and blue cape. A red-bordered cream sign reading \"CANCELED\" is pasted diagonally across the upper left. A purple spade emblem with a pink symbol sits beside the purple script \"Troupe Gramarye\", above the large gold gothic-lettered title \"Magical Menagerie\" at the bottom.",
+ "legibility": "full",
+ "unreadable": "",
+ "lyrics": false}
+}

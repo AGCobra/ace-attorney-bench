@@ -1,0 +1,99 @@
+[
+ {
+  "file": "Lift Bloodstain.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Lift_Bloodstain-491c86d3.png",
+  "size": "512x512",
+  "tiles": [],
+  "role": [
+   "evidence icon"
+  ],
+  "court_record_item": [
+   "Lift Bloodstain"
+  ],
+  "game": [
+   "Spirit of Justice"
+  ],
+  "candidates": []
+ },
+ {
+  "file": "Wanted Poster.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Wanted_Poster-6501f9e8.png",
+  "size": "512x512",
+  "tiles": [],
+  "role": [
+   "evidence icon"
+  ],
+  "court_record_item": [
+   "Wanted Poster"
+  ],
+  "game": [
+   "Spirit of Justice"
+  ],
+  "candidates": []
+ },
+ {
+  "file": "Mountain Range Poster.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Mountain_Range_Poster-08cf5e4e.png",
+  "size": "512x512",
+  "tiles": [],
+  "role": [
+   "evidence icon"
+  ],
+  "court_record_item": [
+   "Mountain Range Poster"
+  ],
+  "game": [
+   "Spirit of Justice"
+  ],
+  "candidates": []
+ },
+ {
+  "file": "Evidence list back.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Evidence_list_back-76fedd00.png",
+  "size": "140x192",
+  "tiles": [],
+  "role": [
+   "evidence detail (what the Check screen shows)"
+  ],
+  "court_record_item": [
+   "Evidence List"
+  ],
+  "game": [
+   "Phoenix Wright: Ace Attorney"
+  ],
+  "candidates": []
+ },
+ {
+  "file": "TV Phone.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/TV_Phone-109f3fb6.png",
+  "size": "512x512",
+  "tiles": [],
+  "role": [
+   "evidence icon"
+  ],
+  "court_record_item": [
+   "TV Phone"
+  ],
+  "game": [
+   "Dual Destinies"
+  ],
+  "candidates": []
+ },
+ {
+  "file": "Computer printout.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Computer_printout-0311aa42.png",
+  "size": "312x312",
+  "tiles": [],
+  "role": [
+   "evidence icon"
+  ],
+  "court_record_item": [
+   "Buzzer Record",
+   "Camera Data"
+  ],
+  "game": [
+   "Trials and Tribulations"
+  ],
+  "candidates": []
+ }
+]

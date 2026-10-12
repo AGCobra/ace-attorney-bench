@@ -1,0 +1,117 @@
+[
+ {
+  "file": "Shadi crime scene.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Shadi_crime_scene-1d575151.png",
+  "size": "2120x1280",
+  "tiles": [
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Shadi_crime_scene-1d575151/r1c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Shadi_crime_scene-1d575151/r1c2.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Shadi_crime_scene-1d575151/r1c3.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Shadi_crime_scene-1d575151/r2c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Shadi_crime_scene-1d575151/r2c2.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Shadi_crime_scene-1d575151/r2c3.png"
+  ],
+  "role": [
+   "evidence detail (what the Check screen shows)"
+  ],
+  "court_record_item": [
+   "Crime Photo 1"
+  ],
+  "game": [
+   "Apollo Justice"
+  ],
+  "candidates": []
+ },
+ {
+  "file": "Dead Arme 2.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Dead_Arme_2-91540dfe.png",
+  "size": "2120x1280",
+  "tiles": [
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Dead_Arme_2-91540dfe/r1c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Dead_Arme_2-91540dfe/r1c2.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Dead_Arme_2-91540dfe/r1c3.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Dead_Arme_2-91540dfe/r2c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Dead_Arme_2-91540dfe/r2c2.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Dead_Arme_2-91540dfe/r2c3.png"
+  ],
+  "role": [
+   "evidence detail (what the Check screen shows)"
+  ],
+  "court_record_item": [
+   "Arme's Autopsy Report"
+  ],
+  "game": [
+   "Dual Destinies"
+  ],
+  "candidates": []
+ },
+ {
+  "file": "Mayoral Murder.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Mayoral_Murder-368ca87a.png",
+  "size": "2120x1280",
+  "tiles": [
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Mayoral_Murder-368ca87a/r1c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Mayoral_Murder-368ca87a/r1c2.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Mayoral_Murder-368ca87a/r1c3.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Mayoral_Murder-368ca87a/r2c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Mayoral_Murder-368ca87a/r2c2.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Mayoral_Murder-368ca87a/r2c3.png"
+  ],
+  "role": [
+   "evidence detail (what the Check screen shows)"
+  ],
+  "court_record_item": [
+   "Crime Photo"
+  ],
+  "game": [
+   "Dual Destinies"
+  ],
+  "candidates": []
+ },
+ {
+  "file": "Flying Chapel map.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Flying_Chapel_map-9ecc92c2.png",
+  "size": "2048x1220",
+  "tiles": [
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Flying_Chapel_map-9ecc92c2/r1c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Flying_Chapel_map-9ecc92c2/r1c2.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Flying_Chapel_map-9ecc92c2/r1c3.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Flying_Chapel_map-9ecc92c2/r2c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Flying_Chapel_map-9ecc92c2/r2c2.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Flying_Chapel_map-9ecc92c2/r2c3.png"
+  ],
+  "role": [
+   "evidence detail (what the Check screen shows)"
+  ],
+  "court_record_item": [
+   "Flying Chapel Pamphlet"
+  ],
+  "game": [
+   "Spirit of Justice"
+  ],
+  "candidates": []
+ },
+ {
+  "file": "Tehm'pul Temple map.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Tehm_pul_Temple_map-1ae5e884.png",
+  "size": "2048x1220",
+  "tiles": [
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Tehm_pul_Temple_map-1ae5e884/r1c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Tehm_pul_Temple_map-1ae5e884/r1c2.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Tehm_pul_Temple_map-1ae5e884/r1c3.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Tehm_pul_Temple_map-1ae5e884/r2c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Tehm_pul_Temple_map-1ae5e884/r2c2.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Tehm_pul_Temple_map-1ae5e884/r2c3.png"
+  ],
+  "role": [
+   "evidence detail (what the Check screen shows)"
+  ],
+  "court_record_item": [
+   "Temple Diagram"
+  ],
+  "game": [
+   "Spirit of Justice"
+  ],
+  "candidates": []
+ }
+]

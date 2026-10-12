@@ -1,0 +1,16 @@
+:''This article is about the piece of evidence in ''[[Turnabout Reclaimed]]''. For similar evidence, see [[Crime photo]].''
+{{EvidenceInfo
+|name        = Photo of the body
+|image       = <gallery>
+               Photo of the Body 2.png|Two photos
+               Photo of the Body.png|One photo
+               </gallery>
+|description = A [[crime scene]] photo taken in the [[Orca pool|orca pool room]]. It's hard to make out details of [[Jack Shipley|the body]]. <br> ↳ Crime scene photos taken in the orca pool room. (2 photos.)
+|episode     = ''[[Turnabout Reclaimed]]''
+}}
+A '''photograph of the body''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Turnabout Reclaimed|the murder]] of [[Jack Shipley]].
+
+{{Stub}}
+{{EvidenceNavBoxDD}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Dual Destinies]]

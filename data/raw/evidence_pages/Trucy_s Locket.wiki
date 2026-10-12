@@ -1,0 +1,14 @@
+{{EvidenceInfo
+|name        = Trucy's locket
+|image       = Locket.png
+|description = Contains a photo of Trucy's mother, [[Lamiroir|Thalassa]].
+|type        = Other
+|obtained    = Received from [[Trucy Wright|Trucy Enigmar]].
+|episode     = ''[[Turnabout Succession]]''
+}}
+A '''locket belonging to [[Trucy Wright]]''' was a piece of evidence in [[Apollo Justice]] and [[Phoenix Wright]]'s [[investigation]] into [[Turnabout Succession|the murder]] of [[Drew Misham]].
+
+{{Stub}}
+{{EvidenceNavBoxAJ}}
+[[Category:Evidence]]
+[[Category:Apollo Justice: Ace Attorney]]

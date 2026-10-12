@@ -1,0 +1,34 @@
+{
+ "Yashichi.png": {
+  "tiles_read": {
+   "r1c1.png": "", "r1c2.png": "Refres\nInbox\nOutbox\nDrafts\nSpam", "r1c3.png": "Refresh New Reply\nx\nSubject :\nI deciphered",
+   "r1c4.png": "Reply Reply All Forward Delete\nTo : PAW-711@\nFrom : Doc_Bu\nt : Research Repo\nered the patterns,", "r1c5.png": "e\n1@nmail\n_Buff\neport",
+   "r2c1.png": "", "r2c2.png": "Spam\nDeleted", "r2c3.png": "d\nI deciphered\nbut have ye\nThe opaque\n> Dr. Buff,\n> How is yo",
+   "r2c4.png": "ered the patterns,\ne yet to crack the ridd\nque crystal orb is the\nff,\ns your research comin", "r2c5.png": "riddle.\nthe key.\nming along?",
+   "r3c1.png": "", "r3c2.png": "", "r3c3.png": "", "r3c4.png": "", "r3c5.png": ""
+  },
+  "candidates_checked": {},
+  "use": "Yashichi.png",
+  "use_tiles_read": {},
+  "kind": "document",
+  "description": "Refresh  New  Reply  Reply All  Forward  Delete\n\nInbox\nOutbox\nDrafts\nSpam\nDeleted\n\nTo : PAW-711@nmail\nFrom : Doc_Buff\nSubject : Research Report\n\nI deciphered the patterns,\nbut have yet to crack the riddle.\nThe opaque crystal orb is the key.\n\n> Dr. Buff,\n> How is your research coming along?\n\nA screenshot of an email program: the left edge shows a desktop of colorful app icons (folders, target, gear with wrench, eye, pinwheel, notes) over a misty forest background; an orange toolbar runs along the top, a folder list (Outbox highlighted pink) sits in the middle, and the message pane on the right ends with an attached picture of a cloudy white crystal ball held in an ornate bronze lotus-shaped stand on a wooden table against a green wall.",
+  "legibility": "full",
+  "unreadable": "",
+  "lyrics": false
+ },
+ "Fonsarramalmelmayaphoto.png": {
+  "tiles_read": {
+   "r1c1.png": "", "r1c2.png": "", "r1c3.png": "", "r1c4.png": "", "r1c5.png": "",
+   "r2c1.png": "", "r2c2.png": "", "r2c3.png": "", "r2c4.png": "", "r2c5.png": "",
+   "r3c1.png": "", "r3c2.png": "", "r3c3.png": "", "r3c4.png": "", "r3c5.png": ""
+  },
+  "candidates_checked": {},
+  "use": "Fonsarramalmelmayaphoto.png",
+  "use_tiles_read": {},
+  "kind": "photo",
+  "description": "A white-bordered photograph on a black background shows four smiling people seated side by side behind a round reddish table. From left: a man with very short gray hair and a small red diamond mark on his forehead, wearing a red scarf wrapped over an orange robe with a purple sash and a green swirl-shaped pendant flanked by two silver claws; a woman with a black bob, eyes closed and laughing, a red diamond on her forehead, in a pale green high-collared tunic with dark green trim and gold clasps, hands folded on the table, a silver round watch-like device with a knob on a red band on her wrist; a bald older man with eyes closed and a red ornate symbol plus diamond on his forehead, in a purple robe with a patterned collar and a yellow-orange shawl, wearing a necklace of white fangs and gray beads with a green swirl pendant; and a young woman with long black hair tied in a topknot with a purple band, mouth open, in a pale kimono-style top with pink collar, purple jacket and sash, a necklace of large white beads with a gold swirl-shaped magatama-like pendant, raising her fist to dangle a small keychain figure of a gold-masked caped hero holding a sword. The table holds a steaming dark pot piled high with green vegetables topped with shredded carrot and meat beneath, plates of steamed buns and fried dough sticks, small dishes of red sauce, chopsticks and a stack of white plates. Behind them are a gray CRT television at left, a shelf with an amber crystal ball on a bronze stand, a small yellow-framed picture of three robed figures, and a green-framed yellow panel. No text is visible.",
+  "legibility": "no text",
+  "unreadable": "",
+  "lyrics": false
+ }
+}

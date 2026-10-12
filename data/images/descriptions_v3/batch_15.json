@@ -1,0 +1,92 @@
+{
+ "Treasure box newspaper.png": {
+  "tiles_read": {
+   "r1c1.png": "glyphs in an unfamiliar invented script (not Latin letters)",
+   "r1c2.png": "glyphs in an unfamiliar invented script (not Latin letters)",
+   "r1c3.png": "glyphs in an unfamiliar invented script (not Latin letters)",
+   "r2c1.png": "glyphs in an unfamiliar invented script (not Latin letters)",
+   "r2c2.png": "glyphs in an unfamiliar invented script (not Latin letters)",
+   "r2c3.png": "glyphs in an unfamiliar invented script (not Latin letters)"
+  },
+  "candidates_checked": {},
+  "use": "Treasure box newspaper.png",
+  "use_tiles_read": {},
+  "kind": "document",
+  "description": "A grayscale newspaper page printed in an unfamiliar invented script (not Latin letters) [illegible]. Two lines of script run across the top; below are three side-by-side photographs of the same ornate hexagonal box: left, a close-up of its lid with a pointed onion-shaped knob on a fluted collar and diamond-and-scroll engraved panels, with butterfly carvings visible at the bottom; center, the whole box standing on bracket feet, with a hinged clasp plate bearing a squiggle motif on its left front, a flower and cloud motif on the front panel, and diamond patterns on a band under the roof-like lid; right, a close-up of the lower body showing a panel carved with a butterfly among flowers and an adjacent panel with a flower and cloud motif. Under the photos are two small lines of script, a horizontal rule, then three lines of larger script; a column of script runs down the far right edge (split by a rule) and a narrow column down the far left.",
+  "legibility": "none",
+  "unreadable": "All text is in an invented non-Latin script that cannot be transcribed.",
+  "lyrics": false
+ },
+ "EllenSorinWeddin.jpg": {
+  "tiles_read": {
+   "r1c1.png": "",
+   "r1c2.png": "",
+   "r1c3.png": "",
+   "r2c1.png": "",
+   "r2c2.png": "",
+   "r2c3.png": ""
+  },
+  "candidates_checked": {},
+  "use": "EllenSorinWeddin.jpg",
+  "use_tiles_read": {},
+  "kind": "photo",
+  "description": "A white-bordered photograph on a black background showing a wedding reception in a grand hall at night, with tall multi-paned windows behind showing a starry sky. In the center, a couple walks forward through thick low fog covering the floor: a man with blue hair and round glasses in a cream suit, maroon vest and yellow bow tie, arm-in-arm with a woman in a strapless white ball gown with a ruffled skirt, long white gloves and a veil with a white flower headpiece, holding a yellow rose bouquet. Behind them are large golden wing-like ornaments. To the left, guests at a round table with candles, a red flower arrangement and wine glasses applaud. Behind the couple to the right stands a dark-cloaked long-haired figure wearing a mask over the lower face, near a candelabra. Further right are a red upholstered throne-like chair, a table with red and white flowers, and a tall ornate dark panel with a clock-like dial beneath a large round arch; a smiling woman and a man sit before it. In the right foreground, slightly blurred, a woman with an updo in a dark blue sleeveless dress presses her palms together, eyes lowered.",
+  "legibility": "no text",
+  "unreadable": "",
+  "lyrics": false
+ },
+ "Reception hall map.png": {
+  "tiles_read": {
+   "r1c1.png": "Pegacow\nLantern",
+   "r1c2.png": "Vista Deck\n[a]cow\n[La]ntern\nPega[bull]\nLan[tern]\nSweetheart Table",
+   "r1c3.png": "Pegabull\nLantern\n[Tabl]e",
+   "r2c1.png": "Lantern",
+   "r2c2.png": "[La]ntern\nSweetheart Table\nLan[tern]",
+   "r2c3.png": "Lantern\n[Tabl]e"
+  },
+  "candidates_checked": {},
+  "use": "Reception hall map.png",
+  "use_tiles_read": {},
+  "kind": "map",
+  "description": "A top-down floor plan of a room inside a curved, tapering hull shape, with light blue areas outside both curved sides. At the top is a pale area labeled \"Vista Deck\", edged on left and right by gray zigzag railing lines and separated from the room below by a thick black line. The room below is a gray-brown trapezoid outlined in black. Just below the top wall are two dark silhouette statues of winged animals on pedestals: the left one labeled \"Pegacow\nLantern\" (text to its left), the right one, with horns, labeled \"Pegabull\nLantern\" (text to its right). Centered between and slightly below them is a white rectangle labeled \"Sweetheart Table\". A darker gray vertical aisle runs down from the table's center to the bottom edge. On each side of the aisle are three white circular tables in a staggered pattern (two inner, one outer, one inner cut off at the bottom). On the left wall, at mid-height, is a narrow white rectangle set into the wall line. The bottom of the image fades out.",
+  "legibility": "full",
+  "unreadable": "",
+  "lyrics": false
+ },
+ "Gloomsbury Note.png": {
+  "tiles_read": {
+   "r1c1.png": "Grab E\nthen se\nvista",
+   "r1c2.png": "ab Ellen when convenient\nen send her off from t\nta deck.",
+   "r1c3.png": "nient,\nom the",
+   "r2c1.png": "then se\nvista",
+   "r2c2.png": "en send her off from t\nta deck.",
+   "r2c3.png": "om the"
+  },
+  "candidates_checked": {},
+  "use": "Gloomsbury Note.png",
+  "use_tiles_read": {},
+  "kind": "document",
+  "description": "Grab Ellen when convenient,\nthen send her off from the\nvista deck.\n\nA handwritten note on white paper folded into quarters, on a gray background, with dark smudges across the first two lines.",
+  "legibility": "full",
+  "unreadable": "",
+  "lyrics": false
+ },
+ "Thalassa photo.png": {
+  "tiles_read": {
+   "r1c1.png": "",
+   "r1c2.png": "",
+   "r1c3.png": "",
+   "r2c1.png": "",
+   "r2c2.png": "",
+   "r2c3.png": ""
+  },
+  "candidates_checked": {},
+  "use": "Thalassa photo.png",
+  "use_tiles_read": {},
+  "kind": "photo",
+  "description": "A white-bordered, soft-focus photograph on a black background of a woman sitting at a round wooden table outdoors in front of green trees. She has long reddish-brown hair with a large curl over her forehead and two braids tied with gold bands, blue-gray eyes, and wears a teardrop gold earring that sparkles, a white sleeveless top with a ruffled neckline, and wide engraved gold bangles on both wrists. Her fingers are interlaced with one index finger touching her lips as she gazes to the side.",
+  "legibility": "no text",
+  "unreadable": "",
+  "lyrics": false
+ }
+}

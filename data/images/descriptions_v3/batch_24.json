@@ -1,0 +1,130 @@
+{
+ "Valerie in the Trunk.png": {
+  "tiles_read": {
+   "r1c1.png": "",
+   "r1c2.png": "",
+   "r2c1.png": "",
+   "r2c2.png": ""
+  },
+  "candidates_checked": {},
+  "use": "Valerie in the Trunk.png",
+  "use_tiles_read": {},
+  "kind": "photo",
+  "description": "A black-and-white photograph with a white border, set against a black background, looking down into the open trunk of a car. The trunk lid is raised at the top of the frame, held by two curved hinge arms at left and centre; near the top centre of the lid's edge, the lock area is broken, with cracks spreading out from the keyhole. Inside the trunk, a woman with short bob-cut hair, eyes closed and lips slightly parted, lies half-sitting against the right side wall, her head tilted toward her left shoulder. She wears a double-breasted jacket with a wide collar and buttons, cuffs with stripes, and a skirt; her knees are bent and raised toward the lower left, her right hand resting on her knee and her left hand lying on her lap near the bottom of the trunk. The trunk floor behind her is dark and otherwise empty. A rear tail light is visible on the right side of the car, and a small latch plate sits on the lower rear edge of the trunk opening near the bottom right. To the upper right, outside the car, is rough ground scattered with small dark leaves or debris. No text is visible.",
+  "legibility": "no text",
+  "unreadable": "",
+  "lyrics": false
+ },
+ "Tres Bien Map.png": {
+  "tiles_read": {
+   "r1c1.png": "Kitchen",
+   "r1c2.png": "",
+   "r2c1.png": "",
+   "r2c2.png": ""
+  },
+  "candidates_checked": {},
+  "use": "Tres Bien Map.png",
+  "use_tiles_read": {},
+  "kind": "map",
+  "description": "A simple top-down floor plan in brown lines on a light greyish-beige background, occupying the upper two-thirds of the image over a grey backdrop. The building is a wide rectangle. At the far left is a room labeled \"Kitchen\", separated from the main dining area by a vertical wall with a door on its lower half that swings into the kitchen. The dining area to the right holds four square tables arranged in two rows of two (top row and bottom row), each with a small chair on its left and right side. Short vertical partition walls stand between the two tables of each row and to the right of the right-hand tables. A red X marks the top-right table (the second table in the top row). In the upper right corner there is an L-shaped counter-like fixture, and to its right a door in the right outer wall that swings inward from the top right. Below that, on the right wall, is a small rectangular alcove or fixture. The top and bottom outer walls each have two thin-lined gaps, likely windows, above and below the tables. The open area between the two rows of tables forms a central aisle running left to right.",
+  "legibility": "full",
+  "unreadable": "",
+  "lyrics": false
+ },
+ "Elise Crime Scene.png": {
+  "tiles_read": {
+   "r1c1.png": "",
+   "r1c2.png": "",
+   "r2c1.png": "",
+   "r2c2.png": ""
+  },
+  "candidates_checked": {},
+  "use": "Elise Crime Scene.png",
+  "use_tiles_read": {},
+  "kind": "photo",
+  "description": "A black-and-white photograph with a white border on a black background, showing a snowy outdoor scene. At the left edge stands a tall square wooden post with ornate metal fittings at its top, part of a structure with diamond-shaped paper decorations hanging at the far left. Behind it, in the upper left and centre, are large snow-capped rocks, one wrapped with a thick rope. In the upper right stands a large statue in armour-like robes with fur or snow-covered trim, holding a long ornate sword vertically, with flame-like decorations along the blade. The sword's blade points straight down into the back of a person lying face down in the snow in the lower half of the picture. The person wears a long dark robe with a light trim and wide sleeves; their long wavy hair spreads out at the right, one hand lies flat on the snow beyond the head, and their legs, in light stockings and strapped sandals, extend toward the lower left, near the base of the post. Dark stains are scattered in the snow beneath the waist where the sword enters. Faint footprint-like depressions dot the snow in the lower right and lower centre. No text is visible.",
+  "legibility": "no text",
+  "unreadable": "",
+  "lyrics": false
+ },
+ "Chamber Map.png": {
+  "tiles_read": {
+   "r1c1.png": "",
+   "r1c2.png": "",
+   "r2c1.png": "",
+   "r2c2.png": ""
+  },
+  "candidates_checked": {},
+  "use": "Chamber Map.png",
+  "use_tiles_read": {},
+  "kind": "map",
+  "description": "A simple top-down floor plan in dark brown lines on a light greyish-beige background, occupying the upper part of the image over a grey backdrop. The room is a wide rounded rectangle. On the left wall, slightly above centre, is a thick dark bar, likely a door or opening. In the centre-left of the room is a large rectangle divided into four equal panes by a cross, with a small ring (circle) just outside each of its four corners. To the right of this rectangle is a vertical column of three small shapes: a square at top, a narrower rectangle containing an oval in the middle, and another square at the bottom. Further right, near the right wall, is a long zigzag line running from top to bottom with three right-pointing peaks. No text or labels appear.",
+  "legibility": "no text",
+  "unreadable": "",
+  "lyrics": false
+ },
+ "Misty Scroll.png": {
+  "tiles_read": {
+   "r1c1.png": "[illegible]",
+   "r1c2.png": "[illegible]",
+   "r2c1.png": "[illegible]",
+   "r2c2.png": "[illegible]"
+  },
+  "candidates_checked": {},
+  "use": "Misty Scroll.png",
+  "use_tiles_read": {},
+  "kind": "drawing",
+  "description": "A tall vertical hanging scroll centred on a black background, with green borders on the left and right patterned with lighter green swirl-and-dot motifs, and a cream-coloured central panel. At the top centre of the panel is a black emblem: a large comma-shaped (magatama-like) mark in the middle with curling flourishes extending left and right and six round dots arranged around it. Below it is an ink-wash painting of a woman standing in three-quarter view facing left, eyes closed and head bowed slightly, hair tied up, wearing a necklace of large round beads with a comma-shaped pendant, a loose kimono-like robe with wide sleeves, a wide sash tied at the waist with a long panel hanging down the front, a long pale skirt, and raised sandals. Faint vertical columns of brushed calligraphy run down the right side of the panel and down the left side; the lower left column ends in darker, larger brush characters. A small red square seal stamp sits at the bottom left near her feet. The calligraphy is too faint and stylised to read.",
+  "legibility": "none",
+  "unreadable": "All vertical brush calligraphy (right column, left columns and the darker characters at lower left) and the red seal are too faded or stylised to read even in the full-resolution tiles.",
+  "lyrics": false
+ },
+ "Lost item report.png": {
+  "tiles_read": {
+   "r1c1.png": "— Lost Item\nDate lost\nName\nI D\n5 7",
+   "r1c2.png": "em Report—\nDate: 2/21\n2/21\nBruce Goodman\n5 7",
+   "r2c1.png": "Name\nI D\n5 7\nItem lost\nStatus r",
+   "r2c2.png": "Bruce Goodman\n5 7\nus report"
+  },
+  "candidates_checked": {},
+  "use": "Lost item report.png",
+  "use_tiles_read": {},
+  "kind": "document",
+  "description": "— Lost Item Report —\nDate: 2/21\nDate lost | 2/21\nName | Bruce Goodman\nI D | 57\nItem lost | (blank)\nStatus report\n(blank)\n\nA cream-coloured form with a printed serif title and a two-column table; the date, name and ID are handwritten in pen. In the ID field the second digit \"7\" is written over another digit (it looks like a 9 overwritten with a 7). The \"Item lost\" field and the large Status report box below are empty.",
+  "legibility": "full",
+  "unreadable": "The original digit beneath the overwritten 7 in the ID field is uncertain (appears to be a 9).",
+  "lyrics": false
+ },
+ "Elise the Storyteller.png": {
+  "tiles_read": {
+   "r1c1.png": "",
+   "r1c2.png": "",
+   "r2c1.png": "The Magic\nBottle",
+   "r2c2.png": "agic"
+  },
+  "candidates_checked": {},
+  "use": "Elise the Storyteller.png",
+  "use_tiles_read": {},
+  "kind": "person",
+  "description": "A smiling woman with brown hair and pearl earrings, wearing a grey hooded cloak with silver-trimmed wide sleeves and a white bow at the neck, poses with a long wooden staff across her body; the staff's hooked top holds a shiny purple orb. She holds an orange-brown book under her arm with \"The Magic Bottle\" written in gold script on its cover, against a pale blue sky with a blurred castle on a hill at the lower right.",
+  "legibility": "full",
+  "unreadable": "",
+  "lyrics": false
+ },
+ "Unstable Jar (Japanese Trilogy) 6.png": {
+  "tiles_read": {
+   "r1c1.png": "",
+   "r1c2.png": "",
+   "r2c1.png": "",
+   "r2c2.png": ""
+  },
+  "candidates_checked": {},
+  "use": "Unstable Jar (Japanese Trilogy) 6.png",
+  "use_tiles_read": {},
+  "kind": "object",
+  "description": "A grey ceramic jar on a grey background, with a wide rounded shoulder, a short neck, and a body that tapers into a narrow stem ending in a small flared foot; two curved tan handles, each ending in a round knob, stick out from either side. The upper body is splattered with many small red spots and one larger irregular red ring-shaped smear just right of centre.",
+  "legibility": "no text",
+  "unreadable": "",
+  "lyrics": false
+ }
+}

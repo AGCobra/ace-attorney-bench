@@ -1,0 +1,20 @@
+{{EvidenceInfo
+|name        = Shipley's autopsy report <br> ↳ Shipley's data
+|image       = Autopsy Report HD.png
+|description = Instant death from a brain contusion. There are signs of blunt force trauma all over the body. <br> ↳ Instant death from a brain contusion. There are signs of blunt force trauma all over the body. Details updated. <br> ↳ [[Jack Shipley|Shipley]]'s [[Walkie-Talkie|walkie-talkie]] hasn't been found. (3 pages.)
+|episode     = ''[[Turnabout Reclaimed]]''
+}}
+'''Data on [[Jack Shipley]]''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Turnabout Reclaimed|Shipley's murder]].
+
+==Contents==
+===Original version===
+{{Quote||Cause of Death: Contusion from head trauma. Bruised all over body. Death thought to be result of orca attack. <br> Estimated Time of Death: Under Investigation.}}
+
+===Updated version===
+{{Quote||Est. Time of Death: From 12:00 to 10:00 AM on July 20th. <br> Cause of Death: Contusion from head trauma. Thought to be from 65-ft fall into pool. Bruised all over. Ceiling to pool bottom is 100 ft. Blow to head received after death.}}
+
+{{Stub}}
+{{EvidenceNavBoxDD}}
+[[Category:Autopsy reports]]
+[[Category:Phoenix Wright: Ace Attorney - Dual Destinies]]
+[[Category:Evidence]]

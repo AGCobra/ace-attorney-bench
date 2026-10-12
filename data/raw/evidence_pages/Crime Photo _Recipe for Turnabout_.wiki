@@ -1,0 +1,15 @@
+:''This article is about the piece of evidence in ''[[Recipe for Turnabout]]''. For other pieces of evidence with the same name, see [[Crime photo]].''
+{{EvidenceInfo
+|name        = Crime photo
+|image       = Generic Photo.png
+|description = A photo of the [[Crime scene|scene]] taken from near the [[kitchen]]. Click [[Media:GuiltyPhoto.png|here]] for details.
+|type        = Photographs
+|obtained    = Submitted as evidence by [[Dick Gumshoe|Detective Gumshoe]].
+|episode     = ''[[Recipe for Turnabout]]''
+}}
+A '''photograph of the [[crime scene]]''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Recipe for Turnabout|the murder]] of [[Glen Elg]].
+
+{{Stub}}
+{{EvidenceNavBoxT&T}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Trials and Tribulations]]

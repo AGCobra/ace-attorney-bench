@@ -1,0 +1,14 @@
+:''This article is about the piece of evidence in ''[[Reunion, and Turnabout]]''. For similar pieces of evidence, see [[Guidemap (disambiguation)]].''
+{{EvidenceInfo
+|image       = Generic Photo.png
+|description = A diagram of [[Fey Manor]]. Click [[Media:Fey manor guidemap.png|here]] for details.
+|type        = Maps
+|obtained    = Received from [[Turner Grey|Dr. Grey]].
+|episode     = ''[[Reunion, and Turnabout]]''
+}}
+A '''guidemap of [[Fey Manor]]''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Reunion, and Turnabout|the murder]] of [[Turner Grey]].
+
+{{Stub}}
+{{EvidenceNavBoxJFA}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Justice for All]]

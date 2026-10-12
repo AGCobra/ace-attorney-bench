@@ -1,0 +1,21 @@
+:''This article is about the piece of evidence in ''[[Turnabout Time Traveler]]''. For other pieces of evidence with the same name, see [[Newspaper Article (disambiguation)]].''
+{{EvidenceInfo
+|name        = Newspaper article
+|image       = Newspaper Article (TTT).png
+|description = A clipping of a newspaper article detailing the car accident that resulted in [[Selena Sprocket]]'s death. <br> ↳ A clipping of a newspaper article about Selena Sprocket's car accident. [[Sorin Sprocket|Sorin]] was the one driving.
+|episode     = ''[[Turnabout Time Traveler]]''
+}}
+A '''newspaper article''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Turnabout Time Traveler|the murder]] of [[Dumas Gloomsbury]]. It concerns the car accident that resulted in [[Selena Sprocket]]'s death.
+
+==Summary==
+===Before update===
+{{Quote||
+A vehicular accident on March 8 led to the death of Sorin's older sister. Sorin was also in the car and suffered severe injuries. Gloomsbury had been the one driving.}}
+===After update===
+{{Quote||
+A vehicular accident on March 8 led to the death of Sorin's older sister. Sorin was also in the car and suffered severe injuries. It was publicly announced that the driver had been Gloomsbury, but, in fact, Sorin was the one behind the wheel.}}
+
+{{Stub}}
+{{EvidenceNavBoxSoJ}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Spirit of Justice]]

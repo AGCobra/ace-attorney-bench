@@ -1,0 +1,16 @@
+{{EvidenceInfo
+|name        = Inga's notepad
+|image       = Inga's Notepad.png
+|description = A notepad used by [[Inga Karkhuul Khura'in|Inga]]. People's characteristics are written inside.
+|obtained    = Retrieved from [[Inga Karkhuul Khura'in|Inga]]'s [[Inga's private quarters|private quarters]].
+|episode     = ''[[Turnabout Revolution]]''
+}}
+A '''notepad belonging to [[Inga Karkhuul Khura'in]]''' was a piece of evidence in [[Apollo Justice]]'s [[investigation]] in [[Khura'in]] into [[Turnabout Revolution|Inga's murder]]. Containing descriptions of the physical characteristics of various individuals, the notepad was actually a method for Inga to work around his [[Wikipedia:Prosopagnosia|prosopagnosia]], a disorder that made him unable to distinguish between different people's faces.
+
+==Contents==
+{{Quote||[[Amara Sigatar Khura'in|Nayna]]: Purple hat. Glasses. Diamond-shaped tattoo on forehead. <br> [[Dhurke Sahdmadhi|Dhurke]]: Long hair. Eyepatch. Blue clothes. <br> [[Phoenix Wright]]: Spikey hair. Blue clothes. Pink necktie. <br> [[Rayfa Padma Khura'in]]: Pink raiment. Tattoos on face. Childishly cute.{{tt|*|not shown in the Court Record, but when presenting the notepad to Rayfa}}}}
+
+{{Stub}}
+{{EvidenceNavBoxSoJ}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Spirit of Justice]]

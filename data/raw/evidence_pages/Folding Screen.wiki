@@ -1,0 +1,14 @@
+{{EvidenceInfo
+|name        = Folding screen
+|image       = Folding Screen.png
+|description = About 8 inches off the ground is a small hole that looks like a bullet hole.
+|type        = Evidence
+|obtained    = Retrieved from the [[Channeling Chamber|channeling chamber]].
+|episode     = ''[[Reunion, and Turnabout]]''
+}}
+A '''folding screen''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Reunion, and Turnabout|the murder]] of [[Turner Grey]].
+
+{{Stub}}
+{{EvidenceNavBoxJFA}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Justice for All]]

@@ -1,0 +1,14 @@
+{{EvidenceInfo
+|name        = Magic show ticket
+|image       = Magic show ticket.png
+|description = For premier showing of a grand illusion, to be performed by the magician, [[Valant Gramarye]].
+|type        = Other
+|obtained    = Received from [[Trucy Wright]].
+|episode     = ''[[Turnabout Succession]]''
+}}
+A '''magic show ticket''' was a piece of evidence in [[Apollo Justice]] and [[Phoenix Wright]]'s [[investigation]] into [[Turnabout Succession|the murder]] of [[Drew Misham]].
+
+{{Stub}}
+{{EvidenceNavBoxAJ}}
+[[Category:Evidence]]
+[[Category:Apollo Justice: Ace Attorney]]

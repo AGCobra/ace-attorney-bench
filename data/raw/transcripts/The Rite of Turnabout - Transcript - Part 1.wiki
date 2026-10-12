@@ -1,0 +1,6655 @@
+{{CaseTabIT|The Rite of Turnabout}}
+[[File:Tritual.jpg|400px|center]]
+
+{{Transcript Tab|The Rite of Turnabout}}
+
+<div style="text-align: right;">Episode 3<br>The Rite of Turnabout</div>
+
+''Anime cutscene''<br>
+Warden:<br>
+Wakey, wakey, 201. We've got some more questions.
+
+<center>Sound the alarm! Prisoner 201's escaped!</center>
+
+
+Rebel 1:<br>
+Well, you know, with Datz back on the streets, things'll be on the up and up for us.
+
+Rebel 2:<br>
+Keep your voice down! You WANT that rebel hunter to find us or something?
+
+Rebel 1:<br>
+Come on. We're small fries compared to--
+
+<center>Aaaagggh!</center>
+
+-----
+
+<center>{{Color|green|May 9, 3:30 PM<br>Tehm'pul Temple}}</center>
+
+
+Phoenix:<br>
+Ahh... Another fine day in the Kingdom of Khura'in. ..................... It's so peaceful here... {{Color|#0070C0|(I can't believe it's been two weeks already, but... ...this place is really starting to grow on me. Still... It sure was a rough start. Now, to do what I came here to do: To see Maya! Her long ascetic training is finally coming to an end. But before it does, she said something about {{Color|#E16935|one last rite she has to perform}} today.)}}
+
+???:<br>
+Mr. Wright!
+
+Ahlbi:<br>
+Hap'piraki!
+
+Phoenix:<br>
+Hey, Ahlbi. Hap'piraki.
+
+Ahlbi:<br>
+Oh, you've mastered the traditional greeting of Khura'in!
+
+Phoenix:<br>
+I-I don't know about that... {{Color|#0070C0|(But I guess all that practicing is paying off!)}}
+
+Ahlbi:<br>
+Have you gotten used to life at the temple?
+
+Phoenix:<br>
+I'm grateful they're letting me stay here, but the mornings start a little too early for me.
+
+Ahlbi:<br>
+Ha ha ha! Yes, well, morning prayers do begin at dawn! After all, you can never pray too much! Daily devotion is very important here in Khura'in!
+
+Phoenix:<br>
+Hats off to you guys. I don't know how you do it.
+
+Ahlbi:<br>
+And today's a special day, full of even more prayer than usual! There's nothing better in this world than being able to pray to your heart's content!
+
+Phoenix:<br>
+{{Color|#0070C0|(I... can think of a few things I'd rather do...)}} So, what makes today so special anyway?
+
+Ahlbi:<br>
+You mean you don't know?! Today's the {{Color|#E16935|Purification Rite}}! It's only performed once a year!
+
+Phoenix:<br>
+{{Color|#0070C0|(That's what Maya must've been talking about on the phone yesterday. I wonder what her role in it is...)}} ...So, what exactly is Maya going to be doing for this "{{Color|#E16935|Purification Rite}}"?
+
+Ahlbi:<br>
+What?! Didn't she tell you?! She's playing the role of {{Color|#E16935|Lady Kee'ra}}! It's only the most important part of the entire rite! It's unprecedented to have a foreigner play such a key role!
+
+Phoenix:<br>
+Wow, that's really something.
+
+Ahlbi:<br>
+It really is! Helping out such an amazing person... ...has been the greatest honor of this humble tour guide's life!
+
+Phoenix:<br>
+So, who is this "{{Color|#E16935|Lady Kee'ra}}" you mentioned?
+
+Ahlbi:<br>
+Allow me to explain! Once upon a time, hundreds upon hundreds of years ago... ...there lived a female warrior who fought valiantly to establish the Kingdom of Khura'in.
+
+Phoenix:<br>
+Let me stop you right there!
+
+Ahlbi:<br>
+...Is something wrong?
+
+Phoenix:<br>
+No, it's just... I get the feeling I'm in for a really long story.
+
+Ahlbi:<br>
+Yeah... I'd say it normally takes around two hours to tell.
+
+Phoenix:<br>
+{{Color|#0070C0|(Whew, dodged a bullet there.)}}
+
+Ahlbi:<br>
+...Oh, right! You're supposed to finally see Miss Maya today! The story can wait, then. In the meantime, you can read up on the rite with this!
+
+Phoenix:<br>
+An English guidebook? Where did you dig this up from?
+
+Ahlbi:<br>
+I found it just lying there in the temple library. I figured no one's using it, so I borrowed it!
+
+Phoenix:<br>
+Hm? Hey! This book belongs to Maya. See, there's her name on the back. Guess there's no harm in keeping this for a while, then.
+
+{{Color|#0070C0|Rites Guide added to the Court Record.}}
+
+Ahlbi:<br>
+Miss Maya should already be at the site where the rite is to take place. Let's go! ...To the Plaza of Devotion!
+
+Phoenix:<br>
+{{Color|#0070C0|(I wonder if Maya's matured any since I last saw her.)}}
+
+Ahlbi:<br>
+It's on a mountaintop, so it might get a little cold, though!
+
+Phoenix:<br>
+I think I can handle it.
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Temple
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+{{Color|#0070C0|(I should offer a prayer now and then since they're letting me stay here. Hmm, let's see... May there be a slightly softer futon tonight. And may tomorrow's breakfast be a little bigger.)}}
+
+Ahlbi:<br>
+I'm impressed by your prayerful heart! Prayer is at the heart of Khura'inism, after all. May the Holy Mother's blessings be upon you!
+
+Phoenix:<br>
+Oh, uh... {{Color|#0070C0|(Now I feel kinda bad...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Buildings
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+What are those buildings over there?
+
+Ahlbi:<br>
+Those are training halls. Monks continuously undergo rigorous training there, day in and day out.  ...You could try it out for a day if you'd like. They do really interesting stuff -- like meditating while standing on their heads!
+
+Phoenix:<br>
+Th-That's REALLY okay, Ahlbi! Thanks!
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Water
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+This is a really gorgeous spring.
+
+Ahlbi:<br>
+You have an excellent eye for beauty, sir! This is the Guiding Waters -- the centerpiece of our temple tour! It's a sacred pathway for people's mitamah, so don't ever wade into it.
+
+Phoenix:<br>
+Why? What would happen if I did?
+
+Ahlbi:<br>
+I-I don't think we should even be talking about this. Just don't go in it, okay?!
+
+Phoenix:<br>
+{{Color|#0070C0|(What's the worst that could happen...? (B-But we're okay for now, right...? As long as we stay out of the water?)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Any ideas?
+}}
+
+{{NavBox row
+|
+|
+Ahlbi:<br>
+There have been a lot more tourists this year than last.
+
+Phoenix:<br>
+Then your tour guide business must be booming.
+
+Ahlbi:<br>
+It is! But I have more important things to do right now! Namely... helping you, Mr. Wright!
+
+Phoenix:<br>
+{{Color|#0070C0|(I think I'll tip him a little extra for his help later...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = What to do
+}}
+
+{{NavBox row
+|
+|
+Ahlbi:<br>
+Let's head over to where the Purification Rite will be held.
+
+Phoenix:<br>
+What sort of rite is it?
+
+Ahlbi:<br>
+Umm... We'd wind up missing a whole day of the rite if I were to explain it...
+
+Phoenix:<br>
+In that case, I think I'll just go see it for myself...
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Attorney's Badge
+}}
+
+{{NavBox row
+|
+|
+Ahlbi:<br>
+Wooow! What a beautiful badge!
+
+Phoenix:<br>
+It's the attorney's badge we use in my country.
+
+Ahlbi:<br>
+It kind of looks like a sunflower to me.
+
+Phoenix:<br>
+Yep, and I'm pretty sure there's even a reason for it.
+
+Ahlbi:<br>
+Please do explain, Mr. Wright!
+
+Phoenix:<br>
+M-Maybe next time. {{Color|#0070C0|(I should've known he'd ask me to explain...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Anything else
+}}
+
+{{NavBox row
+|
+|
+Ahlbi:<br>
+Is this... some sort of new tourist souvenir?!
+
+Phoenix:<br>
+Sorry, but no.
+
+Ahlbi:<br>
+Oh...
+
+Phoenix:<br>
+Sorry to be such a disappointment...
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+<center>{{Color|green|May 9<br>Plaza of Devotion}}</center>
+
+
+Phoenix:<br>
+Brrr... I-I-It's s-s-so c-c-cold... {{Color|#0070C0|(It's like the air itself is made of ice.)}} But look at all these people...
+
+Ahlbi:<br>
+Well, this IS the day we come to offer prayers to Lady Kee'ra, the protector of our land. It's amazing to see how devoted everyone is!
+
+Phoenix:<br>
+Devoted... Right... But couldn't they just as easily do all this praying someplace warmer?
+
+Ahlbi:<br>
+This, too, is a part of our religious training! It helps us build strength of spirit and willpower! Further up, at the end of those stairs, is the {{Color|#E16935|Inner Sanctum}}.
+
+Phoenix:<br>
+I see... Everyone I've met so far seems deeply religious.
+
+Ahlbi:<br>
+Of course we are! After all, Khura'in is also known as the {{Color|#E16935|Land of Prayer}}. It's said that we Khura'inese spend an average of fifteen hours a day in prayer.
+
+Phoenix:<br>
+What?! F-Fifteen...?!
+
+Ahlbi:<br>
+From the moment we wake, to the moment we fall asleep, our hearts are always in prayer. You see all the square flags around here? They're known as {{Color|#E16935|prayer flags}}. They contain the prayers of our people!
+
+Phoenix:<br>
+{{Color|#0070C0|(Oh, he's talking about these colorful strips of cloth. There's something written on each one.)}}
+
+Ahlbi:<br>
+Such piety is the glory of our people, and...
+
+Phoenix:<br>
+I-I'm afraid that story's going to have to wait for another time, Ahlbi... Maya should be here any minute now.
+
+Ahlbi:<br>
+...Oh, yeah, you're right! I can't wait to see Miss Maya again.
+
+???:<br>
+...Pardon me, O noble traveler.
+
+-----
+
+''Anime cutscene''<br>
+???:<br>
+How do you fare, Mr. Wright? It's been many a day.
+
+Phoenix:<br>
+A-And, uh, who might you be? M-Maya?!
+
+-----
+
+Ahlbi:<br>
+Miss Maya! Hap'piraki!
+
+Maya:<br>
+Hap'piraki, Ahlbi. And you, Mr. Wright... May the Holy Mother guide you on your journey.
+
+Phoenix:<br>
+.........Oh, um, thanks.
+
+Maya:<br>
+...Hee hee! Long time no see, Nick! Well? Well? Did I surprise you with my act?!
+
+Phoenix:<br>
+...Yeah, you can say that again. {{Color|#0070C0|(This is {{Color|#E16935|Maya Fey}}. She's a spirit medium from {{Color|#E16935|Kurain Village}} back home. She was also my assistant for quite some time. ...But that was many years ago. Her ability to channel spirits saved me more times than I can count.)}}
+
+Maya:<br>
+I sure miss those days. It was a ton of fun being the REAL boss of Wright & Co. Law Offices!
+
+Phoenix:<br>
+{{Color|#0070C0|(Now she's here, training to be the leader of Kurain Village and the master of her craft. Apparently, to become the master of the Kurain Channeling Technique... ...you have to train here in Khura'in, since this is where the technique originated.)}}
+
+Maya:<br>
+Didn't I sound just like a pious nun when you saw me just now?! Too bad that's about all I learned from all the training I did.
+
+Phoenix:<br>
+Ha ha ha. You haven't changed a bit, Maya.
+
+Maya:<br>
+Huh? And what's THAT supposed to mean?
+
+Phoenix:<br>
+{{Color|#0070C0|(She may look a little more mature on the outside, but inside, she's the same old Maya. ...I'm actually kind of glad for that.)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Flags
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+{{Color|#0070C0|(Ahlbi said these are called prayer flags. And the prayers written on them are carried throughout the kingdom by the wind. Now, if I were to pray for something... ...it would be for me to not get dragged into any more trouble than I already have been.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Gate
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+What a magnificent gate. You can tell it leads to someplace sacred like the Inner Sanctum.
+
+Maya:<br>
+Sadly, only holy people are allowed through there. And here I am, hoping to show you just how amazing I've become during the rite today. All of that spiritual power I built up during my training is going to rush out like a raging river!
+
+Phoenix:<br>
+Y-Yeah... Just try not to overdo it, okay?
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Praying people
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Wow... No one's moved a muscle.
+
+Ahlbi:<br>
+Those people will stay in that position and pray for two days straight, Mr. Wright.
+
+Phoenix:<br>
+Two days straight?
+
+Maya:<br>
+Glad I'm not them! AND that I get to be Lady Kee'ra!
+
+Phoenix:<br>
+{{Color|#0070C0|(M-Maya...! Don't be rude!)}}
+
+Maya:<br>
+You just hang in there, Nick. It's only two days, after all!
+
+Phoenix:<br>
+I don't recall signing up for this part of the tour...
+
+Maya:<br>
+You know what they say: "When in Rome"!
+
+Phoenix:<br>
+{{Color|#0070C0|(Now I understand the saying, "There's no place like home.")}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Maya
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+I heard what happened, Nick! You ended up in court almost as soon as you got off the plane, huh.
+
+Phoenix:<br>
+Yeah, well, it's kind of a long story.
+
+Ahlbi:<br>
+I was the accused! But you should've seen Mr. Wright in action! He was amazing!
+
+Phoenix:<br>
+Ah ha ha ha ha...
+
+Maya:<br>
+Hmm... I bet it was another one of your famous seat-of-your-pants, come-from-behind wins, huh.
+
+Ahlbi:<br>
+W-Well... I WAS almost found guilty any number of times.
+
+Phoenix:<br>
+{{Color|#0070C0|(Okay, so it wasn't my finest hour. So sue me.)}}
+
+Maya:<br>
+You haven't changed a bit, either, Nick.
+
+Phoenix:<br>
+{{Color|#0070C0|(Ouch. It definitely stings more when it's coming from her...)}} So, I guess you've finished the bulk of the training needed to become the master, right?
+
+Maya:<br>
+Oh, you mean the "{{Color|#E16935|Special Meditation Course for Increasing Spiritual Power}}"? Yep! I've completed the full two years! I can finally go home once I perform the Purification Rite today!
+
+Phoenix:<br>
+Actually, I was wondering why they're having a foreigner conduct one of their sacred rites.
+
+Maya:<br>
+Well, the high priest's wife usually conducts it each year... ...but with her baby on the way, it's just more than she could handle. So the high priest practically begged me to stand in for her this year.
+
+Phoenix:<br>
+Well, you may not know all of their customs, but with your training, I'm sure you'll do great.
+
+Maya:<br>
+You bet! Just you watch, Nick! I'm going to be the best Lady Kee'ra: Guardian Diety ''[sic]'' ever!
+
+Phoenix:<br>
+I'd better throw in a few prayers for things to not end in a flaming disaster, then.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Guardian deity (appears after "Maya")
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+So about that guardian deity you'll be portraying today... What exactly are we talking about here?
+
+Maya:<br>
+Well, first of all, {{Color|#E16935|Lady Kee'ra}} isn't really a deity in the way we think of them back home. She's a real person who fought to establish the Kingdom of Khura'in a long, long time ago.
+
+Phoenix:<br>
+{{Color|#0070C0|(Wow, so she actually existed.)}}
+
+Maya:<br>
+And now the kingdom's people worship her as a guardian deity. They believe she appears to protect the kingdom whenever it's in danger. Cloaked in a sacred robe, she's a champion of justice who defeats the kingdom's enemies!
+
+Phoenix:<br>
+That sounds like something you'd be into.
+
+Maya:<br>
+I know, right?! Who wouldn't want to be a kick-butt warrior who takes on evil with a wicked dagger?
+
+Phoenix:<br>
+R-Right... Whatever floats your boat. Still, Lady Kee'ra must really be a popular deity if all these people are here for her.
+
+Maya:<br>
+Yep. But there's more to it than just her popularity this year!
+
+Phoenix:<br>
+{{Color|#0070C0|(There's more?)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The rite's popularity (appears after "Guardian deity")
+}}
+
+{{NavBox row
+|
+|
+''Leads to:''<br>
+"So, why's this rite attracting such a large crowd this year?"
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Attorney's Badge
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+Oh, hey! Congrats on getting your badge back, Nick! 
+
+Phoenix:<br>
+Thanks, Maya.
+
+Maya:<br>
+Now you can go back to a life of bold-facedly bluffing the day away, everyday!
+
+Phoenix:<br>
+That's...  not exactly why I returned to the courtroom, you know...
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Rites Guide
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+Hey! That's mine!
+
+Phoenix:<br>
+Well, it was just sitting there in the temple's library, so Ahlbi sorta checked it out for me.
+
+Maya:<br>
+Hope it comes in handy, then! Oh, and by the way... the Maya Library of Guidebooks has a $2-a-day "donation" policy.
+
+Phoenix:<br>
+...I guess Ahlbi's entrepreneurial spirit is contagious.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+So, why's this rite attracting such a large crowd this year?
+
+Maya:<br>
+Because there's been actual sightings. You know, of the real deal.
+
+Ahlbi:<br>
+Allow me to explain! A mysterious figure clad in Lady Kee'ra's robes appeared, just like in the legends. And she began capturing members of the {{Color|#E16935|Defiant Dragons}} right and left!
+
+Phoenix:<br>
+Y-You're kidding, right?
+
+Ahlbi:<br>
+They say it's only a matter of time till she gets their leader, {{Color|#E16935|the revolutionary Dhurke}}, too! 
+
+Phoenix:<br>
+{{Color|#0070C0|(So Lady Kee'ra's a {{Color|#E16935|rebel hunter}} now, huh...)}} It's a bit hard to swallow though. I mean, even if they are trying to disrupt the peace... ...I doubt the actions of a band of rebels can bring a legendary figure back to life.
+
+Maya:<br>
+I didn't believe it at first, either. But there's a real picture of her on the front page of today's newspaper! Sightings of her go back about two years... ...but this is the first actual picture of her to ever be taken!
+
+Phoenix:<br>
+{{Color|#0070C0|(I can't believe someone was able to actually capture her on film...)}} But couldn't this just be some Lady Kee'ra fan? You know, like you, Maya?
+
+Maya:<br>
+You mean like a cosplayer? Those rebels are no joke, Nick! They're trained in hand-to-hand combat and stuff! You think some regular cosplayer can take on people like that dressed in a costume, alone? That's why she HAS to be the real deal! It gives me chills just thinking about it! I bet Lady Kee'ra's spirit possessed the sacred robe or something!
+
+Phoenix:<br>
+A spirit possessing a piece of clothing...? Umm... Maybe you should cut back on all those action-superhero shows, Maya.
+
+Maya:<br>
+Hey! What's that supposed to mean?! You're just jealous that I'm still young at heart! "I've got a real office to run now, so I've gotta keep it real," right?
+
+Phoenix:<br>
+{{Color|#0070C0|(I don't know who you're talking about, but that's definitely not me.)}}
+
+Maya:<br>
+<nowiki>*</nowiki>sigh* You've really lost your edge since I last saw you. Those spikes of yours have grown really dull... and there's even one that's drooping!
+
+Phoenix:<br>
+...Can we leave my hair out of this?
+
+Maya:<br>
+Anyway! I swear that the Lady Kee'ra people have been spotting is the REAL DEAL! Besides, it's just so much more fun to believe it's true, you know?
+
+Phoenix:<br>
+I can't believe you really buy all that... {{Color|#0070C0|(Although... I wonder who's under that robe.)}} 
+
+{{Color|#0070C0|May 9th Newspaper added to the Court Record.}}
+
+Ahlbi:<br>
+But, Mr. Wright! She's the talk of the town! She even gave me this great new food idea! It's gonna be like a soul bun, but based on Lady Kee'ra! I'm calling it the "{{Color|#E16935|Kee'ra Bun}}"!
+
+Phoenix:<br>
+T-Talk about a "Kee'ra" business strategy... Come on, Maya. Just admit it's you running around dressed as Lady Kee'ra already.
+
+Maya:<br>
+! .................. Hee hee hee hee hee hee. I guess the jig is up!
+
+Ahlbi:<br>
+What?! I-Is it really true, Miss Maya?!
+
+Maya:<br>
+Indeed! It is I... Lady Kee'ra! After hundreds of years, I have returned in this lovely young lady's body!
+
+Ahlbi:<br>
+Whaaaaaaaaaaaat?!
+
+Maya:<br>
+Only a minion of the {{Color|#E16935|Defiant Dragons}} could see through my disguise! Now... feel my wrath, foul lawyer! Hi-yah!
+
+Phoenix:<br>
+OWWW!
+
+Ahlbi:<br>
+M-Mr. Wright!
+
+Maya:<br>
+...Just kidding! I mean, come on. I may be dressing up as Lady Kee'ra for the rite today... ...but there's no way I could ever beat up one of those rebel-types!
+
+Phoenix:<br>
+{{Color|#0070C0|(I don't know... That was a pretty solid left hook she just threw.)}}
+
+Ahlbi:<br>
+O-Oh! You were just trying to be funny! You really had me going there for a second!
+
+Phoenix:<br>
+{{Color|#0070C0|(No one can be THAT naïve, right...?)}} Well, I hope you enjoy playing superhero at the rite today.
+
+Maya:<br>
+Ooh, when you put it that way! I'm even more hyped about it now than I was already!
+
+<center>{{Color|green|*jangle* *jangle*}}</center>
+
+
+Maya:<br>
+Oh, I hear the sound of the high priest's footsteps. I'd better get going.
+
+Phoenix:<br>
+His footsteps?
+
+Maya:<br>
+During the rite, he wears these really big bells on his ankles. That way I know he's coming. Pretty handy, right? Well, see you later!
+
+Phoenix:<br>
+{{Color|#0070C0|(I doubt they're actually meant to be a "stop slacking" warning system for you, Maya...)}}
+
+Ahlbi:<br>
+Miss Maya is always so bright and cheerful!
+
+Phoenix:<br>
+Yeah, I'm glad to see she hasn't changed. {{Color|#0070C0|(As in, at all... I wonder if this means her training's been all for naught... I hope not.)}}
+
+Ahlbi:<br>
+Ah, it's Acolyte Zeh'lot.
+
+Phoenix:<br>
+Acolyte Zeh'lot...?
+
+Ahlbi:<br>
+Look, he's the one praying in the red and saffron robe. He's a disciple of the high priest, Abbot Inmee, and lives and trains at his house. See how he prays in the cold without moving a muscle? 
+
+Phoenix:<br>
+Y-Yeah, I could never do that...
+
+Ahlbi:<br>
+Ah, it's Abbot Inmee! The Purification Rite is about to begin! 
+
+Phoenix:<br>
+So that's the sacred robe Maya will be wearing during the rite. It looks almost exactly like what that figure in the newspaper photo was wearing. {{Color|#0070C0|(Whoever it is must've worked really hard to copy it.)}}
+
+Ahlbi:<br>
+Please, sir, it's not a good idea to stare like that. You could be struck blind!
+
+Phoenix:<br>
+Just give me a few more seconds. I mean, this isn't something you see every day... ...Oh, those bells on the high priest's ankles... they're a lot bigger than I thought they'd be.
+
+Ahlbi:<br>
+Mr. Wright! It's time to enter the prayer pose like everyone else. Those who don't will suffer the wrath of the Holy Mother!
+
+Phoenix:<br>
+Okay, let's see... First, I kneel down and cross my ankles, and then I bow forward... Youch! Great... Now all I can see is the ground, and my back is killing me!
+
+Ahlbi:<br>
+You really should have trained for this, sir...
+
+Phoenix:<br>
+W-Wait a sec... How long are we supposed to stay like this, Ahlbi?
+
+Ahlbi:<br>
+The rite requires that we stay like this... until the day after tomorrow.
+
+Phoenix:<br>
+Th-That's two whole days! Nngh... I don't feel so...
+
+Ahlbi:<br>
+M-Mr. Wright! Are you okay, sir?! S-Somebody, heeelp!
+
+-----
+
+???:<br>
+...ster... Wri... Mist... ...ight? Mister Wright! Please, you have to get up!
+
+Phoenix:<br>
+Ugh... Ouch, my aching...! ...Hm? Ahlbi...? Where are we?
+
+Ahlbi:<br>
+The high priest's house at the foot of the Plaza of Devotion!
+
+Phoenix:<br>
+{{Color|#0070C0|(I guess I passed out from that back pain. They must've carried me all the way here.)}}
+
+Ahlbi:<br>
+Something terrible's happened! It's Miss Maya! She's... She's... Ooh, just follow me to the Plaza of Devotion!
+
+Phoenix:<br>
+{{Color|#0070C0|(Something must've happened while I was passed out.)}}
+
+Ahlbi:<br>
+Miss Maya's... She's been arrested!
+
+Phoenix:<br>
+Wh-What?!
+
+-----
+
+<center>{{Color|green|May 10, 8:00 AM<br>Plaza of Devotion}}</center>
+
+
+Phoenix:<br>
+<nowiki>*</nowiki>huff* *puff* {{Color|#0070C0|(Where's Maya?)}}
+
+Policeman:<br>
+Just take it easy, all right!
+
+Maya:<br>
+B-But I'm telling you! I-I... I haven't done anything wrong!
+
+Policeman:<br>
+Hmph. You can talk all you want back at the station.
+
+Maya:<br>
+L-Let me go!
+
+Phoenix:<br>
+Maya!
+
+Maya:<br>
+Nick! I didn't kill him! I swear I didn't!
+
+Policeman:<br>
+Quiet, you! Come along peacefully or suffer the consequences!
+
+Phoenix:<br>
+W-W-Wait a second! What on earth is going on?!
+
+Policeman:<br>
+I don't know who you are, but if you don't get out of my way--!
+
+???:<br>
+Hey! Back off, officer!
+
+Phoenix:<br>
+E-Ema? Ema Skye?! {{Color|#0070C0|(What's she doing in Khura'in?)}}
+
+Ema:<br>
+I'm so sorry, Mr. Wright... but we're placing Maya under arrest. All right, take her down to the station! But with respect -- got it?!
+
+Policeman:<br>
+Yes, ma'am!
+
+Maya:<br>
+N-Niiiiiiiiiiiiiick!
+
+Ema:<br>
+...............
+
+Phoenix:<br>
+So, what are you doing in Khura'in, Ema?
+
+Ema:<br>
+It's a long story. Anyway, what are YOU doing in Khura'in, Mr. Wright?
+
+Phoenix:<br>
+Same here -- it's a long story. But we can get caught up later. Right now, I need to know what happened.
+
+Ema:<br>
+Maya's... well... under arrest for the murder of the high priest.
+
+Phoenix:<br>
+Wait, the high priest was... murdered?
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Gate
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+That's a befitting gate for the path to the Inner Sanctum.
+
+Ema:<br>
+It's apparently considered a sacred object to the people of Khura'in. I wasn't even allowed to dust it for prints.
+
+Phoenix:<br>
+So, even applying a little fingerprint dust to it would be sacrilegious, huh.
+
+Ema:<br>
+I guess so... But I applied some luminol on it instead when no one was looking!
+
+Phoenix:<br>
+Sounds like an invitation for the Holy Mother to strike you down later, Ema.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Praying people
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Wow... Even with the murder, all these people are still here, praying.
+
+Ema:<br>
+They're so into it, they wouldn't notice anything you did to them.
+
+Phoenix:<br>
+You mean like... taking their fingerprints?
+
+Ema:<br>
+Huh?! Oh, um, who would ever do something like that?
+
+Phoenix:<br>
+Ema... You didn't...
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Zeh'lot
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Acolyte Zeh'lot is really in the zone.
+
+Ema:<br>
+Oh, you mean that monk who's been living at the victim's home? Yeah, he hasn't moved a muscle, even though his teacher has been murdered.
+
+Phoenix:<br>
+I guess he's so deep in prayer, he's not aware of what's going on around him.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = What happened?
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+What happened, Ema? Please, tell me everything you can.
+
+Ema:<br>
+Well, basically, here was a murder during the rite as it was being performed last night. The victim is {{Color|#E16935|Tahrust Inmee}}, the high priest who was presiding over the rite.
+
+Phoenix:<br>
+Wait, hold on! "Last night"...? You mean to tell me, an entire day's passed since the {{Color|#E16935|Purification Rite}}?
+
+Ahlbi:<br>
+That's right, sir. You passed out for a whole day from your back pain.
+
+Phoenix:<br>
+{{Color|#0070C0|(I never knew my back's like a ticking time bomb... I'd better take better care of it.)}}
+
+Ema:<br>
+The murder took place at the {{Color|#E16935|Inner Sanctum}} where the rite was being held.
+
+Phoenix:<br>
+The Inner Sanctum...
+
+Ahlbi:<br>
+It's the place where the spirit of Lady Kee'ra is enshrined! It's through that gate over there and up at the top of the mountain stairs just beyond!
+
+Phoenix:<br>
+{{Color|#0070C0|(Oh, so that's why everyone is offering their prayers in that direction...)}}
+
+Ahlbi:<br>
+Abbot Inmee and Miss Maya went up to the Inner Sanctum to begin the rite... ...just after they finished the prayer you fainted in the middle of.
+
+Phoenix:<br>
+So, who do you think killed the high priest?
+
+Ema:<br>
+Unfortunately, Maya is our sole suspect right now. During the rite, the Inner Sanctum was off-limits to the general public.
+
+Phoenix:<br>
+So then, only the high priest and Maya could have been there when the murder occurred?
+
+Ema:<br>
+Right. Plus, the Inner Sanctum is on the side of a very steep mountain. The only way up there is the stairway that starts here at the Plaza of Devotion.
+
+Phoenix:<br>
+{{Color|#0070C0|(So that's why she's been arrested.)}}
+
+Ema:<br>
+Also, the crime scene was only discovered after Maya came down alone. She's the one who told the worshippers in the plaza that the high priest was dead. ...And she made a police statement to that 
+effect.
+
+Phoenix:<br>
+{{Color|#0070C0|(So she was the first one to discover the body... Well, that definitely doesn't help. That makes it even less likely that someone else was there at the crime scene.)}}
+
+Ahlbi:<br>
+Mr. Wright, sir... Are you going to defend Miss Maya?
+
+Phoenix:<br>
+Yes, of course. There's no way she killed anyone.
+
+Ahlbi:<br>
+Y-Yeah! I don't believe it, either! She's been framed! But this is really something else, huh, Mr. Wright? I mean, who'd have thought you'd have to take on that horrible court again?
+
+Phoenix:<br>
+{{Color|#0070C0|(Tell me about it. I never thought I'd have to go through another trial... ...where the {{Color|#E16935|Divination Séance}} determines all, and defense lawyers are unwelcome.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Ema (appears after "What happened?")
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+So, what brings you here, Ema?
+
+Ema:<br>
+Back in the U.S., I was working a case with an international prosecutor from Khura'in. He told me this is where I could see the latest techniques in international forensic science. I can't believe I fell for it! I mean, just look at this place. It's like we've gone back in time!
+
+Phoenix:<br>
+{{Color|#0070C0|(Yeah, I can't say I've been impressed with the police work I've seen so far...)}} 
+
+Ema:<br>
+Still, he said he takes on cases from around the world... ...so maybe next time, he'll have one in a major city somewhere.
+
+Phoenix:<br>
+Sounds like this prosecutor has taken a liking to you, Ema. After all, it's not every day a prosecutor takes a detective with them overseas.
+
+Ema:<br>
+I wonder... He's calm, and kind, and almost always has a smile on his face... ...but it's hard to tell what he's really thinking.
+
+Phoenix:<br>
+This international prosecutor... Is he the one who handled Trucy's case?
+
+Ema:<br>
+Yes, he is!
+
+Phoenix:<br>
+I take it he'll be the prosecutor on this one, too?
+
+Ema:<br>
+Yes, Prosecutor Sahdmadhi's already been assigned...
+
+Ahlbi:<br>
+P-Prosecutor Sahdmadhi?! Pohlkunkaaa!
+
+Phoenix:<br>
+You know him, Ahlbi?
+
+Ahlbi:<br>
+Of course! Everyone in Khura'in does. He's a highly revered individual, both as a prosecutor and a monk! If you go up against Prosecutor Sahdmadhi... you'll incur the Holy Mother's wrath!
+
+Phoenix:<br>
+But it's my job to, as a lawyer...
+
+Ahlbi:<br>
+Oh, right! Sorry...
+
+Phoenix:<br>
+{{Color|#0070C0|(Just great... A prosecutor who's also a revered monk in a deeply religious country... This trial's shaping up to be even more uniquely Khura'inese than the last one.)}}
+
+Ema:<br>
+I'm not sure I should be saying this, but he's a formidable opponent.
+
+Phoenix:<br>
+Yeah, I heard Apollo had a really tough time, so I'd better give it everything I've got. Anyway, I'm glad you're here, Ema. They treat lawyers like criminals here.
+
+Ema:<br>
+Come to think of it, Prosecutor Sahdmadhi mentioned something to that effect. I'm not sure how much I can help, but I'll do what I can!
+
+Phoenix:<br>
+Really? Are you sure you aren't going to get in trouble for helping "the enemy"...?
+
+Ema:<br>
+<nowiki>*</nowiki>gulp* He did come down on me pretty hard when I tried to help Trucy in that last trial... .................. Let's just say... I'll help where I can!
+
+Phoenix:<br>
+Th-Thanks. But don't go getting yourself in trouble on my account, okay? {{Color|#0070C0|(Prosecutor Sahdmadhi sounds pretty strict.)}}
+
+Ema:<br>
+So, first things first. Let's start with this. Hot off the press, it's the high priest's autopsy report!
+
+{{Color|#0070C0|Tahrust's Autopsy Report added to the Court Record.}}
+
+Ema:<br>
+The victim bled to death from a deep stab wound to the abdomen. The murder weapon is believed to be Lady Kee'ra's {{Color|#E16935|Warbaa'd Dagger}}. It's used during the rite, however, the dagger has yet to be found.
+
+Phoenix:<br>
+{{Color|#E16935|Lady Kee'ra's dagger}}, huh... {{Color|#0070C0|(I think Maya mentioned something about a dagger...)}} 
+
+-----
+
+Maya:<br>
+Who wouldn't want to be a kick-butt warrior who takes on evil with a wicked dagger?
+
+Phoenix:<br>
+R-Right... Whatever floats your boat.
+
+-----
+
+Phoenix:<br>
+{{Color|#0070C0|(Hmm... And isn't that {{Color|#E16935|rebel hunter}} posing as Lady Kee'ra also armed with a dagger? Of course, hers must be a replica, right?)}} Would it be okay for me to go take a look at the crime scene, Ema?
+
+Ema:<br>
+The police have already wrapped up their investigation... ...but the location itself is off-limits to the general public, so I'm not sure.
+
+Phoenix:<br>
+Ema, please! I'm begging you! Just like the police, I need access if I'm to mount a viable defense.
+
+Ema:<br>
+...All right, then. Leave it to me! I'll explain the situation to Prosecutor Sahdmadhi and the police later. 
+
+Phoenix:<br>
+Thanks, Ema!
+
+Ema:<br>
+You have quite a climb ahead of you, so be sure to watch your step!
+
+Phoenix:<br>
+...Wait, you're not coming with me?
+
+Ema:<br>
+O-Oh, no, I'm not climbing up there again. No way.
+
+Phoenix:<br>
+I-Is it really that bad? I wonder if my back can handle it...
+
+Ahlbi:<br>
+You get to go to the Inner Sanctum?! Oh, you're so lucky, Mr. Wright!
+
+Phoenix:<br>
+Why don't you join me, Ahlbi?
+
+Ahlbi:<br>
+Th-Th-That's crazy talk, sir! If a commoner like myself were to set foot in there, I'd surely be cursed for all eternity!
+
+Phoenix:<br>
+Because the Inner Sanctum is off-limits for you, huh... Oh, well... Guess I'll just have to face this all by my lonesome. By the way, what about all the people still praying here? Aren't they going to go home?
+
+Ema:<br>
+The customs of this rite require that they not move from this spot until tomorrow afternoon. It doesn't faze them to have police milling about. Some of them are even off-duty cops.
+
+Phoenix:<br>
+Wow, I guess this is what it's like to live in a deeply religious society, huh...
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Ema (subsequent times)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+So, what brings you here, Ema?
+
+Ema:<br>
+Back in the U.S., I was working a case with an international prosecutor from Khura'in. He told me this is where I could see the latest techniques in international forensic science. I can't believe I fell for it! I mean, just look at this place. It's like we've gone back in time!
+
+Phoenix:<br>
+{{Color|#0070C0|(Yeah, I can't say I've been impressed with the police work I've seen so far...)}} 
+
+Ema:<br>
+Still, he said he takes on cases from around the world... ...so maybe next time, he'll have one in a major city somewhere.
+
+Phoenix:<br>
+Sounds like this prosecutor has taken a liking to you, Ema. After all, it's not every day a prosecutor takes a detective with them overseas.
+
+Ema:<br>
+I wonder... He's calm, and kind, and almost always has a smile on his face... ...but it's hard to tell what he's really thinking.
+
+Phoenix:<br>
+This international prosecutor... Is he the one who handled Trucy's case?
+
+Ema:<br>
+Yes, he is!
+
+Phoenix:<br>
+I take it he'll be the prosecutor on this one, too?
+
+Ema:<br>
+Yes, Prosecutor Sahdmadhi's already been assigned...
+
+Ahlbi:<br>
+P-Prosecutor Sahdmadhi?! Pohlkunkaaa!
+
+Phoenix:<br>
+You know him, Ahlbi?
+
+Ahlbi:<br>
+Of course! Everyone in Khura'in does. He's a highly revered individual, both as a prosecutor and a monk! If you go up against Prosecutor Sahdmadhi... you'll incur the Holy Mother's wrath!
+
+Phoenix:<br>
+But it's my job to, as a lawyer...
+
+Ahlbi:<br>
+Oh, right! Sorry...
+
+Phoenix:<br>
+{{Color|#0070C0|(Just great... A prosecutor who's also a revered monk in a deeply religious country... This trial's shaping up to be even more uniquely Khura'inese than the last one.)}}
+
+Ema:<br>
+I'm not sure I should be saying this, but he's a formidable opponent.
+
+Phoenix:<br>
+Yeah, I heard Apollo had a really tough time, so I'd better give it everything I've got. Anyway, I'm glad you're here, Ema. They treat lawyers like criminals here.
+
+Ema:<br>
+Come to think of it, Prosecutor Sahdmadhi mentioned something to that effect. I'm not sure how much I can help, but I'll do what I can!
+
+Phoenix:<br>
+Really? Are you sure you aren't going to get in trouble for helping "the enemy"...?
+
+Ema:<br>
+<nowiki>*</nowiki>gulp* He did come down on me pretty hard when I tried to help Trucy in that last trial... .................. Let's just say... I'll help where I can!
+
+Phoenix:<br>
+Th-Thanks. But don't go getting yourself in trouble on my account, okay? {{Color|#0070C0|(Prosecutor Sahdmadhi sounds pretty strict.)}}
+
+Ema:<br>
+So, first things first. Let's start with this. Hot off the press, it's the high priest's autopsy report! The victim bled to death from a deep stab wound to the abdomen. The murder weapon is believed to be Lady Kee'ra's {{Color|#E16935|Warbaa'd Dagger}}. It's used during the rite, however, the dagger has yet to be found.
+
+Phoenix:<br>
+{{Color|#E16935|Lady Kee'ra's dagger}}, huh... {{Color|#0070C0|(I think Maya mentioned something about a dagger...)}} 
+
+-----
+
+Maya:<br>
+Who wouldn't want to be a kick-butt warrior who takes on evil with a wicked dagger?
+
+Phoenix:<br>
+R-Right... Whatever floats your boat.
+
+-----
+
+Phoenix:<br>
+{{Color|#0070C0|(Hmm... And isn't that {{Color|#E16935|rebel hunter}} posing as Lady Kee'ra also armed with a dagger? Of course, hers must be a replica, right?)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Attorney's Badge
+}}
+
+{{NavBox row
+|
+|
+Ema:<br>
+Congrats on your return to the legal world! I wanted to congratulate you sooner, but I never had the chance.
+
+Phoenix:<br>
+Thanks, Ema. And congratulations to you, too, on becoming a forensic investigator.
+
+Ema:<br>
+Heh heh, thanks. Oh, I know! Let's celebrate by dusting your attorney's badge for fingerprints! Or how about we do a luminol test on it?
+
+Phoenix:<br>
+I think I'll pass on both, but thanks.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Tahrust's Autopsy Report
+}}
+
+{{NavBox row
+|
+|
+Ema:<br>
+The victim's name was Tahrust Inmee. He bled to death from a stab wound in the abdomen.
+
+Phoenix:<br>
+And the killer?
+
+Ema:<br>
+At the moment, our only suspect is the person who was with the victim at the time.
+
+Phoenix:<br>
+In other words, Maya.
+}}
+{{Boxes end}}
+			
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Anything else
+}}
+
+{{NavBox row
+|
+|
+Ema:<br>
+It's been ages since you've presented evidence to me.
+
+Phoenix:<br>
+Remember when we worked that one case together? I seem to recall a thin layer of fingerprint powder on every piece of evidence then...
+
+Ema:<br>
+W-Well...! I guess they get that way from time to time now, too...
+
+Phoenix:<br>
+As enthusiastic as ever, huh, Ema.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+''Tehm'pul Temple''
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Temple
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+{{Color|#0070C0|(I'm not a Khura'inist, but maybe if I prayed with all my might... ...the Holy Mother will help me... Who am I kidding? I have to figure out how to solve this case myself.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Buildings
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+{{Color|#0070C0|(I can hear the monks' prayers all the way over here. Maybe the Holy Mother would answer mine if I slipped it in with theirs. Here goes... "Please let me save Maya Fey!")}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Water
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+{{Color|#0070C0|(I look a little haggard in my reflection. It's like the water's showing me how I feel on the inside... ...Wait, what am I doing?! I have to stay strong, especially for Maya.)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Any ideas?
+}}
+
+{{NavBox row
+|
+|
+Ahlbi:<br>
+I still can't believe there was a murder during the Purification Rite... Could it have been an act of divine justice by Lady Kee'ra?
+
+Phoenix:<br>
+Divine justice, huh... {{Color|#0070C0|(We wouldn't need a trial if that's what it was.)}}
+
+Ahlbi:<br>
+Oh, no! Maybe I'm next for coming up with my "Kee'ra Buns"! P-Please, Lady Kee'ra! I meant no disrespect!
+
+Phoenix:<br>
+Um, I don't think that's a terrible enough of a crime to be divinely punished for, Ahlbi...
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = What to do
+}}
+
+{{NavBox row
+|
+|
+Ahlbi:<br>
+We don't have time for chit-chat, Mr. Wright! We have to prove Miss Maya's innocence!
+
+Phoenix:<br>
+Yeah. Let's hurry back to the Plaza of Devotion.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+<center>{{Color|green|May 10<br>Detention Center}}</center>
+
+
+Phoenix:<br>
+{{Color|#0070C0|(Looks like Maya is still being questioned. I'll just have to come back again later.)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Bell
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+There's a bell here. I wonder if it's for calling the guard.
+
+<center>{{Color|green|*jingle, jingle*}}</center>
+
+
+Guard:<br>
+Don't do that unless you need something, you lawyer!
+
+Phoenix:<br>
+S-Sorry! {{Color|#0070C0|(I didn't even get to say anything!)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Guard
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+{{Color|#0070C0|(Why does that guard keep eyeballing me? I can't let him get to me... I can't let him get to me... Ack! He's doing it again!)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+''After clearing "Ema" Talk option in Plaza of Devotion:''
+
+<center>{{Color|green|May 10<br>Inner Sanctum}}</center>
+
+
+Phoenix:<br>
+Brrrr... I-It's really high up, and really, really c-c-cold. What did I do to deserve this? At least I made it. I'd better get started while I can still feel my fingers. {{Color|#0070C0|(...Hm? Who's that? It kind of looks like...)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Rayfa Padma Khura'in
+}}
+
+{{NavBox row
+|
+|
+''Leads to:''<br>
+"Umm... excuse me."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Any other point of interest
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+{{Color|#0070C0|(.........Hmm. I should probably at least say hi to her before I start my investigation... Not that I want to, but...)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+Umm... excuse me.
+
+Rayfa:<br>
+Ah! It's you...! Do you even know where you are, Barbed Head?
+
+Phoenix:<br>
+Of course, I do. May I ask why you're here, Your Benevolence?
+
+Rayfa:<br>
+I came to pray for the high priest's soul. But what are YOU doing here? This is one of the most sacred spots in Khura'inism! Unscrupulous lawyers such as you have no business being here!
+
+Phoenix:<br>
+But I'm not "unscrupulous"...
+
+Rayfa:<br>
+Quiet! You dared to find fault with my Insights at every turn the other day!
+
+Phoenix:<br>
+{{Color|#0070C0|(She's STILL sore about that trial...?)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+Rayfa:<br>
+Hm? Why do you keep looking away?
+
+Phoenix:<br>
+I was thinking about investigating the crime scene...
+
+Rayfa:<br>
+Well, you can do so later! You are speaking with me right now!
+
+Phoenix:<br>
+{{Color|#0070C0|(As you wish, Princess... I guess the investigation will have to wait until she's done talking at me.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Move
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+{{Color|#0070C0|(If I turn back now, I'll have to climb all the way back up here again later... *sigh* Guess I'll have to make Princess Rayfa see things my way somehow...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Investigating the incident
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+As you know, Your Benevolence, a murder has occurred, and I need to investigate--
+
+Rayfa:<br>
+But we know the killer is one of your own!
+
+Phoenix:<br>
+In my country, suspects are innocent until proven guilty. Plus, she is a serious student of spirit channeling who came here to study. So, can't you at least give her a chance to explain what happened?
+
+Rayfa:<br>
+All practitioners from overseas are big... big... phony baloneys! And her wish to {{Color|#E16935|train in the homeland of spirit channeling}} is but a bid for prestige.
+
+Phoenix:<br>
+{{Color|#0070C0|(Argh. It seems like nothing I say will convince her otherwise, thanks to that last trial. Tweedledum and Tweedledee really did a number on her impression of foreigners.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The defense (appears after "Investigating the incident")
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+As the defense attorney on this case... ...I really need to investigate this crime scene -- and I need to do it now. I've even been authorized by the police, so...
+
+Rayfa:<br>
+...What's this?! Y-You intend to make a mockery of our sacred Hall of Justice once more?
+
+Phoenix:<br>
+N-No, I simply want to defend my client.
+
+Rayfa:<br>
+Which means, you have come to forge evidence, then! I knew all lawyers were criminals! I must now redouble my vigilance!
+
+Phoenix:<br>
+Ouch, that's unfair. Who taught you to demonize a whole group of people anyway?
+
+Rayfa:<br>
+My mother and father! Do you have an issue with their parental guidance?!
+
+Phoenix:<br>
+N-No... I would never dare criticize the royal couple... {{Color|#0070C0|(I still can't imagine what the lawyers here must've done to garner such hatred...)}}
+
+Rayfa:<br>
+Hmmmmm ............... Oh, ho! Heh heh heh. I just had the most wonderful idea, Barbed Head.
+
+Phoenix:<br>
+{{Color|#0070C0|(Why do I have a bad feeling about that glint in her eye?)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The most wonderful idea (appears after "The defense")
+}}
+
+{{NavBox row
+|
+|
+''Leads to:''<br>
+"So... what's this most wonderful idea of yours?"
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Attorney's Badge
+}}
+
+{{NavBox row
+|
+|
+Rayfa:<br>
+Hm?! What is that badge you bear?
+
+Phoenix:<br>
+It's a sunflower pin. They're quite popular in my country.
+
+Rayfa:<br>
+Hmm... It IS rather cute, I must say. 
+
+Phoenix:<br>
+Actually, it's just my attorney's badge.
+
+Rayfa:<br>
+Oh? So you mean it would have actually been worth more as a cheap accessory?
+
+Phoenix:<br>
+M-My profession is worth more than $1.20, you know.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Rites Guide
+}}
+
+{{NavBox row
+|
+|
+Rayfa:<br>
+That is a book from your land, is it not?
+
+Phoenix:<br>
+Yes, it's a guidebook about Khura'in that was written by people back home.
+
+Rayfa:<br>
+Oh? So there are people in your land who know of our fair kingdom. Then I imagine it must say something about me in there, correct?
+
+Phoenix:<br>
+Actually, yes. It says the Dance of Devotion is performed by an adorable little princess...
+
+Rayfa:<br>
+H-How dare they write of me as though I were a child!
+
+Phoenix:<br>
+Hey, I'm just reading what it says... {{Color|#0070C0|(Though, she does seem secretly pleased...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Tahrust's Autopsy Report
+}}
+
+{{NavBox row
+|
+|
+Rayfa:<br>
+What a dreadful way to die...
+
+Phoenix:<br>
+Did you know the high priest, Your Benevolence?
+
+Rayfa:<br>
+Yes, he was a pious priest of Khura'inism. As such, he had the trust of the entire kingdom.
+
+Phoenix:<br>
+The entire kingdom...? Really?
+
+Rayfa:<br>
+Yes. But what do you know of faith and trust? You, who can never hope to match his virtue. It is like comparing the moon to a pebble, or the sea to a puddle!
+
+Phoenix:<br>
+{{Color|#0070C0|(How did this suddenly become a game of "Pin the Diss on the Lawyer"?)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Anything else
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+A dahma for your thought?
+
+Rayfa:<br>
+Ugh! Get that thing away from me!
+
+Phoenix:<br>
+All right, I'll just put it away, then.
+
+Rayfa:<br>
+Who told you to put it away? How am I to inspect it if you do that?!
+
+Phoenix:<br>
+{{Color|#0070C0|(Keep it out, put it away -- I wish she'd make up her mind...)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+So... what's this {{Color|#E16935|most wonderful idea}} of yours?
+
+Rayfa:<br>
+If you are to investigate this murder... ...then I shall oversee your every move, so as to prevent any misdeeds, naturally. 
+
+Phoenix:<br>
+What?! You want to follow me around the entire time?!
+
+Rayfa:<br>
+Of course. Not that I want to, mind you. And I will not tolerate any objections, understood?!
+
+Phoenix:<br>
+Sh-She can't do this to me...
+
+Rayfa:<br>
+What was that, Barbed Head?
+
+Phoenix:<br>
+Oh, n-no! It's nothing!
+
+Rayfa:<br>
+Very well, then. Let us get this investigation over with. We mustn't stay here in the Inner Sanctum a moment longer than necessary.
+
+Phoenix:<br>
+P-Please don't rush me.
+
+Rayfa:<br>
+It is not without reason that I insist on a speedy investigation, Barbed Head. I am a direct descendant of the Holy Mother, you see, who guides the people of Khura'in. As such, I must not sully myself with the blood of battle that Lady Kee'ra bears.
+
+Phoenix:<br>
+{{Color|#0070C0|({{Color|#E16935|The blood of battle}}...?)}} If it's that big of a problem, why don't you head on down now? I won't do anything, I promise.
+
+Rayfa:<br>
+No. Lawyers are never to be trusted! Now, make haste, so that we may leave here soon! ...Oh, and one more thing!
+
+Phoenix:<br>
+Wh-What now?
+
+Rayfa:<br>
+Your victory the other day was but a stroke of fortune! But this time, my Insights shall reveal the absolute truth! So brace yourself for a defeat most bitter, lawyer!
+
+Phoenix:<br>
+I-I will. Now can I get on with my investigation?
+
+Rayfa:<br>
+As long as you know where we stand.
+
+Phoenix:<br>
+{{Color|#0070C0|(*sigh* I'd better hurry up and poke around for clues before she changes her mind...)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Wall painting
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+What an amazing wall painting! So this is Lady Kee'ra...
+
+Rayfa:<br>
+Do you see that {{Color|#E16935|red mark}} upon her brow? That is the character for {{Color|#E16935|death}} in Khura'inese. It is a mark of resolve to fight to the end. There are many different marks we make on our bodies, each with a different meaning.
+
+Phoenix:<br>
+Hmm, interesting... {{tt|Come to think of it, you have marks on your face, Your Benevolence. So did the high priest.|Changed from [Come to think of it, Your Benevolence has marks on your face. So did the high priest.] in the original release}}
+
+Rayfa:<br>
+The high priest's marks are those of a monk, while mine are of a royal priestess. All members of the Khura'inist clergy have such {{Color|#E16935|marks}} upon them. The shape and location of the marks vary in accordance to conditions like status and age. And all records about them are kept at Tehm'pul Temple.
+
+Phoenix:<br>
+So it's kind of like a national ID registry, huh.
+
+{{Color|#0070C0|Tahrust's Autopsy Report updated in the Court Record.}}
+
+Phoenix:<br>
+Is that a weapon in her hand?
+
+Rayfa:<br>
+Yes, it is Lady Kee'ra's dagger -- the very same one used in the rite. It is made to resemble a {{Color|#E16935|warbaa'd}}, the bird Lady Kee'ra fashioned herself after.
+
+Phoenix:<br>
+{{Color|#0070C0|(So that dagger is the weapon that took the high priest's life...)}}
+
+Rayfa:<br>
+If you wish to know more about Lady Kee'ra, you need but ask.
+
+Phoenix:<br>
+{{Color|#0070C0|(I get the feeling she's going to be super relevant to this case... I should definitely ask the princess for more details later.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Wall painting (subsequent times)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+This wall painting really is amazing, no matter how many times I look at it.
+
+Rayfa:<br>
+Do you see that {{Color|#E16935|red mark}} upon her brow? That is the character for {{Color|#E16935|death}} in Khura'inese. It is a mark of resolve to fight to the end.
+
+Phoenix:<br>
+Hmm, interesting... {{tt|Come to think of it, you have marks on your face, Your Benevolence. So did the high priest.|Changed from [Come to think of it, Your Benevolence has marks on your face. So did the high priest.] in the original release}}
+ 
+Rayfa:<br>
+All members of the Khura'inist clergy have such {{Color|#E16935|marks}} upon them. The shape and location of the marks vary in accordance to conditions like status and age. And all records about them are kept at Tehm'pul Temple.
+
+Phoenix:<br>
+So it's kind of like a national ID registry, huh. Is that a weapon in her hand?
+
+Rayfa:<br>
+Yes, it is Lady Kee'ra's dagger -- the very same one used in the rite. It is made to resemble a {{Color|#E16935|warbaa'd}}, the bird Lady Kee'ra fashioned herself after.
+
+Phoenix:<br>
+So that dagger was the murder weapon, huh...
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Mountain face
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+{{Color|#0070C0|(This mountain face is like a towering wall. There are characters carved into it,  but I have no idea what they mean.)}}
+
+Rayfa:<br>
+There is a {{Color|#E16935|prison}} at the apex of this mountain.
+
+Phoenix:<br>
+A prison? Way up there?
+
+Rayfa:<br>
+It is said that Lady Kee'ra laid those she defeated to rest atop this mountain... ...so that their souls would not spawn evil spirits.
+
+Phoenix:<br>
+I'm feeling queasy just thinking about being all the way up there... {{Color|#0070C0|(And the fact that it's a prison just makes it worse.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Curtain
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+During the rite, the Inner Sanctum was fully enclosed by this {{Color|#E16935|ritual curtain}}... ...making this case something of a {{Color|#E16935|locked-room mystery}}.
+
+{{Color|#0070C0|Ritual Curtain added to the Court Record.}}
+
+Rayfa:<br>
+The Purification Rite is akin to a bathing ritual for Lady Kee'ra. Therefore, it must be closed off from the outside world.
+
+Phoenix:<br>
+Oh, so the Inner Sanctum is like her private bathroom.
+
+Rayfa:<br>
+Indeed. So see to it that you keep it clean.
+
+Phoenix:<br>
+{{Color|#0070C0|(This flap in the center acts as the ritual curtain's door, but that's about it.)}} Eek! 
+
+Rayfa:<br>
+And what was that shrill scream for just now?
+
+Phoenix:<br>
+I-It's just... I'm afraid of heights. {{Color|#0070C0|(I didn't notice it as I was climbing up, but now that I can see all the way down... *gulp*)}} I guess that flight of stairs from the Plaza of Devotion really is the only way up or down...
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Curtain (subsequent times)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+During the rite, the Inner Sanctum was fully enclosed by this {{Color|#E16935|ritual curtain}}... ...making this case something of a {{Color|#E16935|locked-room mystery}}.
+
+Rayfa:<br>
+The Purification Rite is akin to a bathing ritual for Lady Kee'ra. Therefore, it must be closed off from the outside world.
+
+Phoenix:<br>
+Oh, so the Inner Sanctum is like her private bathroom.
+
+Rayfa:<br>
+Indeed. So see to it that you keep it clean.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Front of bird statue or spring
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Let's take a closer look, shall we?
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Bird statue
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Whoa! {{Color|#0070C0|(Th-This is blood!)}}
+
+Rayfa:<br>
+.........This is a statue of a {{Color|#E16935|warbaa'd}}, the bird on which Lady Kee'ra based her appearance.
+
+Phoenix:<br>
+And all of this blood is from the high priest, huh...
+
+Rayfa:<br>
+He no doubt embraced the statue in the hope that Lady Kee'ra would save him from death. May his soul rest in peace.
+
+Phoenix:<br>
+Considering the amount of blood, he must've been stabbed with considerable force. But there's no way Maya would be strong enough to deliver such a blow.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Spring or body outline
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+It's been stained red by the high priest's blood.
+
+Rayfa:<br>
+"{{Color|#E16935|The spring shall run red}} upon Lady Kee'ra's return."
+
+Phoenix:<br>
+What's that from?
+
+Rayfa:<br>
+...An old legend.
+
+Phoenix:<br>
+{{Color|#0070C0|(Wait. Does that mean... ...that the {{Color|#E16935|rebel-hunting Lady Kee'ra}} in the newspaper is the real deal? ...Nah. That's crazy talk.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Lady Kee'ra robe
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Hey, isn't this Lady Kee'ra's robe?
+
+Rayfa:<br>
+O Holy Mother! Lady Kee'ra's robe is...!
+
+Phoenix:<br>
+I know how you feel, but we should leave it as is to preserve the crime scene.
+
+Rayfa:<br>
+You imbecile! This is the actual robe Lady Kee'ra once wore!
+
+Phoenix:<br>
+I-It is?! What the heck is it made of? I mean, nothing should look this good after a few hundred years!
+
+Rayfa:<br>
+...............Enough! If I say it's the actual robe, it IS the actual robe! That foul murderer shall not get away with this!
+
+Phoenix:<br>
+{{Color|#0070C0|(It is tough to see a piece of history sloppily tossed on the ground like this, though... It even looks like it's been mended a number of times.)}} ...Hm? This robe kinda smells...
+
+Rayfa:<br>
+How dare you insult such a sacred piece of clothing like that?!
+
+Phoenix:<br>
+N-No, I meant that it {{Color|#E16935|smells like incense}}.
+
+Rayfa:<br>
+...Oh, I see. The scent you detected is from the sacred incense used to purify Lady Kee'ra's robe. Whenever a rite is to be performed, the robe is first scented with sacred incense.
+
+Phoenix:<br>
+{{Color|#0070C0|(If this still smells like incense now... ...the scent must have been much stronger last night when the victim was killed.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Bloody paper
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+A bloodstained scrap of paper... Looks like some kind of note or letter, perhaps? But it's written in Khura'inese, so I can't read a lick.
+
+Rayfa:<br>
+Let me see that. ".........once the flame is lit, then......... ...........................will be..." This is simply impossible to read! ...Wait!
+
+Phoenix:<br>
+What is it?!
+
+Rayfa:<br>
+This stamp in the lower right! It's the mark of those insurgents -- the {{Color|#E16935|Defiant Dragons}}!
+
+Phoenix:<br>
+The rebel group?! {{Color|#0070C0|(What's it doing here? Is there some kind of a connection between the high priest and the rebels?)}}
+
+{{Color|#0070C0|Bloodstained Letter added to the Court Record.}}
+}}
+{{Boxes end}}
+
+''After examining bird statue, spring or body outline, Lady Kee'ra robe, and bloody paper:''
+
+Phoenix:<br>
+Looke like that about does it for this area.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Left side of bird statue
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+It's a statue of a bird... Guess I'll take a closer look at it.
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Statue's missing eye
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Look, the bird's missing its eye. I feel sorry for the poor fella.
+
+Rayfa:<br>
+Are you the one who took it?!
+
+Phoenix:<br>
+Of course not!
+
+Rayfa:<br>
+Hmph. This statue has been here for ages. I suppose some damage is to be expected. I shall ask my mother to have it repaired.
+
+Phoenix:<br>
+{{Color|#0070C0|(No wonder there are no lawyers left. I'd leave, too, if I were always treated like this.)}} I don't think I'll find anything else of interest around here.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Statue's missing eye (subsequent times)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Look, the bird's missing its eye. I feel sorry for the poor fella.
+
+Rayfa:<br>
+Are you the one who took it?!
+
+Phoenix:<br>
+Of course not!
+
+Rayfa:<br>
+Hmph. This statue has been here for ages. I suppose some damage is to be expected. I shall ask my mother to have it repaired.
+
+Phoenix:<br>
+{{Color|#0070C0|(No wonder there are no lawyers left. I'd leave, too, if I were always treated like this.)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Snowdrift or broken lantern
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+I think I'd better go take a closer look.
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Gap in snowdrift
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+There's no snow here. Maybe it was removed because it would interfere with the rite?
+
+Rayfa:<br>
+The day before the rite, the temperature in this area plunged below freezing. Even the Plaza of Devotion was covered in a layer of white frost.
+
+Phoenix:<br>
+Must be the elevation. It wasn't all that cold back in town, as I recall.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Broken lantern
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+This lantern is damaged. {{Color|#0070C0|(The {{Color|#E16935|wind guard}} is completely broken.)}}
+
+Rayfa:<br>
+...Damaged? Was this your doing?!
+
+Phoenix:<br>
+N-N-No! I didn't even touch it!
+
+Rayfa:<br>
+Hmph! Then perhaps a falling rock struck it. I will request that it be repaired when we are finished here. Of course, I doubt you will live long enough to see it restored.
+
+Phoenix:<br>
+I-I'll be back to take a look! You'll see!
+}}
+{{Boxes end}}
+
+''After examining gap in snowdrift and broken lantern:''
+
+Phoenix:<br>
+{{Color|#0070C0|(The snow has obviously been cleared away here, and the lantern is broken. I still have that camera I brought to take pictures of my trip. I should snap one of this area here just in case.)}}
+
+{{Color|#0070C0|Inner Sanctum Photo added to the Court Record.}}
+
+Phoenix:<br>
+{{Color|#0070C0|(Nothing else particularly interesting here.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Any intact lantern
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+It's a lantern. ...Hm? And it's still lit.
+
+Rayfa:<br>
+Of course it is. The sacred flames in the four lanterns here have burned for centuries. Anyone who extinguishes even one of them would be put to death immediately.
+
+Phoenix:<br>
+{{Color|#0070C0|(So that's why they're outfitted with glass {{Color|#E16935|wind guards}}. Still, I'd better keep my distance... Just in case.)}} So the moon and these lanterns were the only sources of light up here that night?
+
+Rayfa:<br>
+The rite is performed by the light of the full moon because moonlight is a purifying force.
+
+Phoenix:<br>
+I see...
+
+Rayfa:<br>
+No touching!
+
+Phoenix:<br>
+I-I wasn't going to!
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Stone slab
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+This rock must've fallen from higher up on the mountain. It's like the perfect perch for taking a peek over that curtain... Well, up I go! Wow, what an incredible view! It almost... boggles the mind...
+
+Rayfa:<br>
+Get down from there this instant!
+
+Phoenix:<br>
+R-Right! Sorry! I'll be right down. {{Color|#0070C0|(It looks like the Inner Sanctum is just slightly higher up than the top of that mountain.)}} ...I guess that confirms that the stairs from the Plaza of Devotion is the only way up here.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Stitched prayer flags
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Hm? There's something hanging off of the ritual curtain there... These look like those {{Color|#E16935|prayer flags}} down at the Plaza of Devotion.
+
+Rayfa:<br>
+Except, they are arranged like no prayer flags I have ever seen.
+
+Phoenix:<br>
+How so?
+
+Rayfa:<br>
+All of these flags have been sewn together.
+
+Phoenix:<br>
+Hey, you're right. It's like they're one big banner now.
+
+Rayfa:<br>
+There is something written on a piece of it... "{{Color|#E16935|Donated by Tahrust Inmee}}"... It seems this piece is from a donation Abbot Inmee made at some point.
+
+{{Color|#0070C0|Sanctum Prayer Flags added to the Court Record.}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Stitched prayer flags (subsequent times)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Hm? There's something hanging off of the ritual curtain there... These look like those {{Color|#E16935|prayer flags}} down at the Plaza of Devotion.
+
+Rayfa:<br>
+Except, they are arranged like no prayer flags I have ever seen.
+
+Phoenix:<br>
+How so?
+
+Rayfa:<br>
+All of these flags have been sewn together.
+
+Phoenix:<br>
+Hey, you're right. It's like they're one big banner now.
+
+Rayfa:<br>
+There is something written on a piece of it... "{{Color|#E16935|Donated by Tahrust Inmee}}"... It seems this piece is from a donation Abbot Inmee made at some point.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Back of broken lantern
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+That lantern looks broken, but it's hard to make out the details from this angle. I'll take a closer look when I'm in a better spot.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Inner Sanctum
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Could you tell me about this place, Your Benevolence?
+
+Rayfa:<br>
+...I have nothing to say to you, lawyer.
+
+Phoenix:<br>
+Is that because you don't actually know much about it...?
+
+Rayfa:<br>
+You ill-mannered--! I am the crown princess of Khura'in! There is nothing I do not know! ...Nayna!
+
+Phoenix:<br>
+{{Color|#0070C0|(Whoa! Where'd she come from?!)}} ...Hey! No cheating!
+
+Rayfa:<br>
+Silence, Barbed Head! Nayna's knowledge is my knowledge. End of discussion.
+
+Phoenix:<br>
+{{Color|#0070C0|(What is she, your pocket internet?)}}
+
+Rayfa:<br>
+This spring is where Lady Kee'ra came to cleanse her body of the blood of battle. And today's Purification Rite is a ceremony that traces its origins back to those days. Cleansing Lady Kee'ra's robe in this sacred water lends one courage for the next battle.
+
+Phoenix:<br>
+I-I see. Thank you for that excellent explanation.
+
+Rayfa:<br>
+Commoners are normally barred from here, except for the day of the rite.
+
+Phoenix:<br>
+Who normally controls the access to this place?
+
+Rayfa:<br>
+The high priest and his family are responsible for that.
+
+Phoenix:<br>
+The {{Color|#E16935|high priest and his family}}, huh...
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The high priest's family (appears after "Inner Sanctum")
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Could you tell me about the high priest and his family?
+
+Rayfa:<br>
+Abbot Inmee lived with his wife and his disciple, {{Color|#E16935|Acolyte Puhray Zeh'lot}}... ...a young man the couple took into their home upon finding him near our kingdom's border.
+
+Phoenix:<br>
+Speaking of his wife, isn't she the one who usually plays the role of Lady Kee'ra?
+
+Rayfa:<br>
+Yes, but as she is with child, the role was appointed to someone else. The killer no doubt offered to stand in, as she saw it as a chance to slay the high priest.
+
+Phoenix:<br>
+No, you have it backwards. He was the one who asked Maya to stand in.
+
+Rayfa:<br>
+Then that braggart must have embellished her qualifications.
+
+Phoenix:<br>
+I'm really not sure how she could. Besides, why didn't you stand in for the high priest's wife, then?
+
+Rayfa:<br>
+Did I not tell you before? As a direct descendant of the Holy Mother, the role of Lady Kee'ra is forbidden to me. For those descended of Her Holiness must not defile their bodies with the blood of battle.
+
+Phoenix:<br>
+Oh, yeah... You did say that, didn't you? {{Color|#0070C0|(I should probably talk with the high priest's wife and Acolyte Zeh'lot later, too.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Lady Kee'ra (appears after examining wall painting)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Um, so could you tell me more about this Lady Kee'ra?
+
+Rayfa:<br>
+As an outsider I suppose your ignorance is all but unavoidable.
+
+Phoenix:<br>
+{{Color|#0070C0|(Whatever happened to "you need but ask"?!)}}
+
+Rayfa:<br>
+Nayna! Lady Kee'ra was the Holy Mother's younger sister. But unlike her older sister, she lacked the ability to channel spirits. However, it is said that none could equal her skill with the dagger. 
+
+Phoenix:<br>
+A dagger? Well, this became relevant fast.
+
+Rayfa:<br>
+The Holy Mother guides our souls, and Lady Kee'ra keeps the peace with her dagger. Lady Kee'ra was prepared to die for her people. She cloaked herself in a sacred battle robe, and concealed her face as her sister did.
+
+Phoenix:<br>
+Okay, but who was she fighting against?
+
+Rayfa:<br>
+Throughout our history, we have been set upon by rebels... Now is no different. For our enemy now is the {{Color|#E16935|Defiant Dragons}}, led by that insurgent Dhurke.
+
+Phoenix:<br>
+So Lady Kee'ra played a role akin to the police, huh? So what's with the bird imagery?
+
+Rayfa:<br>
+Lady Kee'ra's robe is fashioned in the likeness of a {{Color|#E16935|warbaa'd}}. It is a fearsome bird that is unique to Khura'in.
+
+Phoenix:<br>
+I see... And what about the recent rebel hunter Lady Kee'ra? Who do you think she is?
+
+Rayfa:<br>
+I have heard about her, but I have yet to ascertain the truth. However, I believe her to be a vigilante -- or more precisely, a patriot.
+
+Phoenix:<br>
+{{Color|#0070C0|(So even Princess Rayfa doesn't know the true identity of the rebel hunter, huh?)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+''After clearing all Talk options and examining mountain face, curtain, bird statue, spring or body outline, Lady Kee'ra robe, bloody paper, statue's missing eye, gap in snowdrift, broken lantern, any intact lantern, stone slab, and stitched prayer flags:''
+
+Phoenix:<br>
+{{Color|#0070C0|(That about does it for the Inner Sanctum... Hmm... I should probably head back to the Plaza of Devotion, and let Ema know I'm done. After all, she's the one putting her neck on the line for me to investigate this place.)}}
+
+-----
+
+''Detention Center''
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Bell
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+The guard will come over if I ring this, right?
+
+Rayfa:<br>
+Hmph. I have no need for such an implement. .........Guard!
+
+Guard:<br>
+Yes, Your Benevolence?! It is my honor to be at your service!
+
+Rayfa:<br>
+Now, you try it, Barbed Head.
+
+Phoenix:<br>
+Oh, uh... Okay.... Um, Mr. Guard? Could I please speak with you?
+
+Guard:<br>
+.........Tsk!
+
+Rayfa:<br>
+It seems he will not respond to a lawyer's call.
+
+Phoenix:<br>
+{{Color|#0070C0|(Somehow, I saw that coming a mile away.)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Any ideas?
+}}
+
+{{NavBox row
+|
+|
+Rayfa:<br>
+The killer must have been the one they call Maya Fey. There can be no other.
+
+Phoenix:<br>
+Y-You never know. It's still pretty early in the investigation.
+
+Rayfa:<br>
+Hmph. She has spent time in the company of lawyers, so she must have a wicked soul.
+
+Phoenix:<br>
+{{Color|#0070C0|(Thanks for reminding me how much people like me are hated in this country...)}}
+
+Rayfa:<br>
+It is only by the Holy Mother's mercy that you are allowed to investigate this sacred place. Remember that, and give thanks to Her Holiness for this great blessing at once!
+
+Phoenix:<br>
+Oh, um... Thank you, Your... Holy Motherness! {{Color|#0070C0|(Er, that didn't come out right.)}}
+
+Rayfa:<br>
+That seemed a little insincere. Shall we halt this investigation immediately?
+
+Phoenix:<br>
+No, wait! I'm grateful! Really!
+
+Rayfa:<br>
+Hmm, I wonder...
+
+Phoenix:<br>
+{{Color|#0070C0|(Argh... This is going to be worse than walking on holy eggshells.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = What to do
+}}
+
+{{NavBox row
+|
+|
+Rayfa:<br>
+...Well? Are you going to conduct your investigation or not?
+
+Phoenix:<br>
+I will! I-It's just... are you going to keep following me around like this?
+
+Rayfa:<br>
+Of course! Unless you intend to do something you feel the need to hide?
+
+Phoenix:<br>
+N-No! I do everything by the book!
+
+Rayfa:<br>
+Then get on with it. I am not doing this for fun, you know. I, too, have many duties I need to attend to.
+
+Phoenix:<br>
+{{Color|#0070C0|(Then why don't you go do them instead of hovering over me?)}}
+
+Rayfa:<br>
+Hm? What is that look you are giving me? Am I perhaps, being bothersome?
+
+Phoenix:<br>
+N-No, don't be absurd! {{Color|#0070C0|(You're being INCREDIBLY bothersome...)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+<center>{{Color|green|May 10<br>Plaza of Devotion}}</center>
+
+
+Phoenix:<br>
+{{Color|#0070C0|(Wow... They're STILL praying!)}}
+
+Rayfa:<br>
+The religious devotion of our people is the pride of our kingdom. Come what may, they will continue to pray until tomorrow afternoon.
+
+Phoenix:<br>
+{{Color|#0070C0|(Well, I will say this: This level of devotion is certainly to be respected...)}} Now, to find Ema.
+
+???:<br>
+You there! Wait. I want to ask ya something.
+
+Phoenix:<br>
+O-Okay...
+
+???:<br>
+Do ya know me? And do I know you?
+
+Phoenix:<br>
+Um, well... I-I'm Phoenix. Phoenix Wright. I'm a lawyer.
+
+???:<br>
+No, no...! I wanna know if ya know who I am!
+
+Phoenix:<br>
+H-Huh? How should I know? I've never even seen you before. {{Color|#0070C0|(This guy's acting really strange. I wonder if he has amnesia or something? I should talk to him a little more, just in case he's connected to this case somehow.)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Who are you?
+}}
+
+{{NavBox row
+|
+|
+''Leads to:''<br>
+"Um, are you having trouble remembering who you are?"
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Anything
+}}
+
+{{NavBox row
+|
+|
+???:<br>
+Ah! M-My head...!
+
+Phoenix:<br>
+A-Are you okay? {{Color|#0070C0|(Did he remember something?!)}}
+
+???:<br>
+...My head... is so itchy! Har har har har har har!
+
+Phoenix:<br>
+{{Color|#0070C0|(What is with this guy...?)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+Um, are you having trouble remembering who you are? Ack! I-I'm sorry if I offended you! {{Color|#0070C0|(Whew! I thought he was going to pull a weapon on me! But he's just pulling some snack out one after another.)}}
+
+???:<br>
+I'm trying to remember what I'm supposed to do. I know it's something important...
+
+Rayfa:<br>
+Do you know this man or something, Barbed Head?
+
+Phoenix:<br>
+No! I just said I've never seen him before, didn't I?!
+
+???:<br>
+...Are you Lady Kee'ra?
+
+Rayfa:<br>
+You know of Lady Kee'ra? Then you are Khura'inese, I take it?
+
+???:<br>
+<nowiki>*</nowiki>chomp, chomp*... Maybe...?
+
+Phoenix:<br>
+{{Color|#0070C0|(Wait... Are those LIZARDS he's eating?!)}}
+
+???:<br>
+What? Ya want one?
+
+Phoenix:<br>
+N-No thanks! I, uh... I just ate!
+
+???:<br>
+Ah, now I remember! Get a load of this! ...Well?
+
+Phoenix:<br>
+.........W-Well, what?
+
+Rayfa:<br>
+...I believe he suffers from a far more serious malady than mere memory loss.
+
+???:<br>
+...No good, huh? Guess I'll try somebody else!
+
+Rayfa:<br>
+So, who was that man, and what did he want, Barbed Head?
+
+Phoenix:<br>
+I wish I knew.
+
+???:<br>
+Hey! Mr. Wright!
+
+Phoenix:<br>
+Ack! What now?!
+
+Ema:<br>
+What's wrong? I didn't surprise you THAT badly, did I?
+
+Phoenix:<br>
+Oh, no, it's nothing. Actually, I've been looking for you. I wanted to tell you I investigated the crime scene. I hope it wasn't too much trouble getting my investigation of the Inner Sanctum approved.
+
+Ema:<br>
+Oh, it was fine. Prosecutor Sahdmadhi gave his okay straight away.
+
+Phoenix:<br>
+{{Color|#0070C0|(Hmm, he seems like a rather fair-minded prosecutor.)}}
+
+Ema:<br>
+He said that you would probably give up once you saw the crime scene for yourself. ...And that moving on before the trial began would be the smart thing to do.
+
+Phoenix:<br>
+{{Color|#0070C0|(.........He must be feeling really confident about his case.)}} Well, just so you know, I have no intention of giving up.
+
+Ema:<br>
+I figured! That's why I've prepared a little gift for you! I thought it might help your investigation. Here, it's all yours! I wanted to bring you a bunch of other forensic tools... ...but they were confiscated at the airport.
+
+Phoenix:<br>
+{{Color|#0070C0|(Luminol testing fluid... This actually might come in handy.)}}
+
+Ema:<br>
+Also, I made a copy of the crime scene photo for you!
+
+Phoenix:<br>
+Thanks. All of this will definitely come in handy. {{Color|#0070C0|(So this is what the high priest's body looked like after the murder... I'll keep this along with the picture I took at the crime scene.)}}
+
+{{Color|#0070C0|Inner Sanctum Photo updated in the Court Record.}}
+
+Ema:<br>
+Oh, yeah! They're done questioning Maya.
+
+Phoenix:<br>
+Really? I should go pay her a visit, then! {{Color|#0070C0|(Poor Maya. She must be feeling pretty lonely. I should let her know that I'll be defending her, too.)}}
+
+Ema:<br>
+Oh, shoot! Look at the time! I have to get going.
+
+Phoenix:<br>
+You sure seem busy.
+
+Ema:<br>
+That's because {{Color|#E16935|His Ephemeral Holiness}} is a real slave driver.
+
+Phoenix:<br>
+"His Ephemeral Holiness"...?
+
+Ema:<br>
+Prosecutor Sahdmadhi. He's like the world's hardest riddle, wrapped in a flowy sash. I keep wondering if it's just a clash-of-cultures type of thing, you know? Like, he'll ask the most insane things of me without batting a single, long eyelash of his!
+
+Phoenix:<br>
+{{Color|#0070C0|(Hmm, this Prosecutor Sahdmadhi sounds like he's used to holding some serious clout...)}}
+
+Ema:<br>
+Argh! Why do I have such bad luck with prosecutors! First it was the {{Color|#E16935|glimmerous fop}}. And now that I'm finally rid of that grating, bling-loving Europhile, I get this guy! Oh, no! Now I'm really going to be late! He'll probably make me listen to one of those really long sutras again. I'll see you later!
+
+Phoenix:<br>
+{{Color|#0070C0|(He makes her listen to sutras? Sounds like Ema's got it pretty rough, too...)}}
+
+Rayfa:<br>
+She does not appreciate Prosecutor Sahdmadhi's sutras? What ingratitude. It appears that she, too, is lacking in religious devotion.
+
+Phoenix:<br>
+{{Color|#0070C0|(I don't think that's what the problem is here. Besides, Ema's not even a Khura'inist.)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Gate
+}}
+
+{{NavBox row
+|
+|
+Rayfa:<br>
+...To think I would witness a lawyer being allowed to pass through this sacred gate.
+
+Phoenix:<br>
+Yeah, well, I wouldn't unless I had to. Those stairs were brutal to climb...
+
+Rayfa:<br>
+What's this?! Do you even know how many monks would give their lives to pass through that gate?! Be thankful for the great honor you have been afforded!
+
+Phoenix:<br>
+Y-Yes, Your Benevolence!
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Praying people
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+They're still praying? Now that's really something!
+
+Rayfa:<br>
+It's called "their absolute devotion to Lady Kee'ra."
+
+Phoenix:<br>
+But you don't have to pray to her, Your Benevolence?
+
+Rayfa:<br>
+Our customs dictate that I must never associate myself with Lady Kee'ra in any way. Instead, it is my duty to offer my prayers and dance to the Holy Mother every day. Why don't you try offering up a dance or two? I think you'll find it quite uplifting.
+
+Phoenix:<br>
+N-No thanks! I'm good!
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Puhray Zeh'lot
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Acolyte Zeh'lot is still focused on his prayers.
+
+Rayfa:<br>
+Is not such devotion worthy of commendation? Still, he has not yet learned of the high priest's death. When I think of how he will learn of it once his prayers are over...
+
+Phoenix:<br>
+...Yeah, it does seem cruel, doesn't it?
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Any ideas?
+}}
+
+{{NavBox row
+|
+|
+Rayfa:<br>
+That man we just met... He seemed quite suspicious to me. Don't tell me he is an acquaintance of yours?
+
+Phoenix:<br>
+Not everyone who's suspicious is friends with a lawyer, or vice versa, you know. For example, I have many upstanding friends and acquaintances, like a chief prosecutor.
+
+Rayfa:<br>
+Well, as long as your friends are free from the taint of corruption.
+
+Phoenix:<br>
+They are! {{Color|#0070C0|(And not everything is about good and evil!)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = What to do
+}}
+
+{{NavBox row
+|
+|
+Rayfa:<br>
+Are you going to speak with that woman?
+
+Phoenix:<br>
+If you mean Maya, then yes. There's something I need to talk to her about.
+
+Rayfa:<br>
+Something like... a jailbreak?!
+
+Phoenix:<br>
+And how exactly could we do that with you and a guard watching us like hawks?
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+<center>{{Color|green|May 10<br>Detention Center}}</center>
+
+
+Maya:<br>
+Nick! I knew you'd come!
+
+Phoenix:<br>
+{{Color|#0070C0|(Maya... She sure looks tired.)}} How are you holding up?
+
+Maya:<br>
+It wasn't me... But no one will believe me. Nngh...
+
+Phoenix:<br>
+I have to admit, I'm still a bit in shock. Who'd have thought you'd get caught up in something like this? And so far from home? But I'm going to defend you, so hang in there. We can do this if we work together.
+
+Maya:<br>
+.............................. Nngh... This is all my fault. I mean, you came to Khura'in just to visit me. We hadn't seen each other in ages, and then, this happens.
+
+Phoenix:<br>
+{{Color|#0070C0|(I haven't seen her this down in ages, either.)}} Come on! Remember who you're talking to. Besides, I'd thought you'd be used to being the usual suspect by now!
+
+Maya:<br>
+! Ha ha ha... I guess you're right. And you've saved me each and every time.
+
+Phoenix:<br>
+Yup, so just tell me everything you can and let's go from there.
+
+Rayfa:<br>
+Barbed Head! Stop stalling and go straight to the matter of true import! We know she is the murderer! Therefore, it is time for her confession!
+
+Maya:<br>
+Y-Your Benevolence... What brings the royal priestess to a place like this?
+
+Rayfa:<br>
+I am watching over this lawyer to keep him from tampering with anything in this case. Now, out with it! Confess to your crime!
+
+Phoenix:<br>
+P-Please, Your Benevolence. Could you please take it down a notch or three...?
+
+Rayfa:<br>
+Hmph!
+
+Phoenix:<br>
+Maya, please tell me what you can. I know this must be difficult, but anything you can remember might help.
+
+Maya:<br>
+S-Sure, okay...
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The incident
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+I didn't kill the high priest. I wouldn't even dream of it... I mean, he always treated me so well. Abbot Inmee was an important figure with a ton of duties, including training acolytes. He was really kind, even to a foreigner like me. He even invited me over to his house whenever I was between training sessions. How could I ever kill someone like that?!
+
+Phoenix:<br>
+He sounds like a really good person. {{Color|#0070C0|(I think I would've liked him.)}}
+
+Maya:<br>
+It was so much fun. I got to enjoy meals with his family and everything. And his wife was a master of Khura'inese cuisine! I've never eaten better in my life!
+
+Phoenix:<br>
+{{Color|#0070C0|(It's like they were her family, and home away from home in this foreign land. They must've been a source of comfort, what with being here for training all alone.)}}
+
+Maya:<br>
+........................... But...
+
+Phoenix:<br>
+But what?
+
+Maya:<br>
+...I can't completely deny the charge, either.
+
+Phoenix:<br>
+Huh?!
+
+Rayfa:<br>
+As I suspected! The snake has shown her true colors at last!
+
+Phoenix:<br>
+Your Benevolence, please! I'm trying to figure out what really happened here.
+
+Rayfa:<br>
+Nngh... Hmph!
+
+Phoenix:<br>
+So, what do mean, {{Color|#E16935|you can't completely deny the charge}}?
+
+Maya:<br>
+W-Well... during the Purification Rite... ...I suddenly got really, really sleepy. The next thing I knew, Abbot Inmee was... you know...
+
+Phoenix:<br>
+You {{Color|#E16935|suddenly got sleepy}}? So then, you didn't actually see the high priest get murdered?
+
+Maya:<br>
+No, I didn't, but... ...if I was possessed by some crazed spirit while I was asleep... then...
+
+Rayfa:<br>
+What an excuse. How dare you pin your crime on another person's soul?!
+
+Maya:<br>
+Nngh...
+
+Rayfa:<br>
+Hmph. Be honest: What you call "training" is but an extended vacation in reality. And that "training" here is simply for prestige.
+
+Maya:<br>
+N-No! It's not like that at all!
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Training (appears after "The incident")
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+I'm training to become the master of the Kurain Channeling Technique.
+
+Rayfa:<br>
+Hmph. A neophyte practitioner such as you become a channeling master? I think not. The spiritual power required is beyond the means of an outsider like you.
+
+Phoenix:<br>
+{{Color|#0070C0|(Rayfa seems to really hate fakers... ...but Maya does actually have the power to {{Color|#E16935|channel spirits}}. I should let Rayfa know.)}} Your Benevolence. I wouldn't call Maya a neophyte, because... ...she can already cha--
+
+Maya:<br>
+Ahhh! Wait, wait, wait, Nick!
+
+Phoenix:<br>
+What?!
+
+Maya:<br>
+Umm... Can I talk to you for a second?
+
+Phoenix:<br>
+{{Color|#0070C0|(Why is she whispering all of a sudden?)}}
+
+Maya:<br>
+I want to keep my spirit channeling ability a secret while I'm here, Nick.
+
+Phoenix:<br>
+What? Why?
+
+Maya:<br>
+I'll, um... explain later. Just, keep it a secret for now, okay?! 
+
+Phoenix:<br>
+If you say so... {{Color|#0070C0|(What's that all about?)}}
+
+Rayfa:<br>
+What is all that whispering about over there?!
+
+Phoenix:<br>
+Oh, i-it's nothing, really. {{Color|#0070C0|(I'll have to ask about this later when Princess Rayfa's not around.)}}
+
+Maya:<br>
+Oh, I almost forgot! Nick...
+
+Phoenix:<br>
+Yes?
+
+Maya:<br>
+About Abbot Inmee's murder... There was something I noticed that I thought strange...
+
+Phoenix:<br>
+Oh...?
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = What you noticed (appears after "Training")
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+So, what was it you noticed?
+
+Maya:<br>
+Well... ...you probably won't believe me, but....
+
+Phoenix:<br>
+Why don't you let me be the judge of that.
+
+Maya:<br>
+Okay... So, you know that spring?
+
+Phoenix:<br>
+The spring? You mean the pool in front of the {{Color|#E16935|warbaa'd statue}}?
+
+Maya:<br>
+Yes, that! The water in there... was dark red!
+
+Phoenix:<br>
+............
+
+Maya:<br>
+And when I say "dark" red, I mean "blood" red!
+
+Phoenix:<br>
+Oh, that? Yeah, I saw it, too.
+
+Maya:<br>
+You did?
+
+Phoenix:<br>
+Yeah. The high priest's blood turned it red.
+
+Maya:<br>
+What? No, that's not what I meant! The spring was red before he was killed.
+
+Phoenix:<br>
+Wh-What? Wait, so it was already red? Even before the high priest was killed?
+
+Maya:<br>
+Yeah. I noticed it during the the Purification Rite -- just before I passed out. It's just like the ancient {{Color|#E16935|legend}} says...
+
+Phoenix:<br>
+What "ancient {{Color|#E16935|legend}}"?
+
+Maya:<br>
+"{{Color|#E16935|The spring shall run red}} upon Lady Kee'ra's return." That's how it goes, anyway.
+
+Rayfa:<br>
+Hold on! Yes, there is a legend about the Inner Sanctum that says just that. But the water runs red this time thanks to the murder. The police investigation confirmed it. Perhaps your eyes were deceived by the lantern light reflecting off of the water.
+
+Maya:<br>
+I-I don't think that was it, though...
+
+Phoenix:<br>
+An ancient legend, huh...? I wonder if it's connected to this murder, somehow.
+
+{{Color|#0070C0|Maya's Statement added to the Court Record.}}
+
+Maya:<br>
+........................ Um, Nick?
+
+Phoenix:<br>
+Yes?
+
+Maya:<br>
+So... Uhh... Actually, there's one more thing...
+
+Rayfa:<br>
+?
+
+Phoenix:<br>
+{{Color|#0070C0|(What's up with Maya? She keeps looking over at Her Benevolence, like she's worried what Rayfa will think.)}}		
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = What you noticed (subsequent times)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+So, what was it you noticed?
+
+Maya:<br>
+Well... ...you probably won't believe me, but....
+
+Phoenix:<br>
+Why don't you let me be the judge of that.
+
+Maya:<br>
+Okay... So, you know that spring?
+
+Phoenix:<br>
+The spring? You mean the pool in front of the {{Color|#E16935|warbaa'd statue}}?
+
+Maya:<br>
+Yes, that! The water in there... was dark red!
+
+Phoenix:<br>
+............
+
+Maya:<br>
+And when I say "dark" red, I mean "blood" red!
+
+Phoenix:<br>
+Oh, that? Yeah, I saw it, too.
+
+Maya:<br>
+You did?
+
+Phoenix:<br>
+Yeah. The high priest's blood turned it red.
+
+Maya:<br>
+What? No, that's not what I meant! The spring was red before he was killed.
+
+Phoenix:<br>
+Wh-What? Wait, so it was already red? Even before the high priest was killed?
+
+Maya:<br>
+Yeah. I noticed it during the the Purification Rite -- just before I passed out. It's just like the ancient {{Color|#E16935|legend}} says...
+
+Phoenix:<br>
+What "ancient {{Color|#E16935|legend}}"?
+
+Maya:<br>
+"{{Color|#E16935|The spring shall run red}} upon Lady Kee'ra's return." That's how it goes, anyway.
+
+Rayfa:<br>
+Hold on! Yes, there is a legend about the Inner Sanctum that says just that. But the water runs red this time thanks to the murder. The police investigation confirmed it. Perhaps your eyes were deceived by the lantern light reflecting off of the water.
+
+Maya:<br>
+I-I don't think that was it, though...
+
+Phoenix:<br>
+An ancient legend, huh...? I wonder if it's connected to this murder, somehow.
+
+Maya:<br>
+........................ Um, Nick?
+
+Phoenix:<br>
+Yes?
+
+Maya:<br>
+So... Uhh... Actually, there's one more thing...
+
+Rayfa:<br>
+?
+
+Phoenix:<br>
+{{Color|#0070C0|(What's up with Maya? She keeps looking over at Her Benevolence, like she's worried what Rayfa will think.)}}		
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = One more thing (appears after "What you noticed")
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+There's... There's something I want to show you.
+
+Phoenix:<br>
+There is?
+
+Maya:<br>
+I found this at the Inner Sanctum after I came to.
+
+Phoenix:<br>
+Is this... a letter? {{Color|#0070C0|(It's in Khura'inese...)}}
+
+Maya:<br>
+See that {{Color|#E16935|stamp}} on the far left, at the end of the letter? Does it look familiar?
+
+Phoenix:<br>
+{{Color|#0070C0|(This red stamp here?)}}
+
+Maya:<br>
+That's {{Color|#E16935|the mark of Lady Kee'ra}}.
+
+Phoenix:<br>
+{{Color|#0070C0|(Oh, right. It looks just like the mark on her forehead.)}}
+
+Rayfa:<br>
+L-Lady Kee'ra, you say?! Let me see that! ............... Wh-Why, this is...!
+
+Phoenix:<br>
+What? What does it say?
+
+Rayfa:<br>
+...............
+
+Maya:<br>
+"Do not perform the rite. I know what you are planning. --Lady Kee'ra"
+
+Phoenix:<br>
+That sounds like a threat -- or a {{Color|#E16935|warning}}! Whoever's pretending to be {{Color|#E16935|Lady Kee'ra}} was pressuring the high priest to stop the rite!
+
+Maya:<br>
+Yeah, that's what it looks like to me, too. Nick, do you think...
+
+Phoenix:<br>
+Wait, wait, wait, wait, wait! First, there's that ancient {{Color|#E16935|legend}}.
+
+-----
+
+Maya:<br>
+"{{Color|#E16935|The spring shall run red}} upon Lady Kee'ra's return."
+
+-----
+
+Phoenix:<br>
+Now, there's also Lady Kee'ra's {{Color|#E16935|warning}}. Plus, with the {{Color|#E16935|Warbaa'd Dagger}} being eyed as the murder weapon... D-Don't tell me...!
+
+-----
+
+Maya:<br>
+That's why she HAS to be the real deal! It gives me chills just thinking about it! I bet Lady Kee'ra's spirit possessed the sacred robe or something!
+
+-----
+
+Phoenix:<br>
+Don't tell me... ...you actually believe that the real Lady Kee'ra returned to kill the high priest?
+
+Maya:<br>
+..................... Don't be silly, Nick.
+
+Phoenix:<br>
+Huh?
+
+Maya:<br>
+Historical figures don't come back to life. I mean, give me a break.
+
+Phoenix:<br>
+B-B-But! You were saying only yesterday, how it was more fun to believe that she's the real deal.
+
+Maya:<br>
+Yeah, YESTERDAY! I wish I could keep on entertaining that fantasy, too... ...but the fact is, we're dealing with a murder here! Thus, my days of dreaming have come to an end.
+
+Phoenix:<br>
+........................
+
+Maya:<br>
+I'm going to keep it real from now on. And you should, too, Nick.
+
+Phoenix:<br>
+{{Color|#0070C0|(I thought you said I was the boring one because I was "keeping it real"...?)}}
+
+Maya:<br>
+Sorry, I guess I've outgrown that stepladder argument we always have...
+
+Phoenix:<br>
+I think you mean "ladder," Maya.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = "Keeping it real" (appears after "One more thing")
+}}
+
+{{NavBox row
+|
+|
+''Leads to:''<br>
+"So, what do you mean by "keeping it real"?"
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Tahrust's Autopsy Report or Inner Sanctum Photo
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+I didn't kill the high priest! I swear!
+
+Phoenix:<br>
+Of course you didn't.
+
+Rayfa:<br>
+And why should I believe the words of an accused?
+
+Maya:<br>
+But I really didn't kill him! And if you don't believe me, then prepare to get an earful! ...From Nick.
+
+Phoenix:<br>
+What?! Keep me out of this!
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Anything else
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+There you go, presenting things left and right again, as always! Sure takes me back to the good old days! Ooh, ooh! Present something else, Nick!
+
+Phoenix:<br>
+{{Color|#0070C0|(Uh,  if that's what you really want...? At least it seemed to cheer her up a bit.)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+So, what do you mean by "keeping it real"?
+
+Maya:<br>
+Oh, umm... So you know how someone is dressing up like Lady Kee'ra and capturing rebels, right?
+
+Phoenix:<br>
+Oh, you mean the {{Color|#E16935|rebel-hunter}} Lady Kee'ra in the papers?
+
+Maya:<br>
+Yeah, that one. I think that's who probably sent this warning.
+
+Rayfa:<br>
+What nonsense is this?! You dare to suggest... ...that Abbot Inmee was slain by Lady Kee'ra?! You... Youuu... nincompoop!
+
+Maya:<br>
+Eek!
+
+Rayfa:<br>
+The rebel hunter is sure to be a vigilante who loves this kingdom. And it is that patriotism that led them to cloak their identity in the guise of Lady Kee'ra. Such a patriot... would NEVER slay the high priest!
+
+Phoenix:<br>
+{{Color|#0070C0|(I guess it's only natural for Princess Rayfa to see it that way, but I can't let it go at that...)}}
+
+Rayfa:<br>
+Besides, why would such a vigilante want to stop the Purification Rite in the first place?
+
+Phoenix:<br>
+...I haven't figured that one out yet.
+
+Rayfa:<br>
+I rest my case!
+
+Phoenix:<br>
+{{Color|#0070C0|(Still, if this {{Color|#E16935|rebel hunter}} had a compelling enough reason... ...they might've killed the high priest after he ignored their warning.)}}
+
+Rayfa:<br>
+Y-You... big dummy! You can't fool me! It was you who forged that warning letter! You are trying to shed your guilt onto our most sacred Lady Kee'ra! Admit it!
+
+Maya:<br>
+N-No! I'd never do such a thing!
+
+Phoenix:<br>
+Now, now, Your Benevolence. Let's try to remain rational about this...
+
+Rayfa:<br>
+Grrrrrrr...
+
+Phoenix:<br>
+Maya, did you show that letter to the police?
+
+Maya:<br>
+Umm... no. I was afraid that it would anger everybody needlessly. So I was waiting to show it to you, Nick.
+
+Phoenix:<br>
+{{Color|#0070C0|(And judging by Her Benevolence's reaction, I'd say Maya was right to be worried. ...Hm? Wait, what are... There are a number of places on this letter where there are three holes in a row. ...Are these supposed to be some sort of a message, too? Not that we'll be finding out any time soon, I suspect...)}}
+
+{{Color|#0070C0|Lady Kee'ra's Warning added to the Court Record.}}
+
+Guard:<br>
+All right, accused. Wrap it up.
+
+Maya:<br>
+I guess they have more questions for me...
+
+Phoenix:<br>
+Yeah... At least I have a better idea of what we're up against now.
+
+Maya:<br>
+Um, Nick...? There's something I've been meaning to say. I... don't need a lawyer this time.
+
+Phoenix:<br>
+Wh-What are you talking about?!
+
+Maya:<br>
+It's just, you know they have that Defense Culpability Act here in Khura'in, right? Well, if I'm found guilty... you'll be charged with abetting a criminal.
+
+Phoenix:<br>
+{{Color|#0070C0|(Maya... Thanks for thinking of me, but...)}} Don't worry, Maya. We'll pull through this together somehow. We always have, haven't we?
+
+Maya:<br>
+Yeah... But we're not in Kansas anymore, you know?
+
+Phoenix:<br>
+True, but I've been through one trial here already. So I know what I'm getting myself into. We're going to win this one, no matter what. Because I {{Color|#E16935|believe}} in your innocence.
+
+Maya:<br>
+! Yeah, I know... We've always won because of your faith in me.
+
+Phoenix:<br>
+That's right. So, it's "{{Color|#E16935|All Aboard the Phoenix Freedom Express!}}"
+
+Maya:<br>
+...Thank you, Nick. Well, I'll see you later.
+
+Rayfa:<br>
+Bravado will not save you tomorrow, and by then, it will be too late to ask for mercy.
+
+Phoenix:<br>
+...We're going to beat this charge. You'll see.
+
+Rayfa:<br>
+Hmph. I don't care to understand every single word that was spoken... ...but I don't like the sound of that "{{Color|#E16935|Phoenix Freedom Express}}" one bit.
+
+Phoenix:<br>
+Wait... Don't tell me you don't know what "{{Color|#E16935|Freedom Express}}" refers to?
+
+Rayfa:<br>
+Augh! Of course I know! D-Do not presume to know what I do not know! ........................
+
+Phoenix:<br>
+{{Color|#0070C0|(I'm no closer to understanding {{Color|#E16935|why}} someone would want the high priest dead... ...but given the use of the {{Color|#E16935|Warbaa'd Dagger}} and the existence of the {{Color|#E16935|warning letter}}... ...I'd say the {{Color|#E16935|rebel hunter disguised as Lady Kee'ra}} is the real prime suspect. It might help if I knew a little more about this modern-day Lady Kee'ra. I wonder if anyone has any info on them... Hmm... Maybe the first thing I should do is to go {{Color|#E16935|someplace where locals like to gather}}.)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Any ideas?
+}}
+
+{{NavBox row
+|
+|
+Rayfa:<br>
+That woman you call Maya Fey is not to be trusted. I hear she is already twenty-eight, and yet, she is still as antsy as a maiden in her teens. Surely, she must be hiding something!
+
+Phoenix:<br>
+{{Color|#0070C0|(Actually, that's... just Maya being Maya.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = What to do
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+So, what next?
+
+Rayfa:<br>
+Hmm, let me think... Oh, I know!
+
+Phoenix:<br>
+D-Dare I ask...
+
+Rayfa:<br>
+Admit the accused's guilt, so we can go straight to the inevitable guilty verdict! That will solve everything!
+Phoenix:<br>
+Why did I even ask...? I think I'll just keep on investigating.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Lady Kee'ra's Warning
+}}
+
+{{NavBox row
+|
+|
+Rayfa:<br>
+Why is that warning letter comprised of paper cutouts?
+
+Phoenix:<br>
+Probably because the author wanted to hide their identity. It's not a common technique these days, what with the spread of computers and printers.
+
+Rayfa:<br>
+W-We have such modern conveniences here in Khura'in, too!
+
+Phoenix:<br>
+I-I'm sure you do. {{Color|#0070C0|(Not that I've ever actually seen any of them.)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+<center>{{Color|green|May 10<br>Khura'in - Bazaar}}</center>
+
+
+Phoenix:<br>
+I guess the bazaar is as good a place to start as any. Now, who should I... ...Hm?
+
+Rayfa:<br>
+Hmm, I see... So that is what a "{{Color|#E16935|Freedom Express}}" is...
+
+Phoenix:<br>
+{{Color|#0070C0|(Consulting her pocket internet again, I see...)}}
+
+???<br>
+Mr. Wright!
+
+Phoenix:<br>
+That sounds like...
+
+Ahlbi:<br>
+Is Miss Maya okay? I believe her, Mr. Wright. I know she didn't do it!
+
+Rayfa:<br>
+...Do you now, boy?
+
+Ahlbi:<br>
+P-Pohlkunkaaa! Y-Y-Your Benevolence!
+
+Rayfa:<br>
+You mustn't trust in lawyers, you... Hm? Are you not the accused from the last trial?
+
+Ahlbi:<br>
+Oh, u-um...
+
+Phoenix:<br>
+What's wrong, Ahlbi?
+
+Ahlbi:<br>
+Y-Your... Your Benevolence speaks... with the... um...
+
+Rayfa:<br>
+You may speak in the vernacular, little monk. Now, what is your name?
+
+Ahlbi:<br>
+Y-Yes, Your Benevolence! Ahlbi Ur'gaid, Your Benevolence!
+
+Rayfa:<br>
+Know this, Ahlbi: Your soul is only as clean or filthy as the company you keep.
+
+Phoenix:<br>
+{{Color|#0070C0|(I wish she'd stop insinuating that all lawyers are trash.)}}
+
+Ahlbi:<br>
+P-Please forgive me, Your Benevolence, but Mr. Wright is a very trustworthy man. A-And I... I trust him as a lawyer!
+
+Rayfa:<br>
+.........What's this?!
+
+Ahlbi:<br>
+I-I'm sorry! ...F-Forgive my insolence!
+
+Rayfa:<br>
+I-If a common boy such as he can place his trust in lawyers... ...it can only be because of my failure at the Hall of Justice the other day. Ooooooh...
+
+Ahlbi:<br>
+Mr. Wright! Her Benevolence has sunken to the ground!
+
+Phoenix:<br>
+She must really feel responsible for what happened in court that day... Let's give her some breathing room for now. I'm sure she'll be back on her feet in no time. In the meantime, do you mind if I ask you some questions?
+
+Ahlbi:<br>
+Of course not! I'm always glad to help!
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Warbaa'd
+}}
+
+{{NavBox row
+|
+|
+Ahlbi:<br>
+Allow me to explain! This bird is known as a warbaa'd. It's only found here in Khura'in.
+
+Phoenix:<br>
+Oh, right -- the bird Lady Kee'ra based herself on. It's a really beautiful bird. Tourists must love it.
+
+Ahlbi:<br>
+They usually do. There's just one thing about it that's kind of hit or miss. Its unusual cry drives children to tears. It can even make some adults collapse in fear...
+
+Phoenix:<br>
+{{Color|#0070C0|(Maybe they should keep such a fearsome creature in a less crowded area...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Yak
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Hey, Ahlbi, what's this cow-like animal?
+
+Ahlbi:<br>
+It's a yak. They carry heavy loads and provide milk. They're indispensible partners in our daily lives.
+
+Phoenix:<br>
+Interesting... Hey, they're kind of cute up-close!
+
+Ahlbi:<br>
+Oh, and they are also prized for their meat. You know -- the meat you enjoyed so much last night.
+
+Phoenix:<br>
+Oh... {{Color|#0070C0|("Partner" must mean something else here.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Produce cart
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Look at all these vegetables...
+
+Ahlbi:<br>
+Let's see... There's giah'pam, konuuro, and zabaas. And they're all freshly picked this morning!
+
+Phoenix:<br>
+I've never heard of any of them. Maybe I'll buy some to see what they taste like. You want some, too, Ahlbi? My treat.
+
+Ahlbi:<br>
+Really?! Thank you, sir! I'll take some of this, and this, oh, and this, too!
+
+Phoenix:<br>
+.........Um, Ahlbi? That's quite a lot you've got there already, don't you think...?
+
+Ahlbi:<br>
+But this is barely enough for a side dish!
+
+Phoenix:<br>
+{{Color|#0070C0|(I hope I brought enough money.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Manhole
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+{{Color|#0070C0|(A manhole...? I guess they have a sewer system here in Khura'in. What am I thinking? Of course they do. That was ignorant of me...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Poster
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+{{Color|#0070C0|(It's a poster. It looks like some kind of Khura'inese superhero. Why do all superheroes look the same, regardless of where they come from?)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Steaming buns
+}}
+
+{{NavBox row
+|
+|
+Ahlbi:<br>
+This is a really popular bun shop here in Khura'in!
+
+Phoenix:<br>
+Ooh, they even sell magatah'man. Let's see... "1 magatah'man: 15 dahmas." ...Wait a second. Ahlbi, weren't you selling them for 20 dahmas apiece...?
+
+Ahlbi:<br>
+The extra 5 dahmas is the service fee!
+
+Phoenix:<br>
+{{Color|#0070C0|(He's quite the shrewd businessman.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Vertical sign
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+{{Color|#0070C0|(I can't read the sign, but this looks like a souvenir shop. It's too bad I don't have time to do some shopping right now... ...but I'll have to stop by here before I go back home. I'm sure everyone's expecting something... Especially Trucy.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Gate or staircase
+}}
+
+{{NavBox row
+|
+|
+{{Color|#0070C0|(The gate to Tehm'pul Temple... And at the top of those stairs is my home away from home. Just looking at them is making my back ache.)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Move
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+{{Color|#0070C0|(Rayfa's still sitting slumped on the ground. I can't leave her here like this... ...so I guess I should keep talking to Ahlbi until she recovers.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The rebel hunter
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+So what have you heard about the {{Color|#E16935|rebel hunter}} that was in the newspaper?
+
+Ahlbi:<br>
+Everyone's overjoyed at her appearance! They say she's the modern-day Lady Kee'ra!
+
+Phoenix:<br>
+{{Color|#0070C0|(So they're treating this rebel hunter like a mysterious protector of the people, huh.)}}
+
+Ahlbi:<br>
+People have been on edge recently, what with that {{Color|#E16935|jailbreak}} and stuff. I sure hope they catch that {{Color|#E16935|escaped prisoner}} soon!
+
+Phoenix:<br>
+{{Color|#E16935|Escaped prisoner}}?
+
+Ahlbi:<br>
+Yes, he was one of the vicious rebels that Lady Kee'ra had captured.
+
+Phoenix:<br>
+So there's a hardened criminal on the loose? That IS bad news.
+
+Ahlbi:<br>
+Yes, but the modern-day Lady Kee'ra is also super amazing! I mean, she takes down big, scary rebels all by herself.
+
+Phoenix:<br>
+Yeah. That's not exactly something just anyone can do. {{Color|#0070C0|(Someone that strong... ...could've easily overpowered and killed the high priest.)}} Hmm... And what about that {{Color|#E16935|escaped prisoner}}, Ahlbi?
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The escaped prisoner (appears after "The rebel hunter")
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+So, what's the escaped prisoner supposed to be like?
+
+Ahlbi:<br>
+They say he's a vicious fiend who serves as {{Color|#E16935|Dhurke's right-hand man}}.
+
+Phoenix:<br>
+Dhurke? As in the leader of that rebel group?
+
+Ahlbi:<br>
+Yes! The escapee serves that dreadful master of the Defiant Dragons. They say the prisoner's a former soldier, and that he wields a big scary knife. Rumor has it, he's a cold-blooded killer to boot.
+
+Phoenix:<br>
+He sounds like a really dangerous man.
+
+Ahlbi:<br>
+He is. But the police still can't find him, even after an exhaustive search!
+
+Phoenix:<br>
+...Wait. {{Color|#0070C0|(I remember hearing about a prison...)}}
+
+-----
+
+Rayfa:<br>
+There is a {{Color|#E16935|prison}} at the apex of this mountain.
+
+Phoenix:<br>
+A prison? Way up there?
+
+-----
+
+Phoenix:<br>
+The prison is at the top of the Inner Sanctum's mountain, right? How did he even break out?
+
+Ahlbi:<br>
+No one really knows. He supposedly did it without any tools to speak of, too. Some say he must've fallen to his death. Personally, I'd like to believe he did... Otherwise, something like that {{Color|#E16935|terrible incident}} might happen again...
+
+Phoenix:<br>
+{{Color|#E16935|Terrible incident}}...?
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The terrible incident (appears after "The escaped prisoner")
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+What was that about a "{{Color|#E16935|terrible incident}}," Ahlbi?
+
+Ahlbi:<br>
+It happened before I was even born, but... ...Queen Amara -- the previous queen -- was {{Color|#E16935|assassinated}}. And it was the {{Color|#E16935|rebel leader Dhurke}} who did it.
+
+Phoenix:<br>
+The previous queen was assassinated?! {{Color|#0070C0|(That's kind of unsettling...)}}
+
+Ahlbi:<br>
+Ooh... It was the terrible deed of a heinous sinner. I mean, to take the life of such a gentle queen?! Only someone with a dark, defiled soul could have done that.
+
+Phoenix:<br>
+{{Color|#0070C0|(They really take their queens seriously here. Like, god-worshipping level serious... It really would take someone pretty bold and blasphemous to assassinate one.)}}
+
+Ahlbi:<br>
+Those Defiant Dragon rebels are not afraid to do anything to accomplish their goals! That's why, with that escaped prisoner on the loose... ...who knows who might be killed next!
+
+Phoenix:<br>
+{{Color|#0070C0|(So that's why the people of Khura'in are so afraid of that escapee. And why they want the rebel hunter to take him out, along with the other rebels.)}} So, is there anything else you can tell me about the rebel hunter Lady Kee'ra, Ahlbi?
+
+Ahlbi:<br>
+Umm, I was just thinking there was something else, but what was it...? Oh, yeah! Here!
+
+Phoenix:<br>
+What is it?
+
+Ahlbi:<br>
+Shah'do found it!
+
+Rayfa:<br>
+Why that's... the {{Color|#E16935|Warbaa'd Arrow}}!
+
+Phoenix:<br>
+Feeling better now, Your Benevolence?
+
+Rayfa:<br>
+This is no time to be feeling sorry for myself. For I am the crown princess of Khura'in! Now, let me see that, boy.
+
+Ahlbi:<br>
+Y-Yes, Your Benevolence!
+
+Rayfa:<br>
+Hmm... It looks very much like one of the legendary weapons Lady Kee'ra once used in battle.
+
+Phoenix:<br>
+A {{Color|#E16935|three-pronged}} arrow? {{Color|#0070C0|(I could swear I've seen something resembling that arrowhead recently...)}} Where did Shah'do find it, Ahlbi?
+
+Ahlbi:<br>
+Near Abbot Inmee's house.
+
+Phoenix:<br>
+{{Color|#0070C0|(Near the victim's house, huh... Something tells me I'd better look into this.)}}
+
+{{Color|#0070C0|Warbaa'd Arrow added to the Court Record.}}
+
+Phoenix:<br>
+Ahlbi, can I ask you to take me to the high priest's house?
+
+Ahlbi:<br>
+...Y-Yes, of course!
+
+Phoenix:<br>
+{{Color|#0070C0|(Come to think of it, he was married, wasn't he? And his {{Color|#E16935|wife}} is the one who usually plays the part of Lady Kee'ra in the Purification Rite. I should probably talk to her, too.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The terrible incident (subsequent times)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+What was that about a "{{Color|#E16935|terrible incident}}," Ahlbi?
+
+Ahlbi:<br>
+It happened before I was even born, but... ...Queen Amara -- the previous queen -- was {{Color|#E16935|assassinated}}. And it was the {{Color|#E16935|rebel leader Dhurke}} who did it.
+
+Phoenix:<br>
+The previous queen was assassinated?! {{Color|#0070C0|(That's kind of unsettling...)}}
+
+Ahlbi:<br>
+Ooh... It was the terrible deed of a heinous sinner. I mean, to take the life of such a gentle queen?! Only someone with a dark, defiled soul could have done that.
+
+Phoenix:<br>
+{{Color|#0070C0|(They really take their queens seriously here. Like, god-worshipping level serious... It really would take someone pretty bold and blasphemous to assassinate one.)}}
+
+Ahlbi:<br>
+Those Defiant Dragon rebels are not afraid to do anything to accomplish their goals! That's why, with that escaped prisoner on the loose... ...who knows who might be killed next!
+
+Phoenix:<br>
+{{Color|#0070C0|(So that's why the people of Khura'in are so afraid of that escapee. And why they want the rebel hunter to take him out, along with the other rebels.)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Warbaa'd Arrow
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+So, that bird over there is a warbaa'd, right?
+
+Ahlbi:<br>
+Yes, but they're endangered now.
+
+Phoenix:<br>
+...I wonder how many of them were killed to make this arrow.
+
+Ahlbi:<br>
+Oh... Would you like me to explain, sir?
+
+Phoenix:<br>
+N-No, that's okay.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+''Tehmpul Temple''
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Warbaa'd Arrow
+}}
+
+{{NavBox row
+|
+|
+Rayfa:<br>
+That is the Warbaa'd Arrow.
+
+Phoenix:<br>
+I don't see the connection between this arrow and a warbaa'd, though.
+
+Rayfa:<br>
+The feathers of a warbaa'd were used in its fletching. And its design was also inspired by the official bird of Khura'in.
+
+Phoenix:<br>
+Wow, you were able to explain all that without Nayna.
+
+Rayfa:<br>
+What did you just say?
+
+Phoenix:<br>
+Um... N-Nothing! Never mind! {{Color|#0070C0|(Why can't I ever keep my big mouth shut?!)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+''After clearing "The terrible incident" Talk option in Khura'in - Bazaar:''
+
+<center>{{Color|green|May 10<br>High Priest's House}}</center>
+
+
+Phoenix:<br>
+{{Color|#0070C0|(So this is where the high priest lived. Wait a minute. This is where they brought me when my back gave out. And the woman in front of that altar... She must be the high priest's wife...)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Woman
+}}
+
+{{NavBox row
+|
+|
+''Leads to:''<br>
+"Excuse me..."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Any other point of interest
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+{{Color|#0070C0|(Hmm... Rayfa is glaring at me with a piercing look in her eyes. Guess it'd be rude to start poking around before saying hi to the high priest's wife...)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+Excuse me...
+
+Beh'leeb:<br>
+...Yes? May I help you?
+
+Phoenix:<br>
+{{tt|I was hoping to speak with the high priest's wife. Are you her?|Changed from [I was hoping to speak with the high priest's wife. Are you she?] in the original release}}
+
+Rayfa:<br>
+Please forgive the intrusion, Lady Beh'leeb.
+
+Beh'leeb:<br>
+Oh, my... Y-Your Benevolence.
+
+Rayfa:<br>
+Please, be at ease. What a terrible time this must be for you. I owe much to your husband. You have my deepest sympathies for your tragic loss.
+
+Beh'leeb:<br>
+You honor me with your kind words. Look dear, the royal priestess has come to visit us. Yes... Mm-hm. ...What's that? ...Oh, of course... hee hee.
+
+Phoenix:<br>
+{{Color|#0070C0|(Sh-She's talking with his funeral picture!)}}
+
+Beh'leeb:<br>
+My husband, too, is delighted that the royal priestess has graced us with her presence.
+
+Rayfa:<br>
+Y-You can speak with Abbot Inmee?
+
+Beh'leeb:<br>
+No, I don't possess the power to speak with the dead. But I can feel his presence. ...What's that? No, that can wait till later, dear.
+
+Phoenix:<br>
+{{Color|#0070C0|(Sh-She's definitely speaking with him!)}}
+
+Beh'leeb:<br>
+...So, Your Benevolence. What is it that brings you to my humble abode?
+
+Rayfa:<br>
+This lawyer is investigating your husband's death. And I am watching him to ensure he does not tamper with any of the evidence.
+
+Phoenix:<br>
+I know this must be difficult, but could I ask you some questions? A good friend of mine has fallen under suspicion, you see.
+
+Beh'leeb:<br>
+A friend of yours...? So then, you must be Maya's friend from the States... correct?
+
+Phoenix:<br>
+That's right.
+
+Beh'leeb:<br>
+...I'm sorry, but I'm still grieving. ...Isn't that right, dear? ...Yes, I know.
+
+Rayfa:<br>
+Abbot Inmee and his wife were one of the closest and most loving couples in Khura'in. If she is not ready to talk, I will not allow you to press her any further.
+
+Phoenix:<br>
+{{Color|#0070C0|(She did just lose the love of her life... It would be incredibly insensitive of me to force answers out of her right now. But I need to talk to her if I want to learn more about the high priest. Plus, there's the {{Color|#E16935|Warbaa'd Arrow}} that Ahlbi found near the house. There's too much I need to find out for me to leave just yet.)}} Um... Would it be okay if I stayed here for a little while?
+
+Rayfa:<br>
+Barbed Head! Have you not been listening to a word I said?!
+
+Phoenix:<br>
+Look, Your Benevolence. I'm sorry for her loss, but I'm running out of time. So what I will do is promise to leave if she doesn't change her mind.
+
+Beh'leeb:<br>
+Please, let me talk to my husband about this. ...Yes. Mm-hm. I know... No, don't. Not in front of the royal priestess. Now, if you would excuse me.
+
+Phoenix:<br>
+{{Color|#0070C0|(Wh-What the heck were they even talking about?)}}
+
+Rayfa:<br>
+You have but poured salt on her wounds. This is precisely why you lawyers are so despised!
+
+Phoenix:<br>
+Urk! {{Color|#0070C0|(I was just trying to help Maya's case. I didn't mean to hurt Mrs. Inmee...)}}
+
+Rayfa:<br>
+Could it be that you actually possess a conscience?
+
+Phoenix:<br>
+Of course I do! But I'm also desperate for information.
+
+Rayfa:<br>
+...So, what do you plan to do now?
+
+Phoenix:<br>
+Pass the time by looking around the room, I guess, and see if she changes her mind.
+
+Rayfa:<br>
+Just see that you do not touch anything you should not.
+
+Phoenix:<br>
+{{Color|#0070C0|(Guess I should watch what I touch, then. Just in case Princess Rayfa gets mad at me...)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Altar
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+What a magnificent altar.
+
+Rayfa:<br>
+Of course it is magnificent -- it is for the Holy Mother, after all.
+
+Phoenix:<br>
+The Holy Mother... Is she that faceless figure there?
+
+Rayfa:<br>
+Such insolence! How do you not know who Her Holiness is on sight?! Do you seek to cross over into the Twilight Realm right this instant?
+
+Phoenix:<br>
+S-Sorry! It won't happen again!
+
+Rayfa:<br>
+...Hmph, this is why lawyers are so despised. Now listen well: Depicting Her Holiness's face is the greatest taboo in all of Khura'inism. There are none alive today who know what her face really looks like. And that includes the members of the royal family.
+
+Phoenix:<br>
+Wow, now there's an unusual custom... {{Color|#0070C0|(It's gotta be one heck of a secret if even the royal family can't know what she looks like.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Inner Sanctum poster
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+A poster... of the mountains? Oh, the Inner Sanctum mountain is featured against those other towering peaks.
+
+Rayfa:<br>
+Those beautiful mountains are known as the "Roof of Khura'in." Ah, and I see they have even included Mt. Poniponi in that poster.
+
+Phoenix:<br>
+Mt. Poniponi? {{Color|#0070C0|(Is that the smaller peak to the left?)}}
+
+Rayfa:<br>
+Known as the "Little Sanctum," it is just west of the Inner Sanctum. Is it not also beautiful? But I suppose a lawyer with a defiled soul such as you could not perceive such beauty.
+
+Phoenix:<br>
+N-No, that's not true! I think it's absolutely stunning!
+
+{{Color|#0070C0|Mountain Range Poster added to the Court Record.}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Inner Sanctum poster (subsequent times)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+A poster... of the mountains? Oh, the Inner Sanctum mountain is featured against those other towering peaks.
+
+Rayfa:<br>
+Those beautiful mountains are known as the "Roof of Khura'in." Ah, and I see they have even included Mt. Poniponi in that poster.
+
+Phoenix:<br>
+Mt. Poniponi? {{Color|#0070C0|(Is that the smaller peak to the left?)}}
+
+Rayfa:<br>
+Known as the "Little Sanctum," it is just west of the Inner Sanctum. Is it not also beautiful? But I suppose a lawyer with a defiled soul such as you could not perceive such beauty.
+
+Phoenix:<br>
+N-No, that's not true! I think it's absolutely stunning!
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Orb
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Is this... a piece of art of some sort?
+
+Rayfa:<br>
+What a beautiful orb. ...Hm?
+
+Phoenix:<br>
+Is something the matter?
+
+Rayfa:<br>
+Barbed Head, take one step back!
+
+Phoenix:<br>
+O-Okay... Done. Did you spot something?
+
+Rayfa:<br>
+Yes, your dismal reflection. It was ruining the orb's beauty.
+
+Phoenix:<br>
+D-Did you have to put it like that, Your Benevolence?
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = TV
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+What show is this?
+
+Rayfa:<br>
+It is "{{Color|#E16935|The Plumed Punisher: Warrior of Neo Twilight Realm}}." It is based on Lady Kee'ra and is the number-one action-hero show in Khura'in.
+
+Phoenix:<br>
+"{{Color|#E16935|The Plumed Punisher: Warrior of Neo Twilight Realm}}"?
+
+Rayfa:<br>
+Yes, it is an entirely original show created right here in our kingdom.
+
+Phoenix:<br>
+{{Color|#0070C0|(I'm not so sure about its "originality," given its overall look and that theme song...)}}
+
+Rayfa:<br>
+Is something the matter?
+
+Phoenix:<br>
+Well, it's just, we have an action-hero show back home that is really similar to this. {{Color|#0070C0|(I'm guessing this show's why Maya is so into Lady Kee'ra... Honestly, the theme song is exactly the same as the one for Maya's favorite show... ..."{{Color|#E16935|The Steel Samurai: Warrior of Neo Olde Tokyo}}." It's a popular action-hero series filmed right in LA. Set in a city known as Neo Olde Tokyo, it pits the Steel Samurai in mortal combat... ...against his nemesis, the Evil Magistrate. Maya's collected DVDs and merchandise from that series as long as I've known her.)}} The Plumed Punisher seems awfully similar to the Steel Samura--
+
+Rayfa:<br>
+The Plumed Punisher originated HERE, in Khura'in. Is that clear, Barbed Head?
+
+Phoenix:<br>
+Y-Yes, Your Benevolence! {{Color|#0070C0|(Note to self: Never suggest that again.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Wastebasket
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+This looks like a wastebasket... Hey, there's an envelope sticking out. {{Color|#0070C0|(Hmm... There are three holes in a row near the top. Now, where have I seen holes like these before?)}}
+
+Rayfa:<br>
+Scrounging around in other people's garbage like some stray dog... You are a pitiful creature, indeed.
+
+Phoenix:<br>
+Um... What does it say here? {{Color|#0070C0|(Say what you will, but I've got a job to do!)}}
+
+Rayfa:<br>
+It says, "{{Color|#E16935|To the high priest}}." Hmph... You cannot even read? You are even more pitiful than I had thought.
+
+Phoenix:<br>
+Th-Thanks. And I will keep your words of wisdom in mind, Your Benevolence. {{Color|#0070C0|(Guess I should've studied some Khura'inese before I came...)}} So the envelope was addressed to the high priest, huh? ...But it's empty. Still, there's something about it... I'd better hang on to it.
+
+{{Color|#0070C0|Envelope added to the Court Record.}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Wastebasket (subsequent times)
+}}
+
+{{NavBox row
+|
+|
+Rayfa:<br>
+Barbed Head, it appears you are quite fond of rummaging through the garbage.
+
+Phoenix:<br>
+I just thought there might be some other important piece of evidence in here.
+
+Rayfa:<br>
+Oh, is that right? ..................
+
+Phoenix:<br>
+...Look, I'm not doing this for fun! Really! {{Color|#0070C0|(Doesn't look like there's anything else of interest in there.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Spiked cushion
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Wh-What is this scary-looking spiky thing?
+
+Rayfa:<br>
+It is a floor cushion for heightening a practitioner's mental focus. Your ignorance astounds me. There is not a soul in Khura'in who would not recognize this.
+
+Phoenix:<br>
+A floor cushion? You mean you're supposed to sit on this?
+
+Rayfa:<br>
+Hmph. How else would you suggest it be used?
+
+Phoenix:<br>
+{{Color|#0070C0|(It looks like a torture device to me.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Wanted poster
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Oh, it's a wanted poster for the rebel escapee everyone's talking about.
+
+Rayfa:<br>
+What? Let me see that. "{{Color|#E16935|Datz Are'bal}}, senior member of insurgent leadership, and former paratrooper of a... ...foreign land. Wanted for crimes against the kingdom. Considered armed and dangerous."
+
+Phoenix:<br>
+{{Color|#0070C0|(So he's ex-military, huh...)}}
+
+Rayfa:<br>
+His appearance alone exudes menace. He must be captured at once.
+
+{{Color|#0070C0|Wanted Poster added to the Court Record.}}
+
+Rayfa:<br>
+...Hm?
+
+Phoenix:<br>
+Is something wrong?
+
+Rayfa:<br>
+The bounty is three million dahmas -- money that comes out of the people's tax payments. I shall have it lowered to about one million dahmas.
+
+Phoenix:<br>
+...You seem unexpectedly concerned with the people's welfare.
+
+Rayfa:<br>
+"Unexpectedly"? How rude! Nayna has always taught me that "kingdoms that do not value its people come to ruin." As crown princess, it is only natural that I care for my people!
+
+Phoenix:<br>
+How about sending some of that kindness this way?
+
+Rayfa:<br>
+Hmm... Well, I suppose I could... ...If you quit being a lawyer, and paid taxes to our kingdom, that is!
+
+Phoenix:<br>
+{{Color|#0070C0|(Oh well. It was worth a shot...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Wanted poster (subsequent times)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Oh, it's a wanted poster for the rebel escapee everyone's talking about.
+
+Rayfa:<br>
+What? Let me see that. "{{Color|#E16935|Datz Are'bal}}, senior member of insurgent leadership, and former paratrooper of a... ...foreign land. Wanted for crimes against the kingdom. Considered armed and dangerous."
+
+Phoenix:<br>
+{{Color|#0070C0|(So he's ex-military, huh...)}}
+
+Rayfa:<br>
+His appearance alone exudes menace. He must be captured at once. ...Hm?
+
+Phoenix:<br>
+Is something wrong?
+
+Rayfa:<br>
+The bounty is three million dahmas -- money that comes out of the people's tax payments. I shall have it lowered to about one million dahmas.
+
+Phoenix:<br>
+...You seem unexpectedly concerned with the people's welfare.
+
+Rayfa:<br>
+"Unexpectedly"? How rude! Nayna has always taught me that "kingdoms that do not value its people come to ruin." As crown princess, it is only natural that I care for my people!
+
+Phoenix:<br>
+How about sending some of that kindness this way?
+
+Rayfa:<br>
+Hmm... Well, I suppose I could... ...If you quit being a lawyer, and paid taxes to our kingdom, that is!
+
+Phoenix:<br>
+{{Color|#0070C0|(Oh well. It was worth a shot...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Board game
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+This game looks kind of like checkers or chess.
+
+Rayfa:<br>
+You mean to say you have never heard of Kachu'demahl? I have heard people describe it as "Khura'inese chess."
+
+Phoenix:<br>
+So two players take turns moving their pieces in a bid to capture the other's king?
+
+Rayfa:<br>
+Not quite. In Kachu'demahl, the object is the utter annihilation of your opponent. Furthermore, each piece has a special move that can only be used once per game.
+
+Phoenix:<br>
+{{Color|#0070C0|(Special moves? It sounds like a game right up Maya's alley...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Handbag
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+There's a Steel Samurai patch on this bag. Guess the bag must be Maya's. She probably left it here while she was performing that rite.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Portraits
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+{{Color|#0070C0|(Isn't this that justice minister I met? But who's the woman in the picture next to him? She looks really important. Could she be the Queen of Khura'in?)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+''After examining Inner Sanctum poster, TV, wastebasket, wanted poster, and handbag:''
+
+Rayfa:<br>
+Lady Beh'leeb has not had a change of heart, and simply waiting shall not change that.
+
+Phoenix:<br>
+C-Can't we wait just a little longer? {{Color|#0070C0|(I wonder if she'll ever open up?)}}
+
+???:<br>
+Oh, you're still here.
+
+Rayfa:<br>
+Lady Beh'leeb...
+
+Phoenix:<br>
+Mrs. Inmee... Do you think you're ready to talk?
+
+Beh'leeb:<br>
+...Is it okay with you, dear? ...Yes. Yes, I will let him know.
+
+Rayfa:<br>
+Lady Beh'leeb, you don't have to speak to this lawyer if it is not your wish.
+
+Beh'leeb:<br>
+No, it's quite all right. If my husband were still with us, he would say... "As much as it pains me to have my lovely wife speak on such matters... ...if it would help to find the truth... then ask whatever you may."
+
+Phoenix:<br>
+O-Okay, I'll take you up on your generous offer. {{Color|#0070C0|(Wait... Did Mrs. Inmee call herself "lovely" just now?)}}
+
+Rayfa:<br>
+Well, whatever are you waiting for?! Ask your questions quickly, so your departure may be just as swift!
+
+Phoenix:<br>
+Y-Yes, of course...
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Tahrust Inmee
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Do you have any idea why your husband might have been killed? Was he acting different or doing anything out-of-the-ordinary lately?
+
+Beh'leeb:<br>
+No, I don't recall anything of the sort. ........................
+
+Phoenix:<br>
+{{Color|#0070C0|(Argh, this is really difficult.)}} Did anybody have a grudge against him?
+
+Beh'leeb:<br>
+He was a kind man, and one of peace. He would never do anything that would cause someone to bear a grudge against him.
+
+<center>'''3 PSYCHE-LOCKS'''</center>
+
+
+Phoenix:<br>
+{{Color|#0070C0|(Th-These are... {{Color|#E16935|Psyche-Locks}}! This means Mrs. Inmee is {{Color|#E16935|trying to hide something from me}}. This is the {{Color|#E16935|magatama}} Maya gave me all those years ago... ...and it has a really amazing power. It reacts when someone is hiding something... ...and allows me to see the Psyche-Locks that are holding that person's mind shut. Whenever I see any... {{tt|...I only have to present my magatama ([X / Y / R]) to try and unlock them.|Changed from [...I only have to touch my magatama (X) to try and unlock them.] in the original release}} Unlocking them all usually allows me to coax the {{Color|#E16935|truth}} out of someone.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Tahrust Inmee (subsequent times)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Are you sure there was no one who held a grudge against your husband?
+
+Beh'leeb:<br>
+He was a kind and gentle soul. He would have never done anything to make someone want to harm him.
+
+<center>'''3 PSYCHE-LOCKS'''</center>
+
+
+Phoenix:<br>
+{{Color|#0070C0|(Psyche-Locks... I'll have to unlock them before I can get any more information out of her.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Magatama
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:SoJ Take that!.png|260px]]
+
+<center>'''3 PSYCHE-LOCKS'''</center>
+<center>{{Color|#E16935|-- The High Priest --}}</center>
+
+Phoenix:<br>
+{{Color|#0070C0|({{Color|#E16935|Psyche-Locks}}... They appeared when I asked her {{Color|#E16935|whether anyone held a grudge against her husband}}. That must mean... ...that Mrs. Inmee thought of {{Color|#E16935|someone who just might have such a grudge}}. Let's just stir the pot a little and see what happens.)}} Mrs. Inmee, I have an idea who your husband's real killer might be.
+
+Beh'leeb:<br>
+That would be Maya, would it not?
+
+Phoenix:<br>
+No, of course not. It has to be someone with a motive to kill him. {{Color|green|This is who I believe had a {{Color|#E16935|reason}} to kill your husband.}}
+			
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The escaped prisoner
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+I believe the escaped prisoner killed your husband. He probably thought that your husband would get in the way of his escape plan.
+
+Beh'leeb:<br>
+But were that the case, wouldn't Maya have been slain as well?
+
+Phoenix:<br>
+Oh, you're right. {{Color|#0070C0|(Guess I'd better find someone else with a possible motive...)}}
+
+Beh'leeb:<br>
+So you see, Maya must have been the killer.
+
+Phoenix:<br>
+No, it had to have been someone else.
+
+''Leads back to:''<br>
+"This is who I believe had a reason to kill your husband."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Lady Kee'ra
+}}
+
+{{NavBox row
+|
+|
+''Leads to:''<br>
+"It was the rebel hunter disguised as Lady Kee'ra. Everyone's talking about her."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The rebel Dhurke
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+The rebel leader Dhurke killed your husband. He did it to stop the Purification Rite.
+
+Beh'leeb:<br>
+He must despise Lady Kee'ra for capturing his fellow insurgents. But were that the case, wouldn't he have slain Maya for playing the part of Lady Kee'ra?
+
+Phoenix:<br>
+...G-Good point. {{Color|#0070C0|(All right, so it wasn't Dhurke. Time to think about who else might've had a motive.)}}
+
+Beh'leeb:<br>
+So you see, Maya must've been the killer.
+
+Phoenix:<br>
+No, it had to have been someone else.
+
+''Leads back to:''<br>
+"This is who I believe had a reason to kill your husband."
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+It was {{Color|#E16935|the rebel hunter disguised as Lady Kee'ra}}. Everyone's talking about her.
+
+Beh'leeb:<br>
+"I know not of what you speak."
+
+Phoenix:<br>
+Really? Because she even made the front page recently.
+
+Beh'leeb:<br>
+"Kwah kah kah kah kah! I am but a humble servant of Lady Kee'ra. What reason would she have to kill someone as insignificant as I?"
+
+Phoenix:<br>
+Actually... {{Color|green|I have something that just might show why Lady Kee'ra would kill Abbot Inmee.}} 
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Lady Kee'ra's Warning
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:SoJ Take that!.png|260px]]
+
+''Leads to:''<br>
+"This is a letter of warning from Lady Kee'ra."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present anything else
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:SoJ Take that!.png|260px]]
+
+Beh'leeb:<br>
+I don't see how that's connected with my husband -- or Lady Kee'ra, for that matter.
+
+Phoenix:<br>
+R- Really? B-But doesn't this part here remind you of your husband?
+
+Beh'leeb:<br>
+What are you talking about?
+
+Phoenix:<br>
+Um, then... take a look at this part here! It really resembles Lady Kee'ra, doesn't it!
+
+Beh'leeb:<br>
+I am not seeing this "resemblance."
+
+Phoenix:<br>
+S-Sorry. It looks like I was mistaken... {{Color|#0070C0|(That's strange. I could swear I had something that could prove... ...that the high priest was being threatened by Lady Kee'ra.)}}
+
+Beh'leeb:<br>
+It seems there really was no connection between my husband and Lady Kee'ra.
+
+Phoenix:<br>
+Sorry, but I beg to differ.
+
+''Leads back to:''<br>
+"I have something that just might show why Lady Kee'ra would kill Abbot Inmee."
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+This is a {{Color|#E16935|letter of warning}} from Lady Kee'ra. Maya found it. It was in the {{Color|#E16935|Inner Sanctum}} -- and only Maya and your husband were there at the time.
+
+Beh'leeb:<br>
+Augh!
+
+<center>'''1 LOCK BROKEN'''</center>
+
+
+Phoenix:<br>
+This letter reached its intended recipient, your husband -- the high priest -- didn't it?
+
+Beh'leeb:<br>
+And how do you know Maya wasn't lying to you? Because I've never seen that letter before, and I doubt my husband ever did, either.
+
+Phoenix:<br>
+Sorry, but... {{Color|green|I have evidence that proves this warning was meant for your husband.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Envelope
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:SoJ Take that!.png|260px]]
+
+''Leads to:''<br>
+"Wh-What's that?"
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present anything else
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:SoJ Take that!.png|260px]]
+
+Phoenix:<br>
+This proves that the warning was meant for your husband.
+
+Beh'leeb:<br>
+Um... I'm afraid I don't understand.
+
+Phoenix:<br>
+No, I believe you do. Please take a good look.
+
+Beh'leeb:<br>
+..................
+
+Phoenix:<br>
+.........Still drawing a blank, huh. {{Color|#0070C0|(Maybe I should really compare the warning letter with the rest of the evidence again...)}}
+
+Beh'leeb:<br>
+I don't believe the warning has anything to do with my husband.
+
+Phoenix:<br>
+No, this warning was meant for him.
+
+''Leads back to:''<br>
+"I have evidence that proves this warning was meant for your husband."
+}}
+{{Boxes end}}
+
+Beh'leeb:<br>
+Wh-What's that?
+
+Phoenix:<br>
+It's an envelope... {{Color|#E16935|addressed to the high priest}}. The warning letter was delivered to your husband inside this, wasn't it?
+
+Beh'leeb:<br>
+Augh!
+
+<center>'''1 LOCK BROKEN'''</center>
+
+
+Beh'leeb:<br>
+"...What nonsense is this? How can you prove the warning was delivered in this envelope?"
+
+Phoenix:<br>
+{{Color|#0070C0|(Hmm... There's gotta be some way to prove it... Wait a second. Don't the envelope and the warning letter have something in common?)}} ...I think there just might be something that links the envelope to the warning letter.
+
+Beh'leeb:<br>
+"There is?!"
+
+Phoenix:<br>
+Yes, and that {{Color|#E16935|proof}} is right here on the {{Color|#E16935|warning letter}}. {{Color|green|This spot on the warning letter proves that it was delivered in that envelope!}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present holes
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:SoJ Take that!.png|260px]]
+
+''Leads to:''<br>
+"The three holes in the envelope..."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present anywhere else
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:SoJ Take that!.png|260px]]
+
+Beh'leeb:<br>
+This spot?
+
+Phoenix:<br>
+Um, no, a little lower. Oh, no, a little to the right. Errr... maybe it was all in my mind?
+
+Beh'leeb:<br>
+.........Are you trying to be funny? At a time like this?
+
+Phoenix:<br>
+S-Sorry... {{Color|#0070C0|(Didn't the envelope and warning letter have something in common?)}}
+
+Beh'leeb:<br>
+It seems the envelope was for some other letter, and not this warning.
+
+Phoenix:<br>
+No, I'm positive the warning letter was in the envelope addressed to the high priest. {{Color|green|Look at this spot on the warning letter. It shows that the letter was in that envelope!}}
+
+''Leads back to examination''
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+The {{Color|#E16935|three holes}} in the envelope... ...are in the same shape and arrangement as the holes in the warning letter. And if you fold the letter in thirds and place it in the envelope, the holes line up.
+
+Beh'leeb:<br>
+Augh!
+
+Phoenix:<br>
+{{Color|green|As for what made the holes... I believe it was this...!}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Warbaa'd Arrow
+}}
+
+{{NavBox row
+|
+|
+''Leads to:''<br>
+"They were made by this Warbaa'd Arrow -- one of the weapons favored by Lady Kee'ra."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present anything else
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:SoJ Take that!.png|260px]]
+
+Beh'leeb:<br>
+What do you think about this, dear?
+
+Phoenix:<br>
+Sorry, but I'd rather hear your opinion, Mrs. Inmee.
+
+Beh'leeb:<br>
+"There are limits to the jests that will be tolerated, lawyer!"
+
+Phoenix:<br>
+S-Sorry! {{Color|#0070C0|(So it wasn't this... I'd better take another look at the shape of the holes in the warning and envelope.)}}
+
+Beh'leeb:<br>
+There was never any connection between my husband's murder and Lady Kee'ra, it seems.
+
+Phoenix:<br>
+No, the holes in the warning and the envelope can both be linked to her.
+
+''Leads back to:''<br>
+"As for what made the holes... I believe it was this...!"
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+They were made by this {{Color|#E16935|Warbaa'd Arrow}} -- one of the weapons favored by Lady Kee'ra. The warning was folded in thirds, placed in the envelope addressed to the high priest... ...and {{Color|#E16935|delivered to your husband on the points of this arrow}}!
+
+Beh'leeb:<br>
+Eeeeeek!
+
+<center>'''1 LOCK BROKEN'''</center>
+<center>{{Color|blue|Unlock Successful}}</center>
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Tahrust Inmee (after breaking Psyche-Locks)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+...Are you ready to tell me the truth now?
+
+Beh'leeb:<br>
+.................. I admit the warning was sent to my husband. But he was not an {{Color|#E16935|insurgent}}.
+
+Phoenix:<br>
+Then why did you keep it a secret?
+
+Beh'leeb:<br>
+Because... the authorities might've suspected him of being one if I hadn't.
+
+Phoenix:<br>
+{{Color|#0070C0|(I guess that makes sense... If the rebel hunter was after him, I can see how people might at least suspect.)}}
+
+Beh'leeb:<br>
+We are a Khura'inist kingdom. As such, rising up against the monarchy... ...is the same as blaspheming Khura'inism itself.
+
+Phoenix:<br>
+Your husband was a devout priest of Khura'inism... ...and you feared that his good name would be tarnished if the warning went public.
+
+Beh'leeb:<br>
+...Yes.
+
+Phoenix:<br>
+{{Color|#0070C0|(That makes sense, but is it the honest truth? What if {{Color|#E16935|the high priest really was a rebel}}? The {{Color|#E16935|rebel hunter}} would've had a motive to kill him. Still...)}}
+
+Beh'leeb:<br>
+..................
+
+Phoenix:<br>
+{{Color|#0070C0|(This just doesn't feel like the right time to ask her about it.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The warning (appears after "Tahrust Inmee")
+}}
+
+{{NavBox row
+|
+|
+''Leads to:''<br>
+"Could you tell me a little more about the warning?"
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Attorney's Badge
+}}
+
+{{NavBox row
+|
+|
+Beh'leeb:<br>
+What is that badge for?
+
+Phoenix:<br>
+It's the attorney's badge used in my country.
+
+Beh'leeb:<br>
+Yes... Mm-hm. ...I agree, dear. My husband says I should have nothing to do with lawyers.
+
+Phoenix:<br>
+It's not like we top the popularity charts back home, but c'mon! Can't a lawyer get a break?
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Tahrust's Autopsy Report or Inner Sanctum Photo
+}}
+
+{{NavBox row
+|
+|
+Beh'leeb:<br>
+My husband's...
+
+Rayfa:<br>
+Barbed Head! Do you not consider the consequences of your actions?!
+
+Phoenix:<br>
+Oh, um... sorry. That was pretty inconsiderate of me.
+
+Beh'leeb:<br>
+Oh...? Is that so? You really are a kind soul, dear. ...My husband says he forgives you.
+
+Phoenix:<br>
+Th-Thank you.
+
+Beh'leeb:<br>
+"I understand that you're desperate, but do not cause my lovely wife undue pain." "Do I make myself clear... Sir Lawyer?"
+
+Phoenix:<br>
+Y-Yes, ma'am! Er, I mean, sir!
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Wanted Poster
+}}
+
+{{NavBox row
+|
+|
+Beh'leeb:<br>
+Why, that is the escaped criminal who has all of Khura'in astir. When I think how he might still be lurking about, I get so scared, I can't sleep at night.
+
+Phoenix:<br>
+{{Color|#0070C0|(I don't blame her, considering she just suddenly lost her husband.)}}
+
+Beh'leeb:<br>
+Yes... Mm-hm... Really, dear? ...My husband said he would protect me if that escaped criminal shows up.
+
+Phoenix:<br>
+{{Color|#0070C0|(By "protect," does she mean she'll pummel the escapee with her husband's portrait?)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Anything else
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Excuse me...
+
+Beh'leeb:<br>
+Yes, dear? ...Mm-hm, that's right...
+
+Phoenix:<br>
+{{Color|#0070C0|(She's so focused on her husband, she couldn't care less about this.)}}
+}}
+{{Boxes end}}
+
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+Could you tell me a little more about the warning?
+
+Beh'leeb:<br>
+It arrived about three days before the Purification Rite. When we woke that morning, {{Color|#E16935|it was already there by the side of our bed}}.
+
+Phoenix:<br>
+It was {{Color|#E16935|by the side of your bed}}?
+
+Beh'leeb:<br>
+Yes. We had the whole house locked up tight. And yet, someone still managed to slip in. Oh, it was so frightening, wasn't it, dear?
+
+Phoenix:<br>
+But you didn't contact the police... ...because you didn't want them to suspect your husband of being a rebel?
+
+Beh'leeb:<br>
+...That's right. If only we had told the police, maybe Tahrust would still be alive today. "Oh, lovely wife... No need to fret, my dear. My only regret is that I left you all alone..."
+
+Rayfa:<br>
+Barbed Head! That is quite enough!
+
+Phoenix:<br>
+Y-Yes, you're probably right. Mrs. Inmee, I'm sorry to have bothered you at such a difficult time.
+
+Beh'leeb:<br>
+...Don't be silly. I'm happy if I have helped. "Your Benevolence... May you swiftly shine light upon the truth."
+
+Rayfa:<br>
+Barbed Head. You seem bent on casting suspicion upon Lady Kee'ra. And by doing so, you seek to deflect the blame from the real killer, Maya Fey. That is the only logical conclusion.
+
+Phoenix:<br>
+...Gnrk! {{Color|#0070C0|(I'm in no position to disprove her at this point. If only I could find something to support my theory that the high priest was a rebel... The only other person who might know more about Abbot Inmee would be Maya. They might be done questioning her by now. Maybe I'll stop by the detention center.)}}
+
+Rayfa:<br>
+My mother has said what...? Hm, it seems I must go.
+
+Phoenix:<br>
+Did something happen?
+
+Rayfa:<br>
+Yes. My mother has decreed that a rite shall be held for the high priest's passing. And that she shall conduct the Prayer of Lament therein.
+
+Beh'leeb:<br>
+Her Eminence has so decreed, has she?! Oh, but she should not concern herself with a humble priest like my husband.
+
+Rayfa:<br>
+No, it is only natural, considering his meritorious service. The rite will be held at the palace. You are to accompany me there at once, Lady Beh'leeb.
+
+Beh'leeb:<br>
+Thank you, Your Benevolence. My husband is most delighted, too.
+
+Phoenix:<br>
+How wonderful for you, Mrs. Inmee. {{Color|#0070C0|(A direct decree from the queen. That must be quite an honor.)}}
+
+Rayfa:<br>
+Barbed Head, you are coming as well.
+
+Phoenix:<br>
+Huh? B-But I don't have much time left to investigate...
+
+Rayfa:<br>
+As the one charged with monitoring you, you must remain within my sight at all times. Besides, it will take but a moment. Now, come along!
+
+Phoenix:<br>
+{{Color|#0070C0|(Ugh... Arguing the point will probably just make things worse for me. I'd better let her have her way this time.)}}
+
+-----
+
+<center>{{Color|green|May 10<br>Ga'ran Palace - Audience Chamber}}</center>
+
+
+Ga'ran:<br>
+Welcome, Lady Beh'leeb.
+
+Phoenix:<br>
+{{Color|#0070C0|(So this is the queen of Khura'in...)}}
+
+Rayfa:<br>
+What is wrong with you, Barbed Head?! Show some respect!
+
+Phoenix:<br>
+Huh? Oh, um... {{Color|#0070C0|(Sh-Should I bow? Or prostrate myself?)}}
+
+Ga'ran:<br>
+...No, it is quite all right. Stay as you are.
+
+Rayfa:<br>
+Mother...
+
+Beh'leeb:<br>
+...Your Eminence, I would like to give thanks to you. You honor both me and my husband.
+
+Ga'ran:<br>
+His exemplary service deserves to be honored. Oh, but what a terribly trying time this must be for you, Lady Beh'leeb. May my prayer comfort your soul, and that of your dearly departed husband. Nothing would please me more.
+
+Beh'leeb:<br>
+Oh, Your Eminence.  Your words are wasted on my humble husband and I... *sniffle*
+
+Phoenix:<br>
+{{Color|#0070C0|(Now that's what I call a commanding presence.)}}
+
+Ga'ran:<br>
+So, you are the lawyer of whom my daughter speaks.
+
+Phoenix:<br>
+Yes, Your Eminence! I am so very honored to make your... n-noble acquaintanceship. I-I'm humbled to bask in your... resplendence? {{Color|#0070C0|(Ack... Did I overdo it? I have no idea how to talk to a queen.)}}
+
+Ga'ran:<br>
+Ho ho... May the Holy Mother's blessing be upon you. Now then, Lady Beh'leeb. Let us go to the Chamber of Prayer. Rayfa, you are to accompany us, too.
+
+Rayfa:<br>
+Yes, Mother.
+
+Phoenix:<br>
+{{Color|#0070C0|(Wow, the queen is seriously something else.)}}
+
+???:<br>
+Heh. The Prayer of Lament, huh...
+
+Inga:<br>
+Don't see how that'll do any good.
+
+Phoenix:<br>
+{{Color|#0070C0|(I-It's... Justice Minister Inga!)}}
+
+Inga:<br>
+Hm? Who're you, buddy?
+
+Phoenix:<br>
+N-Nice to see you again, Minister Inga.
+
+Inga:<br>
+Again? Have we met?
+
+Phoenix:<br>
+I'm Phoenix Wright. We met in the accused lobby the other day.
+
+Inga:<br>
+Oh, right. Blue suit, jagged hair... You're that lawyer who brought my daughter down a peg or two.
+
+Phoenix:<br>
+Your... daughter?
+
+Inga:<br>
+Yeah, Rayfa.
+
+Phoenix:<br>
+{{Color|#0070C0|(He's Princess Rayfa's father? So he's Queen Ga'ran's husband?)}}
+
+Inga:<br>
+You planning on sticking your fat nose in this mess, too?
+
+Phoenix:<br>
+The accused is a good friend of mine.
+
+Inga:<br>
+Like I said the last time... ...you better watch yourself, see?
+
+Phoenix:<br>
+Um, do you mind if I ask you a few questions?
+
+Inga:<br>
+You want to question me?
+
+Phoenix:<br>
+That would be great.
+
+Inga:<br>
+Heh heh heh heh! You got balls, for a lawyer! Guess I can play along a bit. But I got things to do, see? So we'll have to talk while I work.
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+Inga:<br>
+Hey, keep your paws off that stuff over there. It's all pretty pricey -- more than you could possibly imagine, I'd wager.
+
+Phoenix:<br>
+{{Color|#0070C0|(Yeah... I'd better keep my hands to myself.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Move
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+{{Color|#0070C0|(I bet it'd tick him off if I left now. I should talk to him a bit, and see what he knows.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = This incident
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+I wanted to let you know that I'll be the defense lawyer on this case, too.
+
+Inga:<br>
+Well, don't say I didn't warn you. You only won last time 'cause that idiotic prosecutor filed false charges. But it's gonna be different this time. I got Khura'in's top prosecutor on this one, see?
+
+Phoenix:<br>
+I don't care who I go up against. I'm going to prove my client innocent.
+
+Inga:<br>
+You haven't forgotten that little thing called the Defense Culpability Act, have you? Blow this one, and you'll suffer the same fate as the accused.
+
+Phoenix:<br>
+How could I forget?
+
+Inga:<br>
+Heh, you lawyers are all the same. You strut your stuff till the DC Act comes down hard. Then you start begging and pleading for your lives. It's really hard to watch, I tell you.
+
+Phoenix:<br>
+W-Well, I don't plan on letting it come to that.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Defense Culpability Act (appears after "This incident")
+}}
+
+{{NavBox row
+|
+|
+''Leads to:''<br>
+"Were you the one who wrote the Defense Culpability Act?"
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Anything
+}}
+
+{{NavBox row
+|
+|
+Inga:<br>
+Where do you get off sticking that thing in my face? You forget who you're dealing with? Don't poke your nose where it don't belong. Or do you want a spot on my execution list?
+
+Phoenix:<br>
+N-No, I'm good! {{Color|#0070C0|(I'd better end this conversation now, before I really rub him the wrong way.)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+Were you the one who wrote the Defense Culpability Act?
+
+Inga:<br>
+Heh, maybe I did, maybe I didn't. What's it to you? Either way, as justice minister I'm gonna enforce the thing.
+
+Phoenix:<br>
+.........!
+
+Inga:<br>
+It started as a way to counter the dirty tricks of your trade like falsified evidence. But it turned out to be quite handy... Efficient, even!
+
+Phoenix:<br>
+Handy...? Efficient...?
+
+Inga:<br>
+Yeah, made my job reeeal easy. Any goons who cross me or the Ga'ran administration... ...are gonna get just what they deserve, especially those rebel scum!
+
+Phoenix:<br>
+......! You can get away with that here?
+
+Inga:<br>
+Better watch your mouth, lawyer. I enforce the law in Khura'in, see? And being that I'm the queen's husband, that makes me king!
+
+Phoenix:<br>
+{{Color|#0070C0|(.........Um, no... I'm pretty sure the queen is the boss around here.)}}
+
+Inga:<br>
+Go on, say what you're thinking so I can charge you with lese-majesty.
+
+Phoenix:<br>
+Urk! {{Color|#0070C0|(I can't get myself arrested now.)}}
+
+Inga:<br>
+Listen up, lawyer. We got a low crime rate and a populace that lives in peace. And that's all thanks to the DC Act. So I don't want to hear any more lip about it.
+
+Phoenix:<br>
+But I can't defend my client unless I can speak my mind.
+
+Inga:<br>
+Heh, even without the DC Act, Dhurke and his insurgent scum buddies' days are numbered.
+
+Phoenix:<br>
+Wh-What's that supposed to mean?!
+
+Inga:<br>
+Let's just say... {{Color|#E16935|I got a little trick up my sleeve}}. So I'd watch it if I were you. 'Cause you got a defiant attitude -- like one o' them dragon dupes. Say, White, you know what these are?
+
+Phoenix:<br>
+...No, what?
+
+Inga:<br>
+Orders of execution. They really pile up if I start slacking off.
+
+Phoenix:<br>
+...What?
+
+Inga:<br>
+And tomorrow, I'll have even more work to do... processing the one for your little friend. And if you really do defend her, I'll have to add one more to the pile for you. But you're not stupid enough to waste your life on that criminal, are ya?
+
+Phoenix:<br>
+{{Color|#0070C0|(Don't worry, I'll make sure to lighten your workload, Inga... I won't give you a single execution order to sign tomorrow!)}}
+
+Rayfa:<br>
+I have returned, Barbed Head.
+
+Phoenix:<br>
+Your Benevolence. Are you done with the rite?
+
+Rayfa:<br>
+Yes. It was performed flawlessly. Lady Beh'leeb stayed behind to speak with Mother.
+
+Phoenix:<br>
+{{Color|#0070C0|(I hope this will help ease her sorrow, even if just a little.)}}
+
+Rayfa:<br>
+So, you have been speaking with my father?
+
+Phoenix:<br>
+Yes, you could say that.
+
+Rayfa:<br>
+My father is a great man. He works tirelessly to keep the peace in our kingdom. Khura'in as it stands today owes everything to the efforts of my mother and my father. You should feel deeply honored. Under normal circumstances, they would have never spoken so readily with a lawyer.
+
+Phoenix:<br>
+Y-Yes, of course. {{Color|#0070C0|(It seems Rayfa doesn't know what her father is really like.)}} Well, now that we're done here, let's go see if I can talk to Maya now.
+
+-----
+
+<center>{{Color|green|May 10<br>Detention Center}}</center>
+
+
+Maya:<br>
+Oh, it's you, Nick!
+
+Phoenix:<br>
+Maya, are you okay? The questioning wasn't too harsh, was it?
+
+Maya:<br>
+No, I'm all right. How about you? Make any progress?
+
+Phoenix:<br>
+Well, I haven't found any conclusive evidence that could prove your innocence... ...but I have a small lead.
+
+Maya:<br>
+Really?
+
+Phoenix:<br>
+But for right now, I'd like to ask you about the high priest.
+
+Maya:<br>
+Sure, ask away. ...By the way, what's the princess doing with you still, Nick? Doesn't she have anything better to do?
+
+Phoenix:<br>
+Doesn't seem like it...
+
+Rayfa:<br>
+I heard that! How rude! Of course I have many other things I could be doing! 
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The high priest
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+It's just a thought, but... do you think the high priest could've been a rebel?
+
+Maya:<br>
+A rebel?! Why would you even think that?!
+
+Phoenix:<br>
+Because if he was... ...then {{Color|#E16935|the rebel hunter Lady Kee'ra}} would've had a motive to kill him.
+
+Rayfa:<br>
+Wh-Wh-Wh-Whaaaaaaat?!
+
+Phoenix:<br>
+{{Color|#0070C0|(Uh-oh. Princess Rayfa overheard me.)}}
+
+Rayfa:<br>
+Wh-Wh-What idiocy is this?! Abbot Inmee, a rebel?! It is beyond the pale! My mother has offered the Prayer of Lament to his soul! That is the sort of person he was!
+
+Phoenix:<br>
+All right, all right. I was just raising the possibility.
+
+Rayfa:<br>
+I will not listen to such... such... tomfoolery!
+
+Phoenix:<br>
+{{Color|#0070C0|(...She stormed out. Oh, well, nothing we can do about that.)}} Do you recall the high priest doing anything suspicious?
+
+Maya:<br>
+Hmm... Come to think of it, he seemed unusually restless during the rite. He kept glancing up at the sky, though I have no idea why.
+
+Phoenix:<br>
+...He was restless and kept looking up at the sky? Hmm, that doesn't really tell us much, does it? Anything else come to mind?
+
+Maya:<br>
+...Sorry, that's about it.
+
+Phoenix:<br>
+{{Color|#0070C0|(Guess this is all I'm going to learn about the high priest right now. Oh, but there is one thing I should follow up on...)}}
+
+-----
+
+Maya:<br>
+I want to keep my spirit channeling ability a secret while I'm here, Nick.
+
+Phoenix:<br>
+What? Why?
+
+Maya:<br>
+I'll, um... explain later.
+
+-----
+
+Phoenix:<br>
+{{Color|#0070C0|(With Princess Rayfa gone, this might be my only chance.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Channeling (appears after "The high priest")
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Maya, about what you said earlier... Why can't you tell anyone you're able to channel spirits?
+
+Maya:<br>
+Oh, that! You know how all the queens are also spirit mediums here?
+
+Phoenix:<br>
+I heard. It was kind of a shock at first, though.
+
+Maya:<br>
+In Khura'inism, {{Color|#E16935|spirit channeling}} is a secret art that can only be performed by the queen. No one else is supposed to be able to do it.
+
+Phoenix:<br>
+I see. So spirit channeling is a symbol of power or authority, then, in that sense. I can see why it would look bad if a "nobody" from another country were able to do it, too.
+
+Maya:<br>
+Spirit Channeling in the Kurain Tradition... ...was developed from a Khura'inist style that was brought to the U.S. via Japan. But it seems like my clan's spiritual power is greater than that of the average Khura'inese. It may be a quirk due to how our styles diverged, but I don't really know.
+
+Phoenix:<br>
+{{Color|#0070C0|(So, if spirit channeling is a power possessed only by the queens of Khura'in... ...and it's a power that somehow made its way down the line to Maya... ...then I guess that makes Queen Ga'ran and Princess Rayfa {{Color|#E16935|distant relatives}} of Maya's...?)}}
+
+Maya:<br>
+Anyway, it's not like there's some kind of rule about it. It's just, I'd rather not have it become an issue or anything. That's why mediums who come here to train hide the fact that they can channel spirits.
+
+Phoenix:<br>
+I see... {{Color|#0070C0|(I had no idea it was so complicated.)}}
+
+Maya:<br>
+Either way, training here is a must to fulfill the qualification needed to become the master.
+
+Phoenix:<br>
+And what is this {{Color|#E16935|qualification to become the master}}?
+
+Maya:<br>
+{{Color|#E16935|To be able to channel spirits of one's own volition and without fail every time}}. Like, remember how my spirit channeling was always hit or miss? I only ever succeeded about thirty percent of the time.
+
+Phoenix:<br>
+{{Color|#0070C0|(Yeah, and it was more like spirits possessed her, as opposed to her channeling them...)}} So you can do it every single time now, whenever you want?
+
+Maya:<br>
+Yep! ...At least, I think.
+
+Phoenix:<br>
+You think?
+
+Maya:<br>
+Well, I haven't actually tried channeling anyone since I completed my training here. But once I get back home, I plan on taking the final spirit medium test. I'll have to try channeling one spirit after another in a marathon channeling session!
+
+Phoenix:<br>
+Only those who pass the test are worthy of becoming the master, huh?
+
+Maya:<br>
+Yeah, but I know I can do it. I'm going to ace that test and become the next master! After all, I can't let my clan and the other villagers down.
+
+Phoenix:<br>
+{{Color|#0070C0|(Right... Maya's the next big hope of Kurain Village. That's got to be a lot of pressure.)}} So, speaking of similarities... ...I've noticed another similarity between our countries besides spirit channeling. I saw a show on TV earlier that reminded me of "The Steel Samurai."
+
+Maya:<br>
+Oh, you must mean "{{Color|#E16935|The Plumed Punisher: Warrior of Neo Twilight Realm}}"!
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The Plumed Punisher (appears after "Channeling")
+}}
+
+{{NavBox row
+|
+|
+''Leads to:''<br>
+"So, you've already seen "The Plumed Punisher"? You really don't miss a beat!"
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Lady Kee'ra's Warning
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Why would Lady Kee'ra want to stop the Purification Rite? ...Ooh, I know!
+
+Phoenix:<br>
+You do?
+
+Maya:<br>
+Yeah! Because she's only got the one outfit and nothing to change into!
+
+Phoenix:<br>
+You'd think she'd have normal clothes for when she's not busy rebel hunting, Maya...
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+Maya:<br>
+So, you've already seen "The Plumed Punisher"? You really don't miss a beat!
+
+Phoenix:<br>
+Actually, it was Her Benevolence who told me all about it.
+
+Rayfa:<br>
+There is not a single person in Khura'in who does not know of it.
+
+Phoenix:<br>
+Oh, Your Benevolence. You're back.
+
+Rayfa:<br>
+As the royal priestess, I am charged with monitoring your movements. So, I have changed my mind. For in order to fulfill my duty... ...I must not avert my ears -- not even from your blasphemous theories.
+
+Phoenix:<br>
+{{Color|#0070C0|(Her sense of duty is commendable... ...but I wouldn't mind if she backed off a bit.)}}
+
+Maya:<br>
+Great timing, Your Benevolence. There's, actually, something I wanted to show off to the both of you.
+
+Phoenix:<br>
+Show off? {{Color|#0070C0|(Maya sure seems excited all of a sudden...)}}
+
+Maya:<br>
+Yup! Ta-daaaah!
+
+Phoenix:<br>
+Wh-What's that?
+
+Maya:<br>
+It's {{Color|#E16935|an ultra-rare Plumed Punisher strap}}! There's only one of them in the whole world! It was specially made to promote the TV show!
+
+Rayfa:<br>
+Y-You're the owner of this strap?! 
+
+Phoenix:<br>
+Don't tell me... you're a Plumed Punisher fan, too, Your Benevolence?
+
+Rayfa:<br>
+N-No, of course not. Only little children watch that show! I have no interest in such things!
+
+Phoenix:<br>
+Right...
+
+Rayfa:<br>
+No, I am telling the truth!
+
+Phoenix:<br>
+...Sure, let's just leave it at that. ...So, how did you get your hands on that, Maya?
+
+Maya:<br>
+Eh heh heh! I found a kindred spirit in a Plumed Punisher fan here in Khura'in! It resulted in an exchange of cultures transcending national borders!
+
+Phoenix:<br>
+And by cultural exchange, you mean you swapped TV show promo merchandise?
+
+Maya:<br>
+You bet! I traded my {{Color|#E16935|Steel Samurai watch}} for this strap. It's a super rare watch that plays The Steel Samurai theme song when the alarm goes off. My newfound Khura'inese friend was so happy, I got this one-of-a-kind strap in return!
+
+Phoenix:<br>
+I guess there are people like that wherever you go -- even here in Khura'in...
+
+Maya:<br>
+Watch this! When you press the magatama on her belt, it plays the show's theme song!
+
+Phoenix:<br>
+That sounds just like {{Color|#E16935|The Steel Samurai theme song}}.
+
+Maya:<br>
+What are you talking about? Can't you hear the folk instruments in the intro and the exotic tones throughout? Plus, the Steel Samurai has Japanese {{Color|#E16935|taiko drums}} that go... ...daka don-don-don in the intro!
+
+{{Color|#0070C0|Plumed Punisher Strap added to the Court Record.}}
+
+Phoenix:<br>
+Umm, right... Guess my ears just aren't as good as yours.
+
+Maya:<br>
+Anyway, I have this amazing idea for a new show. "{{Color|#E16935|The Plumed Punisher vs. The Steel Samurai}}"! I'm going to totally go pitch it to some TV stations when I get back home! It's going to be a huge hit! Right, Your Benevolence?
+
+Rayfa:<br>
+I-I have no interest in such things!
+
+Phoenix:<br>
+{{Color|#0070C0|(Well, if nothing else... ...talking about "The Plumed Punisher" has, thankfully, seemed to cheer Maya up a bit.)}} It's getting late. Try to get some sleep, okay, Maya? And leave tomorrow to me.
+
+Maya:<br>
+...Okay. Thanks, Nick.
+
+Phoenix:<br>
+{{Color|#0070C0|(I think I've covered just about everything. Time to head back to the temple and go over everything I've learned so far.)}}
+
+-----
+
+''Plaza of Devotion, Inner Sanctum, Detention Center, or Bazaar''
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Any ideas?
+}}
+
+{{NavBox row
+|
+|
+Rayfa:<br>
+My father is a great man with a gentle soul, is he not?
+
+Phoenix:<br>
+Yes, well... {{Color|#0070C0|(Are we talking about the same person here?)}}
+
+Rayfa:<br>
+You, too, could become a man of upstanding character if you learned from his example.
+
+Phoenix:<br>
+S-Sure... {{Color|#0070C0|(Upstanding character? Him...?)}}
+
+Rayfa:<br>
+...I care little for that tone of yours. It is as if you do not agree!
+
+Phoenix:<br>
+N- No, you have it all wrong! {{Color|#0070C0|(Why is my face always such an open book?!)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = What to do
+}}
+
+{{NavBox row
+|
+|
+Rayfa:<br>
+You have visited the accused a number of times already. Could it be you are smuggling in tools one at a time for a jailbreak?
+
+Phoenix:<br>
+Of course not! Besides, you've been watching me like a hawk!
+
+Rayfa:<br>
+Well then, perhaps you are cutting the bars in the visitor's room bit by bit.
+
+Phoenix:<br>
+How on earth would I even do that?! 
+
+Rayfa:<br>
+With that barbed head of yours, of course.
+
+Phoenix:<br>
+Now this is getting ridiculous...
+
+Rayfa:<br>
+Heh, of course it is. I'm merely having a little fun here.
+
+Phoenix:<br>
+Well, please don't have it at my expense! {{Color|#0070C0|(I'm mentally taxed enough already...!)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Wanted Poster
+}}
+
+{{NavBox row
+|
+|
+Rayfa:<br>
+Ah, the escaped prisoner... He has the very face of evil. It actually reminds me of you... lawyer.
+
+Phoenix:<br>
+I hardly think I look that scary.
+
+Rayfa:<br>
+Hmph. Do not doubt my all-seeing eye in such matters, Barbed Head. It is the appearance of your mitamah that reminds me of his evil face.
+
+Phoenix:<br>
+Well, if we're talking about my soul, I guess I just have to trust your professional opinion. {{Color|#0070C0|(If it wasn't for the express purpose of making me out to be a criminal, that is.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Plumed Punisher Strap
+}}
+
+{{NavBox row
+|
+|
+Rayfa:<br>
+Do not flaunt that strap before me!
+
+Phoenix:<br>
+You know, I get the feeling you really want this for yourself, Your Benevolence.
+
+Rayfa:<br>
+You... youuu... nincompoop! You know not of what you speak! I desired it so dearly, that I had all of our retainers dispatch multiple postcards for it.
+
+Phoenix:<br>
+{{Color|#0070C0|(All right, then. It seems "really want" was an understatement.)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+''High Priest's House''
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Portraits
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Pictures of the queen and her husband, the Justice Minister of Khura'in.
+
+Rayfa:<br>
+Yes, my mother and my father. What do you think? Do they not possess an awe-inspiring air?
+
+Phoenix:<br>
+Oh, um... {{Color|#0070C0|( "Terrifying" is more the word I would use...)}}
+
+Rayfa:<br>
+Well?
+
+Phoenix:<br>
+Y-Yes! They are very awe-inspiring!
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Plumed Punisher Strap
+}}
+
+{{NavBox row
+|
+|
+Beh'leeb:<br>
+Th-That's...!
+
+Phoenix:<br>
+It's a strap that Maya received. Would you happen to know anything about it?
+
+Beh'leeb:<br>
+...It's for the Plumed Punisher action hero.
+
+Rayfa:<br>
+Of course she knows, Barbed Head! It's only the most popular show in all of Khura'in!
+
+Beh'leeb:<br>
+It would seem... that the royal priestess is more familiar with the matter than I.
+
+Rayfa:<br>
+What?! N-No! I was... simply advocating on behalf of the show's fans!
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+<center>{{Color|green|May 10<br>Tehm'pul Temple}}</center>
+
+
+Phoenix:<br>
+{{Color|#0070C0|(It's getting late. Won't be long till sundown.)}}
+
+???:<br>
+Mr. Wright, Your Benevolence!
+
+Ahlbi:<br>
+Are you done with your investigation for today?
+
+Phoenix:<br>
+Pretty much. I thought I'd go over what I've learned so far. Care to join me?
+
+Ahlbi:<br>
+Yes! Please allow me to help!
+
+Phoenix:<br>
+Okay. First, we know that the high priest received a warning three days ago. It was from someone claiming to be Lady Kee'ra, and it told him not to perform the rite.
+
+Ahlbi:<br>
+That's right! It was that {{Color|#E16935|rebel hunter}}. But what of it?
+
+Phoenix:<br>
+That's what I'm not sure of yet. Why would Lady Kee'ra want to stop the rite?
+
+Ahlbi:<br>
+If you could solve that mystery...
+
+Phoenix:<br>
+Right. I could figure out her {{Color|#E16935|motive}} for threatening the high priest. It might be the break I need, but I just don't know enough right now to act on that lead.
+
+Rayfa:<br>
+How unfortunate for you, Barbed Head. Your only hope is pure speculation. That shall not stand up in the Hall of Justice. You have no actual proof of Lady Kee'ra's involvement in this crime, after all.
+
+Phoenix:<br>
+{{Color|#0070C0|(Yeah...The warning letter alone can't prove who killed the high priest.)}}
+
+Rayfa:<br>
+I'll give you one last chance to withdraw before you are charged under the DC Act.
+
+Ahlbi:<br>
+Your Benevolence!
+
+Rayfa:<br>
+While it is true you did not forge or suppress any evidence... ...that is, perhaps, a product of my careful monitoring of your every move.
+
+Phoenix:<br>
+I wasn't planning to do anything like that in the first place, Your Benevolence. But I AM going to prove Maya's innocence, within the confines of the law!
+
+Rayfa:<br>
+H-How can you be so sure you will?
+
+Phoenix:<br>
+Because of my undying faith in my clients. That is a lawyer's greatest weapon.
+
+Rayfa:<br>
+.................. Hmph. What nonsense. You have chosen to dig your own grave. When next we meet, it shall be in the Hall of Justice. As royal priestess, it is my duty to reveal the truth through the Divination Séance. This time, I will prove that the insights I glean thereof are the very truth itself. Prepare yourself, for this shall be your last trial... and your last rites. Tomorrow shall end with you under the headsman's axe!
+
+Phoenix:<br>
+{{Color|#0070C0|(Tomorrow... I'll be defending Maya in that so-called Hall of Justice again. That whole Séance thing makes trials here completely different from those back home. Plus, I don't have a shred of conclusive evidence. On the other hand, I've got plenty of confusion and anxiety to spare. I'll have to think of something. After all, I'm the only lawyer in all of Khura'in. I have to do this. I WILL do this! I'll prove Maya's innocence if it's the last thing I do!)}}
+
+<div style="text-align: right;">To be continued</div>
+
+-----
+-----
+-----
+
+{{NavBox
+|bgcolor = black
+|fgcolor = wheat
+|name    = Nothing to examine during investigation
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Nothing particularly interesting here.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = black
+|fgcolor = wheat
+|name    = Area already examined
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+I've already searched here, but it never hurts to take another look around.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = black
+|fgcolor = wheat
+|name    = Exit Magatama session
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+{{Color|#0070C0|(I think I have all the information I need. Maybe I should go over everything I have.)}}
+}}
+{{Boxes end}}
+
+[[Category:Transcripts]]
+[[Category:Phoenix Wright: Ace Attorney - Spirit of Justice]]

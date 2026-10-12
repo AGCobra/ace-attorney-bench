@@ -1,0 +1,601 @@
+This page contains a list of the evidence in [[Phoenix Wright]]'s [[court record]] for each case in ''[[Phoenix Wright: Ace Attorney - Justice for All]]''.
+
+==''[[The Lost Turnabout]]''==
+{{Evidence
+|image       = Attorney's badge AA Trilogy 2019.png{{!}}70px
+|name        = [[Attorney's badge|{{Color|#000|Attorney's Badge}}]]
+|type        = Other
+|obtained    = One of [[Phoenix Wright|my]] possessions.
+|description = It's my all-important badge. It shows that I am a defense attorney.
+}}
+{{Evidence
+|image        = Cell Phone.png{{!}}70px
+|name         = [[Cell Phone (The Lost Turnabout)|{{Color|#000|Cell Phone}}]]
+|type         = Other
+|type2        = Evidence
+|obtained     = One of my possessions.
+|obtained2    = Received from [[Maggey Byrde]].
+|description  = I found this in my pocket, but I don't remember what it means or how it got there.
+|description2 = Maggey found this in the park. She got in contact with its owner, but they never showed.
+}}
+{{Evidence
+|image       = Autopsy report.png{{!}}70px
+|name        = Dustin's Autopsy Report
+|type        = Reports
+|obtained    = Received during the preliminary hearing.
+|description = Time of death: 9/6 at 6:28 PM. Cause: Broken neck. Body was also covered in bruises.
+}}
+{{Evidence
+|image       = Broken glasses.png{{!}}70px
+|name        = [[Glasses (The Lost Turnabout)|{{Color|#000|Glasses}}]]
+|type        = Evidence
+|obtained    = Received during the preliminary hearing.
+|description = Found under [[Dustin Prince|the victim]]'s body. Pieces of near-sighted lenses were found nearby.
+}}
+{{Evidence
+|image       = Generic Photo.png{{!}}70px
+|name        = [[Crime Photo 1 (The Lost Turnabout)|{{Color|#000|Crime Photo 1}}]]
+|type        = Photographs
+|obtained    = Submitted as evidence by [[Winston Payne|Prosecutor Payne]].
+|description = The victim fell from the walking path above. Click [[Media:Dead Dustin.png|here]] for details.
+}}
+{{Evidence
+|image       = Generic Photo.png{{!}}70px
+|name        = [[Crime Photo 2 (The Lost Turnabout)|{{Color|#000|Crime Photo 2}}]]
+|type        = Photographs
+|obtained    = Submitted as evidence by Prosecutor Payne.
+|description = A photo of the area around the victim's hand. Click [[Media:Dead Dustin 2.png|here]] for details.
+}}
+{{Evidence
+|image       = Baseball glove.png{{!}}70px
+|name        = Baseball Glove
+|type        = Evidence
+|obtained    = Submitted as evidence by [[Dick Gumshoe|Detective Gumshoe]].
+|description = A birthday present from Maggey to the victim. It was custom-made.
+}}
+{{Evidence
+|image       = Business card.png{{!}}70px
+|name        = Phoenix's Business Card
+|type        = Other
+|obtained    = Received from Maggey Byrde.
+|description = It's my business card. I handwrote my cell phone number on the back.
+}}
+{{Evidence
+|image        = Letter.png{{!}}70px
+|name         = Names List
+|type         = Documents
+|obtained     = Received from [[Maya Fey]].
+|description  = A list of unfamiliar names and phone numbers. Members of a con artists' group...?
+|description2 = A list of con artists and their phone numbers stored on the cell phone Maggey found.
+}}
+{{Evidence
+|image       = Business card.png{{!}}70px
+|name        = Judge's Business Card
+|type        = Other
+|obtained    = Received from [[Judge|the Judge]].
+|description = It's written in fancy script. The ink is strong and clear, but I still can't read it.
+}}
+
+==''[[Reunion, and Turnabout]]''==
+{{Evidence
+|image       = Attorney's badge AA Trilogy 2019.png{{!}}70px
+|name        = [[Attorney's badge|{{Color|#000|Attorney's Badge}}]]
+|type        = Other
+|obtained    = One of [[Phoenix Wright|my]] possessions.
+|description = It's my all-important badge. It shows that I am a defense attorney.
+}}
+{{Evidence
+|image       = Generic Photo.png{{!}}70px
+|name        = Guidemap (Fey Manor)
+|type        = Maps
+|obtained    = Received from [[Turner Grey|Dr. Grey]].
+|description = A diagram of Fey Manor. Click [[Media:Fey manor guidemap.png|here]] for details.
+}}
+{{Evidence
+|image        = Magatama 2.png{{!}}70px
+|image2       = Maya's Magatama.png{{!}}70px
+|name         = Maya's Magatama
+|type         = Other
+|obtained     = Received from [[Maya Fey]].
+|description  = Slightly translucent. It's small, but it has a deep, profound aura about it.
+|description2 = Slightly translucent. It radiates softly with a mysterious light.
+}}
+{{Evidence
+|image       = Newspaper Article.png{{!}}70px
+|name        = Newspaper Clipping 1
+|type        = Evidence
+|obtained    = Retrieved at the [[Wright & Co. Law Offices]].
+|description = One year ago on May 2nd, 14 patients died from malpractice at [[Grey Surgical Clinic]].
+}}
+{{Evidence
+|image       = Folding Screen.png{{!}}70px
+|name        = Folding Screen
+|type        = Evidence
+|obtained    = Retrieved from the [[channeling chamber]].
+|description = About 8 inches off the ground is a small hole that looks like a bullet hole.
+}}
+{{Evidence
+|image       = Black Key.png{{!}}70px
+|name        = Black Key
+|type        = Evidence
+|obtained    = Received from [[Pearl Fey]].
+|description = An old steel key. A green jewel is set in the center of the key's grip.
+}}
+{{Evidence
+|image        = Generic Newspaper Clipping.png{{!}}70px
+|name         = Newspaper Clipping 2
+|type         = Evidence
+|obtained     = Received from [[Dick Gumshoe|Detective Gumshoe]].
+|obtained2    = Received from [[Hotti|Director Hotti]].
+|description  = [[Mimi Miney]], nurse at Grey Surgical Clinic, died after falling asleep at the wheel.
+|description2 = Articles about the car accident. Click [[Newspaper Clipping 2|here]] for details.
+}}
+{{Evidence
+|image       = Generic Photo.png{{!}}70px
+|name        = Floor Plans (Crime Scene)
+|type        = Maps
+|obtained    = Submitted as evidence during the [[trial]].
+|description = A diagram of the Channeling Chamber. Click [[Media:Chamber Map.png|here]] for details.
+}}
+{{Evidence
+|image        = Autopsy report.png{{!}}70px
+|name         = Dr. Grey's Autopsy Report
+|type         = Reports
+|obtained     = Submitted as evidence by Detective Gumshoe.
+|description  = After being stabbed in the chest, he was shot in the forehead at point-blank.
+|description2 = Stabbed in chest then shot at point-blank. Gunpowder residue around bullet hole.
+}}
+{{Evidence
+|image       = Grey Gun.png{{!}}70px
+|name        = [[Pistol (Reunion, and Turnabout)|{{Color|#000|Pistol}}]]
+|type        = Weapons
+|obtained    = Submitted as evidence by Detective Gumshoe.
+|description = Murder weapon. Was Grey's. Two shots fired. Bears Maya's and Grey's fingerprints.
+}}
+{{Evidence
+|image       = Fruit Knife.png{{!}}70px
+|name        = [[Knife (Reunion, and Turnabout)|{{Color|#000|Knife}}]]
+|type        = Weapons
+|obtained    = Submitted as evidence by Detective Gumshoe.
+|description = Murder weapon. A small fruit knife. Belongs to the [[Fey clan|Fey]]'s. Bears Maya's fingerprints.
+}}
+{{Evidence
+|image        = Maya Robe.png{{!}}70px
+|name         = Maya's Costume
+|type         = Evidence
+|obtained     = Submitted as evidence by Detective Gumshoe.
+|description  = Clothes Maya was wearing at the time of the murder. There are blood splatters on it.
+|description2 = Clothes Maya was wearing at the time of the murder. Click [[Media:Bloody robe.png|here]] for details.
+}}
+{{Evidence
+|image       = Generic Photo.png{{!}}70px
+|name        = Lotta's Photo 1
+|type        = Photographs
+|obtained    = Received from [[Lotta Hart]].
+|description = A picture taken at the murder scene. Click [[Media:Lotta Channeling Photo 1.png|here]] for details.
+}}
+{{Evidence
+|image       = Generic Photo.png{{!}}70px
+|name        = Lotta's Photo 2
+|type        = Photographs
+|obtained    = Submitted as evidence by [[Franziska von Karma]].
+|description = A picture taken at the murder scene. Click [[Media:Lotta Channeling Photo 2.png|here]] for details.
+}}
+{{Evidence
+|image        = Sacred Urn 1.png{{!}}70px
+|name         = Sacred Urn
+|type         = Other
+|obtained     = Retrieved from the [[Winding Way]].
+|description  = [[Ami Fey]]'s spirit is sealed within. It's chipped and cracked all over.
+|description2 = Broken by Pearl right before the murder. Under repair in the hallway until police came.
+}}
+{{Evidence
+|image       = Cloth Scrap.png{{!}}70px
+|name        = Cloth Scrap
+|type        = Evidence
+|obtained    = Retrieved from the Winding Way.
+|description = Unburned remains found inside the garden incinerator. Small amount of blood is on it.
+}}
+{{Evidence
+|image       = Pearl's Ball.png{{!}}70px
+|name        = Pearl's Ball
+|type        = Other
+|obtained    = Retrieved from the [[Side Room]].
+|description = Pearl's favorite toy. She was playing with this at the time of the murder, it seems.
+}}
+{{Evidence
+|image       = Clothing Box.png{{!}}70px
+|name        = Clothing Box
+|type        = Evidence
+|obtained    = Retrieved from the Side Room.
+|description = There is a hole that looks like a bullet hole about 8 inches off the ground.
+}}
+{{Evidence
+|image       = Ini Miney.png{{!}}70px
+|name        = License Photo
+|type        = Photographs
+|obtained    = Received from Director Hotti.
+|description = [[Ini Miney|Ini]]'s photo for her driver's license. Director Hotti's treasured possession.
+}}
+
+==''[[Turnabout Big Top]]''==
+{{Evidence
+|image       = Attorney's badge AA Trilogy 2019.png{{!}}70px
+|name        = [[Attorney's badge|{{Color|#000|Attorney's Badge}}]]
+|type        = Other
+|obtained    = One of [[Phoenix Wright|my]] possessions.
+|description = It's my all-important badge. It shows that I am a defense attorney.
+}}
+{{Evidence
+|image       = Maya's Magatama.png{{!}}70px
+|name        = Maya's Magatama
+|type        = Other
+|obtained    = Received from [[Maya Fey]].
+|description = Slightly translucent. It radiates softly with a mysterious light.
+}}
+{{Evidence
+|image       = Generic Photo.png{{!}}70px
+|name        = [[Crime Photo (Turnabout Big Top)|{{Color|#000|Crime Photo}}]]
+|type        = Photographs
+|obtained    = Received from [[Dick Gumshoe|Detective Gumshoe]].
+|description = A picture of the crime scene. Click [[Media:Dead Russell.png|here]] for details.
+}}
+{{Evidence
+|image       = Silk hat.png{{!}}70px
+|name        = Silk Hat
+|type        = Evidence
+|obtained    = Received from Detective Gumshoe.
+|description = Made-to-order fedora that is a symbol of [[Max Galactica|Max]]'s fabulousness. Found at the crime scene.
+}}
+{{Evidence
+|image       = Max poster.png{{!}}70px
+|name        = Max G. Promo Poster
+|type        = Other
+|obtained    = Received from the [[Big Top]] - [[Ringmaster's Room]].
+|description = Emblazoned with Max's three famous symbols. Click [[Media:Max Poster.png|here]] for details.
+}}
+{{Evidence
+|image       = Letter.png{{!}}70px
+|name        = Ringmaster's Papers
+|type        = Documents
+|obtained    = Received from the Big Top - Ringmaster's Room.
+|description = Documents related to Max's salary negotiations. He got an enormous raise 1 week ago.
+}}
+{{Evidence
+|image       = Generic Photo.png{{!}}70px
+|name        = Circus Map
+|type        = Maps
+|obtained    = Received from [[Moe]].
+|description = A map of the [[Berry Big Circus]]. Click [[Media:Circusmap.png|here]] for details.
+}}
+{{Evidence
+|image       = Broken bottle.png{{!}}70px
+|name        = Broken Bottle
+|type        = Evidence
+|obtained    = Retrieved from the Big Top - [[Cafeteria]].
+|description = An orange juice bottle that was found broken on the cafeteria floor.
+}}
+{{Evidence
+|image       = Trilo Quist Mugshot.png{{!}}70px
+|name        = Trilo Quist
+|type        = Other
+|obtained    = Retrieved from the Big Top - Ringmaster's Room.
+|description = A ventriloquist's puppet. An operatic tenor who doubles as [[Benjamin Woodman|Ben]]'s sidekick.
+}}
+{{Evidence
+|image       = Money Portrait.png{{!}}70px
+|name        = Money the Monkey
+|type        = Other
+|obtained    = Retrieved from [[Acro's Room]].
+|description = A monkey who takes care of [[Acro]]. Habitually gathers all sorts of shiny objects.
+}}
+{{Evidence
+|image       = Ring.png{{!}}70px
+|name        = Ring
+|type        = Other
+|obtained    = Retrieved from Acro's Room.
+|description = A cheap ring with an eerie sparkle. "From T to R" is engraved on it.
+}}
+{{Evidence
+|image       = Autopsy report.png{{!}}70px
+|name        = Russell's Autopsy Report
+|type        = Reports
+|obtained    = Submitted as evidence by Detective Gumshoe.
+|description = Time of death: 10:15 PM. Cause: Blunt force trauma to the back of the head.
+}}
+{{Evidence
+|image       = Box.png{{!}}70px
+|name        = Wooden Box
+|type        = Evidence
+|obtained    = Submitted as evidence by Detective Gumshoe.
+|description = The victim was hunched over this 20 lb. box. It was locked by a small key.
+}}
+{{Evidence
+|image       = Pepper.png{{!}}70px
+|name        = Small Seasoning Bottle
+|type        = Evidence
+|obtained    = Submitted as evidence by Detective Gumshoe.
+|description = Found inside the Wooden Box the victim was hunched over. It contains pepper.
+}}
+{{Evidence
+|image       = Generic Photo.png{{!}}70px
+|name        = Grand Prix Photo
+|type        = Photographs
+|obtained    = Received from Max.
+|description = Photo of Max's [[Magician's Grand Prix|Award Ceremony]]. Click [[Media:The Magician's Grand Prix.png|here]] for details.
+}}
+{{Evidence
+|image       = Generic Photo.png{{!}}70px
+|name        = Max G. Bust
+|type        = Photographs
+|obtained    = Retrieved from the Big Top - Cafeteria.
+|description = Bronze statue taken from the cafeteria before the crime. Click [[Media:Max Bust.png|here]] for details.
+}}
+{{Evidence
+|image       = Note 1.png{{!}}70px
+|image2      = Note 2.png{{!}}70px
+|name        = Note
+|type        = Evidence
+|obtained    = Received from Moe.
+|obtained2   = Retrieved from the Big Top - Ringmaster's Room.
+|description = Posted in the Cafeteria on the day of the crime, then torn. States: "To The Murderer!"
+|description2 = Torn by Ringmaster, found in his tailcoat pocket. Click [[Note|here]] for details.
+|description3 = Found in [[Regina Berry|Regina]]'s pocket on the morning of crime. Click [[Note|here]] for details.
+|description4 = Placed by Acro in Regina's pocket on morning of crime. Click [[Note|here]] for details.
+}}
+{{Evidence
+|image       = Regina's vest.png{{!}}70px
+|name        = [[Stage Costume (Turnabout Big Top)|{{Color|#000|Stage Costume}}]]
+|type        = Other
+|obtained    = Retrieved from Money the Monkey.
+|description = A shiny spangled vest. It's not Maya's size at all.
+}}
+{{Evidence
+|image       = Léon.png{{!}}70px
+|name        = Léon
+|type        = Other
+|obtained    = Received from Regina.
+|description = The animal show's lion. Shot by the Ringmaster six months ago for biting a performer.
+}}
+{{Evidence
+|image       = Bloody scarf.png{{!}}70px
+|name        = [[Scarf (Turnabout Big Top)|{{Color|#000|Scarf}}]]
+|type        = Other
+|obtained    = Received from Detective Gumshoe.
+|description = [[Bat]]'s scarf. Stained with his blood and a small quantity of pepper.
+}}
+
+==''[[Farewell, My Turnabout]]''==
+{{Evidence
+|image       = Attorney's badge AA Trilogy 2019.png{{!}}70px
+|name        = [[Attorney's badge|{{Color|#000|Attorney's Badge}}]]
+|type        = Other
+|obtained    = One of [[Phoenix Wright|my]] possessions.
+|description = It's my all-important badge. It shows that I am a defense attorney.
+}}
+{{Evidence
+|image       = Maya's Magatama.png{{!}}70px
+|name        = Maya's Magatama
+|type        = Other
+|obtained    = Received from [[Maya Fey]].
+|description = Slightly translucent. It radiates softly with a mysterious light.
+}}
+{{Evidence
+|image       = Generic Photo.png{{!}}70px
+|name        = [[The Nickel Samurai (evidence)|{{Color|#000|The Nickel Samurai}}]]
+|type        = Other
+|obtained    = Received from Maya Fey.
+|description = A glossy photo Maya pushed onto me. Click [[Media:Nickel Samurai.png|here]] for details.
+}}
+{{Evidence
+|image       = PW AdmissionTicket.png{{!}}70px
+|name        = Press Conference Ticket
+|type        = Other
+|obtained    = Received from [[Will Powers]].
+|description = Seems like the Nickel Samurai is to confess something after the post-[[Hero of Heroes Grand Prix|ceremony]] stage show.
+}}
+{{Evidence
+|image        = Radio Transceiver.png{{!}}70px
+|name         = Radio Transceiver
+|type         = Other
+|obtained     = Received from Will Powers.
+|description  = Originally from [[Shelly de Killer|the Bellboy]]. It can transmit and receive signals over great distances.
+|description2 = Originally from Maya's kidnapper, who goes by the name of "[[Shelly de Killer|De Killer]]".
+}}
+{{Evidence
+|image        = Lotta's Camera Case.png{{!}}70px
+|name         = Lotta's Camera
+|type         = Other
+|obtained     = Received from [[Lotta Hart]].
+|description  = A very expensive item valued at $1,600. It was stolen around the time of the murder.
+|description2 = Stolen on the night of the murder. Tabloid article about [[Juan Corrida|the victim]] was in the case.
+}}
+{{Evidence
+|image       = Generic Photo.png{{!}}70px
+|name        = Hotel Guidemap
+|type        = Maps
+|obtained    = Received from [[Dick Gumshoe|Detective Gumshoe]].
+|description = Map of the [[Gatewater Imperial Hotel|Gatewater Hotel]] around the crime scene. Click [[Media:Gatewaterimperial.png|here]] for details.
+}}
+{{Evidence
+|image        = Guitar Case.png{{!}}70px
+|name         = Guitar Case
+|type         = Evidence
+|obtained     = Retrieved from [[Juan Corrida|Corrida]]'s [[Corrida's hotel room|Hotel Room]].
+|description  = Found next to the victim. Empty. There is some water, but only on top of the lid.
+|description2 = Empty. There is some water, but only on top of the lid. Bears Corrida's fingerprints.
+}}
+{{Evidence
+|image        = Tomato Juice.png{{!}}70px
+|name         = Wine Glass
+|type         = Evidence
+|obtained     = Retrieved from Corrida's Hotel Room.
+|description  = Found next to the victim. It's filled with tomato juice. No sign it's been drank.
+|description2 = Found next to the victim. It's filled with tomato juice. Bears [[Adrian Andrews|Andrews]]' fingerprints.
+}}
+{{Evidence
+|image       = Generic Photo.png{{!}}70px
+|name        = [[Crime Photo (Farewell, My Turnabout)|{{Color|#000|Crime Photo}}]]
+|type        = Photographs
+|obtained    = Received from Detective Gumshoe.
+|description = Photo of [[Juan Corrida]]'s murder scene. Click [[Media:Juan's corpse.png|here]] for details.
+}}
+{{Evidence
+|image       = Juan's Autograph.png{{!}}70px
+|name        = Autograph
+|type        = Other
+|obtained    = Retrieved from Corrida's Hotel Room.
+|description = Juan Corrida's autograph. "To my dearest Wendy" is written on it.
+}}
+{{Evidence
+|image       = Gossip Column.png{{!}}70px
+|name        = [[Magazine Clipping (Farewell, My Turnabout)|{{Color|#000|Magazine Clipping}}]]
+|type        = Other
+|obtained    = Received from Will Powers.
+|description = An "article" from the tabloid "Gossip Land". Click [[Magazine Clipping (Farewell, My Turnabout)#Contents|here]] for details.
+}}
+{{Evidence
+|image       = Suicide Report.png{{!}}70px
+|name        = Suicide Report
+|type        = Reports
+|obtained    = Received from [[Miles Edgeworth]].
+|description = Deceased: [[Celeste Inpax]]<br />Found by: Juan Corrida<br />Was her suicide note hidden?
+}}
+{{Evidence
+|image       = Suicide Report.png{{!}}70px
+|name        = Attempted Suicide Report
+|type        = Reports
+|obtained    = Received from Miles Edgeworth.
+|description = Attempter: [[Adrian Andrews]]<br />Reason: Shock from Celeste Inpax's suicide.
+}}
+{{Evidence
+|image       = Autopsy report.png{{!}}70px
+|name        = Juan's Autopsy Report
+|type        = Reports
+|obtained    = Submitted as evidence by Detective Gumshoe.
+|description = Time of death: 8:15 PM<br />Cause: Strangled with a scarf, then stabbed with a knife.
+}}
+{{Evidence
+|image       = Bloody Knife.png{{!}}70px
+|name        = [[Knife (Farewell, My Turnabout)|{{Color|#000|Knife}}]]
+|type        = Weapons
+|obtained    = Submitted as evidence by Detective Gumshoe.
+|description = Bears the victim's blood and Engarde's fingerprints. In the grip, "Gatewater" is engraved.
+}}
+{{Evidence
+|image       = Bloody Button.png{{!}}70px
+|name        = Jammin' Ninja's Button
+|type        = Evidence
+|obtained    = Received from Detective Gumshoe.
+|description = Was ripped from his costume. Is covered in Corrida's blood. Found in Engarde's "[[wikipedia:Hakama|hakama]]".
+}}
+{{Evidence
+|image       = Generic Photo.png{{!}}70px
+|name        = [[Lotta's Photo (Farewell, My Turnabout)|{{Color|#000|Lotta's Photo}}]]
+|type        = Photographs
+|obtained    = Submitted as evidence by Miles Edgeworth.
+|description = Picture taken in the Hallway right after the murder. Click [[Media:Hallway Samurai.png|here]] for details.
+}}
+{{Evidence
+|image       = Calling Card.png{{!}}70px
+|name        = Picture Card
+|type        = Other
+|obtained    = Received from Miles Edgeworth.
+|description = Was placed next to the victim at the time of the murder. Ms. Andrews was carrying it.
+}}
+{{Evidence
+|image       = Envelope.png{{!}}70px
+|name        = [[Letter of Introduction (Farewell, My Turnabout)|{{Color|#000|Letter of Introduction}}]]
+|type        = Other
+|obtained    = Received from Miles Edgeworth.
+|description = Received from Edgeworth. Allows bearer to freely investigate the crime scene.
+}}
+{{Evidence
+|image       = Envelope.png{{!}}70px
+|name        = Matt's Note
+|type        = Other
+|obtained    = Received from [[Matt Engarde]].
+|description = "Please feed my cat, [[Shoe]]. [[Engarde Mansion|My house]] is just a little ways down from the hotel."
+}}
+{{Evidence
+|image       = Spy Camera.png{{!}}70px
+|name        = Spy Camera
+|type        = Evidence
+|obtained    = Retrieved from Corrida's Hotel Room.
+|description = Set to record the victim's room from 8 PM for 1 hour. Was running at time of murder.
+}}
+{{Evidence
+|image       = Transmitter.png{{!}}70px
+|name        = Transmitter
+|type        = Evidence
+|obtained    = Retrieved from Corrida's Hotel Room.
+|description = Changes the footage taken by the spy camera into radio waves and transmits the data.
+}}
+{{Evidence
+|image       = Stuffed Bear.png{{!}}70px
+|name        = Stuffed Bear
+|type        = Evidence
+|obtained    = Retrieved from Corrida's Hotel Room.
+|description = The spy camera was set in its right eye. Found in the victim's room.
+}}
+{{Evidence
+|image       = Credit Card Receipt.png{{!}}70px
+|name        = Credit Card Receipt
+|type        = Evidence
+|obtained    = Received from Detective Gumshoe.
+|description = A receipt for $3,800. Proof Engarde bought a stuffed bear identical to one in evidence.
+}}
+{{Evidence
+|image        = Bear Puzzle.png{{!}}70px
+|name         = Figurine
+|type         = Other
+|obtained     = Retrieved from [[Engarde Mansion]] - [[Living room|Living Room]].
+|description  = A wooden bear-shaped figurine. It's covered in many thin cuts.
+|description2 = A wooden puzzle with a hollow inside. Only Corrida and Andrews know how to open it.
+}}
+{{Evidence
+|image       = Celeste's Photo.png{{!}}70px
+|name        = Celeste's Photo
+|type        = Photographs
+|obtained    = Retrieved from Engarde Mansion - [[Wine cellar|Wine Cellar]].
+|description = Found at Engarde Mansion. "With Love... Celeste" is written on it.
+}}
+{{Evidence
+|image       = Receipt.png{{!}}70px
+|name        = Celeste's Suicide Note
+|type        = Documents
+|obtained    = Found inside the Figurine.
+|description = Found inside the Figurine. It tells of Engarde's horrible misdeeds.
+}}
+{{Evidence
+|image       = Pistol (Farewell, My Turnabout) HD.png{{!}}70px
+|name        = [[Pistol (Farewell, My Turnabout)|{{Color|#000|Pistol}}]]
+|type        = Weapons
+|obtained    = Submitted as evidence by [[Franziska von Karma]].
+|description = '''<if not asked for details>''' One of the items retrieved from De Killer's hideout. Nothing else is known. <br /> '''<if asked for details>''' A small caliber pistol that is thought to have been fired by De Killer at Franziska.
+}}
+{{Evidence
+|image       = Video tape (JFA).png{{!}}70px
+|name        = [[Video Tape (Farewell, My Turnabout)|{{Color|#000|Video Tape}}]]
+|type        = Evidence
+|obtained    = Submitted as evidence by Franziska von Karma.
+|description = '''<if not asked for details>''' One of the items retrieved from De Killer's hideout. Nothing else is known. <br /> '''<if asked for details>''' One of the items retrieved. De Killer violently tried to recover it. Contents unknown.
+}}
+{{Evidence
+|image       = Bellboy Uniform.png{{!}}70px
+|name        = Bellboy's Uniform
+|type        = Evidence
+|obtained    = Submitted as evidence by Franziska von Karma.
+|description = '''<if not asked for details>''' One of the items retrieved from De Killer's hideout. Nothing else is known.<br />'''<if asked for details>''' Worn by De Killer on the night of the murder. One of its special buttons is missing.
+}}
+{{Evidence
+|image       = Whip.png{{!}}70px
+|name        = Whip
+|type        = Other
+|obtained    = Received from Franziska von Karma.
+|description = Thrown away by Franziska von Karma, it has a certain mysterious nostalgia to it.
+}}
+{{EvidenceNavBoxJFA}}
+
+[[Category:Evidence lists|Phoenix Wright: Ace Attorney - Justice for All, List of Evidence in]]
+[[Category:Phoenix Wright: Ace Attorney - Justice for All]]

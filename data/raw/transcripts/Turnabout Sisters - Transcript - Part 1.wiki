@@ -1,0 +1,3199 @@
+{{CaseTab2|Turnabout Sisters}}
+[[File:Case2art.png|thumb|200px|center]]
+
+
+{{Transcript Tab|Turnabout Sisters}}
+
+<div style="text-align: right;">Episode 2<br>Turnabout Sisters</div>
+
+
+Cellular:<br>
+{{Color|#E16935|Brrring... Brrrrring...}}
+<center>{{Color|#E16935|*beep*}}</center>
+
+
+???:<br>
+{{Color|green|Hello? This is Maya.}}
+
+Mia:<br>
+Hey Maya, it's me.
+
+???:<br>
+{{Color|green|Mia! What's up? You haven't called in a while.}}
+
+Mia:<br>
+Sorry, I've been so busy. How you been?
+
+???:<br>
+{{Color|green|Well, LONELY. And it's all YOUR fault. Nah, I'm just teasing. I've been great! I'm finally getting used to having my own place.}}
+
+Mia:<br>
+That's good to hear. Actually, I'm calling because I have a favor to ask.
+
+???:<br>
+{{Color|green|I know, I know. You want me to hold evidence for you?}}
+
+Mia:<br>
+Sharp as always! There's a lot of buzz about the upcoming trial... I just don't feel safe keeping the evidence here.
+
+???:<br>
+{{Color|green|I gotcha. So, what is it this time?}}
+
+Mia:<br>
+It's... {{Color|#E16935|a clock}}.
+
+???:<br>
+{{Color|green|A clock?}}
+
+Mia:<br>
+Yeah, it's made to look like that statue, "The Thinker." And it tells you the time! I thought you might like it. You always liked toys.
+
+???:<br>
+{{Color|green|Hey! I'm not a little girl anymore, Sis!}}
+
+Mia:<br>
+Now, now. You know I'm only teasing. Ah, I should probably tell you, the clock isn't talking right now.
+
+???:<br>
+{{Color|green|Huh? It's not working? That's lame!}}
+
+Mia:<br>
+I had to take the clockwork out. Sorry. I put some papers inside it instead.
+
+???:<br>
+{{Color|green|Papers? Is that the evidence, then? Hmm, well... there's a possibility that it might turn out that way, yes.}}
+
+Mia:<br>
+Can you come by the office tonight, say 9:00, to pick it up? I'll be in a pretrial meeting until then.
+
+???:<br>
+{{Color|green|Okay, Sis, but I expect dinner! Something good! Like... burgers! I could really go for a good burger.}}
+
+Mia:<br>
+Okay, okay. We'll hit the usual joint.
+
+???:<br>
+{{Color|green|Alright! It's a deal! Okay, Sis, see you soon!}}
+
+Mia:<br>
+Yep. I'll be waiting, Maya.
+
+Cellular:<br>
+<center>{{Color|#E16935|*beep*}}</center>
+{{Color|green|[Conversation recorded. September 5, 9:27 AM]}}
+
+-----
+
+<center>{{Color|green|September 5, 8:57 PM<br>Fey & Co. Law Offices}}</center>
+
+
+???:<br>
+Now, Miss Fey, I'll take what's mine... the papers.
+
+Mia:<br>
+I'm sorry, but I can't give you what I don't have.
+
+???:<br>
+Miss Fey, you are a poor liar. Why, I see it right over there... That must be {{Color|#E16935|"The Thinker"}} that swallowed those papers.
+
+Mia:<br>
+How could you know...?
+
+???:<br>
+Ho hoh. You are not cogniferous of my background? Gathering information is my business, you see.
+
+Mia:<br>
+I... I should have been more careful.
+
+???:<br>
+Ho hoh. My dear Miss Fey... I am so very sorry. But I am afraid I must ask you for one more thing. Your eternal silence... Farewell, Miss Fey.
+
+Mia:<br>
+!!!
+
+<center>Red... White... Blue...</center>
+
+
+<div style="text-align: right;">Episode 2<br>Turnabout Sisters</div>
+
+-----
+
+<center>{{Color|green|September 5, 9:08 PM<br>Fey & Co. Law Offices}}</center>
+
+
+Phoenix:<br>
+Uh oh, I'm late. {{tt|Huh, that's strange. Guess the chief left without me.|Changed from [Huh, that's strange. The chief must have gone home already.] in the original release}} She said her sister was coming over so we should all go out for dinner... ... What's that smell...? {{Color|#E16935|Blood}}...? Mia! {{Color|#0070C0|(Maybe she's in her office!)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Any point of interest
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+I smell blood... and that can't be good! I have to check and see if Mia... the Chief's okay!
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+Phoenix:<br>
+That smell... Blood!
+
+???:<br>
+... *sob* Sis...
+
+Phoenix:<br>
+{{Color|#0070C0|(Someone's there!)}} ...! Chief? Chief...?
+<center>Chief!!!</center>
+
+-----
+
+Phoenix:<br>
+Who are you?
+
+???:<br>
+...
+
+-----
+
+Phoenix:<br>
+{{Color|#0070C0|(The strange girl dropped out cold. I left her lying on the office sofa. I went back to the chief where she lay under the window. Her body was still warm... I could feel it when I held her shoulder. Then, all too quickly, it began to fade... Until finally she was cold.)}}
+
+-----
+
+Phoenix:<br>
+Chief...
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Broken glass
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Some shards of glass are scattered on the floor. They seem to be the remains of a glass light stand.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Chair
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+The chief's chair. A simple, functional design. Feels pretty good to sit in, too.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Mia Fey's body
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Chief... It's hard seeing her like this, but if there are any clues here... She was struck on the head with a blunt object. She probably died instantly. "The Thinker" lying next to her must have been the murder weapon.
+
+{{Color|#0070C0|The Thinker added to the Court Record.}}
+
+Phoenix:<br>
+Hmm... there are some glass shards near the chief's body. Must be pieces of the glass light stand lying broken in the back of the room.
+
+{{Color|#0070C0|Glass Shards added to the Court Record.}}
+
+Phoenix:<br>
+Nothing else that seems like a clue here... Hmm...? A piece of paper! It must have fallen from Mia's hand! What could it be?
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Mia Fey's body (subsequent times)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+It's painful to look... but I have to, for Mia's sake. Looks like she was hit in the head with a blunt weapon. She probably died instantly.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = "Maya" scrap of paper (after examining Mia Fey's body; before clearing all Talk options at Fey & Co. Law Offices)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+<nowiki>!</nowiki> A word is written in blood on this scrap of paper! "Maya"...? Did Mia write this? This piece of paper is a receipt from a department store, dated yesterday.
+
+{{Color|#0070C0|Receipt added to the Court Record.}}
+
+Phoenix:<br>
+{{Color|#0070C0|(I think that's enough snooping around for now. I'd better call the police... and find out what that girl was doing here.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = "Maya" scrap of paper (after examining Mia Fey's body; after clearing all Talk options at Fey & Co. Law Offices)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+<nowiki>!</nowiki> A word is written in blood on this scrap of paper! "Maya"...? Did Mia write this? This piece of paper is a receipt from a department store, dated yesterday. {{Color|#0070C0|(Wait a second! "Maya"...! Was Mia trying to tell us something about that girl? I think I'd better show her this receipt. I never thought there'd be a use for evidence like this outside the courtroom!)}}
+
+{{Color|#0070C0|Receipt added to the Court Record.}}
+
+Phoenix:<br>
+{{Color|#0070C0|(I think that's enough snooping around for now. I'd better call the police... and find out what that girl was doing here.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = "Maya" scrap of paper (subsequent times; before clearing all Talk options at Fey & Co. Law Offices)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+<nowiki>!</nowiki> A word is written in blood on this scrap of paper! "Maya"...? Did Mia write this? This piece of paper is a receipt from a department store, dated yesterday. {{Color|#0070C0|(I think that's enough snooping around for now. I'd better call the police... and find out what that girl was doing here.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = "Maya" scrap of paper (subsequent times; after clearing all Talk options at Fey & Co. Law Offices)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+<nowiki>!</nowiki> A word is written in blood on this scrap of paper! "Maya"...? Did Mia write this? This piece of paper is a receipt from a department store, dated yesterday. {{Color|#0070C0|(Wait a second! "Maya"...! Was Mia trying to tell us something about that girl? I think I'd better show her this receipt. I never thought there'd be a use for evidence like this outside the courtroom! I think that's enough snooping around for now. I'd better call the police... and find out what that girl was doing here.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = "The Thinker" statue
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+It's encrusted with dried blood. How ironic that this became the murder weapon... again.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Window
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+There's a large building right across from the office. The "Gatewater Hotel." A nice, luxurious place.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Bookshelf
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+All the chief's important documents are packed in here. This is where she filed her case records and recent rulings.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Computer
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Surprisingly, the chief was never good with machines. About all she used this PC for was e-mail. She picked up this ancient model at some garage sale for practically nothing.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Desk
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+A perfectly normal office desk. The chief had a very particular policy about office décor: "Spend big on stuff the clients use, but keep your own stuff simple."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Ledger book
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+The Fey & Co. ledger book. Everything is written in the chief's ultra-neat handwriting. It's a small office, but it makes a good bit of money.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Corded phone
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Right! I'd better call the police! ...? That's funny... A few of the screws on the receiver are missing... It looks like someone was halfway through taking it apart.
+
+???:<br>
+Police!? Please, come quick!
+
+Phoenix:<br>
+{{Color|#0070C0|(Wh-what was that!? Someone screaming from outside the window!?)}} ...! She's staring right at me! She's holding a phone in her hand...
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Corded phone (subsequent times)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+The phone receiver is missing a few screws. I'd better not use it.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+''Fey & Co. Law Offices''
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = If Fey & Co. Law Offices is being visited for the first time, before Receipt is added to the Court Record
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+...! {{Color|#0070C0|(That girl just now... where'd she go!? I put her right there on that sofa...! Uh oh... I hope she didn't run on me.)}} Yipes! {{Color|#0070C0|(Don't scare me like that...)}} Umm... Excuse me but, who are you?
+
+???:<br>
+...
+
+Phoenix:<br>
+It's okay. I work here.
+
+Maya:<br>
+Maya... Maya Fey.
+
+Phoenix:<br>
+Maya... Fey?
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = If Fey & Co. Law Offices is being visited for the first time, after Receipt is added to the Court Record
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+...! {{Color|#0070C0|(That girl just now... where'd she go!? I put her right there on that sofa...! Uh oh... I hope she didn't run on me.)}} Yipes! {{Color|#0070C0|(Don't scare me like that...)}} Umm... Excuse me but, who are you?
+
+???:<br>
+...
+
+Phoenix:<br>
+It's okay. I work here.
+
+Maya:<br>
+Maya... Maya Fey.
+
+Phoenix:<br>
+Maya... Fey? {{Color|#0070C0|("Maya"...? So Mia was writing this girl's name! Maybe I should show her the receipt? I never thought there'd be a use for evidence like this outside the courtroom!)}}
+}}
+{{Boxes end}}
+
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Bookshelf
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+You couldn't cram more legal books in here, even if you wanted to. Few can gaze upon the shelves without feeling insignificant.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Door
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+The door to the chief's office. It's slightly open. I'd better not touch the door knob.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Painting
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+A large painting. I guess you'd call this "modern art." I, on the other hand, call it a mistake.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Reception desk
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+The reception desk. I usually sit here.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Sofa
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+This sofa is for clients. It's leather... a real luxury model.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Writing desk
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+A small writing desk cluttered with office supplies.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = What happened
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+{{Color|#0070C0|(She seems to be in shock. I don't want to disturb her, but I have to know...)}} Um... excuse me? Can you tell me what happened?
+
+Maya:<br>
+... I came in... The room was dark. And Sis... Sis...!
+
+Phoenix:<br>
+{{Color|#0070C0|(So she was already dead.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = You and the Chief
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+So, you're the chief's...?
+
+Maya:<br>
+Sister. I'm her younger sister.
+
+Phoenix:<br>
+And you were here... visiting? This late at night?
+
+Maya:<br>
+Yes. She said she wanted me to keep some evidence for her.
+
+Phoenix:<br>
+Evidence...?
+
+Maya:<br>
+Yes... I-it was that clock... It was "The Thinker."
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The Thinker
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Um, about "The Thinker"...
+
+Maya:<br>
+<nowiki>!</nowiki> The Th-Thinker... That was... Oh, Sis! *sob*
+
+Phoenix:<br>
+{{Color|#0070C0|(Hmm, probably shouldn't have asked her about the murder weapon...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Glass Shards
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+This was lying next to the chief.
+
+Maya:<br>
+I know. I saw it there too. I thought they might be pieces of the light stand.
+
+Phoenix:<br>
+Hmm. Maybe. {{Color|#0070C0|(Never heard of a glass light stand before...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Receipt (before examining corded phone in Office)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Before Mia died, she wrote a message with her own blood. She wrote it on the back of this receipt.
+
+Maya:<br>
+<nowiki>!</nowiki> Th-th-that's MY name! W-why!? Why would she write my name?
+
+Phoenix:<br>
+Please, just calm down.
+
+Maya:<br>
+W-why would Sis write my name?
+
+Phoenix:<br>
+{{Color|#0070C0|(Uh-oh. Now I've done it... I'd better hurry up and call the police!)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Receipt (after examining corded phone in Office)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Before Mia died, she wrote a message with her own blood. She wrote it on the back of this receipt.
+
+Maya:<br>
+<nowiki>!</nowiki> Th-th-that's MY name! W-why!? Why would she write my name?
+
+Phoenix:<br>
+Please, just calm down.
+
+Maya:<br>
+W-why would Sis write my name?
+
+Phoenix:<br>
+{{Color|#0070C0|(Uh-oh. Now I've done it...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Anything else
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+I'm sorry, I've never seen that before.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+''After examining corded phone in Office and presenting Receipt in Fey & Co. Law Offices:''
+
+{{Color|#E16935|*whee-ooo* *whee-ooo*... *whee-ooo* *whee-ooo*...}}
+
+Phoenix:<br>
+! The police! {{Color|#0070C0|(Sounds like they're coming this way!)}}
+
+Freeze! Police!
+
+Gumshoe:<br>
+Alright, I'm Detective Dick Gumshoe, see?
+
+Phoenix:<br>
+{{Color|#0070C0|(Gumshoe...? What an odd name.)}}
+
+Gumshoe:<br>
+We received a report from the building across the way, see. Got a person saying they saw a murder.
+
+Phoenix:<br>
+{{Color|#0070C0|(It must have been that woman I saw.)}}
+
+Gumshoe:<br>
+Anyway, I don't want either of you moving one inch, 'kay?
+
+Phoenix:<br>
+{{Color|#0070C0|(Great. Just great. Maya... Wait, she wouldn't have... nah.)}}
+
+Gumshoe:<br>
+Whoaaaaaaaaaaaah! Scuze me!
+
+Maya:<br>
+Eek!
+
+Gumshoe:<br>
+This word "Maya" here mean anything to you?
+
+Maya:<br>
+...! Um... that... That's my name...
+
+Gumshoe:<br>
+WHAAAAT!? The victim drew this here note in her own blood, see? With her dying breath, she wrote down the killer's name!
+
+Maya:<br>
+K-killer...? I'm not--
+
+Gumshoe:<br>
+Case closed! You're coming down to the precinct, ma'am.
+
+Maya:<br>
+W-what?
+
+-----
+
+Phoenix:<br>
+Mia's younger sister, Maya, was arrested on the spot. I was taken in for questioning and didn't get out until the next morning. My eyes were heavy... but I couldn't sleep. I sat around, waiting for visiting hours to begin at the detention center. I had to talk to Maya as soon as possible.
+
+-----
+
+<center>{{Color|green|September 6, 9:07 AM<br>Detention Center<br>Visitor's Room}}</center>
+
+
+Phoenix:<br>
+{{Color|#0070C0|(Wow, they have poor Maya locked up like a criminal.)}}
+
+Maya:<br>
+Oh! It's you! The lawyer... G-good morning.
+
+Phoenix:<br>
+Good morning! {{Color|#0070C0|(She looks so tired...)}}
+
+Maya:<br>
+Um... Are you going to be my attorney?
+
+Phoenix:<br>
+Well, that's what I wanted to talk to you about...
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = It's up to you
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+{{Color|#0070C0|(I'd better give it to her straight...)}} It's up to you.
+
+Maya:<br>
+Up... to me?
+
+Phoenix:<br>
+Yes. I don't think this is something I should decide. After all, you're the one in trouble here.
+
+Maya:<br>
+... They're never going to believe me... are they? Even you, when you found me in the office. You looked at me like I had done it!
+
+''Leads to:''<br>
+"Did I look at her like that?"
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Of course I will
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+{{Color|#0070C0|(First things first, I better get her cheered up...)}} Yeah, of course I will! Cheer up!
+
+Maya:<br>
+R-really...?
+
+Phoenix:<br>
+{{Color|#0070C0|(Whoa! Did I say the wrong thing? She looks sadder now!)}} Um... what... what's wrong? You don't think I can do it?
+
+Maya:<br>
+... No... no one could! Who would believe me? Even you, when you found me in the office. You looked at me like I had done it!
+
+''Leads to:''<br>
+"Did I look at her like that?"
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Sorry, not a chance
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+{{Color|#0070C0|(Maybe if I joke a bit she'll cheer up...)}} Hah hah! No way, Jose! Just kidding...
+
+Maya:<br>
+... ... ...
+
+Phoenix:<br>
+{{Color|#0070C0|(Eh heh. Whoops. That didn't go so well.)}}
+
+Maya:<br>
+...Heh...
+
+Phoenix:<br>
+Huh? M-Maya...? Was that a... chuckle?
+
+Maya:<br>
+What? N-no! ... It wasn't very believable, was it?
+
+Phoenix:<br>
+{{Color|#0070C0|(Not really...)}}
+
+Maya:<br>
+I-I'm sorry! I just thought, since you'd made a joke... Please, don't mind me! You're doing just fine!
+
+Phoenix:<br>
+{{Color|#0070C0|(Who's trying to cheer up who here!?)}}
+
+Maya:<br>
+... I knew it. No one will believe me.
+
+Phoenix:<br>
+What?
+
+Maya:<br>
+Even you-- when you found me in the office. You looked at me like I had done it!
+
+''Leads to:''<br>
+"Did I look at her like that?"
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+{{Color|#0070C0|(Did I look at her like that?)}} No, no! I never thought...
+
+Maya:<br>
+I-it's okay. I understand. ... And... I've also heard about you.
+
+Phoenix:<br>
+Heard...? Heard what about me?
+
+Maya:<br>
+I... was talking to my sister on the phone the other day...
+
+-----
+
+Mia:<br>
+{{Color|green|"Today was my junior partner's first time in court."}}
+
+Maya:<br>
+Wow! Really? How'd that go?
+
+Mia:<br>
+{{Color|green|"It was quite the scene! Honestly, I was on edge the whole time. It's been a while..."}}
+
+Maya:<br>
+Hah! So, he crashed and burned?
+
+Mia:<br>
+{{Color|green|"...He's a genius. One of those 'strike fear into the hearts of evil' types... The only thing he's lacking is... experience."}}
+
+Maya:<br>
+Huh, sounds like it was fun! Well, I know who to go to if I ever get into trouble now!
+
+Mia:<br>
+{{Color|green|"I don't know, Maya. I think you might want to wait... give him three more years. That is, unless you want to be found guilty."}}
+
+-----
+
+Maya:<br>
+That's what she said!
+
+Phoenix:<br>
+...
+
+Maya:<br>
+I-I'm sorry! {{tt|I didn't mean to insult you...|Changed from [I didn't mean to trouble you...] in the original release}}
+
+Phoenix:<br>
+No, it's okay. It's true, I guess. But... at the same time, I can't just sit and watch! When I think of the person who did this to Mia...
+
+Maya:<br>
+... I know...
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Security camera
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Smile for the camera...
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Security guard
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+This guard monitors the visitor's room. He hasn't moved an inch. A real pro, this guy.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Maya
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+There's something I've been wanting to ask you...
+
+Maya:<br>
+Yes?
+
+Phoenix:<br>
+What's with that outfit?
+
+Maya:<br>
+Oh, this? This is what all acolytes wear. It's my uniform, you could say.
+
+Phoenix:<br>
+A-acolytes? Like people in religious training? What is it you do?
+
+Maya:<br>
+Oh! It's nothing strange, really! I'm a spirit medium. ...In training.
+
+Phoenix:<br>
+A s-spirit medium!? {{Color|#0070C0|(I'm pretty sure that qualifies as strange.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The day of the crime
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Could you tell me about the day of the murder?
+
+Maya:<br>
+Yes! {{tt|Let's see... That morning, I got a call from my sister.|Changed from [Let's see... that morning, I got a call from my sister.] in the original release}} She wanted me to hold onto a piece of evidence for an upcoming trial.
+
+Phoenix:<br>
+Evidence?
+
+Maya:<br>
+Yes. That clock shaped like "The Thinker."
+
+Phoenix:<br>
+{{Color|#0070C0|(The one Larry made...)}} How could that have been evidence in a case?
+
+Maya:<br>
+Um, right, she said something about that... ... I remember! Do you want to hear it in her own voice?
+
+Phoenix:<br>
+H-her own voice!?
+
+Maya:<br>
+Yes. I'm pretty sure our conversation is on my cell phone.
+
+Phoenix:<br>
+You recorded it!
+
+Maya:<br>
+Yeah! I forgot how to delete those things.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The day of the crime (after clearing "Your cell phone" Talk option)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Could you tell me about the day of the murder? Sorry... I know it must be hard.
+
+Maya:<br>
+No, it's okay. All I've been doing the last few hours is talking about it. I've kind of gotten used to it... {{tt|Let's see... That morning, I got a call from my sister.|Changed from [Let's see... that morning, I got a call from my sister.] in the original release}} She wanted me to hold on to a piece of evidence for an upcoming trial.
+
+Phoenix:<br>
+{{Color|#0070C0|(That's "The Thinker" clock that Larry made. It practically qualifies as a serial murderer by now.)}} So then, when did you arrive at the office?
+
+Maya:<br>
+It was right around 9:00. The lights were off and... I could smell blood. Th-then I found her. My sister...
+
+Phoenix:<br>
+Thanks, Maya. That's all I need to hear for now.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Your cell phone (appears after "The day of the crime")
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+So, you say you have a conversation with your sister on your cell phone? Let's hear it!
+
+Maya:<br>
+Right! Oh! I just remembered: that detective took my cell phone. Sorry.
+
+Phoenix:<br>
+Oh, right. {{Color|#0070C0|(Of course...)}} Next time I see Detective Gumshoe I'll ask him for it.
+
+Maya:<br>
+I'll write you a note so you don't forget, okay?
+
+Phoenix:<br>
+Sure, thanks.
+
+{{Color|#0070C0|Maya's Memo added to the Court Record.}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Your cell phone (subsequent times)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+So, you say you have a conversation with your sister on your cell phone? Let's hear it!
+
+Maya:<br>
+Right! Oh! I just remembered: that detective took my cell phone. Sorry.
+
+Phoenix:<br>
+Oh, right. {{Color|#0070C0|(Of course...)}} Next time I see Detective Gumshoe I'll ask him for it.
+
+Maya:<br>
+I'll write you a note so you don't forget, okay?
+
+Phoenix:<br>
+Sure, thanks.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Spirit mediums (appears after "Maya")
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+So you're an acolyte. A, er, medium-in-training.
+
+Maya:<br>
+That's right. The Fey family, especially the women, have always been very sensitive to the spirit world.
+
+Phoenix:<br>
+Wait a second, you said the "Fey Family"? So, Mia was into this stuff too?
+
+Maya:<br>
+Of course! She left the mountain to "follow her career," she said. Her powers were first-class, too!
+
+Phoenix:<br>
+{{Color|#0070C0|(I... I had no idea.)}} Hmm... Wait...!
+
+Maya:<br>
+What?
+
+Phoenix:<br>
+So, you're a real, honest-to-goodness spirit medium? With E.S.P. and all that?
+
+Maya:<br>
+Yes. ...In training.
+
+Phoenix:<br>
+Well, can't you contact Mia's spirit, then? We can just ask her who killed her!
+
+Maya:<br>
+...! I-I'm sorry... I'm still in training. I couldn't do something on that level...
+
+Phoenix:<br>
+{{Color|#0070C0|(Hmm... I thought that would be too easy.)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The Thinker
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+I wanted to ask you about the murder weapon...
+
+Maya:<br>
+Poor Sis... *sniff*
+
+Phoenix:<br>
+{{Color|#0070C0|(Hmm. Better not ask her about this now.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Glass Shards
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+This was lying next to the chief's body...
+
+Maya:<br>
+I saw that too. They said they thought these were pieces of a broken light stand.
+
+Phoenix:<br>
+Yeah, that seems about right. {{Color|#0070C0|(Though I'd never heard of a glass light stand before this...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Receipt
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Remember that receipt?
+
+Maya:<br>
+Y-you mean the one with my name on it?
+
+Phoenix:<br>
+Any idea why she...
+
+Maya:<br>
+Absolutely none! Um... Do you trust me?
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = I trust you
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+I trust you.
+
+Maya:<br>
+Why? Don't you think I did it, too?
+
+Phoenix:<br>
+No, I don't. {{Color|#0070C0|(It's just a hunch, but...)}}
+
+Maya:<br>
+That detective thinks I did it.
+
+Phoenix:<br>
+...
+
+''Leads back to Court Record''
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = I don't trust you
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+...
+
+Maya:<br>
+I didn't think you'd believe me. You're just like the detective.
+
+Phoenix:<br>
+I'm sorry... I don't like lying just to make people feel better. But it doesn't mean that I've decided you did it! {{Color|#0070C0|(She seemed so lost at the crime scene.)}}
+
+''Leads back to Court Record''
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Maya's Memo
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+I wanted to ask you about your cell phone...
+
+Maya:<br>
+That detective took it when they brought me in.
+
+Phoenix:<br>
+{{Color|#0070C0|(So, Gumshoe took it... I'll have to try to get it back next time I see him...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Anything else
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+Sorry... I've never seen that before.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+''After clearing all Talk options:''
+
+Maya:<br>
+... Um...!
+
+Phoenix:<br>
+Huh? Something the matter?
+
+Maya:<br>
+Um... I was wondering, could I ask you a favor?
+
+Phoenix:<br>
+...?
+
+Maya:<br>
+This is the address of a famous lawyer. My sister gave me this a long time ago. She said if I was ever in trouble, I should call him. And, well, I'm in trouble. Do you think you could go ask him to represent me?
+
+Phoenix:<br>
+{{Color|#0070C0|(Hmm...)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Accept
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Sure, why not? I'll go ask.
+
+Maya:<br>
+Thank you so much! I have no one else to turn to...
+
+Phoenix:<br>
+...? Say, what about your parents...?
+
+Maya:<br>
+... ... ...
+
+Phoenix:<br>
+I... I see. Don't worry, leave it to me.
+
+Maya:<br>
+Thank you! The trial's tomorrow... at 10:00.
+
+Phoenix:<br>
+W-what!? Tomorrow!?
+
+Maya:<br>
+Tomorrow.
+
+Phoenix:<br>
+What if this guy refuses!?
+
+''Leads to:''<br>
+"They told me that if I don't find one, the state will pick an attorney to defend me."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Refuse
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+I'm sorry... I think this is the kind of thing you should really do yourself.
+
+Maya:<br>
+...You're right. ...
+
+Phoenix:<br>
+Something wrong?
+
+Maya:<br>
+Actually, I asked the police to contact him, and they tried calling a few times. Nobody could get a hold of him!
+
+Phoenix:<br>
+They couldn't find him?
+
+Maya:<br>
+I have no one left to ask!
+
+Phoenix:<br>
+...? Say, what about your parents...?
+
+Maya:<br>
+... ... ...
+
+Phoenix:<br>
+O-okay! Don't worry, I'll go ask him for you.
+
+Maya:<br>
+Y-you will? Thank you so much!
+
+Phoenix:<br>
+I'm just worried what will happen if I can't find him.
+
+''Leads to:''<br>
+"They told me that if I don't find one, the state will pick an attorney to defend me."
+}}
+{{Boxes end}}
+
+Maya:<br>
+They told me that if I don't find one, the state will pick an attorney to defend me.
+
+Phoenix:<br>
+When will that happen?
+
+Maya:<br>
+They're giving me until 4:00 this afternoon.
+
+Phoenix:<br>
+{{Color|#0070C0|(And visiting hours are almost up... I'd better hurry!)}} Right, I'll be back!
+
+-----
+
+<center>{{Color|green|September 6<br>Fey & Co. Law Offices}}</center>
+
+
+Phoenix:<br>
+{{Color|#0070C0|(The office is filled with police officers. They're all busily searching for clues...)}}
+
+???:<br>
+Hey! You there! This is a crime scene, pal! No trespassing! Umm... Sorry, don't I know you from somewhere? Wait, you're that Butz guy, aren't you!
+
+Phoenix:<br>
+No, no, Phoenix Wright. {{Color|#0070C0|(How could anyone mistake me for Larry!?)}}
+
+???:<br>
+Ah, guess I got the wrong name, Mr. Wright. Sorry 'bout that. That Butz guy, he was a killer! And you're no killer! Right?
+
+Phoenix:<br>
+{{Color|#0070C0|(He WAS proven innocent...)}} Umm... right. And you were...
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Detective Gumshoe
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Um... Gumshoe, wasn't it? Dick Gumshoe?
+
+???:<br>
+Right! At your service. Hang on! That's Detective Gumshoe to you, pal!
+
+''Leads to:''<br>
+"Anyway, get the name right. And don't go calling me "Dick"..."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Detective Suedeshoes
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Um... Suedeshoes, wasn't it?
+
+???:<br>
+That's me! Don't step on my blue suede shoes... Wait! That's a song, pal! My name's Dick Gumshoe... W-wait! That's Detective Gumshoe to you, pal!
+
+''Leads to:''<br>
+"Anyway, get the name right. And don't go calling me "Dick"..."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Detective Gumtree
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Um... Gumtree, was it? Detective Gumtree?
+
+???:<br>
+G-Gumtree...? Gum doesn't grow on trees, pal! And I'm the one in charge here so don't push your luck!
+
+Phoenix:<br>
+{{Color|#0070C0|(Whatever you say, Detective...)}}
+
+''Leads to:''<br>
+"Anyway, get the name right. And don't go calling me "Dick"..."
+}}
+{{Boxes end}}
+
+Gumshoe:<br>
+Anyway, get the name right. And don't go calling me "Dick"...
+
+Police:<br>
+Hey, Dick! Get over here!
+
+Gumshoe:<br>
+Y-yes, sir! B-be right there! Umm... ahem! You're her lawyer, right, pal? If you got business here, you'd better do it quick!
+
+Phoenix:<br>
+{{Color|#0070C0|(Whew! He thinks I'm Maya's lawyer...!)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Bookshelf
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+There's a horrendous amount of legal books here. Scarier still is that Mia probably read all of these.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Houseplant
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Mia's favorite potted plant. I remember it had this bizarre name no one could ever remember.
+
+???:<br>
+"Cordyline stricta," pal!
+
+Phoenix:<br>
+{{Color|#0070C0|(Who was that!?)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Mia's desk
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Mia's desk. Perfectly clean, as always. The only thing it's missing is... Mia.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Movie poster
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+An old movie poster. Apparently, this was the first movie that made Mia cry when she saw it. I'll have to check it out one of these days.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Window
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+The sky is blue, and so am I... There's that hotel, right across the way.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Mia
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+About Ms. Fey... did you do an autopsy?
+
+Gumshoe:<br>
+Hmm? You want to know the results, eh?
+
+Phoenix:<br>
+...
+
+Gumshoe:<br>
+Now don't you look at me like that, pal! It's no use! She might have been your boss, but that doesn't mean you get any special treatment. Alright, alright. You can see the report, but that's all!
+
+{{Color|#0070C0|Autopsy Report added to the Court Record.}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Mia (subsequent times)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+So, Mia's death was instantaneous.
+
+Gumshoe:<br>
+That's right, pal. She was... a beautiful person.
+
+Phoenix:<br>
+You knew her, Detective?
+
+Gumshoe:<br>
+Sure. All of us down at the precinct knew Ms. Fey. Much as it pains me to say this, she was a darn good lawyer. Hey, what are you looking at? I just got a little dust in my eye, that's all.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Maya
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Um, about Maya...
+
+Gumshoe:<br>
+Yeah! I'm looking forward to the trial! Sorry, pal, but this is one trial you aren't going to win!
+
+Phoenix:<br>
+W-why do you say that?
+
+Gumshoe:<br>
+The city's put Prosecutor Edgeworth on the prosecution!
+
+Phoenix:<br>
+{{Color|#0070C0|(Edgeworth...)}}
+
+Gumshoe:<br>
+I'm sure you know what that means, you being a lawyer and all.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Edgeworth (appears after "Maya")
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Prosecutor Edgeworth...
+
+Gumshoe:<br>
+That's right, pal! Mr. Miles Edgeworth himself! Wait... you do know him, don't you!?
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Of course I do!
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+I know him. He's a feared prosecutor. He doesn't feel pain, he doesn't feel remorse. He won't stop until he gets his "guilty" verdict.
+
+Gumshoe:<br>
+Aww, don't talk about him that way. You make him barely sound human! Still, I'm afraid this pretty much decides the case.
+
+Phoenix:<br>
+{{Color|#0070C0|(So, Edgeworth is on this one... He hasn't lost a case since he became prosecutor at the incredibly young age of 20. Of course, there are rumors of back-alley deals and forged evidence...)}}
+
+''Leads to:''<br>
+"All I know for sure is that Edgeworth hates crime with an almost abnormal passion."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Of course not!
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Never heard of him.
+
+Gumshoe:<br>
+Whoa! And you call yourself a lawyer, pal!? About four years ago, this Edgeworth guy became a prosecutor at the age of 20! Everyone says he's a genius. Surprised you don't know him!
+
+Phoenix:<br>
+{{Color|#0070C0|(Of course I know him... I was just playing dumb. He's a cold, heartless machine who'll do anything to get a "guilty" verdict! There are rumors of back-alley deals and forged evidence...)}}
+
+''Leads to:''<br>
+"All I know for sure is that Edgeworth hates crime with an almost abnormal passion."
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+{{Color|#0070C0|(All I know for sure is that Edgeworth hates crime with an almost abnormal passion. I never imagined I'd be facing him so soon...)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The Thinker
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+I was wondering, do you know anything about this?
+
+Gumshoe:<br>
+That statue? That's the murder weapon.
+
+Phoenix:<br>
+{{Color|#0070C0|(Huh? He thinks the clock is just a statue, too... I'm starting to wish I'd never seen this thing.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Glass Shards
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+There was broken glass at the crime scene, right?
+
+Gumshoe:<br>
+Hmm? Oh, that? Seems like a glass stand next to the victim fell over. The glass shards were pieces of the broken stand.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Receipt
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+There was a piece of paper next to the victim, wasn't there?
+
+Gumshoe:<br>
+Yeah. The one with the killer's name written on it!
+
+Phoenix:<br>
+Are you sure that Mia wrote it herself?
+
+Gumshoe:<br>
+Given the condition of the writing, it's hard to say if it's her handwriting or not.
+
+Phoenix:<br>
+{{Color|#0070C0|(So there's no proof that Mia wrote it.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Maya's Memo
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+I was wondering... did you see Maya Fey's cell phone?
+
+Gumshoe:<br>
+Oh that? I have that.
+
+Phoenix:<br>
+Do you think you could give it back?
+
+Gumshoe:<br>
+Sure! I mean, wait a second, pal! Tricky lawyer!
+
+Phoenix:<br>
+{{Color|#0070C0|(Uh-oh, he's on to me!)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Tell him straight
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+{{Color|#0070C0|(Hmm... if I tell him why I want it there's no way he'll give it to me!)}}
+
+Gumshoe:<br>
+Something the matter?
+
+Phoenix:<br>
+Oh, no, it's just... You know, Detective!
+
+Gumshoe:<br>
+Nope. I know nothing, pal!
+
+Phoenix:<br>
+That cell phone has a lot of numbers on it... like her boyfriend's... A cell phone holds all a little girl's sweetest and spiciest secrets!
+
+Gumshoe:<br>
+Urk? Y-you're trying to confuse me! Sorry, pal. I already checked all the numbers in memory!
+
+Phoenix:<br>
+Impressive! You're quite the detective.
+
+Gumshoe:<br>
+Uh huh. Oh, here, you can have the phone back. There weren't any suspicious call records in there, after all.
+
+''Leads to:''<br>
+"Seems he didn't notice the recorded conversation..."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Tell him not-so-straight
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+{{Color|#0070C0|(Okay, I can't be straight with this guy... but what should I tell him?)}}
+
+Gumshoe:<br>
+Something the matter?
+
+Phoenix:<br>
+Oh, no, um... T-that carrying strap on the cell phone...
+
+Gumshoe:<br>
+This? Hmm... it says "The Steel Samurai: Warrior of Neo Olde Tokyo"... "The Steel Samurai"... that action hero on TV?
+
+Phoenix:<br>
+Yeah, you see that strap is a collector's item... She... was worried it might get lost if it went down to the precinct.
+
+Gumshoe:<br>
+That what she said?
+
+Phoenix:<br>
+Um. Yes.
+
+Gumshoe:<br>
+... Okay, pal. I wrote down all the numbers she called anyway. Here you go.
+
+''Leads to:''<br>
+"Seems he didn't notice the recorded conversation..."
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+{{Color|#0070C0|(Seems he didn't notice the recorded conversation...)}}
+
+{{Color|#0070C0|{{tt|Maya's Cell Phone received from Detective Gumshoe.|Changed from [Received: Maya's Cell Phone.] in the original release}}}} Check the Court Record to hear the recorded conversation.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Mia's Autopsy Report
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Thanks for this!
+
+Gumshoe:<br>
+Don't mention it, pal. When it comes to dealing with lawyers, "fight fair and square," is our motto!
+
+Phoenix:<br>
+{{Color|#0070C0|(I don't know how I feel, seeing everything written up like this... It makes Mia's death seem so... routine.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Maya's Cell Phone
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+{{Color|#0070C0|(Seems he didn't notice the recorded conversation...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Anything else
+}}
+
+{{NavBox row
+|
+|
+Gumshoe:<br>
+Hmm? What's that? Sorry, pal, but I got no info for the likes of you!
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+''After clearing "Mia" and "Maya" Talk options and presenting Maya's Memo:''
+
+Phoenix:<br>
+{{Color|#0070C0|(I guess I've asked all the questions I need to.)}}
+
+Gumshoe:<br>
+You all done, pal?
+
+Phoenix:<br>
+Um, yes, thank you. I'll be heading out now.
+
+Gumshoe:<br>
+Oh, wait. One more thing I wanted to mention to you. I don't suppose you're planning on talking to that witness. Anyway, you'd better not! No influencing the witness with your lawyerly ways, pal!
+
+Phoenix:<br>
+... {{Color|#0070C0|(Come to think of it, I had completely forgotten about her...)}} The... witness?
+
+Gumshoe:<br>
+Yeah, Miss April May. I'm sorry 'bout this... But I can't tell you anything about her!
+
+Phoenix:<br>
+{{Color|#0070C0|(Well, you just told me her name. Miss May, huh?)}} So you've sent her home already, then?
+
+Gumshoe:<br>
+Ahah! You're trying your lawyerly tricks on me now! She's not to go outside her room until the trial!
+
+Phoenix:<br>
+{{Color|#0070C0|(So... she's still in the hotel across the way.)}} I guess I should know better than to try to get a detective to leak information.
+
+Gumshoe:<br>
+You got that right, pal!
+
+Phoenix:<br>
+{{Color|#0070C0|(Time to pay a visit to Miss May!)}}
+
+-----
+
+<center>{{Color|green|September 6<br>Grossberg Law Offices}}</center>
+
+
+Phoenix:<br>
+{{Color|#0070C0|(According to the receptionist, the big boss is "out". She couldn't say when he'd be back. It must be hard to keep track of everything when you're a famous lawyer... Not to mention run an office like this. I guess I'll just have to come back later.)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Bookshelf
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Expensive-looking mahogany bookshelves, filled with expensive-looking books. Hmm... funny... they don't look like they've ever been read.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Desk
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+A solid mahogany desk. The wood's been polished to a deep luster.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Painting
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+That painting has been bugging me ever since I stepped in here. The oil paint is so thick it's practically giving me a stuffed nose. I'm sure the price is nothing to sneeze at either, for that matter.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Potted plant
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+An expensive potted plant. No idea what kind of plant it is, but it's probably the most expensive one available.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Table
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+A table for clients. Hmm... an elegant ebony case, and if I'm not mistaken, that lighter's made of solid gold. Even I can tell someone here's got money to burn.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+''Detention Center (after visiting Grossberg Law Offices, but before examining open drawer in Gatewater Hotel - Room 303)''
+
+Maya:<br>
+Hey! What is it? Did you meet the lawyer?
+
+Phoenix:<br>
+Sorry. I haven't seen him yet.
+
+Maya:<br>
+I see...
+
+Phoenix:<br>
+{{Color|#0070C0|(Hmm. I'd better go see if I can find this elite lawyer she's talking about.)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Your family
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+What about your family?
+
+Maya:<br>
+I only had my sister. My father died when I was very young. And I don't know where my mother is.
+
+Phoenix:<br>
+{{Color|#0070C0|(Don't know...? So she could still be alive?)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Your mother (appears after "Your family")
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+The women in my family have been mediums for generations. {{tt|They say a lotta spiritual power runs in our blood.|Changed from [They say that E.S.P. runs in our blood.] in the original release}} About fifteen years ago, our family was involved in an... incident. There was a man, and he... he... He ruined our mother's life.
+
+Phoenix:<br>
+{{Color|#0070C0|("Ruined"...?)}}
+
+Maya:<br>
+After that, she disappeared. Several years after that, my sister announced she would "become a lawyer" and she left the mountain.
+
+Phoenix:<br>
+... So, you live by yourself?
+
+Maya:<br>
+Yes. I've gotten used to it. Oh, also... {{tt|I had to become independent, or I would lose my powers!|Changed from [I had to become independent, or I would lose my E.S.P.!] in the original release}}
+
+Phoenix:<br>
+{{Color|#0070C0|(I feel bad for her, all by herself up on that mountain...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Your mother's enemy (appears after "Your mother")
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+So, who was this man who, um, "ruined" your mother?
+
+Maya:<br>
+About 15 years ago... there was an unusual murder case. It made quite a stir, everyone was talking about it, apparently. The police were running out of leads, and they were getting desperate...
+
+Phoenix:<br>
+Wait... they didn't use a spirit medium, did they?
+
+Maya:<br>
+The police convinced my mother to try to contact the victim.
+
+Phoenix:<br>
+Wow... So, what happened?
+
+Maya:<br>
+The case was solved... we thought.
+
+Phoenix:<br>
+You "thought"...?
+
+Maya:<br>
+The man my mother helped the police capture was innocent.
+
+Phoenix:<br>
+...!
+
+Maya:<br>
+The police's consultation with a medium had all been carried out in secret, of course. But... A man found out about it and leaked it to the press. He told all the papers that my mother was a fraud, and the media jumped on it big time. She... my mother... became the laughing stock of the nation.
+
+Phoenix:<br>
+I see.
+
+Maya:<br>
+... White...
+
+Phoenix:<br>
+Excuse me? White?
+
+Maya:<br>
+That was his name. My sister told me.
+
+Phoenix:<br>
+White? Hmm...
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Maya's Cell Phone
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Hey, I got your cell phone back.
+
+Maya:<br>
+Oh! Say... Can I listen to my sister's voice?
+
+-----
+
+Phoenix:<br>
+... {{Color|#0070C0|(Maya's eyes closed... She listened to every word with such intensity... Before long, tears began to roll down her cheeks.)}} ...
+
+-----
+
+Maya:<br>
+Thank you.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+<center>{{Color|green|September 6<br>Gatewater Hotel - Room 303}}</center>
+
+
+April:<br>
+Well! Hello there, handsome.
+
+Phoenix:<br>
+Umm... hi. {{Color|#0070C0|(Smooth, Wright, real smooth.)}}
+
+April:<br>
+You're the lawyer, aren't you? The detective told me... He said, "Don't say nothing to that lawyer, pal!" Tee hee!
+
+Phoenix:<br>
+{{Color|#0070C0|(Memo to self: thank Detective Gumshoe for making my job harder.)}}
+
+April:<br>
+Gee! This is all like something out of a movie! It's all so exciting I can hardly contain myself! Ooh! Let me go freshen up so I can look the part of the beautiful eyewitness!
+
+Phoenix:<br>
+{{Color|#0070C0|(I pity the lawyer that has to cross-examine this one.)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Bed
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+A simple bed. It's been recently made. Nothing eye-catching here.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Flowers
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+The flowers are fake, as expected. I know sunflowers and tulips, but that's about the extent of my floral knowledge.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Open drawer
+}}
+
+{{NavBox row
+|
+|
+''Leads to:''<br>
+"There's a screwdriver stuck in this drawer."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Painting
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Ah. A still-scene painting. Wait, should that be "still life"? Whatever. One of those is hanging on the wall.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Table
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+A bottle and two glasses are on the table. Somebody must be staying with her.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Window
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+The late summer sunlight streams through the window. There's the Fey & Co. Law Offices building, of course. You can see the inside of the room pretty clearly from here. I think it would be a little difficult to recognize a face from this distance, though.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+{{Color|#0070C0|(There's a screwdriver stuck in this drawer. I wonder what's inside? Let's take a look...)}}
+
+April:<br>
+Hey! H-h-hey!!! What are you doing!? No touching! Oooh. Bad boy! Y-you really shouldn't pry around in other people's rooms, now. You wouldn't want to make me upset, would you?
+
+Phoenix:<br>
+{{Color|#0070C0|(Upset!? I thought she was going to explode for a second there! I wonder what could be inside the drawer?)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Open drawer
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+{{Color|#0070C0|(Hmm... what's inside I wonder?)}}
+
+April:<br>
+<nowiki>*</nowiki>cough* *cough*
+
+Phoenix:<br>
+{{Color|#0070C0|(Maybe later...)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = What you witnessed
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Do you think you could tell me something? I need you to describe what you observed at the time of the incident.
+
+April:<br>
+Ooh. "Observe," "incident"! You sound just like a lawyer in the movies! I like a man with a big... vocabulary.
+
+Phoenix:<br>
+{{Color|#0070C0|(Umm... *gulp* Better not encourage her.)}} Er... you know that thing that occur... um... happened the other day? The bad thing? What did you see when it happened? I don't suppose you could tell me about it? Pretty please?
+
+April:<br>
+Let me see... Um, well... Dream on! If you want to know, you'll just have to come to the court tomorrow, Mr. Lawyer!
+
+Phoenix:<br>
+{{Color|#0070C0|(Oh boy.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Miss May
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Um, could you... just who exactly are you?
+
+April:<br>
+Oooh, Mr. Lawyer! Are you hitting on me?
+
+Phoenix:<br>
+N-n-no! Hey! I'm just doing my job here!
+
+April:<br>
+Tee hee! You know, you're cute when you blush.
+
+Phoenix:<br>
+{{Color|#0070C0|(Believe me, this is the first time in my life I've blushed this much...)}} Umm... eh heh. Right... can you just tell me what it is you do?
+
+April:<br>
+Well... No! Tee hee! And you had your little hopes up, didn't you!
+
+Phoenix:<br>
+{{Color|#0070C0|(Oh boy.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = This room
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+I see there are two glasses on the table. Is someone staying here with you?
+
+April:<br>
+Oooh! What amazing powers of observation! You must be one of those famous detectives, like on television!
+
+Phoenix:<br>
+Oh, no, not me, I'm, er, just a lawyer!
+
+April:<br>
+Say, Mr. Big Detective, why don't you go look for clues... in the garbage? Hmm? Miss May doesn't like nosey little lawyers... Hmph!
+
+Phoenix:<br>
+{{Color|#0070C0|(Oh boy.)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Anything
+}}
+
+{{NavBox row
+|
+|
+April:<br>
+Excuse me, but I'm a witness? Police witness? You understand? How could I possibly give you any information in good conscience, hmm? Me... "the witness"! It's just like the movie!
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+''Grossberg Law Offices (after examining open drawer in Gatewater Hotel - Room 303)''
+
+Phoenix:<br>
+{{Color|#0070C0|(Hmm... seems like Mr. Grossberg is out. Well, maybe I should just wait here for him to come back.)}}
+
+???:<br>
+<nowiki>*</nowiki>Ah-HHHHEM!*
+
+Phoenix:<br>
+{{Color|#0070C0|(If that wasn't the most over-the-top clearing of the throat I've ever heard!)}}
+
+Grossberg:<br>
+Ah hah! So, you're the one they say has been looking for me?
+
+Phoenix:<br>
+Uh... y-yes, that's me! {{Color|#0070C0|(He looks even... grander than I imagined!)}}
+
+Grossberg:<br>
+Hmm...? That badge on your collar...? Ah, so you're a lawyer, are you now?
+
+Phoenix:<br>
+Y-yes, well... yes.
+
+Grossberg:<br>
+And what do you want? I'm not particularly busy these days... Please, proceed!
+
+Phoenix:<br>
+{{Color|#0070C0|(Not busy...? Then how come no one could get in touch with you?)}}
+
+Grossberg:<br>
+Hmm? Something the matter? You came to see the one-and-only Marvin Grossberg, did you not? Well, here I am, boy! What do you want? Out with it!
+
+Phoenix:<br>
+Um... w-well, sir, actually it's about Maya. Maya Fey.
+
+Grossberg:<br>
+...! Ah... yes. Maya Fey. Go on.
+
+Phoenix:<br>
+{{Color|#0070C0|(Hmm? Why the strange reaction?)}}
+
+Grossberg:<br>
+A-cha-cha. I'm really quite busy here, son. I can't go taking cases on a day's notice! No, it's quite impossible.
+
+Phoenix:<br>
+W-wait a second! How did you know the trial was tomorrow!?
+
+Grossberg:<br>
+Urk? Ahem! A-anyway... I'm afraid it's entirely impossible for me to represent her. Sorry. End of discussion.
+
+Phoenix:<br>
+{{Color|#0070C0|(What's going on!? He refused me before I even got a chance to ask him! What do I tell Maya...?)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Your refusal
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+How can you just refuse like that! Please, tell me why you won't take the case!
+
+Grossberg:<br>
+Hmm? Eh, ahem! Well, you see it's just... I'm busy, you see!
+
+Phoenix:<br>
+But the client is Mia Fey's sister!
+
+Grossberg:<br>
+Hmm... ahem.
+
+Phoenix:<br>
+Mia trusted you... She knew her sister would be in good hands.
+
+Grossberg:<br>
+Yes, yes, of course I know that. However! I'm sorry but, I must refuse. Sorry. Good-bye.
+
+Phoenix:<br>
+Creep. Fine. I don't have time to argue with you anyway. I'll go look elsewhere.
+
+Grossberg:<br>
+<nowiki>*</nowiki>grumble*... Think not.
+
+Phoenix:<br>
+Huh? Did you say something?
+
+Grossberg:<br>
+I think not, I said.
+
+Phoenix:<br>
+Wh-what do you mean?
+
+Grossberg:<br>
+I'm terribly, terribly sorry. But I'm afraid that no lawyer worth their salt will take on this particular case. Terribly sorry, m'boy.
+
+Phoenix:<br>
+Why!?
+
+Grossberg:<br>
+I... I cannot say. ... I beg your pardon, but could you leave? Now? I've nothing more to discuss with you.
+
+Phoenix:<br>
+{{Color|#0070C0|(What's going on here!?)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Mia
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+How did you know Mia Fey...?
+
+Grossberg:<br>
+... She... worked here. A long time ago. Quite the apprentice, that one. Learned my techniques in the blink of an eye! She left one day, quite suddenly... She had a mission, you see.
+
+Phoenix:<br>
+A "mission"?
+
+Grossberg:<br>
+You could see it in her eyes. She followed it with a burning passion. Never looked back, that one.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = That painting
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+That's... quite a painting.
+
+Grossberg:<br>
+Ahah! You noticed! It's my pride and joy! Impressive, isn't it? Well? ISN'T IT? The color of the sky! The hue of the sea! The weave of the straw hat! It's worth at least three million. I have no intention of parting with it, of course. No, I won't sell it! Not even to you!
+
+Phoenix:<br>
+{{Color|#0070C0|(I wasn't interested...)}}
+
+Grossberg:<br>
+It's not for sale!
+
+Phoenix:<br>
+I'm not buying! {{Color|#0070C0|(Geez!)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Anything
+}}
+
+{{NavBox row
+|
+|
+Grossberg:<br>
+Very sorry, but I've got nothing to say regarding this matter.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+''Fey & Co. Law Offices''
+
+Phoenix:<br>
+... {{Color|#0070C0|(Looks like Detective Gumshoe has gone home. The police are still keeping themselves busy in the chief's office. No one has time to talk to me. Guess I'll head out.)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Houseplant
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Mia's favorite potted plant. I guess I'll have to water it now...
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+''Detention Center (after examining open drawer in Gatewater Hotel - Room 303, then visiting Grossberg Law Offices)''
+
+Phoenix:<br>
+Hmm... Maya's not here. She must be in questioning. They probably won't let her out for a while. Maybe I'd better go talk to that lawyer again.
+
+-----
+
+''After clearing all Talk options in Grossberg Law Offices:''
+
+<center>{{Color|green|September 6, 3:42 PM<br>Detention Center<br>Visitor's Room}}</center>
+
+
+Phoenix:<br>
+Hiya.
+
+Maya:<br>
+Oh! You're back! Did you find the lawyer?
+
+Phoenix:<br>
+Um... well... {{Color|#0070C0|(What do I tell her?)}} Well, see... {{Color|#0070C0|(Just be honest!)}} I... I really don't think you should use that guy. He... didn't seem healthy. He was all skin and bones!
+
+Maya:<br>
+... What really happened?
+
+Phoenix:<br>
+...
+
+Maya:<br>
+You don't mean... He refused to help?
+
+Phoenix:<br>
+Urp.
+
+Maya:<br>
+... I see. I've been abandoned, then.
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = After clearing "Your mother's enemy" Talk option in Detention Center - Visitor's Room, if all Talk options have been cleared in Grossberg Law Offices
+}}
+
+{{NavBox row
+|
+|
+''Leads to:''<br>
+"Just a little longer now before the state-appointed lawyer comes, I guess..."
+}}
+{{Boxes end}}
+
+Maya:<br>
+Just a little longer now before the state-appointed lawyer comes, I guess...
+
+Phoenix:<br>
+... {{Color|#0070C0|(4:00 PM. Time's up. What should I do? Do I just leave her and go home...?)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Go home
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+{{Color|#0070C0|(There's nothing left here for me to do... She'll be better off with a state-appointed lawyer.)}} I think I'd better get home now.
+
+Maya:<br>
+Good-bye.
+
+-----
+
+Phoenix:<br>
+It was a few days later when I found out how the story ended. The result of the trial was in the newspaper. "Guilty." I'll probably never meet her again. Did I make the right choice? Will I ever know? Mia... if you can hear me, please, tell me! ...
+
+-----
+
+Phoenix:<br>
+Not! I can't let that happen! I'm not leaving here until she takes me as her lawyer!
+
+''Leads to:''<br>
+"I've made up my mind!"
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Defend Maya
+}}
+
+{{NavBox row
+|
+|
+''Leads to:''<br>
+"I've made up my mind!"
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+I've made up my mind! I'm going to defend you whether you want me to or not!
+
+Maya:<br>
+<nowiki>!</nowiki> Why?
+
+Phoenix:<br>
+Why? Well...
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = I can't abandon you
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+... {{Color|#0070C0|(No one is as sad as a person without any friends. I know... I've been there. A long time ago. Why did I become a lawyer in the first place...? Because someone has to look out for the people who have no one on their side.)}} Maya...
+
+''Leads to:''<br>
+"I won't abandon you. You can count on me."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Someone else is the culprit
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+You aren't the culprit! Someone else is!
+
+Maya:<br>
+H-how do you know?
+
+Phoenix:<br>
+I, um, I have a hunch... {{Color|#0070C0|(Given the evidence, it would be easy to assume that Maya was the killer. But there's something about this whole thing that smells... fishy. That witness's strange behavior... was that all an act? And the way that lawyer refused to help out Maya... But more than all that, she has no one left to help her! Nothing is more sad, or more lonely than that. I know... I've been there. A long, long time ago. Why did I become a lawyer in the first place...? Because someone has to look out for the people who have no one on their side.)}} Maya...
+
+''Leads to:''<br>
+"I won't abandon you. You can count on me."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = I don't know why
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+To be honest, I don't know.
+
+Maya:<br>
+You don't know?
+
+Phoenix:<br>
+{{Color|#0070C0|(Is this girl sitting in front of me the killer? All the evidence seems to say "yes." But there's something about this whole thing that smells... fishy. That witness's strange behavior... was that all an act? And the way that lawyer refused to help out Maya... But more than all that, she has no one left to help her! Nothing is more sad, or more lonely than that. I know... I've been there. A long, long time ago. Why did I become a lawyer in the first place...? Because someone has to look out for the people who have no one on their side.)}} There's only one thing I know for certain.
+
+''Leads to:''<br>
+"I won't abandon you. You can count on me."
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+I won't abandon you. You can count on me.
+
+Maya:<br>
+... That's so kind of you... *sniff*... ...
+
+-----
+
+Phoenix:<br>
+Well! Let's fight this one and get you out of here!
+
+Maya:<br>
+R-right! Thank you!
+
+Phoenix:<br>
+{{Color|#0070C0|(Whew, she smiled at last. She looks like an entirely different person!)}} One last question... You are innocent, right?
+
+Maya:<br>
+Yes! And I trust you... So you trust me, too, okay?
+
+Phoenix:<br>
+It's a deal. {{Color|#0070C0|(So, what next... There's something that's been bugging me... Just what was inside that strange woman's drawer? It was when I tried to look into the drawer that she got all defensive. There has to be something in there!)}}
+
+-----
+
+''Gatewater Hotel''
+
+Bellboy:<br>
+Good afternoon, sir!
+
+Phoenix:<br>
+Excuse me, you are...?
+
+Bellboy:<br>
+Ah, I beg your pardon, sir! I am the bellboy of this establishment, at your service, sir.
+
+Phoenix:<br>
+Oh, right.
+
+Bellboy:<br>
+I've just come up to deliver room service, sir.
+
+Phoenix:<br>
+Um... do you know where Miss May might be?
+
+Bellboy:<br>
+Ah. I believe our guest Miss May is currently using the, er, facilities...? If you've no need of anything, I'll be taking my leave. Please, stay as long as you like. Enjoy...
+
+Phoenix:<br>
+Yeah... Wait... no! Hey! ... {{Color|#0070C0|(Why does it seem like every time I come here, I end up embarrassing myself? Wait... now's my chance to snoop around a bit!)}}
+
+Bellboy:<br>
+Ah, I almost forgot!
+
+Phoenix:<br>
+Gah! Y-you came back quick!
+
+Bellboy:<br>
+Might I ask you to inform Miss May that there is a message for her? Please tell her that Mr. White, of Bluecorp phoned.
+
+Phoenix:<br>
+Oh, right. Sure. {{Color|#0070C0|(Mr. White... of Bluecorp? Where have I heard that name?)}}
+
+-----
+
+Maya:<br>
+{{Color|#E16935|White...}} That was his name. My sister told me.
+
+-----
+
+Phoenix:<br>
+{{Color|#0070C0|("White" was the name of the guy who ruined Mia and Maya's mother! Could it be a coincidence?)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Open drawer
+}}
+
+{{NavBox row
+|
+|
+''Leads to:''<br>
+"There's a screwdriver sticking out of that half-open drawer."
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+There's a screwdriver sticking out of that half-open drawer. Now's my chance to see what's inside! ...! What do we have here! A... wiretap? Hmm! What would a woman like her be doing with a thing like this?
+
+{{Color|#0070C0|Wiretap added to the Court Record.}}
+
+Phoenix:<br>
+There is definitely something suspicious about this "Miss May"! Why would she have something like this in her hotel room? There's a story behind all this, I know it! Alright... I'll be using this bit of evidence in tomorrow's trial, that's for sure. For Maya's sake... I'll get to this woman's bottom! Wait... I mean ... you know what I mean.
+
+April:<br>
+Oh, bellboy...? Still there?
+
+Phoenix:<br>
+{{Color|#0070C0|(Uh oh, time to scram! I look forward to tangoing with you tomorrow, Miss May! In court!)}}
+
+<div style="text-align: right;">To be continued.</div>
+
+-----
+-----
+-----
+
+{{NavBox
+|bgcolor = black
+|fgcolor = wheat
+|name    = Nothing to examine during investigation
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+No clues here.
+}}
+{{Boxes end}}
+
+[[Category:Transcripts]]
+[[Category:Phoenix Wright: Ace Attorney]]

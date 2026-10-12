@@ -1,0 +1,17 @@
+{{EvidenceInfo
+|name        = Mia's memo
+|image       = Letter.png
+|description = A list of people's names in [[Mia Fey|Mia]]'s handwriting.
+|type        = Documents
+|obtained    = Received from [[Mia Fey]].
+|episode     = ''[[Turnabout Sisters]]''
+}}
+A '''memo written by [[Mia Fey]]''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Turnabout Sisters|Fey's murder]].
+
+==Role in murder trial==
+:''Main article: [[Turnabout Sisters]]''
+While being [[Kurain Channeling Technique|channeled]] by her younger sister [[Maya Fey|Maya]], Mia gave the memo to Wright during his own trial for her murder when Prosecutor [[Miles Edgeworth]] attempted to extend the trial for another day. It contained a list of various individuals [[Redd White]] had blackmail on, including people in finance and famous celebrities, some of whom Wright recognised. When Wright began to read it to the court, a panicked White begged him to stop and finally confessed to murdering Mia.
+
+{{EvidenceNavBoxPW}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney]]

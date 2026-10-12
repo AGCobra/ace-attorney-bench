@@ -1,0 +1,15 @@
+{{EvidenceInfo
+|name         = Crystal sphere
+|image        = Crystal Sphere.png
+|description  = Found half-covered in snow near [[Dusky Bridge|Dusky Bridge]] the night of the crime. Has blood on it. <br> ↳ Found on outcropping near Dusky Bridge. Has blood on it. Came from [[Misty Fey|the victim's]] [[Victim's Staff|staff]].
+|type        = Evidence
+|obtained    = Submitted as evidence by [[Larry Butz]].
+|episode     = ''[[Bridge to the Turnabout]]''
+}}
+A '''crystal sphere''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Bridge to the Turnabout|the murder]] of [[Misty Fey]].
+
+== Appearance ==
+The crystal sphere is made of amethyst, giving it a purple color. It was on [[Victim's Staff|Misty's staff]], until it was knocked off. It has bloodstains from Misty's blood.{{Stub}}
+{{EvidenceNavBoxT&T}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Trials and Tribulations]]

@@ -1,0 +1,22 @@
+{{EvidenceInfo
+|name        = Fishing pole
+|image       = Fishingpole.png
+|description = [[Dick Gumshoe|Detective Gumshoe]]'s personal fishing pole. Sadly flimsy and of dubious utility.
+|type        = Other
+|obtained    = Borrowed from Detective [[Dick Gumshoe]].
+|episode     = ''[[Turnabout Goodbyes]]''
+}}
+A '''fishing pole''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Turnabout Goodbyes|the murder]] of [[Robert Hammond]]. It is one of [[Dick Gumshoe]]'s Seven Secret Weapons.
+
+== Robert Hammond's murder ==
+{{Main article|Turnabout Goodbyes}}
+While searching for [[Gourdy]] to be able to give information on it to [[Lotta Hart]], Detective Gumshoe offered the fishing pole to Wright to help him. However, due to bait not being present, it couldn't be used. Despite this, Wright tried, causing Maya to slip and trigger [[Lotta Hart]]'s [[Lotta's Camera|camera]].
+
+== Bronco Knight's murder ==
+{{Main article|The Captive Turnabout}}
+When [[Miles Edgeworth]] was searching for the route used to smuggle [[Bronco Knight]]'s body, Detective Gumshoe offered the fishing pole along with [[Missile]] and his [[Metal Detector|metal detector]]. However, it would prove useless, as when Gumshoe attempted to use it on the pond in the courtyard, it broke for an unknown reason (implied to be [[Ally]] the alligator). Although the metal detector would prove to be just as useless, [[Missile]] eventually helped find the tunnel used to smuggle the body.
+{{Stub}}
+{{EvidenceNavBoxPW}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney]]
+[[Category:Ace Attorney Investigations 2: Prosecutor's Gambit]]

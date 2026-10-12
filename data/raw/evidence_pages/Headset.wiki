@@ -1,0 +1,13 @@
+{{EvidenceInfo
+|image       = Earpiece.png
+|description = Retrieved from [[Backstage hallway|Backstage Hallway]]. Receiver/transmitter for voice signals. All concert staff wore one. <br> ↳ Receiver/transmitter for voice signals with a 30-foot range. All concert staff wore one.
+|type        = Evidence
+|obtained    = Received from [[Valant Gramarye]].
+|episode     = ''[[Turnabout Serenade]]''
+}}
+A '''headset''' was a piece of evidence in [[Apollo Justice]]'s [[investigation]] into [[Turnabout Serenade|the murder]] of [[Romein LeTouse]].
+
+{{Stub}}
+{{EvidenceNavBoxAJ}}
+[[Category:Evidence]]
+[[Category:Apollo Justice: Ace Attorney]]

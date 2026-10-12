@@ -1,0 +1,14 @@
+{{EvidenceInfo
+|name        = Urn box
+|image       = Cardboard box.png
+|description = A wooden box that had the [[Sacred Urn]] in it. Has pink paint stains on it.
+|type        = Other
+|obtained    = Obtained in [[Lordly Tailor]]'s [[Basement Warehouse]].
+|episode     = ''[[The Stolen Turnabout]]''
+}}
+A '''box used to store the [[Sacred Urn]]''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[The Stolen Turnabout|the murder]] of [[Kane Bullard]].
+
+{{Stub}}
+{{EvidenceNavBoxT&T}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Trials and Tribulations]]

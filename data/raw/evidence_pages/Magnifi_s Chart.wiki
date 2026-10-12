@@ -1,0 +1,22 @@
+{{EvidenceInfo
+|name        = Magnifi's chart
+|image       = Generic letter (AJ).png
+|description = Diagnosed with a malignant tumor. Given 3 months. Click [[Magnifi's Chart#Contents|here]] for details.
+|type        = Documents
+|obtained    = Submitted as evidence by [[Klavier Gavin|Prosecutor Gavin]].
+|episode     = ''[[Turnabout Succession]]''
+}}
+'''[[Magnifi Gramarye]]'s medical chart''' was a piece of evidence in the [[trial]] of [[Zak Gramarye]] for [[Turnabout Succession|Magnifi Gramarye's murder]].
+
+==Contents==
+{{Quote||
+* Patient's Name <br> Magnifi Gramarye (Age: 67) Male
+* Notes <br> Malignant tumor in liver has progressed to final stage with no hope of recovery. Patient has three months to live. Patient has chronic diabetes, requires regular insulin.}}
+
+==Development==
+[[File:Wocky's charts.png|thumb|The original evidence icon on the [[Nintendo DS]].]]
+In the original release of ''[[Apollo Justice: Ace Attorney]]'', Magnifi's Chart used the same evidence icon as [[Wocky's Chart]]. This was altered in the [[Nintendo 3DS]] release to the generic white envelope icon, with Wocky's Chart using a readable, higher-resolution version of the original icon.
+{{Stub}}
+{{EvidenceNavBoxAJ}}
+[[Category:Evidence]]
+[[Category:Apollo Justice: Ace Attorney]]

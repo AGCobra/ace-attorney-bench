@@ -1,0 +1,31 @@
+{{EvidenceInfo
+|name        = Wocky's check-up report
+|image       = Wocky's medical records HD.png
+|description = Results from a check-up performed in June. Metallic object found near heart.
+|type        = Documents
+|obtained    = Submitted as evidence by [[Klavier Gavin|Prosecutor Gavin]].
+|episode     = ''[[Turnabout Corner]]''
+}}
+'''[[Wocky Kitaki]]'s check-up report''' was a piece of evidence in [[Apollo Justice]]'s [[investigation]] into [[Turnabout Corner|the murder]] of [[Pal Meraktis]].
+
+==Meraktis' murder==
+:''Main article: [[Turnabout Corner]]''
+[[File:Wocky's medical records.png|thumb|left]]
+Due to the original report being torn up by Kitaki in a fit of rage, the report provided by [[Klavier Gavin]] during Kitaki's trial was actually a copy the prosecutor had to request.<ref>'''[[Alita Tiala|Alita]]''': He was furious! He ripped up his report into shreds... <br> '''[[Klavier Gavin|Klavier''']]''': Incidentally, I had to request another copy to file as evidence. <br> ''[[Apollo Justice: Ace Attorney]]''. [[Capcom]]. Episode: ''[[Turnabout Corner]]'' (in English). 2008.</ref> 
+
+The copy later appeared during the trial 2 days after the actual check-up as evidence submitted by Prosecutor Gavin. He used this as a motive for why Kitaki would kill Merkaktis; as he didn't inform him or his family of the bullet in his heart, he would want to kill him for endangering his life. 
+==Contents==
+{{Quote||
+* Patient's Name <br> Wocky Kitaki (Age: 19), Male
+* Report Filed <br> June 14
+* Notes <br> Metallic object found near heart. Urgent exam needed.}}
+
+{{Stub}}
+
+==References==
+<references />
+
+{{EvidenceNavBoxAJ}}
+
+[[Category:Evidence]]
+[[Category:Apollo Justice: Ace Attorney]]

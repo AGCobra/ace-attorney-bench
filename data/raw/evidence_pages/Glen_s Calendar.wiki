@@ -1,0 +1,20 @@
+:''This article is about the piece of evidence in ''[[Recipe for Turnabout]]''. For the calendar in ''[[Turnabout Reclaimed]]'', see [[Calendar]].''
+{{EvidenceInfo
+|name        = Glen's calendar
+|image       = Calendar.png
+|description = On Dec. 3rd, the day of the incident, there is a note saying, "Meet with [[Furio Tigre|The Tiger]]".
+|type        = Other
+|obtained    = Found at [[Blue Screens, Inc.]]
+|episode     = ''[[Recipe for Turnabout]]''
+}}
+A '''calendar belonging to [[Glen Elg]]''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Recipe for Turnabout|Elg's murder]].
+
+==Role in Byrde's retrial==
+{{Main article|Recipe for Turnabout}}
+During Wright's investigation at [[Blue Screens, Inc.]], he noticed this calendar on Elg's desk with a note that said, "Meet with the Tiger" on it. During Byrde's trial, Wright used this note as he was cross-examining [[Furio Tigre]] to prove that the latter had been due to meet the victim.
+
+{{Stub}}
+{{EvidenceNavBoxT&T}}
+
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Trials and Tribulations]]

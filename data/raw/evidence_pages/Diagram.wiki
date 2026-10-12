@@ -1,0 +1,13 @@
+{{EvidenceInfo
+|image       = Dressing room diagram.png
+|description = The crime scene was [[Lamiroir]]'s [[Lamiroir's dressing room|dressing room]]. Click [[Media:Lamiroir dressing room diagram.png|here]] for details.
+|type        = Maps
+|obtained    = Submitted as evidence by [[Klavier Gavin|Prosecutor Gavin]].
+|episode     = ''[[Turnabout Serenade]]''
+}}
+A '''diagram''' of the [[crime scene]] at [[Lamiroir's dressing room]] was a piece of evidence in [[Apollo Justice]]'s [[investigation]] into [[Turnabout Serenade|the murder]] of [[Romein LeTouse]].
+
+{{Stub}}
+{{EvidenceNavBoxAJ}}
+[[Category:Evidence]]
+[[Category:Apollo Justice: Ace Attorney]]

@@ -1,0 +1,18 @@
+:''This article is about the piece of evidence in ''[[Turnabout Trump]]''. For other pieces of evidence with the same name, see [[Crime Photo 2 (disambiguation)]]. For similarly-named evidence, see [[Crime photo]].''
+{{EvidenceInfo
+|name        = Crime photo 2
+|image       = Dead Shadi Photo.png
+|description = Photo of forehead. Hat removed during investigation. Click [[Media:Dead Shadi.png|here]] for details.
+|type        = Photographs
+|obtained    = Submitted as evidence by [[Winston Payne|Prosecutor Payne]].
+|episode     = ''[[Turnabout Trump]]''
+}}
+The '''second of [[Crime Photo 1 (Turnabout Trump)|two]] [[crime photo]]s''' that were evidence in the [[trial]] of [[Phoenix Wright]] for [[Turnabout Trump|the murder]] of [[Zak Gramarye|Shadi Smith]].
+
+== Smith's murder ==
+:''Main article: [[Turnabout Trump]]''
+[[Winston Payne]] presented the photo after Apollo Justice's objection to Olga Orly's claim that the victim was strangled, proving that Smith had been hit on the head. It was then added to the court record. This caused Orly to claim that Wright had tried strangling him first before hitting him. Justice then used it to show that there was no locket on Smith's neck. This led to the conclusion that the locket had been removed from his neck, which meant that when Orly claimed she saw Wright strangle Smith, Wright had in fact been removing his locket.
+{{stub}}
+{{EvidenceNavBoxAJ}}
+[[Category:Evidence]]
+[[Category:Apollo Justice: Ace Attorney]]

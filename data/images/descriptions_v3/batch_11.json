@@ -1,0 +1,92 @@
+{
+ "Amararayfa.png": {
+  "tiles_read": {
+   "r1c1.png": "",
+   "r1c2.png": "",
+   "r1c3.png": "",
+   "r2c1.png": "",
+   "r2c2.png": "",
+   "r2c3.png": ""
+  },
+  "candidates_checked": {},
+  "use": "Amararayfa.png",
+  "use_tiles_read": {},
+  "kind": "photo",
+  "description": "A white-bordered photograph on a black background shows an indoor room in warm light. At center, a smiling woman with long lavender-gray hair tied with a light blue ribbon, green eyes and a red dot on her forehead sits on a wooden chair, wearing a magenta high-collared dress with purple trim and red spiral knot buttons at the left chest. She cradles a sleeping baby wrapped in a pale blue-green blanket and wearing a white hood. Behind her on the left is a dark wooden cabinet with a geometric key-pattern carving and a round brass ring pull; on it stand a green dragon figurine and a row of books, including a purple book bound with red string and gray, red and green volumes. On the wall behind them hangs a framed picture of a seated meditating figure in a circle, surrounded by a border of small seated figures. To the right is a large wooden lattice window with geometric patterns letting in bright light, above a dark gray brick wall. At the far right stands a table lamp with a cream hexagonal shade, gold fringe and a gold base.",
+  "legibility": "no text",
+  "unreadable": "",
+  "lyrics": false
+ },
+ "5-6 Orca Pool Photo.png": {
+  "tiles_read": {
+   "r1c1.png": "",
+   "r1c2.png": "",
+   "r1c3.png": "",
+   "r2c1.png": "",
+   "r2c2.png": "Luminol",
+   "r2c3.png": ""
+  },
+  "candidates_checked": {},
+  "use": "5-6 Orca Pool Photo.png",
+  "use_tiles_read": {},
+  "kind": "photo",
+  "description": "A white-bordered photograph on a black background shows a view from above of a pool split by a white ledge running diagonally down the middle. Left half: underwater, a black-and-white orca lies on the bottom wearing a red pirate hat with a white skull and crossbones; it has a pink star on its head area and a white mustache-like shape near its mouth. Beside it are a large gray-green shell-shaped throne/chair, a curved wall with three-armed candelabras, and a globe on a stand. Right half: a dry blue pool floor with a wooden treasure chest with keyhole, a gold crown with a purple gem, an orange gem and a purple gem in a row at the top; a large tan skull prop at center-right; a dark box with a compass and a treasure map on it at right; a small round wooden table with a lantern at lower right; a square drain grate at center near the ledge. Red handwritten annotations: the word \"Luminol\" written below the drain, with three looping red arrows leading from it — one to a red circle on the orca's back near the dorsal fin, one to a red circle on the orca's head beside the star, and one to a red circle on top of the skull.",
+  "legibility": "full",
+  "unreadable": "",
+  "lyrics": false
+ },
+ "Rayfa dance photo.png": {
+  "tiles_read": {
+   "r1c1.png": "",
+   "r1c2.png": "",
+   "r1c3.png": "",
+   "r2c1.png": "",
+   "r2c2.png": "",
+   "r2c3.png": ""
+  },
+  "candidates_checked": {},
+  "use": "Rayfa dance photo.png",
+  "use_tiles_read": {},
+  "kind": "photo",
+  "description": "A white-bordered photograph on a black background shows a dim hall with tan bamboo-blind walls, hanging tassels and red pillars banded in blue and yellow with green patterns. On a raised wooden stage at upper left, a girl with black hair in buns and a gold tiara dances on one leg, eyes closed, wearing a pink sleeveless dress with a purple sash bow, red-and-white arm sleeves and red boots, with a long pale pink-and-white ribbon streaming behind her. To her right, two fires burn in wooden braziers, one on the stage and a larger one at the stage front. At right, a long-haired bearded man with red face paint, shirtless with a red patterned sash, sits cross-legged playing a triangular yellow-and-white stringed instrument. In the foreground an audience is seen from behind in dark silhouette, including bald men in orange-yellow robes. Facing the camera at lower center sits a man with a red-and-white diamond-patterned headband, an orange scarf and a khaki shirt with a strap over his shoulder, expression serious; at far right behind the audience another man with a similar headband looks to the left.",
+  "legibility": "no text",
+  "unreadable": "",
+  "lyrics": false
+ },
+ "Phantom escaping.png": {
+  "tiles_read": {
+   "r1c1.png": "",
+   "r1c2.png": "",
+   "r1c3.png": "",
+   "r2c1.png": "",
+   "r2c2.png": "",
+   "r2c3.png": ""
+  },
+  "candidates_checked": {},
+  "use": "Phantom escaping.png",
+  "use_tiles_read": {},
+  "kind": "photo",
+  "description": "A high-angle view of a pale green corridor with glossy floor, gray-green walls and small glowing light strips along the base of the walls; a diagonal yellow stripe runs across the large wall panel at right, and a wall corner juts in at upper center. In the middle of the floor stands a person in a navy blue uniform jacket with white stripes and cuffs, a red-and-white armband on the left arm, a dark peaked cap with a small blue-and-red emblem, and dark green trousers and black shoes. The person tugs the cap brim down over their eyes with the left hand, face shadowed, mouth set. The jacket has a jagged tear on the lower right front, and the right hand hanging at the side is wrapped in a bandage stained red.",
+  "legibility": "no text",
+  "unreadable": "",
+  "lyrics": false
+ },
+ "Pterodactyl.png": {
+  "tiles_read": {
+   "r1c1.png": "",
+   "r1c2.png": "",
+   "r1c3.png": "",
+   "r2c1.png": "",
+   "r2c2.png": "",
+   "r2c3.png": ""
+  },
+  "candidates_checked": {},
+  "use": "Pterodactyl.png",
+  "use_tiles_read": {},
+  "kind": "drawing",
+  "description": "A sketchy pencil-and-watercolor drawing of a room corner, with faded white edges. At upper left, a brown wall-mounted lamp with a glowing yellow bulb and a hat-shaped shade hangs on a pale green-and-blue striped wall section. Below it, against the back wall, stands a brown three-drawer chest with horizontal handles. To its right, the back wall has outlined panels and a round porthole-like window filled with dark scribbled black, in which a purple angular flying creature with outstretched wings, a long pointed crest and a small yellow eye faces left. At right, in front of the wall, stands a wooden chair with a pale blue oval cushioned back and seat. The floor is a pale brown wash.",
+  "legibility": "no text",
+  "unreadable": "",
+  "lyrics": false
+ }
+}

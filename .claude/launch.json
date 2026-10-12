@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "webui",
+      "runtimeExecutable": "/Users/agcobra/Documents/Code/Ace Attorney Bench/start.sh",
+      "runtimeArgs": ["--no-open"],
+      "port": 8765
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{{EvidenceInfo
+|name        = Bellboy's uniform
+|image       = Bellboy Uniform.png
+|description = One of the items retrieved from [[Shelly de Killer|De Killer]]'s hideout. Nothing else is known.{{Tt|*|if not asked for details}} <br> Worn by De Killer on the night of the murder. One of its special buttons is missing.{{Tt|*|if asked for details}}
+|type        = Evidence
+|obtained    = Submitted as evidence by [[Franziska von Karma]].
+|episode     = ''[[Farewell, My Turnabout]]''
+}}
+A '''bellboy's uniform''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Farewell, My Turnabout|the murder]] of [[Juan Corrida]].
+
+{{Stub}}
+{{EvidenceNavBoxJFA}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Justice for All]]

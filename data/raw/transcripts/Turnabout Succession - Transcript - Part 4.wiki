@@ -1,0 +1,7450 @@
+{{Case Tab|Turnabout Succession}}
+[[File:Turnabout Succession.png|thumb|400px|center]]
+{{Transcript Tab5|Turnabout Succession}}
+
+...That trial seven years ago was the beginning of it all. This I know beyond a doubt. The mysteries of the {{Color|#E16935|past}} work their magic on the {{Color|#E16935|present}}. But you'll soon be finding all of this out for yourself. Which of Magnifi Gramarye's disciples pulled that trigger? Where did the {{Color|#E16935|vanishing defendant}}, Zak Gramarye, go? What dark truth lurks behind the forged {{Color|#E16935|diary page}}? And what about the girl who was left behind...?
+
+-----
+
+...The {{Color|#E16935|past}} left us these four "{{Color|#E16935|keys}}" to unlocking the truth. But that's not all. There are four "{{Color|#E16935|keys}}" in the {{Color|#E16935|present}}, as well. And when all the questions have found their answers... ...the final trial will begin. But first, you must chase the truth through {{Color|#E16935|then}} and {{Color|#E16935|now}}. Think of it... as a {{Color|#E16935|game}}.
+
+-----
+
+Phoenix:<br>
+I, Phoenix Wright, will be your guide through this game. That terrible trial saw me present {{Color|#E16935|forged evidence}}. ...It ended, half-finished, when the {{Color|#E16935|defendant vanished}}. What became of me after that...? As your investigation proceeds the answer will become clear. ...Oh, and one more thing. There is something I must tell you. As Apollo Justice has his {{Color|#E16935|bracelet}}... ...so, too, do I have my own "weapon" of sorts. ...My {{Color|#E16935|Magatama}}. What does it do, you ask? That I would have you see for yourself. ...Well now. Shall we begin? {{tt|Use [L / LB / Q] and  [R / RB / E] to jump between {{Color|#E16935|past}} and {{Color|#E16935|present}}.|Changed from [Touch the arrow to switch between past and present.] in the original release}} But let's begin seven years ago... in the {{Color|#E16935|past}}. It is {{Color|#E16935|right after}} my last trial came to an abrupt end. ...Now that you know the {{Color|#E16935|game}}, let's play.
+
+-----
+
+''After visiting any location in the past:''
+
+Phoenix:<br>
+The nightmare trial was over... ...and the new nightmare of figuring out what had happened had just begun. I wanted to wake up, to walk away. ...But I figured I'm the only one who could do this, probably. And besides, I had plenty of time. Thanks to the Bar Association Review Board's decision. It's hard to work when your attorney's badge has been taken away.
+
+-----
+
+<center>{{Color|green|Seven Years Ago<br>Wright & Co. Law Offices}}</center>
+
+-----
+
+Trucy:<br>
+Ooh! Morning, Daddy!
+
+Enigmar:<br>
+Ah, I'm so glad you came.
+
+Trucy:<br>
+You OK, Daddy? They picking on you?
+
+Enigmar:<br>
+Ha ha ha ha ha ha ha. I am fine, as always. This old boy is here to help me, after all.
+
+Phoenix:<br>
+{{Color|#0070C0|(That's "young man" to you.)}} Good morning. That's a cute outfit you have on.
+
+Trucy:<br>
+Thanks! My first show's today, after all!
+
+-----
+
+Phoenix:<br>
+...Two weeks had passed since then. I called her into my office.
+
+-----
+
+Phoenix:<br>
+Trucy, there's something we need to talk about.
+
+Trucy:<br>
+......
+
+Phoenix:<br>
+It's been two weeks since your father... disappeared. We need to start thinking about... your future.
+
+Trucy:<br>
+......
+
+Phoenix:<br>
+I, um, did some calling around. This is hard to say, but... ...you have no living relatives.
+
+Trucy:<br>
+......
+
+Phoenix:<br>
+So... ...I was wondering if you wanted to stay with me for a while. Just until your daddy comes home. It won't be long. {{Color|#0070C0|(...I hope.)}}
+
+Trucy:<br>
+......
+
+Phoenix:<br>
+Uh, of course, it's totally your choice. If you don't like it here, you can go wherever you'd like. I could look up some places you might like to stay at... {{Color|#0070C0|(This is so weird...)}}
+
+Trucy:<br>
+...Mr. Attorney. Daddy told me about you. He said I could trust you.
+
+Phoenix:<br>
+Huh...? Really?
+
+Trucy:<br>
+So, if I stay here... ...does that mean you'll be my family?
+
+Phoenix:<br>
+Huh? Uh... Um... I guess so? {{Color|#0070C0|(Getting weirder...)}}
+
+Trucy:<br>
+Um... Mr. Attorney?
+
+Phoenix:<br>
+Er, actually, why don't you call me... Nick. ...Or you can call me "{{Color|#E16935|Daddy}}" if you'd like. It doesn't have to be today, or anything.
+
+Trucy:<br>
+OK! Say, Daddy?
+
+Phoenix:<br>
+{{Color|#0070C0|(That was quick.)}} ...Yes?
+
+Trucy:<br>
+If I move here, I have to switch schools, right? And I was thinking, I haven't paid for lunches at my last school... for a year. So thanks, Daddy!
+
+Phoenix:<br>
+...Ah.
+
+Trucy:<br>
+Oh, and this office? It's a little blah. A little color goes a long way, you know?
+
+Phoenix:<br>
+...Ah.
+
+Trucy:<br>
+Oh, and Daddy? You got fired from work, right? Don't you worry one bit! I'll work twice as hard! We'll make it through this!
+
+Phoenix:<br>
+Trucy... how old are you?
+
+Trucy:<br>
+Oh, I'm eight. But don't let appearances deceive you! I'm a {{Color|#E16935|young professional}}! Stick with me and you'll do just fine, Daddy!
+
+Phoenix:<br>
+...Ah, thanks. {{Color|#0070C0|(Why does it feel like she's already in charge...?)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Bookshelf
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Quite the collection of law books. My mentor bought all of them. I used to be too busy to read them. Now that I have the time to read them, there's no need. ...But I can't just sell them. Maybe Trucy will want to read them someday?
+
+Trucy:<br>
+...?
+
+Phoenix:<br>
+{{Color|#0070C0|(...Nah.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Charley the plant
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+My mentor's favorite plant, Charley. I guess watering Charley's my only real job now. ...... Wait! I have a child now! I can't feed Trucy like this! She probably needs more than the occasional watering, too, I'm guessing.
+
+Trucy:<br>
+...?
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Movie poster
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+An old movie poster hangs on the wall. I finally found out the title after not knowing for the longest time. I actually rented the movie the other day. Cried my eyes out. ...... Ack! Just thinking about it makes me tear up... Wait, it's just allergies... Really! ...I should show it to her when she's a little older. ...... {{Color|#0070C0|(Wait... what was it called again...?)}}
+
+Trucy:<br>
+...?
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Desk
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+My desk. Not that I have any reason to sit there anymore. I guess Trucy can use it. It's great for studying math, English, geography, magic... ...Ack! I'm not crying. I just got some dust in my eye.
+
+Trucy:<br>
+...?
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Window
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+You can still see that hotel from the window here. Every time I look out, I think back on those old cases... ...I wonder if the view looks different now that I'm not wearing my old badge...
+
+Trucy:<br>
+I really dig the far out view, Daddy!
+
+Phoenix:<br>
+...Thanks. {{Color|#0070C0|(She must have learned a lot of words from her parents.)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The office
+}}
+
+{{NavBox row
+|
+|
+Trucy:<br>
+So, Daddy, you got fired from being a lawyer, right?
+
+Phoenix:<br>
+You could at least kind of look aside or something when you say that. It's... actually kind of hard for me... For Daddy.
+
+Trucy:<br>
+Oh, I'm sorry, Daddy! Wait! Is that "foolish pride"? My other daddy always used to talk about that.
+
+Phoenix:<br>
+Uh... Actually, that's pretty accurate.
+
+Trucy:<br>
+So, here's my idea. We'll make a new office! "Law" just seems so stiff, doesn't it? And no one will be my friend at school that way!
+
+Phoenix:<br>
+Well that won't do, I guess. I just don't know much about anything other than law. {{Color|#0070C0|(Or even much about law, if you were to ask some people.)}}
+
+Trucy:<br>
+Maybe the problem is calling it an "office". We should run an "{{Color|#E16935|agency}}" instead!
+
+Phoenix:<br>
+You mean... like a {{Color|#E16935|talent agency}}? Forgive me for asking, but doesn't that require "talent"?
+
+Trucy:<br>
+You've got me, don'tcha? I'm a professional!
+
+Phoenix:<br>
+A professional...?
+
+Trucy:<br>
+Yup! After all, I am directly descended from the {{Color|#E16935|famous}} Zak Gramarye!
+
+Phoenix:<br>
+Directly descended... He's your father.
+
+Trucy:<br>
+Oh...! And now I'm directly descended from the {{Color|#E16935|famous}} Phoenix Wright, too!
+
+Phoenix:<br>
+{{Color|#0070C0|(I think an eight-year-old just massaged my ego.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Daddy
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Could you tell me a bit more about your daddy... er, {{Color|#E16935|Zak Gramarye}}?
+
+Trucy:<br>
+Daddy? Sure thing, Daddy!
+
+Phoenix:<br>
+{{Color|#0070C0|(Which Daddy was that again?)}}
+
+Trucy:<br>
+Daddy's so amazing! The biggest star of {{Color|#E16935|Troupe Gramarye}}! And they're big!
+
+Phoenix:<br>
+The Gramaryes... They were on television a lot. {{Color|#0070C0|(Haven't seen them on much recently, come to think of it.)}}
+
+Trucy:<br>
+Big magic happens when you put Zak and Valant Gramarye together, you know. Once they made a giant waterfall, right there on the stage! And this giant trout swam up the giant waterfall!
+
+Phoenix:<br>
+Let me guess, there was a giant fisherman waiting for him at the top?
+
+Trucy:<br>
+I wish I could have seen more of Daddy's magic...
+
+Phoenix:<br>
+{{Color|#0070C0|(Ack! I shouldn't have brought it up so soon...)}}
+
+Trucy:<br>
+I wonder what'll happen to me, with Daddy and Mommy both gone.
+
+Phoenix:<br>
+Mommy...? {{Color|#0070C0|(Yeah, what about Mommy? I haven't heard anything about Trucy's mother!)}}
+
+Trucy:<br>
+But I have my magic! And a great daddy, even if he is unemployed! You know, I think thing's ''[sic]'' are going to be OK!
+
+Phoenix:<br>
+{{Color|#0070C0|(I wonder if she'll talk about her mother...?)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The professional (appears after "The office")
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+So Trucy... You're... a "professional"?
+
+Trucy:<br>
+Yes! Um... It's like that thing they say! "Baby frogs grow up to be frogs"...?
+
+Phoenix:<br>
+They say that?
+
+Trucy:<br>
+I always thought it was funny, though.
+
+Phoenix:<br>
+What was?
+
+Trucy:<br>
+Aren't baby frogs called "tadpoles"...? Maybe they thought it would be easier to understand that way for kids. How stupid!
+
+Phoenix:<br>
+...Right. So, in conclusion... ...you're a professional magician, Trucy?
+
+Trucy:<br>
+That's right! Well? Well? Wanna see a trick?
+
+Phoenix:<br>
+You're... going to do a magic trick?
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Please, show me!
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Actually, I would like to see your trick. The future of the "agency" depends on it, after all.
+
+Trucy:<br>
+That's the spirit! ...Ready? Here goes! Ta dah!!!
+
+Mr. Hat:<br>
+{{color|green|Hey folks, it's Mr. Hat! I gotta say it's good to be seen!}}
+
+Phoenix:<br>
+Yeeeeeeeeargh! Whoa... that was... startling.
+
+Trucy:<br>
+The Amazing Mr. Hat! Isn't he great?
+
+Mr. Hat:<br>
+{{color|green|Your friendly neighborhood Mr. Hat, at your service!}}
+
+Phoenix:<br>
+He... certainly makes an impression.
+
+Trucy:<br>
+Doesn't he? Ha ha ha! I'm so glad you like him, Daddy!
+
+Mr. Hat:<br>
+{{color|green|Though my routines do get a bit "heady" at times! Hah! Get it? Heady!}}
+
+Phoenix:<br>
+{{Color|#0070C0|(...My friendly neighborhood Mr. Hat nearly gave me a heart attack.)}}
+
+{{Color|#0070C0|The Amazing Mr. Hat added to the Court Record.}}
+
+''Leads back to Talk options''
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Please, show me! (subsequent times)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Actually, I would like to see your trick. The future of the "agency" depends on it, after all.
+
+Trucy:<br>
+That's the spirit! ...Ready? Here goes! Ta dah!!!
+
+Mr. Hat:<br>
+{{color|green|Hey folks, it's Mr. Hat! I gotta say it's good to be seen!}}
+
+Phoenix:<br>
+Yeeeeeeeeargh! Whoa... that was... startling.
+
+Trucy:<br>
+The Amazing Mr. Hat! Isn't he great?
+
+Mr. Hat:<br>
+{{color|green|Your friendly neighborhood Mr. Hat, at your service!}}
+
+Phoenix:<br>
+He... certainly makes an impression.
+
+Trucy:<br>
+Doesn't he? Ha ha ha! I'm so glad you like him, Daddy!
+
+Mr. Hat:<br>
+{{color|green|Though my routines do get a bit "heady" at times! Hah! Get it? Heady!}}
+
+Phoenix:<br>
+{{Color|#0070C0|(...My friendly neighborhood Mr. Hat nearly gave me a heart attack.)}}
+
+''Leads back to Talk options''
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Maybe next time.
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Thanks, but maybe next time.
+
+Trucy:<br>
+Aw, that's no fun. You only live once, you know?
+
+Phoenix:<br>
+{{Color|#0070C0|(The tricks can wait. We've got more important things to discuss.)}}
+
+Trucy:<br>
+I can't think of anything more important than magic, myself.
+
+Phoenix:<br>
+...... {{Color|#0070C0|(Was that... mind reading?)}}
+
+Trucy:<br>
+Silly, it was written all over your face!
+
+Phoenix:<br>
+{{Color|#0070C0|(If that wasn't a magic trick, I wonder what the real ones are like!)}}
+
+''Leads back to Talk options''
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Mommy (appears after "Daddy")
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Could you tell me about your mommy... if it's OK?
+
+Trucy:<br>
+Mommy was so pretty... She was like an angel up on stage.
+
+Phoenix:<br>
+On stage... You mean, with your daddy?
+
+Trucy:<br>
+Yep! She was always there with Zak & Valant, smiling! But then... she went away.
+
+Phoenix:<br>
+Went away?
+
+Trucy:<br>
+It was a grand illusion... but she made a mistake. She vanished... and I guess she didn't know how to get back.
+
+Phoenix:<br>
+...Maybe so.
+
+Trucy:<br>
+I cried then, a lot. That's when Daddy gave me this. ...Here.
+
+Phoenix:<br>
+This... is your mother? {{Color|#0070C0|(She's beautiful...)}}
+
+Trucy:<br>
+Her name's Thalassa. Thalassa Gramarye.
+
+Phoenix:<br>
+{{Color|#0070C0|(Poor girl. I didn't know her mommy had gone missing. And now her daddy's vanished, too, right before her eyes.)}}
+
+Trucy:<br>
+Hey, Daddy? You won't...
+
+Phoenix:<br>
+Don't worry. I won't vanish, I promise.
+
+Trucy:<br>
+Right! You can't even do magic! You're like a backup plan! Daddy always said to have a backup plan.
+
+Phoenix:<br>
+{{Color|#0070C0|(...I guess all I rate as is a "backup plan".)}}
+
+{{Color|#0070C0|Trucy's Locket added to the Court Record.}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Mommy (subsequent times)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Could you tell me about your mommy... if it's OK?
+
+Trucy:<br>
+Mommy was so pretty... She was like an angel up on stage.
+
+Phoenix:<br>
+On stage... You mean, with your daddy?
+
+Trucy:<br>
+Yep! She was always there with Zak & Valant, smiling! But then... she went away.
+
+Phoenix:<br>
+Went away?
+
+Trucy:<br>
+It was a grand illusion... but she made a mistake. She vanished... and I guess she didn't know how to get back.
+
+Phoenix:<br>
+...Maybe so.
+
+Trucy:<br>
+I cried then, a lot. That's when Daddy gave me this. ...Here.
+
+Phoenix:<br>
+This... is your mother? {{Color|#0070C0|(She's beautiful...)}}
+
+Trucy:<br>
+Her name's Thalassa. Thalassa Gramarye.
+
+Phoenix:<br>
+{{Color|#0070C0|(Poor girl. I didn't know her mommy had gone missing. And now her daddy's vanished, too, right before her eyes.)}}
+
+Trucy:<br>
+Hey, Daddy? You won't...
+
+Phoenix:<br>
+Don't worry. I won't vanish, I promise.
+
+Trucy:<br>
+Right! You can't even do magic! You're like a backup plan! Daddy always said to have a backup plan.
+
+Phoenix:<br>
+{{Color|#0070C0|(...I guess all I rate as is a "backup plan".)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Trucy's Locket
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Trucy, about this locket...
+
+Trucy:<br>
+Oh, that's Mommy! Isn't Mommy pretty? Wait... you don't want to know more about Mommy, do you, Daddy?
+
+Phoenix:<br>
+I do, actually.
+
+Trucy:<br>
+Eeek! I better keep an eye on you, Daddy!
+
+Phoenix:<br>
+...... Oh, that's not how I meant it, honest. {{Color|#0070C0|(She is beautiful, though. And something more... Poise, that's it. She's got poise.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Anything else
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Hey, Trucy, see this?
+
+Trucy:<br>
+...I'm sorry.
+
+Phoenix:<br>
+Huh...?
+
+Trucy:<br>
+I'm still just training to be a magician. I can't make things disappear yet.
+
+Phoenix:<br>
+W-What?
+
+Trucy:<br>
+Wait one more year! I'll be able to make it disappear then!
+
+Phoenix:<br>
+{{Color|#0070C0|(I'll be sure to be careful when showing evidence to magicians in the future...)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine evidence
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Trucy's Locket
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Inside of locket
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+...So this is Trucy's mother, Thalassa. She's pretty. I can picture her on stage with Zak. Still, she looks like a down-to-earth type, too. I guess Trucy takes after her.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+''After clearing "Mommy" Talk option and selecting "Please, show me!" upon selecting "The professional" Talk option:''
+
+Phoenix:<br>
+I think that's probably enough for today. Sorry to ask you so much all at once like that.
+
+Trucy:<br>
+It's OK! After all, we're family! I just hope you're ready! The {{Color|#E16935|Wright Talent Agency}} opens tomorrow!
+
+Phoenix:<br>
+Wh-What!? B-But are we... representing anyone?
+
+Trucy:<br>
+Me and you... That makes two, Daddy...!
+
+Phoenix:<br>
+I think you need more than that to make an agency. Besides... ...you may be a magician... but I'm no {{Color|#E16935|talent}}!
+
+Trucy:<br>
+Oh, I'm sure there's something you're good at!
+
+Phoenix:<br>
+Well, when you put it that way...
+
+Trucy:<br>
+You mean you don't have any tricks? No old standbys? This will not do! A boy should always have a trick or two in his pocket.
+
+Phoenix:<br>
+OK, OK! I'll think of something.
+
+Trucy:<br>
+That's the spirit! See you bright and early tomorrow, Daddy!
+
+Mr. Hat:<br>
+{{Color|green|Welcome to the team, Daddy-O!}}
+
+Phoenix:<br>
+The team... right.
+
+-----
+
+Phoenix:<br>
+Sometimes when magicians vanish, they leave something behind... That's how Trucy became {{Color|#E16935|Trucy Wright}}... my daughter. To be honest, I was pretty lost those first few days. Thinking back on it, it was a pretty dark time in my life. But Trucy... happy, smiling Trucy... she was my light.
+
+-----
+
+<center>{{Color|green|Seven Years Ago<br>District Court<br>Defendant Lobby No. 2}}</center>
+
+
+Phoenix:<br>
+...Didn't think I'd be back here for a while. I didn't want to have to remember that day.
+
+-----
+
+Judge:<br>
+...Though I deeply regret having to declare a verdict in this way... This trial is over.
+
+Zak:<br>
+Ah, Your Honor?
+
+Judge:<br>
+Y-Yes, Mr. Zak?
+
+Zak:<br>
+There is one thing I wish to make clear. Today, in this courtroom... ...you cannot declare me "guilty".
+
+Judge:<br>
+What are you talking about?
+
+Zak:<br>
+I am talking... about this!
+
+Phoenix:<br>
+M-Mr. Enigmar!!!
+
+Klavier:<br>
+The defendant's escaped! Find him! Quick!
+
+Judge:<br>
+Bailiff! Close all exits from the building! On the double! He must not be allowed to escape!
+
+-----
+
+Phoenix:<br>
+{{Color|#0070C0|(When I came here on that fateful morning, I still had my badge. But now... Like an amputated limb... I can still feel it itching. Where do I start? I don't even have the authority to investigate...)}}
+
+???:<br>
+Hey, you there. Sir! Down on the hands! Floor on your head! Now now now!
+
+Phoenix:<br>
+Wh-Wh-What's the big idea!? My ears...!
+
+???:<br>
+No unauthorized personnel aren't allowed in here!
+
+Phoenix:<br>
+...... But that would mean all unauthorized personnel are allowed.
+
+???:<br>
+Zoooooooooooooooooooink!? ...I just say it like it is sir! And it's usually wrong. Thrown out of the precinct... lost my friends, my girl and even my wallet.
+
+Phoenix:<br>
+...... We've... met before, haven't we? On a case... two years ago?
+
+???:<br>
+No recollection of that, sir!
+
+Phoenix:<br>
+...Huh?
+
+???:<br>
+For me, "working on a case" is always in the present progressive tense, sir! There is no past! There is only now! Sir!
+
+Phoenix:<br>
+OK, OK! You're... the bailiff, right?
+
+Meekins:<br>
+Yes sir! Court Bailiff Mike Meekins at your service, sir!
+
+Phoenix:<br>
+Um... I've asked to meet with the bailiff at this court who let the magician escape.
+
+Meekins:<br>
+Let me try to make this as absolutely clear as possible for you, sir! It was meeeeeeeeeeeee! Sir.
+
+Phoenix:<br>
+B-But... you were a regular police officer once... right?
+
+Meekins:<br>
+...... Sometimes bad things happen to good people, sir.
+
+Phoenix:<br>
+{{Color|#0070C0|(Something tells me it's a long story. Let's not go there.)}} So, you were in charge of security at the time of the "vanishing"...?
+
+Meekins:<br>
+I'm. Dying. Over. Here! Oh! Ohh! It's a hard knock life, sir! Thrown out of the precinct... lost my friends, my girl and even my wallet.
+
+Phoenix:<br>
+{{Color|#0070C0|(Guess I wasn't the only "victim"...)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Courtroom doors
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+I guess this door was officially a prop in Zak Gramarye's last "show". He passed through that lobby door and vanished... but to where? He choreographed that entire fateful trial according to his grand scenario... ...... I hate magicians.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Lobby couch
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+I actually took a nap on that couch once when I was still practicing law. ...Boy, was that a mistake. I never even sit on the lobby sofas now. I never let my clients sit on them, either. It's bad luck.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Plant
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+You know, I think this was the lobby I used for my very first case. This plant has seen me grow from a rookie, to an ace... to a has-been. I hate you, plant. ...Just kidding.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Wall painting
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+I must have seen that painting a thousand times, but I never really looked at it until now. I guess my head was too stuck in the trials... ...I never had time to stop and appreciate art. I have time now. OK. Let's appreciate. ...... Actually, it's pretty lame.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Meekins
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+The last time we met, you were a police officer, right? ...In fact, you're still wearing your uniform.
+
+Meekins:<br>
+Sir I... I wish I didn't have to tell you this... ...but last year, tragedy struck a rising star at the precinct! I lost my case files four times... in three days! They fired me!
+
+Phoenix:<br>
+...That takes real talent, actually. They don't know what they're missing.
+
+Meekins:<br>
+So here I am, sir! Forced to start from square one, a lowly bailiff!
+
+Phoenix:<br>
+But, your uniform...
+
+Meekins:<br>
+...I took it with me as a souvenir the day I was fired!
+
+Phoenix:<br>
+{{Color|#0070C0|(That can't be legal.)}} So... you were the one who let the magician get away that day?
+
+Meekins:<br>
+I'm. Dying. Over. Here! A star rises among the court bailiffs, full of hope! Then... tragedy strikes!
+
+Phoenix:<br>
+Is there anything you can tell me about it? ...About Zak Gramarye's "{{Color|#E16935|disappearance}}"?
+
+Meekins:<br>
+Oh, the humanity!!!!!!
+
+Phoenix:<br>
+...That's enough of that.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The magician's disappearance
+}}
+
+{{NavBox row
+|
+|
+Meekins:<br>
+Why yes, I'd say it was around 2:00 PM when I heard a commotion in court. I opened the door to see what might be amiss. The door slams open! Slam! And some guy's face is right there in front of me! Face!
+
+Phoenix:<br>
+So... you saw someone suspicious coming your way.
+
+Meekins:<br>
+Yes! And I, being a bailiff of little standing... I gave chase! I chased that silk hat all the way down the hall, sir!
+
+Phoenix:<br>
+I have a diagram of the court building here...
+
+Meekins:<br>
+Ah ha! There's Courtroom No. 7. That's where I was, sir! All by myself! Nary a friend to call my own!
+
+Phoenix:<br>
+OK... And which way did Zak Gramarye run after bursting through the courtroom door?
+
+Meekins:<br>
+He went up, like this, and around the corner, like that! So I, with no delay... ...ran after him with no delay! When I turned the corner... ...I saw that magic man run into the defendant lobby! Swiftly, I ran! Following him, I threw myself boldly into the room! Why, I remember it like it was right here! Because it was! Lobby No. 2, sir!
+
+Phoenix:<br>
+You ran into this room...? {{Color|#0070C0|(Hmm. I don't see any place to hide in here...)}}
+
+Meekins:<br>
+Believe it or not, sir, I didn't believe it! Here! In this room! The magician! Gone! Vanished like a puff of smoke! Except there wasn't even any smoke! He was just... gone!
+
+Phoenix:<br>
+...... That's impossible.
+
+Meekins:<br>
+Yes, that! That word! Oh how many times have I said that word! Even the sound of it causes me indescribable pain! ...I'm dying... I'm dying over heeeeeeeeere!
+
+Phoenix:<br>
+O-OK, I won't say it again, promise! But, you have to admit, it's impo... er... difficult to {{Color|#E16935|vanish}} into thin air! Did you search the lobby?
+
+Meekins:<br>
+...... I searched.
+
+Phoenix:<br>
+...... {{Color|#0070C0|(Why the pause...?)}}
+
+Meekins:<br>
+Th-Th-There was n-n-n-nothing here at all. Sir! That's right! Nothing was here! Sir!
+
+Phoenix:<br>
+{{Color|#0070C0|(How can he talk so loud and still be hiding something...?)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The vanishing trick (appears after "The magician's disappearance")
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+So Zak was in this room when he "{{Color|#E16935|vanished}}"...
+
+Meekins:<br>
+Absolutely, sir! I saw him with my own eyes! Eyes! That red silk hat, that flowing cape... ...He ran right in here! Right inside this room!
+
+Phoenix:<br>
+{{Color|#0070C0|(Silk hat, cape... That's Zak alright.)}}
+
+Meekins:<br>
+But, sir, look at the room! There's not a single place to hide! Sir, there was nothing I could do but... nothing, sir!
+
+Phoenix:<br>
+...... What about now? Have any ideas?
+
+Meekins:<br>
+Sir! I-I-I-Ideas about what, exactly, sir, if you don't mind me asking!?
+
+Phoenix:<br>
+You've had quite a bit of time since then. Has nothing occurred to you at all? Do you have any idea what {{Color|#E16935|trick}} he might have used to disappear like that?
+
+Meekins:<br>
+...... ......
+
+<center>'''2 PSYCHE-LOCKS'''</center>
+
+
+Phoenix:<br>
+{{Color|#0070C0|(Psyche-Locks! I should have known... My {{Color|#E16935|magatama}}... one of my most prized possessions, which I got during a certain case... It can show me the {{Color|#E16935|locks}} on people's hearts. And if I can {{Color|#E16935|unlock}} their hearts... ...they'll tell me their {{Color|#E16935|secrets}}! The {{Color|#E16935|magatama}} starts it all. And the {{Color|#E16935|magatama}} ends it!)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Magatama
+}}
+
+{{NavBox row
+|
+|
+<center>'''2 PSYCHE-LOCKS'''</center>
+<center>{{Color|#E16935|-- The Disappearing Trick --}}</center>
+
+Phoenix:<br>
+...OK, Mr. Meekins. What do you know? Spit it out.
+
+Meekins:<br>
+...He-He-Hey! Who-Who-Who... What's with the atmosphere in here all of a sudden!?
+
+Phoenix:<br>
+You know something, and I'm going to find out what. Zak Gramarye vanished from this room... {{Color|#E16935|How'd he do it}}?
+
+Meekins:<br>
+H-H-How, sir? Well, sir, I can't say as I... sir!
+
+Phoenix:<br>
+Why are you so nervous if you aren't hiding something...?
+
+Meekins:<br>
+Well, sir, I, you see, at the time, sir, I was here, and... Listen! It was impossible!!! What could such a little girl possibly do, anyway!?
+
+Phoenix:<br>
+...What did you just say?
+
+Meekins:<br>
+...Nyurk! Sir! Did... I just say something, sir?
+
+Phoenix:<br>
+No, you screamed it through that megaphone of yours. ...There was someone else in the room, wasn't there?
+
+Meekins:<br>
+Sir! I'm going to have to invoke my right to remain in a state of not talking!
+
+Phoenix:<br>
+{{Color|#0070C0|(It's OK, Meekins. You don't have to tell me who Zak's {{Color|#E16935|accomplice}} was.)}} {{color|green|I know who was here in this room that day.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Trucy Enigmar profile
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+''Leads to:''<br>
+"Sir, I, sir, I, sir, I, sir, I siiiiiiiiiiiiiiiiiiiiiiurgle."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present anyone else
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+Phoenix:<br>
+...Well?
+
+Meekins:<br>
+...... Sir, I don't know what to say, sir. Except maybe I didn't need to worry about not saying anything!
+
+Phoenix:<br>
+...Huh?
+
+Meekins:<br>
+Sir, it is my distinct pleasure to say, beyond any shadow of a doubt, sir. ...You're wrong! You're wrong! You're wrooooooooooong!
+
+Phoenix:<br>
+{{Color|#0070C0|(...I wish he'd invoke his right to remain silent now. Still, his little outburst back there should be enough to go on... "What could such a little girl possibly do", was it?)}}
+
+''Leads back to:''<br>
+"I know who was here in this room that day."
+}}
+{{Boxes end}}
+
+Meekins:<br>
+Sir, I, sir, I, sir, I, sir, I siiiiiiiiiiiiiiiiiiiiiiurgle. I've never seen that girl until just the other day.
+
+Phoenix:<br>
+...... Mr. Meekins. I'm not buying it.
+
+Meekins:<br>
+...... ...... ...... ...Sir!
+
+<center>'''1 LOCK BROKEN'''</center>
+
+
+Meekins:<br>
+Sir, that day. She was here, in the room, sir. But he wasn't!!!
+
+Phoenix:<br>
+You mean... you chased her into this room, not him?
+
+Meekins:<br>
+Sir... In my days as a police officer -- literally days -- I learned a thing or two. OK, just one thing. But it was how not to mistake a girl for a 7-foot-tall magician!
+
+Phoenix:<br>
+{{Color|#0070C0|(Seven feet? Zak isn't that tall, is he?)}} You have a point... ...I find it hard to imagine that anyone would mistake a little girl for Zak Gramarye. But, you saw something... ...and therein lies the {{Color|#E16935|trick}}. I think you know what it was, Mr. Meekins! {{color|green|Tell me, does this {{Color|#E16935|trick}} look familiar!?}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present The Amazing Mr. Hat
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+''Leads to:''<br>
+"Tha-Tha-Tha-Tha-Tha-Tha-Tha-Tha-Tha-Tha-Tha-Tha-Tha-Tha"
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present anything else
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+Meekins:<br>
+...My my my.
+
+Phoenix:<br>
+Your your your what?
+
+Meekins:<br>
+I guess ex-attorneys have some tricks up their sleeves, too!
+
+Phoenix:<br>
+...It hardly qualifies as a "trick".
+
+Meekins:<br>
+You might be able to fool little girls with that... ...but you'll never fool little Meekins!
+
+Phoenix:<br>
+{{Color|#0070C0|(Well, I think I put my foot into that one.)}}
+
+''Leads back to:''<br>
+"I think you know what it was, Mr. Meekins!"
+}}
+{{Boxes end}}
+
+Meekins:<br>
+Tha-Tha-Tha-Tha-Tha-Tha-Tha-Tha-Tha-Tha-Tha-Tha-Tha-Tha-Tha-Tha-Tha-Tha-Tha-Tha-Tha-Tha-Tha-Tha-Tha-Tha-Tha-Tha- What's that?
+
+Phoenix:<br>
+That girl's favorite trick, "The Amazing Mr. Hat". She uses it in her show down at the Wonder Bar.
+
+Meekins:<br>
+......
+
+Phoenix:<br>
+Have you been to the Wonder Bar?
+
+Meekins:<br>
+...... So. It wasn't a waking dream, was it, sir?
+
+Phoenix:<br>
+C-Come again?
+
+Meekins:<br>
+That night, on stage, I saw a vision! Except... it wasn't a vision. It was a hat. An Amazing Mr. Hat! He really exists!!
+
+<center>'''1 LOCK BROKEN'''</center>
+<center>{{Color|blue|Unlock Successful}}</center>
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The vanishing trick (after breaking Psyche-Locks)
+}}
+
+{{NavBox row
+|
+|
+Meekins:<br>
+I remember it clearly! Though the details are a little vague. Zak Gramarye exited the courtroom... ...I gave chase and cornered him in the corner room, sir!
+
+-----
+
+Meekins:<br>
+Zak Gramarye! Don't even think you can escape Meekins! Down on your hands! Floor on your head!!! ...... H-Hello?
+
+Trucy:<br>
+Something the matter, mister?
+
+Meekins:<br>
+Er... no. That is... Sir! I'm currently chasing a suspect, sir! Zak Gramarye... Do you know him!?
+
+Trucy:<br>
+Oh, I love Zak Gramarye! His magic is the best! I'm his biggest fan!
+
+Meekins:<br>
+I see... That's why you're wearing that costume you're wearing. Anyway! That very same Zak came into this room!
+
+Trucy:<br>
+But no one's been in here except me...
+
+Meekins:<br>
+...B-But he has to be in here somewhere! Under the sofa! In the trash can! Behind the painting! Under the rug!
+
+-----
+
+Phoenix:<br>
+So... Trucy was his {{Color|#E16935|accomplice}}.
+
+Meekins:<br>
+Imagine my astonished surprise when, one week later... ...I just happen to walk into a bar and see... him!!!
+
+Phoenix:<br>
+Mr. Hat.
+
+Meekins:<br>
+I couldn't believe my own eyes! For a while, I thought it had all been a long dream...
+
+Phoenix:<br>
+{{Color|#0070C0|(A dream that lasted a week!?)}}
+
+Meekins:<br>
+But it wasn't the magician who disappeared... it was Mr. Hat. *sniffle, sniffle*
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The trick vanishes (appears after "The vanishing trick")
+}}
+
+{{NavBox row
+|
+|
+''Leads to:''<br>
+"Though it seems complex, what really happened that day was quite simple."
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Anything
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Any thoughts on this, Mr. Meekins?
+
+Meekins:<br>
+This... This is an honor!!! Sir! I've offered my opinions on plenty of things, even things I knew nothing about! But no one's ever asked for my opinion before!!!
+
+Phoenix:<br>
+Ow. There's no need to shout, really. ...So, no opinion?
+
+Meekins:<br>
+None! I know nothing about that, sir!
+
+Phoenix:<br>
+{{Color|#0070C0|(But I thought... oh, never mind.)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+Though it seems complex, what really happened that day was quite simple. You were standing by the door, and out came Zak. ...But that wasn't all. Another person got in on the act... and she was standing in front of Lobby No. 2. Along with Mr. Hat.
+
+Meekins:<br>
+Ah, and that's the beauty of it, isn't it...?
+
+Phoenix:<br>
+So... ...while you are standing in shock and amazement, the magician rounds the corner... ...and, most likely, runs through the closest door... into Lobby No. 1. This is where you come in. You turn the corner, in rather lukewarm pursuit... ...and at that very moment, Trucy runs into {{Color|#E16935|Lobby No. 2}}! Then, all she has to do is tuck away the Amazing Mr. Hat.
+
+Meekins:<br>
+Sir, I... ...I only lost sight of him for the briefest of moments! Then, I saw that cape! Zak Gramarye's red cape fluttering like a... cape! ...... ...Astounding, sir! All my days of posing queries and making inquiries and chasing quarries... wasted! It was as if I could see them melting away like... ...an ice cream cone left by the side of the road to die!!! Or the scattered remains of a messily eaten chocolate parfait!!!
+
+Phoenix:<br>
+{{Color|#0070C0|(Such sweet sorrows...)}}
+
+-----
+
+Phoenix:<br>
+...I'm sorry. I had no idea how much you'd suffered on account of this case.
+
+Meekins:<br>
+It... It's an honor, sir!!! I've apologized to people many, many times! Sometimes more than once! But this is the first time anyone's ever apologized to meeeeeeeeeeeeee!
+
+Phoenix:<br>
+Actually, about that girl... ...I'm sort of her guardian now.
+
+Meekins:<br>
+Is that so? ...... ...... Sir! You should know that I harbor no ill feelings whatsoever in my harbor!
+
+Phoenix:<br>
+Um, OK...
+
+Meekins:<br>
+I let the defendant escape, that's the stone cold truth! Just another step on my way from singing the blues to wearing the blues! Someday, sir, I'll be standing side-by-side with the great Detective Guamshoooooooooooe!
+
+Phoenix:<br>
+...Erm, Mr. Meekins. This is a free ticket to the show at the Wonder Bar. If you want...
+
+Meekins:<br>
+It... It's an honor, sir!!! Sir! I can't count the number of things I've had taken from me, sir! But no one's ever given me anything for freeeeeeee! Right! I'll see you in court next time then, sir!
+
+Phoenix:<br>
+I look forward to it.
+
+-----
+
+Phoenix:<br>
+All eyes were on Zak Gramarye that day in court... until his mysterious disappearance. Now part of the mystery's been revealed... but the magician remained out of sight. It would be seven years before I met him again...
+
+-----
+
+''Defendant Lobby No. 2''
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The trick vanishes
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Though it seems complex, what really happened that day was quite simple. You were standing by the door, and out came Zak. ...But that wasn't all. Another person got in on the act... and she was standing in front of Lobby No. 2. Along with Mr. Hat.
+
+Meekins:<br>
+Ah, and that's the beauty of it, isn't it...?
+
+Phoenix:<br>
+So... ...while you are standing in shock and amazement, the magician rounds the corner... ...and, most likely, runs through the closest door... into Lobby No. 1. This is where you come in. You turn the corner, in rather lukewarm pursuit... ...and at that very moment, Trucy runs into {{Color|#E16935|Lobby No. 2}}! Then, all she has to do is tuck away the Amazing Mr. Hat.
+
+Meekins:<br>
+Sir, I... ...I only lost sight of him for the briefest of moments! Then, I saw that cape! Zak Gramarye's red cape fluttering like a... cape! ...... ...Astounding, sir! All my days of posing queries and making inquiries and chasing quarries... wasted! It was as if I could see them melting away like... ...an ice cream cone left by the side of the road to die!!! Or the scattered remains of a messily eaten chocolate parfait!!!
+
+Phoenix:<br>
+{{Color|#0070C0|(Such sweet sorrows...)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+<center>{{Color|green|Present Day<br>Borscht Bowl Club}}</center>
+
+
+Kristoph:<br>
+...I'll be taking my leave, now. Still have some work to do back at the office.
+
+Phoenix:<br>
+...Then I guess I'll go back to my piano.
+
+Kristoph:<br>
+To be honest, it's better when you aren't playing. This frigid culinary dungeon almost feels... comfortable. ...Later, then.
+
+Phoenix:<br>
+{{Color|#0070C0|(*sigh*... Two hours left on my shift. Wonder if we'll get any "customers" tonight.)}}
+
+???:<br>
+...Ahem. Do you know who I am?
+
+Phoenix:<br>
+"Who I Am"? No... But if you hum it, I can play it! ...Just kidding, I don't do requests.
+
+???:<br>
+How about a different sort of request? You see... I play cards.
+
+Phoenix:<br>
+Oh... a customer. I was just hoping someone would come in and save me from a night at the keys.
+
+???:<br>
+...I seek a true competition. I have heard the Borscht Bowl Club is the place for this. Now I see the rumor is true.
+
+Phoenix:<br>
+...And this is? A friend of yours?
+
+???:<br>
+Ah! Don't mind me! I'm just your friendly neighborhood newsman!
+
+???:<br>
+...Ah. He will not be playing tonight. When his business is finished, I shall send him home. This competition will be between us. No others.
+
+-----
+
+Phoenix:<br>
+The Wright Talent Agency represents two artists. And I'm number two. I play piano... Well, sort of. It's actually just a front for my real talent... ...which is playing poker. Don't ask me how I got started. I don't remember. But I'm good. Real good. It didn't take long for the rumors to get around... "Go to the Borscht Bowl Club if you want a real game. That guy's never lost"... People don't come to hear me tickle the ivory. They come to watch me play cards. Is this a seedy poker club? No. It's a restaurant. We don't play for high stakes. There's no money involved. But real players carry cash... and they're always thirsty. It's a handy source of income for the club owner.
+
+-----
+
+Phoenix:<br>
+Then, let's compete. I'll take you to the room.
+
+???:<br>
+The Hydeout, yes. But before we go...
+
+Phoenix:<br>
+...Yes?
+
+???:<br>
+Allow me to introduce myself. My name is Shadi Smith.
+
+Brushel:<br>
+Oh, and I'm Brushel! Spark Brushel! News reporter!
+
+Phoenix:<br>
+Oh. I'm...
+
+???:<br>
+No, no, Phoenix Wright.
+
+Phoenix:<br>
+Huh...?
+
+???:<br>
+You must always look a man in the eye when you make your introductions. ...You still do not know who I am?
+
+Phoenix:<br>
+Have we... met? {{Color|#0070C0|(Ah...!)}}
+
+-----
+
+Zak:<br>
+Today, in this courtroom... ...you cannot declare me "guilty".
+
+Judge:<br>
+What are you talking about?
+
+Zak:<br>
+I am talking... about this!
+
+Phoenix:<br>
+M-Mr. Enigmar!!!
+
+Klavier:<br>
+The defendant's escaped! Find him! Quick!
+
+Judge:<br>
+Bailiff! Close all exits from the building! On the double! He must not be allowed to escape!
+
+-----
+
+Phoenix:<br>
+Y-You can't be... But you're...! ...Zak Gramarye!?
+
+Zak:<br>
+Yes... The reincarnation act of the century. Pity I have only an audience of one. ...You.
+
+Phoenix:<br>
+{{Color|#0070C0|(Zak Gramarye!? This must be a bad dream. In a sense, this guy ruined my life.)}}
+
+Zak:<br>
+You there!
+
+Olga:<br>
+...D-Dah?
+
+Zak:<br>
+We will play soon. Ready the room.
+
+Olga:<br>
+Dah... I will be preparing the Hydeout for you.
+
+Phoenix:<br>
+{{tt|Are you really him? THE Zak Gramarye?|Changed from [Are you really him? The Zak Gramarye?] in the original release}}
+
+Zak:<br>
+Now I am Shadi Smith. Remember this.
+
+Phoenix:<br>
+...How many years has it been now? Six?
+
+Zak:<br>
+In exactly three days from now, it will be seven. I caused you much... inconvenience, I fear.
+
+Phoenix:<br>
+Yeah, you could say that.
+
+Zak:<br>
+Is... she well? Trucy, I mean.
+
+Phoenix:<br>
+She's fine. I've got her working already. Hope you don't mind.
+
+Zak:<br>
+I hardly need express my gratitude. But, you have it. ...This is why I have come. That, and to settle a matter of cards.
+
+Phoenix:<br>
+...By which you mean poker? {{Color|#0070C0|(Those eyes! He's serious...)}}
+
+Zak:<br>
+I despise losing above all else. And so, I have decided that I will win tonight. No matter what it takes.
+
+Phoenix:<br>
+{{Color|#0070C0|(I know this guy's type... and they're dangerous. Everything's about the competition. All else is secondary.)}}
+
+Zak:<br>
+...Perhaps we should take this time to talk, before we play. I know you have much to ask me. ...And I, you.
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Juice crate
+}}
+
+{{NavBox row
+|
+|
+Zak:<br>
+This... is grape juice? Is it refreshing?
+
+Phoenix:<br>
+I usually drink too much and it ends up making me thirsty.
+
+Zak:<br>
+...Oh, Mr. Wright. There is something inside that bottle.
+
+Phoenix:<br>
+Huh...? It's my business card.
+
+Zak:<br>
+...... You aren't surprised at all. Perhaps you don't like magic?
+
+Phoenix:<br>
+{{Color|#0070C0|(I sure felt surprised. Maybe I had my poker face on.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Piano
+}}
+
+{{NavBox row
+|
+|
+Zak:<br>
+I must say, it comes as quite a surprise. I never knew you played.
+
+Phoenix:<br>
+I'd do anything else if I could, believe me. Oh yeah, there's something you could help me with. Do you think you could make that piano disappear? ...It'd help out in a lot of ways, really.
+
+Zak:<br>
+...... Wah ha ha ha ha ha ha! You say the funniest things with the straightest face!
+
+Phoenix:<br>
+...People always tell me that. {{Color|#0070C0|(Except I wasn't joking.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Table
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+One of the restaurant tables. This one's the closest to the piano. ...Which makes it the hardest to eat at, I hear. ...On days when I'm playing, that is.
+
+Zak:<br>
+What do you think about the ukulele? The sound is slight, the annoyance, curtailed.
+
+Phoenix:<br>
+A ukulele in a Russian restaurant?
+
+Zak:<br>
+Then, you must go to a Hawaiian restaurant.
+
+Phoenix:<br>
+Hawaiian shirts don't go with my complexion.
+
+Zak:<br>
+Wa ha ha ha ha ha ha! ...I give up.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The meaning of competition
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+We competed that day seven years ago, too.
+
+Zak:<br>
+Ah, yes. ...You must have been surprised. ...Called to the detention center out of the blue.
+
+-----
+
+Two...
+
+One...
+
+...Showdown time.
+
+I... I lost.
+
+It's only a game of poker.
+
+A game I've played for a long time... and only lost twice.
+
+...Who was the first?
+
+The man I "killed"... of course...
+
+-----
+
+Phoenix:<br>
+You choose your defense attorneys by playing poker.
+
+Zak:<br>
+Some are hired, others fired. When you compete, you see a man's {{Color|#E16935|true nature}}. You know what I speak of. ...I know that you do.
+
+Phoenix:<br>
+...Trucy's "{{Color|#E16935|power}}"?
+
+Zak:<br>
+Trucy? She is in a class of her own.
+
+Phoenix:<br>
+{{Color|#0070C0|(For seven years I've played poker here at the Borscht Bowl Club... And I've never lost once. I'm good... but not that good. I win because whenever there's a big game, I bring in Trucy. ...And she sends me {{Color|#E16935|signals}}.)}}
+
+-----
+
+Trucy:<br>
+...Daddy, he's got a good hand. ...You might have a chance if you act quick! Better call him soon.
+
+-----
+
+Phoenix:<br>
+Can you tell me what her {{Color|#E16935|power}} is?
+
+Zak:<br>
+Judging a person's thoughts by reading their reactions is a staple of performance magic. But those of Trucy's line possess far greater skill.
+
+Phoenix:<br>
+...Her "line"?
+
+Zak:<br>
+Recall, you were the second man to whom I've lost.
+
+Phoenix:<br>
+Magnifi Gramarye...
+
+Zak:<br>
+That was the first time I learned of this "{{Color|#E16935|power}}", as you call it.
+
+Phoenix:<br>
+Wait, so you're saying... ...her power is {{Color|#E16935|genetic}}? It's just "in" the Gramarye blood or something?
+
+Zak:<br>
+"Blood"...
+
+<center>'''3 PSYCHE-LOCKS'''</center>
+
+
+Zak:<br>
+I am sorry, but it is not something told lightly to outsiders. And it is nothing you need to know at this time.
+
+Phoenix:<br>
+{{Color|#0070C0|(It's some kind of {{Color|#E16935|Gramarye secret}}, then? Fine...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = About Trucy...
+}}
+
+{{NavBox row
+|
+|
+Zak:<br>
+She's... fifteen this year?
+
+Phoenix:<br>
+She's still trying her best to follow in your footsteps, you know.
+
+Zak:<br>
+I... see. When I planned my disappearing act, it was the thought of her alone that gave me pause.
+
+Phoenix:<br>
+Wait, you were planning on vanishing from the get-go?
+
+Zak:<br>
+Yes, and for that, I must apologize. However... I could not be found guilty that day. Because of this.
+
+Phoenix:<br>
+This...?
+
+Zak:<br>
+A {{Color|#E16935|transferal of rights}}. You see the signature?
+
+Phoenix:<br>
+A transferal...? That's Magnifi Gramarye's signature, isn't it? "I hereby give all rights to the secrets, staging, and performance of my magic... ...to the recipient named below." And the recipient's name... is you... Zak Gramarye.
+
+Zak:<br>
+Yes, it is I.
+
+Phoenix:<br>
+Wait... This page looks torn.
+
+Zak:<br>
+You recall the {{Color|#E16935|diary}}, yes?
+
+-----
+
+Phoenix:<br>
+First... take a close look at this diary. ...Notice that a page has clearly {{Color|#E16935|been ripped out}}! As it just so happens... ...I have here what I believe to be the missing page.
+
+Judge:<br>
+W-Wait. Let me see that!
+
+-----
+
+Phoenix:<br>
+...How could I forget? That scrap of paper lost me my attorney's badge.
+
+Zak:<br>
+This is the {{Color|#E16935|real}} page that was torn from the book. Magnifi gave it to me that night.
+
+Phoenix:<br>
+...You could have told me this earlier. Like, seven years earlier.
+
+Zak:<br>
+Once again, I must apologize. It was all I could do to prepare for my escape from that courtroom.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = {{tt|Transferral of Rights|Changed from [Transferal of rights] in the original release}} (appears after "About Trucy...")
+}}
+
+{{NavBox row
+|
+|
+Zak:<br>
+The greatest of Magnifi Gramarye's illusions are true art. As such, they are well protected... by this document. Only its bearer may perform his illusions on stage.
+
+Phoenix:<br>
+{{Color|#0070C0|(Sounds like a pretty important thing to have if you're his {{Color|#E16935|disciple}}.)}}
+
+Zak:<br>
+As the rightful heir to his art, I, too, wanted a rightful heir.
+
+Phoenix:<br>
+"Rightful"...?
+
+Zak:<br>
+I'm sure you know who I chose as my successor.
+
+Phoenix:<br>
+Your daughter.
+
+Zak:<br>
+That is why I have risked all to come here tonight. ...Brushel.
+
+Brushel:<br>
+Sir! Ah, here you go.
+
+Phoenix:<br>
+What's this...?
+
+Zak:<br>
+A letter passing the rights I have inherited to Trucy. I would have you sign here, as a witness.
+
+Phoenix:<br>
+B-But... I'm not a lawyer anymore. And you need a public notary, besides.
+
+Brushel:<br>
+Ah, I may not look it, but I'm a certified notary!
+
+Phoenix:<br>
+You are...?
+
+Brushel:<br>
+By day, I wear a notary's glasses and hunt for news. Also by day, I wear a reporter's glasses and notarize! When I take off the glasses... I can't see very well.
+
+Zak:<br>
+Your signature, please. This is the first reason I have come here tonight.
+
+{{tt|{{Color|#0070C0|Transferral of Rights added to the Court Record.}}|Changed from [Transferal of Rights added to the Court Record.] in the original release}}
+
+Phoenix:<br>
+Ah... I've finally figured it out. Now I know why you've come out of hiding only now. It's been {{Color|#E16935|seven years}}, you said?
+
+Zak:<br>
+...Precisely.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = {{tt|Transferral of Rights|Changed from [Transferal of rights] in the original release}} (subsequent times)
+}}
+
+{{NavBox row
+|
+|
+Zak:<br>
+The greatest of Magnifi Gramarye's illusions are true art. As such, they are well protected... by this document. Only its bearer may perform his illusions on stage.
+
+Phoenix:<br>
+{{Color|#0070C0|(Sounds like a pretty important thing to have if you're his {{Color|#E16935|disciple}}.)}}
+
+Zak:<br>
+As the rightful heir to his art, I, too, wanted a rightful heir.
+
+Phoenix:<br>
+"Rightful"...?
+
+Zak:<br>
+I'm sure you know who I chose as my successor.
+
+Phoenix:<br>
+Your daughter.
+
+Zak:<br>
+That is why I have risked all to come here tonight.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Seven years (appears after "Transferral of Rights")
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+...There's a law that covers your situation. After seven years, missing persons are considered to be legally "{{Color|#E16935|deceased}}". So, if someone was to vanish from the face of the earth seven years ago... ...they would lose all rights as a "living person" after seven years from that day. Not to mention all of their {{Color|#E16935|possessions}}.
+
+Zak:<br>
+Exactly. Which is why I am here. I risk showing my face in public for the sake of this document. ...Before my {{Color|#E16935|seven years}} are up. You might say, I am securing my daughter's inheritance.
+
+Phoenix:<br>
+But do you really need this document? Wouldn't Trucy inherit your estate automatically?
+
+Zak:<br>
+...Not in this case, I am afraid.
+
+Phoenix:<br>
+"This case"...?
+
+Zak:<br>
+Yes, I received the {{Color|#E16935|performance rights}} from Magnifi Gramarye. However, this was done in secret, without witnesses. Before Magnifi died, two potential successors to his repertoire were named. Myself, Zak Gramarye. And Valant Gramarye. ...Not Trucy.
+
+Phoenix:<br>
+I see. So you do need this document.
+
+Zak:<br>
+I have known Brushel since before I vanished. He is a man I trust. Now, only three know of my "rebirth".
+
+Phoenix:<br>
+...I took the liberty of looking into Trucy's background. And found you had no other close kin.
+
+Zak:<br>
+...It is as you say. ......
+
+Phoenix:<br>
+...... {{Color|#0070C0|(OK... I was kind of hoping he'd say something about the {{Color|#E16935|mother}} at this point.)}}
+
+Zak:<br>
+......
+
+Phoenix:<br>
+{{Color|#0070C0|(I know everyone else, but Trucy's {{Color|#E16935|mother}}... is a mystery.)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Trucy's Locket
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+This person in the photo is Trucy's mother?
+
+Zak:<br>
+...! How did you come by this?
+
+Phoenix:<br>
+Trucy showed it to me. She said her mother was "gone"...
+
+Zak:<br>
+Then, it is so.
+
+Phoenix:<br>
+Huh?
+
+Zak:<br>
+She is gone. What more is there to say?
+
+Phoenix:<br>
+{{Color|#0070C0|(Um... lots?)}}
+
+Brushel:<br>
+Ah, I know, I know!
+
+Phoenix:<br>
+Whoa! You're still here!?
+
+Brushel:<br>
+According to my in-depth research... ..."Trucy's Mother Magnifi Gramarye's {{Color|#E16935|Only Daughter}}!" end quote.
+
+Phoenix:<br>
+Wh-What!? Magnifi's daughter? Is that true, Mr. Zak...?
+
+Zak:<br>
+Brushel! You say too much!
+
+Brushel:<br>
+Urrrrrrrrrrrrrrng! Eh? Eh? What, why am I the bad guy? Why?
+
+Phoenix:<br>
+{{Color|#0070C0|(Zak decked him...)}}
+
+Zak:<br>
+In any case, Mr. Wright, this discussion... is over.
+
+Phoenix:<br>
+{{Color|#0070C0|(Thalassa Gramarye... She's the most mysterious of the whole lot. I need to gather me some more evidence, clearly.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Trucy's Locket (subsequent times)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+This woman is Trucy's mother, yes?
+
+Zak:<br>
+......
+
+Phoenix:<br>
+She said her mother was "gone".
+
+Zak:<br>
+...And it is so. What more is there to say?
+
+Phoenix:<br>
+{{Color|#0070C0|(Thalassa Gramarye... Magnifi Gramarye's only daughter. I need to gather me some more evidence, clearly.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Anything else
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Mr. Zak, could you tell me about this?
+
+Zak:<br>
+...Mr. Wright. We meet for the first time in seven years, and you offer me this? Please.
+
+Phoenix:<br>
+It... wasn't a present. {{Color|#0070C0|(This guy's a hard sell. Probably won't get a rise out of him unless I show him something real interesting.)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine evidence
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Transferal of Rights
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Signature
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Zak's signature. I'm sure he's written it many times, being an ex-star and all. Hmm. I bet there's plenty of people out there who'd kill for a Zak Gramarye autograph.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+''After clearing all Talk options and presenting Trucy's Locket:''
+
+Zak:<br>
+Well, the prelude may have been longer than the main attraction. Shall we begin our game? My {{Color|#E16935|final competition}}?
+
+Phoenix:<br>
+Final...? Why?
+
+Zak:<br>
+As you said, I have come out of hiding today to make this document legally binding. Once that is done, I shall slip once more underground.
+
+Phoenix:<br>
+...Without seeing your daughter?
+
+Zak:<br>
+...... It would be best if I did not. ...Seven years ago, we played. Seven years ago, I lost. I already lost to Magnifi. I do not care to lose to another. And I have heard that you never lose.
+
+Phoenix:<br>
+...It's just a rumor.
+
+Zak:<br>
+Yes... for it is impossible to never lose. Unless one has an ace up one's sleeve.
+
+Phoenix:<br>
+......
+
+Zak:<br>
+As a magician, it causes me no end of irritation. To think a mere lawyer might be out there, pulling the wool over so many eyes.
+
+Phoenix:<br>
+Hey... I just signed your document for you. Maybe you could try lightening up?
+
+Zak:<br>
+That was that. This is this. For my final competition, I will destroy your perfect record, Phoenix Wright. This... will be my final performance. You are warned.
+
+Phoenix:<br>
+{{Color|#0070C0|(This guy is beyond serious... So much for a fun evening of cards.)}}
+
+Zak:<br>
+...Brushel. You may leave.
+
+Brushel:<br>
+Ah, but, it's your last game! I mean, what a scoop...
+
+Zak:<br>
+...... ...I punch, and I punch. But still, it is not enough.
+
+Brushel:<br>
+...... Er, I just remembered a future, er, prior engagement! Toodles, gentlemen! Oh, and nice meeting you, piano man!
+
+Zak:<br>
+...Then let us begin. Dealer!
+
+Olga:<br>
+...Dah?
+
+Zak:<br>
+You will be witness to our competition.
+
+Olga:<br>
+Dah. It is honor for me.
+
+Phoenix:<br>
+...? {{Color|#0070C0|(Why haven't I seen her around here before?)}}
+
+Zak:<br>
+Ah, that reminds me... I saw a familiar face as I entered this restaurant. ...He did not seem to notice me, however.
+
+Phoenix:<br>
+...?
+
+Zak:<br>
+Gavin... I believe was his name.
+
+Phoenix:<br>
+You know him?
+
+Zak:<br>
+After a fashion. ...Listen, Phoenix Wright. One can learn much from a true competition. ...Remember this.
+
+-----
+
+Phoenix:<br>
+The Gramarye "{{Color|#E16935|power}}"... I was close to understanding it, but I needed more. And I knew where to get it. ...Trucy's mother. I'd need to meet that reporter again, that was clear... ...And one other thing. From the moment my "final competition" with Zak began that night... ...a {{Color|#E16935|name}} was running through my head. ...The name of a man now in prison. ...A name Zak Gramarye knew. But how? And why...?
+
+-----
+
+<center>{{Color|green|Present Day<br>Central Prison<br>Solitary Cell 13}}</center>
+
+
+Kristoph:<br>
+Well well, isn't this an unexpected surprise? What errand brings you down to my cramped confines?
+
+Phoenix:<br>
+Gavin...
+
+----
+
+Kristoph:<br>
+Is... this your idea of revenge, Phoenix Wright? Revenge for the events that took away your attorney's badge seven years ago!?
+
+Phoenix:<br>
+My past is like my logic, straight and true. Nothing's changed. All I did was point the finger of justice in the proper direction.
+
+Kristoph:<br>
+... Fine. I'm glad we could have this little tête-à-tête, Wright.
+
+-----
+
+Kristoph:<br>
+...You look well, Phoenix Wright.
+
+Phoenix:<br>
+You, too... Gavin.
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Bookshelf
+}}
+
+{{NavBox row
+|
+|
+Kristoph:<br>
+It's strange, you know? Here I am in solitary, and yet the books keep piling up.
+
+Phoenix:<br>
+Looks like you've got more than books up there.
+
+Kristoph:<br>
+...Ah, yes, my "collection". I've a few friends on the prison staff. They show me a little kindness.
+
+Phoenix:<br>
+{{Color|#0070C0|(...Just a "little"?)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Chair
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+That's some chair. Just looking at it makes me want to take a seat. You'd probably have to add a whole digit to the price of one of my office chairs.
+
+Kristoph:<br>
+In here, a comfortable chair is the most valuable thing in the world. You'd have to add two digits to the price of the standard prison-issue chair for this.
+
+Phoenix:<br>
+{{Color|#0070C0|(...Those prison chairs don't look so bad, either. Maybe I should redecorate.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Nail polish bottle (after clearing "Reason for murder" Talk option)
+}}
+
+{{NavBox row
+|
+|
+Kristoph:<br>
+You're thinking, "What self-respecting man would use nail polish?"
+
+Phoenix:<br>
+Not really. I know appearances are a big thing with you.
+
+Kristoph:<br>
+You know what I say? One cannot live a beautiful life without beautiful nails. First rate, in all things. Accept nothing less.
+
+Phoenix:<br>
+That certainly does look like first rate nail polish. I like the sparkly bottle.
+
+Kristoph:<br>
+It's crystal. If you're so drawn to it, please, have one. It's on me.
+
+{{Color|#0070C0|Nail Polish slipped into pocket.}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Roses
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+{{Color|#0070C0|(Nice roses...)}} You taking care of this one here?
+
+Kristoph:<br>
+Ah, yes, she's surprisingly delicate, you know. Requires careful tending. But, she is my "best friend", as they say.
+
+Phoenix:<br>
+"Best"...? Come on, now I'm starting to feel bad for you.
+
+Kristoph:<br>
+Oh? Of course, she's known to bite if handled roughly.
+
+Phoenix:<br>
+Y-Your rose bites?
+
+Kristoph:<br>
+...... I was speaking of the photo next to the rose. My retriever, Vongole. Cute, but feisty.
+
+Phoenix:<br>
+{{Color|#0070C0|(Every dog has its thorn...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Yellow envelope
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+{{Color|#0070C0|(That envelope's been bothering me since I came in here...)}}
+
+Kristoph:<br>
+It's not nice to peek at other people's mail.
+
+Phoenix:<br>
+...You get mail here in jail?
+
+Kristoph:<br>
+That I do, though they read it first, apparently. Still, I am allowed the pleasure of correspondence. Packages and the like are a different matter, however.
+
+Phoenix:<br>
+{{Color|#0070C0|(Hmm. Looks like sneaking a peek is out of the question.)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Gavin's murder
+}}
+
+{{NavBox row
+|
+|
+Kristoph:<br>
+Life has been full of surprises... for both of us.
+
+Phoenix:<br>
+......
+
+Kristoph:<br>
+I've no doubt you never expected to lose that attorney's badge of yours.
+
+Phoenix:<br>
+And I'll bet you never expected to wind up here. "Shadi Smith"... was the name of the man you killed. Did you know who he really was?
+
+Kristoph:<br>
+Who he was...?
+
+Phoenix:<br>
+Zak Gramarye. You know, the defendant.
+
+Kristoph:<br>
+...... I remember him, of course. But you say Smith was Zak? Impossible.
+
+Phoenix:<br>
+...Don't even try to tell me it was a coincidence.
+
+Kristoph:<br>
+...What did I just say? Life is full of surprises. Don't you think?
+
+Phoenix:<br>
+After that trial, you were arrested and found guilty. But your {{Color|#E16935|motive}} was never made clear. ...A mistake I plan to remedy.
+
+Kristoph:<br>
+...You're not an attorney anymore, Phoenix Wright. What possible conclusion do you think this "investigation" of yours can lead to? I killed a man named "Smith" with a bottle because I am an evil human being. ...Isn't that enough?
+
+Phoenix:<br>
+{{Color|#0070C0|(...Not for me, it isn't. I need to know {{Color|#E16935|why}} you did it, Gavin.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = 7-year-old case
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+You recall that case seven years ago?
+
+Kristoph:<br>
+Ah, yes. The trial where Zak Gramarye pulled his famous {{Color|#E16935|vanishing}} act! My brother won his fair share of praise and adoration for that trial, as I recall. "Genius Prosecutor Reveals Crooked Attorney", was it?
+
+Phoenix:<br>
+...That was when I met you, wasn't it?
+
+Kristoph:<br>
+Was it now.
+
+Phoenix:<br>
+The Bar Association review board voted unanimously for the "strictest punishment". Unanimous... save for one dissenting opinion. Yours.
+
+Kristoph:<br>
+...... It was my brother who was responsible for putting you in that position, after all.
+
+Phoenix:<br>
+For seven years we've been friends... ...and yet, I still don't understand you.
+
+Kristoph:<br>
+But Wright, your "friendship" toward me was never pure. ...You suspected me then as you still do now, don't you?
+
+Phoenix:<br>
+...Honestly, right now, I'm not sure what I think.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Reason for murder (appears after "Gavin's murder")
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+You didn't just brain a guy with a juice bottle for no reason. Tell me {{Color|#E16935|why}} you did it.
+
+Kristoph:<br>
+...Persistent, aren't you?
+
+Phoenix:<br>
+I came here... because I remembered something. The night of our "game"... ...Zak Gramarye mentioned your name, Gavin.
+
+-----
+
+Zak:<br>
+Ah, that reminds me... I saw a familiar face as I entered this restaurant. ...He did not seem to notice me, however.
+
+Phoenix:<br>
+...?
+
+Zak:<br>
+Gavin... I believe was his name.
+
+-----
+
+Phoenix:<br>
+...After that, he was killed. And I asked you to help me. ...Because I remembered your kindness back when everyone had turned on me.
+
+-----
+
+...I seem to be in a bit of trouble.
+
+Something like that.
+
+...Dead. Someone hit him. Hard.
+
+Me? Please. The cops should be here any minute.
+
+I'm in your hands... Should it come to that.
+
+-----
+
+Phoenix:<br>
+...I have to know. Why did you kill Shadi Smith? No... Zak Gramarye!?
+
+Kristoph:<br>
+......
+
+<center>'''5 BLACK PSYCHE-LOCKS'''</center>
+
+
+Phoenix:<br>
+{{Color|#0070C0|(Wh-Whoa! I've never seen Psyche-Locks like these! Dark... Cold... Full of despair... Can I even unlock these things...?)}}
+
+Kristoph:<br>
+Something wrong, Wright?
+
+Phoenix:<br>
+...No. It's nothing.
+
+Kristoph:<br>
+You shouldn't push yourself so hard. Life is to be taken easy, you know. ......
+
+Phoenix:<br>
+{{Color|#0070C0|(...He's doing his nails.)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Anything
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+What do you think about this, Gavin?
+
+Kristoph:<br>
+...I hardly need remind you that I am not a free man. I care little about the outside world. Save advances in chair technology.
+
+Phoenix:<br>
+{{Color|#0070C0|(No information forthcoming there, I guess.)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine evidence
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Nail Polish
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Bottom of bottle
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Hmm... "Ariadoney"... I've heard of that brand. And this must be the brand symbol... It's supposed to be some kind of flower. Wait, no, maybe it's a hand. Wait... on second thought. Is that an eagle? ...... Who makes these things up, anyway? You'd think they'd try for a clearer symbol, at least.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+<center>{{Color|green|Seven Years Ago<br>Drew Studio}}</center>
+
+
+???:<br>
+I... figured you'd come here sooner or later.
+
+Phoenix:<br>
+I decided on sooner. Drew Misham... was it?
+
+Drew:<br>
+...... I... I haven't done anything illegal.
+
+Phoenix:<br>
+...And I didn't come here to whine about past events. I wanted to ask you some questions.
+
+Drew:<br>
+...I suppose you have that right. That day... the entire court descended into chaos. Only you stood still, your eyes calmly watching. I admit, it made quite an impression on me.
+
+Phoenix:<br>
+I'm used to finding myself in outrageous situations.
+
+Drew:<br>
+Phoenix Wright, was it? I'll answer what I can.
+
+Phoenix:<br>
+...... {{Color|#0070C0|(I'm not sure, but... ...it feels like I'm being watched... intensely.)}}
+
+???:<br>
+......
+
+Drew:<br>
+Ah, this is my daughter. Vera, say hello.
+
+Vera:<br>
+......
+
+Phoenix:<br>
+{{Color|#0070C0|(She's gone...)}}
+
+Drew:<br>
+Shall we begin, then?
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Door
+}}
+
+{{NavBox row
+|
+|
+Drew:<br>
+Ah, going home by any chance?
+
+Phoenix:<br>
+Ah, er, no, I was just checking out the door.
+
+Drew:<br>
+...Oh.
+
+Phoenix:<br>
+{{Color|#0070C0|(Good thing I'm far too stubborn to take hints like that.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Drawing
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+What's this painting here...?
+
+Drew:<br>
+Ah, that's one of mine. It's an illustration for a book. It's not on sale, yet, of course. But I thought it might be a good business. As a father, I'd like to be able to put food on my daughter's table.
+
+Phoenix:<br>
+{{Color|#0070C0|(Hmm... Not a feeling I know anything about... At least not yet.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Paint on floor
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Paints are scattered all around. Probably the ones he's currently using. There's something very artistic about a messy room. Not that this is anything compared to my office. ...... I guess that would make my office a "masterpiece".
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Equipment
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+You use these gizmos for painting? They're pretty... elaborate.
+
+Drew:<br>
+Ah, those... Those aren't for painting. They're for analyzing. Paint composition, age... every conceivable angle.
+
+Phoenix:<br>
+{{Color|#0070C0|(...Tools of the {{Color|#E16935|forgery}} trade, I guess.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Desk
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Maybe I'll just sidle on over here for a closer look...
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Nail polish bottle
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+That's a pretty bottle.
+
+Drew:<br>
+Ah, don't touch that, please. I'll get in trouble.
+
+Phoenix:<br>
+...?
+
+Drew:<br>
+It belongs to Vera, you see. She always puts it somewhere she can see it. She looks at it often.
+
+Phoenix:<br>
+{{Color|#0070C0|(There's a light pink fluid inside. Nail polish, I'm guessing.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Photograph
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+This is you and Vera?
+
+Drew:<br>
+Yes... Yes. We took that one quite recently. I know, I'm a painter. Why not paint a portrait instead. ...I've never been that good at people, unfortunately.
+
+Phoenix:<br>
+Ah... right. {{Color|#0070C0|(Shouldn't you practice?)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Red envelope
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+What's this red envelope...?
+
+Drew:<br>
+Ah! Don't touch that! That's, er, it's quite important.
+
+Phoenix:<br>
+{{Color|#0070C0|(The painter's face just changed hue. Guess I'd better behave. Though it's tempting to just grab it...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Smaller frame
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+That's an awfully small frame. What's that inside it? A stamp?
+
+Drew:<br>
+Ah, please don't touch that. I'll get in trouble.
+
+Phoenix:<br>
+...?
+
+Drew:<br>
+That stamp belongs to Vera, you see. She always puts it somewhere she can see it.
+
+Phoenix:<br>
+That's "Zak & Valant"... the Gramaryes, isn't it?
+
+Drew:<br>
+The post office issued that commemorative stamp last year. When the Gramaryes were at the height of their popularity.
+
+Phoenix:<br>
+{{Color|#0070C0|(Not anymore... ...now that one of them has vanished off the face of the Earth.)}}
+
+Drew:<br>
+Vera went to see one of their shows when she was quite small. She's been a dedicated fan ever since. She watched them every time they came on TV... until the end.
+
+Phoenix:<br>
+...I see.
+
+Drew:<br>
+That stamp's quite hard to come by, I hear. ...I still wonder how she got her hands on it.
+
+{{Color|#0070C0|Commemorative Stamp added to the Court Record.}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Smaller frame (subsequent times)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+That's an awfully small frame. There's a commemorative stamp of the Gramaryes inside.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Paint shelf
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Paints and pigments are lined up on the shelves... with some noticeable gaps.
+
+Drew:<br>
+It's embarrassing, but I can't afford all the paints I want. I insist on buying the ones I use with my own money.
+
+Phoenix:<br>
+I can see how you'd want to do that, sure.
+
+Drew:<br>
+Perhaps you've heard that you can make any color... ...as long as you have the three primary colors? Well, it's a lie.
+
+Phoenix:<br>
+{{Color|#0070C0|(...Poor guy.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Stacked paintings
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+These are some finished paintings stacked here. They don't look all that bad, really.
+
+Drew:<br>
+...I'll sell you one for 50 cents.
+
+Phoenix:<br>
+...... That's OK. They look kind of heavy.
+
+Drew:<br>
+...Oh.
+
+Phoenix:<br>
+{{Color|#0070C0|(Maybe he needs to work on his sales technique a bit.)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Mr. Misham
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Judging from this place... you're a painter?
+
+Drew:<br>
+Not, sadly, a profitable one. I've never sold a painting. It's a source of considerable embarrassment. I would be able to get by, were it only me...
+
+Phoenix:<br>
+Your daughter...?
+
+Drew:<br>
+Her mother... grew weary of me and left. I don't want her to grow up needy, Mr. Wright. That is why... I began my other occupation.
+
+Phoenix:<br>
+{{Color|#E16935|Forgeries}}...
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The forgeries
+}}
+
+{{NavBox row
+|
+|
+Drew:<br>
+...Don't look at me with those eyes. I know what it is that I do. More than half of the paintings they bring me are stolen. And who knows what my copies are used for...
+
+Phoenix:<br>
+But... some of your "{{Color|#E16935|works}}" aren't paintings, correct?
+
+Drew:<br>
+You may not believe me when I tell you this... ...but that was my first work outside painting.
+
+Phoenix:<br>
+What...?
+
+Drew:<br>
+...To think it would be used as evidence in a murder trial... I never even imagined the possibility.
+
+Phoenix:<br>
+Then why did you take the job!?
+
+Drew:<br>
+I was... well paid. Very well paid.
+
+Phoenix:<br>
+{{Color|#0070C0|(I think he feels worse about it than I do... The past is hard to escape.)}}
+
+Drew:<br>
+Honestly, the sooner I can put this behind me, the better. With apologies to you, of course.
+
+Phoenix:<br>
+Sorry, but it's not going to be quite so easy. {{Color|#0070C0|(He's trying to forget what he {{Color|#E16935|made}}. Looks like I'll have to remind him.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Magnifi's diary (appears after presenting Notebook Page)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Well then. Ready to tell me about this "{{Color|#E16935|work}}" you did?
+
+Drew:<br>
+...It was unlike anything I had attempted before.
+
+Phoenix:<br>
+I guess it would be a little different from paintings.
+
+Drew:<br>
+That is not what I mean. In all my previous work, it sufficed to create a "copy".
+
+Phoenix:<br>
+...This wasn't a copy?
+
+Drew:<br>
+...The client gave me two things that day. The first was a sample page, as reference. The second, a printed document I can only surmise was written by my client.
+
+Phoenix:<br>
+So you used the real writing as a reference to "reproduce" what the client wrote?
+
+Drew:<br>
+Y-Yes... As I said, it was my first job of that nature.
+
+Phoenix:<br>
+So... ...who was your client?
+
+Drew:<br>
+A-As I said in court, I do not know.
+
+Phoenix:<br>
+...Really? Even for such a suspicious request? If it was me, I'd want to know as much as I could about the requester.
+
+Drew:<br>
+I... I never met them! N-Not personally, I...
+
+<center>'''2 PSYCHE-LOCKS'''</center>
+
+
+Phoenix:<br>
+{{Color|#0070C0|(Ah. A Psyche-Lock. Of course.)}} It seems like you're still hiding something. Something about this "{{Color|#E16935|work}}".
+
+Drew:<br>
+Unnk... Unnh...
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Magatama
+}}
+
+{{NavBox row
+|
+|
+<center>'''2 PSYCHE-LOCKS'''</center>
+<center>{{Color|#E16935|-- You're Hiding Something --}}</center>
+
+Phoenix:<br>
+...Let's hear it, then. What are you hiding from me, Mr. Misham?
+
+Drew:<br>
+I'm sorry, but I really don't know. I never met the client!
+
+Phoenix:<br>
+...... {{Color|#0070C0|(...True, when I asked the {{Color|#E16935|client's name}}... ...there were no Psyche-Locks in sight.)}} ...Regardless, you're hiding something! You have to be, otherwise it wouldn't make any sense.
+
+Drew:<br>
+Hrrrm... Why are you doing this to me...?
+
+Phoenix:<br>
+{{Color|#0070C0|(Well, I've made my stand. No backing down now. So... what's Misham hiding?)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The forger
+}}
+
+{{NavBox row
+|
+|
+''Leads to:''<br>
+"I can pretty much piece together what it is from what you've said."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The sample
+}}
+
+{{NavBox row
+|
+|
+Drew:<br>
+Yes, there was a reference... Why should I hide that?
+
+Phoenix:<br>
+Huh...?
+
+Drew:<br>
+After the trial, I submitted everything to the court. My "work", the sample page, everything. I can give you directions to the court, if you'd like...
+
+Phoenix:<br>
+Th-That's fine. I know where the court is. ...Unless you were just trying to get me to leave.
+
+Drew:<br>
+Ah, sorry. I can sometimes be a little blunt.
+
+''Leads back to:''<br>
+"Well, I've made my stand. No backing down now."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The client
+}}
+
+{{NavBox row
+|
+|
+Drew:<br>
+...Like I said, I never met the client. How could I hide someone I do not know?
+
+Phoenix:<br>
+{{Color|#0070C0|(He did say that, didn't he? And with no Psyche-Locks, either. So... he's not lying about that, I guess.)}}
+
+Drew:<br>
+Ask as many times as you want... My answer's the same. I personally never spoke to the client!
+
+Phoenix:<br>
+You "personally"...?
+
+Drew:<br>
+Ah, er, that is... Ahem.
+
+Phoenix:<br>
+......
+
+''Leads back to:''<br>
+"Well, I've made my stand. No backing down now."
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+I can pretty much piece together what it is from what you've said.
+
+Drew:<br>
+Wh-What is it, then?
+
+Phoenix:<br>
+You told me what you knew about the client... ...and I couldn't see any Psyche-Locks...
+
+Drew:<br>
+...Psycho locks? Is that some sort of asylum security? Or a new hairstyle, perhaps?
+
+Phoenix:<br>
+...But then they did show up, didn't they?
+
+-----
+
+Phoenix:<br>
+...who was your client?
+
+Drew:<br>
+A-As I said in court, I do not know.
+
+Phoenix:<br>
+...Really? Even for such a suspicious request? If it was me, I'd want to know as much as I could about the requester.
+
+Drew:<br>
+I... I never met them! N-Not personally, I...
+
+-----
+
+Phoenix:<br>
+"{{Color|#E16935|Not personally}}"... Those words triggered the Psyche-Lock!
+
+Drew:<br>
+Again with the psycho locks! Now I really must know what they are!
+
+Phoenix:<br>
+So, you didn't meet with the client... ...but someone {{Color|#E16935|else}} did! ...Maybe the {{Color|#E16935|real forger}} behind this "evidence"?
+
+Drew:<br>
+Hrrm... Perhaps I'm hung up on this "lock" business... ...but I'm afraid you've lost me.
+
+<center>'''1 LOCK BROKEN'''</center>
+
+
+Phoenix:<br>
+{{Color|#0070C0|(Yeah, well, I didn't come here to talk about Psyche-Locks.)}} ...As long as I come to the right conclusion, it doesn't matter how I got there.
+
+Drew:<br>
+And your conclusion is...?
+
+Phoenix:<br>
+The real forger behind this wasn't you, Mr. Misham!
+
+Drew:<br>
+P-Poppycock! I don't know what you're talking about. That's my work, I tell you. Made here in my studio! Who else could it have been but me!?
+
+Phoenix:<br>
+...That's the real question, isn't it? If the {{Color|#E16935|forger}} wasn't you... ...then I don't have many other people to choose from. {{color|green|The real forger at Drew Studio is...!}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Vera Misham profile
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+''Leads to:''<br>
+"The real forger..."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present anyone else
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+Phoenix:<br>
+...Well, Mr. Misham!?
+
+Drew:<br>
+...... Sure. Why not?
+
+Phoenix:<br>
+...Huh?
+
+Drew:<br>
+Feel free to accuse them of being a forger. I'll even tell you how to get to the court.
+
+Phoenix:<br>
+...I know how to get to the court. {{Color|#0070C0|(OK... now I'm confused. Who's really making the fakes here...?)}}
+
+''Leads back to:''<br>
+"If the forger wasn't you..."
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+The real {{Color|#E16935|forger}}... ...is your daughter, Vera Misham, isn't it?
+
+Drew:<br>
+Ridiculous! My daughter's only twelve years old, Mr. Wright. I've always been more one for landscapes... not surrealism.
+
+Phoenix:<br>
+{{Color|#0070C0|(Nice comeback... but you're shaking in your boots. I've got you now!)}} The only two people with access to the studio are you... and your daughter. The Psyche-Locks tell me you're not the forger. Which makes your daughter the only possibility.
+
+Drew:<br>
+...Ahem. I feel very much on the verge of going psycho lock myself!!!
+
+<center>'''1 LOCK BROKEN'''</center>
+<center>{{Color|blue|Unlock Successful}}</center>
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Magnifi's diary (after breaking Psyche-Locks)
+}}
+
+{{NavBox row
+|
+|
+Drew:<br>
+I... don't know how you knew, but, you're right. The one who made this page... was my daughter, Vera. Not I. She's only twelve... A genius, you might call her.
+
+Phoenix:<br>
+...A precocious little girl outshining her father. There's been a lot of that going around recently.
+
+Drew:<br>
+I let her play in the studio, and she watched me... ...She taught herself in that way. The drafting tools and analytical devices I bought when they became necessary. They're my little girl's playthings, now.
+
+Phoenix:<br>
+{{Color|#0070C0|(...Ah, do I detect a bit of fatherly pride?)}} So, Vera was the one who made this page. Would she know who the {{Color|#E16935|client}} was, then?
+
+Drew:<br>
+...... Actually, the client came once. Here... to this studio.
+
+Phoenix:<br>
+...What!? Why didn't you say so sooner!?
+
+Drew:<br>
+But their face was covered, and they did not want to talk to me.
+
+Phoenix:<br>
+So... they talked to your daughter?
+
+Drew:<br>
+"I will speak only with the artist," the client told me.
+
+Phoenix:<br>
+{{tt|{{Color|#0070C0|(Then that little girl is the key to our mystery client's true identity!)}}|Changed from [That little girl might know something about him!] in the original release}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Your daughter (appears after "Magnifi's diary")
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+{{Color|#0070C0|(OK, what do I do now...? Maybe I should talk to her father a bit more... Or is it time to turn my attention to Vera?)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk to Vera
+}}
+
+{{NavBox row
+|
+|
+''Leads to:''<br>
+"...Mr. Misham, I have a request."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Save it for later
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+{{Color|#0070C0|(...I suppose there's no sense in rushing things. Let's see if there's any more to get out of Daddy first.)}}
+
+''Leads back to Talk options''
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Notebook Page
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Your "{{Color|#E16935|work}}"... Don't try to pretend you've forgotten.
+
+Drew:<br>
+......
+
+Phoenix:<br>
+Sure, all you did was make a "copy"... ...but that "copy" might have destroyed the life of an innocent man.
+
+Drew:<br>
+......
+
+Phoenix:<br>
+I'm responsible, too. Which is why I have to know. ...And you have to tell me.
+
+Drew:<br>
+I... knew it would be difficult to escape this.
+
+Phoenix:<br>
+Then... let's talk.
+
+Drew:<br>
+......
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Notebook Page (subsequent times)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Your "{{Color|#E16935|work}}"... Don't try to pretend you've forgotten.
+
+Drew:<br>
+......
+
+Phoenix:<br>
+Sure, all you did was make a "copy"... ...but that "copy" might have destroyed the life of an innocent man.
+
+Drew:<br>
+I... knew it would be difficult to escape this.
+
+Phoenix:<br>
+So, Mr. Misham. Tell me about Magnifi's diary.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Anything else
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Mr. Misham, I was wondering if you could tell me about this...
+
+Drew:<br>
+I've... not been in touch with the outside world for some time now. I'm sorry, but that... isn't much of an inspiration to me.
+
+Phoenix:<br>
+{{Color|#0070C0|(...Oh, so now he's the sensitive artist.)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+...Mr. Misham, I have a request.
+
+Drew:<br>
+Let me guess. You'd like to speak with my daughter.
+
+Phoenix:<br>
+...Can I?
+
+Drew:<br>
+...My daughter has never been one to talk to strangers. She's quite shy. Extremely so, actually. ...With only one exception.
+
+Phoenix:<br>
+Which was...?
+
+Drew:<br>
+Oddly enough, it was that {{Color|#E16935|client}}.
+
+Phoenix:<br>
+...!
+
+Drew:<br>
+I left the studio while they talked. I returned when they had finished... and she was laughing! It was the first time I'd seen anything of the sort.
+
+Phoenix:<br>
+...Please, let me speak with her.
+
+Drew:<br>
+...Alright.
+
+Vera:<br>
+......
+
+Phoenix:<br>
+{{Color|#0070C0|(Uh oh... this could be tough.)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Any option (before selecting "Great magicians, aren't they?" upon presenting Commemorative Stamp)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Vera, was it? I... Would you like to have a friendly chat?
+
+Vera:<br>
+......
+
+Phoenix:<br>
+Er... I'm Phoenix Wright, ex-lawyer... and pianist!
+
+Vera:<br>
+......
+
+Phoenix:<br>
+I'm still looking for the keys that say "do re me". Can't find 'em anywhere!
+
+Vera:<br>
+......
+
+Phoenix:<br>
+{{Color|#0070C0|(I'm no good at this. I need something to get through to this girl...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Vera (after selecting "Great magicians, aren't they?" upon presenting Commemorative Stamp)
+}}
+
+{{NavBox row
+|
+|
+Vera:<br>
+I... don't go outside much. I like to paint in here.
+
+Phoenix:<br>
+Why don't you like the outside?
+
+Vera:<br>
+There's bad people out there!
+
+Phoenix:<br>
+Well, true, but there're lots of good people, too.
+
+Drew:<br>
+Actually, I should tell you... ...she was almost kidnapped, once.
+
+Phoenix:<br>
+K-Kidnapped...!?
+
+Drew:<br>
+Since then, she's been... Well, you can see for yourself. She refuses to leave the house.
+
+Phoenix:<br>
+I see... Wait. But that doesn't make sense. She said she went to the Gramarye Museum... ...with you, in fact.
+
+Drew:<br>
+Ah... yes, actually, she was quite insistent on it, much to my surprise. That was the first and last time she expressed such a desire to me.
+
+Vera:<br>
+That person gave me... a good luck charm.
+
+Phoenix:<br>
+A good luck charm?
+
+Vera:<br>
+For when I absolutely had to go outside.
+
+Drew:<br>
+Yes, apparently, she received something... a gift. ...From that client, actually. She won't tell me what it was.
+
+Phoenix:<br>
+...!
+
+Vera:<br>
+Father! I told you to keep that a secret!
+
+Phoenix:<br>
+{{Color|#0070C0|(From that {{Color|#E16935|client}}, huh? This I have to hear about.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The forgeries (after selecting "Great magicians, aren't they?" upon presenting Commemorative Stamp)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+So, your father tells me you're good at painting all sorts of things...?
+
+Vera:<br>
+I really like painting. A lot. Father is always very happy when I paint them exactly the same.
+
+Phoenix:<br>
+So... you did this, too?
+
+Vera:<br>
+Oh! Yes! That was my first job!
+
+Phoenix:<br>
+Your first...?
+
+Vera:<br>
+All I used to do was paint the same thing I saw. ...But this was totally different! The pen slips and the way the writer held the pen, and the pressure on the nib... ...I had to use a microscope and analyze it on the computer!
+
+Phoenix:<br>
+{{Color|#0070C0|(She seems happy. Odd... Her work was the last nail in the Gramarye coffin. I guess no one told her.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Troupe Gramarye Stamp (appears after selecting "Great magicians, aren't they?" upon presenting Commemorative Stamp)
+}}
+
+{{NavBox row
+|
+|
+Vera:<br>
+They're the best in the world!
+
+Phoenix:<br>
+Huh? Oh, you mean Troupe Gramarye? Of course.
+
+Vera:<br>
+Father gave it to me.
+
+Phoenix:<br>
+Your father...? But... I asked him about it. He didn't know how you got it.
+
+Vera:<br>
+Oh... Oh, um, I guess I just took it. Yeah.
+
+Phoenix:<br>
+"Took" it...?
+
+Vera:<br>
+Father got a letter... from that person.
+
+Phoenix:<br>
+That person? You mean, that letter was from the {{Color|#E16935|client}}?
+
+Vera:<br>
+Oh, we talked about the Gramaryes forever that day! ...I'm sure that's why I was sent that stamp. I didn't want to just send it back... so I took it.
+
+Phoenix:<br>
+{{Color|#0070C0|(They're a sneaky one, this {{Color|#E16935|client}}. So they were trying to get on her good side.)}}
+
+{{Color|#0070C0|Commemorative Stamp updated in the Court Record.}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Troupe Gramarye Stamp (subsequent times)
+}}
+
+{{NavBox row
+|
+|
+Vera:<br>
+They're the best in the world!
+
+Phoenix:<br>
+Huh? Oh, you mean Troupe Gramarye? Of course.
+
+Vera:<br>
+Father gave it to me.
+
+Phoenix:<br>
+Your father...? But... I asked him about it. He didn't know how you got it.
+
+Vera:<br>
+Oh... Oh, um, I guess I just took it. Yeah.
+
+Phoenix:<br>
+"Took" it...?
+
+Vera:<br>
+Father got a letter... from that person.
+
+Phoenix:<br>
+That person? You mean, that letter was from the {{Color|#E16935|client}}?
+
+Vera:<br>
+Oh, we talked about the Gramaryes forever that day! ...I'm sure that's why I was sent that stamp. I didn't want to just send it back... so I took it.
+
+Phoenix:<br>
+{{Color|#0070C0|(They're a sneaky one, this {{Color|#E16935|client}}. So they were trying to get on her good side.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The client (appears after "Vera")
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+So... you met the person that asked you to do this job? And... you talked with them?
+
+Vera:<br>
+.....
+
+Phoenix:<br>
+What's this about a "good luck charm" you received?
+
+Vera:<br>
+...... I can't talk about it.
+
+Phoenix:<br>
+Eh...?
+
+Vera:<br>
+If I do, it won't work anymore! ...That's what I was told.
+
+Phoenix:<br>
+Yeah... but I really, really have to know.
+
+Vera:<br>
+......
+
+<center>'''2 PSYCHE-LOCKS'''</center>
+
+
+Phoenix:<br>
+{{Color|#0070C0|(Right. Time to do some psyche-unlocking.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Magatama
+}}
+
+{{NavBox row
+|
+|
+<center>'''2 PSYCHE-LOCKS'''</center>
+<center>{{Color|#E16935|-- The Client --}}</center>
+
+Phoenix:<br>
+You seem to trust this {{Color|#E16935|client}}... Quite a lot, in fact.
+
+Vera:<br>
+......
+
+Phoenix:<br>
+Because they gave you this {{Color|#E16935|stamp}}?
+
+Vera:<br>
+N-No... that's not why. They listened to me. To my problem...
+
+Phoenix:<br>
+{{Color|#0070C0|(The problem... that keeps her inside all the time?)}}
+
+Vera:<br>
+"Don't go outside if you don't want to"... That's what they told me. But... when I absolutely have to go out... ...all I had to do... was use a good luck charm.
+
+Phoenix:<br>
+A good luck charm... that your client gave you?
+
+Vera:<br>
+......
+
+Phoenix:<br>
+I think I know what {{Color|#E16935|your client}} might have given you, actually. {{color|green|Is this your good luck charm...?}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Nail Polish
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+''Leads to:''<br>
+"This... was what they gave you, wasn't it?"
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present anything else
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+Phoenix:<br>
+If this doesn't bring good luck, I don't know what would.
+
+Vera:<br>
+...... I see. Good luck charms are different for different people, I guess.
+
+Phoenix:<br>
+...Hmm? What do you mean?
+
+Vera:<br>
+If you say it's lucky, then it must work for you. That's the beautiful thing about good luck charms...
+
+Phoenix:<br>
+{{Color|#0070C0|(See that innocent smile? Everyone has a different way of breaking the news. That's the beautiful thing about being totally wrong.)}}
+
+''Leads back to:''<br>
+"I think I know what your client might have given you, actually."
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+This... was what they gave you, wasn't it?
+
+Vera:<br>
+Ah...
+
+Phoenix:<br>
+The same bottle's over there on your desk. Your good luck charm... right?
+
+<center>'''1 LOCK BROKEN'''</center>
+
+
+Vera:<br>
+I heard once... Cosmetics were once thought to ward off evil. This... is a magic bottle. It has the power.
+
+Phoenix:<br>
+Ah... Of course it does. {{Color|#0070C0|(I'll just refrain from commenting any more on that one.)}} I think I know who gave you that bottle, actually. The one who asked you to do this "job". {{color|green|Was this the {{Color|#E16935|client}}?}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Kristoph Gavin profile
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+''Leads to:''<br>
+"This man... is a friend of mine. Know him?"
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present anyone else
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+Vera:<br>
+......
+
+Phoenix:<br>
+Vera? Is something wrong?
+
+Vera:<br>
+...I won't tell you. Even if that is the client, I won't.
+
+Phoenix:<br>
+{{Color|#0070C0|(...So you say. But... I know it wasn't the client. I don't see any Psyche-Locks clattering to the floor. *sigh* How could I get that one wrong? The answer is dangling in front of my face!)}}
+
+''Leads back to:''<br>
+"I think I know who gave you that bottle, actually."
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+This man... is a friend of mine. Know him?
+
+Vera:<br>
+...!
+
+Phoenix:<br>
+His name is Kristoph Gavin. ...He's a lawyer, actually.
+
+Vera:<br>
+I... I promised. I promised not to tell!
+
+<center>'''1 LOCK BROKEN'''</center>
+<center>{{Color|blue|Unlock Successful}}</center>
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The client (after breaking Psyche-Locks)
+}}
+
+{{NavBox row
+|
+|
+Vera:<br>
+I'm sorry. I can't talk about the client. I promised. And if I break my promise, the spell won't work!
+
+Phoenix:<br>
+{{Color|#0070C0|(I don't need a name anymore. I've got my answer...)}} You're pretty confident in this charm, then?
+
+Vera:<br>
+...... I think... they might be the Devil.
+
+Phoenix:<br>
+...Huh?
+
+Vera:<br>
+Or maybe... an angel.
+
+Phoenix:<br>
+Wh-What do you mean?
+
+Vera:<br>
+I saw it... Or I think I saw it, when they gave me this. ...I saw the Devil's face.
+
+Phoenix:<br>
+...Are you saying the client's face looked like the Devil's?
+
+Vera:<br>
+No! The client... was gentle... with a gentle smile.
+
+Phoenix:<br>
+So... where'd you see this "Devil" then?
+
+Vera:<br>
+It was so quick... I don't remember well. But... that's when I knew that person wasn't like other people. That's why I believe in my good luck charm.
+
+Phoenix:<br>
+{{Color|#0070C0|(...I'm not sure what this "Devil" she saw was... ...but it's pretty clear that Kristoph Gavin has her "charmed"...)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Commemorative Stamp
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+And then there's this...
+
+Vera:<br>
+...... My stamp...
+
+Phoenix:<br>
+{{Color|#0070C0|(Hey! She spoke! She can talk!)}} Yeah, so this stamp... {{Color|#0070C0|(How can I keep her talking?)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Can I have it?
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Can I have your stamp?
+
+Vera:<br>
+No way! ...It's my favoritest thing in the whole world!
+
+Phoenix:<br>
+Ack, sorry, sorry! I won't take it, promise. {{Color|#0070C0|(Wow, if looks could kill...)}}
+
+''Leads back to Court Record''
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Love the frame!
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+This stamp... It's got a really nice frame.
+
+Vera:<br>
+...... I don't think so. ......
+
+Phoenix:<br>
+{{Color|#0070C0|(Yep, just keep her talking like that. Great job, Wright.)}}
+
+''Leads back to Court Record''
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Great magicians, aren't they?
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Isn't Troupe Gramarye amazing?
+
+Vera:<br>
+Ah...
+
+Phoenix:<br>
+Hmm? Yes?
+
+Vera:<br>
+Oh...
+
+Phoenix:<br>
+I especially like those two, Zak and Valant. I mean they're, uh, just so magical!
+
+Vera:<br>
+Aren't they, aren't they!?
+
+Phoenix:<br>
+Yeah! Whenever I go to one of their shows, I'm like... Whoa! Magic! ...You know?
+
+Vera:<br>
+Me, too! Me, too! I love them! They're so cool! It's like... like magic! Yeah!
+
+Phoenix:<br>
+{{Color|#0070C0|(Alright! She's talking! Not saying much... but it's a start!)}}
+
+Vera:<br>
+...I went and saw them with Father the other day! The opening ceremony at the Gramarye Museum of Magic!
+
+Phoenix:<br>
+The Gramarye M-Museum? They have one of those? {{Color|#0070C0|(I guess it makes sense now that they have their own commemorative stamp...)}} So... have you been to one of their shows?
+
+Vera:<br>
+Just once, when I was little. With Father. The Gramaryes on stage... It was like a dream! Disappearing, reappearing, cutting apart, putting back together... they do it all!
+
+Phoenix:<br>
+Yeah, yeah! Maybe you can keep telling me stuff like this? You know... about Zak and Valant maybe...?
+
+Vera:<br>
+Oh. Oh, sure.
+
+Phoenix:<br>
+{{Color|#0070C0|(Alright! Better get asking before she changes her mind.)}}
+
+''Leads back to Court Record''
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Commemorative Stamp (after selecting "Great magicians, aren't they?")
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+They look pretty incredible in this stamp. I mean... it's like magic!
+
+Vera:<br>
+I know, I know! I love the Gramaryes! They're just so... um... magical!
+
+Phoenix:<br>
+{{Color|#0070C0|(She's talking up a storm now! Better get what I can out of her before the storm passes over...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Anything else
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Um, what do you think about this?
+
+Vera:<br>
+......
+
+Phoenix:<br>
+{{Color|#0070C0|(...I think I just made her nervous. I need something to grab her attention... but what?)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+''After clearing all Talk options:''
+
+Phoenix:<br>
+Well... I think that's all. I'll be leaving now.
+
+Drew:<br>
+...I am sorry for what happened.
+
+Phoenix:<br>
+If you want to apologize, try my client, Zak Gramarye.
+
+Vera:<br>
+Um... Did I... do something bad?
+
+Phoenix:<br>
+...What makes you think that?
+
+Vera:<br>
+Your eyes... they're sad. Very sad.
+
+Phoenix:<br>
+...... I'll put on my smile next time I come, promise. ...I hope to see you smile then, too, Vera.
+
+Vera:<br>
+Oh... OK.
+
+Phoenix:<br>
+...Take care.
+
+-----
+
+Phoenix:<br>
+Thinking back on my first encounter with the young {{Color|#E16935|forger}}... ...I witnessed something of vital importance that day. ...Of course, by the time I realized it... ...it was already too late.
+
+-----
+
+<center>{{Color|green|Seven Years Ago<br>Detention Center<br>Visitor's Room}}</center>
+
+
+Valant:<br>
+What strange sight doth mine eyes behold!
+
+Phoenix:<br>
+Excuse me?
+
+Valant:<br>
+Two men on either side of a single transparent pane... ...yet it seems fickle Fate has switched sides, so to speak! The forger of fakes walks freely. While the innocent languishes within these flexiglass confines.
+
+Phoenix:<br>
+There's been no proof that I {{Color|#E16935|forged}} anything.
+
+Valant:<br>
+Nor proof that I took the life of my dear mentor.
+
+Phoenix:<br>
+......
+
+Valant:<br>
+Yet... these chains cannot hold me for long. The stage awaits! And what, may I ask, awaits you?
+
+Phoenix:<br>
+{{Color|#0070C0|(A little piano in a cold little hole-in-the-wall...)}}
+
+Valant:<br>
+But, since you are here... ...what shall we discuss?
+
+Phoenix:<br>
+{{Color|#0070C0|(The {{Color|#E16935|shooting}} of Magnifi Gramarye, for one... Who pulled that trigger? Valant? Or his partner Zak? His partner vanished before the answer could be found. If I'm going to get any closer to the {{Color|#E16935|truth}}, this is the place to start.)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Security camera
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Smile, you're on candid camera. I just had to say it. Old habits die hard. Maybe I should do a few tricks for the viewers at home.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Security guard
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+That guard keeps stealing glances in this direction. ...And scratching his head. Maybe our resident magician showed him a trick or two.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The fateful trial
+}}
+
+{{NavBox row
+|
+|
+Valant:<br>
+I have to hand it to my partner. He knows how to make an {{Color|#E16935|exit}}. That's talent.
+
+Phoenix:<br>
+Yes. He made my attorney's badge disappear, and he never even touched it.
+
+Valant:<br>
+Glory's spotlight always leaves someone weeping in the shadows... ...yet his very {{Color|#E16935|disappearance}} is itself a revelation.
+
+Phoenix:<br>
+Revealing what?
+
+Valant:<br>
+Zak Gramarye killed Magnifi. It's as good as a signed confession.
+
+Phoenix:<br>
+{{Color|#0070C0|(That's certainly been public opinion's take on it.)}}
+
+Valant:<br>
+I grow tired of my cage. And the time of my release is near. I must go and prepare.
+
+Phoenix:<br>
+Planning on jumping back into the magic right away?
+
+Valant:<br>
+As long as an audience waits with bated breath, there will be Valant. And also...
+
+Phoenix:<br>
+...Yes?
+
+Valant:<br>
+Now that my partner has disappeared, Magnifi's repertoire... is mine. Valant Gramarye has a tradition to uphold.
+
+Phoenix:<br>
+{{Color|#0070C0|(Is that true?)}}
+
+Valant:<br>
+Seen in this light, the trial was quite good to me, verdict or no. And... you can't pay for that kind of publicity.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Blackmail
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+The suspicion on you hasn't lifted entirely, Valant. After all... ...you received one of those {{Color|#E16935|letters}}, too. You were just as obligated to follow Magnifi's instructions as your partner.
+
+Valant:<br>
+...So I was. But only Zak Gramarye {{Color|#E16935|followed them}}. Let us not speak any more of "who shot what". Now that my partner has vanished... the question is moot.
+
+Phoenix:<br>
+I'm more interested in learning something else, actually.
+
+Valant:<br>
+What might that be?
+
+Phoenix:<br>
+I want to know what Magnifi had up his sleeve. How could he coerce you and your partner to kill him?
+
+Valant:<br>
+The "trick" up his "sleeve"? Ah ha ha ha ha...! Perhaps you do not know.
+
+Phoenix:<br>
+Know what?
+
+Valant:<br>
+A great magician never reveals his secrets.
+
+<center>'''4 PSYCHE-LOCKS'''</center>
+
+
+Phoenix:<br>
+{{Color|#0070C0|(...I didn't think it would be that easy.)}}
+
+Valant:<br>
+The audience must remain forever... in the audience. ...Bathing in the reflected glow of the spotlight.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Magatama
+}}
+
+{{NavBox row
+|
+|
+<center>'''4 PSYCHE-LOCKS'''</center>
+<center>{{Color|#E16935|-- The Trick Up His Sleeve --}}</center>
+
+Phoenix:<br>
+{{Color|#0070C0|(I'm flying by the seat of my pants on this one. There must be a path leading from the evidence to the truth... ...And that's what I'm going to find!)}} To ask someone to take a life, even one not long for this world... ...that's asking someone to commit murder.
+
+Valant:<br>
+Yes. Our mentor was fond of dramatic moves... and dramatic finales.
+
+Phoenix:<br>
+...And he got his wish. His life was taken. What "weakness" could be so powerful as to coerce someone into committing murder? My guess is it was a matter of life... or death.
+
+Valant:<br>
+...Care to explain?
+
+Phoenix:<br>
+Your troupe lived in a world of showmanship -- the flashier, the better... ...and flashy so often means {{Color|#E16935|danger}}, doesn't it?
+
+Valant:<br>
+...Let us make this as painless as possible. {{color|green|If you have proof of this "danger"... then show it.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Stage Pistol
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+''Leads to:''<br>
+"...! Why, that's one of ours!"
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present anything else
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+Valant:<br>
+...Ah. And this is your idea of "danger".
+
+Phoenix:<br>
+You don't agree, Mr. Valant?
+
+Valant:<br>
+If you want my opinion, I would say there is something far, far more dangerous. ...And that is you!
+
+Phoenix:<br>
+{{Color|#0070C0|(It's a little early for me to be making mistakes. Think deadly... and what's more deadly than a fatal accident? That could be the source of all the Gramaryes' problems...)}}
+
+''Leads back to:''<br>
+"...Let us make this as painless as possible."
+}}
+{{Boxes end}}
+
+Valant:<br>
+...! Why, that's one of ours!
+
+Phoenix:<br>
+Specially designed for your show, I gather. A single bullet... One shot...
+
+Valant:<br>
+...What are you suggesting!? We are magicians, Mr. Wright. Not murderers!
+
+Phoenix:<br>
+I'm not crying "murder", Mr. Valant. I'm crying something far more tragic... ...An accident.
+
+<center>'''1 LOCK BROKEN'''</center>
+
+
+Valant:<br>
+"Zak & Valant's Quick-Draw Shootem"... ...How long has it been since those shots were last heard?
+
+Phoenix:<br>
+Was the Shootem canceled because someone might get hurt?
+
+Valant:<br>
+...Of course. What other reason could there be?
+
+Phoenix:<br>
+Well, it could have been canceled because someone had already been hurt.
+
+Valant:<br>
+...! Fascinating, my Faustian forging friend. But tell me, what can you prove with a single pistol?
+
+Phoenix:<br>
+Well, tell me what would have happened if there had been an accident. What if one of your bullets took a life on stage?
+
+Valant:<br>
+The performance of magic is not concerned with "what ifs". It is concerned with precision. Precisely whom do you claim we shot!?
+
+Phoenix:<br>
+{{Color|#0070C0|(Looks like I've chosen the right path. Let's just hope he walks it with me.)}} {{color|green|A life was sacrificed so that the show might go on... and this shows who it was!}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Trucy's Locket
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+''Leads to:''<br>
+"But... But that's...!"
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present anything else
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+Valant:<br>
+A word, if I may.
+
+Phoenix:<br>
+Yes?
+
+Valant:<br>
+Does it excite you to know you stand at a critical moment in your quest...?
+
+Phoenix:<br>
+Yeah... it does. Sort of.
+
+Valant:<br>
+Then you'd never make it on stage. You're not fit to be a magician! Give it up.
+
+Phoenix:<br>
+{{Color|#0070C0|(I hadn't actually been considering that as a career option.)}}
+
+Valant:<br>
+I'm sure you'll find something else to while away the time.
+
+Phoenix:<br>
+{{Color|#0070C0|(Like figuring out who that bullet hit...)}}
+
+''Leads back to:''<br>
+"A life was sacrificed so that the show might go on... and this shows who it was!"
+}}
+{{Boxes end}}
+
+Valant:<br>
+But... But that's...!
+
+Phoenix:<br>
+Zak Gramarye's wife... and Trucy's mother. ...Thalassa, I believe was her name.
+
+Valant:<br>
+Ah! Allakazaaaaugh!
+
+<center>'''1 LOCK BROKEN'''</center>
+
+
+Valant:<br>
+Bu-But how can you say this? How can you say she was struck by one of our bullets?
+
+Phoenix:<br>
+{{Color|#0070C0|(Still in denial mode, eh?)}} Thalassa was at the greatest risk of being shot. {{color|green|And this clearly shows just how much danger she was in!}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Commemorative Stamp
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+''Leads to:''<br>
+"Troupe Gramarye's performances were very, very popular."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present anything else
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+Valant:<br>
+...Mr. Wright, I envy you. It appears your chosen profession is far more lenient than mine.
+
+Phoenix:<br>
+What do you mean?
+
+Valant:<br>
+For us magicians, a single misstep can be... fatal.
+
+Phoenix:<br>
+...A single mistake can be fatal for an attorney, too.
+
+Valant:<br>
+Ah, so it can!
+
+Phoenix:<br>
+{{Color|#0070C0|(Thalassa's the key, I can see how her name affects him. But just a name isn't enough. I need to recreate that day in his mind. Starting with {{Color|#E16935|where she stood}}!)}}
+
+''Leads back to:''<br>
+"Thalassa was at the greatest risk of being shot."
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+Troupe Gramarye's performances were very, very popular. So popular, they even made a commemorative stamp at the height of your fame.
+
+Valant:<br>
+We were not merely the "latest craze"... We were an age. A golden age.
+
+Phoenix:<br>
+...It's all here on this stamp. ...There's Thalassa, yes?
+
+Valant:<br>
+Urk...!
+
+Phoenix:<br>
+Trucy's mother is "missing", I hear. ...What happened to her?
+
+Valant:<br>
+I... I don't know!
+
+<center>'''1 LOCK BROKEN'''</center>
+
+
+Phoenix:<br>
+{{Color|#0070C0|(A part of his memory is still locked up...)}}
+
+Valant:<br>
+...There is one thing you're failing to address.
+
+Phoenix:<br>
+What's that?
+
+Valant:<br>
+As you say, our troupe was a world unto itself. If our leader, Magnifi was so inclined, he could hide anything he wished with ease. ...But, Mr. Wright. Then he would have hid a crime... making him an accomplice! ...Not a great foundation for blackmail.
+
+Phoenix:<br>
+...... {{Color|#0070C0|(Valant's got a point. If one of the troupe members died in an accident, and Magnifi covered it up... ...his innocence would come into question.)}}
+
+Valant:<br>
+...Found the right address, Mr. Wright?
+
+Phoenix:<br>
+{{Color|#0070C0|(I'm so close! There has to be something. About how Thalassa's death could affect Zak and Valant's relationship with Magnifi.)}}
+
+Valant:<br>
+I see in your eyes... you still have something to say. How can you possibly prove more than you already have!?
+
+Phoenix:<br>
+I'll prove why Thalassa's accident tied your hands so completely...
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = With evidence
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+{{Color|#0070C0|(...No better proof than the evidence!)}} The accidental death of Zak's wife tied both your hands... {{color|green|And his evidence proves why Magnifi held so much {{Color|#E16935|power}} over you!}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present anything
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+Valant:<br>
+Ha ha ha ha ha ha ha! Were you, by any chance, trying to threaten me?
+
+Phoenix:<br>
+N-No, of course not.
+
+Valant:<br>
+...You'll never make a good blackmail artist. Never!
+
+Phoenix:<br>
+{{Color|#0070C0|(Not a career choice I'd been considering, actually.)}}
+
+Valant:<br>
+Give up your dreams. Work an honest job. That's my advice.
+
+Phoenix:<br>
+{{Color|#0070C0|(...I'd better stop dreaming and get to work here, fast. Magnifi used Thalassa's death as a means to control his disciples. How was that possible if he could be implicated in the cover up? ...Do I really have the evidence to prove this?)}}
+
+''Leads back to:''<br>
+"I see in your eyes... you still have something to say."
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = With a person
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+{{Color|#0070C0|(...It's going to take a little knowledge of the players to crack this one.)}} The accidental death of Zak's wife tied both your hands... {{color|green|And this information proves why Magnifi held so much {{Color|#E16935|power}} over you!}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Thalassa Gramarye profile (after presenting Trucy's Locket in Borscht Bowl Club)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+''Leads to:''<br>
+"It wasn't a question of who shot Thalassa... Thalassa herself was the problem!"
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present anyone else
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+Valant:<br>
+Ha ha ha ha ha ha ha! Were you, by any chance, trying to threaten me?
+
+Phoenix:<br>
+N-No, of course not.
+
+Valant:<br>
+...You'll never make a good blackmail artist. Never!
+
+Phoenix:<br>
+{{Color|#0070C0|(Not a career choice I'd been considering, actually.)}}
+
+Valant:<br>
+Give up your dreams. Work an honest job. That's my advice.
+
+Phoenix:<br>
+{{Color|#0070C0|(The troupe was a tight-knit unit... it's all about the people involved. Their personalities, their histories. {{Color|#E16935|Who}} was Thalassa, really?)}}
+
+''Leads back to:''<br>
+"I see in your eyes... you still have something to say."
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+It wasn't a question of who shot Thalassa... Thalassa herself was the problem!
+
+Valant:<br>
+What... do you mean?
+
+Phoenix:<br>
+She was Zak Gramarye's wife, Trucy's mother... ...and Magnifi Gramarye's {{Color|#E16935|only daughter}}!
+
+Valant:<br>
+Urk...!
+
+Phoenix:<br>
+There was a terrible accident... ...and the two of you killed your mentor's only daughter! If that wasn't the {{Color|#E16935|key}} to Magnifi's power over you, I don't know what was!
+
+Valant:<br>
+It... It was... It was an accident!!!
+
+<center>'''1 LOCK BROKEN'''</center>
+<center>{{Color|blue|Unlock Successful}}</center>
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Blackmail (after breaking Psyche-Locks)
+}}
+
+{{NavBox row
+|
+|
+Valant:<br>
+...There's no proof, none at all!!!
+
+Phoenix:<br>
+But Thalassa went {{Color|#E16935|missing}}... ...and your mentor {{Color|#E16935|blackmailed}} both of his disciples. It doesn't take a genius to put one and one together.
+
+Valant:<br>
+...... Ours was... a complex family.
+
+Phoenix:<br>
+You mean Troupe Gramarye?
+
+Valant:<br>
+The master, Magnifi Gramarye, his only daughter... ...and his two disciples.
+
+Phoenix:<br>
+That does sound like a recipe for disaster, doesn't it?
+
+Valant:<br>
+Do not be tempted into faulty flights of fancy. Yes, there was an accident... ...but that is all it was. An accident. Zak & Valant's tour de force! The guns blaze, the bullets fly... straight toward that beautiful body on stage. And then crash! zing! pow! into everything but her. Now that... is magic. It happened one day when we were practicing. Same trick, with a new twist. And... tragedy. But as for whose bullet stole Thalassa's life... ...we shall never know the answer. Thalassa disappeared from our lives... and Zak was bereft of his wife. Trucy lost her mother... ...and Magnifi, his daughter.
+
+Phoenix:<br>
+...And that led to blackmail, I take it.
+
+Valant:<br>
+It is all part and parcel of the darkness that comes when the curtain falls.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The darkness (appears after "Blackmail")
+}}
+
+{{NavBox row
+|
+|
+''Leads to:''<br>
+"Why did Magnifi Gramarye try to cover up the "accident"...?"
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Anything
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Mr. Valant, could you look at this for me, please?
+
+Valant:<br>
+Hmm. Yes, I accept your challenge. ...Well?
+
+Phoenix:<br>
+Challenge? Huh?
+
+Valant:<br>
+You want me to make it float? Disappear? Or shall I simply eat it?
+
+Phoenix:<br>
+...... I didn't come here to play games, Mr. Valant. Or watch you do tricks.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+Why did Magnifi Gramarye try to cover up the "accident"...? It was his own daughter who died!
+
+Valant:<br>
+All I can say is, it was a critical time for Troupe Gramarye. A passing of the torch from Magnifi to Zak & Valant. We all sacrificed so that it might be a success. Thalassa's death... was the greatest sacrifice of all. Yet... ...even when her life was extinguished, her presence was not.
+
+Phoenix:<br>
+What do you mean?
+
+Valant:<br>
+In time, we, myself and Zak, found we could no longer oppose Magnifi's wishes. Magnifi forced us to perform his art, for his benefit.
+
+Phoenix:<br>
+I see... I guess I can understand. I mean, he did lose his only daughter.
+
+Valant:<br>
+But do you not find cowardice in his actions?
+
+Phoenix:<br>
+Huh...?
+
+Valant:<br>
+To decide to hide the truth of your own daughter's death is one thing... ...but then to hang that death as a guillotine above our heads!?
+
+Phoenix:<br>
+{{Color|#0070C0|(Things were dark behind the scenes in Troupe Gramarye, that's for sure.)}} Does Trucy know...?
+
+Valant:<br>
+She was not told. ...Naturally. Who would want to know that their father might have taken their mother's life?
+
+Phoenix:<br>
+True...
+
+Valant:<br>
+...I had not thought of that accident for a very long time.
+
+Phoenix:<br>
+I'm sorry to dredge up old memories... but this has helped a lot.
+
+Valant:<br>
+Not to find Magnifi's slayer, I should think.
+
+Phoenix:<br>
+...True.
+
+Valant:<br>
+Ah...
+
+Phoenix:<br>
+...?
+
+Valant:<br>
+After that accident... ...there was one who came sniffing, quite persistently.
+
+Phoenix:<br>
+A reporter?
+
+Valant:<br>
+He called himself a "newsman" at the time. Often I spied him lurking about the dressing room, doing his "research".
+
+Phoenix:<br>
+Would you happen to remember his name?
+
+Valant:<br>
+What was his name...? Sorry, I have forgotten. But, in the course of his interviewing, he became quite close to my partner, Zak. I liked him not.
+
+Phoenix:<br>
+I see...
+
+Valant:<br>
+His name... I do not recall. But his scent -- the cloying aroma of mint. ...Yes, whenever he smiled. Which was far too often.
+
+Phoenix:<br>
+I see... Thanks for your help.
+
+Valant:<br>
+...It does no good to interfere with the past, Mr. Wright. You will not uncover answers. Only wounds.
+
+Phoenix:<br>
+...I'm sorry.
+
+-----
+
+Phoenix:<br>
+I had begun to notice a dark curtain hanging over Troupe Gramarye... ...and I began to realize what I had to do. I had to protect Trucy from that darkness. The reporter he mentioned... ...the "{{Color|#E16935|newsman}}". I never learned who that was, at the time. ...Though I've got a pretty good idea who it is now. That smile, and the sickly sweet smell of mint. The last floss-thin thread connecting Zak Gramarye to this world. Sooner or later, I'd have to track him down.
+
+-----
+
+''Detention Center''
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The darkness
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Why did Magnifi Gramarye try to cover up the "accident"...? It was his own daughter who died!
+
+Valant:<br>
+All I can say is, it was a critical time for Troupe Gramarye. A passing of the torch from Magnifi to Zak & Valant. We all sacrificed so that it might be a success. Thalassa's death... was the greatest sacrifice of all. Yet... ...even when her life was extinguished, her presence was not.
+
+Phoenix:<br>
+What do you mean?
+
+Valant:<br>
+In time, we, myself and Zak, found we could no longer oppose Magnifi's wishes. Magnifi forced us to perform his art, for his benefit.
+
+Phoenix:<br>
+I see... I guess I can understand. I mean, he did lose his only daughter.
+
+Valant:<br>
+But do you not find cowardice in his actions?
+
+Phoenix:<br>
+Huh...?
+
+Valant:<br>
+To decide to hide the truth of your own daughter's death is one thing... ...but then to hang that death as a guillotine above our heads!?
+
+Phoenix:<br>
+{{Color|#0070C0|(Things were dark behind the scenes in Troupe Gramarye, that's for sure.)}} Does Trucy know...?
+
+Valant:<br>
+She was not told. ...Naturally. Who would want to know that their father might have taken their mother's life?
+
+Phoenix:<br>
+True...
+
+Valant:<br>
+...I had not thought of that accident for a very long time.
+
+Phoenix:<br>
+I'm sorry to dredge up old memories... but this has helped a lot.
+
+Valant:<br>
+Not to find Magnifi's slayer, I should think.
+
+Phoenix:<br>
+...True.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+<center>{{Color|green|Present Day<br>Drew Studio}}</center>
+
+
+Brushel:<br>
+Eh? Well well well what do we have here?
+
+Phoenix:<br>
+Remember me?
+
+Brushel:<br>
+Of course I remember you! "Journalist Meets Ex-Attorney In Bar", end quote.
+
+Phoenix:<br>
+Can I ask what you're doing here? Mr. Misham was poisoned, and his daughter's...
+
+Brushel:<br>
+Oh, yes, I know. Oh, how I know! Yes. It's caused me no end of grief, to be honest. "Journalist Wishes He'd Tracked Down Case Just A Little Quicker", end quote.
+
+Phoenix:<br>
+Were you on the trail of this case the whole time?
+
+Brushel:<br>
+Zak Gramarye... was a good friend.
+
+Phoenix:<br>
+Zak said something to that effect back at the Borscht Bowl Club.
+
+Brushel:<br>
+What a character, what a man! If a little... No, a lot... No, extremely rough around the edges!
+
+Phoenix:<br>
+Do you think I could ask you a few questions?
+
+Brushel:<br>
+Oh? You serious? I mean, I'm usually the interviewer, not interviewee! "Journalist Asks Questions, Not Other Way Around", end quote.
+
+Phoenix:<br>
+......
+
+Brushel:<br>
+Fine, shoot, I don't care! People have been asking me all sorts of things lately.
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Coffee table
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+...This is where Mr. Misham fell? Never thought our seven-year reunion would be quite like this.
+
+Brushel:<br>
+Wait. You knew Mr. Misham!?
+
+Phoenix:<br>
+...I met him once. In court. It was a... brief meeting, but one I'll remember for the rest of my life.
+
+Brushel:<br>
+Now that's a story right there, that is! I smell a scoop! "Ex-Attorney Now Down-On-His-Luck Pianist Plays Sonata Of Sorrow!" end quote. I'm all ears! Let's have it! Don't hold anything back!
+
+Phoenix:<br>
+...... Could you at least get rid of the "down-on-his-luck" part?
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Door
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+The door outside. Vera might come walking in at any moment... if she wasn't in intensive care. Will she ever come through that door again, I wonder?
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Paintings
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Those three paintings...
+
+Brushel:<br>
+...All Drew's "{{Color|#E16935|works}}", of course. Which is to say, Vera's "{{Color|#E16935|works}}", really. Or, to be more precise, Vera's forgeries of someone else's works. Of course, if you demand utter and total precision... ...... Actually, there's nothing more.
+
+Phoenix:<br>
+{{Color|#0070C0|(I was about to say...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Drafting table
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+A drafting table. Probably for making detailed designs for forgeries.
+
+Brushel:<br>
+You know what I think about that? I'll tell you! Painting should be done freehand... no rules, no restrictions! You really think a line drawn by a ruler's going to "move" anyone? I smell a letter to the editor! "Could You Write An Article With A Ruler?"... end quote! Unless you wanted a ruler to write the address on your blackmail letter straight! That's what I think. You can quote me on it, too.
+
+Phoenix:<br>
+...... {{Color|#0070C0|(You could drop this guy on a deserted island and he wouldn't get bored.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Equipment
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+That's an odd assortment of equipment to find in a painter's studio. Of course, it makes more sense when you know they were making forgeries. I guess that's why they never took visitors here. Wouldn't really want people seeing all this.
+
+Brushel:<br>
+Yes, in fact I was the first human being ever to set foot inside this studio. Er, other than Mr. Misham, of course. Oh, and Vera, too. And, this is assuming that I'm human, of course.
+
+Phoenix:<br>
+{{Color|#0070C0|(...I'm beginning to have my doubts.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Desk
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Let's take a closer look at that desk.
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Desk drawer
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+This envelope's from the {{Color|#E16935|client}} who requested that forgery. Just think, if that had gotten lost in the mail... ...I'd still be wearing my attorney's badge.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Figurine
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Objection.gif]]
+
+Phoenix:<br>
+...I just have to do that when I see this pose. I can't believe it's been seven years... ...I have to stop torturing myself with these things! I know! I'll just pretend it's saying something else. "The post office? Why, it's right over there! Good say, sir!"
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Photograph
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+A picture of a young Mr. Misham and a very young Vera. They're smiling. They look happy. Of course, now Mr. Misham's passed away... ...and Vera's on death's doorstep in the hospital. ...Guess I'll just do what I can... and hope it's enough.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Smaller frame
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+This frame looks even smaller sitting next to that photo. Just the right size for a commemorative stamp, indeed. A commemorative stamp put there by a daughter... that killed her father. Sometimes, life just sucks.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Paint shelves
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Look at all the jars of paints and pigments. Why are there so many jars of the same color?
+
+Brushel:<br>
+My guess is that they're sorted by "age".
+
+Phoenix:<br>
+Age...?
+
+Brushel:<br>
+When you're making a forgery, it's important to match the age of the original, see? Paint composition's changed a lot over the years.
+
+Phoenix:<br>
+Oh... right. Did you learn that in journalism school?
+
+Brushel:<br>
+"Journalist Relies On Writing Skill And Imagination!" end quote.
+
+Phoenix:<br>
+{{Color|#0070C0|(...As long as you don't do news stories by imagination.)}}
+
+Brushel:<br>
+Either that, or they just bought a lot of the same color by mistake.
+
+Phoenix:<br>
+...... {{Color|#0070C0|(I find myself not caring anymore.)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Family of forgers
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+It was tragic what happened to Drew Misham and his daughter.
+
+Brushel:<br>
+{{Color|#E16935|Forgery}} is a serious crime, and they paid the price. You know what really did them in though, don't you?
+
+Phoenix:<br>
+...Yes. A forged diary page.
+
+Brushel:<br>
+The night I "interviewed" him... ...I found out something about Mr. Misham I hadn't known.
+
+Phoenix:<br>
+...What's that?
+
+Brushel:<br>
+You know, he always felt like he was being watched? Every day, for seven years. "Walls Have Ears, Potatoes Have Eyes", end quote.
+
+Phoenix:<br>
+Being watched... you mean, he felt guilty?
+
+Brushel:<br>
+No, no, I'm not talking about "feelings", here.
+
+Phoenix:<br>
+...?
+
+Brushel:<br>
+...You know, I felt watched, too. The whole time I've been on this case, no less! "Journalist Gets Tingling Sensation On Back Of Neck, Freaks Out", end quote.
+
+Phoenix:<br>
+Because... you felt guilty?
+
+Brushel:<br>
+Why would I feel guilty!?
+
+Phoenix:<br>
+{{Color|#0070C0|(You felt like you were being "{{Color|#E16935|watched}}", huh? I wonder what it all means?)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Paranoia (appears after "Family of forgers")
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Drew Misham felt like he was being "{{Color|#E16935|watched}}"... ...and you along with him. You sure it wasn't just nerves?
+
+Brushel:<br>
+Nerves? No, it's nothing so mundane... ...I stopped paying attention to my nerves a long time ago! But I felt it, too! "Journalist Sure He Is Being Watched", end quote. Don't you wonder why Zak Gramarye got rubbed out after seven years... ...right after coming into contact with me!?
+
+Phoenix:<br>
+...!
+
+Brushel:<br>
+He completely {{Color|#E16935|vanishes}} from that courtroom... ...Then, for seven years, he talks to no one. Not a soul! Then, just as the "remaining time" was almost up... ...he contacts me in order to have this made.
+
+Phoenix:<br>
+And then... he dies.
+
+Brushel:<br>
+Starting to put the pieces together, are we!?
+
+Phoenix:<br>
+And... you were being "watched" this whole time?
+
+Brushel:<br>
+Maybe not just me. Maybe you were, too!
+
+Phoenix:<br>
+{{Color|#0070C0|(M-Me...?)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Zak Gramarye
+}}
+
+{{NavBox row
+|
+|
+Brushel:<br>
+I met Zak through that case, actually.
+
+Phoenix:<br>
+You mean the shooting of Magnifi Gramarye?
+
+Brushel:<br>
+No, before that... It's not widely known.
+
+Phoenix:<br>
+You mean... the "accident"? During the Quick-Draw Shootem practice?
+
+Brushel:<br>
+My my my, you're well informed! You should've seen me back then. I'd dug up quite the scoop. I wanted it all. Money, fame, women, a little puppy... all for me! I was younger then, and my days and nights smelled of fresher mint than they do now.
+
+Phoenix:<br>
+Valant Gramarye did mention one particularly "nosy reporter".
+
+Brushel:<br>
+In fact, I was on close speaking terms with Magnifi Gramarye at the time. I knew his daughter, too, of course. Thalassa, was it?
+
+Phoenix:<br>
+Really...
+
+Brushel:<br>
+Then Thalassa disappeared. Quite suddenly, at that. And Magnifi wouldn't say a word about it. Yeah... My evil habit got the better of me. "Journalist Catches Scent Of A Scoop, Goes On Feeding Frenzy"... end quote. I set up a one-on-one interview with Thalassa's husband, see.
+
+Phoenix:<br>
+Zak Gramarye...
+
+Brushel:<br>
+Something strange was in the air over at Troupe Gramarye in those days. The whole screwy mentor-controlling-disciples scene'd started by then, I'm guessing. Thalassa, she was part of it all, right? C'mon, you can tell me, off the record!
+
+Phoenix:<br>
+...Sorry, I don't know.
+
+Brushel:<br>
+...Anyway. I kept prying, and eventually became friends with Zak. Sure, he punched me once or twice. Or five times. But over time, he came to see me as his confidant.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Valant Gramarye
+}}
+
+{{NavBox row
+|
+|
+Brushel:<br>
+He's been waiting this whole time. Seven years, eh?
+
+Phoenix:<br>
+Waiting...?
+
+Brushel:<br>
+For his big comeback, of course! A big "revival of the Magnifi Miracle"... Course it was all a dream.
+
+Phoenix:<br>
+Because of this. ...The {{Color|#E16935|performance rights}}.
+
+Brushel:<br>
+In the absence of any official documents, he was golden. Who's to say the old man didn't give his rights to both Zak and Valant?
+
+Phoenix:<br>
+...So Valant waited until Zak "died". Legally, at least.
+
+Brushel:<br>
+The time finally comes, and Valant's like a kid on Christmas morning!
+
+Phoenix:<br>
+He's getting ready for his show at the Sunshine Coliseum, you know.
+
+Brushel:<br>
+If that document sees the legal light of day... ...it's going to put a bit of a damper on the big show. He's a sorry one, that Valant Gramarye. Lost out to his partner at work... and in love, too.
+
+Phoenix:<br>
+"Love"...?
+
+Brushel:<br>
+...It's the same old story, really. Two disciples, and their mentor's only daughter. What has three sides, and all of 'em pointy? ...A love triangle.
+
+Phoenix:<br>
+Hmm. That is pretty classic.
+
+Brushel:<br>
+When you're in a performing troupe, that's your world. It's like family. ...One with an entire high school's worth of drama, intrigue, and backstabbing.
+
+Phoenix:<br>
+And in the middle of all this, Thalassa has Trucy. ...And then she dies. {{Color|#0070C0|(I need to find out more about this Thalassa...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Thalassa (appears after presenting Trucy's Locket)
+}}
+
+{{NavBox row
+|
+|
+Brushel:<br>
+So... Thalassa married Zak and had Trucy, see. It was her second marriage, actually.
+
+Phoenix:<br>
+You mean she was divorced...? {{Color|#0070C0|(I hadn't heard this one before...)}}
+
+Brushel:<br>
+Not quite. Her late husband was a performer, too. {{tt|Apparently, he died during some gig.|Changed from [He died in an accident on stage.] in the original release}} Tragic, really. They had only been married one year.
+
+Phoenix:<br>
+I didn't know...
+
+Brushel:<br>
+...Ah, but she was a beauty. I still carry a portrait photo of her around, you know. I've known Trucy since she was a little thing, too. ...She got the better deal, really. She's got you for "family", after all.
+
+Phoenix:<br>
+...? What do you mean?
+
+Brushel:<br>
+Just reminiscing, you know. "Thalassa Has Another Child Besides Trucy", end quote.
+
+Phoenix:<br>
+What!? But... But Trucy said she was an only child!
+
+Brushel:<br>
+Ahh, yes. The one she had with her previous husband.
+
+Phoenix:<br>
+Her previous husband...? {{tt|Her first husband who died during a performance?|Changed from [Her first husband who died on stage?] in the original release}}
+
+Brushel:<br>
+Yep. They had themselves a kid. Another orphan, now. That's another one who slipped through the cracks. No idea where they are now.
+
+Phoenix:<br>
+{{Color|#0070C0|(Thalassa had another {{Color|#E16935|child}}...?)}} Do you think I could borrow that photo?
+
+Brushel:<br>
+...Sure. I can be generous on occasion, you know.
+
+{{Color|#0070C0|Thalassa's Portrait added to the Court Record.}}
+
+Phoenix:<br>
+{{Color|#0070C0|(I won't need this locket anymore... Better return it to Trucy before I forget.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Thalassa (subsequent times)
+}}
+
+{{NavBox row
+|
+|
+Brushel:<br>
+So... Thalassa married Zak and had Trucy, see. It was her second marriage, actually.
+
+Phoenix:<br>
+You mean she was divorced...? {{Color|#0070C0|(I hadn't heard this one before...)}}
+
+Brushel:<br>
+Not quite. Her late husband was a performer, too. {{tt|Apparently, he died during some gig.|Changed from [He died in an accident on stage.] in the original release}} Tragic, really. They had only been married one year.
+
+Phoenix:<br>
+I didn't know...
+
+Brushel:<br>
+...Ah, but she was a beauty. I still carry a portrait photo of her around, you know. I've known Trucy since she was a little thing, too. ...She got the better deal, really. She's got you for "family", after all.
+
+Phoenix:<br>
+...? What do you mean?
+
+Brushel:<br>
+Just reminiscing, you know. "Thalassa Has Another Child Besides Trucy", end quote.
+
+Phoenix:<br>
+What!? But... But Trucy said she was an only child!
+
+Brushel:<br>
+Ahh, yes. The one she had with her previous husband.
+
+Phoenix:<br>
+Her previous husband...? {{tt|Her first husband who died during a performance?|Changed from [Her first husband who died on stage?] in the original release}}
+
+Brushel:<br>
+Yep. They had themselves a kid. Another orphan, now. That's another one who slipped through the cracks. No idea where they are now.
+
+Phoenix:<br>
+{{Color|#0070C0|(Thalassa had another {{Color|#E16935|child}}...?)}} Do you think I could borrow that photo?
+
+Brushel:<br>
+...Sure. I can be generous on occasion, you know.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Trucy's Locket
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Mr. Brushel? Do you know this person?
+
+Brushel:<br>
+Do I know that person? Of course! I was friends with Zak, after all... He hit me a few times. Five times, actually. But still! I'd never forget his wife.
+
+Phoenix:<br>
+Thalassa Gramarye... ...Magnifi Gramarye's only daughter. ...Do you think you could tell me more about her?
+
+Brushel:<br>
+...... Well, why the heck not!
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Anything else
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Mr. Brushel, could you take a look at this?
+
+Brushel:<br>
+Ah, I hear you loud and clear! Loud. And. Clear! So... you want me to write an article on that, right? What's the angle!?
+
+Phoenix:<br>
+Actually, no, that's OK. I don't need an article. I was just wondering if you had any thoughts on this.
+
+Brushel:<br>
+I hear you. I. Hear. You! You want me to sniff around for a scoop! Well you've come to the right nose, my friend! ... It's odorless.
+
+Phoenix:<br>
+...Th-Thanks. {{Color|#0070C0|(OK, that was less than informative.)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+''After clearing all Talk options:''
+
+Brushel:<br>
+People and events all get tangled together and get biggerer and biggerer... ...don'tcha think?
+
+Phoenix:<br>
+{{Color|#0070C0|(I was too busy wondering about "biggerer" to listen to what you were saying.)}}
+
+Brushel:<br>
+...Sometimes, you just gotta accept that you won't be able to untangle it all, I think.
+
+Phoenix:<br>
+Maybe so. But still... ...I have to do what I can. And... I have to tell what I find to those who come {{Color|#E16935|next}}.
+
+Brushel:<br>
+"{{Color|#E16935|Next}}" you say?
+
+Phoenix:<br>
+I'm not the one who will close the curtain on this little play. Apparently, that's not my role anymore.
+
+Brushel:<br>
+Magnifi...
+
+Phoenix:<br>
+...?
+
+Brushel:<br>
+I was just wondering what Magnifi would think of all this.
+
+Phoenix:<br>
+What do you mean?
+
+Brushel:<br>
+Haven't you seen it in Trucy? She's got his {{Color|#E16935|power}}.
+
+Phoenix:<br>
+You mean, how I can't lie to Trucy?
+
+Brushel:<br>
+It was the same with Magnifi. And with his daughter... Thalassa.
+
+Phoenix:<br>
+It's a strange thing. You think it's some Gramarye gene?
+
+Brushel:<br>
+Magnifi told me once, back when Zak married Thalassa. He said Zak had good "eyes". But not good like a Gramarye's eyes. Not that good.
+
+Phoenix:<br>
+{{Color|#0070C0|(...I wonder if Zak ever played a game of poker with his wife?)}} Who knows what the "{{Color|#E16935|Gramarye Secret}}" was...?
+
+Brushel:<br>
+Maybe nobody, now that Zak's gone.
+
+Phoenix:<br>
+{{Color|#0070C0|(Zak Gramarye...)}}
+
+-----
+
+Phoenix:<br>
+...The plot had finally begun to reveal itself. It sprouted from a {{Color|#E16935|warp}} in the Gramarye fabric, and grew, swallowing everything... ...wrapping itself around the Gramaryes' "{{Color|#E16935|power}}". A power which passed from Magnifi Gramarye to Thalassa ...to the next generation. And I would once again need to meet... ...the one who bridged it all together.
+
+-----
+
+''Borscht Bowl Club''
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Magatama
+}}
+
+{{NavBox row
+|
+|
+<center>'''3 PSYCHE-LOCKS'''</center>
+<center>{{Color|#E16935|-- The Gramarye Secret --}}</center>
+
+Phoenix:<br>
+I have to know more about this "{{Color|#E16935|power}}" of Trucy's. It's like she can see right into people's minds...! The first time I saw her do it, it blew mine.
+
+Zak:<br>
+And after you were done having your mind blown, you took her to play cards with you.
+
+Phoenix:<br>
+Er... Gotta use the resources at hand, I always say.
+
+Zak:<br>
+Yet, I myself have no such "{{Color|#E16935|power}}".
+
+Phoenix:<br>
+But {{Color|#E16935|Trucy does}}... ...Why's that?
+
+Zak:<br>
+......
+
+Phoenix:<br>
+Maybe Trucy got her "{{Color|#E16935|power}}" from her mother? Thalassa Gramarye...?
+
+Zak:<br>
+I will not speak of that!
+
+Phoenix:<br>
+Thalassa is officially "missing", correct? {{color|green|And I think I know why you don't want to talk about her.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Stage Pistol or Commemorative Stamp
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+''Leads to:''<br>
+"The three of you were a team, once."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present anything else
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+Phoenix:<br>
+Well, Mr. Zak!?
+
+Zak:<br>
+...Let me be frank. It is true I do not wish to talk of her. And now, there is another I could care less about. ...You.
+
+Phoenix:<br>
+Ah.
+
+Zak:<br>
+Take care you do not end up "missing" yourself.
+
+Phoenix:<br>
+{{Color|#0070C0|(For some reason, it's extra scary when magicians threaten me. I'd better rethink my strategy here!)}}
+
+''Leads back to:''<br>
+"Thalassa is officially "missing", correct?"
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+The three of you were a team, once. Not that the entire country doesn't already know this. At your peak, you were the biggest stars around. Yet, there's another story behind the fame. One that not many know. Thalassa lost her life during a rehearsal. ...To you and Valant Gramarye's bullets.
+
+Zak:<br>
+It was an accident! It... It wasn't me! How could I shoot my dear Thalassa!?
+
+Phoenix:<br>
+...I'm sure Valant would say the same thing. Why, it's just like another murder I might mention.
+
+Zak:<br>
+Damn you!
+
+<center>'''1 LOCK BROKEN'''</center>
+
+
+Zak:<br>
+Her eyes... I loved Thalassa's eyes. To think they could read my mind... was frightening. Yet there was a warmth in them that felt... like an embrace. She is dead, and Magnifi Gramarye has joined her.
+
+Phoenix:<br>
+So the only one with her "{{Color|#E16935|power}}" left now... ...is Trucy?
+
+Zak:<br>
+......
+
+Phoenix:<br>
+Mr. Zak...?
+
+Zak:<br>
+I... do not know.
+
+Phoenix:<br>
+{{Color|#0070C0|(I don't need any "{{Color|#E16935|power}}" to see through that one, buddy.)}} So there's someone else. Someone other than Trucy. Someone who inherited Thalassa's "{{Color|#E16935|power}}".
+
+Zak:<br>
+Hah... Hah! How would I know...?
+
+Phoenix:<br>
+{{Color|#0070C0|(My chances are slim. It would take a miracle to learn the truth. Or maybe... one has already occurred.)}} {{color|green|There is someone else with the "power". And I know who...}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Apollo Justice profile
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+''Leads to:''<br>
+"This... This boy?"
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present anyone else
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+Zak:<br>
+Tell me, what do you think the "meaning" of magic is?
+
+Phoenix:<br>
+...Huh?
+
+Zak:<br>
+It is simple. To do magic is to make miracles happen. It is not something an amateur can achieve. Or you, apparently.
+
+Phoenix:<br>
+{{Color|#0070C0|(I don't need to make a miracle if one's already occurred... And I've known it all along. In fact, it would take a "miracle" for me to mess this one up! I know who {{Color|#E16935|the other one with the power}} is!)}}
+
+''Leads back to:''<br>
+"My chances are slim."
+}}
+{{Boxes end}}
+
+Zak:<br>
+This... This boy?
+
+Phoenix:<br>
+His name is... I forget. Something weird.
+
+Zak:<br>
+Who could he be?
+
+Phoenix:<br>
+An attorney.
+
+Zak:<br>
+A-Attorney!?
+
+Phoenix:<br>
+I noticed him when I went to visit a friend's law offices.
+
+Zak:<br>
+...... ...So, what are we to make of this, O Great Ex-Attorney?
+
+Phoenix:<br>
+......
+
+Zak:<br>
+You can show me pictures of strange boys all you like. But you could at least say something like "I'm this boy". I could use a laugh.
+
+Phoenix:<br>
+Perhaps you wouldn't laugh if you knew the facts.
+
+Zak:<br>
+...!
+
+Phoenix:<br>
+This might not be 100% proof, but it's close. There's a link between this boy and Thalassa... Actually, it's more of a "{{Color|#E16935|ring}}".
+
+Zak:<br>
+...A ring?
+
+Phoenix:<br>
+Perhaps this will refresh your memory. {{color|green|I just so happen to have evidence showing this "missing link"!}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Thalassa's Portrait
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+''Leads to:''<br>
+"Actually, I know something."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present anything else
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+Zak:<br>
+Wa ha ha ha ha ha!
+
+Phoenix:<br>
+...Mr. Zak?
+
+Zak:<br>
+This face is your response, Mr. Ex-Attorney. You did say that I wouldn't laugh if I knew the facts, right?
+
+Phoenix:<br>
+Yeah...
+
+Zak:<br>
+Few magicians will tell you they're going to produce a dove, then take off their hat. It's almost more effective to not reveal your hand in advance, Mr. Wright.
+
+Phoenix:<br>
+{{Color|#0070C0|(Which I've just done, clearly. The question is, do I have a trump card in here somewhere? Think, Wright, think!)}}
+
+''Leads back to:''<br>
+"This might not be 100% proof, but it's close."
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+Actually, I know something. Your marriage to Thalassa was her second.
+
+Zak:<br>
+How did you know this!?
+
+Phoenix:<br>
+Her first husband... He died a year after they were wed, yes?
+
+Zak:<br>
+...... He was a performer. They met when he joined us Gramaryes as a guest in our show. After Thalassa wed him, she left the Troupe for a while. ...... And you say she had a child then...?
+
+Phoenix:<br>
+I have a photograph of her here. I couldn't help notice what she was wearing when I first saw this. Those bracelets stand out.
+
+Zak:<br>
+They are a Gramarye family heirloom.
+
+Phoenix:<br>
+This boy... ...wears a bracelet just like the ones in this picture.
+
+Zak:<br>
+What...!? So... that's why!
+
+Phoenix:<br>
+Why what, Mr. Zak?
+
+Zak:<br>
+I took this photograph of Thalassa before she left us. When she returned... ...she wore only one {{Color|#E16935|bracelet}}.
+
+Phoenix:<br>
+I bet I know where that other one went.
+
+Zak:<br>
+She gave it to this boy. ...Her son.
+
+<center>'''2 LOCKS BROKEN'''</center>
+<center>{{Color|blue|Unlock Successful}}</center>
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The Gramarye's Secret (after breaking Psyche-Locks)
+}}
+
+{{NavBox row
+|
+|
+Zak:<br>
+This strange "{{Color|#E16935|power}}"... I myself do not know from where it comes. Yet, the fact is that it is passed down the Gramarye line. It runs in their veins.
+
+Phoenix:<br>
+What... is it?
+
+Zak:<br>
+I asked her... Thalassa, once. This is what she told me. Her power responds to "{{Color|#E16935|tension}}" in others.
+
+Phoenix:<br>
+Tension...?
+
+Zak:<br>
+If she were to face a person, and they became tense, even slightly... ...then she would know, no matter how hard they tried to hide it from her.
+
+Phoenix:<br>
+So, she could "see" it?
+
+Zak:<br>
+Not quite. This is the strangest part of it all. She wouldn't realize that she was subconsciously detecting this tension... ...without the use of a particular "{{Color|#E16935|object}}", or, in her case, "{{Color|#E16935|objects}}".
+
+Phoenix:<br>
+Objects...? Wait... were they something she wore?
+
+Zak:<br>
+Yes. Her {{Color|#E16935|bracelets}}.
+
+Phoenix:<br>
+{{Color|#0070C0|(I admit the first time I saw one of those, I felt there was more to it than just fashion. But what kind of power could a bracelet have...?)}}
+
+Zak:<br>
+...I have made a decision. I will tell you all I know. Consider it a gift.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Trucy and Apollo (appears after "The Gramarye's Secret")
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Well, I hardly need you to tell me at this point, but those two...
+
+Zak:<br>
+...Are brother and sister, yes. And the brother, too, has this "{{Color|#E16935|power}}" of theirs.
+
+Phoenix:<br>
+So Trucy has an older brother... I wonder what will come of that.
+
+Zak:<br>
+...Mr. Wright. Tonight, after our game is done... ...I will return to a life of hiding.
+
+Phoenix:<br>
+......
+
+Zak:<br>
+I would not see her live her life without knowing...
+
+Phoenix:<br>
+I understand. I'll tell the two of them when the time is right.
+
+Zak:<br>
+I... am in your debt. Once again.
+
+Phoenix:<br>
+No kidding. What I want to know is how all this got to be so messed up...
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The bracelets (appears after "The Gramarye's Secret")
+}}
+
+{{NavBox row
+|
+|
+Zak:<br>
+Those bracelets are made of a special alloy... ...It is said to expand and shrink, very slightly, in response to body warmth.
+
+Phoenix:<br>
+So they're temperature sensitive or something?
+
+Zak:<br>
+Yes. This is how they can shrink to the {{Color|#E16935|exact}} size of their wearer's wrist!
+
+Phoenix:<br>
+...And this has something to do with the "{{Color|#E16935|power}}"?
+
+Zak:<br>
+What have I told you? The Gramarye "{{Color|#E16935|power}}" reacts to {{Color|#E16935|tension}} in others. When a Gramarye senses tension, they, too, become tense. And this tension translates into minute contractions of the muscles. So minute, they cannot sense it on their own.
+
+Phoenix:<br>
+Their muscles? Oh, so that's what the bracelets are for!
+
+Zak:<br>
+With a bracelet on, one can sense these contractions. Because the bracelet is always a perfect fit.
+
+Phoenix:<br>
+...So when the person they're watching gets tense... ...the bracelet feels tighter on their wrist!
+
+Zak:<br>
+Precisely.
+
+Phoenix:<br>
+But that alone doesn't really count as mind reading.
+
+Zak:<br>
+I believe I understand how the process works from there. It's a simple question of "{{Color|#E16935|eyesight}}".
+
+Phoenix:<br>
+Eyesight...? {{Color|#0070C0|(I guess that sounds simple enough...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Eyesight (appears after "The Gramarye's Secret")
+}}
+
+{{NavBox row
+|
+|
+Zak:<br>
+Have you ever heard of "kinetic vision"?
+
+Phoenix:<br>
+Something about the ability to see moving objects with full clarity, right? I've heard of it before. They say athletes can see a moving ball like it was stopped... if they focus.
+
+Zak:<br>
+Oh, but it's not confined to sports alone. It all relies on the ability to "focus". When we focus, we can see many things... ...The faintest twitch of the face... and the meaning that lies behind it.
+
+Phoenix:<br>
+...!
+
+Zak:<br>
+Therein lies one of the secrets of magic. One must know the mind of a crowd before one may distract it.
+
+Phoenix:<br>
+So, basically, what you're saying is... ...the Gramaryes can {{Color|#E16935|see really well}}?
+
+Zak:<br>
+For them, seeing is more than believing. It is knowing. Their "power" relies on eyesight combined with exceptional focus.
+
+Phoenix:<br>
+Things are starting to come into focus for me, too.
+
+Zak:<br>
+Of course, it is difficult to maintain such levels of focus for any length of time. But, what if someone could tell you when to focus?
+
+Phoenix:<br>
+Or some-"thing"!
+
+Zak:<br>
+...Precisely.
+
+Phoenix:<br>
+But wait. Trucy doesn't have any bracelets.
+
+Zak:<br>
+You are talking about poker, yes? The timing of when to focus is so elementary, she probably does it without thinking.
+
+Phoenix:<br>
+...!
+
+Zak:<br>
+I doubt Trucy herself has realized this.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+''After clearing all Talk options:''
+
+Zak:<br>
+...That is all I know of things Gramarye.
+
+Phoenix:<br>
+Thank you, Mr. Zak.
+
+Zak:<br>
+If this boy's bracelet is the real thing, then he will use it before long. Thereby awakening his {{Color|#E16935|power}}.
+
+Phoenix:<br>
+...I'll keep that in mind. Well, shall we play a game?
+
+Zak:<br>
+Ah... I've said so much. Let me say one more thing. ...I will tell you of that night.
+
+Phoenix:<br>
+"That night"...?
+
+Zak:<br>
+The night my mentor, Magnifi Gramarye, passed from this world to the next.
+
+Phoenix:<br>
+...!
+
+Zak:<br>
+There were two pistols, and two letters sent. This... was Magnifi's "test".
+
+Phoenix:<br>
+A test?
+
+Zak:<br>
+In his last years, Magnifi Gramarye worked us to the bone... No. To the pain. But that night, I could not shoot him. ...So I shot the {{Color|#E16935|clown's forehead}} instead. This, it seems, was the correct "answer".
+
+-----
+
+Magnifi:<br>
+...Take this. I give my art to you, Zak.
+
+Zak:<br>
+What...?
+
+Magnifi:<br>
+It is thanks for playing along with my "show". You shot well tonight, Zak. Though I would not have minded dying by your hand.
+
+Zak:<br>
+How could I shoot you? ...You're my mentor.
+
+Magnifi:<br>
+Bah! I thought you might say that.
+
+Zak:<br>
+...If I went home without shooting anything... ...what would you have done then?
+
+Magnifi:<br>
+Then, of course, I would have given Valant his chance.
+
+Zak:<br>
+And if I had shot you in the forehead instead?
+
+Magnifi:<br>
+Then it would be over. If you or Valant were to shoot me in the head... ...then I to the darkness would go, and my art with me. A fitting end, don't you think?
+
+Zak:<br>
+Ah...
+
+Magnifi:<br>
+Yet this ending, too, gives me no cause for regret. I thank you, Zak. And... I am sorry. I have done much that was wrong in my day.
+
+-----
+
+Phoenix:<br>
+It seems to me that Magnifi wanted you to be his successor all along. That's why the time he gave you was earlier than Valant's.
+
+Zak:<br>
+...Perhaps. But it is not something we will ever know for sure now. I wonder... What is Valant up to these days?
+
+Phoenix:<br>
+...Waiting for you to "die". If {{Color|#E16935|seven years}} pass like this, the performance rights go to him.
+
+Zak:<br>
+...Ahh. And now here I am... and his dream is ended.
+
+Phoenix:<br>
+It's worse than that, actually. Public opinion's a fickle thing, you know?
+
+Zak:<br>
+What...? You don't mean to tell me they've put the blame for our mentor's death on... him?
+
+Phoenix:<br>
+The trial ended when you vanished, Mr. Zak. There were even rumors that Valant had helped you pull it off.
+
+Zak:<br>
+But that's madness! ...... Well. It seems that before I can once again disappear from this world... ...I have one more act to perform.
+
+Phoenix:<br>
+...?
+
+Zak:<br>
+...Isn't it odd that sorting out my life should prove so complicated... ...even though I'm "dead"?
+
+-----
+
+Phoenix:<br>
+...That night, Zak Gramarye was killed. He died as "Shadi Smith", a mysterious traveler with a secret past. But he left one thing behind before he parted... This. His "confession". ...To use as I saw fit. ...Of course, he'd killed no one. This was his way of tying up loose ends with his old partner, Valant Gramarye.
+
+{{Color|#0070C0|Zak's Confession added to the Court Record.}}
+
+-----
+
+<center>{{Color|green|Present Day<br>Sunshine Coliseum}}</center>
+
+
+Valant:<br>
+Well, this is a blast from the distant past.
+
+Phoenix:<br>
+Long time no see, Mr. Valant.
+
+Valant:<br>
+Seven years, has it been? Frankly, I didn't think I'd ever see you again.
+
+Phoenix:<br>
+Actually, I came because there's something I want to ask you.
+
+Valant:<br>
+...I've spoken to the press. I've nothing more to say.
+
+Phoenix:<br>
+I've spoken to a lot of people myself... and come to some conclusions. But then I realized... ...I needed to hear it from you.
+
+Valant:<br>
+......
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Blue Badger
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+A man in a costume is handing out balloons to the kids. ...It's nice to know kids still like balloons, somehow.
+
+Valant:<br>
+They're a favorite of mine. Balloon-sellers, that is. I would have them join me on the big stage. They could hand out balloons to the children in the audience!
+
+Phoenix:<br>
+Wouldn't all those balloons get in the way of seeing your show?
+
+Valant:<br>
+...Bravo. The possibility had not even occurred to me.
+
+Phoenix:<br>
+{{Color|#0070C0|(Phoenix Wright, Entertainment Consultant.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Coliseum building
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+The "Sunshine Coliseum", was it? I'm not sure it actually qualifies as a "coliseum", but it's a great forum.
+
+Valant:<br>
+Yes, it is a favorite of mine. I have always been fond of sunshine. Speaking of which, have you heard what happened here recently?
+
+Phoenix:<br>
+Oh, yeah, something about something going on during some concert?
+
+Valant:<br>
+...Exactamundo! I see no reason to hide the fact that I, too, was involved in that case.
+
+Phoenix:<br>
+Well, that's something. Did you help solve it?
+
+Valant:<br>
+Hah! What do you take me for? No, I merely served to deepen the mystery.
+
+Phoenix:<br>
+...That's obstruction... of justice.
+
+Valant:<br>
+I'm a magician! It's my sworn duty to create mystery whenever possible.
+
+Phoenix:<br>
+{{Color|#0070C0|(*sigh*)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Hot air balloon
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+I don't think I've ever seen a hot-air balloon so close.
+
+Valant:<br>
+It's a favorite of mine. I've often thought of how to use it in one of my shows. Perhaps for the climax of "Valant's Quick-Draw Shootem Returns". I stand on stage, I shoot, and the hot-air balloon is pierced! It explodes! ...What do you think? Thrilling, yes?
+
+Phoenix:<br>
+A little, I guess. But no one inside the coliseum would be able to see it.
+
+Valant:<br>
+...Bravo. It took me four days of planning to realize that.
+
+Phoenix:<br>
+{{Color|#0070C0|(*sigh*)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Signboard
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+That sure is a big sign.
+
+Valant:<br>
+Yes, it's a favorite of mine. Impressive, isn't it? I considered using it for one wall of my house when the show's over.
+
+Phoenix:<br>
+Wow, your house is that big!?
+
+Valant:<br>
+Actually, as fate would have it, I currently live in a one-room apartment. But following the wild success of my show, I intend to build a luxurious mansion. I was torn over just how big to make it. Until that sign whispered the answer to me.
+
+Phoenix:<br>
+That's... really beautiful.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Magnifi Gramarye
+}}
+
+{{NavBox row
+|
+|
+Valant:<br>
+I have walked a difficult road these past seven years.
+
+Phoenix:<br>
+Because you couldn't perform Magnifi's repertoire?
+
+Valant:<br>
+Do not be deceived! Valant's skill is the "real deal". I do not require my mentor's hand-me-downs. No, it was my partner who slowed me on my way.
+
+Phoenix:<br>
+Zak Gramarye...
+
+Valant:<br>
+...His rather well-performed disappearing act seven years ago was the end. ...Or so I thought.
+
+Phoenix:<br>
+"Zak Gramarye murdered our mentor, and fled to escape punishment for his crime." You said something to that effect seven years ago, didn't you?
+
+Valant:<br>
+I remember it as if 'twere only yesterday. Yet, that was not the way of it, in the end. For while he vanished, the suspicions upon my own person never did! "His partner Zak vanished to protect him..." That's what those thieving magpies of a press said!
+
+Phoenix:<br>
+I had no idea.
+
+Valant:<br>
+Yet that very same press comes to me now, feigning interest. They cover the greatest magic show in history as if it were a vaudevillian distraction! And here must I stand, smiling at them all. What am I, if not a player in some fiendish farce!?
+
+Phoenix:<br>
+Might I suggest it's because you never made it clear what happened? Magnifi's death is still a mystery to this day. ...Which is why I came here to get the answer from you.
+
+Valant:<br>
+......
+
+<center>'''2 PSYCHE-LOCKS'''</center>
+
+
+Phoenix:<br>
+{{Color|#0070C0|(...I knew I'd be seeing these sooner or later.)}}
+
+Valant:<br>
+The audience has no business stepping upon the stage. They must be content to sit and stare at the spotlight.
+
+Phoenix:<br>
+{{Color|#0070C0|(That sounds an awful lot like something I heard seven years ago...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Magatama
+}}
+
+{{NavBox row
+|
+|
+<center>'''2 PSYCHE-LOCKS'''</center>
+<center>{{Color|#E16935|-- Magnifi's Death --}}</center>
+
+Valant:<br>
+...Ask what you will, you'll get nothing from me.
+
+Phoenix:<br>
+I'm as much a part of this affair as you are now. I have to know what happened.
+
+Valant:<br>
+For seven long years, I have endured... ...Now, finally, the curtain lifts on my new golden age! All the miracles of our troupe, within my grasp!
+
+Phoenix:<br>
+{{Color|#0070C0|(Sorry to do this, Valant... But right now, I need answers. I think I'll start... by dropping a bomb. That should shake things up.)}} Valant... I wouldn't be so sure about those miracles. {{color|green|Not as long as I have this.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Transferal of Rights
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+''Leads to:''<br>
+"And what might that be?"
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present anything else
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+Valant:<br>
+Let me be frank. ...No one, and I mean no one, can stand in my path. Not even you, with your silly-frilly ways.
+
+Phoenix:<br>
+Let me be frank, too. That's the first time anyone's called me "silly-frilly". {{Color|#0070C0|(What I need is a bit of magic... something to stop Valant's show in its tracks. ...Now's no time for subtlety.)}}
+
+''Leads back to:''<br>
+"Valant... I wouldn't be so sure about those miracles."
+}}
+{{Boxes end}}
+
+Valant:<br>
+And what might that be? I see it bears the Gramarye seal...
+
+Phoenix:<br>
+I should have brought this to your attention sooner. But I didn't imagine you'd be planning your comeback quite so fast.
+
+Valant:<br>
+...... What is this...?
+
+Phoenix:<br>
+A document showing the true recipient of the performance rights to Magnifi's miracles.
+
+Valant:<br>
+Wh-What...!? Zak... Gramarye... He wrote this!? What!? He passed everything to his daughter!?
+
+Phoenix:<br>
+Trucy Enigmar... Actually, she's officially my daughter these days.
+
+Valant:<br>
+Preposterous! Zak's... Zak is gone! Vanished into the void!
+
+Phoenix:<br>
+This is the genuine article. ...Zak was alive when he wrote this. Both myself and the notary can testify to this.
+
+Valant:<br>
+Unh.................. Waaaaaaaaaaaaaaaaaugh!
+
+<center>'''1 LOCK BROKEN'''</center>
+
+
+Valant:<br>
+Why... Why does Fate toy with me so!? Why must my life be lived in thrall to the dead!?
+
+Phoenix:<br>
+...You're not the only one with that problem.
+
+Valant:<br>
+But he shot Magnifi! Yes! It was Zak! It was! And then he left... and my career as a magician fell into darkness...
+
+Phoenix:<br>
+Did you think there might be some way out of it? Say, if you could prove Zak Gramarye shot Magnifi? Was that why you testified?
+
+Valant:<br>
+Yes! My way out... It should have been my way out!
+
+Phoenix:<br>
+Well, it might not be too late, Mr. Valant. All you need is a way to prove your case. {{color|green|Who really killed Magnifi Gramarye?}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Zak's Confession
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+''Leads to:''<br>
+"I believe I have the answer to your prayers right here."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present anything else
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+Valant:<br>
+So this is the evidence that answers the question, "Who killed Magnifi?"
+
+Phoenix:<br>
+...Well?
+
+Valant:<br>
+The only question that this evidence can answer is, "Who here is an idiot?" And it answers, "You," Mr. Wright. Must I suffer such indignities even now? Ah, the life of a magician is a life of toil.
+
+Phoenix:<br>
+{{Color|#0070C0|(There's one easy way to win over public opinion... By producing a {{Color|#E16935|signed confession}}... even if the confession is a fake.)}}
+
+''Leads back to:''<br>
+"Well, it might not be too late, Mr. Valant."
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+I believe I have the answer to your prayers right here. Zak Gramarye wrote one more thing before passing on.
+
+Valant:<br>
+This... But this is a confession!
+
+Phoenix:<br>
+In which he admits to the killing of Magnifi Gramarye. ...See? All according to your plan.
+
+Valant:<br>
+...... I am... a magician by trade. Deception is my life's work. I fool the audience, give them a fleeting dream... ...... Yet, it seems the tables have turned. Now I am the audience, believing in the deceptions I have wrought upon myself.
+
+Phoenix:<br>
+Zak wrote this right in front of me. ...After I explained your situation to him.
+
+Valant:<br>
+...Allaka... Allakazooooooooooooomg!
+
+<center>'''1 LOCK BROKEN'''</center>
+<center>{{Color|blue|Unlock Successful}}</center>
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Magnifi Gramarye (after breaking Psyche-Locks)
+}}
+
+{{NavBox row
+|
+|
+Valant:<br>
+...You do know that this "confession" is nothing but lies?
+
+Phoenix:<br>
+Yes. It's my opinion that Zak Gramarye killed no one.
+
+Valant:<br>
+Then you must be thinking the truth is a simple matter of elimination. Two received instructions to kill, but if one is innocent? Then the one who remains is guilty.
+
+Phoenix:<br>
+...That would be the logical conclusion, yes.
+
+Valant:<br>
+So he vanished to protect me, his partner... Ha ha ha ha ha ha!!! A stirring tale, 'tis true.
+
+Phoenix:<br>
+Did you shoot Magnifi Gramarye in the forehead?
+
+Valant:<br>
+...If I had, and I told you, what would you do? Run to the police, perchance? ...Do as you will. There is nothing left for me now.
+
+Phoenix:<br>
+......
+
+Valant:<br>
+...It is true, after all. I have little talent. I needed my mentor Magnifi's repertoire. ...It was, as if a little demon grabbed hold of me...
+
+Phoenix:<br>
+{{Color|#0070C0|(I knew it... So Valant Gramarye did kill the Great Magnifi.)}}
+
+Valant:<br>
+Heh. Heh heh heh... ...Ha ha ha ha ha!!! So sorry, Mr. Wright. But it was not I who shot my mentor.
+
+Phoenix:<br>
+Wh-What!? But if it wasn't you, then who was it!? There wasn't another disciple, was there!?
+
+Valant:<br>
+Another disciple... Such as...?
+
+Phoenix:<br>
+I don't know... "Knack & Talent Gramarye", maybe?
+
+Valant:<br>
+...Your wild fancies couldn't be further from the truth! Only Zak and Valant received those threatening letters. But, there was another. One more person could have fired that pistol that night. ...I don't suppose you've figured it out by now?
+
+Phoenix:<br>
+{{Color|#0070C0|(If it wasn't Zak or Valant who shot Magnifi... ...then it had to be the {{Color|#E16935|only other person}} at the scene, which means...)}} W-Wait... You don't mean...!?
+
+Valant:<br>
+...Yes. The Great Magnifi Gramarye {{Color|#E16935|himself}}.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Suicide (appears after "Magnifi Gramarye")
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+So Magnifi Gramarye... committed suicide?
+
+Valant:<br>
+...You find it hard to believe?
+
+Phoenix:<br>
+To be honest, I hadn't even imagined it as a possibility.
+
+Valant:<br>
+When I arrived that night, the old man was still alive. He appeared to be asleep. I... I could not shoot him. But when I turned and made to leave the room... ...the old man called out to me.
+
+Phoenix:<br>
+...So you spoke with Magnifi Gramarye?
+
+Valant:<br>
+Yes. And this is why I knew what he had done. Magnifi transferred the rights to his repertoire to my partner, Zak Gramarye. Not me.
+
+Phoenix:<br>
+I see... Then I guess I owe you an apology. I always thought you were the one who did it.
+
+Valant:<br>
+...... You owe me no apology.
+
+Phoenix:<br>
+...Huh?
+
+Valant:<br>
+My crime was, in a way, more serious than that of murder.
+
+Phoenix:<br>
+Wh-What!? Your "{{Color|#E16935|crime}}"...?
+
+Valant:<br>
+......
+
+Phoenix:<br>
+{{Color|#0070C0|(Is Valant Gramarye {{Color|#E16935|confessing}} something to me...? What could be more serious than murder?)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Valant's "crime" (appears after "Suicide")
+}}
+
+{{NavBox row
+|
+|
+''Leads to:''<br>
+"You see... I knew that two letters had been sent."
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Anything
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Could you take a look at this, Mr. Valant?
+
+Valant:<br>
+Your forgiveness, I beg. Valant has eyes for naught but the preparations for his show! The coliseum, the hot-air balloon, the sign... Oh, and the balloon-seller.
+
+Phoenix:<br>
+Ah, right. Sorry. {{Color|#0070C0|(What does the balloon guy have to do with his show?)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+Valant:<br>
+You see... I knew that two letters had been sent.
+
+Phoenix:<br>
+...!
+
+Valant:<br>
+There are no secrets between partners. It was easy to find out. ...That was when I understood Magnifi's plan.
+
+Phoenix:<br>
+He wanted to die by one of your hands...?
+
+Valant:<br>
+Little did I expect it had anything to do with the rights to his repertoire! That was when I heard it... ...the little demon whispering inside my heart.
+
+Phoenix:<br>
+The demon...
+
+Valant:<br>
+...Let me confess: I had intended to shoot Magnifi. And... I planned on framing my partner for the crime.
+
+Phoenix:<br>
+Wha... Whaaat!?
+
+Valant:<br>
+That night, I prepared something before going to Magnifi's hospital room.
+
+Phoenix:<br>
+Which was...?
+
+Valant:<br>
+IV fluid, of course. I'd seen it on an earlier visit. If Zak did not shoot, I would do the deed! Then, I would use the IV liquid to place the murder on his hands. That was my plan.
+
+Phoenix:<br>
+But... you didn't shoot him.
+
+Valant:<br>
+...... I could not. The demon in my heart fled when the moment came. But then Magnifi called me back.
+
+-----
+
+Magnifi:<br>
+...I am sorry, Valant. ...I am giving my magic to Zak... not you... ...You still lack the draw he has... ...Please, help him, if you can...
+
+-----
+
+Valant:<br>
+I left the room... ...and then I stopped. The shock of what I had just been told consumed me. That is when I heard that fateful gunshot.
+
+Phoenix:<br>
+Magnifi Gramarye... killing {{Color|#E16935|himself}}.
+
+Valant:<br>
+Then, the demon awoke anew within me! ...{{Color|#E16935|Zak killed him}}, he was the one... ...Frame him, and the magic will be yours... I... altered the scene of his suicide. I took the pistol from his hand, wiped off the prints... ...then I used the syringe to add the IV liquid I'd brought.
+
+Phoenix:<br>
+So in the end, things happened pretty much as planned. Magnifi died, and you framed Zak for his murder.
+
+Valant:<br>
+...... "As planned", indeed. Of course, the outcome was somewhat different than I had anticipated. Well... what do you think? Do you believe my story? Can it be believed, truly?
+
+Phoenix:<br>
+...... That was seven years ago. I don't know what to believe. But...
+
+Valant:<br>
+...Yes?
+
+Phoenix:<br>
+I'm glad I heard it from you, Mr. Valant. Thank you.
+
+Valant:<br>
+...It is I who should be thanking you, Mr. Wright. Only when I had lost everything could I make my decision...
+
+Phoenix:<br>
+...You're going to turn yourself in?
+
+Valant:<br>
+My partner may have vanished, but not so my guilt. And as my guilt stays, all else begins to leave me. My friends... my performance rights... my magic. I've had enough of vanishing acts.
+
+Phoenix:<br>
+...I understand.
+
+Valant:<br>
+I thought my life was ruled by a dead man... ...but I find I was wrong. For Zak Gramarye was alive...
+
+Phoenix:<br>
+{{Color|#0070C0|(Well, not anymore.)}}
+
+Valant:<br>
+...... And now, it occurs to me: What if he was not the only one who survived?
+
+Phoenix:<br>
+...What do you mean?
+
+Valant:<br>
+You see, now that I think about it... ...I realize that I, no... we never saw proof of her demise. We never saw {{Color|#E16935|her}} body.
+
+Phoenix:<br>
+Um, "her"...?
+
+Valant:<br>
+...The mind races and the mouth flaps on. My apologies. Forget this matter. I can only hope that the day will come when I again meet my partner, Zak Gramarye. Then... I shall apologize for my terrible mistake. I am glad we had this chance to talk... Thank you.
+
+-----
+
+Phoenix:<br>
+Zak Gramarye... "Shadi Smith". Whichever name you prefer... he is no longer with us. The truth revealed in that trial was only a sliver... ...and the impenetrable darkness that remained has taken another life. I knew what I'd have to do to push back the darkness for good. And it would involve paying that man a visit.
+
+-----
+
+''Sunshine Coliseum''
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Valant's "crime"
+}}
+
+{{NavBox row
+|
+|
+Valant:<br>
+You see... I knew that two letters had been sent.
+
+Phoenix:<br>
+...!
+
+Valant:<br>
+There are no secrets between partners. It was easy to find out. ...That was when I understood Magnifi's plan.
+
+Phoenix:<br>
+He wanted to die by one of your hands...?
+
+Valant:<br>
+Little did I expect it had anything to do with the rights to his repertoire! That was when I heard it... ...the little demon whispering inside my heart.
+
+Phoenix:<br>
+The demon...
+
+Valant:<br>
+...Let me confess: I had intended to shoot Magnifi. And... I planned on framing my partner for the crime.
+
+Phoenix:<br>
+Wha... Whaaat!?
+
+Valant:<br>
+That night, I prepared something before going to Magnifi's hospital room.
+
+Phoenix:<br>
+Which was...?
+
+Valant:<br>
+IV fluid, of course. I'd seen it on an earlier visit. If Zak did not shoot, I would do the deed! Then, I would use the IV liquid to place the murder on his hands. That was my plan.
+
+Phoenix:<br>
+But... you didn't shoot him.
+
+Valant:<br>
+...... I could not. The demon in my heart fled when the moment came. But then Magnifi called me back.
+
+-----
+
+Magnifi:<br>
+...I am sorry, Valant. ...I am giving my magic to Zak... not you... ...You still lack the draw he has... ...Please, help him, if you can...
+
+-----
+
+Valant:<br>
+I left the room... ...and then I stopped. The shock of what I had just been told consumed me. That is when I heard that fateful gunshot.
+
+Phoenix:<br>
+Magnifi Gramarye... killing {{Color|#E16935|himself}}.
+
+Valant:<br>
+Then, the demon awoke anew within me! ...{{Color|#E16935|Zak killed him}}, he was the one... ...Frame him, and the magic will be yours... I... altered the scene of his suicide. I took the pistol from his hand, wiped off the prints... ...then I used the syringe to add the IV liquid I'd brought.
+
+Phoenix:<br>
+So in the end, things happened pretty much as planned. Magnifi died, and you framed Zak for his murder.
+
+Valant:<br>
+...... "As planned", indeed. Of course, the outcome was somewhat different than I had anticipated.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+''Solitary Cell 13 (after clearing "7-year-old case" Talk option in Solitary Cell 13, clearing all Talk options with Vera Misham in Drew Studio (past), clearing all Talk options in Drew Studio (present), and clearing "Valant's "crime"" Talk option in Sunshine Coliseum)''
+
+Guard:<br>
+Sorry sir. Prisoner Kristoph Gavin is currently "occupied".
+
+Phoenix:<br>
+I see... Do you know when he'll be finished?
+
+Guard:<br>
+Ah, erm, well...
+
+Phoenix:<br>
+...Could you go find out?
+
+Guard:<br>
+Ah... Certainly, sir. Please wait here a moment.
+
+Phoenix:<br>
+{{Color|#0070C0|(My apologies to the guard... But there's something I need to see.)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Bookshelf
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Apparently, Gavin brought everything in here with him when he came. All the things in here are more valuable than what I have in my office. ...I'll admit I'm a bit jealous. But I shouldn't be... I mean it's still a prison.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Chair
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+That chair is just screaming to be sat in. And if I sat... I'd probably fall asleep. ...And have very expensive dreams.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Roses
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+My knowledge of flower names includes sunflowers, tulips, and that's about it. ...Or so I always thought, but now I see I was wrong! I know that this is a rose! ...I think?
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Yellow envelope
+}}
+
+{{NavBox row
+|
+|
+''Leads to:''<br>
+"...There it is. The yellow envelope!"
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+...There it is. The {{Color|#E16935|yellow envelope}}! And the sender is... {{Color|#E16935|Drew Misham}}! I was right!
+
+-----
+
+Brushel:<br>
+When I arrived at the studio, Mr. Misham was at his desk. He seemed to be writing a letter... but he quickly sealed the envelope. It was a yellow envelope. ...I heard it was left at the crime scene.
+
+-----
+
+Phoenix:<br>
+If this is the last letter that Drew Misham wrote... ...then there's something I need to do. ...The last thing I need to do, in fact. ...Here goes! Let's see if this atroquinine spray finds anything...
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Spray stamp
+}}
+
+{{NavBox row
+|
+|
+''Leads to:''<br>
+"So this was Drew Misham's "messenger of death"."
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+So this was Drew Misham's "messenger of death". It was this stamp alright! No mistaking it! And his last letter... was sent to Kristoph Gavin. Gotcha.
+
+{{Color|#0070C0|Letter from Misham added to the Court Record.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine evidence
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Letter from Misham
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Front side
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+There's no mistaking it. This commemorative stamp was the one on the desk at Drew Studio. ...Which makes this the letter he mailed just before he died. Better hold on to this one.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+Finally... {{Color|#E16935|decisive evidence}}!
+
+Kristoph:<br>
+...What's this? A burglar... in jail?
+
+Phoenix:<br>
+...Gavin!
+
+Kristoph:<br>
+I didn't know you moonlighted in larceny, Wright.
+
+Phoenix:<br>
+Gavin... There's something I have to ask you.
+
+Kristoph:<br>
+"Can I steal your stuff"? The answer is "no". My apologies, but there's not much I care to discuss.
+
+Phoenix:<br>
+...... Vera Misham hasn't received her verdict yet. ...You follow me, Gavin?
+
+Kristoph:<br>
+There are no known survivors of atroquinine poisoning. But it never hurts to hope.
+
+Phoenix:<br>
+...OK, I'll be leaving now, then.
+
+Kristoph:<br>
+Wright. Wait.
+
+Phoenix:<br>
+...Yeah, Gavin?
+
+Kristoph:<br>
+Would you mind leaving that letter? ...It's private.
+
+Phoenix:<br>
+Oh, sorry. Forgot I had it.
+
+Kristoph:<br>
+...Many thanks.
+
+-----
+
+Phoenix:<br>
+...We've now seen all the clues in this case. Clues I gathered over seven long years. Now, it is time. Every story has an ending. We've come to the final chapter, the final trial. Find the truth. You're the only ones who can.
+
+<div style="text-align: right;">To be continued.</div>
+
+-----
+-----
+-----
+
+{{NavBox
+|bgcolor = black
+|fgcolor = wheat
+|name    = Examine insignificant area on evidence
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+No clues here.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = black
+|fgcolor = wheat
+|name    = Nothing to examine during investigation
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+No clues here.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = black
+|fgcolor = wheat
+|name    = Exit Magatama session
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+{{Color|#0070C0|(I may not have enough evidence right now to pull this off. Maybe it's time to do a little more legwork.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = black
+|fgcolor = wheat
+|name    = Too many errors during Magatama session
+}}
+
+{{NavBox row
+|
+|
+{{Color|#E16935|...Any more of this, and something's going to give. ...Time to cool off a bit and rethink what I'm doing.}}
+}}
+{{Boxes end}}
+
+[[Category:Transcripts]]
+[[Category:Apollo Justice: Ace Attorney]]

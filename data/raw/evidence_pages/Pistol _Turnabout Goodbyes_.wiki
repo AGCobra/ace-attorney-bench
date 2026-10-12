@@ -1,0 +1,26 @@
+:''This article is about the piece of evidence in ''[[Turnabout Goodbyes]]''. For similarly-named evidence, see [[Pistol (disambiguation)]]. For similar firearms used as evidence, see [[Revolver (disambiguation)]] or [[Gun (disambiguation)]].''
+{{EvidenceInfo
+|name        = Pistol
+|image       = Pistol HD.png
+|description = The murder weapon. .22-caliber. Fired 3 times. Bears prints from Edgeworth's right hand.
+|type        = Weapons
+|obtained    = Submitted as evidence by [[Dick Gumshoe|Detective Gumshoe]].
+|episode     = ''[[Turnabout Goodbyes]]''
+}}
+A '''pistol''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Turnabout Goodbyes|the murder]] of [[Robert Hammond]].
+
+== Hammond's murder ==
+:''Main article: [[Turnabout Goodbyes]]''
+[[File:Pistol.png|thumb|left]]
+[[Yanni Yogi]] used the pistol to kill [[Robert Hammond]] on Christmas Eve as part of a revenge plot related to the [[DL-6 Incident]]. Next, at about 12:15 AM, Yogi disguised himself as Hammond and took [[Miles Edgeworth]] into [[Gourd Lake]] on a boat. He then drew the pistol with his left hand and shot twice into the water, the first to attract the attention of witnesses, and the second to appear to shoot his fellow passenger. Yogi then jumped backwards into the lake. In shock, Edgeworth picked up the pistol with his right hand without thinking. He was subsequently found and arrested by police for Hammond's murder, with only his fingerprints left on the murder weapon.
+
+[[Phoenix Wright]] took on Edgeworth's case against [[Manfred von Karma]]. [[Lotta Hart]] was the primary witness for the first day of [[trial]], having taken [[Lake Photo|photos]] of the incident and told police about her plans to enlarge one of them. Von Karma found that the enlarged photo made it clear which hand the shooter had used, and told her not to mention its existence. However, this proved futile as Wright had found out about the enlarged photo from Gumshoe. Von Karma argued that Edgeworth must have wiped off his original fingerprints from when he fired the gun.
+
+On the second day, Wright used the fact that the pistol had been fired thrice to piece together the testimonies given by Hart and [[Larry Butz]] and reveal the real story of the murder and the subsequent effort to frame Edgeworth. Yogi employed various countermeasures to try to prevent being identified as anything more than an anonymous [[boat rental shop]] caretaker, including running away from the [[courtroom]] to force a third day of trial, but Wright caught on to all of his tricks in the end.
+
+== Note ==
+*The pistol bears a striking resemblance to the real-life High Standard Supermatic Trophy, which is chambered in .22 Long Rifle.
+{{Stub}}
+{{EvidenceNavBoxPW}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney]]

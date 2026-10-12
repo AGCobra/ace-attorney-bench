@@ -1,0 +1,4414 @@
+{{CaseTab2|Turnabout Sisters}}
+[[File:Case2art.png|thumb|200px|center]]
+
+
+{{Transcript Tab|Turnabout Sisters}}
+
+<center>{{Color|green|September 7, 10:00 AM<br>District Court<br>Courtroom No. 1}}</center>
+
+
+Judge:<br>
+{{tt|Court is now in session for the trial of Ms. Maya Fey.|Changed from [The court is now in session for the trial of Ms. Maya Fey.] in the original release}}
+
+Edgeworth:<br>
+The prosecution is ready, Your Honor.
+
+Phoenix:<br>
+The defense is ready, Your Honor. {{Color|#0070C0|(Miles Edgeworth... I'd better not show any signs of weakness today, or he'll be on me in an instant.)}}
+
+Judge:<br>
+Mr. Edgeworth. Please give the court your opening statement.
+
+Edgeworth:<br>
+Thank you, Your Honor. The defendant, Ms. Maya Fey, was at the scene of the crime. The prosecution has evidence she committed this murder... and we have a witness who saw her do it. The prosecution sees no reason to doubt the facts of this case, Your Honor.
+
+Judge:<br>
+I see. Thank you, Mr. Edgeworth. Let's begin then.
+
+Edgeworth:<br>
+{{tt|If we may call our first witness, Your Honor.|Changed from [You may call your first witness.] in the original release}} The prosecution calls the chief officer at the scene, Detective Gumshoe!
+
+-----
+
+Edgeworth:<br>
+Witness, please state your name and profession to the court.
+
+Gumshoe:<br>
+Sir! My name's Dick Gumshoe, sir! I'm the detective in charge of homicides down at the precinct, sir!
+
+Edgeworth:<br>
+Detective Gumshoe. Please, describe for us the details of this murder.
+
+Gumshoe:<br>
+Very well, sir! Let me use this floor map of the office to explain. The body was found by this window, here.
+
+Edgeworth:<br>
+And the cause of death?
+
+Gumshoe:<br>
+Loss of blood due to being struck by a blunt object, sir! The murder weapon was a statue of "The Thinker" found next to the body, sir! It was heavy enough to be a deadly weapon, even in a girl's hands, sir!
+
+Judge:<br>
+The court accepts the statue as evidence.
+
+Phoenix:<br>
+{{Color|#0070C0|(They're still calling it a "statue"...)}}
+
+{{Color|#0070C0|Floor Plans added to the Court Record.}}
+
+Edgeworth:<br>
+Now, Detective...
+
+Gumshoe:<br>
+Y-yes sir!
+
+Edgeworth:<br>
+You immediately arrested Ms. Maya Fey, who was found at the scene, correct? Can you tell me why?
+
+Gumshoe:<br>
+Yes sir! I had hard evidence she did it, sir!
+
+Judge:<br>
+{{tt|Hmm... Detective Gumshoe.|Changed from [Hmm. Detective Gumshoe,] in the original release}} Please testify to the court about this "hard evidence."
+
+-----
+
+<center>{{Color|blue|Witness Testimony}}</center>
+<center>{{Color|#E16935|-- Maya Fey's Arrest --}}</center>
+
+Gumshoe:<br>
+As soon as the phone call came in, I rushed to the scene!<br>
+There were two people there already:<br>
+The defendant, Ms. Maya Fey, and the lawyer, Mr. Phoenix Wright.<br>
+I immediately arrested Ms. Maya Fey!<br>
+Why? We had a witness account describing her!<br>
+The witness saw Ms. Maya Fey at the very moment of the murder!
+
+-----
+
+Judge:<br>
+Hmm... The very moment, you say. Very well. Mr. Wright, you may begin your cross-examination.
+
+Phoenix:<br>
+Y-yes, Your Honor. {{Color|#0070C0|(Cross-examine what...? I couldn't see a single contradiction in that testimony...)}}
+
+<center>...whoosh...<br>SMACK!</center>
+
+
+Phoenix:<br>
+{{Color|#0070C0|(Hey! Maya just threw something at me... What's this? "When my sister couldn't find any contradictions in a witness's testimony she would bluff it and press the witness on every detail! The witness always slips up and says something wrong... It worked lots of times!" Heh... I should have expected Maya would know some of her sister's tricks! Alright. Let's give this a try!)}}
+
+Judge:<br>
+Something the matter?
+
+Phoenix:<br>
+No, Your Honor. I'd like to begin my cross-examination.
+
+-----
+
+<center>{{Color|red|Cross Examination}}</center>
+<center>{{Color|#E16935|-- Maya Fey's Arrest --}}</center>
+
+Gumshoe:<br>
+{{Color|green|As soon as the phone call came in, I rushed to the scene!}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Holdit.gif]]
+
+Phoenix:<br>
+Who did you say you got a call from?
+
+Gumshoe:<br>
+Hey pal, don't play dumb! You know who! The call was from a customer at the Gatewater Hotel, right across from the crime scene!
+
+Phoenix:<br>
+{{Color|#0070C0|(Hmm... okay, I pressed. Not sure it did much, though.)}} Right. Please continue.
+}}
+{{Boxes end}}
+
+Gumshoe:<br>
+{{Color|green|There were two people there already:}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Holdit.gif]]
+
+Phoenix:<br>
+Detective Gumshoe, how long would you say it took, between you receiving the call, and your arrival at the scene of the crime?
+
+Gumshoe:<br>
+Hmm, right... I'd say it was about 3 minutes!
+
+Phoenix:<br>
+Th-that's pretty fast!
+
+Gumshoe:<br>
+Our motto this month is "quick response"! That's how I got there before the killer got away!
+
+Edgeworth:<br>
+Indeed! So, tell us who the two people you found on the scene were.
+
+Gumshoe:<br>
+Yes sir!
+}}
+{{Boxes end}}
+
+Gumshoe:<br>
+{{Color|green|The defendant, Ms. Maya Fey, and the lawyer, Mr. Phoenix Wright.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Holdit.gif]]
+
+Phoenix:<br>
+Are you absolutely sure it was us?
+
+Gumshoe:<br>
+Listen pal, your dumb act will only get you so far! With her funky hippie clothes and your spiky hair? You two stand out like... like suspicious people at a crime scene!
+
+Phoenix:<br>
+{{Color|#0070C0|(Well... he does have a point about her. She is pretty unmistakable. I should pick my points to press with a little more care...)}}
+}}
+{{Boxes end}}
+
+Gumshoe:<br>
+{{Color|green|I immediately arrested Ms. Maya Fey!}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Holdit.gif]]
+
+Phoenix:<br>
+Why's that? What's your reason?
+}}
+{{Boxes end}}
+
+Gumshoe:<br>
+{{Color|green|Why? We had a witness account describing her!}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Holdit.gif]]
+
+''Leads to:''<br>
+"Hold on just one second!"
+}}
+{{Boxes end}}
+
+Gumshoe:<br>
+{{Color|green|The witness saw Ms. Maya Fey at the very moment of the murder!}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Holdit.gif]]
+
+''Leads to:''<br>
+"Hold on just one second!"
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+{{Color|#0070C0|(I can't see a single contradiction in there! I'll just have to take Maya's advice and press him on anything suspicious!)}}
+
+-----
+
+Phoenix:<br>
+Hold on just one second!
+
+Gumshoe:<br>
+Y-yeah?
+
+Phoenix:<br>
+If I heard correctly... You said you arrested her because you had "hard evidence" she did it, correct?
+
+Gumshoe:<br>
+Huh? Did... did I say that? Me?
+
+Phoenix:<br>
+I heard you say it!
+
+Judge:<br>
+You did say it.
+
+Edgeworth:<br>
+You said it.
+
+Phoenix:<br>
+Exactly what about this suspicious woman in pink's claim was "hard evidence"!?
+
+Gumshoe:<br>
+Wh-what!? Miss May isn't suspicious, and she sure isn't pink, pal! W-well, I guess she is pink...
+
+Judge:<br>
+That's enough, Detective Gumshoe. Do you have any more solid proof other than her claims, Detective?
+
+Gumshoe:<br>
+Umm...
+
+Phoenix:<br>
+{{Color|#0070C0|(Hmm! I guess pressing can have its advantages!)}}
+
+Gumshoe:<br>
+... Yes.
+
+Phoenix:<br>
+{{Color|#0070C0|(Gah!)}}
+
+Gumshoe:<br>
+Sorry, I got the order of things mixed up in my testimony, Your Honor Sir! There was something I should have told you about first, Your Honor!
+
+Judge:<br>
+Very well, Detective. Let's hear your testimony again.
+
+-----
+
+<center>{{Color|blue|Witness Testimony}}</center>
+<center>{{Color|#E16935|-- Hard Evidence --}}</center>
+
+Gumshoe:<br>
+After securing the suspect, I examined the scene of the crime with my own eyes.<br>
+I found a memo written on a piece of paper next to the victim's body!<br>
+On it, the word "Maya" was written clearly in blood!<br>
+Lab test results showed that the blood was the victim's!<br>
+Also, there was blood found on the victim's finger!<br>
+Before she died, the victim wrote the killer's name!<br>
+How you like that? That's my "hard evidence"!
+
+-----
+
+Judge:<br>
+Hmm... Before we begin cross-examination, I have a question for you, Detective.
+
+Gumshoe:<br>
+Y-Your Honor?
+
+Judge:<br>
+Why didn't you testify about this vital piece of evidence the first time!?
+
+Gumshoe:<br>
+Ah... eh... I know. I'm real embarrassed I forgot about it, Your Honor Sir.
+
+Judge:<br>
+Try to be more careful! Very well, the defense may begin its cross-examination.
+
+-----
+
+<center>{{Color|red|Cross Examination}}</center>
+
+<center>{{Color|#E16935|-- Hard Evidence --}}</center>
+
+Gumshoe:<br>
+{{Color|green|After securing the suspect, I examined the scene of the crime with my own eyes.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Holdit.gif]]
+
+Phoenix:<br>
+And did you find any evidence?
+
+Gumshoe:<br>
+Now, now, don't jump the gun on me, pal. Just listen. I'm getting to the good part!
+
+Phoenix:<br>
+{{Color|#0070C0|(I got a bad feeling about this...)}}
+}}
+{{Boxes end}}
+
+Gumshoe:<br>
+{{Color|green|I found a memo written on a piece of paper next to the victim's body!}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Holdit.gif]]
+
+Phoenix:<br>
+Just because you found it next to the body doesn't mean the victim wrote it!
+
+Gumshoe:<br>
+Ho hoh! Then who did write it, smarty-pants?
+
+Phoenix:<br>
+Wh-who? Um...
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The killer
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Th-the killer! Anyone can see that!
+
+Gumshoe:<br>
+Hoh. You're saying the killer wrote her OWN name!? Buddy, please!
+
+Phoenix:<br>
+She was framed!
+
+Edgeworth:<br>
+[[File:Objection.gif]]
+
+Edgeworth:<br>
+Hold on. If that's the case, where's your evidence?
+
+Phoenix:<br>
+Ah... {{Color|#0070C0|(Urk!)}}
+
+Edgeworth:<br>
+Hah! I guess that was a bit of a tall order for you. Those without evidence shouldn't open their mouths, Mr. Wright.
+
+Gumshoe:<br>
+Yeah, pal!
+
+Phoenix:<br>
+{{Color|#0070C0|(Argh...!)}}
+
+''Leads to:''<br>
+"Well, Detective? Tell us what was written on that memo you found."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Miss May
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Well... it could have been the witness, Miss May!
+
+Edgeworth:<br>
+[[File:Objection.gif]]
+
+Edgeworth:<br>
+Hold on. The witness was in her hotel room, not the office. Try pulling the other leg, Mr. Wright!
+
+Gumshoe:<br>
+Yeah, and while you're at it, pull mine too, pal!
+
+Phoenix:<br>
+{{Color|#0070C0|(Argh...!)}}
+
+''Leads to:''<br>
+"Well, Detective? Tell us what was written on that memo you found."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = I did
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+It... it could have been me!
+
+Gumshoe:<br>
+What! S-so it was you!
+
+Phoenix:<br>
+No, no, no, I'm just saying it COULD have been me! Can you prove it wasn't?
+
+Edgeworth:<br>
+[[File:Objection.gif]]
+
+Edgeworth:<br>
+Hold on. So, you admit to this? You admit that you wrote the note?
+
+Phoenix:<br>
+Uh...
+
+Edgeworth:<br>
+Listen to me, Mr. Wright. This is a court of law, and I expect you to refrain from making thoughtless statements! Amateur!
+
+Phoenix:<br>
+{{Color|#0070C0|(...!)}}
+
+''Leads to:''<br>
+"Well, Detective? Tell us what was written on that memo you found."
+}}
+{{Boxes end}}
+
+Edgeworth:<br>
+Well, Detective? Tell us what was written on that memo you found.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Mia's Autopsy Report
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Objection.gif]]
+
+''Leads to:''<br>
+"Detective Gumshoe!"
+}}
+{{Boxes end}}
+
+Gumshoe:<br>
+{{Color|green|On it, the word "Maya" was written clearly in blood!}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Holdit.gif]]
+
+Phoenix:<br>
+Do you have proof it was Mia who wrote that!?
+
+Gumshoe:<br>
+Of course I do, pal!
+
+Phoenix:<br>
+{{Color|#0070C0|(Uh oh... he sounded pretty confident. This might not be good...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Mia's Autopsy Report
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Objection.gif]]
+
+''Leads to:''<br>
+"Detective Gumshoe!"
+}}
+{{Boxes end}}
+
+Gumshoe:<br>
+{{Color|green|Lab test results showed that the blood was the victim's!}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Holdit.gif]]
+
+Phoenix:<br>
+What kind of "tests" were these again?
+
+Gumshoe:<br>
+Huh? What kind? Umm... well... I hear they take the, um, little bits in the blood, the... er... hemo... hemogl... Hermo... goblins... hobgob... Er...? Herma-goblin bobbin... I-I refuse to testify on this matter, sir! I'm no expert on blood tests!
+
+Judge:<br>
+Yes, that was quite clear. You may continue with your testimony.
+
+Gumshoe:<br>
+Th-thanks, pal. I mean Your Honor Sir.
+
+Edgeworth:<br>
+Detective Gumshoe.
+
+Gumshoe:<br>
+Y-yeah?
+
+Edgeworth:<br>
+I think you can expect a pleasant bonus in your next pay check.
+
+Gumshoe:<br>
+Oh? Oh hoh hoh.
+
+Phoenix:<br>
+{{Color|#0070C0|(That was a mess...)}}
+
+Gumshoe:<br>
+Right! Where was I?
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Mia's Autopsy Report
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Objection.gif]]
+
+''Leads to:''<br>
+"Detective Gumshoe!"
+}}
+{{Boxes end}}
+
+Gumshoe:<br>
+{{Color|green|Also, there was blood found on the victim's finger!}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Holdit.gif]]
+
+Phoenix:<br>
+On which hand was the bloody finger, Detective?
+
+Gumshoe:<br>
+The right hand!
+
+Phoenix:<br>
+{{Color|#0070C0|(Hmm... she WAS right handed...)}}
+
+Gumshoe:<br>
+Hah hah hah! Nice try!
+
+Phoenix:<br>
+{{Color|#0070C0|(Uh oh... I guess it wasn't too hard to see what I was getting at there.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Mia's Autopsy Report
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Objection.gif]]
+
+''Leads to:''<br>
+"Detective Gumshoe!"
+}}
+{{Boxes end}}
+
+Gumshoe:<br>
+{{Color|green|Before she died, the victim wrote the killer's name!}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Holdit.gif]]
+
+Phoenix:<br>
+Detective Gumshoe! Do you get a lot of cases where the victim actually writes the killer's name?
+
+Gumshoe:<br>
+Sure! It happens all the time in books and the movies!
+
+Phoenix:<br>
+This isn't a movie, Detective.
+
+Gumshoe:<br>
+Oof!
+
+Phoenix:<br>
+Let's talk about reality, shall we?
+
+Gumshoe:<br>
+Umm... I guess, I haven't heard of many cases... no.
+
+Phoenix:<br>
+Don't you find it a little odd that the victim would write down a name? Especially the name of her own sister?
+
+Gumshoe:<br>
+Ah, yeah, actually, you got a point, pal.
+
+Edgeworth:<br>
+[[File:Objection.gif]]
+
+Edgeworth:<br>
+Stop right there. The witness's opinion on the matter is irrelevant! The facts are clear: the victim wrote down the name of the accused... The victim told us the name of her killer!
+
+Judge:<br>
+Order! Order!
+
+Phoenix:<br>
+{{Color|#0070C0|(That didn't go so well...)}}
+
+Gumshoe:<br>
+Th-that's right! What he said!
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Mia's Autopsy Report
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Objection.gif]]
+
+''Leads to:''<br>
+"Detective Gumshoe!"
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+{{Color|#0070C0|(That's his whole testimony... Okay, there has to be a contradiction in there somewhere. Let's find it!)}}
+
+-----
+
+Phoenix:<br>
+Detective Gumshoe! There's one thing I want you to clarify for me here. You say that the victim, Mia Fey, wrote this note. That she was accusing the defendant, Maya Fey? That's really what you're saying?
+
+Gumshoe:<br>
+Wh-what? This isn't one of those lawyer tricks, now, is it? Of course she wrote it! Who else could have!?
+
+Phoenix:<br>
+You have it backwards, Detective.
+
+Gumshoe:<br>
+B-backwards?
+
+Phoenix:<br>
+The victim is the only person who absolutely could NOT have written it! This is a report from your department, Detective. "Immediate death due to a blow from a blunt object." She died immediately!
+
+Gumshoe:<br>
+But...!
+
+Phoenix:<br>
+No "but"-ing your way out of this one, Detective!
+
+Judge:<br>
+Order! Order! The defense has a point. Someone who died immediately wouldn't have the time to write anything down.
+
+Edgeworth:<br>
+[[File:Objection.gif]]
+
+Edgeworth:<br>
+Mr. Wright. I beg your pardon, but when exactly did you obtain that autopsy report?
+
+Phoenix:<br>
+Wh-when...!?
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The day of the murder
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+I... I'm pretty sure it was the day of the murder.
+
+Gumshoe:<br>
+You're wrong there, pal! We didn't write an autopsy report 'til the day after!
+
+Phoenix:<br>
+Oh. Right.
+
+''Leads to:''<br>
+"The prosecution's point being...?"
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The day after the murder
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+It was the day after the murder...
+
+''Leads to:''<br>
+"The prosecution's point being...?"
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = I forget
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+I'm... sorry, I forgot.
+
+Edgeworth:<br>
+Hah! Forgot, you say?
+
+Gumshoe:<br>
+It was the day after the murder, Your Honor Sir. I was the one who handed it to him myself! Personally!
+
+Phoenix:<br>
+Oh. R-right.
+
+''Leads to:''<br>
+"The prosecution's point being...?"
+}}
+{{Boxes end}}
+
+Judge:<br>
+The prosecution's point being...?
+
+Edgeworth:<br>
+That autopsy report is outdated, Your Honor.
+
+Phoenix:<br>
+Wh-what!?
+
+Edgeworth:<br>
+A second autopsy was performed yesterday, at my request! "Death was almost immediate due to a blow from a blunt object... But there is a possibility the victim lived for several minutes after the blow." I received these results this morning.
+
+Phoenix:<br>
+N-no way!
+
+Edgeworth:<br>
+Your Honor! It's quite easy to imagine that the victim did have time to write "Maya"! That is all.
+
+Judge:<br>
+I see!
+
+Phoenix:<br>
+{{Color|#0070C0|(Damn you, Edgeworth! I should have known you'd have something up your sleeve!)}}
+
+Edgeworth:<br>
+Why, Mr. Wright, you look shocked! Something you want to say?
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = You're a sham, Edgeworth!
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Mr. Edgeworth... I've heard there's nothing you won't do to get your verdict... What reason could you possibly have had to request a second autopsy report?
+
+Judge:<br>
+Mr. Wright! The defense will refrain from personal attacks on the prosecution!
+
+Edgeworth:<br>
+No matter, Your Honor... Mr. Wright. Say what you will, the evidence in this report is undeniable.
+
+''Leads to:''<br>
+"Your Honor, I submit this report to the court."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The detective's a sham!
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Detective Gumshoe! You're a sham! How could you give me a faulty report!?
+
+Gumshoe:<br>
+Huh? I-I thought...
+
+Edgeworth:<br>
+Detective Gumshoe.
+
+Gumshoe:<br>
+Urp!
+
+Edgeworth:<br>
+I'm disappointed in you, handing him the wrong report like that.
+
+Gumshoe:<br>
+Eh...? I... I'm sorry, sir.
+
+Edgeworth:<br>
+You are at fault, Detective. This isn't going to look good on your evaluation next month.
+
+Gumshoe:<br>
+W-what? B-but... *sigh*
+
+''Leads to:''<br>
+"Your Honor, I submit this report to the court."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = I'm a sham!
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Detective Gumshoe. Are you calling me a fool because I believed your report?
+
+Gumshoe:<br>
+Huh? Me? I-I'm not... huh?
+
+Edgeworth:<br>
+Detective Gumshoe.
+
+Gumshoe:<br>
+Urp!
+
+Edgeworth:<br>
+I'm disappointed in you, handing him the wrong report like that.
+
+Gumshoe:<br>
+Eh...? I... I'm sorry, sir.
+
+Edgeworth:<br>
+You are at fault, Detective. This isn't going to look good on your evaluation next month.
+
+Gumshoe:<br>
+W-what? B-but... *sigh*
+
+''Leads to:''<br>
+"Your Honor, I submit this report to the court."
+}}
+{{Boxes end}}
+
+Edgeworth:<br>
+Your Honor, I submit this report to the court.
+
+Judge:<br>
+U-understood. The court accepts the evidence.
+
+{{Color|#0070C0|Autopsy Report updated in the Court Record.}}
+
+Edgeworth:<br>
+Well, Your Honor? The evidence strongly suggests the victim was identifying the killer.
+
+Judge:<br>
+I suppose that's the obvious conclusion, yes.
+
+Phoenix:<br>
+{{Color|#0070C0|(Darn! This isn't good!)}}
+
+Edgeworth:<br>
+The prosecution would like to call its next witness. This poor, innocent girl saw the murder with her own eyes!
+
+Judge:<br>
+Let the witness Miss April May take the stand.
+
+Phoenix:<br>
+{{Color|#0070C0|(Exactly what part of her is "innocent"...?)}}
+
+-----
+
+Edgeworth:<br>
+Witness, your name, please.
+
+April:<br>
+April May! At your service! *wink*
+
+Judge:<br>
+Order! An introduction should not require any reaction from the crowd! {{tt|The witness will refrain from wanton winking!|[wanton] misspelled as [wonton] in the original release}}
+
+April:<br>
+Aww... Yes, Your Honor.
+
+Phoenix:<br>
+{{Color|#0070C0|(This is not good... She's already captured the heart of every man in the court!)}}
+
+-----
+
+Edgeworth:<br>
+Tell us, where were you on the night of September 5, when the murder occurred?
+
+April:<br>
+Um... gee... I was, like, in my hotel room? Tee hee. I checked in right after lunch.
+
+Edgeworth:<br>
+And this hotel is directly across from the Fey & Co. Law Offices?
+
+April:<br>
+Mmm... that's right, big boy.
+
+Judge:<br>
+Please testify to the court about what you saw.
+
+-----
+
+<center>{{Color|blue|Witness Testimony}}</center>
+<center>{{Color|#E16935|-- Witness's Account --}}</center>
+
+April:<br>
+It was, like, 9:00 at night. I looked out the window, y'know!<br>
+And then, oooh! I saw a woman with long hair being attacked!<br>
+The one attacking her was the mousey girl sitting in the defendant's chair!<br>
+Then the woman, like, dodged to one side and ran away!<br>
+But that girl, she caught up to her and... and... She hit her!<br>
+Then the woman with long hair...<br>
+She kinda... slumped.<br>
+The end. That's all I saw. Every little bitsy witsy! *wink*
+
+-----
+
+Judge:<br>
+Hmm...
+
+Edgeworth:<br>
+Well, Your Honor?
+
+Judge:<br>
+I see. It is a remarkably solid testimony. I don't see a need to trouble the witness any...
+
+Phoenix:<br>
+W-wait, Your Honor!
+
+Judge:<br>
+Yes, Mr. Wright?
+
+Phoenix:<br>
+What about my cross-examination!?
+
+Judge:<br>
+I thought the witness's testimony just now was quite... firm. Didn't you?
+
+Edgeworth:<br>
+Mr. Wright... I understand you were Ms. Mia Fey's understudy, were you not? You must know her techniques well. Her cowardly way of finding tiny faults in perfectly good testimonies...
+
+Phoenix:<br>
+H-hey! How dare you!
+
+Judge:<br>
+Well, Mr. Wright? Will you cross-examine the witness?
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Yes, I'm doing it
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+I'll gladly proceed with the cross-examination. {{Color|#0070C0|(If only because I have a feeling Edgeworth doesn't want me to! She has to have some weakness!)}}
+
+''Leads to:''<br>
+"Very well, you may begin your cross-examination!"
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = No thanks
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+No... you're right. I guess there wouldn't be much point.
+
+Edgeworth:<br>
+Heh heh heh. I'm glad you saw the error of your ways so soon! Your Honor. The prosecution rests its case!
+
+Phoenix:<br>
+{{Color|#0070C0|(Wh-what? That's it!?)}}
+
+Judge:<br>
+Very well.
+
+Phoenix:<br>
+W-wait! Hold on!
+
+Judge:<br>
+Yes, Mr. Wright? Changed your mind? Will you cross-examine the witness?
+
+Phoenix:<br>
+Yes yes yes! {{Color|#0070C0|(I'd better, or I'll lose on the spot!)}}
+
+''Leads to:''<br>
+"Very well, you may begin your cross-examination!"
+}}
+{{Boxes end}}
+
+Judge:<br>
+Very well, you may begin your cross-examination!
+
+-----
+
+<center>{{Color|red|Cross Examination}}</center>
+<center>{{Color|#E16935|-- Witness's Account --}}</center>
+
+April:<br>
+{{Color|green|It was, like, 9:00 at night. I looked out the window, y'know!}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Holdit.gif]]
+
+Phoenix:<br>
+Why did you do that?
+
+April:<br>
+Huh? "Why"? Like, why what?
+
+Phoenix:<br>
+Why did you look out the window? Were you expecting to see something?
+
+April:<br>
+Oh, well, um... gee!
+
+Phoenix:<br>
+{{Color|#0070C0|(What? That's it? She can't get out of this question that easily!)}}
+
+April:<br>
+I sort of, y'know. I had a feeling!
+
+Phoenix:<br>
+{{Color|#0070C0|(Well, I have a feeling she's trying to avoid the question! Maybe I should press a little harder on this one?)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Go for it
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+{{Color|#0070C0|(Let's see how far I can run with this...)}} Surely, you must have had a reason to look out your window at that time of night!
+
+April:<br>
+I... oooh!
+
+Edgeworth:<br>
+[[File:Objection.gif]]
+
+Edgeworth:<br>
+Mr. Wright! I will not have you badgering my witness!
+
+Phoenix:<br>
+B-badgering?
+
+Edgeworth:<br>
+You insist on needling her with these trivial questions. I really don't think it should be allowed.
+
+(Yeah! Yeah! Stop him!)
+
+(The poor girl!)
+
+Judge:<br>
+Order! Mr. Wright, you have been warned.
+
+Phoenix:<br>
+{{Color|#0070C0|(Poor girl!? What about poor me!?)}}
+
+''Leads to:''<br>
+"You looked out the window. What did you see next?"
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Back down
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+{{Color|#0070C0|(If I go too deep, I might not come back out alive... I'll back off for now.)}}
+
+''Leads to:''<br>
+"You looked out the window. What did you see next?"
+}}
+{{Boxes end}}
+
+Edgeworth:<br>
+You looked out the window. What did you see next?
+}}
+{{Boxes end}}
+
+April:<br>
+{{Color|green|And then, oooh! I saw a woman with long hair being attacked!}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Holdit.gif]]
+
+Phoenix:<br>
+The woman with long hair... that was Mia Fey?
+
+April:<br>
+Um-hmm! Slender, sort of, well, some people might say pretty, if that's your thing.
+
+Phoenix:<br>
+{{Color|#0070C0|(Your... thing?)}}
+
+Edgeworth:<br>
+And the person attacking her?
+}}
+{{Boxes end}}
+
+April:<br>
+{{Color|green|The one attacking her was the mousey girl sitting in the defendant's chair!}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Holdit.gif]]
+
+Phoenix:<br>
+How do you know she was the defendant?
+
+April:<br>
+Huh? Well... y'know! S-she had a girlish physique. Women know these things. Look... I-I just know, okay?
+
+Edgeworth:<br>
+There was only one person at the scene of the crime with a short, girlish figure. The testimony is bulletproof, Your Honor.
+
+Phoenix:<br>
+{{Color|#0070C0|(He's right...)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Yep, he's right
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+{{Color|#0070C0|(Her testimony certainly does make sense... And everyone in the court keeps siding with her. I'd better not press too hard on this one.)}}
+
+Edgeworth:<br>
+So then, tell us what happened to the victim.
+
+''Leads back to cross-examination''
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = I question the testimony
+}}
+
+{{NavBox row
+|
+|
+''Leads to:''<br>
+"Hold on a minute! That testimony stinks!"
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+April:<br>
+{{Color|green|Then the woman, like, dodged to one side and ran away!}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Holdit.gif]]
+
+Phoenix:<br>
+She "dodged"? Dodged what!?
+
+April:<br>
+Well... the attack!
+
+Edgeworth:<br>
+Please, continue your testimony.
+}}
+{{Boxes end}}
+
+April:<br>
+{{Color|green|But that girl, she caught up to her and... and... She hit her!}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Holdit.gif]]
+
+Phoenix:<br>
+How did you know it was my client!?
+
+April:<br>
+Huh? Well, I... gee! First of all, she had a girl's physique! And, and secondly, she was... she was small! Who else could it be but her!
+
+Phoenix:<br>
+{{Color|#0070C0|(She has a point...)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = You're right
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+{{Color|#0070C0|(Her testimony certainly does make sense... And everyone in the court keeps siding with her. I'd better not press too hard on this one. Maybe I should just listen to the testimony again.)}}
+
+''Leads back to cross-examination''
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = I question your testimony
+}}
+
+{{NavBox row
+|
+|
+''Leads to:''<br>
+"Hold on a minute! That testimony stinks!"
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+{{Color|#0070C0|(Hmm... that's it? Nothing really jumps out as a contradiction... There's got to be something in there somewhere! Maybe I'd better just press her on the facts a bit!)}}
+
+-----
+
+Phoenix:<br>
+Hold on a minute! That testimony stinks!
+
+April:<br>
+W-what!?
+
+Phoenix:<br>
+Miss May, I'm willing to bet that...
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = You saw nothing
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Did you really see the defendant at all!?
+
+''Leads to:''<br>
+"Urp!"
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = You're lying
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Are you telling the truth? Did you really see the defendant!?
+
+''Leads to:''<br>
+"Urp!"
+}}
+{{Boxes end}}
+
+April:<br>
+Urp!
+
+Judge:<br>
+Mr. Wright! What's the meaning of this?
+
+April:<br>
+Yes, what is the meaning! Somebody tell me because I'm clueless! About this, I mean!
+
+Phoenix:<br>
+Okay... If you had really witnessed my client, Maya Fey... You would have noticed her clothes before noticing her physique!
+
+April:<br>
+...!
+
+Phoenix:<br>
+No one wears clothes like this on a daily basis! Except her! And I'm no expert on fashion, but her hairdo looks far from normal to me! However, the witness's testimony mentions neither of these things! The testimony is bogus!
+
+April:<br>
+But... but!
+
+Judge:<br>
+Still, we don't know if she was dressed that way the night of the murder...
+
+Phoenix:<br>
+She was, Your Honor! I saw her. And so did Detective Gumshoe! What do you say to that, Miss May?
+
+April:<br>
+Rowr! What are you trying to say, you mean lawyer! I-I saw what I saw. I... just didn't think all the trifling little details were necessary, darling.
+
+Judge:<br>
+Miss May. The court would like to remind you to please omit nothing in your testimony.
+
+April:<br>
+I'm sorry, Your Honor. I'll be a good girl. I promise. *wink*
+
+Judge:<br>
+Your testimony again, if you would.
+
+Phoenix:<br>
+{{Color|#0070C0|(Damn, I almost had her!)}}
+
+----
+
+<center>{{Color|blue|Witness Testimony}}</center>
+<center>{{Color|#E16935|-- Witness's Account --}}</center>
+
+April:<br>
+I did see everything! I did!<br>
+The victim--the woman--dodged the first attack and ran off to the right.<br>
+Then the girl in the hippie clothes ran after her...<br>
+And she hit her with that weapon! I saw it! I did!<br>
+That... that clock! Um... the kinda statue-y clock? "The Thinker," I think?<br>
+Well? Does the accuracy of my report not startle you? Tee hee!
+
+-----
+
+Judge:<br>
+I... see. I only wish you had been so detailed from the beginning. Please begin the cross-examination.
+
+-----
+
+<center>{{Color|red|Cross Examination}}</center>
+<center>{{Color|#E16935|-- Witness's Account --}}</center>
+
+April:<br>
+{{Color|green|I did see everything! I did!}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Holdit.gif]]
+
+Phoenix:<br>
+So, you saw me then, too?
+
+April:<br>
+Of course! I'd remember that spiky hair anywhere!
+
+Phoenix:<br>
+{{Color|#0070C0|(Spiky...?)}}
+
+Judge:<br>
+The witness will refrain from personal attacks on the defense attorney.
+
+April:<br>
+Aww, was I a bad girl? I'm sowwy.
+
+Judge:<br>
+Very well... continue.
+}}
+{{Boxes end}}
+
+April:<br>
+{{Color|green|The victim--the woman--dodged the first attack and ran off to the right.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Holdit.gif]]
+
+Phoenix:<br>
+Is that "right" as in your right, as you looked from the hotel?
+
+April:<br>
+Um... which hand do I hold my knife in again...? Right! It was my right hand! Right?
+
+Edgeworth:<br>
+Satisfied, Mr. Wright? Please continue.
+}}
+{{Boxes end}}
+
+April:<br>
+{{Color|green|Then the girl in the hippie clothes ran after her...}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Holdit.gif]]
+
+Phoenix:<br>
+How convenient for you to remember her "hippie" clothes!
+
+April:<br>
+That's what you--I mean, that's what she was wearing! Oh, and her hair was all done up like a bun!
+
+Phoenix:<br>
+{{Color|#0070C0|(*sigh*...)}}
+
+Judge:<br>
+What happened then?
+}}
+{{Boxes end}}
+
+April:<br>
+{{Color|green|And she hit her with that weapon! I saw it! I did!}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Holdit.gif]]
+
+Phoenix:<br>
+Where did this weapon come from?
+
+April:<br>
+She picked it up from the desk!
+
+Judge:<br>
+I see. What sort of weapon was it?
+}}
+{{Boxes end}}
+
+April:<br>
+{{Color|green|That... that clock! Um... the kinda statue-y clock? "The Thinker," I think?}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Holdit.gif]]
+
+Phoenix:<br>
+A... clock? {{Color|#0070C0|(Didn't this come up in another testimony recently...?)}}
+
+April:<br>
+W-well? Don't look so sour, Mr. Lawyer. You can't win them all.
+
+Phoenix:<br>
+{{Color|#0070C0|(No... but I have a feeling I'm on to something now!)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present The Thinker
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Objection.gif]]
+
+''Leads to:''<br>
+"Miss May."
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+{{Color|#0070C0|(Her previous testimony must have been what Edgeworth wanted her to say... So this was the testimony in her own words...? Time to press and squeeze the truth out of her! Figuratively, of course.)}}
+
+-----
+
+Phoenix:<br>
+Miss May. What you said just now was quite... revealing.
+
+April:<br>
+Revealing? Oooh, you'd like that, wouldn't you. Naughty Mr. Lawyer...
+
+Phoenix:<br>
+You just said that this statue of "The Thinker" was a clock. But there's no way of knowing that just by looking at it!
+
+April:<br>
+Urp!
+
+Phoenix:<br>
+Another person in much the same position as you recently called this a "clock," too... And he was found guilty... of murder!
+
+Judge:<br>
+Order! Order!
+
+Phoenix:<br>
+Miss May. Can you explain how you know this was a clock?
+
+April:<br>
+Oooh... urp!
+
+Edgeworth:<br>
+[[File:Objection.gif]]
+
+Edgeworth:<br>
+The witness saw the murder with her own eyes! That's all that's important here! The defense is trying to confuse the issue with trivial concerns!
+
+Judge:<br>
+Yes... yes, of course. You will withdraw your question, Mr. Wright.
+
+Phoenix:<br>
+[[File:Objection.gif]]
+
+Phoenix:<br>
+But questions are all I have, Your Honor! And as you may recall, I've caught murderers with these questions before! {{Color|#0070C0|(Well, only once...)}}
+
+Judge:<br>
+... ... Objection sustained. You may continue to question the witness.
+
+Phoenix:<br>
+{{Color|#0070C0|(Whew, that was close. If he stopped me there, the trial would be over!)}}
+
+April:<br>
+Huh? What? So... what happens now?
+
+Phoenix:<br>
+What happens now is you answer my question! How did you know it was a clock?
+
+April:<br>
+What...! Th-that's... ...Because... I heard it? Yes! I heard it say the time!
+
+Phoenix:<br>
+So, you've been to the law offices of Fey & Co.!
+
+April:<br>
+N-n-no! Hey, I didn't say that! Why would I go there! I heard from my hotel room. Hee hee!
+
+Edgeworth:<br>
+{{tt|The law offices of Fey & Co., where the murder took place, is very close to the hotel.|Changed from [The law offices of Fey & Co., where the murder took place, are very close to the hotel.] in the original release}} She could easily have heard the clock!
+
+Judge:<br>
+Hmm. Well, Mr. Wright? Are you satisfied?
+
+Phoenix:<br>
+No, Your Honor! {{Color|#0070C0|(I can't give up now!)}} I'm not satisfied because...
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = She couldn't have heard it
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+You were at the hotel! There's no way you could have heard a clock go off in the building next door!
+
+Edgeworth:<br>
+[[File:Objection.gif]]
+
+Edgeworth:<br>
+You have proof that she could not?
+
+Phoenix:<br>
+Uh...
+
+Edgeworth:<br>
+Amateurs, amateurs. Listen to me, Mr. Wright. In the courtroom, proof is everything. Without it, you have nothing. You ARE nothing.
+
+Phoenix:<br>
+Then I would like to propose a test to see if she really could have heard...
+
+Edgeworth:<br>
+The prosecution denies your request!
+
+Phoenix:<br>
+Wh-what!? On what grounds?
+
+Edgeworth:<br>
+This is a trivial matter with no direct bearing on the case at hand!
+
+Judge:<br>
+Indeed. Objection sustained.
+
+Phoenix:<br>
+{{Color|#0070C0|(Damn! Time to switch directions... quick!)}}
+
+Judge:<br>
+Ready to proceed, Mr. Wright?
+
+''Leads back to:''<br>
+"No, Your Honor!"
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = It couldn't have rung
+}}
+
+{{NavBox row
+|
+|
+''Leads to:''<br>
+"Your Honor, members of the court..."
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+Your Honor, members of the court... It is inconceivable that the clock in question rang!
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = It's empty
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+That clock is missing its clockwork!
+
+Judge:<br>
+H-how could you possibly...?
+
+Phoenix:<br>
+{{tt|Just have a look... Right now!|Changed from [Just have a look... As soon as you can!] in the original release}}
+
+Judge:<br>
+... Oh!
+
+Phoenix:<br>
+See anything interesting, Your Honor?
+
+Judge:<br>
+It is as the defense says!
+
+''Leads to:''<br>
+"This clock is missing its clockwork!"
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = It's broken
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+I-I think it's broken! That clock's busted!
+
+Judge:<br>
+You "think"?
+
+Phoenix:<br>
+J-just look at it! Your Honor, please examine the clock!
+
+Judge:<br>
+Hmm... Oh!
+
+Phoenix:<br>
+See anything interesting, Your Honor?
+
+Judge:<br>
+Well, I'm not sure I would call this "broken," but I doubt it could ring...!
+
+''Leads to:''<br>
+"This clock is missing its clockwork!"
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The batteries are dead
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+The batteries on that clock must be dead!
+
+Judge:<br>
+"Must be," Mr. Wright?
+
+Phoenix:<br>
+Your Honor, if you would inspect the clock...!
+
+Judge:<br>
+Hmm... very well. ... Oh!
+
+Phoenix:<br>
+Well, Your Honor? Are they...?
+
+Judge:<br>
+This clock has graver problems than dead batteries!
+
+''Leads to:''<br>
+"This clock is missing its clockwork!"
+}}
+{{Boxes end}}
+
+Judge:<br>
+This clock is missing its clockwork! It's quite empty! Mr. Wright! Would you care to explain to the court the meaning of this?
+
+Phoenix:<br>
+It is as you can see. The "clock" was empty. It couldn't have rung! Therefore, this witness... is a big, fat liar!
+
+April:<br>
+F-fat!?
+
+Phoenix:<br>
+Well, Miss May?
+
+Edgeworth:<br>
+Tsk tsk.
+
+Phoenix:<br>
+?
+
+Edgeworth:<br>
+Quite a show you've put on for us, Mr. Wright.
+
+Phoenix:<br>
+{{Color|#0070C0|(He knew the clock was empty! Somehow... he knew!)}}
+
+Edgeworth:<br>
+I'm afraid you've forgotten one thing, however. Indeed, the clock is empty. As you say... it can't ring. However, we must ask: when was the clockwork removed? If it was after the witness heard the clock, then there is no contradiction!
+
+Judge:<br>
+! Hmm! That's true. That is a possibility. The clock might have been emptied after she heard it.
+
+Edgeworth:<br>
+And that is exactly what happened, Your Honor!
+
+Judge:<br>
+Well, Mr. Wright? Can you prove when the clockwork was removed?
+
+Edgeworth:<br>
+Ho hoh! Impossible, of course...
+
+Phoenix:<br>
+I have proof.
+
+Edgeworth:<br>
+W-what!?
+
+Phoenix:<br>
+Wasn't it you who told me "proof is everything"? Well, I was listening. And now I'll show you the "proof" you like so much! The evidence that proves when the clockwork was removed is...
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Maya's Cell Phone
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+''Leads to:''<br>
+"Take a look at this!"
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present anything else
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+Phoenix:<br>
+What do you say to that?
+
+April:<br>
+W-what? I don't rightly understand what that's supposed to mean!
+
+Judge:<br>
+I don't rightly understand either.
+
+Edgeworth:<br>
+Ho hoh!
+
+Phoenix:<br>
+{{Color|#0070C0|(Uh oh... I think I blew it.)}}
+
+Judge:<br>
+Mr. Wright, please refrain from flippant presentations of evidence in the future.
+
+Phoenix:<br>
+S-sorry, Your Honor!
+
+''Leads back to:''<br>
+"The evidence that proves when the clockwork was removed is..."
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+Take a look at this!
+
+Judge:<br>
+Hmm. That's a very cute cell phone.
+
+April:<br>
+Ooh hoo! You have a girlie phone!
+
+Phoenix:<br>
+W-wait! Wait! This isn't my phone! Listen! This is the defendant's cell phone, and it contains a recording... A recording of a conversation she had with the victim on the day of the murder!
+
+Judge:<br>
+Order! Order!
+
+Edgeworth:<br>
+The defendant's cell phone!? Th-this wasn't brought to my attention!
+
+Phoenix:<br>
+Perhaps Detective Gumshoe overlooked it?
+
+Edgeworth:<br>
+<nowiki>*</nowiki>grumble* (The good detective better remember he's up for evaluation soon...)
+
+Phoenix:<br>
+{{tt|{{Color|#0070C0|(I gotta say, I'm starting to feel bad for the big fella.)}}|Changed from [My heart goes out to you, Edgeworth. Not.] in the original release}} Let's hear the conversation.
+
+Cellular:
+<center>{{Color|#E16935|*beep*}}</center>
+
+
+<center>{{Color|green|...}}</center>
+
+
+Maya:<br>
+{{Color|green|[So you just want me to hold on to "The Thinker" for you, then?]}}
+
+Mia:<br>
+{{Color|green|[If you could. Ah... I should probably tell you, the clock isn't talking right now.]}}
+
+Maya:<br>
+{{Color|green|[Huh? It's not working? That's lame!]}}
+
+Mia:<br>
+{{Color|green|[I had to take the clockwork out, sorry.]}}
+
+<center>{{Color|green|...<br>[September 5, 9:27 AM]}}</center>
+
+
+Cellular:
+<center>{{Color|#E16935|*beep*}}</center>
+
+
+Phoenix:<br>
+Your Honor, {{tt|I think this makes it clear the clockwork was already gone by the time this was recorded,|Changed from [I think this recording makes it clear that the clockwork was already gone...] in the original release}} {{tt|which was well before the witness even arrived at her hotel!|Changed from [and this was recorded in the morning, before the witness even arrived at her hotel!] in the original release}}
+
+April:<br>
+Muh... muh... muh!?
+
+Phoenix:<br>
+Well, Miss May? Would you care to explain this to the court? Just how did you know that weapon was a clock!?
+
+April:<br>
+... W-well...! Well, isn't it o-obvious? I saw that clock before! Um... what store was that again? I-I go to so many! Oops! I forgot! *wink*
+
+Judge:<br>
+So the witness had seen it before. That would make sense. Does the defense have any objections, Mr. Wright?
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Yes
+}}
+
+{{NavBox row
+|
+|
+''Leads to:''<br>
+"The witness claims she had "seen it before.""
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = No
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Oh right... well, if she had seen it before, I guess... {{Color|#0070C0|(Wait a second!)}}
+
+Judge:<br>
+Then, the court would like--
+
+Phoenix:<br>
+Hold on! P-please wait, Your Honor!
+
+Judge:<br>
+Y-yes...? So you do have an objection?
+
+Phoenix:<br>
+Um, yes, well...
+
+Judge:<br>
+Mr. Wright!
+
+Phoenix:<br>
+Sorry, Your Honor, it's just...
+
+''Leads to:''<br>
+"The witness claims she had "seen it before.""
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+The witness claims she had "seen it before." But this directly contradicts a piece of evidence already submitted to this court!
+
+Judge:<br>
+Well then, let's see it. Please produce this evidence that will prove the witness had not seen the clock before.
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present The Thinker
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+''Leads to:''<br>
+"It's simple."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present anything else
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+Phoenix:<br>
+Here is undeniable proof!
+
+Edgeworth:<br>
+Hah!? Please, this is a court case, not some surrealist performance art piece!
+
+Judge:<br>
+Hmm... Perhaps the defense would like to change its mind?
+
+''Leads back to:''<br>
+"Please produce this evidence that will prove the witness had not seen the clock before."
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+It's simple. This clock was never in any store, ever!
+
+April:<br>
+W-whaaat!?
+
+Phoenix:<br>
+A friend of mine made that clock. Only two exist in the world. And the one that isn't here is in police custody!
+
+April:<br>
+I-impossible! Everything is sold in stores!
+
+Phoenix:<br>
+Miss May, I think it's high time you went shopping for a better excuse...?
+
+April:<br>
+Mmpf...
+
+Phoenix:<br>
+Oh? Excuses not on sale today?
+
+April:<br>
+Oooh? Oh ho ho. Mmmrrrrph! Ooooorrrrrrr ggggghhhhhhh... hhh!!! What's it to you, porcupine-head!? That stupid clock doesn't matter, okay!? She did it! And she should die for it! Die!
+
+Judge:<br>
+W-w-whoa! Let's not get ahead of ourselves. T-this is a court of law, and the witness will remain calm!
+
+April:<br>
+Hrrrgh... hrrrh... Hrrr... heh. Oh? Oh! Oh? Oh hoh ho! S-silly me! *grunt* Did I, um, like... lose it? I guess I did. Tee hee! *wink*
+
+Phoenix:<br>
+{{Color|#0070C0|(S-scary...)}}
+
+Judge:<br>
+Miss May, let me ask. Tell me, how did you know the weapon was a clock?
+
+April:<br>
+...
+
+Judge:<br>
+Hmm... oh dear. Does the defense have an opinion on this... behavior?
+
+Phoenix:<br>
+{{Color|#0070C0|(Okay, this is it!)}} Yes, Your Honor. Allow me to explain how I see the truth of the matter. Miss April May, you knew the weapon was a clock because...
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = You held it
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+{{Color|#0070C0|(This is familiar territory. I'll just use the same approach as with Larry.)}} Miss May held that very clock in her hands!
+
+Judge:<br>
+Mr. Wright! When was this!?
+
+Phoenix:<br>
+When she used it to strike the victim! When else?
+
+Judge:<br>
+Order! Order! Mr. Wright! What is the meaning of this!?
+
+Phoenix:<br>
+April May, you killed Mia Fey, I say! And when you struck, the force of the impact made "The Thinker" ring! That's when you heard it!
+
+Edgeworth:<br>
+[[File:Objection.gif]]
+
+Edgeworth:<br>
+... Tsk tsk. You truly are a work of art, Mr. Phoenix Wright.
+
+Phoenix:<br>
+W-what's that supposed to mean!?
+
+Edgeworth:<br>
+It was you who just proved that "The Thinker" was empty!
+
+Phoenix:<br>
+Oh... {{Color|#0070C0|(Urk! Of course it wouldn't ring!)}}
+
+Edgeworth:<br>
+What's more, the witness has a rock-solid alibi. Miss May? Perhaps you could explain to the poor, misguided Mr. Wright? You were in the hotel at the time of the murder.
+
+Phoenix:<br>
+{{Color|#0070C0|(S-she can't prove it! She did it!)}}
+
+April:<br>
+It would be MY pleasure!
+
+Phoenix:<br>
+N-no way!
+
+April:<br>
+Yes way, Mr. Lawyer. Tee hee? Didn't the murder take place at 9:00 at night? Gee, that's the exact time I ordered some {{Color|#E16935|room service}} from the hotel bellboy!
+
+Edgeworth:<br>
+Incidentally, the bellboy corroborates the witness's story. Ergo, she was not at the crime scene! Rock solid!
+
+Judge:<br>
+Mr. Wright! You've just made a serious accusation to a perfectly innocent woman!
+
+Phoenix:<br>
+S-sorry, Your Honor. {{Color|#0070C0|(That... didn't go so well. But, if that's the case... Then how did she know "The Thinker" was a clock!? ... Wait!)}} Your Honor, I figured it out! There is one other way Miss April May could have known it was a clock! One way alone! And I have proof!
+
+Judge:<br>
+Well... proof, you say? Then, the court will examine your proof, Mr. Wright. How did the witness know "The Thinker" was a clock?
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Maya's Cell Phone
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+Phoenix:<br>
+The defendant's cell phone.
+
+Judge:<br>
+Yes, we've seen that already.
+
+Phoenix:<br>
+Take another listen to the conversation between the defendant and victim.
+
+Cellular:
+<center>{{Color|#E16935|*beep*}}</center>
+<center>{{Color|green|...}}</center>
+
+
+Maya:<br>
+{{Color|green|[Mia! What's up? You haven't called in a while.]}}
+
+Mia:<br>
+{{Color|green|[Well, actually there's something I want you to hold on to for me.]}}
+
+Maya:<br>
+{{Color|green|[Again? What's it this time?]}}
+
+Mia:<br>
+{{Color|green|[It's... a clock. It's made to look like that statue, "The Thinker." And it tells you the time!]}}
+
+<center>{{Color|green|...}}</center>
+
+
+Judge:<br>
+They do mention "The Thinker." But how would the witness know of this conversation? Do you have proof that she knew of the conversation?
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Wiretap
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+''Leads to:''<br>
+"Have a look at this."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present anything else
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+Phoenix:<br>
+{{Color|#0070C0|(Wait... no, this can't be right! I can't afford any mistakes now!)}}
+
+Judge:<br>
+Mr. Wright! Your evidence, please!
+
+''Leads back to:''<br>
+"Do you have proof that she knew of the conversation?"
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+Have a look at this.
+
+April:<br>
+Ah! Oooh! Th-that!? Eh heh...
+
+Phoenix:<br>
+I found this in Miss May's room.
+
+Judge:<br>
+Mr. Wright! Please explain to the court what this is!
+
+Phoenix:<br>
+Miss April May! You used a wiretap to listen to this conversation! That's how you knew "The Thinker" was a clock! Am I wrong!?
+
+April:<br>
+I... I...
+
+Edgeworth:<br>
+[[File:Objection.gif]]
+
+Edgeworth:<br>
+Your Honor, this is ridiculous!
+
+Phoenix:<br>
+Your Honor, look at the witness's face? Does she seem amused to you!? The defense demands an answer.
+
+April:<br>
+La... laaa... lrrrrgf!
+
+Judge:<br>
+Witness, answer the question. Did you tap her phone?
+
+April:<br>
+...
+
+Judge:<br>
+Miss May!
+
+April:<br>
+Shut up, all of you! What gives you the right to talk to ME like that! You... you LAWYER!
+
+......
+
+April:<br>
+I-it's no fair! All of you g-ganging up on me like that... Oh, so I'm the bad girl, is that it? Is that it!? Uh... uh... uwaaaaaaah!
+
+Phoenix:<br>
+{{Color|#0070C0|(That did it! The court's seen the real Miss April May now! Now to deal the final blow!)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = You did it, didn't you?
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Miss May, confess. You did it, didn't you?
+
+April:<br>
+Are you out of your mind!? Oh wait, I forgot... you're a lawyer! You must be! At the time of the murder... I was in my hotel room, getting room service! How could I have killed her? If you don't believe me, just ask the bellboy!
+
+''Leads to:''<br>
+"Well, does the defense have anything to say?"
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Why the wiretap?
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Miss May... Why did you tap her phone?
+
+April:<br>
+...
+
+Phoenix:<br>
+Answer the question!
+
+April:<br>
+Do I have to? Isn't this a murder trial? Isn't tippity-tapping er... irrelevant?
+
+Phoenix:<br>
+{{Color|#0070C0|(Gah! She's saying exactly what Edgeworth wants her to say.)}} Miss May. You were tapping the victim's phone! I hardly call that "irrelevant"!
+
+Judge:<br>
+{{tt|While this court does not condone the defense's tone of voice, he has a point.|Changed from [While this court does not condone the defense's tone of speech, he has a point.] in the original release}} Well, Miss May? Do you have an explanation for the court? Can you prove you had nothing to do with this murder, even though you tapped her phone?
+
+April:<br>
+At the time of the murder... I was in my hotel room, getting room service! How could I have killed her? If you don't believe me, just ask the bellboy!
+
+''Leads to:''<br>
+"Well, does the defense have anything to say?"
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Wiretap
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+Phoenix:<br>
+Have a look at this.
+
+April:<br>
+Ah! Oooh! Th-that!? Eh heh...
+
+Phoenix:<br>
+I found this in Miss May's room.
+
+Judge:<br>
+Mr. Wright! Please explain to the court what this is!
+
+Phoenix:<br>
+Miss April May? You were tapping the victim, Ms. Mia Fey's phone, were you not?
+
+April:<br>
+Oooh. Oooooh!
+
+Edgeworth:<br>
+[[File:Objection.gif]]
+
+Edgeworth:<br>
+Your Honor, this is irrelevant!
+
+Judge:<br>
+I'm not entirely sure that it is. Objection overruled. It troubles me that our witness was in possession of a wiretap.
+
+Edgeworth:<br>
+This is outrageous! Does the defense truly claim that the witness was tapping her phone?
+
+Phoenix:<br>
+Absolutely!
+
+Edgeworth:<br>
+{{tt|Even if that was the case, which it's not, you still have to prove one thing!|Changed from [Even if that was the case, (which it's not) you still have to prove one thing!] in the original release}} Did the victim ever say that the weapon was a clock on the phone? Can you prove that? I THINK NOT!
+
+Phoenix:<br>
+Oh yeah? I THINK I CAN! It's simple!
+
+Edgeworth:<br>
+WHAAAAT!?
+
+Phoenix:<br>
+Here's my proof. The proof that the victim said, on the phone, that the weapon was a clock is...
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Maya's Cell Phone
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+''Leads to:''<br>
+"I present the defendant's cell phone."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present anything else
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+Phoenix:<br>
+This! I think...
+
+Judge:<br>
+That's not going to prove anything, Mr. Wright. I think...
+
+Phoenix:<br>
+W-wait! That was just a warm up!
+
+Judge:<br>
+Hmm! Okay, once again. And I expect real proof this time!
+
+''Leads back to:''<br>
+"The proof that the victim said, on the phone, that the weapon was a clock is..."
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+I present the defendant's cell phone.
+
+Judge:<br>
+Yes, we've seen that.
+
+Phoenix:<br>
+Listen once more to the conversation between the defendant and the victim.
+
+Cellular:
+<center>{{Color|#E16935|*beep*}}</center>
+<center>{{Color|green|...}}</center>
+
+
+Maya:<br>
+{{Color|green|[Mia! What's up? You haven't called in a while.]}}
+
+Mia:<br>
+{{Color|green|[Well, actually there's something I want you to hold on to for me.]}}
+
+Maya:<br>
+{{Color|green|[Again? What's it this time?]}}
+
+Mia:<br>
+{{Color|green|[It's... a clock. It's made to look like that statue, "The Thinker." And it tells you the time!]}}
+
+<center>{{Color|green|...}}</center>
+
+
+Phoenix:<br>
+Miss April May! You used a wiretap to listen to this conversation! That's how you knew "The Thinker" was a clock! Am I wrong!?
+
+April:<br>
+I... I...
+
+Edgeworth:<br>
+[[File:Objection.gif]]
+
+Edgeworth:<br>
+Your Honor, this is ridiculous!
+
+Phoenix:<br>
+Your Honor, look at the witness's face? Does she seem amused to you!? The defense demands an answer.
+
+April:<br>
+La... laaa... lrrrrgf!
+
+Judge:<br>
+Witness, answer the question. Did you tap her phone?
+
+April:<br>
+...
+
+Judge:<br>
+Miss May!
+
+April:<br>
+Shut up, all of you! What gives you the right to talk to ME like that! You... you LAWYER!
+
+......
+
+April:<br>
+I-it's no fair! All of you g-ganging up on me like that... Oh, so I'm the bad girl, is that it? Is that it!? Uh... uh... uwaaaaaaah!
+
+Phoenix:<br>
+{{Color|#0070C0|(That did it! The court's seen the real Miss April May now! Now to deal the final blow!)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = You did it, didn't you?
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Miss May, confess. You did it, didn't you?
+
+April:<br>
+Are you out of your mind!? Oh wait, I forgot... you're a lawyer! You must be! At the time of the murder... I was in my hotel room, getting room service! How could I have killed her? If you don't believe me, just ask the bellboy!
+
+''Leads to:''<br>
+"Well, does the defense have anything to say?"
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Why the wiretap?
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Miss May... Why did you tap her phone?
+
+April:<br>
+...
+
+Phoenix:<br>
+Answer the question!
+
+April:<br>
+Do I have to? Isn't this a murder trial? Isn't tippity-tapping er... irrelevant?
+
+Phoenix:<br>
+{{Color|#0070C0|(Gah! She's saying exactly what Edgeworth wants her to say.)}} Miss May. You were tapping the victim's phone! I hardly call that "irrelevant"!
+
+Judge:<br>
+{{tt|While this court does not condone the defense's tone of voice, he has a point.|Changed from [While this court does not condone the defense's tone of speech, he has a point.] in the original release}} Well, Miss May? Do you have an explanation for the court? Can you prove you had nothing to do with this murder, even though you tapped her phone?
+
+April:<br>
+At the time of the murder... I was in my hotel room, getting room service! How could I have killed her? If you don't believe me, just ask the bellboy!
+
+''Leads to:''<br>
+"Well, does the defense have anything to say?"
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present anything else
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+Phoenix:<br>
+This evidence reveals the truth of the matter!
+
+Judge:<br>
+What does it reveal, exactly?
+
+Edgeworth:<br>
+The mad delusions of the defense, perhaps?
+
+Phoenix:<br>
+{{Color|#0070C0|(Uh oh, bad reaction. Maybe that wasn't the thing...)}}
+
+Judge:<br>
+I'm afraid it has revealed a certain over-eagerness... Let me ask again:
+
+''Leads back to:''<br>
+"How did the witness know "The Thinker" was a clock?"
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = You had heard about it
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+The witness had never held the clock in her hand! However, she had heard that it was a clock!
+
+Judge:<br>
+She "heard"...?
+
+Phoenix:<br>
+That is correct, Your Honor. There is no other way she could have known "The Thinker" was a clock! And I can show you the proof!
+
+Judge:<br>
+Well, this is interesting. Let's see it, then. Show me evidence proving that the witness had "heard" the murder weapon was a clock.
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Maya's Cell Phone
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+Phoenix:<br>
+The defendant's cell phone.
+
+Judge:<br>
+Yes, we've seen that already.
+
+Phoenix:<br>
+Take another listen to the conversation between the defendant and victim.
+
+Cellular:
+<center>{{Color|#E16935|*beep*}}</center>
+<center>{{Color|green|...}}</center>
+
+
+Maya:<br>
+{{Color|green|[Mia! What's up? You haven't called in a while.]}}
+
+Mia:<br>
+{{Color|green|[Well, actually there's something I want you to hold on to for me.]}}
+
+Maya:<br>
+{{Color|green|[Again? What's it this time?]}}
+
+Mia:<br>
+{{Color|green|[It's... a clock. It's made to look like that statue, "The Thinker." And it tells you the time!]}}
+
+<center>{{Color|green|...}}</center>
+
+
+Judge:<br>
+They do mention "The Thinker." But how would the witness know of this conversation? Do you have proof that she knew of the conversation?
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Wiretap
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+''Leads to:''<br>
+"Have a look at this."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present anything else
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+Phoenix:<br>
+{{Color|#0070C0|(Wait... no, this can't be right! I can't afford any mistakes now!)}}
+
+Judge:<br>
+Mr. Wright! Your evidence, please!
+
+''Leads back to:''<br>
+"Do you have proof that she knew of the conversation?"
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+Have a look at this.
+
+April:<br>
+Ah! Oooh! Th-that!? Eh heh...
+
+Phoenix:<br>
+I found this in Miss May's room.
+
+Judge:<br>
+Mr. Wright! Please explain to the court what this is!
+
+Phoenix:<br>
+Miss April May! You used a wiretap to listen to this conversation! That's how you knew "The Thinker" was a clock! Am I wrong!?
+
+April:<br>
+I... I...
+
+Edgeworth:<br>
+[[File:Objection.gif]]
+
+Edgeworth:<br>
+Your Honor, this is ridiculous!
+
+Phoenix:<br>
+Your Honor, look at the witness's face? Does she seem amused to you!? The defense demands an answer.
+
+April:<br>
+La... laaa... lrrrrgf!
+
+Judge:<br>
+Witness, answer the question. Did you tap her phone?
+
+April:<br>
+...
+
+Judge:<br>
+Miss May!
+
+April:<br>
+Shut up, all of you! What gives you the right to talk to ME like that! You... you LAWYER!
+
+......
+
+April:<br>
+I-it's no fair! All of you g-ganging up on me like that... Oh, so I'm the bad girl, is that it? Is that it!? Uh... uh... uwaaaaaaah!
+
+Phoenix:<br>
+{{Color|#0070C0|(That did it! The court's seen the real Miss April May now! Now to deal the final blow!)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = You did it, didn't you?
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Miss May!
+
+April:<br>
+What is it you little shrimp! Talk to me in that tone of voice will you!?
+
+Phoenix:<br>
+You killed her, didn't you!
+
+Judge:<br>
+Order! There will be order!
+
+April:<br>
+What? How can you possibly say that!? Are you mad? A-all I did was a little wiretap... Oops!
+
+Phoenix:<br>
+So you admit you tapped her phone!
+
+April:<br>
+Heh... heh... hrrah! B-but wait! I didn't do ANYTHING bad like murder! I'm a good girl!
+
+Phoenix:<br>
+Really? Can you prove it!? {{Color|#0070C0|(No way can she prove it!)}}
+
+April:<br>
+You think you're so smart, Mr. Lawyer... But I can prove it! And I will!
+
+Phoenix:<br>
+You can't be serious! No way!
+
+April:<br>
+Way, I say! Way! Oh, and I assure you I'm serious, Mr. Lawyer! Hmph! Okay? So, the killing happened around 9:00 at night? Why, that's just when I was getting room service from that sweet bellboy...
+
+Phoenix:<br>
+R-room service!?
+
+April:<br>
+Ice coffee, I believe it was? Ice coffee? You know? Like normal coffee, but COLD. If you don't drink it quick, the ice melts and then you have... regular cold coffee.
+
+Phoenix:<br>
+I-ice coffee...!?
+
+April:<br>
+Think I'm making this up? Ask the bellboy! *wink*
+
+Edgeworth:<br>
+Ergo, the witness was not on the scene at the time of the murder!
+
+Phoenix:<br>
+<nowiki>!</nowiki>
+
+Judge:<br>
+So, where does that leave us...?
+
+Edgeworth:<br>
+It is my great displeasure to inform you... That the witness appears to have been tapping the victim's telephone. However! That is a separate crime, with no bearing on the current case whatsoever! Her testimony stands! She saw the defendant, Maya Fey, commit murder!
+
+Phoenix:<br>
+{{Color|#0070C0|(No! They're going to let her just walk away! There's no way I can win this unless I tie Miss May to the murder somehow...)}}
+
+''Leads to:''<br>
+"Well, does the defense have anything to say?"
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Why the wiretap?
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Why did you tap her phone?
+
+April:<br>
+...
+
+Phoenix:<br>
+Answer the question!
+
+April:<br>
+Do I have to? Isn't this a murder trial? Isn't tippity-tapping er... irrelevant?
+
+Phoenix:<br>
+{{Color|#0070C0|(Gah! She's saying exactly what Edgeworth wants her to say.)}} Miss May. You were tapping the victim's phone! I hardly call that "irrelevant"!
+
+Judge:<br>
+{{tt|While this court does not condone the defense's tone of voice, he has a point.|Changed from [While this court does not condone the defense's tone of speech, he has a point.] in the original release}} Well, Miss May? Do you have an explanation for the court? Can you prove you had nothing to do with this murder, even though you tapped her phone?
+
+Phoenix:<br>
+{{Color|#0070C0|(Hah! I'd like to see her pull THAT off!)}}
+
+April:<br>
+Mr. Lawyer, I saw that evil, evil grin! You were probably thinking "I'd like to see her pull THAT off," weren't you!
+
+Phoenix:<br>
+{{Color|#0070C0|(Damn... she's good!)}}
+
+April:<br>
+Well you're not the first man who's thought that! And of course... I can, and will!
+
+Phoenix:<br>
+You can't be serious! No way!
+
+April:<br>
+Way, I say! Way! Oh, and I assure you I'm serious, Mr. Lawyer! Hmph! Okay? So, the killing happened around 9:00 at night? Why, that's just when I was getting room service from that sweet bellboy...
+
+Phoenix:<br>
+R-room service!?
+
+April:<br>
+Ice coffee, I believe it was? Ice coffee? You know? Like normal coffee, but COLD. If you don't drink it quick, the ice melts and then you have... regular cold coffee.
+
+Phoenix:<br>
+I-ice coffee...!?
+
+April:<br>
+Think I'm making this up? Ask the bellboy! *wink*
+
+Edgeworth:<br>
+Ergo, the witness was not on the scene at the time of the murder!
+
+Phoenix:<br>
+<nowiki>!</nowiki>
+
+Judge:<br>
+So, where does that leave us...?
+
+Edgeworth:<br>
+It is my great displeasure to inform you... That the witness appears to have been tapping the victim's telephone. However! That is a separate crime, with no bearing on the current case whatsoever! Her testimony stands! She saw the defendant, Maya Fey, commit murder!
+
+Phoenix:<br>
+{{Color|#0070C0|(No! They're going to let her just walk away! There's no way I can win this unless I tie Miss May to the murder somehow...)}}
+
+''Leads to:''<br>
+"Well, does the defense have anything to say?"
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Wiretap
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+Phoenix:<br>
+Have a look at this.
+
+April:<br>
+Ah! Oooh! Th-that!? Eh heh...
+
+Phoenix:<br>
+I found this in Miss May's room.
+
+Judge:<br>
+Mr. Wright! Please explain to the court what this is!
+
+Phoenix:<br>
+Miss April May? You were tapping the victim, Ms. Mia Fey's phone, were you not?
+
+April:<br>
+Oooh. Oooooh!
+
+Edgeworth:<br>
+[[File:Objection.gif]]
+
+Edgeworth:<br>
+Your Honor, this is irrelevant!
+
+Judge:<br>
+I'm not entirely sure that it is. Objection overruled. It troubles me that our witness was in possession of a wiretap.
+
+Edgeworth:<br>
+This is outrageous! Does the defense truly claim that the witness was tapping her phone?
+
+Phoenix:<br>
+Absolutely!
+
+Edgeworth:<br>
+{{tt|Even if that was the case, which it's not, you still have to prove one thing!|Changed from [Even if that was the case, (which it's not) you still have to prove one thing!] in the original release}} Did the victim ever say that the weapon was a clock on the phone? Can you prove that? I THINK NOT!
+
+Phoenix:<br>
+Oh yeah? I THINK I CAN! It's simple!
+
+Edgeworth:<br>
+WHAAAAT!?
+
+Phoenix:<br>
+Here's my proof. The proof that the victim said, on the phone, that the weapon was a clock is...
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Maya's Cell Phone
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+''Leads to:''<br>
+"I present the defendant's cell phone."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present anything else
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+Phoenix:<br>
+This! I think...
+
+Judge:<br>
+That's not going to prove anything, Mr. Wright. I think...
+
+Phoenix:<br>
+W-wait! That was just a warm up!
+
+Judge:<br>
+Hmm! Okay, once again. And I expect real proof this time!
+
+''Leads back to:''<br>
+"The proof that the victim said, on the phone, that the weapon was a clock is..."
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+I present the defendant's cell phone.
+
+Judge:<br>
+Yes, we've seen that.
+
+Phoenix:<br>
+Listen once more to the conversation between the defendant and the victim.
+
+Cellular:
+<center>{{Color|#E16935|*beep*}}</center>
+<center>{{Color|green|...}}</center>
+
+
+Maya:<br>
+{{Color|green|[Mia! What's up? You haven't called in a while.]}}
+
+Mia:<br>
+{{Color|green|[Well, actually there's something I want you to hold on to for me.]}}
+
+Maya:<br>
+{{Color|green|[Again? What's it this time?]}}
+
+Mia:<br>
+{{Color|green|[It's... a clock. It's made to look like that statue, "The Thinker." And it tells you the time!]}}
+
+<center>{{Color|green|...}}</center>
+
+
+Phoenix:<br>
+Miss April May! You used a wiretap to listen to this conversation! That's how you knew "The Thinker" was a clock! Am I wrong!?
+
+April:<br>
+I... I...
+
+Edgeworth:<br>
+[[File:Objection.gif]]
+
+Edgeworth:<br>
+Your Honor, this is ridiculous!
+
+Phoenix:<br>
+Your Honor, look at the witness's face? Does she seem amused to you!? The defense demands an answer.
+
+April:<br>
+La... laaa... lrrrrgf!
+
+Judge:<br>
+Witness, answer the question. Did you tap her phone?
+
+April:<br>
+...
+
+Judge:<br>
+Miss May!
+
+April:<br>
+Shut up, all of you! What gives you the right to talk to ME like that! You... you LAWYER!
+
+......
+
+April:<br>
+I-it's no fair! All of you g-ganging up on me like that... Oh, so I'm the bad girl, is that it? Is that it!? Uh... uh... uwaaaaaaah!
+
+Phoenix:<br>
+{{Color|#0070C0|(That did it! The court's seen the real Miss April May now! Now to deal the final blow!)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = You did it, didn't you?
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Miss May!
+
+April:<br>
+What is it you little shrimp! Talk to me in that tone of voice will you!?
+
+Phoenix:<br>
+You killed her, didn't you!
+
+Judge:<br>
+Order! There will be order!
+
+April:<br>
+What? How can you possibly say that!? Are you mad? A-all I did was a little wiretap... Oops!
+
+Phoenix:<br>
+So you admit you tapped her phone!
+
+April:<br>
+Heh... heh... hrrah! B-but wait! I didn't do ANYTHING bad like murder! I'm a good girl!
+
+Phoenix:<br>
+Really? Can you prove it!? {{Color|#0070C0|(No way can she prove it!)}}
+
+April:<br>
+You think you're so smart, Mr. Lawyer... But I can prove it! And I will!
+
+Phoenix:<br>
+You can't be serious! No way!
+
+April:<br>
+Way, I say! Way! Oh, and I assure you I'm serious, Mr. Lawyer! Hmph! Okay? So, the killing happened around 9:00 at night? Why, that's just when I was getting room service from that sweet bellboy...
+
+Phoenix:<br>
+R-room service!?
+
+April:<br>
+Ice coffee, I believe it was? Ice coffee? You know? Like normal coffee, but COLD. If you don't drink it quick, the ice melts and then you have... regular cold coffee.
+
+Phoenix:<br>
+I-ice coffee...!?
+
+April:<br>
+Think I'm making this up? Ask the bellboy! *wink*
+
+Edgeworth:<br>
+Ergo, the witness was not on the scene at the time of the murder!
+
+Phoenix:<br>
+<nowiki>!</nowiki>
+
+Judge:<br>
+So, where does that leave us...?
+
+Edgeworth:<br>
+It is my great displeasure to inform you... That the witness appears to have been tapping the victim's telephone. However! That is a separate crime, with no bearing on the current case whatsoever! Her testimony stands! She saw the defendant, Maya Fey, commit murder!
+
+Phoenix:<br>
+{{Color|#0070C0|(No! They're going to let her just walk away! There's no way I can win this unless I tie Miss May to the murder somehow...)}}
+
+''Leads to:''<br>
+"Well, does the defense have anything to say?"
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Why the wiretap?
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Why did you tap her phone?
+
+April:<br>
+...
+
+Phoenix:<br>
+Answer the question!
+
+April:<br>
+Do I have to? Isn't this a murder trial? Isn't tippity-tapping er... irrelevant?
+
+Phoenix:<br>
+{{Color|#0070C0|(Gah! She's saying exactly what Edgeworth wants her to say.)}} Miss May. You were tapping the victim's phone! I hardly call that "irrelevant"!
+
+Judge:<br>
+{{tt|While this court does not condone the defense's tone of voice, he has a point.|Changed from [While this court does not condone the defense's tone of speech, he has a point.] in the original release}} Well, Miss May? Do you have an explanation for the court? Can you prove you had nothing to do with this murder, even though you tapped her phone?
+
+Phoenix:<br>
+{{Color|#0070C0|(Hah! I'd like to see her pull THAT off!)}}
+
+April:<br>
+Mr. Lawyer, I saw that evil, evil grin! You were probably thinking "I'd like to see her pull THAT off," weren't you!
+
+Phoenix:<br>
+{{Color|#0070C0|(Damn... she's good!)}}
+
+April:<br>
+Well you're not the first man who's thought that! And of course... I can, and will!
+
+Phoenix:<br>
+You can't be serious! No way!
+
+April:<br>
+Way, I say! Way! Oh, and I assure you I'm serious, Mr. Lawyer! Hmph! Okay? So, the killing happened around 9:00 at night? Why, that's just when I was getting room service from that sweet bellboy...
+
+Phoenix:<br>
+R-room service!?
+
+April:<br>
+Ice coffee, I believe it was? Ice coffee? You know? Like normal coffee, but COLD. If you don't drink it quick, the ice melts and then you have... regular cold coffee.
+
+Phoenix:<br>
+I-ice coffee...!?
+
+April:<br>
+Think I'm making this up? Ask the bellboy! *wink*
+
+Edgeworth:<br>
+Ergo, the witness was not on the scene at the time of the murder!
+
+Phoenix:<br>
+<nowiki>!</nowiki>
+
+Judge:<br>
+So, where does that leave us...?
+
+Edgeworth:<br>
+It is my great displeasure to inform you... That the witness appears to have been tapping the victim's telephone. However! That is a separate crime, with no bearing on the current case whatsoever! Her testimony stands! She saw the defendant, Maya Fey, commit murder!
+
+Phoenix:<br>
+{{Color|#0070C0|(No! They're going to let her just walk away! There's no way I can win this unless I tie Miss May to the murder somehow...)}}
+
+''Leads to:''<br>
+"Well, does the defense have anything to say?"
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present anything else
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+Phoenix:<br>
+This is my evidence!
+
+Judge:<br>
+I'm afraid I'm not sure where you are going with all of this, Mr. Wright.
+
+Phoenix:<br>
+Um... "where"? Well, it's not so much a place as a... er...
+
+Edgeworth:<br>
+Come to the end of your bluff, Mr. Wright?
+
+Phoenix:<br>
+W-wait! Wait! That was, uh, practice! Here's the real evidence!
+
+Judge:<br>
+Mr. Wright, this court does not condone the presentation of evidence for "practice." Let's see your evidence, for real this time, Mr. Wright.
+
+''Leads back to:''<br>
+"Show me evidence proving that the witness had "heard" the murder weapon was a clock."
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+Judge:<br>
+Well, does the defense have anything to say?
+
+Phoenix:<br>
+Um, well... {{Color|#0070C0|(Come on, think of something!)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Call the bellboy as a witness
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+The defense would like to call the hotel bellboy as a witness! There's something suspicious there, and I'm going to get to the bottom of it!
+
+April:<br>
+I think you've sunken quite low enough already.
+
+Edgeworth:<br>
+[[File:Objection.gif]]
+
+Edgeworth:<br>
+I object to calling the bellboy!
+
+Phoenix:<br>
+W-why? What's your reason?
+
+Edgeworth:<br>
+Because I hold that the wiretapping had nothing to do with the killing!
+
+Phoenix:<br>
+...!
+
+Edgeworth:<br>
+However... If you agree to one condition, I'll consent to calling this witness.
+
+Phoenix:<br>
+Condition...?
+
+Edgeworth:<br>
+If Miss April May's alibi is not called into question after you examine the bellboy... {{tt|then you will recognize that Miss April May was not the killer, thus she is innocent!|Changed from [Then you will recognize that Miss April May was not the killer, thus she is innocent!] in the original release}} Therefore you must accept the verdict of "guilty" for Ms. Maya Fey! That is my condition.
+
+Phoenix:<br>
+{{Color|#0070C0|(What...!? I'd better find something suspicious in that bellboy's testimony... Otherwise Maya will be declared "guilty" on the spot! What should I do...?)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Accept the condition
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+{{Color|#0070C0|(Alright! I've got nothing to lose! Except for... well, everything!)}} Understood. I accept your condition.
+
+Edgeworth:<br>
+Hmph. Fool... You fell right into my trap!
+
+Phoenix:<br>
+{{Color|#0070C0|(Uh oh!)}} Uh... um, wait...
+
+''Leads to:''<br>
+"Very well! The court calls the hotel bellboy to the stand!"
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Give up
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+{{Color|#0070C0|(Grr! I can't accept those conditions!)}} Very well. The defense will refrain from calling the bellboy as a witness.
+
+Judge:<br>
+I see. You may continue your cross-examination, Mr. Wright.
+
+Phoenix:<br>
+Right. On with the cross-examination.
+
+Edgeworth:<br>
+What exactly do you have left to examine, Mr. Wright? Miss April May has admitted to the wiretap, yes. But that bears no relevance to the case at hand: murder! There's no way you can prove any connection!
+
+Phoenix:<br>
+{{Color|#0070C0|(Uh oh! Think! This can't be the end... but I'm out of evidence!)}}
+
+Judge:<br>
+Then I believe the cross-examination is over. Mr. Edgeworth, does the prosecution have any other witnesses to call?
+
+Edgeworth:<br>
+None, Your Honor. She's the last.
+
+Phoenix:<br>
+{{Color|#0070C0|(What!? B-but that means... Maya's guilty...!?)}} W-wait! Your Honor!
+
+Judge:<br>
+Yes, Mr. Wright?
+
+Phoenix:<br>
+The defense would like to call the bellboy after all!
+
+Edgeworth:<br>
+... Tsk tsk tsk... As I thought!
+
+Phoenix:<br>
+...?
+
+Edgeworth:<br>
+May I remind you, dear Mr. Wright. Should you question the bellboy... and Miss April May's alibi prove to be solid... then, by default, your client Ms. Maya Fey will be pronounced "guilty"! Are you prepared to accept my condition?
+
+Phoenix:<br>
+{{Color|#0070C0|(Edgeworth... He's got me backed into a corner... But I don't see any other way to take this!)}} I accept!
+
+''Leads to:''<br>
+"Very well! The court calls the hotel bellboy to the stand!"
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Continue examining Miss May
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Right. On with the cross-examination.
+
+Edgeworth:<br>
+What exactly do you have left to examine, Mr. Wright? Miss April May has admitted to the wiretap, yes. But that bears no relevance to the case at hand: murder! There's no way you can prove any connection!
+
+Phoenix:<br>
+{{Color|#0070C0|(Uh oh! Think! This can't be the end... but I'm out of evidence!)}}
+
+Judge:<br>
+Then I believe the cross-examination is over. Mr. Edgeworth, does the prosecution have any other witnesses to call?
+
+Edgeworth:<br>
+None, Your Honor. She's the last.
+
+Phoenix:<br>
+{{Color|#0070C0|(What!? B-but that means... Maya's guilty...!?)}} W-wait! Your Honor!
+
+Judge:<br>
+Yes, Mr. Wright?
+
+Phoenix:<br>
+The defense would like to call the bellboy after all!
+
+Edgeworth:<br>
+... Tsk tsk tsk... As I thought!
+
+Phoenix:<br>
+...?
+
+Edgeworth:<br>
+May I remind you, dear Mr. Wright. Should you question the bellboy... and Miss April May's alibi prove to be solid... then, by default, your client Ms. Maya Fey will be pronounced "guilty"! Are you prepared to accept my condition?
+
+Phoenix:<br>
+{{Color|#0070C0|(Edgeworth... He's got me backed into a corner... But I don't see any other way to take this!)}} I accept!
+
+''Leads to:''<br>
+"Very well! The court calls the hotel bellboy to the stand!"
+}}
+{{Boxes end}}
+
+Judge:<br>
+Very well! The court calls the hotel bellboy to the stand!
+
+-----
+
+Edgeworth:<br>
+I believe we're ready for the witness to testify. He certainly does look like a bellboy.
+
+Bellboy:<br>
+Yes, sir. I received your summons in the middle of work, sir. I'm happy to be of service.
+
+Judge:<br>
+That tea set looks rather heavy, so without further ado, the witness may begin his testimony.
+
+Bellboy:<br>
+Very good, sir!
+
+-----
+
+<center>{{Color|blue|Witness Testimony}}</center>
+<center>{{Color|#E16935|-- Miss May's Room Service --}}</center>
+
+Bellboy:<br>
+I am the head bellboy at the fine Gatewater Hotel, in business for four generations!<br>
+I believe I received a call after 8:00 in the evening from our guest, Miss May.<br>
+She asked for an ice coffee to be brought to her at 9:00, on the dot, sir.<br>
+I brought it to her at precisely the requested time, of course.<br>
+And I delivered the ice coffee to our guest Miss May, herself.
+
+-----
+
+Judge:<br>
+I see. The defense may begin its cross-examination.
+
+Phoenix:<br>
+R-right! I'm ready. {{Color|#0070C0|(I hope... This is it... If I can't prove Miss May was involved with the murder now... Maya will be finished!)}}
+
+-----
+
+<center>{{Color|red|Cross Examination}}</center>
+<center>{{Color|#E16935|-- Miss May's Room Service --}}</center>
+
+Bellboy:<br>
+{{Color|green|I am the head bellboy at the fine Gatewater Hotel, in business for four generations!}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Holdit.gif]]
+
+Phoenix:<br>
+What exactly is it you do at the hotel?
+
+Bellboy:<br>
+Why, anything required of me, sir. I check in guests, I check out guests. I clean rooms, I make beds. I even deliver room service, sir. I checked Miss May in personally.
+
+Phoenix:<br>
+Are you always so... so prim?
+
+Judge:<br>
+Mr. Wright. You will refrain from asking frivolous questions...
+}}
+{{Boxes end}}
+
+Bellboy:<br>
+{{Color|green|I believe I received a call after 8:00 in the evening from our guest, Miss May.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Holdit.gif]]
+
+Phoenix:<br>
+Are you sure it was Miss May on the phone?
+
+Bellboy:<br>
+Absolutely, sir.
+
+Phoenix:<br>
+H-how can you be so certain!?
+
+Bellboy:<br>
+I checked Miss May in personally, sir. Not only did I see her in all her stunning radiance, but I also heard her voice. And then I saw THEM, and I... Ahem. Er... ahem! The point being, I remembered her quite well, sir.
+
+Judge:<br>
+Yes, what then?
+}}
+{{Boxes end}}
+
+Bellboy:<br>
+{{Color|green|She asked for an ice coffee to be brought to her at 9:00, on the dot, sir.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Holdit.gif]]
+
+Phoenix:<br>
+9:00 "on the dot," you say?
+
+Bellboy:<br>
+Yes. I confirmed that detail several times. She was watching a program on the TV, and wished to drink after she finished, sir.
+
+Phoenix:<br>
+{{Color|#0070C0|(9:00... the time of the murder!)}}
+}}
+{{Boxes end}}
+
+Bellboy:<br>
+{{Color|green|I brought it to her at precisely the requested time, of course.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Holdit.gif]]
+
+Phoenix:<br>
+"Precisely" 9:00, then?
+
+Bellboy:<br>
+Precisely, exactly, and most definitely, sir, 9:00 PM.
+
+Phoenix:<br>
+How can you be so sure!?
+
+Bellboy:<br>
+Miss May was quite insistent that it be brought then. "Oh, bellboy? Tee hee! I'd like, like, ice coffee at exactly 9:00!" Something like that, sir. Therefore, I knocked on her door at the crack of 9:00, sir.
+
+Phoenix:<br>
+{{Color|#0070C0|(Why would she be so particular about the time?)}}
+}}
+{{Boxes end}}
+
+Bellboy:<br>
+{{Color|green|And I delivered the ice coffee to our guest Miss May, herself.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Holdit.gif]]
+
+Phoenix:<br>
+You are sure it was Miss April May herself?
+
+Bellboy:<br>
+Ab-SO-lutely, sir.
+
+Phoenix:<br>
+"Ab-SO-lutely"...?
+
+Bellboy:<br>
+Yes, sir. As in, "so very absolutely," sir. It's an endearing mannerism of mine.
+
+Phoenix:<br>
+How come you're so very certain!?
+
+Bellboy:<br>
+Well, when I brought the room service, sir... S-she... the guest, sir, favored me w-with a, um, an "embrasser," sir.
+
+Phoenix:<br>
+"Embrasser"!? Is that French for "embrace"?
+
+Bellboy:<br>
+It's French for "kiss," sir. But not a french kiss, sir! More of a peck on the cheek.
+
+Phoenix:<br>
+Wh-why would she have done that...?
+
+Bellboy:<br>
+I believe, perhaps, she was momentarily swayed by my prim demeanor, sir. It was a moment I shall never, ever forget, sir.
+
+Phoenix:<br>
+{{Color|#0070C0|(Sounds pretty fishy to me... I think our Miss May was up to something and wanted the bellboy to remember her!)}}
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+{{Color|#0070C0|(This bellboy wouldn't have any reason to lie... But I have to find something to use in his testimony! One more time. I'll press him until he spills the beans... or his tea!)}}
+
+-----
+
+''After pressing fourth and fifth statements:''
+
+Phoenix:<br>
+... It's no good! {{Color|#0070C0|(There's nothing there! Is... is that it!?)}}
+
+Edgeworth:<br>
+Tsk tsk. Finally, you understand. This bellboy has absolutely no reason to lie! Now... If you have any decency, you will end this rather tedious cross-examination here!
+
+Judge:<br>
+Hmm. It was a bit tedious. The witness may leave the stand.
+
+Phoenix:<br>
+{{Color|#0070C0|(I can't let this happen... can I?)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Protest
+}}
+
+{{NavBox row
+|
+|
+''Leads to:''<br>
+"W-wait! Please wait!"
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Give up
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+{{Color|#0070C0|(No...! If I give up now, I lose everything... If I just give up the case, I'd be giving up the very reason I became a lawyer!)}}
+
+''Leads to:''<br>
+"W-wait! Please wait!"
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+W-wait! Please wait!
+
+Judge:<br>
+Yes? Does the defense have something to add?
+
+Phoenix:<br>
+One last question... let me ask one last question!
+
+Edgeworth:<br>
+[[File:Objection.gif]]
+
+Edgeworth:<br>
+Your Honor, I must object. This charade of justice has gone on long enough!
+
+Judge:<br>
+Now, now, Mr. Edgeworth. Alright Mr. Wright. I'll give you one more question, that's all.
+
+Phoenix:<br>
+{{Color|#0070C0|(Okay. This is really it, now. This is my last chance! What do I ask him about...!?)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Check-in
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+T-tell me about check-in! Tell me about when you checked-in Miss May.
+
+Bellboy:<br>
+Oh, alright. Very well, sir. My first thought was that she was a beautiful, beautiful person. She's just my type of girl, so it was a disappointment, really.
+
+Phoenix:<br>
+I see... ? Excuse me... what exactly was a "disappointment"?
+
+Bellboy:<br>
+Well, I am not without charm, sir, but even I'd have little chance with her lover there.
+
+Phoenix:<br>
+{{Color|#0070C0|(...! What did he say!?)}} What did you say!?
+
+Bellboy:<br>
+Ah! Oh... er... rather, quite!
+
+Phoenix:<br>
+Bellboy! Tell us the truth now... Did Miss May check in {{Color|#E16935|with another person?}}
+
+Edgeworth:<br>
+[[File:Objection.gif]]
+
+''Leads to:''<br>
+"I object! That was... objectionable!"
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Room service
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+T-tell me again about er... room service!
+
+Bellboy:<br>
+A-again, sir? At exactly 9:00, I delivered room service to Miss May in room 303. The guest had requested ice coffee... $18 was the charge, as I recall.
+
+Phoenix:<br>
+I see... ...? E-eighteen dollars? Doesn't that seem a bit expensive?
+
+Bellboy:<br>
+Y-yes, well, ice coffee for two, you know. And we don't skimp on the ice, sir.
+
+Phoenix:<br>
+{{Color|#0070C0|(...! What did he say!?)}} What did you say!?
+
+Bellboy:<br>
+Ah! Oh... er... rather, quite!
+
+Phoenix:<br>
+Bellboy! Tell us the truth now... Was {{Color|#E16935|someone}} else staying in Miss May's room?
+
+Edgeworth:<br>
+[[File:Objection.gif]]
+
+''Leads to:''<br>
+"I object! That was... objectionable!"
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Bed making
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Bed... bed making! Tell me about making beds that day.
+
+Edgeworth:<br>
+I was wondering what you were going to ask, but bed making? A new low!
+
+Judge:<br>
+Now, now, Mr. Edgeworth. The witness will answer the defense's question.
+
+Bellboy:<br>
+Yes, well, it was quite like any other day's bed making. I changed the sheets, the pillowcases, and then I proceeded to make the bed. I had to bring pillows for two, of course, but they're quite light, you see.
+
+Phoenix:<br>
+I see. Thank you. ... {{Color|#0070C0|(Pillows... for two!?)}} Bellboy! What did you just say?
+
+Bellboy:<br>
+Eh!? Ah, yes, pillows are light... sir?
+
+Phoenix:<br>
+Bellboy! Tell us the truth now... Was {{Color|#E16935|someone else}} staying in Miss May's room?
+
+Edgeworth:<br>
+[[File:Objection.gif]]
+
+''Leads to:''<br>
+"I object! That was... objectionable!"
+}}
+{{Boxes end}}
+
+Edgeworth:<br>
+I object! That was... objectionable!
+
+Judge:<br>
+... Objection overruled. The witness will answer the question.
+
+Bellboy:<br>
+Er... yes, I see.
+
+Phoenix:<br>
+Why did you not mention this in your testimony!?
+
+Bellboy:<br>
+W-well, sir, you er... you didn't ask!
+
+Phoenix:<br>
+{{Color|#0070C0|(Nice try!)}} That's the sort of thing you're normally supposed to mention!
+
+Bellboy:<br>
+Ah, yes, quite. Indeed... It was the, er, good barrister there, Mr. Edgeworth, who...
+
+Phoenix:<br>
+<nowiki>!</nowiki>
+
+Bellboy:<br>
+He asked me not to mention it if I wasn't specifically asked, sir.
+
+Edgeworth:<br>
+Oof! Y-you fool!
+
+-----
+
+Phoenix:<br>
+I've done it... I've won!
+
+-----
+
+Phoenix:<br>
+Miss April May checked into a twin room... with a man. Correct?
+
+Bellboy:<br>
+Yes, sir.
+
+Phoenix:<br>
+Then, when you brought them room service, you didn't see that man in the room...?
+
+Bellboy:<br>
+That's right, sir.
+
+Judge:<br>
+Hmm...
+
+Phoenix:<br>
+Your Honor! We have just learned of another person involved who may have been the murderer! {{tt|In light of this new fact, I hold that it's impossible to judge the defendant.|Changed from [In this new light, I hold that it's impossible to judge the defendant.] in the original release}} {{tt|Wouldn't you agree, Mr. Edgeworth?|Changed from [You agree, Mr. Edgeworth?] in the original release}}
+
+Edgeworth:<br>
+{{tt|And who, Mr. Wright! Who is this "other person"!|Changed from [Who! Who is this 'other person'!] in the original release}}
+
+Phoenix:<br>
+Simple, it was...
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Miss April May
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+None other than Miss April May!
+
+Edgeworth:<br>
+[[File:Objection.gif]]
+
+Edgeworth:<br>
+Eh!? Have you heard nothing that has transpired so far!? She has an alibi! She was in the hotel at the time of the murder!
+
+Phoenix:<br>
+Oh... right.
+
+Judge:<br>
+Mr. Wright!
+
+Phoenix:<br>
+S-sorry, Your Honor! Give me one more chance!
+
+''Leads back to:''<br>
+"Simple, it was..."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The man with Miss May
+}}
+
+{{NavBox row
+|
+|
+''Leads to:''<br>
+"The man who checked in with Miss May!"
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The Bellboy
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+It was the bellboy and none other!
+
+Judge:<br>
+Well, this comes as some surprise...
+
+Edgeworth:<br>
+Your Honor, Mr. Wright... It was the bellboy who confirmed Miss May's alibi... And this in turn confirms the bellboy's alibi! He was in the hotel!
+
+Phoenix:<br>
+Well, s-sure... if you put it that way...
+
+Edgeworth:<br>
+I do put it that way, and I trust you will too!
+
+Phoenix:<br>
+But what if they were in cahoots!
+
+Judge:<br>
+You have evidence of this?
+
+Phoenix:<br>
+Um... no, Your Honor.
+
+Judge:<br>
+Mr. Wright!
+
+Phoenix:<br>
+S-sorry, Your Honor! Give me one more chance!
+
+''Leads back to:''<br>
+"Simple, it was..."
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+The man who checked in with Miss May!
+
+Edgeworth:<br>
+Oof!
+
+Phoenix:<br>
+Your Honor! As has been previously revealed, Miss April May was tapping the victim's phone. Yet Miss May herself has an alibi at the time of the murder. However, that does not clear the man that was with her! The bellboy saw no one else in the room at the time of the murder!!!
+
+Edgeworth:<br>
+M-my, what a convenient little setup... but it's too late...
+
+Phoenix:<br>
+"Too late"? I suppose you'd like it if it was too late, wouldn't you... After all, it was you who hid the presence of the other man from this court!
+
+Edgeworth:<br>
+Oof! Upstart... amateur...! T-these accusations are... ludicrous!
+
+Judge:<br>
+Enough! The court acknowledges the defense's argument. I expect the prosecution and defense to look into this matter fully! Am I understood?
+
+Edgeworth:<br>
+Yes... *gasp* Yes, Your Honor.
+
+Judge:<br>
+That is all today for the trial of Maya Fey. Court is adjourned!
+
+-----
+
+<center>{{Color|green|September 7, 2:24 PM<br>District Court<br>Defendant Lobby No. 1}}</center>
+
+
+Maya:<br>
+Mr. Wright! You were amazing in there!
+
+Phoenix:<br>
+R-really?
+
+Maya:<br>
+I think I might be your newest fan!
+
+Phoenix:<br>
+Oh, I was just "doing my job" you know... heh heh.
+
+Maya:<br>
+Then again, that other attorney was pretty cool, too...
+
+Phoenix:<br>
+Huh?
+
+Maya:<br>
+That face of his! With his eyes wide, and trembling lips! It sent shivers up my spine!
+
+Phoenix:<br>
+Hmm... if you say so.
+
+Maya:<br>
+So, what happens with me? Do I get to go home now?
+
+Phoenix:<br>
+{{tt|Um, well...|Changed from [Well, no.] in the original release}} {{tt|No, I don't think so. Not yet.|Changed from [I don't think so. Not yet.] in the original release}}
+
+Maya:<br>
+Oh... I see.
+
+Phoenix:<br>
+But I got a great lead in today's trial!
+
+Maya:<br>
+A "lead"?
+
+Phoenix:<br>
+That man with Miss May! He's the key!
+
+Maya:<br>
+Oh! I get it. What happened to Miss May after that, anyway?
+
+Phoenix:<br>
+I heard they arrested her. I guess she's learning her charms won't work everywhere. She's probably at the detention center now. I may have to go down there later. Anyway. This case is far from closed.
+
+Maya:<br>
+Yes sir!
+
+Phoenix:<br>
+I'm going to find out more about this man.
+
+Maya:<br>
+Do you think he was the one who...?
+
+Phoenix:<br>
+Maybe so.
+
+Maya:<br>
+Sis...
+
+Phoenix:<br>
+Don't worry, I'll find him by tomorrow. I promise.
+
+Maya:<br>
+I'm counting on you!
+
+-----
+
+Phoenix:<br>
+I asked for a full record of April May's testimony. I thought it might come in handy during the trial tomorrow. But now that I have it, I'm not so sure. Most of her testimony was all lies... {{tt|In fact, there's only one part that hasn't been stricken from the record.|Changed from [In fact, there's only one part that got left on the record.] in the original release}}
+
+{{Color|#0070C0|May Testimony added to the Court Record.}}
+
+Phoenix:<br>
+I don't know how much good this will do me at all, now. Anyway, time to hit the pavement and do some investigating! {{tt|Maya doesn't belong in that detention center, and it's up to me to set her free!|Changed from [Maya doesn't belong in that detention center, and it's up to me to get her free!] in the original release}}
+
+<div style="text-align: right;">To be continued.</div>
+
+-----
+-----
+-----
+
+{{NavBox
+|bgcolor = black
+|fgcolor = wheat
+|name    = Presenting wrong evidence during testimony
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Objection.gif]]
+
+Phoenix:<br>
+Your Honor! That statement contradicts this evidence!
+
+Judge:<br>
+...? It does? I don't see anything contradictory.
+
+Phoenix:<br>
+Huh? Really?
+
+Judge:<br>
+Objection overruled. Try to think before you make accusations, Mr. Wright!
+
+Phoenix:<br>
+{{Color|#0070C0|(Whoops! That didn't go so well.)}}
+}}
+
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = black
+|fgcolor = wheat
+|name    = Presenting wrong evidence during testimony
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Objection.gif]]
+
+Phoenix:<br>
+Your Honor! What do you think about the witness's statement?
+
+Judge:<br>
+Uh... I'm not sure I follow?
+
+Phoenix:<br>
+It clearly, er, contradicts the... um... I thought...
+
+Judge:<br>
+You don't sound very convinced, Mr. Wright. Objection overruled.
+
+Phoenix:<br>
+{{Color|#0070C0|(I don't think that won me any points with the judge...)}}
+}}
+
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = black
+|fgcolor = wheat
+|name    = Presenting wrong evidence during testimony
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Objection.gif]]
+
+Phoenix:<br>
+This evidence clearly reveals the contradiction in that statement, Your Honor!
+
+Judge:<br>
+How exactly are that evidence and the statement just now related...?
+
+Phoenix:<br>
+They aren't, are they...
+
+Judge:<br >
+Not at all. Mr. Wright, please think the facts over before making accusations.
+
+Phoenix:<br>
+{{Color|#0070C0|(I don't think that won me any points with the judge...)}}
+}}
+
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = black
+|fgcolor = wheat
+|name    = Presenting wrong evidence during testimony
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Objection.gif]]
+
+Phoenix:<br>
+The witness's statement is clearly faulty, Your Honor!
+
+Judge:<br>
+... I'm sorry, but I can see nothing faulty. Unfortunately, I will have to penalize you, Mr. Wright.
+
+Phoenix:<br>
+{{Color|#0070C0|(Ugh. I must be on the wrong track?)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = black
+|fgcolor = wheat
+|name    = Too many penalties
+}}
+
+{{NavBox row
+|
+|
+Judge:<br>
+That's enough! This court see no reason to further prolong the trial. The defense has failed to give the court sufficient reason to doubt the prosecution's claim! This court find the defendant, Ms. Maya Fey...
+
+<center>'''Guilty'''</center>
+
+
+Judge:<br>
+The accused will surrender to the court immediately, to be held pending trial at a higher court within a month from today's date. That is all. The court is adjourned!
+}}
+{{Boxes end}}
+
+[[Category:Transcripts]]
+[[Category:Phoenix Wright: Ace Attorney]]

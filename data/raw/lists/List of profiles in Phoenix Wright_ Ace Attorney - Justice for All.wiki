@@ -1,0 +1,317 @@
+This page contains a list of the character profiles in [[Phoenix Wright]]'s [[court record]] for each case in ''[[Phoenix Wright: Ace Attorney - Justice for All]]''.
+
+==''[[The Lost Turnabout]]''==
+{{Profile
+|image       = Maggey_Byrde_Mugshot.png{{!}}100px
+|name        = Maggey Byrde
+|age         = 22
+|gender      = Female
+|description = [[Phoenix Wright|My]] client. The only thing I can recall is that she's a policewoman.
+}}
+{{Profile
+|image       = Dustin_Prince.png{{!}}100px
+|name        = Dustin Prince
+|age         = 30
+|gender      = Male
+|description = The victim, and a policeman. It seems that he was dating the defendant, Maggey Byrde.
+}}
+{{Profile
+|image       = Mugshot-payne.png{{!}}100px
+|name        = Winston Payne
+|age         = 53
+|gender      = Male
+|description = The prosecutor for this case. Lacks presence. Generally bad at getting his points across.
+}}
+{{Profile
+|image       = Dick_Gumshoe_Mugshot.png{{!}}100px
+|name        = Dick Gumshoe
+|age         = 31
+|gender      = Male
+|description = Detective at the [[Criminal Affairs Department|local precinct]]. In charge of the initial investigation.
+}}
+{{Profile
+|image        = Maya_Fey_Mugshot.png{{!}}100px
+|name         = Maya
+|name2        = Maya Fey
+|age          = ??
+|age2         = 18
+|gender       = Female
+|description  = I don't remember who she is, but I get the feeling I know her...
+|description2 = My assistant [[Turnabout Goodbyes|until a year ago]]. Now she's training to be a [[Kurain Channeling Technique|spirit medium]].
+}}
+{{Profile
+|image       = Richard_Wellington_Mugshot.png{{!}}100px
+|name        = Richard Wellington
+|age         = 22
+|gender      = Male
+|description = A self-proclaimed "Drifting Virtuoso" who is still looking for the "right" college.
+}}
+
+==''[[Reunion, and Turnabout]]''==
+{{Profile
+|image        = Maya_Fey_Mugshot.png{{!}}100px
+|name         = Maya Fey
+|age          = 18
+|gender       = Female
+|description  = [[Phoenix Wright|My]] assistant [[Turnabout Goodbyes|until a year ago]]. Now she's training to be a [[Kurain Channeling Technique|spirit medium]].
+|description2 = The defendant, and my client. Was arrested on suspicion of murder while channeling.
+}}
+{{Profile
+|image        = Turner Gray Mugshot.png{{!}}100px
+|name         = Dr. Turner Grey
+|age          = 35
+|gender       = Male
+|description  = The director of the [[Grey Surgical Clinic]] where the malpractice incident occurred.
+|description2 = Grey Surgical Clinic Director. Had a malpractice incident. Murdered during a channeling.
+}}
+{{Profile
+|image        = Pearl Fey.png{{!}}100px
+|name         = Pearl Fey
+|age          = 8
+|gender       = Female
+|description  = Ran away as soon as she saw me. A girl who is Maya's little cousin.
+|description2 = Maya's cousin. A channeling prodigy with intense spiritual power. Also the youngest.
+}}
+{{Profile
+|image        = Morgan Fey Mugshot.png{{!}}100px
+|name         = Morgan Fey
+|age          = ??
+|gender       = Female
+|description  = Maya's aunt. She has a strange, powerful aura about her.
+|description2 = Maya's aunt. A member of the [[Fey clan]] branch family. She is the mother of Pearl.
+}}
+{{Profile
+|image       = Lotta Hart JFA Mugshot.png{{!}}100px
+|name        = Lotta Hart
+|age         = 23
+|gender      = Female
+|description = Claims to be an investigative photographer. She lives for the next big scoop.
+}}
+{{Profile
+|image       = Dick_Gumshoe_Mugshot.png{{!}}100px
+|name        = Dick Gumshoe
+|age         = 31
+|gender      = Male
+|description = Detective at the [[Criminal Affairs Department|local precinct]]. In charge of the initial investigation.
+}}
+{{Profile
+|image        = Ini Miney.png{{!}}100px
+|name         = Ini Miney
+|age          = 21
+|gender       = Female
+|description  = College student. A huge fan of the occult and is doing research in parapsychology.
+|description2 = College student. Researching parapsychology. Older sister, [[Mimi Miney|Mimi]], died in a car accident.
+}}
+{{Profile
+|image       = Mimi Miney.png{{!}}100px
+|name        = Mimi Miney
+|age         = Deceased
+|gender      = Female
+|description = Died in a car accident 1 year ago. Was Ini's older sister, nurse at Dr. Grey's clinic.
+}}
+{{Profile
+|image       = Mia Fey (Trilogy).png{{!}}100px
+|name        = Mia Fey
+|age         = Deceased
+|gender      = Female
+|description = Maya's older sister. She was a top notch lawyer and my mentor and friend forever.
+}}
+{{Profile
+|image       = Franziska HD Mugshot.png{{!}}100px
+|name        = Franziska von Karma
+|age         = 18
+|gender      = Female
+|description = Became a prosecutor in [[Germany]] at age 13. A prodigy who has never known defeat.
+}}
+{{Profile
+|image       = Ami Fey.png{{!}}100px
+|name        = Ami Fey
+|age         = Deceased
+|gender      = Female
+|description = [[Kurain Channeling Technique]] founder. Legend says her soul is sealed in the [[Sacred Urn]].
+}}
+{{Profile
+|image       = Hotti Mugshot.png{{!}}100px
+|name        = Director Hotti (purported)
+|age         = ??
+|gender      = Male
+|description = A peculiar patient who claims to be Director Hotti. Seems to be extremely "healthy".
+}}
+
+==''[[Turnabout Big Top]]''==
+{{Profile
+|image       = Maya_Fey_Mugshot.png{{!}}100px
+|name        = Maya Fey
+|age         = 18
+|gender      = Female
+|description = [[Phoenix Wright|My]] assistant and a disciple in the [[Kurain Village|Kurain]] tradition of [[Kurain Channeling Technique|spirit channeling]].
+}}
+{{Profile
+|image       = Dick_Gumshoe_Mugshot.png{{!}}100px
+|name        = Dick Gumshoe
+|age         = 31
+|gender      = Male
+|description = Detective at the [[Criminal Affairs Department|local precinct]]. In charge of the initial investigation.
+}}
+{{Profile
+|image       = Franziska HD Mugshot.png{{!}}100px
+|name        = Franziska von Karma
+|age         = 18
+|gender      = Female
+|description = A prosecutor in [[Germany]] since age 13, she has come to [[United States|America]] to defeat me in court.
+}}
+{{Profile
+|image       = Max Galactica Mugshot.png{{!}}100px
+|name        = Max
+|age         = 21
+|gender      = Male
+|description = A "fabulous" magician famed for his aerial illusions. Accused of murder.
+}}
+{{Profile
+|image       = Regina Berry Mugshot.png{{!}}100px
+|name        = Regina Berry
+|age         = 16
+|gender      = Female
+|description = The idol of the Berry Big Circus and daughter to Russel Berry, the Ringmaster.
+}}
+{{Profile
+|image       = Russell Berry.png{{!}}100px
+|name        = Russell Berry
+|age         = 52
+|gender      = Male
+|description = The victim and Ringmaster of the Berry Big Circus. Regina Berry's father.
+}}
+{{Profile
+|image       = Benjamin Woodman Mugshot.png{{!}}100px
+|name        = Ben
+|age         = 31
+|gender      = Male
+|description = Real Name: Benjamin Woodman. A ventriloquist. Conversing with him is really tiring.
+|description2 = Real Name: Benjamin Woodman. Without his puppet [[Trilo]], Ben won't say much.}}
+{{Profile
+|image       = Moe Mugshot.png{{!}}100px
+|name        = Moe
+|age         = 46
+|gender      = Male
+|description = Real Name: Lawrence Curls. The [[Russel Berry|Ringmaster]]'s old friend, a pleasant stooge of a clown.
+}}
+{{Profile
+|image       = Acro Mugshot.png{{!}}100px
+|name        = Acro
+|age         = 26
+|gender      = Male
+|description = Real Name: Ken Dingling. A star acrobat currently undergoing rehabilitation.
+|description2 = Real Name: Ken Dingling. Seriously injured both legs while training six months ago.}}
+{{Profile
+|image       = Sean Dingling.png{{!}}100px
+|name        = Bat
+|age         = 22
+|gender      = Male
+|description = Real Name: Sean Dingling. Bit on the head six months ago by [[Léon]]. Still in a coma.
+}}
+
+==''[[Farewell, My Turnabout]]''==
+{{Profile
+|image       = Maya_Fey_Mugshot.png{{!}}100px
+|name        = Maya Fey
+|age         = 18
+|gender      = Female
+|description = [[Phoenix Wright|My]] assistant and a disciple in the [[Kurain Village|Kurain]] tradition of [[Kurain Channeling Technique|spirit channeling]].
+}}
+{{Profile
+|image       = Pearl Fey.png{{!}}100px
+|name        = Pearl Fey
+|age         = 8
+|gender      = Female
+|description = Maya's cousin. A channeling prodigy with intense spiritual power. Also the youngest.
+}}
+{{Profile
+|image       = Will Powers JFA Mugshot.png{{!}}100px
+|name        = Will Powers
+|age         = 24
+|gender      = Male
+|description = Was the [[Steel Samurai]]. His face is a bit intimidating, so he's got hard luck in showbiz.
+}}
+{{Profile
+|image       = Wendy Oldbag JFA Mugshot.png{{!}}100px
+|name        = Security Lady
+|age         = ??
+|gender      = Female
+|description = Member of [[Gatewater Imperial Hotel|hotel]] security. I'm pretty sure her real name is [[Wendy Oldbag]].
+}}
+{{Profile
+|image       = Lotta Hart JFA Mugshot.png{{!}}100px
+|name        = Lotta Hart
+|age         = 23
+|gender      = Female
+|description = Claims to be an investigative photographer. Latest field: the seedy world of tabloids.
+}}
+{{Profile
+|image       = Dick_Gumshoe_Mugshot.png{{!}}100px
+|name        = Dick Gumshoe
+|age         = 31
+|gender      = Male
+|description = Detective at the [[Criminal Affairs Department|local precinct]]. In charge of the initial investigation.
+}}
+{{Profile
+|image       = Juan Corrida.png{{!}}100px
+|name        = Juan Corrida
+|age         = 21
+|gender      = Male
+|description = The victim. A young star who played the [[Jammin' Ninja]]. Was on bad terms with [[Matt Engarde|Engarde]].
+}}
+{{Profile
+|image        = Matt Engarde Mugshot.png{{!}}100px
+|name         = Matt Engarde
+|age          = 21
+|gender       = Male
+|description  = Popular young actor who plays the [[Nickel Samurai]]. Is rivals with the Jammin' Ninja.
+|description2 = My client. A hot-shot star who plays the Nickel Samurai. Is rivals with the Jammin' Ninja.
+}}
+{{Profile
+|image       = Adrian Andrews Mugshot.png{{!}}100px
+|name        = Adrian Andrews
+|age         = 23
+|gender      = Female
+|description = Engarde's manager. An intelligent woman who seems to have it all together.
+}}
+{{Profile
+|image       = Franziska HD Mugshot.png{{!}}100px
+|name        = Franziska von Karma
+|age         = 18
+|gender      = Female
+|description = A prosecutor in [[Germany]] since age 13, she has come to [[United States|America]] to defeat me in court.
+}}
+{{Profile
+|image        = Celeste Inpax.png{{!}}100px
+|name         = Celeste Inpax
+|age          = Deceased
+|gender       = Female
+|description  = Was Andrews' mentor and Corrida's manager. Killed herself two years ago.
+|description2 = Killed herself two years ago. Was Corrida's manager and fiancée, and Andrews' mentor.
+}}
+{{Profile
+|image       = Edgeworth1 HD.png{{!}}100px
+|name        = Miles Edgeworth
+|age         = 25
+|gender      = Male
+|description = A gifted prosecutor. He disappeared suddenly [[Rise from the Ashes|a year ago]].
+}}
+{{Profile
+|image       = John Doe JFA.png{{!}}100px
+|name        = John Doe
+|age         = ??
+|gender      = Male
+|description = The butler of [[Engarde Mansion]]. But for some reason, I get the feeling we've met before...
+}}
+{{Profile
+|image       = Shelly de Killer Mugshot.png{{!}}100px
+|name        = Shelly de Killer
+|age         = ??
+|gender      = Male
+|description = A professional assassin. Always leaves a Shelly card near his victim's body.
+}}
+{{CharacterJFA}}
+
+[[Category:Profiles|Phoenix Wright: Ace Attorney - Justice for All, List of Profiles in]]
+[[Category:Phoenix Wright: Ace Attorney - Justice for All]]

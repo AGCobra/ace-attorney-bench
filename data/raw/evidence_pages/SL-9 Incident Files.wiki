@@ -1,0 +1,56 @@
+{{EvidenceInfo
+|name        = SL-9 Incident files
+|image       = SL-9 Incident Files.png
+|description = Files for the "[[Joe Darke|Darke]] [[SL-9 Incident|killings]]", solved two years ago. Click [[SL-9 Incident Files#Contents|here]] for details.
+|type        = Reports
+|obtained    = Received from [[Lana Skye]].
+|episode     = ''[[Rise from the Ashes]]''
+}}
+The '''[[SL-9 Incident]] files''' are a collection of reports concerning the SL-9 Incident (colloquially known as the "[[Joe Darke]] Killings"), which were a series of murders at the hands of [[Joe Darke]] that culminated in the killing of prosecutor [[Neil Marshall]] in an [[Chief's office|office]] inside the [[Los Angeles]] [[Police department|Police Department]]. This last incident allowed Darke to finally be caught and put on trial, whereupon he was promptly found guilty and executed soon after. The files were used as evidence in [[Phoenix Wright]]'s [[investigation]] into [[Rise from the Ashes|the murder]] of [[Bruce Goodman]].
+
+==Role in Goodman murder case==
+:''Main article: [[Rise from the Ashes]]''
+Two years after the apparent resolution of the SL-9 Incident, Neil's older brother [[Jake Marshall|Jake]] attempted to steal the evidence from the incident from the [[evidence room]], as he was trying to get the case reopened before [[evidence transferal]]. Meanwhile, Chief Prosecutor [[Lana Skye]], a witness in Neil's murder, was put on trial for murdering [[Bruce Goodman]], who had been the head investigator in the incident. On the night of SL-9, her superior, [[Damon Gant]], had convinced her that he had evidence that proved her younger sister [[Ema Skye|Ema]] had accidentally been the one who killed Neil, and had used this "fact" against her to take the fall for Goodman's death. However, when her defense attorney [[Phoenix Wright]] began to show signs that he could defeat Gant, Lana acquired the SL-9 Incident files for him. The files proved to be vital to Wright's case, allowing him to prove that Gant had not only murdered Goodman, but also Neil two years previously.
+
+The most notable thing about the SL-9 Incident Files is that, excluding the SL-9 victims themselves (which the exception of Neil Marshall), every person mentioned in the file was involved in some way with Lana Skye's trial, albeit with different roles.
+
+==Contents==
+===Page 1===
+{{Quote||
+- Incident No. SL-9 - <br>
+Closed <br>
+* Criminal: [[Joe Darke]] <br>
+* Crime: Serial murder <br>
+* Sentence: Death
+}}
+
+===Page 2===
+{{Quote|| 
+- Victims - <br>
+* [[Edward Jones]] <br>
+* [[Jason Knight]] <br>
+* [[Edith Kirby]] <br>
+* [[Rachael Moss]] <br>
+* [[Jeb Bates]] <br>
+* [[Neil Marshall]]
+}}
+
+===Page 3===
+{{Quote|| 
+- Trial Data - <br>
+* Head Prosecutor: [[Miles Edgeworth]] <br>
+* Witnesses: [[Lana Skye]], [[Ema Skye]]
+}}
+
+===Page 4===
+{{Quote||
+- Investigation Task Force -<br>
+* Executive Investigators: [[Damon Gant]], Lana Skye<br>
+* Head Investigator: [[Bruce Goodman]]<br>
+* Investigators: [[Jake Marshall]], [[Angel Starr]]
+}}
+
+{{EvidenceNavBoxPW}}
+
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney]]

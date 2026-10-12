@@ -1,0 +1,24 @@
+{{EvidenceInfo
+|name        = Bloody ace
+|image       = Bloody Ace HD.png
+|description = Received from [[Trucy Wright|a mysterious girl]]. Could this be the missing "fifth ace"?
+|type        = Evidence
+|obtained    = Received from [[Trucy Wright|a mysterious girl]].
+|episode     = ''[[Turnabout Trump]]''
+}}
+A '''bloody ace''' was a piece of evidence in the [[trial]] of [[Phoenix Wright]] for [[Turnabout Trump|the murder]] of [[Zak Gramarye|Shadi Smith]].
+
+==Falsified evidence==
+:''Main article: [[Turnabout Trump]]''
+[[File:Bloody Ace.png|thumb|left]]
+During their poker game at the [[Borscht Bowl Club]], Smith tasked [[Olga Orly]] with giving him a fifth ace and planting a five-of-hearts card in Wright's hand that would be discovered during a body search. Smith's intent with this scheme was to cause Wright to lose the game and tarnish his reputation of "never losing a game in seven years", by making it seem that he was a cheater. However, Wright quickly found and stuffed the card in a [[Deadly Bottle|grape juice bottle]], causing Smith to knock Orly out with the bottle in a fit of anger.
+
+After leaving the room for a while, Wright returned to find Smith dead. After calling the police, Wright called [[Kristoph Gavin]], who made a curious statement about "someone crack[ing] that flawless bone china pate," referring to Smith's baldness; Gavin should have been unaware of Smith's bald head, since the victim always wore a hat. His suspicion raised, Wright put some blood on another one of the aces. Blood did actually get on an ace-of-spades card, but Gavin took it with him, swapping it with another card with a different color back.
+
+In a manner similar to how he himself had obtained [[Notebook Page|another forged piece of evidence]], Phoenix Wright gave the card to his daughter, [[Trucy Wright]], who subsequently gave it to [[Apollo Justice]] during Phoenix's trial for Smith's murder. Justice presented it in court to explain why the killer had taken the fifth ace from the scene and suggested that the blood had fallen from Smith's head, but Gavin declared the card to be a fake, though this was irrelevant to the argument. This led to a small string of deductions which revealed that first, the victim had been facing the other way in order for blood to fall on the card; second, the killer would have had to be in the area where a cupboard was, otherwise they wouldn't have been able to hit him from the front; third, the cupboard would've had to be right next to the window, preventing Gavin from seeing in that way like he claimed, and lastly, the killer had to have been in the secret passage behind said cupboard in order to ambush Smith. Although this helped successfully incriminate Gavin for Smith's murder and clear Phoenix's name, the fact that he had given Justice falsified evidence shocked the rookie lawyer, causing him to punch the former defense attorney in anger.
+
+==Development==
+*The bottom of the card reads "[[Capcom|CAPCOM]] OSAKA JAPAN MMVII"; Capcom's headquarters are in Osaka, and MMVII in Roman numerals is 2007, the year the game released in Japan.
+{{EvidenceNavBoxAJ}}
+[[Category:Evidence]]
+[[Category:Apollo Justice: Ace Attorney]]

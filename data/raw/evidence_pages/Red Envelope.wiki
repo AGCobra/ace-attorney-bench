@@ -1,0 +1,26 @@
+:''This article is about the piece of evidence in ''[[Turnabout Succession]]''. For the envelope used as evidence in ''[[The Rite of Turnabout]]'', see [[Envelope]].''
+{{EvidenceInfo
+|name        = Red envelope
+|image       = Red envelope.png
+|description = Found in [[Drew Misham|the victim]]'s desk drawer. Appears to have been opened once and resealed. <br> ↳ Found in the victim's desk drawer. Contains two sheets of writing paper.
+|type        = Documents
+|obtained    = Retrieved from [[Drew Studio]].
+|episode     = ''[[Turnabout Succession]]''
+}}
+A '''red envelope''' was a piece of evidence in [[Apollo Justice]] and [[Phoenix Wright]]'s [[investigation]] into [[Turnabout Succession|the murder]] of [[Drew Misham]].
+
+==Contents==
+The recipient's address is written as 57 Cape Rivers Drive, Yachtsville, California, ZIP Code 96134.
+
+===Page 1===
+[[File:Letter Contents from Red Envelope.png|thumb|left]]
+{{Quote||Mr. Drew Misham. <br><br> I've deposited the $100,000 <br> in the designated account. <br> Please send a receipt once <br> you've confirmed the <br> transfer.}}
+
+===Page 2===
+[[File:Letter Contents from Red Envelope (Page 2).png|thumb|left]]
+{{Quote||Sign the papers and send in <br> the enclosed envelope with <br> the enclosed stamp within 3 <br> days. I need not remind you <br> to speak of this to no one.}}<br>
+
+{{Stub}}
+{{EvidenceNavBoxAJ}}
+[[Category:Evidence]]
+[[Category:Apollo Justice: Ace Attorney]]

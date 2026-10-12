@@ -1,0 +1,16 @@
+{{EvidenceInfo
+|name        = Jammin' Ninja's button
+|image       = Bloody Button.png
+|description = Was ripped from [[Juan Corrida|his]] [[Jammin' Ninja|costume]]. Is covered in [[Juan Corrida|Corrida]]'s blood. Found in [[Matt Engarde|Engarde]]'s "[[Wikipedia:Hakama|hakama]]".
+|type        = Evidence
+|obtained    = Submitted as evidence by [[Dick Gumshoe|Detective Gumshoe]].
+|episode     = ''[[Farewell, My Turnabout]]''
+}}
+A '''button from the [[Jammin' Ninja]] costume''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Farewell, My Turnabout|the murder]] of [[Juan Corrida]].
+
+The button is covered is Corrida's blood, and was found in the hakama of [[Matt Engarde]]'s [[Nickel Samurai]] costume. This made the police initially consider the button to be a decisive piece of evidence against Engarde. However, Phoenix Wright deduced and proved in court that the button was actually planted in Engarde's hakama by [[Adrian Andrews]] in an attempt to pin the blame for Corrida's murder onto Engarde.
+
+{{Stub}}
+{{EvidenceNavBoxJFA}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Justice for All]]

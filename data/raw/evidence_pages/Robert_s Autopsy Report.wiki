@@ -1,0 +1,17 @@
+{{EvidenceInfo
+|name        = Autopsy Report <br> ↳ Robert's Autopsy Report
+|image       = Autopsy report.png
+|description = Time of death: sometime on the 24th or 25th. Cause: one bullet shot to the heart. <br> ↳Time of death: sometime on the 24th or 25th. Shot from approximately one meter away.
+|type        = Reports
+|obtained    = Received from [[Dick Gumshoe|Detective Gumshoe]].
+|episode     = ''[[Turnabout Goodbyes]]''
+}}
+'''[[Robert Hammond]]'s [[Autopsy report|autopsy report]]''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Turnabout Goodbyes|the murder]] of [[Robert Hammond]].
+
+== Hammond's murder ==
+:''Main article: [[Turnabout Goodbyes]]''
+[[Dick Gumshoe]] gave Wright a copy of the autopsy report. Upon seeing it, [[Maya Fey]] felt that the person in the picture on it appeared familiar. She later identified him as being one of the lawyers who worked in [[Grossberg Law Offices]]. Wright later showed it to [[Marvin Grossberg]], who identified the victim as Robert Hammond. {{Stub}}
+{{EvidenceNavBoxPW}}
+[[Category:Evidence]]
+[[Category:Autopsy reports]]
+[[Category:Phoenix Wright: Ace Attorney]]

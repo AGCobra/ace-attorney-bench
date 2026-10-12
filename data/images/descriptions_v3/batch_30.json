@@ -1,0 +1,68 @@
+{
+ "Lift Bloodstain.png": {
+  "tiles_read": {},
+  "candidates_checked": {},
+  "use": "Lift Bloodstain.png",
+  "use_tiles_read": {},
+  "kind": "photo",
+  "description": "A blurred interior of an industrial space with steel beams, hanging lamps and chains overhead. In the upper left a brass, propeller-driven flying-machine model hangs; to its right, on top of a long olive-green ledge or beam spanning the image, sit large brass gears and a small mechanism. Bright red blood drips down the front face of the ledge from its top edge in several long streaks, just right of center. Below the ledge is a grated metal walkway or rail, and darker structures and a metal bar are at the bottom right.",
+  "legibility": "no text",
+  "unreadable": "",
+  "lyrics": false
+ },
+ "Wanted Poster.png": {
+  "tiles_read": {},
+  "candidates_checked": {},
+  "use": "Wanted Poster.png",
+  "use_tiles_read": {},
+  "kind": "document",
+  "description": "A tilted, aged grey paper poster with a black border. At the top is a heading in an unfamiliar symbolic script (not Latin letters). Below is a large greyscale portrait of a scowling man with slicked-back hair, stubble and an earring in his left ear. Under the portrait is printed \"Đ3,000,000\" (a currency symbol resembling a D with a stroke, followed by 3,000,000), then several lines of small text in the same unfamiliar script.",
+  "legibility": "partial",
+  "unreadable": "Heading and small text lines are written in a non-Latin fictional script that cannot be transcribed.",
+  "lyrics": false
+ },
+ "Mountain Range Poster.png": {
+  "tiles_read": {},
+  "candidates_checked": {},
+  "use": "Mountain Range Poster.png",
+  "use_tiles_read": {},
+  "kind": "document",
+  "description": "A slightly curved horizontal poster showing a painted landscape: a snowy blue mountain peak on the left with a bird in the sky, and on the right a sheer pale cliff with a golden shrine containing a seated figure, flanked by strings of prayer flags, on a ledge with a staircase climbing up. A smaller rocky pinnacle with a structure is at lower left. Text: on the left, a small label in an unfamiliar script above \"2298m\"; on the right, \"2310m\"; at lower right, two lines of teal text in an unfamiliar script, the lower larger one between angle-bracket-like marks.",
+  "legibility": "partial",
+  "unreadable": "Labels and the teal caption are in a non-Latin fictional script that cannot be transcribed.",
+  "lyrics": false
+ },
+ "Evidence list back.png": {
+  "tiles_read": {},
+  "candidates_checked": {},
+  "use": "Evidence list back.png",
+  "use_tiles_read": {},
+  "kind": "drawing",
+  "description": "A rough black-and-white crayon or marker sketch on white paper. In the center is a black jester-hat-like shape with three points, each tipped with a ball, outlined by loose scribbled grey lines. Heavy black scribbled areas fill the upper right corner and the lower right edge.",
+  "legibility": "no text",
+  "unreadable": "",
+  "lyrics": false
+ },
+ "TV Phone.png": {
+  "tiles_read": {},
+  "candidates_checked": {},
+  "use": "TV Phone.png",
+  "use_tiles_read": {},
+  "kind": "object",
+  "description": "An open blue-and-black flip phone with a camera lens on the top of the lid and a round screen showing a blurry pale image with tiny unreadable on-screen indicators. The lower half has a silver navigation button and a keypad with teal-green numerals 1-9, *, 0 and #.",
+  "legibility": "partial",
+  "unreadable": "Tiny on-screen indicators on the phone display are too small and blurred to read.",
+  "lyrics": false
+ },
+ "Computer printout.png": {
+  "tiles_read": {},
+  "candidates_checked": {},
+  "use": "Computer printout.png",
+  "use_tiles_read": {},
+  "kind": "document",
+  "description": "A sheet of continuous-feed computer paper with sprocket holes along both edges, lying at a slight angle. It has a header line on the left and a shorter one on the right, followed by two columns of grouped text lines, all blurred and unreadable.",
+  "legibility": "none",
+  "unreadable": "All printed text is deliberately blurred and unreadable at this resolution.",
+  "lyrics": false
+ }
+}

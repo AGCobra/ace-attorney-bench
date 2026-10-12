@@ -1,0 +1,14 @@
+{{EvidenceInfo
+|name        = Forum diagram
+|image       = Forum diagram map.png
+|description = Cross-section diagram of the [[Sunshine Coliseum]]. Click [[Media:Stage map.png|here]] for details.
+|type        = Maps
+|obtained    = Received from [[Ema Skye]].
+|episode     = ''[[Turnabout Serenade]]''
+}}
+A '''forum diagram''' was a piece of evidence in [[Apollo Justice]]'s [[investigation]] into [[Turnabout Serenade|the murder]] of [[Romein LeTouse]].
+
+{{Stub}}
+{{EvidenceNavBoxAJ}}
+[[Category:Evidence]]
+[[Category:Apollo Justice: Ace Attorney]]

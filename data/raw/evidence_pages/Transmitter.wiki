@@ -1,0 +1,13 @@
+{{EvidenceInfo
+|image       = Transmitter.png
+|description = Changes the footage taken by the [[Spy Camera|spy camera]] into radio waves and transmits the data.
+|type        = Evidence
+|obtained    = Retrieved from [[Juan Corrida|Corrida]]'s [[Corrida's hotel room|Hotel Room]].
+|episode     = ''[[Farewell, My Turnabout]]''
+}}
+A '''transmitter''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Farewell, My Turnabout|the murder]] of [[Juan Corrida]].
+
+{{Stub}}
+{{EvidenceNavBoxJFA}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Justice for All]]

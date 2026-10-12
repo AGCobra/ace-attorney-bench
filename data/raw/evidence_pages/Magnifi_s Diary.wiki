@@ -1,0 +1,25 @@
+{{EvidenceInfo
+|name        = Magnifi's diary
+|image       = Magnifi's diary HD.png
+|description = A memoir of sorts. Written in up to just before [[Magnifi Gramarye|he]] died.
+|type        = Documents
+|obtained    = Submitted as evidence by [[Klavier Gavin|Prosecutor Gavin]].
+|episode     = ''[[Turnabout Succession]]''
+}}
+[[File:Magnifi's diary.png|thumb|left]]
+'''[[Magnifi Gramarye]]'s diary''' was a piece of evidence in the [[trial]] of [[Zak Gramarye]] for [[Turnabout Succession|Magnifi's murder]].
+
+==Contents==
+===Penultimate page===
+[[File:Magnifi diary inside.png|thumb|left]]
+{{Quote||...Tonight's IV is in. <br> Maybe the last. <br> I leave the rest to them. <br> The first should come soon. <br> This journal may end here or <br> it may go on... but not long. <br> That depends on <u>his</u> hand. <br> All that is left to mine is <br> to lay down this pen.}}
+
+===Final page===
+[[File:Magnifi's Will.png|thumb|left]]
+{{Quote||I hereby give all rights to <br> the secrets, staging, and <br> performance of my magic <br> to the recipient named <br> below. <br><br>Recipient: Zak Gramarye<br>
+::Magnifi Gramarye}}
+
+{{Stub}}
+{{EvidenceNavBoxAJ}}
+[[Category:Evidence]]
+[[Category:Apollo Justice: Ace Attorney]]

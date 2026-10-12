@@ -1,0 +1,15 @@
+:''This article is about the piece of evidence in ''[[Farewell, My Turnabout]]''. For other pieces of evidence with the same name, see [[Crime photo]].''
+{{EvidenceInfo
+|name        = Crime photo
+|image       = Generic Photo.png
+|description = Photo of [[Juan Corrida]]'s [[Crime scene|murder scene]]. Click [[Media:Juan's corpse.png|here]] for details.
+|type        = Photographs
+|obtained    = Received from [[Dick Gumshoe|Detective Gumshoe]].
+|episode     = ''[[Farewell, My Turnabout]]''
+}}
+A '''photograph of the [[crime scene]]''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Farewell, My Turnabout|the murder]] of [[Juan Corrida]].
+
+{{Stub}}
+{{EvidenceNavBoxJFA}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Justice for All]]

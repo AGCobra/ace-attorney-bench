@@ -1,0 +1,50 @@
+{{EvidenceInfo
+|name        = Statue <br> ↳ The Thinker
+|image       = Thinker Statue HD.png
+|description = A statue in the shape of "[[Wikipedia:The Thinker|The Thinker]]". It's rather heavy. <br> (''[[The First Turnabout]]'') <hr /> The murder weapon. Looks like a statue, but it's actually a clock. Made by [[Larry Butz]]. <br> ↳ Clock in the form of a statue. The clock's gears have been removed. Made by Larry Butz. <br> (''[[Turnabout Sisters]]'')
+|type        = Weapons
+|obtained    = Submitted as evidence by [[Winston Payne|Prosecutor Payne]]. <br> (''[[The First Turnabout]]'') <hr /> Retrieved at [[Fey & Co. Law Offices|Fey Law Office]]. <br> (''[[Turnabout Sisters]]'')
+|episode     = ''[[The First Turnabout]]'' <br> ''[[Turnabout Sisters]]''
+}}
+'''The Thinker''' clocks are two miniature replicas of the bronze sculpture [[Wikipedia:The Thinker|of the same name]] by [[Wikipedia:Auguste Rodin|Auguste Rodin]]. [[Larry Butz]] made two of these clocks: one for himself and the other for his then-girlfriend, [[Cindy Stone]]. The clock itself has a switch on the neck that causes it, when tilted, to say, "I think the time is [current time]..." out loud. The time can be adjusted like any other clock.
+
+==Cindy Stone's murder==
+{{Main article|The First Turnabout}}
+[[File:Sahwitweapon2.png|thumb|left|Sahwit after murdering Stone with The Thinker.]]
+Stone brought the clock with her to Paris, setting it to Paris's local time. Afterwards, she returned to [[Los Angeles]], albeit without resetting the time.
+
+When [[Frank Sahwit]] decided to rob Stone's apartment, she returned midway through the burglary. In panic, Sahwit used Stone's The Thinker clock to kill her. Although Butz was accused of the murder and Sahwit stood as the sole witness, Butz's attorney, a rookie called [[Phoenix Wright]], found holes in Sahwit's testimony, including the fact that he knew that The Thinker was a clock in the first place. Sahwit's testimony was eventually completely invalidated when Wright showed that the clock was set to [[France|Paris]] time, thereby implicating Sahwit as the real killer, since he had heard the incorrect time during the murder.
+
+==Mia Fey's murder==
+{{Main article|Turnabout Sisters}}
+{{Quote|Phoenix Wright|It practically qualifies as a serial murderer by now.|''[[Turnabout Sisters]]''}}
+[[File:Reddwhitebeat.png|thumb|right|White murdering Mia Fey with The Thinker.]]
+After his acquittal, Butz gave his own copy of the clock to Wright's mentor [[Mia Fey]] as a gift. She later removed the clockwork and used The Thinker to store files related to [[Redd White]], whom she was investigating. Although she was going to hand it over to her little sister, [[Maya Fey|Maya]], for safekeeping, White caught wind of the investigation and killed Mia with the heavy clock.
+
+Wright then had to defend Maya, who was accused of murdering her sister. The star witness, [[April May]], was an employee of White's and testified to seeing the murder from her [[Gatewater Hotel|hotel]] window. However, similarly to Sahwit, it turned out that she knew too much about The Thinker for her testimony to hold up to scrutiny. It was revealed that she had, in fact, set up [[Wiretap|a wiretap]] in Mia's office to find out about the evidence inside The Thinker.
+
+Wright eventually confronted Redd White at his office at [[Bluecorp]], but the latter used his influence from blackmailing others to have Wright accused of Mia's murder, thereby forcing the defense attorney to represent himself in court. Unfortunately for White, Wright eventually exposed him as the true killer, with the help of Maya [[Kurain Channeling Technique|channeling]] Mia.
+
+==Uncle Bear==
+{{Main article|Farewell, My Turnabout}}
+[[File:Corrida's Room.PNG|thumb|left|400px|Corrida's hotel room.]]
+In 2018, Wright and [[Pearl Fey]] investigated the murder of [[Juan Corrida]]. While they were talking with [[Wendy Oldbag]] in the [[Gatewater Imperial Hotel|hotel]] [[Corrida's hotel room|room]] that the victim was using, a bear-shaped alarm clock startled Wright by uttering, "I'm Uncle Bear, and I say it's 'bearly' 8 o'clock!" Shortly afterward, Wright checked the bear toy with [[Dick Gumshoe]]'s rudimentary bug sweeper for a listening device. He mentioned to Pearl that the clock reminded him of "something that happened a long time ago," in reference to Mia's murder. The clock has similar attributes to The Thinker clock, being heavy and laborious, and using self-referential phrases to signify the time.
+
+==Auctioned evidence==
+{{Main article|Turnabout Trigger}}
+{{Released}}
+The Thinker was one of the objects that fell down on [[Bronco Knight]]'s head during his [[breakdown]], when he tossed his spinning gun in the air and hit the overhead compartment in [[Di-Jun Wang (body double)|Di-Jun Wang]]'s [[Presidential plane|private plane]]. This is notable for being the only known instance in which someone was struck with The Thinker and survived, though Knight was killed via a different method [[The Captive Turnabout|two days later]]. Both of The Thinker clocks were supposed to be in the police department's evidence room, but at least one of them was supplied for [[Excelsius Winner]]'s [[A Turnabout Forsaken|black market auction]].
+
+==Other "Thinkers"==
+[[File:Box photos.png|thumb|right|Some of the items on sale on the night of Windibank's murder.]]
+*A small statue resembling "The Thinker" was pawned at [[Windibank's Pawnbrokery]] but not redeemed. It was placed on sale as a result, and was on the store shelves when [[Pop Windibank]] was [[The Adventure of the Unspeakable Story|murdered]].
+*Another Thinker is located in [[3rd Floor Lobby|a courtroom lobby]] acting as a bookend.
+
+{{EvidenceNavBoxPW}}
+
+{{DEFAULTSORT:Thinker, The}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney]]
+[[Category:Ace Attorney Investigations 2: Prosecutor's Gambit]]
+[[Category:The Great Ace Attorney: Adventures]]
+[[Category:Featured articles|2026/09/09]]

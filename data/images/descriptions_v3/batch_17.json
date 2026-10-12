@@ -1,0 +1,57 @@
+{
+"Inner Sanctum & Mt. Poniponi.png": {
+ "tiles_read": {"r1c1.png": "[unknown script] 2298m", "r1c2.png": "", "r1c3.png": "2310m", "r2c1.png": "[unknown script] 2298m", "r2c2.png": "[unknown script]", "r2c3.png": "[unknown script]"},
+ "candidates_checked": {},
+ "use": "Inner Sanctum & Mt. Poniponi.png",
+ "use_tiles_read": {},
+ "kind": "drawing",
+ "description": "A painted mountain landscape under a blue sky with a bird flying near the top left. In the background, two snowy peaks rise; the larger, pointed one is in the center-left. On the left, in front of the mountains, a rocky pillar topped by a small white stupa-like structure with a golden finial has a stairway carved up its side, with strings of colorful prayer flags and streamers; it is labeled with a line of unfamiliar glyph-like script above \"2298m\" in white outlined numerals. On the right, a towering pale cliff holds a snow-covered ledge with a white-and-gold walled shrine; behind it hangs a large framed painting of a robed figure with a fiery halo, flanked by vertical inscribed stone panels and tall triangular strings of prayer flags. A long white staircase winds down the cliff from the shrine. Next to the shrine is \"2310m\" in white outlined numerals. At the lower right, two lines of large decorative turquoise text appear in an unfamiliar invented script. Mist and pine trees fill the lower areas; a lens flare glows at lower right.",
+ "legibility": "partial",
+ "unreadable": "The glyph text above 2298m, the two turquoise lines at lower right, and inscriptions on the stone panels are in an invented script that cannot be transcribed; the panel inscriptions are also too small.",
+ "lyrics": false
+},
+"Dead Summers.png": {
+ "tiles_read": {"r1c1.png": "[illegible blurred body text]", "r1c2.png": "Orca Kills Its", "r1c3.png": "Its Trainer!", "r2c1.png": "A killer o", "r2c2.png": "A killer of a whale", "r2c3.png": ""},
+ "candidates_checked": {},
+ "use": "Dead Summers.png",
+ "use_tiles_read": {},
+ "kind": "document",
+ "description": "Orca Kills Its Trainer!\n\n▲ A killer of a whale\n\nAn open magazine lies at an angle on a gray surface; the left page and lower right columns are filled with blurred, unreadable text. The headline sits in a dark banner above a large illustration of a person with long dark blue hair lying on their back on a sandy stone poolside, wearing a light blue blouse tied at the midriff, purple sash, dark trousers, and a brown belt-like strap with holes and a gold buckle; a small red-and-white card lies by one hand. Below left, a smaller photo shows an orca swimming in blue water, captioned as above.",
+ "legibility": "partial",
+ "unreadable": "All body text of the article on both pages is deliberately blurred.",
+ "lyrics": false
+},
+"Simon Case.png": {
+ "tiles_read": {"r1c1.png": "", "r1c2.png": "", "r1c3.png": "", "r2c1.png": "", "r2c2.png": "GYXA", "r2c3.png": ""},
+ "candidates_checked": {},
+ "use": "Simon Case.png",
+ "use_tiles_read": {},
+ "kind": "photo",
+ "description": "A high-angle view of a pale green corridor with rounded mint-colored walls and small yellow lights along their base. In the center-left, a dark-haired man seen from behind walks away from the viewer, wearing a long black coat with white shoulder trim and a circular gray emblem on the back, plus black boots. With his left hand he holds the top handle of a large upright blue hard-shell case with metal-reinforced edges and small wheels, standing to his right. The case's front bears a small blue sticker with a red star-like logo and the letters \"GYXA\", and a small latch or label beside it. To the right, a large wall section has a diagonal yellow stripe; the corridor turns in the background around a rounded corner.",
+ "legibility": "full",
+ "unreadable": "",
+ "lyrics": false
+},
+"Deadmagician.png": {
+ "tiles_read": {"r1c1.png": "", "r1c2.png": "", "r1c3.png": "", "r2c1.png": "", "r2c2.png": "", "r2c3.png": ""},
+ "candidates_checked": {},
+ "use": "Deadmagician.png",
+ "use_tiles_read": {},
+ "kind": "photo",
+ "description": "A photograph with a white border on a black background shows a dark-haired man lying face down diagonally across a gray raised platform on a floor of alternating blue and green tiles. He wears a long black cape, a half-green, half-purple outfit (green left side, purple right side), white cuffs, black gloves and black shoes. A red bloodstain is on his back near the waist, and a silver carabiner hangs at his belt. A green-and-purple top hat lies on its side on the tiles above his right hand, upper center. Wooden stair-like steps and a wooden post are at the upper left and top. At the lower right, his feet rest near a dark square floor hatch with metal hinges and two slot handles.",
+ "legibility": "no text",
+ "unreadable": "",
+ "lyrics": false
+},
+"Astronaut escape.png": {
+ "tiles_read": {"r1c1.png": "[illegible digital readout, possibly 1759]", "r1c2.png": "", "r1c3.png": "50", "r2c1.png": "", "r2c2.png": "GYXA", "r2c3.png": "50"},
+ "candidates_checked": {},
+ "use": "Astronaut escape.png",
+ "use_tiles_read": {},
+ "kind": "photo",
+ "description": "A dark blue-lit room with a large rounded doorway opening onto a pink-lit chamber with red ceiling rails and loops. Two figures in orange spacesuits with round white helmets walk out through the doorway toward the viewer, slightly to the right of center; the front one supports the slumped, hunched one beside it on its left. The front suit has a patch reading \"GYXA\" with a red star logo, a blue button, a white pack with a blue emblem and a red no-entry style symbol, and a silver tank with a teal digital gauge reading \"50\". On the left wall is a recessed round window with a dark disc, and beside it a terminal with a handprint scanner and a small dim digital display. A red line marking appears on the pink floor behind the figures.",
+ "legibility": "partial",
+ "unreadable": "The small digital display on the left terminal is too dark to read reliably (appears to be four digits, possibly 1759).",
+ "lyrics": false
+}
+}

@@ -1,0 +1,14 @@
+{{EvidenceInfo
+|name        = Cloth scrap
+|image       = Cloth Scrap.png
+|description = Unburned remains found inside [[Winding Way|the garden incinerator]]. Small amount of blood is on it.
+|type        = Evidence
+|obtained    = Retrieved from the [[Winding Way]].
+|episode     = ''[[Reunion, and Turnabout]]''
+}}
+A '''scrap of cloth''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Reunion, and Turnabout|the murder]] of [[Turner Grey]].
+
+{{Stub}}
+{{EvidenceNavBoxJFA}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Justice for All]]

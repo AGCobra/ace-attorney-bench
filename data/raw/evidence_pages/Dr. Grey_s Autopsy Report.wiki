@@ -1,0 +1,15 @@
+{{EvidenceInfo
+|name        = Dr. Grey's autopsy report
+|image       = Autopsy report.png
+|description = After being stabbed in the chest, [[Turner Grey|he]] was shot in the forehead at point-blank. <br> ↳ Stabbed in chest then shot at point-blank. Gunpowder residue around bullet hole.
+|type        = Reports
+|obtained    = Submitted as evidence by [[Dick Gumshoe|Detective Gumshoe]].
+|episode     = ''[[Reunion, and Turnabout]]''
+}}
+'''Dr. [[Turner Grey]]'s [[autopsy report]]''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Reunion, and Turnabout|Grey's murder]].
+
+{{Stub}}
+{{EvidenceNavBoxJFA}}
+[[Category:Evidence]]
+[[Category:Autopsy reports]]
+[[Category:Phoenix Wright: Ace Attorney - Justice for All]]

@@ -1,0 +1,12 @@
+{{EvidenceInfo
+|name        = Bloodstained coin
+|image       = Bloodstained Coin.png
+|description = A single coin seems to have fallen by the side of the [[orca pool]]. <br> ↳ Discovered by the side of the orca pool. There are 300 coins in all, weighing 7 pounds total. This makes it a likely murder weapon.
+|episode     = ''[[Turnabout Reclaimed]]''
+}}
+A '''bloodstained coin''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Turnabout Reclaimed|the murder]] of [[Jack Shipley]].
+
+{{Stub}}
+{{EvidenceNavBoxDD}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Dual Destinies]]

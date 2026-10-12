@@ -1,0 +1,14 @@
+{{EvidenceInfo
+|name        = Trés Bien floor plans
+|image       = Generic Photo.png
+|description = Blueprints of the [[crime scene]]. Click [[Media:Tres Bien Map.png|here]] for details. X = [[Glen Elg|victim]]'s seat.
+|type        = Maps
+|obtained    = Submitted as evidence by [[Dick Gumshoe|Detective Gumshoe]].
+|episode     = ''[[Recipe for Turnabout]]''
+}}
+'''Floor plans of [[Trés Bien]]''' were a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Recipe for Turnabout|the murder]] of [[Glen Elg]].
+
+{{Stub}}
+{{EvidenceNavBoxT&T}}
+[[Category:Evidence|Tres Bien Floor Plans]]
+[[Category:Phoenix Wright: Ace Attorney - Trials and Tribulations]]

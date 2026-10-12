@@ -1,0 +1,18 @@
+{{EvidenceInfo
+|name        = Borginian newspaper
+|image       = Borginian newspaper HD.png
+|description = Article about the case. It doesn't mention the [[Lyrics Sheet|lyrics]] of [[Lamiroir]]'s [[The Guitar's Serenade|ballad]].
+|type        = Documents
+|obtained    = Received at [[Klavier Gavin|Prosecutor Gavin]]'s [[Prosecutor Gavin's office|Office]].
+|episode     = ''[[Turnabout Serenade]]''
+}}
+[[File:Borginian newspaper.png|thumb|left]]
+A '''[[Borginia]]n newspaper''' was a piece of evidence in [[Apollo Justice]]'s [[investigation]] into [[Turnabout Serenade|the murder]] of [[Romein LeTouse]].
+
+== Development ==
+* The text in the newspaper is written in the Tamil script, though some of it is upside down.
+
+{{Stub}}
+{{EvidenceNavBoxAJ}}
+[[Category:Evidence]]
+[[Category:Apollo Justice: Ace Attorney]]

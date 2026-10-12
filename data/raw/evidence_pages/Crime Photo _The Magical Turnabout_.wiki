@@ -1,0 +1,18 @@
+:''This article is about the piece of evidence in ''[[The Magical Turnabout]]''. For other pieces of evidence with the same name, see [[Crime photo]].''
+{{EvidenceInfo
+|name        = Crime photo
+|image       = Crime Photo (TMagT).png
+|description = There are traces of blood in one of the coffin's holes. It's possible the blood was placed there after the fact.
+|episode     = ''[[The Magical Turnabout]]''
+}}
+A '''photograph of [[Stage (Penrose Theater)|the crime scene]]''' was a piece of evidence in [[Apollo Justice]]'s [[investigation]] into [[The Magical Turnabout|the murder]] of [[Manov Mistree]].
+
+==Contents==
+<gallery>
+Deadmagician.png
+</gallery>
+
+{{Stub}}
+{{EvidenceNavBoxSoJ}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Spirit of Justice]]

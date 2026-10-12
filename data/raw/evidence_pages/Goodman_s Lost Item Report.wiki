@@ -1,0 +1,22 @@
+{{EvidenceInfo
+|name        = Goodman's lost item report
+|image       = Lostitem report.png
+|description = A half-written document. The date was 2/21. To be submitted to [[Chief|the Chief]].
+|type        = Documents
+|obtained    = Received from [[Chief|the chief of the detectives]].
+|episode     = ''[[Rise from the Ashes]]''
+}}A '''lost item report by [[Bruce Goodman]]''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Rise from the Ashes|Goodman's murder]].
+
+== Goodman's murder ==
+:''Main article: [[Rise from the Ashes]]''
+Wright received the report after asking the [[chief]] detective about what [[Damon Gant]] was talking to him about. He later used it in the [[trial]] of [[Lana Skye]] to show the possibility that someone had stolen [[Goodman's ID]] card. Later, during the final trial day, he used it to prove that Goodman had to have met with Gant that day, as the report was to be submitted to the chief: Damon Gant.
+
+== Contents ==
+<gallery>
+Lost item report.png
+</gallery>
+
+{{Stub}}
+{{EvidenceNavBoxPW}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney]]

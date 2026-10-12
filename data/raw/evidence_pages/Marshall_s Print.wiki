@@ -1,0 +1,22 @@
+{{EvidenceInfo
+|name        = Marshall's print
+|image       = Bloody handprint2.png
+|description = Found on a bloody handprint left in the [[Evidence room|evidence room]]. The print had been wiped. <br> ↳ Found on a bloody handprint on [[Jake Marshall|Marshall]]'s [[Evidence Locker|own locker]]. The print had been wiped.
+|type        = Evidence
+|obtained    = Retrieved from the [[Evidence room|Evidence Room]].
+|episode     = ''[[Rise from the Ashes]]''
+}}A '''handprint belonging to [[Jake Marshall]]''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Rise from the Ashes|the murder]] of [[Bruce Goodman]].
+
+== Goodman's murder ==
+:''Main article: [[Rise from the Ashes]]''
+Wright found the print on a [[Evidence Locker|locker]] from the [[evidence room]] using [[luminol]] spray. He later re-examined the area with [[fingerprint powder]] and discovered Marshall's fingerprints. He presented these findings in the trial to prove that Marshall had been in the evidence room when the stabbing had occurred. Marshall then revealed that the locker was, in fact, his. 
+
+== Contents ==
+<gallery>
+Marshall's prints.png
+</gallery>
+
+{{Stub}}
+{{EvidenceNavBoxPW}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney]]

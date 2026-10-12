@@ -1,0 +1,720 @@
+This page contains a list of the evidence in [[Phoenix Wright]]'s [[court record]] for each case in ''[[Phoenix Wright: Ace Attorney]]''.
+
+==''[[The First Turnabout]]''==
+{{Evidence
+|image       = Attorney's badge AA Trilogy 2019.png{{!}}70px
+|name        = Attorney's Badge
+|type        = Other
+|obtained    = One of [[Phoenix Wright|my]] possessions.
+|description = No one would believe I was a defense attorney if I didn't carry this.
+}}
+{{Evidence
+|image       = Autopsy report.png{{!}}70px
+|name        = Cindy's Autopsy Report
+|type        = Reports
+|obtained    = Received from [[Mia Fey]].
+|description = Time of death: 7/31, 4PM-5PM. Cause of death: loss of blood due to blunt trauma.
+}}
+{{Evidence
+|image       = Thinker Statue HD.png{{!}}70px
+|name        = [[The Thinker|{{Color|#000|Statue}}]]
+|type        = Weapons
+|obtained    = Submitted as evidence by Prosecutor [[Winston Payne|Payne]].
+|description = A statue in the shape of "The Thinker". It's rather heavy.
+}}
+{{Evidence
+|image       = En Passport.png{{!}}70px
+|name        = [[Passport (The First Turnabout)|{{Color|#000|Passport}}]]
+|type        = Evidence
+|obtained    = Submitted as evidence by Prosecutor Payne.
+|description = The victim apparently arrived home from [[France|Paris]] on 7/30, the day before the murder.
+}}
+{{Evidence
+|image       = Envelope.png{{!}}70px
+|name        = Blackout Record
+|type        = Documents
+|obtained    = Submitted as evidence by Prosecutor Payne.
+|description = Electricity to Ms. Stone's building was out from noon to 6 PM on the day of the crime.
+}}
+
+==''[[Turnabout Sisters]]''==
+{{Evidence
+|image       = Attorney's badge AA Trilogy 2019.png{{!}}70px
+|name        = Attorney's Badge
+|type        = Other
+|obtained    = One of [[Phoenix Wright|my]] possessions.
+|description = No one would believe I was a defense attorney if I didn't carry this.
+}}
+{{Evidence
+|image        = Thinker Statue HD.png{{!}}70px
+|name         = The Thinker
+|type         = Weapons
+|obtained     = Retrieved at [[Fey & Co. Law Offices|Fey Law Office]].
+|description  = The murder weapon. Looks like a statue, but it's actually a clock. Made by [[Larry Butz]].
+|description2 = Clock in the form of a statue. The clock's gears have been removed. Made by Larry Butz.
+}}
+{{Evidence
+|image       = Glass shards.png{{!}}70px
+|name        = Glass Shards
+|type        = Evidence
+|obtained    = Retrieved at Fey Law Office.
+|description = The broken remains of a glass light stand. Broken beyond all recognition.
+}}
+{{Evidence
+|image        = Maya Note.png{{!}}70px
+|image2       = Receipt.png{{!}}70px
+|name         = Receipt
+|type         = Evidence
+|obtained     = Retrieved at Fey Law Office.
+|description  = A department store receipt with letters written in blood on the back.
+|description2 = Receipt for a glass light stand. The date of purchase is the day before the murder.
+}}
+{{Evidence
+|image       = Letter.png{{!}}70px
+|name        = Maya's Memo
+|type        = Documents
+|obtained    = Received from [[Maya Fey]].
+|description = "A conversation I had with my sister is recorded on my cell phone."
+}}
+{{Evidence
+|image        = Autopsy report.png{{!}}70px
+|name         = Mia's Autopsy Report
+|type         = Reports
+|obtained     = Received from Detective [[Dick Gumshoe]].
+|description  = Time of death: 9/5 at 9:00PM. Cause: single blunt force trauma. Death was instantaneous.
+|description2 = Died from a blow by a blunt object. May have lived for a few minutes after being hit.
+}}
+{{Evidence
+|image       = Maya phone.png{{!}}70px
+|name        = Maya's Cell Phone
+|type        = Other
+|obtained    = Received from Detective Dick Gumshoe.
+|description = Holds a conversation between the Chief and Maya. Click [[Maya's Cell Phone|here]] for details.
+}}
+{{Evidence
+|image       = Wire tap.png{{!}}70px
+|name        = Wiretap
+|type        = Evidence
+|obtained    = Retrieved at [[Gatewater Hotel]].
+|description = Found in [[April May|Miss May]]'s hotel room.
+}}
+{{Evidence
+|image       = Generic Photo.png{{!}}70px
+|name        = [[Floor Plans (Turnabout Sisters)|{{Color|#000|Floor Plans}}]]
+|type        = Maps
+|obtained    = Submitted as evidence during the trial.
+|description = The murder scene, the Fey & Co. Law Offices. Click [[Media:Floormapmiaofficelightenedup.png|here]] for details.
+}}
+{{Evidence
+|image       = Envelope.png{{!}}70px
+|name        = May Testimony
+|type        = Documents
+|obtained    = Received from Miss April May.
+|description = "The victim dodged an attack then ran to the right, but she was caught and struck."
+}}
+{{Evidence
+|image       = Misty Fey Mugshot.png{{!}}70px
+|name        = [[Misty Fey's Photo|{{Color|#000|Photograph}}]]
+|type        = Photographs
+|obtained    = Retrieved at [[Grossberg Law Offices]].
+|description = On the back the words "[[DL-6 Incident]] - Exhibit A" are written in pencil.
+}}
+{{Evidence
+|image       = Redd White Mugshot.png{{!}}70px
+|name        = [[Photograph (DL-6 Incident - Exhibit B)|{{Color|#000|Photograph}}]]
+|type        = Photographs
+|obtained    = Retrieved at Grossberg Law Offices.
+|description = On the back the words "DL-6 Incident - Exhibit B" are written in pencil.
+}}
+{{Evidence
+|image       = Envelope.png{{!}}70px
+|name        = Bellboy's Affidavit
+|type        = Documents
+|obtained    = Received from the [[bellboy]].
+|description = Describes the man who stayed with Miss May in the hotel on the night of the murder.
+}}
+{{Evidence
+|image       = NewspaperClipping.png{{!}}70px
+|name        = [[Newspaper Clipping (Turnabout Sisters)|{{Color|#000|Newspaper Clipping}}]]
+|type        = Other
+|obtained    = Retrieved at Fey Law Office.
+|description = {{tt|Article about a politician's suicide. The word "[[Redd White|White]]" is written in pencil at the top.|Changed from [Article about a politician's suicide. The word ''White'' is written in pen at the top.] in the original release}}
+}}
+{{Evidence
+|image       = Letter.png{{!}}70px
+|name        = Mia's Memo
+|type        = Documents
+|obtained    = Received from Mia Fey.
+|description = A list of people's names in Mia's handwriting.
+}}
+
+==''[[Turnabout Samurai]]''==
+{{Evidence
+|image       = Attorney's badge AA Trilogy 2019.png{{!}}70px
+|name        = Attorney's Badge
+|type        = Other
+|obtained    = One of [[Phoenix Wright|my]] possessions.
+|description = No one would believe I was a defense attorney if I didn't carry this.
+}}
+{{Evidence
+|image       = Envelope.png{{!}}70px
+|name        = Powers's Letter
+|type        = Documents
+|obtained    = Received from [[Will Powers]].
+|description = Document proving Will Powers's request for an attorney.
+}}
+{{Evidence
+|image       = Generic Photo.png{{!}}70px
+|name        = [[Guidemap (Turnabout Samurai)|{{Color|#000|Guidemap}}]]
+|type        = Maps
+|obtained    = Retrieved at the front entrance of the studio.
+|description = Guidemap to [[Global Studios]]. Click [[Media:Globalstudiomap.png|here]] for details.
+}}
+{{Evidence
+|image       = Autopsy report.png{{!}}70px
+|name        = Jack's Autopsy Report
+|type        = Reports
+|obtained    = Received from Detective [[Dick Gumshoe]].
+|description = Time of death: 10/15 at 2:30 PM. Cause: Pierced through the chest by a spear.
+}}
+{{Evidence
+|image       = Cardkey.png{{!}}70px
+|name        = Cardkey
+|type        = Other
+|obtained    = Retrieved from the [[Employee Area|Staff Room]].
+|description = Cardkey for Studio Employees. Grants access into [[Studio One]].
+}}
+{{Evidence
+|image        = Powers's(？) Photo.png{{!}}70px
+|name         = Powers's(?) Photo
+|type         = Photographs
+|obtained     = Retrieved at the front entrance of the Studio.
+|description  = Taken at the gate between the entrance and the Studios. [Oct 15, 2:00 PM, Photo #2]
+|description2 = He's dragging one leg. Click [[Media:Brokenlegger.png|here]] for details. [Oct 15, 2:00 PM, Photo #2]
+}}
+{{Evidence
+|image        = Spear.png{{!}}70px
+|name         = Samurai Spear
+|type         = Weapons
+|obtained     = Submitted as evidence by Dick Gumshoe.
+|description  = This spear was found stuck in the chest of the victim.
+|description2 = The murder weapon. A break in the shaft has been mended with duct tape.
+}}
+{{Evidence
+|image        = Sleeping Pill Bottle.png{{!}}70px
+|name         = Empty Bottle
+|name2        = Sleeping Pill Bottle
+|type         = Evidence
+|obtained     = Retrieved from the Employee Area.
+|description  = Found on a table in the employee area. The label reads "Sleeping Pills."
+|description2 = Found on a table in the employee area. Bears Jack Hammer's fingerprints.
+}}
+{{Evidence
+|image       = Key.png{{!}}70px
+|name        = Trailer Key
+|type        = Other
+|obtained    = Retrieved at the front entrance of the Studio.
+|description = The key tag reads "[[Studio Two]] [[Trailer]]".
+}}
+{{Evidence
+|image       = Letter.png{{!}}70px
+|name        = Vasquez's Memo
+|type        = Documents
+|obtained    = Received from [[Dee Vasquez]].
+|description = The memo read "Bring me the script from [[The Steel Samurai: Warrior of Neo Olde Tokyo|Episode 13]]".
+}}
+{{Evidence
+|image       = Steel Samurai Script.png{{!}}70px
+|name        = Script
+|type        = Other
+|obtained    = Retrieved from Studio One.
+|description = A Steel Samurai script. The cover reads "Episode 13".
+}}
+{{Evidence
+|image       = Mr Monkey.png{{!}}70px
+|name        = Mr. Monkey's Head
+|type        = Other
+|obtained    = Retrieved in front of Studio One.
+|description = Blocked the path to the scene of the crime between 2:15 PM and 4:00 PM.
+}}
+{{Evidence
+|image       = Samurai Cards.png{{!}}70px
+|name        = Steel Samurai Card
+|type        = Other
+|obtained    = Received from [[Wendy Oldbag]].
+|description = A trading card. Apparently, these are really popular with kids these days.
+}}
+{{Evidence
+|image       = Rare Samurai Card.png{{!}}70px
+|name        = URP Card
+|type        = Other
+|obtained    = Received from [[Penny Nichols|the assistant]].
+|description = An "Ultra Rare Premium" Steel Samurai collectible card. Very valuable.
+}}
+{{Evidence
+|image       = Path to Glory.png{{!}}70px
+|name        = "Path to Glory"
+|type        = Other
+|obtained    = Received from [[Cody Hackins]].
+|description = Contains photos of every victory scene in every battle the Steel Samurai has won.
+}}
+{{Evidence
+|image       = Digital Camera.png{{!}}70px
+|name        = Cody's Camera
+|type        = Other
+|obtained    = Submitted as evidence during the trial.
+|description = A new digital camera. Cody always carries it, though he's still learning how to use it.
+}}
+{{Evidence
+|image       = Steak Plate.png{{!}}70px
+|name        = Steak Plate
+|type        = Evidence
+|obtained    = Retrieved from the Employee Area.
+|description = Found in the employee area. On it are traces of sleeping pills and a large bone.
+}}
+{{Evidence
+|image       = 5 Year Photo.png{{!}}70px
+|name        = Five-Year-Old Photo
+|type        = Photographs
+|obtained    = Received from Wendy Oldbag.
+|description = Shows [[Manuel|an accident]] involving Jack Hammer. Click [[Media:Manuel Death Photo.png|here]] for details.
+}}
+{{Evidence
+|image       = Studio Van.png{{!}}70px
+|name        = Van
+|type        = Other
+|obtained    = Submitted as evidence during the trial.
+|description = [[Sal Manella|Manella]] used this van to drive Vasquez to Studio One after the meeting in the trailer.
+}}
+
+==''[[Turnabout Goodbyes]]''==
+{{Evidence
+|image       = Attorney's badge AA Trilogy 2019.png{{!}}70px
+|name        = Attorney's Badge
+|type        = Other
+|obtained    = One of [[Phoenix Wright|my]] possessions.
+|description = No one would believe I was a defense attorney if I didn't carry this.
+}}
+{{Evidence
+|image       = Poppers.png{{!}}70px
+|name        = Popper
+|type        = Other
+|obtained    = Retrieved from the [[Gourd Lake]] [[Public Beach]].
+|description = A classic party noisemaker. Pull the string, it goes "bang". Not very clue-worthy.
+}}
+{{Evidence
+|image       = Lotta Camera.png{{!}}70px
+|name        = Lotta's Camera
+|type        = Other
+|obtained    = Retrieved from the [[Gourd Lake Woods]].
+|description = Set to automatically take a picture when a loud noise is detected. Faces the lake.
+}}
+{{Evidence
+|image        = Autopsy report.png{{!}}70px
+|name         = [[Robert's Autopsy Report|{{Color|#000|Autopsy Report}}]]
+|name2        = Robert's Autopsy Report
+|type         = Reports
+|obtained     = Received from Detective Gumshoe.
+|description  = Time of death: sometime on the 24th or 25th. Cause: one bullet shot to the heart.
+|description2 = Time of death: sometime on the 24th or 25th. Shot from approximately one meter away.
+}}
+{{Evidence
+|image       = Lake Photo 1.png{{!}}70px
+|image2      = lakephoto2.png{{!}}70px
+|name        = Lake Photo
+|type        = Photographs
+|obtained    = Received from [[Lotta Hart]].
+|description = Taken automatically on 12/25 at 12:15 AM. Click [[Media:Bigpic.png|here]] for details.
+}}
+{{Evidence
+|image       = Gourdypaper.PNG{{!}}70px
+|name        = Gourdy Article
+|type        = Other
+|obtained    = Received from [[Larry Butz]].
+|description = Article about [[Gourdy|a monster]] sighted at [[Gourd Lake]]. Click [[Media:Gourdy article.png|here]] for details.
+}}
+{{Evidence
+|image       = Misty Fey Mugshot.png{{!}}70px
+|name        = Misty Fey's Photo
+|type        = Photographs
+|obtained    = Received from [[Marvin Grossberg]].
+|description = An old photograph. "[[DL-6 Incident]] - Exhibit A" is written on the back.
+}}
+{{Evidence
+|image       = Envelope.png{{!}}70px
+|name        = Edgeworth's Request
+|type        = Documents
+|obtained    = Received from [[Miles Edgeworth]].
+|description = Document proving Edgeworth's request for an attorney.
+}}
+{{Evidence
+|image       = Generic Photo.png{{!}}70px
+|name        = Overhead Map
+|type        = Maps
+|obtained    = Submitted as evidence by Detective Gumshoe.
+|description = Overhead map of Gourd Lake. Click [[Media:GourdLake.jpg|here]] for details.
+}}
+{{Evidence
+|image        = pistolbullet.png{{!}}70px
+|name         = Pistol Bullet
+|type         = Weapons
+|obtained     = Submitted as evidence by Detective Gumshoe.
+|description  = Found in the [[Robert Hammond|victim]]'s body. Fired from a 22-caliber pistol.
+|description2 = Found in the victim's body. The ballistic markings match the murder weapon's barrel.
+}}
+{{Evidence
+|image       = Pistol HD.png{{!}}70px
+|name        = [[Pistol (Turnabout Goodbyes)|{{Color|#000|Pistol}}]]
+|type        = Weapons
+|obtained    = Submitted as evidence by Detective Gumshoe.
+|description = The murder weapon. 22-caliber. Fired 3 times. Bears prints from Edgeworth's right hand.
+}}
+{{Evidence
+|image       = Envelope.png{{!}}70px
+|name        = Lotta's Deposition
+|type        = Documents
+|obtained    = Submitted as evidence during the trial.
+|description = "I heard two sounds like gunshots just after midnight on 12/25."
+}}
+{{Evidence
+|image       = Missile HD.png{{!}}70px
+|name        = Missile
+|type        = Other
+|obtained    = Borrowed from Detective Dick Gumshoe.
+|description = A K-9 unit in training. Very cute, with shiny eyes.
+}}
+{{Evidence
+|image       = fishingpole.png{{!}}70px
+|name        = Fishing Pole
+|type        = Other
+|obtained    = Borrowed from Detective Dick Gumshoe.
+|description = Detective Gumshoe's personal fishing pole. Sadly flimsy and of dubious utility.
+}}
+{{Evidence
+|image       = Metal detector.png{{!}}70px
+|name        = Metal Detector
+|type        = Other
+|obtained    = Borrowed from Detective Dick Gumshoe.
+|description = Makes a noise when metallic objects are near. A useful detection device.
+}}
+{{Evidence
+|image       = Aircanister.PNG{{!}}70px
+|name        = Air Tank
+|type        = Other
+|obtained    = Retrieved front of the [[Boat rental shop]].
+|description = An empty air tank. The valve is open, and a banner of flags is wrapped around it.
+}}
+{{Evidence
+|image       = Generic Photo.png{{!}}70px
+|name        = Second Lake Photo
+|type        = Photographs
+|obtained    = Received from Lotta Hart.
+|description = Shows an empty lake. Taken automatically on 12/24 at 11:50 PM.
+}}
+{{Evidence
+|image       = Polly.png{{!}}70px
+|name        = Parrot
+|type        = Other
+|obtained    = Retrieved at the [[Caretaker's shack|Caretaker's Shack]].
+|description = The erstwhile companion of the boat rental shop caretaker. Answers to the name "[[Polly]]".
+}}
+{{Evidence
+|image       = Autopsy report.png{{!}}70px
+|name        = DL-6 Case File
+|type        = Reports
+|obtained    = Retrieved from the [[Records Room]].
+|description = File on the [[DL-6 Incident]]. Click [[DL-6 Case File|here]] for details.
+}}
+{{Evidence
+|image       = DL-6 Incident Photo.png{{!}}70px
+|name        = DL-6 Incident Photo
+|type        = Photographs
+|obtained    = Retrieved from the Records Room.
+|description = Photograph of the scene of the murder. Click [[Media:Gregcrimescene.png|here]] for details.
+}}
+{{Evidence
+|image       = Letter.png{{!}}70px
+|name        = Letter from the Safe
+|type        = Documents
+|obtained    = Retrieved at the Caretaker's Shack.
+|description = "Get your revenge on [[Miles Edgeworth]]." This note details the murder and set up.
+}}
+{{Evidence
+|image       = dl6bullet.png{{!}}70px
+|name        = DL-6 Bullet
+|type        = Evidence
+|obtained    = Retrieved from the Records Room.
+|description = Taken from [[Gregory Edgeworth]]'s heart. Still bears clear ballistic markings.
+}}
+
+==''[[Rise from the Ashes]]''==
+{{Evidence
+|image       = Attorney's badge AA Trilogy 2019.png{{!}}70px
+|name        = Attorney's Badge
+|type        = Other
+|obtained    = One of [[Phoenix Wright|my]] possessions.
+|description = No one would believe I was a defense attorney if I didn't carry this.
+}}
+{{Evidence
+|image       = Wallet.png{{!}}70px
+|name        = Wallet
+|type        = Evidence
+|obtained    = Retrieved from the [[Underground parking lot|Underground Parking Lot]].
+|description = A foldable wallet found at the crime scene. There seems to be something inside. {{tt|*|description not present in original release}}
+}}
+{{Evidence
+|image       = Id card.png{{!}}70px
+|name        = Goodman's ID
+|type        = Evidence
+|obtained    = Retrieved from the Underground Parking Lot.
+|description = An investigator's ID card. Found at [[Prosecutor's Office]] crime scene. (ID# 5842189)
+}}
+{{Evidence
+|image       = Edgeworth knife.png{{!}}70px
+|name        = Edgeworth's Knife
+|type        = Weapons
+|obtained    = Retrieved from the Underground Parking Lot.{{tt|*|actually received when told about it by Miles Edgeworth in his office}}
+|description = The murder weapon, found in [[Miles Edgeworth|Edgeworth]]'s toolbox. Traces of [[Bruce Goodman|victim]]'s blood. No prints.
+}}
+{{Evidence
+|image        = King of Prosecutors Trophy.png{{!}}70px
+|name         = Prosecutor Trophy
+|type         = Other
+|obtained     = Received from [[Miles Edgeworth]].
+|description  = Given to Edgeworth, King of Prosecutors, at the [[Police department|P.D.]] on the day of the murder.
+|description2 = Two years ago the "halberd" was removed at [[Damon Gant|Gant]]'s behest, giving it its current form.
+}}
+{{Evidence
+|image       = Parking ticket.png{{!}}70px
+|name        = Parking Stub
+|type        = Other
+|obtained    = Received from Miles Edgeworth.
+|description = Record of parking in the Prosecutor's Office lot. Entered lot at 5:12 PM.
+}}
+{{Evidence
+|image       = Blue badger.png{{!}}70px
+|name        = Blue Badger Panel
+|type        = Other
+|obtained    = Retrieved from the [[Police department entrance]].
+|description = A "work of art" designed by the [[Chief|Head Detective]] and created by [[Dick Gumshoe|Detective Gumshoe]].
+}}
+{{Evidence
+|image       = Ev letter.png{{!}}70px
+|name        = [[Letter of Introduction (Rise from the Ashes)|{{Color|#000|Letter of Introduction}}]]
+|type        = Documents
+|obtained    = Received from Detective Dick Gumshoe.
+|description = Received from Detective Gumshoe. Allows bearer to investigate the crime scene.
+}}
+{{Evidence
+|image       = Autopsy report.png{{!}}70px
+|name        = Goodman's Autopsy Report
+|type        = Reports
+|obtained    = Received from [[Jake Marshall]].
+|description = Death due to loss of blood. One knife wound. Died within an hour and a half of 4 PM.
+}}
+{{Evidence
+|image        = Lana phone.png{{!}}70px
+|name         = [[Lana's Cell Phone|{{Color|#000|Cell Phone}}]]
+|name2        = Lana's Cell Phone
+|type         = Evidence
+|obtained     = Retrieved from the Underground Parking Lot.
+|description  = Property of [[Lana Skye]]. Last call made at 5:18 on the day of the murder.
+|description2 = Property of Lana Skye. Last call made to her sister [[Ema Skye|Ema]] at 5:18 on the day of the murder.
+|description3 = The word "muffler" was overheard during a call made to Ema at 5:18.
+}}
+{{Evidence
+|image       = Goodman note.png{{!}}70px
+|image2      = Sl9 note.png{{!}}70px
+|name        = [[Victim's Note (Rise from the Ashes)|{{Color|#000|Victim's Note}}]]
+|type        = Documents
+|obtained    = Retrieved from the Underground Parking Lot.
+|description = Victim's memo found in the car trunk.
+}}
+{{Evidence
+|image       = Generic Photo.png{{!}}70px
+|name        = Parking Lot Floor Plans
+|type        = Maps
+|obtained    = Submitted as evidence during the trial.
+|description = The parking lot with Edgeworth's car. Click [[:File:Parkinglotfloorplans.PNG|here]] for details.
+}}
+{{Evidence
+|image        = Skye photo.png{{!}}70px
+|name         = [[Crime Photo (Rise from the Ashes)|{{Color|#000|Crime Photo}}]]
+|type         = Photographs
+|obtained     = Submitted as evidence during the trial.
+|description  = The moment of the crime as photographed by [[Angel Starr]]. Click [[:File:Angel'spicture.png|here]] for details.
+|description2 = Taken by Angel Starr after the crime was committed. Click [[:File:Angel'spicture.png|here]] for details.
+}}
+{{Evidence
+|image       = Bloody shoe.png{{!}}70px
+|name        = Victim's Shoe
+|type        = Evidence
+|obtained    = Submitted as evidence during the trial.
+|description = White enamel shoe. Bears traces of blood from Goodman and Lana Skye.
+}}
+{{Evidence
+|image        = Switchblade.png{{!}}70px
+|image2       = Broken knife.png{{!}}70px
+|name         = Switchblade Knife
+|type         = Evidence
+|obtained     = Submitted as evidence during the trial.
+|description  = Found at the crime scene, wrapped in the defendant's muffler. Small tag attached.
+|description2 = The broken tip was found in the victim's body. Belonged to murderer [[Joe Darke]].
+}}
+{{Evidence
+|image       = Luminol.png{{!}}70px
+|name        = Luminol Testing Fluid
+|type        = Other
+|obtained    = Received from Ema Skye.
+|description = Solution used for scientific investigation. Finds bloods traces. "Spray" to use.
+}}
+{{Evidence
+|image       = Steak lunch.png{{!}}70px
+|name        = Steak Lunch
+|type        = Other
+|obtained    = Received from Angel Starr.
+|description = Received from Ms. Starr. Excellent for putting [[Jake Marshall|Officer Marshall]] in a good mood.
+}}
+{{Evidence
+|image       = Lostitem report.png{{!}}70px
+|name        = Goodman's Lost Item Report
+|type        = Documents
+|obtained    = Received from the [[Chief|chief of the detectives]].
+|description = A half-written document. The date was 2/21. To be submitted to the Chief.
+}}
+{{Evidence
+|image       = Card list.png{{!}}70px
+|name        = ID Card Record
+|type        = Documents
+|obtained    = Received from Jake Marshall.
+|description = IDs of all who entered the [[Evidence room|evidence room]] on 2/21.
+}}
+{{Evidence
+|image       = Generic Photo.png{{!}}70px
+|name        = Evidence Room Floor Plans
+|type        = Maps
+|obtained    = Received from Detective Dick Gumshoe.
+|description = Scene of the stabbing of a detective at the P.D. Click [[:File:Evidenceroomfloorplans.PNG|here]] for details.
+}}
+{{Evidence
+|image       = Evidence locker.png{{!}}70px
+|name        = Evidence Locker
+|type        = Other
+|obtained    = Retrieved from the Evidence Room.
+|description = Each locker is unlocked using a detective's fingerprint. A light indicates open boxes.
+}}
+{{Evidence
+|image       = Rubber glove.png{{!}}70px
+|name        = [[Rubber Glove (Rise from the Ashes)|{{Color|#000|Rubber Glove}}]]
+|type        = Evidence
+|obtained    = Retrieved from the Evidence Room.
+|description = The tag reads "[[SL-9 Incident]]". Extremely thin rubber glove.
+}}
+{{Evidence
+|image        = Unstable Jar (English Trilogy) 4.png{{!}}70px
+|image2       = Unstable Jar (English Trilogy) 5.png{{!}}70px
+|name         = Unstable Jar
+|type         = Evidence
+|obtained     = Retrieved from the Evidence Room.
+|description  = Jar pieced back together from fragments found at the crime scene. A piece is missing.
+|description2 = Evidence from the SL-9 Incident. Final fragment found in Chief Gant's safe. Blood traces.
+|description3 = Final fragment found in Chief Gant's safe. "Ema" is written on the surface in blood.
+}}
+{{Evidence
+|image       = Screwdriver.png{{!}}70px
+|name        = [[Screwdriver (Rise from the Ashes)|{{Color|#000|Screwdriver}}]]
+|type        = Other
+|obtained    = Received from Miles Edgeworth.
+|description = Evidence from a past case of Edgeworth's. Brought back to [[Room 1202|his office]] by [[Damon Gant|Gant's]] request.
+}}
+{{Evidence
+|image       = Fingerprint powder.png{{!}}70px
+|name        = Fingerprinting Set
+|type        = Other
+|obtained    = Received from Miles Edgeworth.
+|description = Recovers fingerprints from "handprints" for comparison with fingerprint file.
+}}
+{{Evidence
+|image        = Bloody handprint2.png{{!}}70px
+|name         = Marshall's Print
+|type         = Evidence
+|obtained     = Retrieved from the Evidence Room.
+|description  = Found on a bloody handprint left in the evidence room. The print had been wiped.
+|description2 = Found on a bloody handprint on Marshall's own locker. The print had been wiped.
+}}
+{{Evidence
+|image       = Video tape (PW).png{{!}}70px
+|name        = Security Video
+|type        = Evidence
+|obtained    = Submitted as evidence during the trial.
+|description = Video from the security camera placed in the evidence room. Click [http://www.youtube.com/watch?v=7QA0hqb8nj4 here] for details.
+}}
+{{Evidence
+|image       = SL-9 Incident Files.png{{!}}70px
+|name        = SL-9 Incident Files
+|type        = Reports
+|obtained    = Received from Lana Skye.
+|description = Files for the "[[Joe Darke|Darke]] killings", solved two years ago. Click [[SL-9 Incident Files|here]] for details.
+}}
+{{Evidence
+|image       = Trio photo.png{{!}}70px
+|name        = Gant Team Picture
+|type        = Photographs
+|obtained    = Retrieved from the [[Chief's office|Chief's Office]].
+|description = Photo at the awards ceremony of Gant, Lana and [[Neil Marshall|Neil]]. Click [[:File:King Neil.png|here]] for details.
+}}
+{{Evidence
+|image       = Autopsy report.png{{!}}70px
+|name        = Neil's Autopsy Report
+|type        = Reports
+|obtained    = Received from Detective Dick Gumshoe.
+|description = Stabbed in the back, died from punctured heart and lung. A knife tip was in the wound.
+}}
+{{Evidence
+|image       = Resignation.png{{!}}70px
+|name        = Letter of Resignation
+|type        = Documents
+|obtained    = Retrieved from the [[Room 1202|High Prosecutor's Office]].
+|description = Edgeworth's discarded letter of resignation. He's serious.
+}}
+{{Evidence
+|image       = Id card.png{{!}}70px
+|name        = Gumshoe's ID
+|type        = Other
+|obtained    = Received from Detective Dick Gumshoe.
+|description = A Police Department ID card. Allows access to areas of the P.D. open to detectives.
+}}
+{{Evidence
+|image        = Evidencelist.png{{!}}70px
+|image2       = Evidence list full.png{{!}}70px
+|name         = Evidence List
+|type         = Documents
+|obtained     = Retrieved from the Chief's Office.
+|description  = List of evidence in the SL-9 Incident. Ripped in half, so only part remains.
+|description2 = List of evidence in the SL-9 Incident. The remaining half was found in Gant's desk. Click [[:File:Emasdrawing.png|here]] for details.
+}}
+{{Evidence
+|image       = Handprint.png{{!}}70px
+|name        = Strip of Cloth
+|type        = Evidence
+|obtained    = Retrieved from the Chief's Office.
+|description = Found in Chief Gant's safe. Evidence for something, but what? Bears Ema Skye's prints.
+}}
+{{Evidence
+|image       = Evidence law.png{{!}}70px
+|name        = Evidence Law
+|type        = Other
+|obtained    = Received from Lana Skye.
+|description = From Ms. Skye. Explains the two rules of evidence law. Click [[Evidence Law|here]] for details.
+}}
+{{Evidence
+|image       = Neil photo.png{{!}}70px
+|name        = Lana's Picture
+|type        = Photographs
+|obtained    = Received from Lana Skye.
+|description = Crime scene photo from the case two years ago. Click [[:File:Gantscenephoto.png|here]] for details.
+}}
+{{EvidenceNavBoxPW}}
+
+[[Category:Evidence lists|Phoenix Wright: Ace Attorney, List of Evidence in]]
+[[Category:Phoenix Wright: Ace Attorney]]

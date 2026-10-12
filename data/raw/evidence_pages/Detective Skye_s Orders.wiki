@@ -1,0 +1,18 @@
+{{EvidenceInfo
+|name        = Detective Skye's orders
+|image       = Ema's note.png
+|description = "Allow [[Meraktis Clinic|clinic]] access to [[Trucy Wright|this magician]] and [[Apollo Justice|attorney]], in [[Klavier Gavin|Prosecutor Gavin]]'s name."
+|type        = Documents
+|obtained    = Received from [[Ema Skye]].
+|episode     = ''[[Turnabout Corner]]''
+}}
+A note containing '''orders from Detective [[Ema Skye]]''' was a piece of evidence in [[Apollo Justice]]'s [[investigation]] into [[Turnabout Corner|the murder]] of [[Pal Meraktis]].
+
+== Pal Meraktis's murder ==
+:''Main article: [[Turnabout Corner]]''
+The orders were given to Justice shortly after he proved to Skye that the Meraktis Clinic was directly connected to Meraktis's murder. They were later handed to the officer at the Meraktis Clinic.
+
+{{Stub}}
+{{EvidenceNavBoxAJ}}
+[[Category:Evidence]]
+[[Category:Apollo Justice: Ace Attorney]]

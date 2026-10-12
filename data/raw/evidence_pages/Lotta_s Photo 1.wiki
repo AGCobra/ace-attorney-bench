@@ -1,0 +1,15 @@
+:''This article is about the piece of evidence in ''[[Reunion, and Turnabout]]''. For other pieces of evidence with similar names, see [[Lotta's Photo (disambiguation)]].''
+{{EvidenceInfo
+|name        = Lotta's Photo 1
+|image       = Generic Photo.png
+|description = A picture taken at the murder scene. Click [[Media:Lotta Channeling Photo 1.png|here]] for details.
+|type        = Photographs
+|obtained    = Received from [[Lotta Hart]].
+|episode     = ''[[Reunion, and Turnabout]]''
+}}
+The '''first of [[Lotta's Photo 2|two]] photographs taken by [[Lotta Hart]]''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Reunion, and Turnabout|the murder]] of [[Turner Grey]].
+
+{{Stub}}
+{{EvidenceNavBoxJFA}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Justice for All]]

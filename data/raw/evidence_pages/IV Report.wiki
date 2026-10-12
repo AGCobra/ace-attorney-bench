@@ -1,0 +1,18 @@
+{{EvidenceInfo
+|name        = IV report
+|image       = Generic letter (AJ).png
+|description = IV stopped 10 min. after administration began. Click [[IV Report#Contents|here]] for details.
+|type        = Reports
+|obtained    = Submitted as evidence by [[Klavier Gavin|Prosecutor Gavin]].
+|episode     = ''[[Turnabout Succession]]''
+}}
+An '''IV report''' was a piece of evidence in the [[trial]] of [[Zak Gramarye]] for [[Turnabout Succession|the murder]] of [[Magnifi Gramarye]].
+
+==Contents==
+{{Quote||IV Report <br>
+:30 minutes required to <br> administer full IV. <br> From the amount remaining, <br> IV stopped 10 minutes <br> after administration began.}}
+
+{{Stub}}
+{{EvidenceNavBoxAJ}}
+[[Category:Evidence]]
+[[Category:Apollo Justice: Ace Attorney]]

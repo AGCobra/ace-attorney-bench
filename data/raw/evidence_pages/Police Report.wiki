@@ -1,0 +1,25 @@
+{{EvidenceInfo
+|name        = Police report
+|image       = Autopsy report.png
+|description = A report on the incident eight months ago. Click [[Police Report#Contents|here]] for details.
+|type        = Reports
+|obtained    = Received from [[Marvin Grossberg]].
+|episode     = ''[[Turnabout Memories]]''
+}}
+A '''police report''' was evidence in the [[trial]] of [[Phoenix Wright]] for [[Turnabout Memories|the murder]] of [[Doug Swallow]]. Given to defense attorney [[Mia Fey]] by [[Marvin Grossberg]], it contained information the police had gathered about [[Godot|a poisoning]] that occurred at the [[District Court]] on August 27, 2013.
+
+==Evidence in Wright's trial==
+:''Main article: [[Turnabout Memories]]''
+During a recess in the trial before [[Dahlia Hawthorne]] testified, Grossberg saw [[Newspaper Clipping (Turnabout Memories)|Mia's newspaper clipping]] about an incident where a lawyer was poisoned, and went to fetch information on that case. Grossberg returned to the courtroom and gave Fey the police report while Wright was making an outburst.
+
+When Hawthorne testified that she met Wright while she was in the District Court for research, Fey presented the report to prove that she was actually being questioned by the lawyer from the newspaper clipping, Diego Armando, who had been asking her about [[Turnabout Beginnings|another case]]. It also showed that she had been considered the prime suspect in his subsequent poisoning.
+
+==Contents==
+{{Quote||*Incident Overview<br><br>Location: District Courthouse<br>Date/Time: August 27, 4:00 PM<br>Victim: [[Godot|Diego Armando]] (Age 28)<br>Occupation: Lawyer<br>Suspect: [[Dahlia Hawthorne]] (Age 19)<br><br>1/2 >}}
+
+{{Quote||*Details<br>- Armando ingested poison while interviewing the suspect regarding another case.<br>- Traces of poison were found in the victim's coffee cup.<br>- No poison was found in the vicinity or on the suspect's person. It is unclear how the poison entered the victim's coffee cup.<br><br>2/2 >}}
+
+{{EvidenceNavBoxT&T}}
+
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Trials and Tribulations]]

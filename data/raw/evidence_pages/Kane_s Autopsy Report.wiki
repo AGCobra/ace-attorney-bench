@@ -1,0 +1,15 @@
+{{EvidenceInfo
+|name        = Kane's autopsy report
+|image       = Autopsy report.png
+|description = Time of death: 10/12 at 1 AM. Cause: Cerebral hemorrhaging from blunt trauma to the head.
+|type        = Reports
+|obtained    = Received from [[Dick Gumshoe|Detective Gumshoe]].
+|episode     = ''[[The Stolen Turnabout]]''
+}}
+'''[[Kane Bullard]]'s [[autopsy report]]''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[The Stolen Turnabout|Bullard's murder]].
+
+{{Stub}}
+{{EvidenceNavBoxT&T}}
+[[Category:Evidence]]
+[[Category:Autopsy reports]]
+[[Category:Phoenix Wright: Ace Attorney - Trials and Tribulations]]

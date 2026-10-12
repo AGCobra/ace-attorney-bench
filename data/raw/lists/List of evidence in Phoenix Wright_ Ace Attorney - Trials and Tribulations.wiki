@@ -1,0 +1,709 @@
+This page contains a list of the evidence in the [[court record]] for each case in ''[[Phoenix Wright: Ace Attorney - Trials and Tribulations]]''.
+
+==''[[Turnabout Memories]]''==
+{{Evidence
+|image       = Attorney's badge AA Trilogy 2019.png{{!}}70px
+|name        = Attorney's Badge
+|type        = Other
+|obtained    = One of [[Mia Fey|my]] possessions.
+|description = Proof of my profession. The first and last time I used it was [[Turnabout Beginnings|a year ago]].
+}}
+{{Evidence
+|image       = Autopsy report.png{{!}}70px
+|name        = Doug's Autopsy Report
+|type        = Reports
+|obtained    = Received during the preliminary hearing.
+|description = Date and time of death: 4/9 at 3 PM. Cause of death was a fatal electric shock.
+}}
+{{Evidence
+|image       = Generic Photo.png{{!}}70px
+|name        = [[Crime Photo 1 (Turnabout Memories)|{{Color|#000|Crime Photo 1}}]]
+|type        = Photographs
+|obtained    = Submitted as evidence by [[Winston Payne|Prosecutor Payne]].
+|description = The crime took place behind an [[Ivy University|Ivy U.]] building. Click [[Media:electrocutionphoto.png|here]] for details.
+}}
+{{Evidence
+|image       = Generic Photo.png{{!}}70px
+|name        = [[Crime Photo 2 (Turnabout Memories)|{{Color|#000|Crime Photo 2}}]]
+|type        = Photographs
+|obtained    = Submitted as evidence by Prosecutor Payne.
+|description = [[Doug Swallow|The victim]]'s watch stopped at the time of death. Click [[Media:WatchPhoto.png|here]] for details.
+}}
+{{Evidence
+|image       = Coldkiller X.png{{!}}70px
+|name        = Coldkiller X
+|type        = Evidence
+|obtained    = Submitted as evidence by Prosecutor Payne.
+|description = Found clutched in the victim's hand. Covered in [[Phoenix Wright|Wright]]'s fingerprints.
+}}
+{{Evidence
+|image       = Doug's umbrella.png{{!}}70px
+|name        = Umbrella
+|type        = Evidence
+|obtained    = Submitted as evidence by Prosecutor Payne.
+|description = Owned by the victim. Found broken near an electrical pole at the crime scene.
+}}
+{{Evidence
+|image       = GenericPaper (T&T).png{{!}}70px
+|name        = Phoenix's Testimony
+|type        = Documents
+|obtained    = Submitted as evidence during the [[trial]].
+|description = The victim fell on top of his umbrella. There was a loud sound when this happened.
+}}
+{{Evidence
+|image       = Dahlia's present.png{{!}}70px
+|name        = Dahlia's Present
+|type        = Other
+|obtained    = Received from [[Phoenix Wright]].
+|description = A small bottle necklace given to Wright on the day they met. He shows it to everyone.
+}}
+{{Evidence
+|image       = Generic Newspaper Clipping.png{{!}}70px
+|name        = [[Newspaper Clipping (Turnabout Memories)|{{Color|#000|Newspaper Clipping}}]]
+|type        = Other
+|obtained    = One of my possessions.
+|description = An article from 8/28, almost 8 months ago. Click [[Newspaper Clipping|here]] for details.
+}}
+{{Evidence
+|image       = GenericPaper (T&T).png{{!}}70px
+|name        = Student's Testimony
+|type        = Documents
+|obtained    = Submitted as evidence by Prosecutor Payne.
+|description = The old power cable broke due to some sort of impact on 4/9 at 2:55 PM.
+}}
+{{Evidence
+|image       = Autopsy report.png{{!}}70px
+|name        = Police Report
+|type        = Reports
+|obtained    = Received from [[Marvin Grossberg]].
+|description = A report on the incident eight months ago. Click [[Police Report|here]] for details.
+}}
+
+==''[[The Stolen Turnabout]]''==
+{{Evidence
+|image       = Attorney's badge AA Trilogy 2019.png{{!}}70px
+|name        = Attorney's Badge
+|type        = Other
+|obtained    = One of [[Phoenix Wright|my]] possessions.
+|description = It's my all-important badge. It shows that I am a defense attorney.
+}}
+{{Evidence
+|image       = Maya's Magatama.png{{!}}70px
+|name        = Maya's Magatama
+|type        = Other
+|obtained    = Received from [[Maya Fey]].
+|description = A present from Maya. It [[Psyche-Lock|reacts]] to people who have secrets in their hearts.
+}}
+{{Evidence
+|image       = Generic Photo.png{{!}}70px
+|name        = Treasure Exhibit Poster
+|type        = Other
+|obtained    = Received from Maya Fey.
+|description = A poster for the Treasures of [[Kurain Village|Kurain]] exhibit. Click [[Media:Treasure Exhibit poster.png|here]] for details.
+}}
+{{Evidence
+|image        = Ami Fey's statue.png{{!}}70px
+|name         = Ami Fey's Golden Statue
+|type         = Other
+|obtained     = Obtained in [[Lordly Tailor]]'s [[Basement Warehouse]].
+|description  = A statue of [[Ami Fey|the founder]] of the [[Kurain Channeling Technique]]. Is holding the [[Shichishito]].
+|description2 = A statue of the founder of the Kurain Channeling Technique. Moved the night of the crime.
+|description3 = Carried into the basement warehouse the day of the crime. Moved again that night.
+}}
+{{Evidence
+|image        = Sacred Urn outline.png{{!}}70px
+|image2       = Sacred Urn 2.png{{!}}70px
+|name         = Sacred Urn
+|type         = Other
+|type2        = Evidence
+|obtained     = Received from Maya Fey.
+|obtained2    = Submitted as evidence by [[Desirée DeLite]].
+|description  = One of the treasures of [[Kurain Village]]. Supposedly priceless, it looks like a plain old pot.
+|description2 = One of the treasures of Kurain Village. Supposedly priceless, but has no monetary value.
+|description3 = Found in [[Atmey Detective Agency|the office]] of [[Luke Atmey]]. Has pink splotches all over it.
+|description4 = Found in Atmey's Office. Covered in pink splotches, but it's the genuine article.
+|description5 = Broken and repaired by [[Adrian Andrews|Adrian]] 2 weeks ago, then replaced in its box. Kept out of sight.
+}}
+{{Evidence
+|image       = Calling card.png{{!}}70px
+|name        = DeMasque's Calling Card
+|type        = Documents
+|obtained    = Received from [[Dick Gumshoe|Detective Gumshoe]].
+|description = Sent before a heist, the emblem is top-secret. Click [[DeMasque's Calling Card|here]] for details.
+}}
+{{Evidence
+|image        = Bent shichishito.png{{!}}70px
+|name         = Shichishito
+|type         = Other
+|obtained     = Obtained in Lordly Tailor's Basement Warehouse.
+|description  = A ceremonial sword held in the hand of [[Ami Fey]]'s statue. Wasn't bent before the crime.
+|description2 = [[Mask☆DeMasque|DeMasque]] knocked Atmey out during the crime w/ a blow to the back of the head.
+}}
+{{Evidence
+|image       = Computer printout.png{{!}}70px
+|name        = Camera Data
+|type        = Documents
+|obtained    = Obtained in Lordly Tailor's Basement Warehouse.
+|description = The warehouse camera went off at around 1 AM on the night of the crime.
+}}
+{{Evidence
+|image       = Cute envelope.png{{!}}70px
+|name        = Desirée's Letter
+|type        = Documents
+|obtained    = Received from Desirée DeLite.
+|description = Addressed to her husband [[Ron DeLite]]. Apparently contains something important.
+}}
+{{Evidence
+|image       = Generic Photo.png{{!}}70px
+|name        = [[Security Camera Photo (The Stolen Turnabout)|{{Color|#000|Security Camera Photo}}]]
+|type        = Photographs
+|obtained    = Received from Luke Atmey.
+|description = Photo of storeroom entrance taken by the camera. Click [[Media:Mask Atmey.png|here]] for details.
+}}
+{{Evidence
+|image        = Green envelope.png{{!}}70px
+|name         = [[Blackmail Letter (The Stolen Turnabout)|{{Color|#000|Blackmail Letter}}]]
+|type         = Documents
+|obtained     = Found in [[DeMasque's Hideout]].
+|description  = Written with a fountain pen. Found in Ron's room. Click [[Blackmail Letter (The Stolen Turnabout)#Contents|here]] to read.
+|description2 = Found in [[Mask☆DeMasque's Hideout|Ron DeLite's room]]. Written by [[Kane Bullard|Bullard]]. Click [[Blackmail Letter (The Stolen Turnabout)|here]] to read.
+}}
+{{Evidence
+|image       = Ron's wallet.png{{!}}70px
+|name        = Ron's Wallet
+|type        = Other
+|obtained    = Received from [[Larry Butz]].
+|description = Found by Larry at his part-time security job's [[KB Security|company]] building (night of the crime).
+}}
+{{Evidence
+|image        = KB card.png{{!}}70px
+|name         = Key Card
+|name2        = CEO Office Key Card
+|type         = Other
+|type2        = Evidence
+|obtained     = Received from Larry Butz.
+|description  = Found inside Ron's wallet. Apparently used for the building of his part-time job.
+|description2 = Found in Ron's wallet. Opens the KB Security CEO's office. Leaves a record when used.
+|description3 = Found in Ron's wallet. Used on October 12th, the night of the crime, at 1 AM.
+}}
+{{Evidence
+|image       = Generic Photo.png{{!}}70px
+|name        = Publicity Photo
+|type        = Other
+|obtained    = Received from Maya Fey.
+|description = A shot of [[Mask☆DeMasque]] striking a pose. Click [[Media:Mask DeMasque poster.png|here]] for details.
+}}
+{{Evidence
+|image       = DeMasque's emblem.png{{!}}70px
+|name        = DeMasque's Broach
+|type        = Evidence
+|obtained    = Submitted as evidence by [[Godot]].
+|description = Found in the shadow of Ami Fey's statue. Looks like it was torn off of some clothing.
+}}
+{{Evidence
+|image       = Autopsy report.png{{!}}70px
+|name        = Kane's Autopsy Report
+|type        = Reports
+|obtained    = Received from Detective Gumshoe.
+|description = Time of death: 10/12 at 1 AM. Cause: Cerebral hemorrhaging from blunt trauma to the head.
+}}
+{{Evidence
+|image        = Generic Newspaper Clipping.png{{!}}70px
+|name         = [[Newspaper Clipping (The Stolen Turnabout)|{{Color|#000|Newspaper Clipping}}]]
+|type         = Other
+|obtained     = Received from Detective Gumshoe.
+|description  = An article on Mask☆DeMasque's first heist. Click [[Media:Newspaper about heist.png|here]] for details.
+|description2 = About first heist. Guard in photo is Ron DeLite. Click [[Media:Newspaper about heist.png|here]] for details.
+}}
+{{Evidence
+|image       = Alarm.png{{!}}70px
+|name        = CEO Office Buzzer
+|type        = Other
+|obtained    = Found in the KB Security [[CEO's office|CEO's Office]].
+|description = Connected to the basement [[Security Room|Security Guard Office]]. There are no fingerprints on it.
+}}
+{{Evidence
+|image       = Log book.png{{!}}70px
+|name        = Kane's List
+|type        = Documents
+|obtained    = Found in the KB Security CEO's Office.
+|description = Found on a table at the crime scene. Click [[Kane's List|here]] for details.
+}}
+{{Evidence
+|image       = Computer printout.png{{!}}70px
+|name        = Buzzer Record
+|type        = Documents
+|obtained    = Received from Larry Butz.
+|description = The buzzer went off once at 1:02 AM on October 12 in the CEO's office.
+}}
+{{Evidence
+|image       = GenericPaper (T&T).png{{!}}70px
+|name        = Ron's Testimony
+|type        = Documents
+|obtained    = Received from Ron DeLite.
+|description = From DeMasque's 2nd heist on, he was stealing as directed by blackmail letters.
+}}
+{{Evidence
+|image       = Cardboard box.png{{!}}70px
+|name        = Urn Box
+|type        = Other
+|obtained    = Obtained in Lordly Tailor's Basement Warehouse.
+|description = A wooden box that had the Sacred Urn in it. Has pink paint stains on it.
+}}
+{{Evidence
+|image        = Paint stain.png{{!}}70px
+|name         = Paint Marks
+|type         = Other
+|obtained     = Obtained in Lordly Tailor's Basement Warehouse.
+|description  = Completely dry. The box of the Sacred Urn fits in the gap perfectly.
+|description2 = When Adrian dropped the urn's box 2 weeks ago she also knocked over some paint.
+}}
+
+==''[[Recipe for Turnabout]]''==
+{{Evidence
+|image       = Attorney's badge AA Trilogy 2019.png{{!}}70px
+|name        = Attorney's Badge
+|type        = Other
+|obtained    = One of [[Phoenix Wright|my]] possessions.
+|description = It's my all-important badge. It shows that I am a defense attorney.
+}}
+{{Evidence
+|image        = Maya's Magatama.png{{!}}70px
+|name         = Maya's Magatama
+|type         = Other
+|obtained     = Received from [[Maya Fey]].
+|obtained2    = Found in the [[Kitchen]].
+|description  = A present from Maya. It [[Psyche-Lock|reacts]] to people who have secrets in their hearts.
+|description2 = On loan from Maya. Recovered in the kitchen of [[Trés Bien]].
+}}
+{{Evidence
+|image       = Magazine Article.png{{!}}70px
+|name        = [[Magazine Clipping (Recipe for Turnabout)|{{Color|#000|Magazine Clipping}}]]
+|type        = Other
+|obtained    = Received from [[Dick Gumshoe|Detective Gumshoe]].
+|description = An article from December 5th. Says I was trounced and [[Maggey Byrde|my client]] was found guilty.
+}}
+{{Evidence
+|image        = Newspaper.png{{!}}70px
+|name         = Sports Paper
+|type         = Other
+|obtained     = Obtained at Trés Bien.
+|description  = Dates from December 3rd, the day of the incident. Click [[Media:AhaHaHaHa.png|here]] for details.
+|description2 = Left by a costumer in Trés Bien on Dec. 3rd. Click [[Media:AhaHaHaHa.png|here]] for details.
+|description3 = Left by [[Glen Elg|the victim]]. Doodle is in victim's handwriting. Click [[Media:AhaHaHaHa.png|here]] for details.
+}}
+{{Evidence
+|image       = Job Listing.png{{!}}70px
+|name        = Job Listings
+|type        = Other
+|obtained    = Found at [[Vitamin Square]].
+|description = Picked up from a bench in Vitamin Square. Thrown away by [[Victor Kudo|the old man]].
+}}
+{{Evidence
+|image       = Lunch Special.png{{!}}70px
+|name        = Lunch Special
+|type        = Other
+|obtained    = Obtained at Trés Bien.
+|description = Trés Bien lunch special. Costs 20 dollars despite how unbelievably bad it tastes.
+}}
+{{Evidence
+|image        = Ear medicine.png{{!}}70px
+|name         = Small Bottle
+|type         = Other
+|obtained     = Found in the Kitchen.
+|description  = Found in the kitchen. Shape is different from the others bottles. Contents unknown.
+|description2 = The victim's ear medicine. Found covered in unidentified fingerprints in the kitchen.
+|description3 = The victim's ear medicine. Covered in [[Furio Tigre]]'s fingerprints.
+}}
+{{Evidence
+|image       = Scooter.png{{!}}70px
+|name        = Scooter
+|type        = Other
+|obtained    = Found at Vitamin Square.
+|description = Ridden by [[Furio Tigre|my phony]]. The wheel guard is all smashed up.
+}}
+{{Evidence
+|image       = Loan Contract.png{{!}}70px
+|name        = Jean's Loan Contract
+|type        = Documents
+|obtained    = Received from Detective Gumshoe.
+|description = Jean's debt is half a million dollars. The owner of the loan is [[Tender Lender]].
+}}
+{{Evidence
+|image       = Kudo 01.png{{!}}70px
+|name        = Victor's Note
+|type        = Documents
+|obtained    = Received from [[Victor Kudo]].
+|description = "Convicted before, a wicked man or woman, repeat offender -- Victor Kudo"
+}}
+{{Evidence
+|image       = Autopsy report.png{{!}}70px
+|name        = Glen's Autopsy Report
+|type        = Reports
+|obtained    = Submitted as evidence by Detective Gumshoe.
+|description = Died of potassium cyanide poisoning. Time of death was between 1:30 and 2:30 PM.
+}}
+{{Evidence
+|image       = Generic Photo.png{{!}}70px
+|name        = Trés Bien Floor Plans
+|type        = Maps
+|obtained    = Submitted as evidence by Detective Gumshoe.
+|description = Blueprints of the crime scene. Click [[Media:Tres Bien Map.png|here]] for details. X = victim's seat.
+}}
+{{Evidence
+|image       = Generic Photo.png{{!}}70px
+|name        = [[Crime Photo (Recipe for Turnabout)|{{Color|#000|Crime Photo}}]]
+|type        = Photographs
+|obtained    = Submitted as evidence by Detective Gumshoe.
+|description = A photo of the scene taken from near the kitchen. Click [[Media:GuiltyPhoto.png|here]] for details.
+}}
+{{Evidence
+|image       = Tres Bien cup.png{{!}}70px
+|name        = Coffee Cup
+|type        = Evidence
+|obtained    = Submitted as evidence by [[Godot]].
+|description = The coffee contained potassium cyanide. Covered in the victim and [[Maggey Byrde|Maggey]]'s fingerprints.
+}}
+{{Evidence
+|image       = Lottery Ticket.png{{!}}70px
+|name        = Victim's Lottery Ticket
+|type        = Evidence
+|obtained    = Submitted as evidence by Godot.
+|description = A winning ticket for half a million dollars. Found during a body search of Maggey.
+}}
+{{Evidence
+|image       = Apron.png{{!}}70px
+|name        = Apron
+|type        = Evidence
+|obtained    = Submitted as evidence by Godot.
+|description = Worn by Maggey at the time of the incident. Has small pockets but big stains.
+}}
+{{Evidence
+|image       = Poison bottle.png{{!}}70px
+|name        = Potassium Cyanide
+|type        = Evidence
+|obtained    = Submitted as evidence by Godot.
+|description = A deadly powdery poison. Bears Maggey's fingerprints. Found in her apron pocket.
+}}
+{{Evidence
+|image       = Prescription Bag.png{{!}}70px
+|name        = Victim's Prescription Bag
+|type        = Other
+|obtained    = Submitted as evidence during the [[trial]].
+|description = The victim got this from the doctor before going to Trés Bien. The bag is empty.
+}}
+{{Evidence
+|image       = GenericPaper (T&T).png{{!}}70px
+|name        = Victor's Testimony
+|type        = Documents
+|obtained    = Received from the [[Judge]].
+|description = "When the incident occurred, I broke the vase at my seat. I'm sorry."
+}}
+{{Evidence
+|image       = Lottery Ad.png{{!}}70px
+|name        = Millionaire Radio Flyer
+|type        = Other
+|obtained    = Received from Detective Gumshoe.
+|description = Experience the most thrilling ten minutes of your life every Monday at 1:30 PM!
+}}
+{{Evidence
+|image       = Calendar.png{{!}}70px
+|name        = Glen's Calendar
+|type        = Other
+|obtained    = Found at [[Blue Screens, Inc.]]
+|description = On Dec. 3rd, the day of the incident, there is a note saying, "Meet with [[Furio Tigre|The Tiger]]".
+}}
+{{Evidence
+|image       = Horse racing ticket.png{{!}}70px
+|name        = Losing Horse Racing Tickets
+|type        = Other
+|obtained    = Found at Blue Screens, Inc.
+|description = Horse racing betting tickets. Found in Glen Elg's desk. There's over 500 of them!
+}}
+{{Evidence
+|image       = Weenies.png{{!}}70px
+|name        = Gumshoe's Lunchbox
+|type        = Other
+|obtained    = Received from Detective Gumshoe.
+|description = A tenderly handmade lunchbox. Fills the stomach with love and plenty of weenies.
+}}
+{{Evidence
+|image        = MC Bomber.png{{!}}70px
+|name         = MC Bomber
+|type         = Other
+|obtained     = Found at Tender Lender.
+|description  = Found at Tender Lender. A sample disc with the name written in marker.
+|description2 = Found at Tender Lender. Contains a computer virus program.
+|description3 = A computer virus made by Glen Elg. Potentially worth million of dollars.
+}}
+{{Evidence
+|image       = Matchbook.png{{!}}70px
+|name        = Trés Bien Matches
+|type        = Other
+|obtained    = Found at Tender Lender.
+|description = Matches used for advertising. Found lying in Tender Lender.
+}}
+{{Evidence
+|image       = GenericPaper (T&T).png{{!}}70px
+|name        = Repair Bill
+|type        = Documents
+|obtained    = Found at Tender Lender.
+|description = A car repair bill for $15,000. Paid by Tigre to the [[Cadaverini|Cadaverini Family]].
+}}
+{{Evidence
+|image       = Cardboard.png{{!}}70px
+|name        = Paper Badge
+|type        = Other
+|obtained    = Found at Tender Lender.
+|description = Found at Tender Lender. Made of cardboard and painted to look authentic.
+}}
+{{Evidence
+|image       = Envelope.png{{!}}70px
+|name        = Viola's Medical Papers
+|type        = Documents
+|obtained    = Received from [[Viola Cadaverini]].
+|description = A 1 million dollar bill for cranial surgery. Payment was due last year. 
+}}
+
+==''[[Turnabout Beginnings]]''==
+{{Evidence
+|image       = Attorney's badge AA Trilogy 2019.png{{!}}70px
+|name        = Attorney's Badge
+|type        = Other
+|obtained    = One of [[Mia Fey|my]] possessions.
+|description = Proof of my profession. It's brand-new and sparkles in the light.
+}}
+{{Evidence
+|image       = Autopsy report.png{{!}}70px
+|name        = Valerie's Autopsy Report
+|type        = Reports
+|obtained    = Received during the preliminary hearing.
+|description = Stabbed with a knife in the back. Died from blood loss between 4 and 5 PM.
+}}
+{{Evidence
+|image       = Generic Photo.png{{!}}70px
+|name        = Dusky Bridge Map
+|type        = Maps
+|obtained    = Submitted as evidence by [[Dick Gumshoe|Detective Gumshoe]].
+|description = Bridge located 40 feet above [[Eagle River]]. Click [[Media:Eagle River Map.png|here]] for details.
+}}
+{{Evidence
+|image       = Envelope.png{{!}}70px
+|name        = [[Victim's Note (Turnabout Beginnings)|{{Color|#000|Victim's Note}}]]
+|type        = Documents
+|obtained    = Submitted as evidence by Detective Gumshoe.
+|description = Confidential police materials written by the victim. Click [[Victim's Note (Turnabout Beginnings)#Contents|here]] for details.
+}}
+{{Evidence
+|image       = Generic Photo.png{{!}}70px
+|name        = [[Crime Photo (Turnabout Beginnings)|{{Color|#000|Crime Photo}}]]
+|type        = Photographs
+|obtained    = Submitted as evidence by Detective Gumshoe.
+|description = A photo of the trunk of [[Terry Fawles|Fawles]]'s car. Click [[Media:Valerie in the Trunk.png|here]] for details.
+}}
+{{Evidence
+|image       = Scarf.png{{!}}70px
+|name        = [[Scarf (Turnabout Beginnings)|{{Color|#000|Scarf}}]]
+|type        = Evidence
+|obtained    = Submitted as evidence by [[Miles Edgeworth]].
+|description = Worn by the victim at the time of the incident. Found on [[Dusky Bridge]].
+}}
+{{Evidence
+|image        = Generic Photo.png{{!}}70px
+|name         = Witness's Photo
+|type         = Photographs
+|obtained     = Submitted as evidence by Detective Gumshoe.
+|description  = Seems to have been taken by [[Dahlia Hawthorne|the witness]]. Click [[Media:Meeting on the Bridge.png|here]] for details.
+|description2 = Taken by the witness. Bridge unchanged for 5 years. Click [[Media:Meeting on the Bridge.png|here]] for details.
+}}
+{{Evidence
+|image        = Pink Camera.png{{!}}70px
+|name         = Camera
+|type         = Other
+|obtained     = Submitted as evidence by [[Dahlia Hawthorne|Melissa Foster]].
+|description  = Melissa Foster took the Witness's Photo with this. A small but powerful model.
+|description2 = Melissa Foster took the Witness's Photo with this. Has a timer function.
+}}
+{{Evidence
+|image       = Diamond.png{{!}}70px
+|name        = Diamond
+|type        = Other
+|obtained    = Received from [[Terry Fawles]].
+|description = A 2 million dollar gem. Used as ransom for [[Dahlia Hawthorne|Dahlia]]. Lost to Eagle River 5 years ago.
+}}
+
+==''[[Bridge to the Turnabout]]''==
+{{Evidence
+|image        = Attorney's badge AA Trilogy 2019.png{{!}}70px
+|name         = Attorney's Badge
+|type         = Other
+|obtained     = One of [[Phoenix Wright|my]] possessions.{{tt|*|when playing as Wright}}
+|obtained2    = Received from [[Phoenix Wright]].{{tt|*|when playing as Edgeworth}}
+|description  = It's my all-important badge. It shows that I am a defense attorney.{{tt|*|when playing as Wright}}
+|description2 = Received from Wright. He wasn't serious when he gave this to me... was he?{{tt|*|when playing as Edgeworth}}
+}}
+{{Evidence
+|image        = Maya's Magatama.png{{!}}70px
+|name         = Magatama
+|type         = Other
+|obtained     = Received from [[Maya Fey]].{{tt|*|when playing as Wright}}
+|obtained2    = Received from Phoenix Wright.{{tt|*|when playing as Edgeworth}}
+|description  = A present from Maya. It [[Psyche-Lock|reacts]] to people who have secrets in their hearts.{{tt|*|when playing as Wright}}
+|description2 = Received from Wright. Something about reading people's hearts... What utter nonsense.{{tt|*|when playing as Edgeworth}}
+}}
+{{Evidence
+|image       = Oh!Cult! New Year's Issue.png{{!}}70px
+|name        = Oh! Cult! New Year's Issue
+|type        = Other
+|obtained    = Received from [[Pearl Fey]].
+|description = An occult magazine featuring [[Hazakura Temple]]. Click [[Media:Ohcult.png|here]] for details.
+}}
+{{Evidence
+|image       = Generic Photo.png{{!}}70px
+|name        = Hazakura Temple Map
+|type        = Maps
+|obtained    = Received from [[Elise Deauxnim]].
+|description = Shows Hazakura Temple and the surrounding area. Click [[Media:Hazakura area.png|here]] for details.
+}}
+{{Evidence
+|image        = Hanging scroll 1.png{{!}}70px
+|image2       = Hanging scroll 2.png{{!}}70px
+|name         = Hanging Scroll
+|type         = Other
+|obtained     = Found at the [[Inner Temple]] [[Training Hall]].
+|description  = Shows [[Misty Fey]], Master of the [[Kurain Channeling Technique|Kurain Technique]]. Click [[Media:Misty Scroll.png|here]] for details.
+|description2 = Misty Fey's image is obscured by gravy. Click [[Media:Good Gravy.png|here]] for details.
+}}
+{{Evidence
+|image       = Generic Photo.png{{!}}70px
+|name        = Photo of Elise
+|type        = Photographs
+|obtained    = Received from [[Laurice Deauxnim]].
+|description = Taken by her only pupil, Laurice Deauxnim. Click [[Media:Elise the Storyteller.png|here]] for details.
+}}
+{{Evidence
+|image        = Iris's hood.png{{!}}70px
+|name         = Iris's Hood
+|type         = Other
+|obtained     = Received from [[Iris]].
+|description  = A magical hood said to offer protection from evil spirits.
+|description2 = Received before the lights out bell the night of the crime. Protects from evil spirits.
+}}
+{{Evidence
+|image       = GenericPaper (T&T).png{{!}}70px
+|name        = Weather Data
+|type        = Documents
+|obtained    = Received from [[Dick Gumshoe|Detective Gumshoe]].
+|description = A regional weather report for the night of the crime. Click [[Weather Data#Contents|here]] for details.
+}}
+{{Evidence
+|image       = Crumpled note.png{{!}}70px
+|name        = Note to Iris
+|type        = Documents
+|obtained    = Found in the Hazakura Temple [[Main Hall]].
+|description = Found in the Main Hall. Maybe she dropped it? Click [[Note to Iris#Contents|here]] for details.
+}}
+{{Evidence
+|image        = Elise Deauxnium 01.png{{!}}70px
+|image2       = Elise Deauxnium 02.png{{!}}70px
+|name         = Victim's Staff
+|type         = Other
+|type2        = Weapons
+|obtained     = Found in the [[Courtyard (Hazakura Temple)|Hazakura Temple Courtyard]].
+|description  = Carried by Elise Deauxnim when she was alive. Has her fingerprints on it.
+|description2 = Has a sword hidden inside. No one knows this except Detective Gumshoe and I.
+|description3 = Has a sword hidden inside. The actual weapon used to murder the victim.
+}}
+{{Evidence
+|image        = Bloody Shichishito.png{{!}}70px
+|name         = Shichishito
+|type         = Weapons
+|type2        = Evidence
+|obtained     = Found in the Hazakura Temple Courtyard.
+|description  = The apparent murder weapon. Had the victim's blood and the suspect's fingerprints on it.
+|description2 = Had the victim's blood and the suspect's fingerprints on it, but is not the murder weapon.
+}}
+{{Evidence
+|image       = Autopsy report.png{{!}}70px
+|name        = Elise's Autopsy Report
+|type        = Reports
+|obtained    = Received from Detective Gumshoe.
+|description = Time: 10 - 11 PM. Cause: loss of blood from stab in back. Body fell 10 ft. after death.
+}}
+{{Evidence
+|image       = GenericPaper (T&T).png{{!}}70px
+|name        = Iris's Testimony
+|type        = Documents
+|obtained    = Received from Iris.
+|description = Rang lights out bell at 10 PM and was then in her room until the murder was discovered.
+}}
+{{Evidence
+|image       = Generic Photo.png{{!}}70px
+|name        = [[Crime Photo (Bridge to the Turnabout)|{{Color|#000|Crime Photo}}]]
+|type        = Photographs
+|obtained    = Submitted as evidence by [[Franziska von Karma]].
+|description = The courtyard where Elise Deauxnim was murdered. Click [[Media:Elise Crime Scene.png|here]] for details.
+}}
+{{Evidence
+|image       = Generic Photo.png{{!}}70px
+|name        = Tracks Photo
+|type        = Photographs
+|obtained    = Submitted as evidence by Franziska von Karma.
+|description = Taken that night. From [[Main Gate (Hazakura Temple)|Main Gate]] to Dusky Bridge. Click [[Media:Tracks photo.png|here]] for details.
+}}
+{{Evidence
+|image       = Larry's Sketch.png{{!}}70px
+|name        = Larry's Sketch
+|type        = Evidence
+|obtained    = Submitted as evidence by Larry Butz.
+|description = Horrible sketch of what he saw the night of the crime. Click [[Media:Larry's Bridge Sketch.png|here]] for details.
+}}
+{{Evidence
+|image        = Crystal Sphere.png{{!}}70px
+|name         = Crystal Sphere
+|type         = Evidence
+|obtained     = Submitted as evidence by Larry Butz.
+|description  = Found half-covered in snow near Dusky Bridge the night of the crime. Has blood on it.
+|description2 = Found on outcropping near Dusky Bridge. Has blood on it. Came from the victim's staff.
+}}
+{{Evidence
+|image       = Kurain Master's Talisman.png{{!}}70px
+|name        = Kurain Master's Talisman
+|type        = Other
+|obtained    = Found in the Inner Temple [[Garden]].
+|description = Worn by Elise Deauxnim. Found in the garden of the Inner Temple.
+}}
+{{Evidence
+|image        = Burnt Letter.png{{!}}70px
+|name         = Burnt Letter
+|type         = Other
+|obtained     = Received from Detective Gumshoe.
+|description  = Found by Gumshoe in the Inner Temple incinerator. Click [[Burnt Letter#Contents|here]] for details.
+|description2 = Orders from [[Morgan Fey]]. Opened once before. Click [[Burnt Letter#Contents|here]] for details.
+}}
+{{Evidence
+|image        = Bloody dagger.png{{!}}70px
+|name         = Dagger
+|type         = Weapons
+|obtained     = Submitted as evidence by Godot.
+|description  = Found behind a tree in the Inner Temple garden. The blood is being analyzed now.
+|description2 = Found stuck in a pine tree in Inner Temple Garden. The blood doesn't match the victim's.
+}}
+{{Evidence
+|image       = Stone Lantern.png{{!}}70px
+|name        = Stone Lantern
+|type        = Evidence
+|obtained    = Submitted as evidence by Godot.
+|description = A lantern from the Inner Temple garden. Was not lit the night of the crime.
+}}
+{{Evidence
+|image       = Generic Photo.png{{!}}70px
+|name        = Dusky Bridge Photo
+|type        = Photographs
+|obtained    = Submitted as evidence by Godot.
+|description = Taken the morning after the crime. Click [[Media:Dusky Bridge burnt.png|here]] for details.
+}}
+{{EvidenceNavBoxT&T}}
+
+[[Category:Evidence lists|Phoenix Wright: Ace Attorney - Trials and Tribulations, List of Evidence in]]
+[[Category:Phoenix Wright: Ace Attorney - Trials and Tribulations]]

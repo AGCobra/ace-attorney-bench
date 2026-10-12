@@ -1,0 +1,57 @@
+{
+"Troupeposter.png": {
+ "tiles_read": {"r1c1.png": "", "r1c2.png": "", "r1c3.png": "", "r2c1.png": "Magic", "r2c2.png": "Troupe Gramarye\ngical Mena", "r2c3.png": "marye\nnagerie"},
+ "candidates_checked": {},
+ "use": "Troupeposter.png",
+ "use_tiles_read": {},
+ "kind": "drawing",
+ "description": "A poster in front of red theater curtains with a spotlight beam in the top left. In the center, large and behind everyone, is an older man with a white mustache and goatee, wearing a black top hat with a white band and a black cape, with both white-gloved hands spread wide to the sides. In front of him are four smaller figures in top hats: upper left, a man in a half-purple, half-green top hat and green-and-purple outfit with a white half-mask over one side of his face, fingerless gloves and gold coins between his fingers; lower left of center, a young man in a yellow top hat and yellow cape holding a pink chess-piece-shaped object, a purple spade symbol beside him; lower right of center, a mustached man in a red top hat and red cape with a blue club symbol on his chest; upper right, a woman with a long brown braid in a light blue top hat, red scarf and blue cape, hand at her collar. At the bottom, a purple spade emblem with a stylized character inside sits beside purple script text \"Troupe Gramarye\", above large gold gothic lettering \"Magical Menagerie\" on a dark background.",
+ "legibility": "full",
+ "unreadable": "",
+ "lyrics": false
+},
+"En-gramaryestamp.png": {
+ "tiles_read": {"r1c1.png": "", "r1c2.png": "41", "r1c3.png": "", "r2c1.png": "TRO", "r2c2.png": "TROUPE GRAMARYE", "r2c3.png": ""},
+ "candidates_checked": {},
+ "use": "En-gramaryestamp.png",
+ "use_tiles_read": {},
+ "kind": "object",
+ "description": "A white-perforated postage stamp on a gray gradient background, showing three figures in top hats against an orange-red background with a large faded orange brush-stroke character: a man in a yellow top hat and cape holding a pink scepter (left), a woman with a brown braid in a light blue top hat and blue cape (center), and a mustached man in a red top hat and red cape with a blue club symbol (right). The number \"41\" is in the upper right and \"TROUPE GRAMARYE\" is printed in the lower left.",
+ "legibility": "full",
+ "unreadable": "",
+ "lyrics": false
+},
+"Hikariatherdesk.png": {
+ "tiles_read": {"r1c1.png": "", "r1c2.png": "", "r1c3.png": "", "r2c1.png": "", "r2c2.png": "", "r2c3.png": ""},
+ "candidates_checked": {},
+ "use": "Hikariatherdesk.png",
+ "use_tiles_read": {},
+ "kind": "photo",
+ "description": "A white-bordered photo on a black background showing a smiling woman with short dark blue hair seated in a large black leather executive chair at a wooden desk in an office. She wears a small orange cap with a white stripe and a white wing ornament, a star earring, a white high-collared blouse with puffed sleeves, a red tie with yellow stars, an orange corset with shoulder straps and orange wrist cuffs, one with a small round gauge; a ring is on her left hand. She writes with a white feather quill on papers on a dark desk pad. On the desk, from left: a wire sculpture of an airplane on a twisted stand with a round black base, a red pen stand holding two gold pens, a gold pocket watch with a red star on its lid and a gold chain lying on the papers, and an antique black-and-gold rotary telephone toward the back. Behind her are tall windows overlooking city skyscrapers, and a potted plant stands in the back right corner. The papers have small printed text that is unreadable.",
+ "legibility": "none",
+ "unreadable": "The printed text on the papers on the desk is too small and blurred to read even in the tiles.",
+ "lyrics": false
+},
+"Yokai scroll.png": {
+ "tiles_read": {"r1c1.png": "", "r1c2.png": "", "r1c3.png": "", "r2c1.png": "", "r2c2.png": "", "r2c3.png": ""},
+ "candidates_checked": {},
+ "use": "Yokai scroll.png",
+ "use_tiles_read": {},
+ "kind": "drawing",
+ "description": "An ink-wash style painting on beige paper framed above and below by green bands with a repeating geometric diamond-and-flower pattern. On the left, a dark gray bird-like creature with yellow eyes, a beak with a pink tongue, long feathered ear-like tufts and wing-like feathered arms leaps through the air amid a dark smoky cloud; it wears a blue-gray robe with white pompoms on straps, a blue sash and gray baggy trousers, and has yellow taloned hands and feet, claws extended toward the right. On the right, a yellow fox with yellow eyes and an open snarling mouth stands on a rock facing up at the creature, with many long yellow tails with white tips fanning, curving and intertwining behind and around it. Swirling gray smoke wisps drift around the lower left and upper middle. There is no text.",
+ "legibility": "no text",
+ "unreadable": "",
+ "lyrics": false
+},
+"Tenma Taro newspaper.png": {
+ "tiles_read": {"r1c1.png": "Tenma Taro: R\nAn airborne figure resembling Tenm", "r1c2.png": "ro: Real or Flight o\ning Tenma Taro was captured on camera around 3:4", "r1c3.png": "ht of Fancy?\naround 3:40 PM near Nine-Tails Vale.", "r2c1.png": "[illegible body text]", "r2c2.png": "[illegible body text]", "r2c3.png": "[illegible body text]"},
+ "candidates_checked": {},
+ "use": "Tenma Taro newspaper.png",
+ "use_tiles_read": {},
+ "kind": "document",
+ "description": "Tenma Taro: Real or Flight of Fancy?\nAn airborne figure resembling Tenma Taro was captured on camera around 3:40 PM near Nine-Tails Vale.\n[illegible]\n\nA newspaper page with a large headline and subheadline; below them, a wide photo on the left shows a small dark winged figure with yellow feet flying in a blue sky with clouds, above a green leafy tree at lower left and a bare-branched tree at right, and a smaller picture on the right shows an ink painting of a dark gray bird-like creature in a robe with white pompoms and yellow talons leaping amid smoke. Columns of blurred body text sit below the right picture and along the bottom.",
+ "legibility": "partial",
+ "unreadable": "The body text columns under the pictures are deliberately blurred filler and cannot be read even at full resolution.",
+ "lyrics": false
+}
+}

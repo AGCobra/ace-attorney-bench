@@ -1,0 +1,15 @@
+:''This article is about the piece of evidence in ''[[Turnabout Succession]]''. For similarly-named evidence, see [[Pistol (disambiguation)]]. For similar firearms used as evidence, see [[Revolver (disambiguation)]] or [[Gun (disambiguation)]].''
+{{EvidenceInfo
+|name        = Stage pistol
+|image       = Stage pistol.png
+|description = Fires one real bullet. Rifling marks match bullet found in [[Magnifi Gramarye|victim]]. No fingerprints found.
+|type        = Weapons
+|obtained    = Submitted as evidence by [[Dick Gumshoe|Detective Gumshoe]].
+|episode     = ''[[Turnabout Succession]]''
+}}
+A '''stage pistol''' was a piece of evidence in the [[trial]] of [[Zak Gramarye]] for [[Turnabout Succession|the murder]] of [[Magnifi Gramarye]].
+
+{{Stub}}
+{{EvidenceNavBoxAJ}}
+[[Category:Evidence]]
+[[Category:Apollo Justice: Ace Attorney]]

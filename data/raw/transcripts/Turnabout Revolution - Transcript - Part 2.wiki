@@ -1,0 +1,5986 @@
+{{CaseTabIT|Turnabout Revolution}}
+[[File:Turnabout Revolution.png|thumb|400px|center]]
+{{Transcript Tab|Turnabout Revolution}}
+
+
+<center>{{Color|green|May 17, 10:08 AM<br>District Court - Defendant Lobby No. 3}}</center>
+
+
+Trucy:<br>
+Just so you know... I'm not going to take sides!
+
+Apollo:<br>
+Message received, loud and clear.
+
+Trucy:<br>
+Good, because I don't like this one bit! You and Daddy should be on the same team!
+
+Apollo:<br>
+S-Sorry, Trucy... {{Color|#0070C0|(Wow, she's really mad.)}}
+
+Dhurke:<br>
+I'm sorry, too, little lady. This is all my fault.
+
+Trucy:<br>
+I'm just worried things will never be the same between Daddy and Apollo... ...if they go through with this.
+
+Dhurke:<br>
+Is that all? Well, I wouldn't worry about that. That's the way it is with us men. We may fight, but we don't burn bridges.
+
+Trucy:<br>
+Really?
+
+Dhurke:<br>
+Sure. One minute we're trading blows, and the next, we're having drinks together. We're simple creatures at heart. Hah-ha ha ha ha ha!
+
+Trucy:<br>
+I sure hope you're right...
+
+Athena:<br>
+Sorry I'm late, Apollo!
+
+Apollo:<br>
+Athena! There you are! What happened with you and Mr. Wright yesterday?
+
+Athena:<br>
+O-Oh, about that... I ended up going to the wrong airport. I was waiting there, thinking his flight was really late... and before I knew it, I dozed off. By the time I woke up, it was already dark.
+
+Apollo:<br>
+I figured something like that had happened. Being late and dozing off are the two things you do best.
+
+Athena:<br>
+Ugh. Guilty as charged.
+
+Apollo:<br>
+So then, I take it you have no idea what today's case is about?
+
+Athena:<br> 
+Not a clue. Sorry... Um, what IS today's case about, if I might ask? Another locked-room mystery? A suspect with a flimsy alibi? Ooh, or a dying message?
+
+Apollo:<br>
+Sorry, strike three, you're out. It's a civil case.
+
+Athena:<br> 
+...A civil case?
+
+Apollo:<br>
+You act like I'm speaking Swahili here.
+
+Athena:<br> 
+It's just, the Wright Anything Agency specializes in criminal law, or so I thought. In civil cases, there are no prosecutors, right? Instead, both parties retain an attorney.
+
+Apollo:<br>
+Right. And the other attorney is someone you know very well.
+
+Athena:<br> 
+Really? Who?
+
+Bailiff:<br>
+The trial will begin shortly. Please proceed to the courtroom at once.
+
+Apollo:<br>
+{{Color|#0070C0|(...Okay, let's do this!)}}
+
+Athena:<br> 
+Apollo, wait. Who's the other attorney? And where is Mr. Wright?
+
+Apollo:<br>
+No time to explain. Let's go.
+
+Athena:<br> 
+O-Okay! Right behind you!
+
+-----
+
+<center>{{Color|green|May 17, 10:30 AM<br>District Court - Courtroom No. 6}}</center>
+
+
+Judge:<br> 
+Court is now in session. Oh, um... Uh, is this some sort of practice session? A mock trial, perhaps?
+
+Apollo:<br>
+Um... no. No, it's not, Your Honor.
+
+Phoenix:<br>
+It's the real deal, Your Honor.
+
+Judge:<br> 
+Hmm... So then you two have had a falling out? I won't have you use my courtroom for that, you know!
+
+Apollo:<br>
+I-It's nothing like that, Your Honor!
+
+Phoenix:<br>
+Exactly. It just so happens that we have different clients in this case.
+
+Judge:<br> 
+I see... Well, here's to hoping this has no adverse effect on your working relationship.
+
+Athena:<br> 
+You can say that again! I had no idea we'd be going up against the boss today! Ugh... You sure this is a good idea, Apollo?
+
+Apollo:<br>
+...What? Do you want to switch sides?
+
+Athena:<br> 
+Honestly, I'd rather be anywhere but here right now.
+
+Apollo:<br>
+{{Color|#0070C0|(Well, at least she IS here. I'm really going to need her help.)}}
+
+Phoenix:<br>
+...Mr. Justice. 
+
+Apollo:<br>
+Yes?!
+
+Phoenix:<br>
+Don't expect me to pull any punches just because you're the opposing lawyer. As I said, the kid gloves are off, and come what may, they'll stay off.
+
+Apollo:<br>
+...Same here, Mr. Wright! If it's a fight you want, it's a fight you'll get!
+
+Phoenix:<br>
+..................
+
+Apollo:<br>
+..................
+
+Athena:<br> 
+Yeesh, you guys are really chomping at the bit, aren't you?
+
+Judge:<br> 
+Hmm... I don't mind a good fight between co-workers. Just keep this civil case civil. Now then, if the plaintiff would take the stand, we may begin.
+
+----
+
+Staff:<br>
+Right, left, right, left, HALT!
+
+Atishon:
+<center>{{Color|green|Noble judge, members of the gallery! Good day to you! I am Paul Atishon! This is but the start of my epic campaign! And you all have the honor of witnessing it! I believe the youth of this country are our very future. Too long have they been looked down on and given the cold shoulder! So, to them I say! Ask not what you can do for your country! Ask what you can do for me!}}</center>
+
+
+Judge:<br>
+M-Mr. Atishon! What is that crazy contraption you're riding in?!
+
+Atishon:<br>
+Heh heh heh. It's my custom-made, election-winning campaign mobile. Beautiful, isn't it?
+
+Judge:<br>
+You're at a witness stand, not a campaign podium. So come out of there this instant!
+
+Atishon:<br>
+Feh...
+
+----
+
+Judge:<br>
+All right. Now, would the plaintiff's attorney, Mr. Wright... ...please explain the complaint filed against the defendant.
+
+Phoenix:<br>
+Mr. Atishon's complaint against the defendant is simple. The defendant, one Dhurke Sahdmadhi... ...stole my client's family heirloom -- the {{Color|#E16935|Crystal of Ami Fey}}. Mr. Atishon merely seeks its return.
+
+Atishon:<br>
+This wouldn't have happened if that archeologist hadn't kicked the bucket.
+
+Judge:<br>
+...I see. Well, Mr. Justice, let's have your opening statement, if you would.
+
+Apollo:<br>
+The defense asserts the item in question is the {{Color|#E16935|Founder's Orb}}, a sacred relic from Khura'in.
+
+Judge:<br>
+Hmm... Go on.
+
+Apollo:<br>
+It seems someone asked an archeologist -- Dr. Archie Buff -- to study the orb. Dr. Buff determined that it was a Khura'inese national treasure known as the Founder's Orb. The very orb that was stolen from a treasure room in Khura'in several weeks ago.
+
+Judge:<br>
+Why yes, I saw a news report about that! The theft of a Khura'inese national treasure caused quite an uproar in the kingdom.
+
+Apollo:<br>
+Well, we believe it was not, in fact, a theft in the traditional sense. But rather, that it was spirited out of Khura'in by someone for Dr. Buff to study.
+
+Judge:<br>
+You don't say... And...?
+
+Apollo:<br>
+Around that time, an acquaintance of the defendant learned of Dr. Buff. He made contact with the doctor, who agreed to hand over the orb. Apparently, the doctor wanted nothing to do with it once he'd learned it had been stolen.
+
+Judge:<br>
+Hmm... It seems you even have a transfer agreement between both parties.
+
+Apollo:<br>
+Mr. Sahdmadhi also agreed to return the Founder's Orb to the Kingdom of Khura'in... ...once the doctor verified it was the real thing.
+
+Judge:<br>
+I see... So this dispute centers on... ...whether the item is the {{Color|#E16935|Founder's Orb}} or the {{Color|#E16935|Crystal of Ami Fey}}. That, in turn, will determine the object's {{Color|#E16935|rightful owner}}.
+
+Apollo:<br>
+{{Color|#0070C0|(I'd better bring my A game. Going up against Mr. Wright won't be a walk in the park.)}}
+
+Judge:<br>
+Hmm... Come to think of it, the name Dhurke Sahdmadhi sounds awfully familiar. But I can't recall where I've heard it.
+
+Apollo:<br>
+...Oh. umm, it's probably your imagination, Your Honor. He's just a tourist, after all.
+
+Judge:<br>
+Hmm... My imagination, you say?
+
+Athena:<br> 
+Are you sure about this, Apollo? He's a wanted criminal in Khura'in, isn't he?
+
+Apollo:<br>
+...In Khura'in, yes. Here, he's just a tourist.
+
+Judge:<br>
+Very well, let's begin the proceedings. Bailiff, would you bring in the first witness?
+
+----
+
+Apollo:<br>
+...Ema?
+
+Ema:<br>
+Show some manners. We're in court.
+
+Apollo:<br>
+I know, it's just... This is a civil trial, so I was surprised to see a detective take the stand.
+
+Phoenix:<br>
+I had her do some digging on Dr. Buff.
+
+Apollo:<br>
+{{Color|#0070C0|(What for?)}}
+
+Ema:<br>
+You disappoint me, Apollo. First, you know I'm not just a detective. I'm a forensic scientist. Do try to remember that. Second, you owe Mr. Wright an apology. After all he's done for you, you have some nerve!
+
+Apollo:<br>
+First, I'm sorry. And second, I'm really just trying to do my job.
+
+Ema:<br>
+You'll never get anywhere with that attitude. Take some advice from someone who's been there.
+
+Apollo:<br>
+Why do I feel like I'm on trial here?
+
+Judge:<br>
+Detective Skye, your testimony, if you please.
+
+-----
+
+<center>{{Color|blue|Witness Testimony}}</center>
+<center>{{Color|#E16935|-- The Doctor's Dark Secret --}}</center>
+
+Ema:<br>
+The police have had their eye on Dr. Buff for some time.<br>
+And just today, a number of stolen artifacts were discovered in his study.<br>
+Among them were a priceless urn and a statue that were stolen from the Fey clan.<br>
+It seems the doctor would do anything to study artifacts, including steal them.<br>
+As for the relic at the center of this dispute, he likely stole it from the Atishon residence.
+
+-----
+
+Apollo:<br>
+The doctor... is a thief? Why am I just hearing about this now?
+
+Ema:<br>
+Well, "cat burglar" isn't something he'd put on his résumé. He was more careful than that. But the fact is, he was a classic treasure hunter.
+
+Athena:<br>
+A treasure hunter, huh... Like people who have thrilling adventures in exotic places, risking life and limb for glory?
+
+Apollo:<br>
+I doubt Dr. Buff was the star of his own hit movie series, Athena.
+
+Phoenix:<br>
+Out of respect for the dead, I will say that Dr. Buff wasn't doing it to get rich. Apparently, he only wanted to borrow artifacts to study them. He would then return them as soon as his research was finished. 
+
+Ema:<br>
+According to the doctor's child... ...he would even repair or restore some of the artifacts he stole before returning them. He believed he was {{Color|#E16935|honoring the dead by discovering their history through artifacts}}. But whatever lofty ideals he had, it makes no difference. Larceny is larceny.
+
+Judge:<br>
+Yes, he certainly sounds no different than a regular thief to me. 
+
+Apollo:<br>
+So, let's say for a moment that the doctor really did moonlight in stealing artifacts... Might he not have stolen the Founder's Orb in Khura'in and brought it back here himself?
+
+Phoenix:<br>
+Nope. There's no records of him traveling overseas over the past few years. Plus, he couldn't very well leave his reclusive child at home all alone.
+
+Judge:<br>
+Hmm... Then this really must be the Crystal of Ami Fey.
+
+Phoenix:<br>
+Yes. He stole it from the Atishon residence, probably so he could study it.
+
+Apollo:<br>
+......... {{Color|#0070C0|(This is the left hook I did not need.)}}
+
+Athena:<br>
+I bet you never saw that coming, Apollo.
+
+Apollo:<br>
+Yeah, when Mr. Wright said the kid gloves were off, he wasn't kidding.
+
+Phoenix:<br>
+.........
+
+Judge:<br>
+Mr. Justice, you may proceed with your cross-examination.
+
+-----
+
+<center>{{Color|red|Cross Examination}}</center>
+<center>{{Color|#E16935|-- The Doctor's Dark Secret --}}</center>
+
+Ema:<br>
+{{Color|green|The police have had their eye on Dr. Buff for some time.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Apollo:<br>
+[[File:SoJ Hold it!.png|260px]]
+
+Apollo:<br>
+How exactly did Dr. Buff arouse the suspicion of the police anyway?
+
+Ema:<br>
+Chalk it up to good, old-fashioned sleuthing. After investigating countless artifact thefts over the years... ...the police finally zeroed in on him, and the doctor became their prime suspect.
+
+Phoenix:<br>
+A number of those artifact thefts occurred in Kurain Village, too, if I might add. And they started right around the time the doctor moved there.
+
+Apollo:<br>
+But he was never arrested. I take it there was nothing concrete linking him to a crime?
+
+Ema:<br>
+No. Which is why we were never able to get a search warrant in the first place. It's hard to arrest artifact thieves unless you catch them red-handed. Still, the police had him under constant surveillance.
+}}
+{{Boxes end}}
+
+Ema:<br>
+{{Color|green|And just today, a number of stolen artifacts were discovered in his study.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Apollo:<br>
+[[File:SoJ Hold it!.png|260px]]
+
+Apollo:<br>
+Are you sure these allegedly stolen artifacts are the real deal?
+
+Ema:<br>
+They're not fakes, that's for sure. Take the urn, for example. Apparently, it's an extremely intricate work of art. Its design, cracks, and other features would be impossible to replicate perfectly.
+
+Phoenix:<br>
+Actually, I've had a few run-ins with that urn myself. So I was shocked to see it there in the doctor's study. I can say without a doubt, that that urn was stolen from the Fey clan.
+
+Apollo:<br>
+I-I see...
+
+Judge:<br>
+Detective Skye, please continue your testimony, if you would.
+}}
+{{Boxes end}}
+
+Ema:<br>
+{{Color|green|Among them were a priceless urn and a statue that were stolen from the Fey clan.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Apollo:<br>
+[[File:SoJ Hold it!.png|260px]]
+
+Apollo:<br>
+Were any other stolen artifacts found besides those belonging to the Feys?
+
+Ema:<br>
+Yes. For instance... Remember the large relief on the wall? It was chiseled out some ancient ruins in the Kingdom of Khura'in several years ago.
+
+Apollo:<br>
+Ch-Chiseled out...? Didn't that damage it?
+
+Ema:<br>
+Well, he did restore the parts that were so faded you could barely see them anymore. It seems he intended to return it someday, so one could say his intentions were good. But good intentions are no get-out-of-jail-free card. That's a fact. 
+
+Phoenix:<br>
+If I might add, with respect for the deceased... ...the quality of the restorations was apparently exceptional. It seems the doctor invested a lot of money in hiring an extremely talented specialist.
+
+Athena:<br>
+He sounds like a good man... who took a wrong turn somewhere.
+
+Apollo:<br>
+{{Color|#0070C0|(I guess Sarge takes after him in that way.)}}
+
+Ema:<br>
+Any further questions? If not...
+}}
+{{Boxes end}}
+
+Ema:<br>
+{{Color|green|It seems the doctor would do anything to study artifacts, including steal them.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Apollo:<br>
+[[File:SoJ Hold it!.png|260px]]
+
+Apollo:<br>
+Had these alleged thefts been going on for some time?
+
+Ema:<br>
+At least five years, as far as we can tell. All the recent thefts had been local... ...but before moving to Kurain Village, he had been stealing from ruins around the world.
+
+Apollo:<br>
+{{Color|#0070C0|(Dr. Buff was an international criminal?)}}
+
+Ema:<br>
+This data lends itself to but one conclusion: Dr. Buff was a thief.
+}}
+{{Boxes end}}
+
+Ema:<br>
+{{Color|green|As for the relic at the center of this dispute, he likely stole it from the Atishon residence.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Apollo:<br>
+[[File:SoJ Hold it!.png|260px]]
+
+Apollo:<br>
+You claim he stole a family heirloom from the Atishon residence. But claiming something doesn't make it true.
+
+Ema:<br>
+Unfortunately, it IS true. 
+
+Apollo:<br>
+How can you be so sure?
+
+Ema:<br>
+A police report was filed concerning the theft -- one year ago, in fact.
+
+Apollo:<br>
+What?! A whole year ago?
+
+Ema:<br>
+August 25 of last year, to be exact. The report state, and I quote... "The Crystal of Ami Fey was discovered to be missing... ...from the Atishon storehouse at 10 AM. The storehouse lock had been picked. Signed, Paul Atishon-Wimperson."
+
+Judge:<br>
+Well, a year-old report certainly lends the the plaintiff's claim credence. The doctor could really have stolen the Crystal of Ami Fey.
+
+Phoenix:<br>
+Not only that, Your Honor... ...but the Founder's Orb was only found to be missing several weeks ago. That is nearly a year after the crystal's theft was reported. Therefore, I believe we must consider the orb and the crystal to be two separate items.
+
+Apollo:<br>
+.........
+
+Athena:<br>
+Paul {{Color|#E16935|Atishon-Wimperson}}? Not the most awe-inspiring tail end, is it? I see why he cut it.
+
+Apollo:<br>
+Not that he inspires confidence without it. Still, I'd probably do the same in his shoes.
+
+{{Color|#0070C0|Robbery Report added to the Court Record.}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press (subsequent times)
+}}
+
+{{NavBox row
+|
+|
+Apollo:<br>
+[[File:SoJ Hold it!.png|260px]]
+
+Apollo:<br>
+This police report says the "Crystal of Ami Fey," but... ...how do you know it's this relic right here?
+
+Ema:<br>
+Because Mr. Atishon has stated as much.
+
+Apollo:<br>
+{{Color|#0070C0|(...Well, I'm not buying it.)}}
+
+Athena:<br>
+Apollo, I was thinking... The plaintiff's legal name is pretty distinctive. Paul Atishon-Wimperson... Do we have any evidence related to his initials or his name?
+
+Apollo:<br>
+We just might. It might even point out a flaw in something Ema said.
+
+Athena:<br>
+You think her logic's faulty?
+
+Apollo:<br>
+Yeah. If the doctor stole the relic from Mr. Atishon... er, Mr. Atishon-Wimperson... ...then there's one thing the doctor did that doesn't make any sense.
+
+Athena:<br>
+Especially if Paul Atishon-Wimperson was desperately searching for his stolen relic.
+
+Apollo:<br>
+{{Color|#0070C0|(Okay, time to go over the evidence again.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present E-Mail (after pressing fifth statement)
+}}
+
+{{NavBox row
+|
+|
+Apollo:<br>
+[[File:SoJ Objection!.png|260px]]
+
+''Leads to:''<br>
+"The doctor stole the relic from the plaintiff?"
+}}
+{{Boxes end}}
+
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Before pressing fifth statement
+}}
+
+{{NavBox row
+|
+|
+Athena:<br>
+The trial's barely started and we're already backed into a corner.
+
+Apollo:<br>
+To make matters worse the judge seems to agree with the plaintiff's case. But we've still got to give it our all.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = After pressing fifth statement
+}}
+
+{{NavBox row
+|
+|
+Athena:<br>
+A police report was filed about the crystal's theft a year ago.
+
+Apollo:<br>
+But the theft of the Founder's Orb was only reported a few weeks ago. So the crystal's report was filed way before the orb was found missing.
+
+Athena:<br>
+That suggests the stolen relic is the Crystal of Ami Fey, as Mr. Atishon-Wimperson asserts. Hmm... I doubt the police report is a fake. After all, Ema is the one who submitted it as evidence.
+
+Apollo:<br>
+{{Color|#0070C0|(Still, I feel like something we learned in the police report is important somehow...)}}
+}}
+{{Boxes end}} 
+
+-----
+
+Apollo:<br>
+The doctor stole the relic from the plaintiff? Are you sure? Because that statement doesn't agree with a certain piece of evidence.
+
+Ema:<br>
+What do you mean?
+
+Apollo:<br>
+Take a look at this.
+
+Ema:<br>
+What about it?
+
+Apollo:<br>
+This contains an e-mail from the doctor's computer.
+
+Judge:<br>
+...E-mail? In that little piece of plastic? ......... I'm afraid I don't understand.
+
+Apollo:<br>
+Oh, umm... This stick here can store all sorts of computer data.
+
+Judge:<br>
+I still don't get it.
+
+Apollo:<br>
+H-Here, just look at this! Apparently, the doctor was reporting his research findings to a certain individual. Now, take a look at this. It's the police report that Detective Skye presented to this court. You can see the plaintiff's legal name on it. {{Color|#E16935|Paul Atishon-Wimperson}}.
+
+Judge:<br>
+I can see why'd he drop "Wimperson" from his name, but that's hardly breaking news.
+
+Apollo:<br>
+Look closer, Your Honor.
+
+Phoenix:<br>
+.........Ah! H-His initials!
+
+Apollo:<br>
+Right. The plaintiff's full legal name is {{Color|#E16935|Paul Atishon-Wimperson}}. Now consider this... The e-mail's recipient address starts with three letters. 
+
+Ema:<br>
+P-A-W...? Ahhhhhhhhhhhhhhh! Don't tell me--!
+
+Apollo:<br>
+Oh, but I will anyway. The individual who hired the doctor to study the disputed item... ...is none other than Paul Atishon-Wimperson.
+
+Ema:<br>
+Wait, th-then that means... 
+
+Apollo:<br>
+Exactly. He wouldn't have asked the man who stole his family heirloom to study it. Therefore, how could this possibly be the Crystal of Ami Fey?!
+
+Ema:<br>
+AHHHHHHHHHHHHHHH! ...We never checked the doctor's e-mails. We couldn't even figure out the password to his computer.
+
+Apollo:<br>
+The plaintiff willingly left the orb in the doctor's care so he could study it... ...at the behest of his "benefactor"!
+
+Ema:<br>
+...Wait. Then what about the police report? I have all the details of the theft right here!
+
+Apollo:<br>
+It's probably for another relic -- the real Crystal of Ami Fey. He's just using the report as a way to claim that our orb is actually his stolen crystal.
+
+Phoenix:<br>
+[[File:SoJ Objection!.png|260px]]
+
+Phoenix:<br>
+And how are you certain that "PAW" refers to my client's initials? Maybe the e-mail's recipient was a dog lover.
+
+Apollo:<br>
+Perhaps. So let's get to know your client a little better, shall we? Mr. Paul Atishon-Wimperson!
+
+Atishon:<br>
+Feh. I suppose shutting down detractors is all part of a politician's job.
+
+Apollo:<br>
+{{Color|green|Answer me this, Mr. Atishon-Wimperson: what is...}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Your shoe size?
+}}
+
+{{NavBox row
+|
+|
+Apollo:<br>
+What's your shoe size?
+
+Atishon:<br>
+How should I know?
+
+Apollo:<br>
+Wait, you don't know your own shoe size?
+
+Atishon:<br>
+I have all my shoes handcrafted in Italy. And the shoemaker comes to my residence to take the necessary measurements. I have better things to do than memorize trivial information like that.
+
+Apollo:<br>
+{{Color|#0070C0|(Makes we wish I'd memorized the Italian for "entitled jerk.")}}
+
+Judge:<br>
+Maybe this will help you memorize what happens to those who waste the court's time.
+
+Apollo:<br>
+{{Color|#0070C0|(I really put my foot in it this time.)}}
+
+Athena:<br>
+Apollo, no matter what his shoe size is, there wouldn't be enough digits. We're looking for a three-digit number.
+
+Apollo:<br>
+Oh, right. Let's see...
+
+''Leads back to:''<br>
+"Answer me this, Mr. Atishon-Wimperson: what is..."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Your favorite food?
+}}
+
+{{NavBox row
+|
+|
+Apollo:<br>
+What's your favorite food?
+
+Atishon:<br>
+Curry rice. It's an old family favorite.
+
+Apollo:<br>
+Really? As in, boil up some rice and dump some curry sauce on top? THAT curry rice?
+
+Atishon:<br>
+Heh, I bet you assumed I would say French cuisine... ...just because I'm a member of the political elite. But nothing beats the delectable curry recipe my ancestors bright over from Japan. And I'm the kind of representative who upholds the value of such traditions!
+
+Apollo:<br>
+{{Color|#0070C0|(Is his entire strategy really just to pander to "traditional values" voters?)}}
+
+Judge:<br>
+Your penalty is served, Mr. Justice. Let this be some food for thought!
+
+Athena:<br>
+Apollo, why don't we take another look at the e-mail address?
+
+Apollo:<br>
+No, it's fine! I just need another crack at this.
+
+''Leads back to:''<br>
+"Answer me this, Mr. Atishon-Wimperson: what is..."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Your birthday?
+}}
+
+{{NavBox row
+|
+|
+''Leads to:''<br>
+"What is your birthday?"
+}}
+{{Boxes end}}
+
+Apollo:<br>
+What is your birthday?
+
+Atishon:<br>
+{{tt|My birthday? It's {{Color|#E16935|July 11th}}, but what's it to you?|Changed from [My birthday? It's July 11, but what's it to you?] in the original release}} ...Oh, I see. You can address birthday gifts to my office. {{tt|But, full disclosure... I only accept gifts valued at one thousand dollars or more.|Changed from [But, full disclosure... I only accept gifts valued at $1,000 or more.] in the original release}}
+
+Phoenix:<br>
+.........
+
+Judge:<br>
+.........
+
+Atishon:<br>
+...Hm? Why has everyone gone silent?
+
+Apollo:<br>
+{{Color|#0070C0|(How can anyone be that self-centered? Oh, right... politician.)}} Did everyone hear that? {{tt|He said, "July 11th."|Changed from [He said, 'July 11.'] in the original release}} July 11 -- or rather, "{{Color|#E16935|711}}" -- matches the numbers in the e-mail address. Both the name and birthday are a match! I hardly think that's a coincidence!
+
+Atishon:<br>
+.........Wait... Why you sneaky little--!
+
+Apollo:<br>
+{{Color|#0070C0|(Looks like someone finally decided to join the conversation.)}} Would the plaintiff care to explain?
+
+Atishon:<br>
+I-I would like to say... that is q-quite...
+
+Apollo:<br>
+Quite what?
+
+Atishon:<br>
+Q-Quite... a thing... you've said. .........
+
+Apollo<br>
+Um... Any other thoughts?
+
+Atishon:<br>
+No further comments. I stand by my previous statement.
+
+Apollo:<br>
+[[File:SoJ Hold it!.png|260px]]
+
+Apollo:<br>
+You can't just walk away. Even politicians have to explain themselves in a court of law!
+
+Atishon:<br>
+...I'm afraid I simply don't know how it happened. I can't possibly explain matters out of my purview. Perhaps it was a mistake on the part of my secretary?
+
+Apollo:<br>
+{{Color|#0070C0|(Oh no you don't, you slippery eel.)}} Mr. Wright, would you care to respond?
+
+Phoenix:<br>
+...I won't argue your assertion. My client lent the treasure in question to the doctor and asked him to study it. It seems that much is a fact.
+
+Apollo:<br>
+{{Color|#0070C0|(Now we're getting somewhere!)}}
+
+Phoenix:<br>
+However, it has no bearing on the issue of ownership.
+
+Apollo:<br>
+...How so?
+
+Phoenix:<br>
+Mr. Atishon, I fully understand your position here. You HAD to hide the fact that you sent the crystal out to be studied. Your family would've been very upset if they had found out. It's a family heirloom, after all.
+
+Apollo:<br>
+You've got to be kidding me!
+
+Atishon:<br>
+Mr. Wright is, well, right, of course. But then, he always is. That's why he's my lawyer. The crystal is a precious Atishon family heirloom, and has been for centuries. But Dr. Buff was so eager to study its proud heritage, I just couldn't say no. I didn't even tell my grandfather.
+
+Apollo:<br>
+[[File:SoJ Objection!.png|260px]]
+
+Apollo:<br>
+But in order to win the backing of your so-called "benefactor"... ...you were going to give what you claim to be the Crystal of Ami Fey to that person? You were going to give a precious family heirloom away, just like that?
+
+Atishon:<br>
+...I-I was going to explain everything to grandfather later! Honest!
+
+Phoenix:<br>
+My client's grandfather is very proud of his grandson for following in his footsteps. And if refusing him would've meant dashing the dreams of his darling grandson... ...I doubt the kindly old man could've said no.
+
+Judge:<br>
+Well, grandchildren ARE meant to be spoiled. That's what grandfathers are for.
+
+Apollo:<br>
+Your Honor... Please. {{Color|#0070C0|(I mean, it's been in the family for centuries.)}}
+
+Atishon:<br>
+My grandfather thinks highly of my talents as a politician. That's why he entrusted me with this very important name placard today. So I'm sure he would've been okay with me using the crystal as I saw fit.
+
+Apollo:<br>
+{{Color|#0070C0|(Grrr... Grandpa's spoiled little brat.)}}
+
+Athena:<br>
+I think the judge is buying it, Apollo.
+
+Apollo:<br>
+No surprise there. He's always going on and on about his own grandchild, after all.
+
+Ema:<br>
+...Excuse me. Can I leave now, Mr. Wright? I believe my work here is done.
+
+Phoenix:<br>
+By all means, Detective Skye. Thank you for your assistance.
+
+Ema:<br>
+You're welcome. It's nice to testify at a civil trial once in a while. See you around.
+
+-----
+
+Judge:<br>
+Hmm... It seems the facts have changed somewhat. Mr. Atishon-Wimperson apparently lent his family heirloom to Dr. Buff. Mr. Justice. How would the defense like to proceed?
+
+Apollo:<br>
+Oh, umm... {{Color|#0070C0|(All right, now what?)}}
+
+Athena:<br>
+Apollo, let's hear what what they know about this so-called "Crystal of Ami Fey." Maybe we can find some inconsistencies in their statements.
+
+Apollo:<br>
+Right... Okay then, Mr. Wright. If the item in question really is an Atishon family heirloom... ...then let's hear all your client knows about it.
+
+Phoenix:<br>
+...Of course. Mr. Atishon-Wimperson? Please tell the defense everything you know about the crystal's origin.
+
+Atishon:<br>
+All right. Now then, listen and learn. This is the tale of the Crystal of Ami Fey, and the illustrious history of the Atishon clan! Are you ready? Our story begins back in the old country, when the Atishon family reigned supreme...
+
+-----
+
+<center>{{Color|blue|Witness Testimony}}</center>
+<center>{{Color|#E16935|-- The Illustrious History of the Atishon Clan --}}</center>
+
+Atishon:<br>
+My ancestor was praised as a benevolent ruler.<br>
+He protected the spirit mediums, a minority back then, from the rest of the locals.<br>
+Some discriminated against them, you see, while others tried to abuse their power.<br>
+As thanks, Ami Fey gave the crystal she had specially made as a gift to him.<br>
+I am a descendent of that great lord.<br>
+As such, my political power and influence is backed by centuries of history!
+
+-----
+
+Apollo:<br>
+{{Color|#0070C0|(Well, that devolved into a great load of self-aggrandizing propaganda fast.)}}
+
+Phoenix:<br>
+As you can see... ...the Crystal of Ami Fey is an heirloom of the esteemed House of Atishon.
+
+Apollo:<br>
+And you have proof that it has always been in the Atishon family?
+
+Phoenix:<br>
+...I have someone who gave a statement to that effect. {{tt|My client's neighbor -- one Ives Shineto, age eighty-five -- gave the following statement:|Changed from [My client's neighbor -- one Ives Shineto, age 85 -- gave the following statement:] in the original release}} "The Atishons showed me the Crystal back when I was but a lad."
+
+Apollo:<br>
+[[File:SoJ Objection!.png|260px]]
+
+Apollo:<br>
+Can we really trust the memory of an old man?
+
+Phoenix:<br>
+...Mr. Justice. Would you care you to explain that statement to the judge?
+
+Apollo:<br>
+Oh... Er, I didn't mean-- What I'm trying to say is, um...
+
+Judge:<br>
+Never underestimate the memory of your elders. I may forget my verdicts the next day, but the memories of my past are clear as day! Therefore, I find Mr. Ives Shineto's statement to be perfectly credible.
+
+Athena:<br>
+Wow, did you see how Mr. Wright got the judge on his side? That's definitely a trick I want up my sleeve.
+
+Apollo:<br>
+<nowiki>*</nowiki>sigh* You're not helping, Athena...
+
+Judge:<br>
+You may cross-examine the witness, Mr. Justice.
+
+----
+
+<center>{{Color|red|Cross Examination}}</center>
+<center>{{Color|#E16935|-- The Illustrious History of the Atishon Clan --}}</center>
+
+Atishon:<br>
+{{Color|green|My ancestor was praised as a benevolent ruler.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Apollo:<br>
+[[File:SoJ Hold it!.png|260px]]
+
+Apollo:<br>
+Um, that object you set down there... Is it something of importance to you?
+
+Atishon:<br>
+It's a name placard. This one here belonged to my grandfather, Abraham Atishon. He had it custom-made during his distinguished political career. It's special because it was crafted from the finest Italian plastic.
+
+Apollo:<br>
+{{Color|#0070C0|(I wasn't aware the Italians were famous for their fine plastic...)}}
+
+Atishon:<br>
+Heh heh heh. You can touch it if you want.
+
+Apollo:<br>
+No, I'm fine.
+
+Atishon:<br>
+Very well. I'll just continue with my testimony. My ancestor was praised as a benevolent ruler. But he was also an eminent politician.
+}}
+{{Boxes end}}
+
+Atishon:<br>
+{{Color|green|He protected the spirit mediums, a minority back then, from the rest of the locals.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Apollo:<br>
+[[File:SoJ Hold it!.png|260px]]
+
+Apollo:<br>
+So I take it the relationship with the Fey clan was a close one.
+
+Atishon:<br>
+A smooth and open line of communication with my entire electorate... That is the Paul Atishon way.
+
+Apollo:<br>
+Huh...? Oh, sorry. I was asking about your ancestor.
+
+Atishon:<br>
+Heh. Whether it's about me or my ancestor... ...feel free to ask me anything you'd like. Transparency in government! That's the Paul Atishon way.
+
+Apollo:<br>
+{{Color|#0070C0|(More like: Dodging questions! That's the Paul Atishon way.)}} Thanks. I'll be sure to ask when I have something you'll actually answer.
+
+Atishon:<br>
+As I was saying, the Atishon family protected the Fey spirit mediums back then.
+}}
+{{Boxes end}}
+
+Atishon:<br>
+{{Color|green|Some discriminated against them, you see, while others tried to abuse their power.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Apollo:<br>
+[[File:SoJ Hold it!.png|260px]]
+
+Apollo:<br>
+Spirit mediums were targets of discrimination?
+
+Atishon:<br>
+Yes. Some people even treated them like they were monsters. The transformation the mediums underwent when channeling spirits frightened the locals. And then there were those who tried to use them.
+
+Apollo:<br>
+You mean they sought to control the channeling powers of the mediums?
+
+Atishon:<br>
+Discriminating against a minority is absolutely despicable. A vote for me is a vote to end discrimination. I vow to root it out wherever it may be! That is my promise to you!
+
+Athena:<br>
+He's totally ignoring your questions. It's like you're a moderator at a political debate.
+
+Apollo:<br>
+Yeah, and only HE cares about his talking points. As thrilling as your campaign is, could we please get back to your testimony?
+
+Atishon:<br>
+Feh. As you wish. Now then, as for the Crystal of Ami Fey...
+}}
+{{Boxes end}}
+
+Atishon:<br>
+{{Color|green|As thanks, Ami Fey gave the crystal she had specially made as a gift to him.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Apollo:<br>
+[[File:SoJ Hold it!.png|260px]]
+
+Apollo:<br>
+You said she had it made. So then it was made in Japan?
+
+Atishon:<br>
+That's right. They say she hired a famous craftsman to make it. And they say it's quite valuable, too.
+
+Apollo:<br>
+And you were going to take such a priceless family heirloom... ...and just give it to your patron?
+
+Atishon:<br>
+Feh. That's so typical of you ignorant, common types. Making difficult decisions when the chips are down is what being a politician is all about.
+
+Apollo:<br>
+{{Color|#0070C0|(But only when it's in service of your own political career, you mean.)}}
+
+Atishon:<br>
+The crystal is a testament to my ancestor's remarkable achievements. And furthermore...
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Research Notes
+}}
+
+{{NavBox row
+|
+|
+Apollo:<br>
+[[File:SoJ Objection!.png|260px]]
+
+''Leads to:''<br>
+"You stated that Ami Fey had the crystal made for your ancestor."
+}}
+{{Boxes end}}
+
+Atishon:<br>
+{{Color|green|I am a descendent of that great lord.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Apollo:<br>
+[[File:SoJ Hold it!.png|260px]]
+
+Apollo:<br>
+So tell me, Mr. Atishon-Wimperson, are you famous in Kurain Village?
+
+Atishon:<br>
+You could say that. But I find my popularity to be rather bemusing.
+
+Apollo:<br>
+Bemusing?
+
+Atishon:<br>
+Yes, my campaign posters keep going missing as soon as I put them up. My avid supporters and female fans are likely taking them home to hang in their bedrooms.
+
+Apollo:<br>
+{{Color|#0070C0|(...I guess ignorance really is bliss.)}}
+
+Atishon:<br>
+Heh heh heh. All this only proves my fine lineage.
+}}
+{{Boxes end}}
+
+Atishon:<br>
+{{Color|green|As such, my political power and influence is backed by centuries of history!}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Apollo:<br>
+[[File:SoJ Hold it!.png|260px]]
+
+Apollo:<br>
+I'm sorry, but is any of that relevant to the issue of the relic's rightful owner?
+
+Atishon:<br>
+...Have you never heard of kingcraft?
+
+Apollo:<br>
+Kingcraft?
+
+Atishon:<br>
+It's the art of ruling as a king. My father drilled it into my head from a young age. And one of its precepts states: "Ruin awaits a ruler who responds to every single issue posed by the masses."
+
+Apollo:<br>
+{{Color|#0070C0|(Well, that answered my question about what he meant by "king of this nation." Progress.)}}
+}}
+{{Boxes end}}
+
+Athena:<br>
+Apollo, who is this Ami Fey, anyway?
+
+Apollo:<br>
+I believe she was the founder of the Kurain Channeling Technique.
+
+Athena:<br>
+The plaintiff claims she had the crystal made for his ancestor. That would mean it was made in Japan, right?
+
+Apollo:<br>
+Yes, I suppose it would.
+
+-----
+
+Apollo:<br>
+You stated that Ami Fey had the crystal made for your ancestor. So, am I to assume it was made in Japan?
+
+Atishon:<br>
+That's right. The craftsmanship is unbeatable!
+
+Apollo:<br>
+Well, that's strange. I don't see how your so-called crystal could've been made there.
+
+Atishon:<br>
+What are you talking about?
+
+Apollo:<br>
+{{Color|green|It's quite obvious if you take a closer look at this.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present motif on Founder's Orb pedestal
+}}
+
+{{NavBox row
+|
+|
+Apollo:<br>
+[[File:SoJ Take that!.png|260px]]
+
+''Leads to:''<br>
+"Take a look at the distinctive design here. According to Dr. Buff..."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present anywhere else
+}}
+
+{{NavBox row
+|
+|
+Apollo:<br>
+[[File:SoJ Take that!.png|260px]]
+
+Apollo:<br>
+See this part right here? Doesn't it exude a mysterious, exotic charm?
+
+Judge:<br>
+Hmm... I don't know about that.
+
+Phoenix:<br>
+What I do know, Mr. Justice, is your assertion exudes a mysterious amount of nonsense.
+
+Apollo:<br>
+...Oops.
+
+Judge:<br>
+And I assure you there's no mystery behind a penalty for aimless speculation, Mr. Justice.
+
+Apollo:<br>
+Nope. No mystery there, Your Honor.
+
+Athena:<br>
+Apollo, let's go over everything we have on the orb once more. Maybe there's something that can help us prove it wasn't made in Japan.
+
+Apollo:<br>
+Your Honor, I can prove the orb wasn't made in Japan.
+
+''Leads back to:''<br>
+"It's quite obvious if you take a closer look at this."
+}}
+{{Boxes end}}
+
+Apollo:<br>
+Take a look at the distinctive design here. According to Dr. Buff... ...it's a {{Color|#E16935|mitamah motif}} dating back to the early days of the Kingdom of Khura'in.
+
+Judge:<br>
+The Kingdom of Khura'in, hmm? And you base this on...?
+
+Apollo:<br>
+Here, this piece of evidence, Your Honor. These are the doctor's research notes on the Founder's Orb. This is the box in which the orb was originally stored. It features {{Color|#E16935|the same pattern as the one found on the orb}}.
+
+Judge:<br>
+Hmm... They do look like the same pattern.
+
+Apollo:<br>
+Therefore, I assert that... ...the disputed item must have been made in the Kingdom of Khura'in!
+
+Atishon:<br>
+AAAAAAAAAHHHH! Eeeeeeek! M-My placard...!!!
+
+Phoenix:<br>
+[[File:SoJ Objection!.png|260px]]
+
+Phoenix:<br>
+The Kurain Channeling Technique originated in the Kingdom of Khura'in. And Ami Fey is known to have traveled there to train. With that in mind, what's to say she didn't bring that pattern back with her?
+
+Apollo:<br>
+[[File:SoJ Objection!.png|260px]]
+
+Apollo:<br>
+But since this is CLEARLY a Khura'inese design... ...not even you can deny... ...the possibility that it was made there -- in the Kingdom of Khura'in!
+
+Phoenix:<br>
+[[File:SoJ Objection!.png|260px]]
+
+Phoenix:<br>
+Anything is possible to some extent. That doesn't make it true. So you can't conclude that the orb is from Khura'in based solely on that pattern. If it were that simple... ...I could just as easily say it's Japanese.
+
+Judge:<br>
+I have to agree with Mr. Wright. The pattern alone proves nothing. But that also means there's no basis to claim that the item in dispute was made in Japan, either. Hmm... At this rate, we're going nowhere fast.
+
+Apollo:<br>
+{{Color|#0070C0|(...Argh. He's right -- we're just spinning our wheels here.)}}
+
+Athena:<br>
+I wonder if we have any evidence that could break this stalemate.
+
+Apollo:<br>
+{{Color|#0070C0|(Hmm... Evidence that could break this stalemate...)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Exists
+}}
+
+{{NavBox row
+|
+|
+Apollo:<br>
+The defense would like to present a piece of evidence to the court. A piece that will finally break this stalemate!
+
+Phoenix:<br>
+Oh? Well, you've sure piqued my interest. Let's see what you've got.
+
+Apollo:<br>
+...All right. {{Color|green|I will now prove that this is, in fact, the Founder's Orb!}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present anything
+}}
+
+{{NavBox row
+|
+|
+Apollo:<br>
+[[File:SoJ Take that!.png|260px]]
+
+Phoenix:<br>
+And just how does that piece of evidence prove that the relic is the Founder's Orb?
+
+Apollo:<br>
+.........It doesn't, does it?
+
+Phoenix:<br>
+Not by any means I can fathom.
+
+Athena:<br>
+Sorry, Apollo, but I have to agree with the boss on this.
+
+Apollo:<br>
+...Me too, actually.
+
+Judge:<br>
+Me three, defense!
+
+Apollo:<br>
+Yikes!
+
+Judge:<br>
+Time to think that one over again, Mr. Justice.
+
+Apollo:<br>
+Y-Yes, Your Honor...
+
+''Leads back to:''<br>
+"Hmm... Evidence that could break this stalemate..."
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Does not exist
+}}
+
+{{NavBox row
+|
+|
+''Leads to:''<br>
+"There doesn't seem to be anything we can use. At least, not at this point."
+}}
+{{Boxes end}}
+
+Apollo:<br>
+There doesn't seem to be anything we can use. At least, not at this point.
+
+Athena:<br>
+Well, unless we can find something, this trial won't be going anywhere.
+
+Atishon:<br>
+......... *whew* That's much better.
+
+Apollo:<br>
+{{Color|#0070C0|(What's his deal?)}}
+
+Phoenix:<br>
+...I have a suggestion. Why don't we consider this from a different angle?
+
+Apollo:<br>
+I'm listening...
+
+Phoenix:<br>
+What if... ...the Defiant Dragons really were authorized to take possession of the relic?
+
+Judge:<br>
+Hmm... I'm afraid I don't know where you're going with this, Mr. Wright.
+
+Phoenix:<br>
+Consider the Orb Transfer Agreement, which states: "I agree to hand over the Founder's Orb to the Defiant Dragons if I will come to no harm." What if, as the last part suggests, this was written under duress? That would render the agreement null and void.
+
+Apollo:<br>
+...What are you suggesting, Mr. Wright?
+
+Phoenix:<br>
+While you were on your little cave expedition, I was investigating Dr. Buff's accident. And there was something you overlooked, Mr. Justice. Namely, that his "accident" might have actually been murder.
+
+Apollo:<br>
+What?! {{Color|#0070C0|(M-Murder?)}}
+
+Judge:<br>
+M-Mr. Wright! You do realize such statements are not to be made lightly? Are you suggesting the doctor was murdered by the Defiant Dragons?
+
+Phoenix:<br>
+Yes, but follow me on this for a sec. The books that came tumbling down were from the archeology shelf. However, among that mountain of books was {{Color|#E16935|a single volume on psychology}}. What's more, there was blood on it.
+
+Apollo:<br>
+And you feel this is important because...?
+
+Phoenix:<br>
+The books that came tumbling down were from the top shelf -- the {{Color|#E16935|archeology books}}. We know this because the doctor's books were meticulously organized by subject. Archeology took up the entire shelf, so that psychology book is completely out of place. 
+
+Apollo:<br>
+{{Color|#0070C0|(Come to think of it, the shelves were arranged quite carefully.)}}
+
+Phoenix:<br>
+It's also worth noting that psychology books only take up a tiny part of the bottom shelf. You might wonder why a book on psychology was found amid the pile of archeology books. But I believe I can explain what that single out-of-place book was doing there. The doctor was struck from behind while selecting a psychology book from the shelf.
+
+Apollo:<br>
+And that's when the blood got on the book?
+
+Phoenix:<br>
+Precisely. And to make it look like an accident... ...he was buried under a mountain of archeology books.
+
+Apollo:<br>
+[[File:SoJ Objection!.png|260px]]
+
+Apollo:<br>
+W-Wait a second. This is all just speculation, right? Or do you have proof it was murder?
+
+Phoenix:<br>
+Of course I do.
+
+Apollo:<br>
+Y-You do?
+
+Phoenix:<br>
+On a hunch, I had Detective Skye examine the doctor's head wound. She found that he'd been struck by the corner of some object or another.
+
+Apollo:<br>
+Wait, what?!
+
+Phoenix:<br>
+A would like that couldn't have resulted from a fall to a floor, you know. Do you understand what this means, Mr. Justice? The wound makes it crystal clear that Dr. Buff was murdered!
+
+Apollo:<br>
+WHAAAAAAAAAAAAAAAAAAAAAT?!
+
+Athena:<br>
+Well, THAT was unexpected! Who'd have thought we'd break out of the stalemate like this! He pulled the ladder right out from under us.
+
+Apollo:<br>
+{{Color|#0070C0|(Still, if he thinks that's enough to make me back down, he's got another thing coming!)}} Even if the cause of death was murder, what makes you think it was the Defiant Dragons? You should know better than to hurl baseless accusations!
+
+Phoenix:<br>
+[[File:SoJ Objection!.png|260px]]
+
+Phoenix:<br>
+Did you forget who you were up against, Mr. Justice? 
+
+Apollo:<br>
+Huh?
+
+Phoenix:<br>
+You didn't actually think I'd come to court without witnesses and evidence, did you?
+
+Apollo:<br>
+Wh-What are you talking about?
+
+Phoenix:<br>
+I would like to request further testimony from the plaintiff. Specifically... ...I would like the court to hear how he saw one of the rebels leaving the crime scene!
+
+Apollo:<br>
+He-- He-- He saw whaaaaaaaaaaaaaaaaaat?!
+
+Athena:<br>
+If he can prove it was murder, that's the end of our client's right to the orb! Did he have this up his sleeve the whole time?!
+
+Apollo:<br>
+Grrr... How could Mr. Wright do this to us? {{Color|#0070C0|(He was just waiting to spring this trap!)}}
+
+Phoenix:<br>
+...Heh.
+
+Judge:<br>
+Hmm... This trial has taken another unexpected turn. But I must mention, Mr. Wright, that you have yet to identify the murder weapon.
+
+Phoenix:<br>
+The object used to commit the murder was not located at the scene of the crime. The murderer likely disposed of it elsewhere.
+
+{{Color|#0070C0|Dr. Buff's Autopsy Report added to the Court Record.}}
+
+Judge:<br>
+Well, I never thought we'd be deliberating the issue of murder at a civil trial. All right, Mr. Atishon-Wimperson, your testimony, if you please.
+
+Atishon:<br>
+Heh. Prepare to be dazzled! Dazzled by charismatic oration forged in the crucible of campaign battles!
+
+-----
+
+<center>{{Color|blue|Witness Testimony}}</center>
+<center>{{Color|#E16935|-- The Rebel's Crime --}}</center>
+
+Atishon:<br>
+That evening, I was walking alone, lost in thought.<br>
+I passed by the doctor's house... and that's when I saw Mr. Are'bal.<br>
+He was running out the front door.<br>
+It was around 10 at night. Surely that must've been him fleeing the scene of his crime.<br>
+A vote for me is a vote to end such violence. That is my promise to you!
+
+-----
+
+Judge:<br>
+So the plaintiff saw a possible suspect fleeing from the doctor's residence? And it was within the window of the estimated time of death?
+
+Apollo:<br>
+......... {{Color|#0070C0|(Datz Are'bal! What in the world were you doing there then?!)}}
+
+{{Color|#0070C0|Study Photo updated in the Court Record.}}
+
+Phoenix:<br>
+It seems that Mr. Are'bal was loitering about Kurain Village that day. There's evidence that he was in the doctor's study as well. Isn't that right, Mr. Justice?
+
+Apollo:<br>
+......Ah! You mean the suitcase?
+
+Phoenix:<br>
+Exactly. He must have been in quite a rush to leave that behind. Oh, and by the way, Your Honor... ...Mr. Are'bal just so happens to be sitting in the gallery today.
+
+Datz:<br>
+Ack!
+
+Phoenix:<br>
+See? That's him trying to escape as we speak.
+
+Judge:<br>
+Bailiff! Don't let that man get away!
+
+Datz:<br>
+Wright, you backstabber! Why are you doing this to meeee?!
+
+----
+
+Judge:<br>
+All right. The... counsel-slash-defense may question the plaintiff-slash-witness once more. ...Ahem. Please proceed, Mr. Justice.
+
+----
+
+<center>{{Color|red|Cross Examination}}</center>
+<center>{{Color|#E16935|-- The Rebel's Crime --}}</center>
+
+Atishon:<br>
+{{Color|green|That evening, I was walking alone, lost in thought.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Apollo:<br>
+[[File:SoJ Hold it!.png|260px]]
+
+Apollo:<br>
+Why were you taking a walk?
+
+Atishon:<br>
+Society is inundated with serious problems that must be solved. And as a politician... ...I'm always on the job, thinking hard about possible solutions, even on my walks.
+
+Apollo:<br>
+Umm... {{Color|#0070C0|(Thanks for the non-answer.)}}
+
+Atishon:<br>
+While we live out our comfy lives... ...there are starving children who suffer in the back alleys of our major cities. It's not in me to ignore such suffering! A vote for me, is a vote to end hunger. ...And for world peace!
+
+Phoenix:<br>
+Yes, Mr. Atishon-Wimperson, we are well aware of your outstanding character. Now, please continue with your testimony.
+
+Atishon:<br>
+Heh heh heh. I can practically hear my poll numbers surging. Now, on with my speech. After all, the voting public must be informed of the magnificence that is me!
+}}
+{{Boxes end}}
+
+Atishon:<br>
+{{Color|green|I passed by the doctor's house... and that's when I saw Mr. Are'bal.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Apollo:<br>
+[[File:SoJ Hold it!.png|260px]]
+
+Apollo:<br>
+Where exactly were you when you saw Mr. Are'bal?
+
+Atishon:<br>
+Right here, under this tree. I saw him dashing out of Dr. Buff's front door.
+
+Apollo:<br>
+And he didn't notice you?
+
+Atishon:<br>
+No. I was hidden by the tree.
+
+Judge:<br>
+{{Color|green|Is it really all that important to know from where the plaintiff saw Dr. Buff?}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = No, it isn't
+}}
+
+{{NavBox row
+|
+|
+Apollo:<br>
+No, I don't believe it bears any relevance to this case.
+
+Judge:<br>
+All right, then. Will the witness please continue with his testimony?
+
+''Leads back to cross-examination''
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Yes, it is
+}}
+
+{{NavBox row
+|
+|
+Apollo:<br>
+Yes, I believe it matters a lot. I ask that it please be added to the witness's testimony.
+
+''Adds statement "I was under this tree when I saw Mr. Are'bal." if not already added''
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+Atishon:<br>
+{{Color|green|I was under this tree when I saw Mr. Are'bal.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Apollo:<br>
+[[File:SoJ Hold it!.png|260px]]
+
+Apollo:<br>
+What were you doing under that tree?
+
+Atishon:<br>
+A lack of lateral thinking... That is a politician's downfall.
+
+Apollo:<br>
+What?
+
+Atishon:<br>
+That is why, if I'm elected... I promise to think outside the box!
+
+Apollo:<br>
+Um... uh... The question was, what were you doing under the tree, Mr. Atishon-Wimperson.
+
+Atishon:<br>
+Feh... I suppose I can't expect a plebeian such as yourself to understand my grand design.
+
+Apollo:<br>
+{{Color|#0070C0|(Oh, yeah? Try me, O Lord of Plebs.)}}
+
+Phoenix:<br>
+Mr. Atishon-Wimperson. I believe the court is well aware of your grand political vision. Now, let's have the rest of your testimony, if you please.
+
+Atishon:<br>
+Heh, I can hardly wait for the upcoming election.
+}}
+{{Boxes end}}
+
+Atishon:<br>
+{{Color|green|He was running out the front door.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Apollo:<br>
+[[File:SoJ Hold it!.png|260px]]
+
+Apollo:<br>
+Did you notice anything unusual?
+
+Atishon:<br>
+Yes, his behavior was incredibly suspicious. His eyes were darting all around as he ran off in total panic. As soon as I saw that, I knew he had done something, and it probably wasn't good.
+
+Apollo:<br>
+Despite that, you still didn't report it to the police?
+
+Atishon:<br>
+Who would've thought he had killed Dr. Buff? Not me. That's why I didn't report him. 
+
+Judge:<br>
+{{Color|green|So the witness didn't notify the police. Is that an important statement, Mr. Justice?}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = No, it isn't
+}}
+
+{{NavBox row
+|
+|
+Apollo:<br>
+No, it's not important.
+
+Judge:<br>
+Hmm... All right, then. Let's have the witness continue with his testimony.
+
+''Leads back to cross-examination''
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Yes, it is
+}}
+
+{{NavBox row
+|
+|
+Apollo:<br>
+Yes, it's important. I request that the witness add it to his testimony.
+
+Atishon:<br>
+...Feh. Sure, why not.
+
+''Adds statement "I had no idea Dr. Buff was dead. That's why I didn't call the police." if not already added''
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+Atishon:<br>
+{{Color|green|I had no idea Dr. Buff was dead. That's why I didn't call the police.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Apollo:<br>
+[[File:SoJ Hold it!.png|260px]]
+
+Apollo:<br>
+You had no idea he was dead. In other words, you knew nothing about what had happened?
+
+Atishon:<br>
+I am truly ashamed of myself.
+
+Apollo:<br>
+What?
+
+Atishon:<br>
+There's been a gruesome murder in my beloved village. What a fool I've been! I was thinking only of the village's future and world peace! It seems my {{Color|#E16935|earnest attitude and industrious nature}} have come back to haunt me!
+
+Apollo:<br>
+{{Color|#0070C0|(Only a politician would try to pass off self-aggrandizement as self-deprecation.)}}
+
+Athena:<br>
+Apollo, you think this is how all politicians will be from now on?
+
+Apollo:<br>
+We're all doomed if they are...
+
+Atishon:<br>
+If you don't mind, I'd like to continue with my testimony.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Study Photo or Study Diagram (after adding statement "I was under this tree when I saw Mr. Are'bal.")
+}}
+
+{{NavBox row
+|
+|
+Apollo:<br>
+[[File:SoJ Objection!.png|260px]]
+
+''Leads to:''<br>
+"Mr. Atishon-Wimperson, rather than Mr. Are'bal..."
+}}
+{{Boxes end}}
+
+Atishon:<br>
+{{Color|green|It was around 10 at night. Surely that must've been him fleeing the scene of his crime.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Apollo:<br>
+[[File:SoJ Hold it!.png|260px]]
+
+Apollo:<br>
+But at the time, you didn't know the doctor was dead. Is that correct?
+
+Atishon:<br>
+...It's true that I've been known as a prodigy from a very young age.
+
+Apollo:<br>
+Huh?
+
+Atishon:<br>
+I graduated high school and college with exceptional grades. As class president... ...I reformed stale old school traditions. My exploits were even covered in local papers. But as exceptional as I am, I can't possibly be expected to know everything at all times.
+
+Apollo:<br>
+{{Color|#0070C0|(This isn't working. He keeps bending the questions to serve his own needs.)}}
+
+Athena:<br>
+Hang in there, Apollo!
+
+Phoenix:<br>
+Mr. Atishon-Wimperson. I believe the court is well aware of your exceptional nature. Now, would you please continue with your testimony?
+
+Atishon:<br>
+Heh heh heh. I have the upcoming election in the bag.
+}}
+{{Boxes end}}
+
+Atishon:<br>
+{{Color|green|A vote for me is a vote to end such violence. That is my promise to you!}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Apollo:<br>
+[[File:SoJ Hold it!.png|260px]]
+
+Apollo:<br>
+So, how do you actually intend to end such violence?
+
+Atishon:<br>
+Elite politicians such as myself never reveal their strategies. Did you really think I would divulge such sensitive information to the likes of you?
+
+Apollo:<br>
+Yeah, but, surely you have some sort of campaign platform you're running on?
+
+Atishon:<br>
+................................... ...No comment.
+
+Apollo:<br>
+{{Color|#0070C0|(Clearly, his is a platform, told by an idiot, full of sound and fury, signifying nothing.)}}
+}}
+{{Boxes end}}
+
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Before adding either statement
+}}
+
+{{NavBox row
+|
+|
+Athena:<br>
+They're accusing the Defiant Dragons of murder. If this sticks, we'll lose the orb!
+
+Apollo:<br>
+Yeah, we need to sink Paul Atishon's testimony before it's too late. {{Color|#0070C0|(Mr. Wright is pulling out all the stops. Then again, I'd expect nothing less from him.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = After adding statement "I was under this tree when I saw Mr. Are'bal.", but before adding statement "I had no idea Dr. Buff was dead. That's why I didn't call the police."
+}}
+
+{{NavBox row
+|
+|
+Athena:<br>
+He saw Mr. Are'bal from under that tree? Apollo, maybe there's some sort of an inconsistency there.
+
+Apollo:<br>
+Hmm, I wonder...
+
+Athena:<br>
+Why don't we review the evidence?
+
+Apollo:<br>
+{{Color|#0070C0|(Yeah. Maybe there's something we overlooked.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = After adding statement "I had no idea Dr. Buff was dead. That's why I didn't call the police.", but before adding statement "I was under this tree when I saw Mr. Are'bal."
+}}
+
+{{NavBox row
+|
+|
+Athena:<br>
+He didn't know the doctor was dead? Well, I guess that makes sense, considering the body was inside the study.
+
+Apollo:<br>
+Right, how could he have known? {{Color|#0070C0|(Guess I could find out where our weaselly witness was when he saw Datz.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = After adding both statements
+}}
+
+{{NavBox row
+|
+|
+Apollo:<br>
+He said he saw Datz from under the tree. If that's true, then...
+
+Athena:<br>
+Did you figure something out?
+
+Apollo:<br>
+Yeah, I think he's hiding something. Let's take another look at the evidence, Athena.
+}}
+{{Boxes end}}
+
+-----
+
+Apollo:<br>
+Mr. Atishon-Wimperson, rather than Mr. Are'bal... ...wasn't there's something else that should've had your undivided attention?
+
+Atishon:<br>
+Like what? ...Oh, yes, of course! A politician must also keep his finger on the electorate's pulse, and focus on the nation's--
+
+Apollo:<br>
+Sorry, but you're way off.
+
+Atishon:<br>
+I am? Hmm...
+
+Judge:<br>
+Would you care to explain, Mr. Justice?
+
+Apollo:<br>
+If the witness saw Mr. Are'bal from his position here... ...then he should've also been able to see the doctor's body. After all, it was right next to a huge window.
+
+Judge:<br>
+Why, I believe you have a point there!
+
+Apollo:<br>
+With the body THAT clearly visible to the witness... ...it's unthinkable that he wouldn't have reported it to the police!
+
+Phoenix:<br>
+Ah!
+
+Judge:<br> 
+Hmm... Would the witness care to respond?
+
+Atishon:<br>
+...........................
+
+Apollo:<br>
+......... {{Color|#0070C0|(Did he... fall asleep?)}}
+
+Judge:<br>
+...Um, Mr. Atishon-Wimperson?
+
+Atishon:<br>
+...........................
+
+Judge:<br>
+Mr. Atishon-Wimperson!!!
+
+Atishon:<br>
+Huh?! Oh, um. Hmm... There are many sides to any issue.
+
+Apollo:<br>
+{{Color|#0070C0|(What did I ever do to deserve this?)}} In any case, I'd like the court to acknowledge in the inconsistency in the witness's testimony. Mr. Atishon-Wimperson, did you really see Mr. Are'bal?
+
+Atishon:<br>
+Yes! .................. 
+
+Apollo:<br>
+[[File:SoJ Hold it!.png|260px]]
+
+Apollo:<br>
+Where do you think you're going?!
+
+Atishon:<br>
+Oh, I thought I would return to my seat, seeing as I had already answered the question.
+
+Apollo:<br>
+This isn't some small town hall debate, so you just stay right there until I say we're through.
+
+Atishon:<br>
+I-I'll have to run that by my campaign manager before I...
+
+Apollo:<br>
+[[File:SoJ Objection!.png|260px]]
+
+Apollo:<br>
+.........*glare*
+
+Atishon:<br>
+<nowiki>*</nowiki>gulp*
+
+Phoenix:<br>
+...Mr. Atishon-Wimperson. I think it's time for you to come clean.
+
+Atishon:<br>
+Huh?!
+
+Apollo:<br>
+...So then, does this mean he DIDN'T see Mr. Are'bal?
+
+Phoenix:<br>
+As your lawyer, Mr. Atishon-Wimperson... ...I advise you divulge that matter we discussed. Silence is no longer an option.
+
+Atishon:<br>
+...Err, are you sure about this? I'm in the midst of running for office! I can't afford to let any strange rumors get out.
+
+Phoenix:<br>
+Don't worry. You won't suffer any blowback for what you're about to reveal.
+
+Judge:<br>
+"Blowback"? I'm not sure I like the sound of that, Mr. Wright.
+
+Phoenix:<br>
+Not to worry, Your Honor. Nothing untoward will come of this, I promise. Now then, Mr. Justice. Remember how it was an anonymous caller that reported the doctor's death?
+
+Apollo:<br>
+Come to think of it... 
+
+-----
+
+Apollo:<br>
+Ema, who was the first one to discover the body?
+
+Ema:<br>
+About that... Whoever it was, it seems they wanted to remain anonymous.
+
+Apollo:<br>
+What?
+
+Ema:<br>
+It happens now and then. Some people would rather not get involved with the police.
+
+-----
+
+Apollo:<br>
+Wait... You're not saying that...
+
+Phoenix:<br>
+Yes, that's exactly what I'm saying. The anonymous source who contacted the police after discovering the body was... ...my client, Mr. Paul Atishon-Wimperson.
+
+Apollo:<br>
+Wh-What?! {{Color|#0070C0|(Y-You don't say...)}}
+
+Phoenix:<br>
+So you see, he played his part as a concerned citizen -- quite admirably, if I may say so. Isn't that right?
+
+Atishon:<br>
+.........Y-Yes, indeed... In our society today, there are too many who choose indifference over righteous action. But I don't number among them. That's why I did my duty as a concerned citizen. One might call me THE model citizen -- one worthy of standing above all the rest!
+
+Apollo:<br>
+{{Color|#0070C0|(What a real standard-bearer he is, reporting it anonymously.)}}
+
+Phoenix:<br>
+...Oh, and by the way, Mr. Justice. Wasn't there someone else at the scene of the crime when my client discovered the body?
+
+Apollo:<br>
+...Oh, um, you mean Mr. Are'bal? He would have been leaving the doctor's house right around then... Wait, th-that means...!
+
+Phoenix:<br>
+Yes, it does. In short... ...what my client witnessed was Mr. Are'bal fleeing the scene of a heinous murder!
+
+Apollo:<br>
+...Aaaaaaah!
+
+Phoenix:<br>
+And that's not all! Based on what we've heard so far... ...Mr. Are'bal looked exceedingly suspicious, and that's putting it mildly. We already know the Defiant Dragons threatened the doctor with bodily harm. And now that they've killed him, the so-called Orb Transfer Agreement is null and void!
+
+Apollo:<br>
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGH!
+
+Athena:<br>
+A-Apollo! If we don't come up wit with some sort of counterargument...!
+
+Apollo:<br>
+A-And what sort of evidence do you have? Can you actually prove that it was Mr. Are'bal who killed the doctor?
+
+Athena:<br>
+That move had "desperate" written all over it.
+
+Apollo:<br>
+It's all I've got, so I'm going with it!
+
+Phoenix:<br>
+...Evidence? I suppose it's true that I don't have any...
+
+Apollo:<br>
+I-I knew it!
+
+Phoenix:<br>
+But I do have another witness.
+
+Apollo:<br>
+You do?
+
+Phoenix:<br>
+You should know I always come fully prepared, Mr. Justice. And my new witness will provide testimony proving Mr. Are'bal's guilt.
+
+Apollo:<br>
+...Gnrggh!
+
+Athena:<br>
+A new witness? I wonder who it could be.
+
+Judge:<br>
+...Very well. Bailiff, please summon our new witness. In the meantime, the court will take a brief recess. I would like both sides to use this time to prepare properly, understood?
+
+-----
+
+<center>{{Color|green|May 17<br>District Court - Defendant Lobby No. 3}}</center>
+
+
+Apollo:<br>
+Wow. I knew Mr. Wright would put up a tough fight, but...
+
+Athena:<br>
+Yeah! Just when I thought we had him, he'd turn the tables on us. He really is the Turnabout Terror.
+
+Apollo:<br>
+{{Color|#0070C0|(We can't let him blindside us again.)}}
+
+Datz:<br>
+Looks like they've got me again! Three times in one year! "Datz" a new record! Har har har har har har!
+
+Apollo:<br>
+Datz, please... No more new records -- or bad puns, while you're at it. It's hard enough trying to help you as it is.
+
+Datz:<br>
+Roger that. I'll be more careful next time!
+
+Dhurke:<br>
+Datz, is what Mr. Wright said true? Did you really pay a visit to Dr. Buff that night?
+
+Datz:<br>
+Sure did. Can't remember the exact time, though. All I know is he wouldn't hand over the orb. Someone put it in his head that we rebels were dangerous. That's why he threw me out.
+
+Apollo:<br>
+So the doctor was still alive when Datz last saw him.
+
+Athena:<br>
+We'll still have to prove it, though.
+
+Dhurke:<br>
+...Better brace yourself, son. The next witness's testimony could make or break this case.
+
+Apollo:<br>
+Yeah, I know. Hey, where's Trucy?
+
+Athena:<br>
+She went to go see her dad.
+
+Apollo:<br>
+Hmm... Maybe she's still mad.
+
+Athena:<br>
+More like worried. Worried that this trial will create a rift between you two... ...and that you might then leave the agency.
+
+Apollo:<br>
+Ha ha ha. She has an active imagination.
+
+Bailiff:<br>
+Excuse me. The trial will be resuming shortly.
+
+Apollo:<br>
+Well, let's go see what new testimony awaits us.
+
+-----
+
+<center>{{Color|green|May 17<br>District Court - Courtroom No. 6}}</center>
+
+
+Judge:<br>
+All right, court is back in session. Mr. Wright, you said you had a witness...?
+
+Phoenix:<br>
+Your Honor, I would like to call the lone survivor of the doctor's murder to the stand.
+
+Apollo:<br>
+{{Color|#0070C0|(Wait.. He can't mean... that Sarge is here?)}} You mean Dr. Buff's reclusive son? How did you get him to cooperate?
+
+Phoenix:<br>
+...Nothing a little persuasion couldn't handle. The poor child only agreed to help if it meant catching the killer.
+
+Apollo:<br>
+{{Color|#0070C0|(Getting a kid like that to overcome his fear... Now that's impressive.)}} 
+
+Athena:<br>
+This must be really important testimony for the kid to come out in public like this.
+
+Judge:<br>
+Very well, Mr. Wright. Please call your witness to the stand.
+
+----
+
+Judge:<br>
+.........Oh, my!
+
+Sarge:<br>
+Sergeant Buff at your service, sir!
+
+Apollo:<br>
+...He's here as the drone? Really?
+
+Judge:<br>
+...Um, Mr. Wright? What exactly is the meaning of this?
+
+Phoenix:<br>
+Past trauma has rendered it impossible for the witness to venture into public. Leaving home was hard enough. And it seems leaving the witness lobby was just too much. But I would still like to continue with testimony delivered via this drone.
+
+Judge:<br>
+Hmm... I understand it must be terrible to lose one's father like that... ...but testimony via a remote control toy? .........Well, let's take things for a spin and see how it goes.
+
+Apollo:<br>
+{{Color|#0070C0|(Just who's piloting this trial, anyway?!)}} 
+
+Athena:<br>
+The judge sure warmed up to the idea fast.
+
+Apollo:<br>
+I think the phrase you're looking for is "gave up."
+
+Sarge:<br>
+You disappoint me, Corporal Justice! To think I once called you comrade!
+
+Apollo:<br>
+AAAAAAAAAGH!
+
+Sarge:<br>
+Defending the man who killed Papa?! That's full-on treason, soldier! I hereby demote you back to "private"!
+
+Athena:<br>
+"Corporal"? "Private"? What's he talking about, Apollo?
+
+Apollo:<br>
+It's... a long story.
+
+Judge:<br>
+Now then, are you ready to testify, youngster?
+
+Sarge:<br>
+Locked and loaded, sir! Ready to rain lead down upon the perpetrator! Ha ha ha ha ha ha ha ha ha!
+
+-----
+
+<center>{{Color|blue|Witness Testimony}}</center>
+<center>{{Color|#E16935|-- What Happened That Evening --}}</center>
+
+Sarge:<br>
+Papa met with someone the night he died.<br>
+I didn't have eyes on the ground, as I'd already mounted my siege defense, but...<br>
+...I did hear him arguing with someone in his study!<br>
+From my window, I saw the one designated "Datz" getting ejected from the premises.<br>
+After that, the man lingered around the perimeter for some time.<br>
+He must have regrouped and killed my papa in the study later -- I just know it!
+
+-----
+
+Judge:<br>
+Hmm... So he was thrown out, but later returned and committed the murder, did he?
+
+Phoenix:<br>
+Yes, Your Honor. So the man my client saw... ...really must have been the fleeing Mr. Are'bal.
+
+Datz:<br>
+[[File:SoJ Objection!.png|260px]]
+
+Datz:<br>
+Objeeeeection! Wright, you backstabbing, no good--! I-I didn't kill no one!
+
+Sarge:<br>
+It's the enemy! Ready all missiles! And... FIIIIIIIIIIIIIIIIIIIIIIIIIRE!!
+
+Datz:<br>
+WHOA WHOA WHOA WHOA WHOA!!!
+
+Sarge:<br>
+Ha ha ha ha ha ha ha! Capitalist pig! I'll turn you into pork stroganoff! And that's just a taste of my ultimate anti-swine weapon!
+
+Apollo:<br>
+{{Color|#0070C0|(Whoa! It fires missiles, too?!)}} 
+
+Judge:<br>
+...Yes, well, the witness is all yours, Mr. Justice.
+
+-----
+
+<center>{{Color|red|Cross Examination}}</center>
+<center>{{Color|#E16935|-- What Happened That Evening --}}</center>
+
+Sarge:<br>
+{{Color|green|Papa met with someone the night he died.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Apollo:<br>
+[[File:SoJ Hold it!.png|260px]]
+
+Apollo:<br>
+Your father met with "someone"? Could you be more specific?
+
+Sarge:<br>
+No. I was in the midst of a crucial defensive siege operation.
+
+Apollo:<br>
+Right... You're referring to how you don't leave your room, correct?
+
+Sarge:<br>
+You never know where the enemy might be lurking outside the siege perimeter.
+
+Apollo:<br>
+What about, you know, school?
+
+Sarge:<br>
+Oh, uhhh... I don't go to boot camp! I'm a soldier! A sergeant doesn't associate with rookies still too green to fight!
+
+Apollo:<br>
+{{Color|#0070C0|(With a kid like this, I bet Dr. Buff won't be getting any rest in the afterlife, either.)}}
+
+Judge:<br>
+Hmm... It was very brave of you to come to the courthouse today. But what was that you said about a siege defense?
+
+Sarge:<br>
+Oh, that? Well...
+}}
+{{Boxes end}}
+
+Sarge:<br>
+{{Color|green|I didn't have eyes on the ground, as I'd already mounted my siege defense, but...}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Apollo:<br>
+[[File:SoJ Hold it!.png|260px]]
+
+Apollo:<br>
+Um, Sarge? I've always wondered... ...who or what are you battling?
+
+Sarge:<br>
+<nowiki>!</nowiki> Th-That's... classified.
+
+Apollo:<br>
+Even so, it may be relevant to this case.
+
+Phoenix:<br>
+[[File:SoJ Objection!.png|260px]]
+
+Phoenix:<br>
+Umm... I don't know if YOU'RE the right person to be asking things like that...
+
+Athena:<br>
+That's right. Such matter need to be handled with a certain delicacy.
+
+Apollo:<br>
+Oh, ha ha ha. I guess curiosity got the better of me.
+
+Sarge:<br>
+You're all talk and no action, soldier! Out on the battlefield, it ain't the number of pretty words in yer repertoire... ...but the number of bullets in yer gun belt that counts!
+
+Apollo:<br>
+{{Color|#0070C0|(Easy for you to say. You're the one with all of them.}}
+
+Judge:<br>
+Would the witness please tell the court what he saw and heard that night?
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Sarge's Drone
+}}
+
+{{NavBox row
+|
+|
+Apollo:<br>
+[[File:SoJ Objection!.png|260px]]
+
+''Leads to:''<br>
+"Sarge, are you hiding something from me?"
+}}
+{{Boxes end}}
+
+Sarge:<br>
+{{Color|green|...I did hear him arguing with someone in his study!}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Apollo:<br>
+[[File:SoJ Hold it!.png|260px]]
+
+Apollo:<br>
+What was the argument about?
+
+Sarge:<br>
+I heard things like, "Where's the orb?!" and "Are you Defiant Dragons really criminals?!" It sounded real volatile, like a war might break out any second!
+
+Apollo:<br>
+{{Color|#0070C0|(So the two of them had an argument when Datz came to get the orb.)}} Did you see or hear anything else?
+
+Sarge:<br>
+Yeah. I heard them arguing, and then, silence.
+}}
+{{Boxes end}}
+
+Sarge:<br>
+{{Color|green|From my window, I saw the one designated "Datz" getting ejected from the premises.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Apollo:<br>
+[[File:SoJ Hold it!.png|260px]]
+
+Apollo:<br>
+How was Mr. Are'bal acting?
+
+Sarge:<br>
+Like a conquered trooper retreating with his tail between his legs.
+
+Apollo:<br>
+A "trooper"...? Well, I guess he does dress like he's in the military.
+
+Athena:<br>
+I bet those two would have really hit it off had they met under different circumstances.
+
+Apollo:<br>
+Yeah, I can see that.
+
+Sarge:<br>
+And so, the defeated soldier was expelled. But that wasn't the end.
+}}
+{{Boxes end}}
+
+Sarge:<br>
+{{Color|green|After that, the man lingered around the perimeter for some time.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Apollo:<br>
+[[File:SoJ Hold it!.png|260px]]
+
+Apollo:<br>
+That... does seem suspicious.
+
+Sarge:<br>
+He kept hiding behind trees and telephone poles, and stealing glances at our house.
+
+Apollo:<br>
+{{Color|#0070C0|Well, he couldn't exactly leave without the orb...)}}
+
+Sarge:<br>
+I bet he was angry that he'd been kicked out.
+}}
+{{Boxes end}}
+
+Sarge:<br>
+{{Color|green|He must have regrouped and killed my papa in the study later -- I just know it!}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Apollo:<br>
+[[File:SoJ Hold it!.png|260px]]
+
+Apollo:<br>
+But don't you keep your front door unlocked? If so, anyone could've gotten in..
+
+Sarge:<br>
+That's true. Papa didn't keep our house locked up. He said there was no need because there were only good people in Kurain Village.
+
+Apollo:<br>
+{{Color|#0070C0|(Yet he ended up dead, anyway.)}}
+
+Sarge:<br>
+Only a monster could do what they did to my kind, trusting Papa! There will be no mercy! I vow swift and terrible vengeance! I'll carpet-bomb the killer with everything in my arsenal! FIIIIIIRE!!!
+
+Judge:<br>
+While I sympathize with you, witness, you will refrain from firing Gatling guns in this court.
+}}
+{{Boxes end}}
+
+Athena:<br>
+So Sarge saw Datz, too.
+
+Apollo:<br>
+And just when I thought things couldn't get any worse. I wonder why he hung around after getting thrown out?
+
+Athena:<br>
+I hate to say this, but if Datz is proven to be the killer... ...we'll lose the orb to the plaintiff. So our only option is to prove the Defiant Dragons had nothing to do with the murder!
+
+-----
+
+Apollo:<br>
+Sarge, are you hiding something from me?
+
+Sarge:<br>
+H-How dare you question your superior officer like that! You wanna get in on this stroganoff action with pig-boy over there, soldier?!
+
+Apollo:<br>
+Sorry, but I'm afraid lawyers are missile-proof.
+
+Sarge:<br>
+Wh-What?!
+
+Judge:<br>
+Would the defense care to explain?
+
+Apollo:<br>
+It's simple, Your Honor. Just as he is able to see what is happening in court right now... ...Sarge was able to see what happening in the study then. With his cherished drone, of course.
+
+Judge:<br>
+Ahhh! Now that you mention it... And to think, the answer was right before our eyes this whole time.
+
+Apollo:<br>
+Sarge! You were perfectly capable of patrolling the study that night! So you must've seen something!
+
+Sarge:<br>
+Aaaaaaaaaagh! I'm hit! What is this strange new weaponry you're using against me?!
+
+Apollo:<br>
+Courtroom warriors don't use guns or missiles, because evidence is our weapon of choice! And the evidence has exposed your bald-faced lie! My truth bomb, Sarge... has stripped your defenses bare!
+
+Sarge:<br>
+A t-t... truth bomb?! Noooooooooooo! AAAAAAAAAAAAAAAAAAAAAAAAAAARGH! Mayday, mayday!!! I'm going doooooooown!!!
+
+Judge:<br>
+Oh, my! Are you all right?!
+
+Sarge:<br>
+<nowiki>*</nowiki>cough* *sputter* Evidence... Never have I seen such fearsome ordnance.
+
+Apollo:<br>
+Tell it to us straight, Sarge. After all, you want to help your father, don't you?
+
+Sarge:<br>
+Papa...
+
+Apollo:<br>
+Yes. You want to find out who killed him, don't you? So please. Tell us what you saw that night.
+
+Sarge:<br>
+...It's... It's... It's not what you think. I-I... I... I didn't see anything. I swear...!
+
+Apollo:<br>
+...You sure? You seem awfully stressed for someone who didn't see anything.
+
+Sarge:<br>
+...Grrrrrrr!
+
+Apollo:<br>
+UWAAAAAAHHH! ...S-Sarge. You need to answer my question.
+
+Sarge:<br>
+Shut your piehole, maggot! It'll be a scorching day in Siberia before a lowly private like you orders me around!
+
+Apollo:<br>
+{{Color|#0070C0|(...What's with him and Siberia, of all places? But if a scorching day is what it'll take, then maybe it's time to turn up the heat.)}} Hey, Athena. You think a therapy session might help?
+
+Athena:<br>
+Well, it could help alleviate some of his anxiety.
+
+<center>'''NOISE LEVEL<br>100%'''</center>
+
+
+Athena:<br>
+...Plus, I'm picking up a lot of {{Color|#E16935|discord}} in Sarge's voice. That usually means the patient {{Color|#E16935|wants to say something, but can't}} for some reason.
+
+Apollo:<br>
+And in Sarge's case, I imagine whatever's plaguing him is pretty severe. In that case, I leave it to you and your Mood Matrix magic!
+
+Athena:<br>
+You got it! Your Honor, I believe I can be of help here.
+
+Judge:<br>
+Time for a therapy session, is it, Ms. Cykes?
+
+Athena:<br>
+Yes. It will help the witness with his anxiety -- maybe even enough to testify!
+
+Judge:<br>
+Then by all means, please bring the poor child out into the light of day. ...Oh, but I assume this will be all right with you, Mr. Wright?
+
+Phoenix:<br>
+Why not? It's not like we all haven't been through this before.
+
+Sarge:<br>
+Wh-What are you butting in for, lady?! There ain't a place on this battlefield for you!
+
+Athena:<br>
+[[File:SoJ Objection!.png|260px]]
+
+Athena:<br>
+I beg to differ, Sarge. This G.I. Jane's always ready for a fight in the courtroom! And wait until you see what I've got in my arsenal -- analytical psychology! With it, I'm going to blow a big ol' hole in the armor you've built around your heart!
+
+Sarge:<br>
+UWAAAAAAH! First evidence, now analytical psychology?! Where are these WMDs coming from?! ...W-Well, if it's a battle you want, bring it on! You may have started this war, but I'm going to end it, Corpswoman Cykes!
+
+Athena:<br>
+You got it, Sarge. Time to seek out the agony buried deep in your heart.
+
+Widget:<br>
+{{Color|olive|Brace yourself!}}
+
+-----
+
+Sarge:<br>
+{{Color|green|I stayed in my room with my drone that evening.}}
+
+Sarge:<br>
+{{Color|green|I heard Datz and Papa arguing with each other.}}
+
+Sarge:<br>
+{{Color|green|Datz got kicked out, but I saw him still hanging around outside.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Pinpoint Surprised marker
+}}
+
+{{NavBox row
+|
+|
+Apollo:<br>
+[[File:SoJ Got it!.png|260px]]
+
+''Leads to'':<br>
+"That's strange..."
+}}
+{{Boxes end}}
+
+Sarge:<br>
+{{Color|green|I was in my room, so I didn't know Papa was dead until the next day.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Pinpoint Surprised marker
+}}
+
+{{NavBox row
+|
+|
+Apollo:<br>
+[[File:SoJ Got it!.png|260px]]
+
+''Leads to'':<br>
+"That's strange... You reacted with shock when you discovered your father's body... "
+}}
+{{Boxes end}}
+
+Apollo:<br>
+So I'm looking for unexpected emotions and unnatural reactions, right?
+
+Athena:<br>
+Right -- emotions and reactions that don't fit the content of his testimony. When you find one, make sure you point it out to me. Also, remember not to view his emotional reactions in isolation. Sometimes, it's important to see how they change from one statement to the next.
+
+Apollo:<br>
+Okay, I'll give it a try.
+
+----
+
+Apollo:<br>
+That's strange... You reacted with shock when you discovered your father's body... ...yet, you weren't nearly as shocked then as when you saw Mr. Are'bal. Normally, you'd expect the death of one's father to be much more impactful.
+
+Sarge:<br>
+...Enemy fire! Direct hit!!!
+
+Athena:<br>
+That IS strange. I wonder what it could mean.
+
+Apollo:<br>
+Well, we know he wasn't as affected by his father's death as he should've been. And I think I know why.
+
+Athena:<br>
+Oh?
+
+Apollo:<br>
+{{Color|green|Sarge, you weren't as shocked at seeing your father's body as seeing Mr. Are'bal because...}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = You're scared of Mr. Are'bal
+}}
+
+{{NavBox row
+|
+|
+Apollo:<br>
+Maybe you were scared of him?
+
+Sarge:<br>
+Why you--! How could you even THINK I was scared of that capitalist pig!
+
+Apollo:<br>
+So you weren't scared?
+
+Sarge:<br>
+Listen up, trainee! You feckless amateurs don't even know what true fear is! Naïve little babies like you wouldn't last two seconds out there. So he's your first lesson, private! A heaping spoonful of true, battlefield terror!
+
+Apollo:<br>
+AAAAAAAAAAAAAAAAAAAAAGH!
+
+Athena:<br>
+I think that means you were wrong. But there's no need to look so bitter about it, Apollo.
+
+Apollo:<br>
+No, but that was some bitter medicine... {{Color|#0070C0|(Ugh, the aftertaste of failure...)}}
+
+''Leads back to:''<br>
+"Sarge, you weren't as shocked at seeing your father's body as seeing Mr. Are'bal because..."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = You'd already seen his body
+}}
+
+{{NavBox row
+|
+|
+''Leads to:''<br>
+"Sarge..."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Something else shocked you
+}}
+
+{{NavBox row
+|
+|
+Apollo:<br>
+Did... something else shock you when you saw Mr. Are'bal? Something even more shocking than your father's death?
+
+Athena:<br>
+Hmm, like what exactly, Apollo?
+
+Apollo:<br>
+I don't know... Maybe a mouse or a cockroach?
+
+Athena:<br>
+Eeeuuuwww, gross!!!
+
+Sarge:<br>
+Foolish cannon fodder! Vermin are powerless in the fact of my deadly arsenal! I'll pump 'em full of lead!
+
+Apollo:<br>
+Sounds kinda messy, don't you think?
+
+Sarge:<br>
+...Ah! Th-Then I'll develop new weaponry! Maybe a flamethrower'd do the trick...
+
+Apollo:<br>
+S-Sure... As long as you keep it "for vermin use only"...
+
+Athena:<br>
+Guess it wasn't something like mice or cockroaches after all, huh.
+
+Apollo:<br>
+No, but it was worth a try -- especially to see your reaction. {{Color|#0070C0|(*sigh* What else could it be...?)}}
+
+''Leads back to:''<br>
+"Sarge, you weren't as shocked at seeing your father's body as seeing Mr. Are'bal because..."
+}}
+{{Boxes end}}
+
+Apollo:<br>
+Sarge... Maybe the truth is, you left your room that night. And that's when you saw it -- {{Color|#E16935|your father's body}}.
+
+Sarge:<br>
+I-I saw no such thing!
+
+Apollo:<br>
+Really? You didn't see his body? All right then, what DID you see?
+
+Sarge:<br>
+Err...
+
+<center>'''NOISE LEVEL<br>70%'''</center>
+
+
+Athena:<br>
+Look, Apollo! We've lost some noise!
+
+Apollo:<br>
+So, just as I suspected... he really did see something. Sarge! Please. Tell us what you saw.
+
+Sarge:<br>
+Ooh... B-B-But... .................. ........................... I-I... The moment I saw it, ooh... ...I-I.. I couldn't bear it. I couldn't stand to lose yet another loved one.
+
+Apollo:<br>
+Huh? {{Color|#0070C0|(Am I missing something here?)}} Is that you weren't very shocked when you found out your father was dead? Because you had already sensed he was a goner somehow?
+
+Sarge:<br>
+M-Maybe...
+
+Apollo:<br>
+Please, Sarge. What was it you saw on the night of your father's murder?
+
+Sarge:<br>
+Ooh... Gah gah gah gah. I-I... I saw... ...Agh. Gah. Hrgh. Aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaah! UHWOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO!
+
+Apollo:<br>
+Wh-What's happening?! {{Color|#0070C0|(I don't like where this is going...)}}
+
+Sarge:<br>
+YAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAARGH! NO MORE! NO MORE, PLEEEEEEAAASE!!!
+
+Athena:<br>
+Eeeeeek!
+
+Widget:<br>
+{{Color|olive|Help!}}
+
+Sarge:<br>
+I've confiscated your little toy! The battlefield has no place for unauthorized equipment!
+
+Athena:<br>
+W-Widget...! A-Apollo! I can't continue the rest of the session without him!
+
+Judge:<br>
+C-Calm yourself this instant, witness! I hereby order you to submit to your therapy session! What in blazes...?!
+
+Sarge:<br>
+Lookit me! I'm judge, jury, and executioner now! I hereby convene a military tribunal!
+
+Apollo:<br>
+Whoa, whoa... This has gone way too far.
+
+Judge:<br>
+B-Bailiff! Arrest that drone this instant!
+
+Sarge:<br>
+RAAAAAAAAAAAAAAAWRRRRRR!
+
+Bailiff:<br>
+Stop resisting! AAAAAAAAAAAAAAAAAAAGGGHHHHH! If you don't come quietly, I'll--!
+
+Sarge:<br>
+FIIIIIIIIIIIIRRRE!
+
+Bailiff:<br>
+AAAAAAAAAAAAAAAAAAAAAAAAAAH!
+
+Athena:<br>
+Give Widget back right-- EEEEEEEEEEEEEEEEEEKKK!!!
+
+<center>.........................<br>.........................................</center>
+
+-----
+
+Athena:<br>
+<nowiki>*</nowiki>huff* *puff* *cough, cough* Whew, finally got him back.
+
+Apollo:<br>
+Nice work.
+
+Judge:<br>
+Hmm... This witness is truly a handful.
+
+Sarge:<br>
+Ooh... hup, two, three, four... Uwoooooooooooooooooooooooooooh!
+
+Phoenix:<br>
+Ms. Cykes, what is the witness's current psychological state?
+
+Athena:<br>
+Let's see... He's emotionally all over the map. 
+
+Apollo:<br>
+So his out-of-control emotions are in control of him, huh. Does that mean we can calm him down if we can figure out the root cause?
+
+Athena:<br>
+Yes. So let's see what we can find. Sarge! Can you hear me?
+
+Sarge:<br>
+Ooh... I-Is that you, Corpswoman Cykes?
+
+Athena:<br>
+I'm here. Now, I want you to take a few deep breaths. Just try to relax. Try it with me. Breathe in, breathe out. Breathe in, breathe out.
+
+Sarge:<br>
+In... Out... In... Out...
+
+Athena:<br>
+And now... Let your emotions take you where they will. Go on, just let it all out!
+
+Sarge:<br>
+UHWOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOH!!! All forces, attaaaaaaaaaaaaaaaaaaack!
+
+Apollo:<br>
+{{Color|#0070C0|(...That's the LEAST relaxing breathing exercise I've ever seen.)}}
+
+-----
+
+Sarge:<br>
+{{Color|green|Datz was still hanging around after he got kicked out when...}}
+
+Sarge:<br>
+{{Color|green|...I heard more fighting, and I got worried about Papa.}}
+
+Sarge:<br>
+{{Color|green|So I left my room, but suddenly...}}
+
+Sarge:<br>
+{{Color|green|...I got dizzy and passed out.}}
+
+Sarge:<br>
+{{Color|green|I remember a flame lighting up the room...}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Probe Flames
+}}
+
+{{NavBox row
+|
+|
+Apollo:<br>
+[[File:SoJ Got it!.png|260px]]
+
+''Leads to'':<br>
+"That's it!"
+}}
+{{Boxes end}}
+
+Sarge:<br>
+{{Color|green|...and Papa grinning with delight.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Probe Flames
+}}
+
+{{NavBox row
+|
+|
+Apollo:<br>
+[[File:SoJ Got it!.png|260px]]
+
+''Leads to'':<br>
+"That's it!"
+}}
+{{Boxes end}}
+
+Sarge:<br>
+{{Color|green|That's when he must have been killed. If only I hadn't passed out!}}
+
+Apollo:<br>
+So he has two out-of-control emotions, huh. And all we have to do is find out what's causing them to run wild like this?
+
+Athena:<br>
+Yes. Whatever the cause, it should appear somewhere in the Mood Matrix. Let me know if you think you've found it.
+
+Apollo:<br>
+Ugh... Easier said than done. Don't suppose you have any ideas on where to start?
+
+Athena:<br>
+Well... I would think about Sarge's personality and his past. Those are the things that shape a person's emotions. You should be able to find something to work with from there!
+
+-----
+
+Apollo:<br>
+That's it! Sarge... You were overcome with shock and fear when you saw those flames, weren't you?
+
+Sarge:<br>
+Was I...?
+
+Apollo:<br>
+Yes. Just six months ago... ...you and your mother were caught up in an arsonist's blaze. So it's no wonder you would be extremely scared of fire.
+
+Sarge:<br>
+...Y-Yes, that does make sense.
+
+Athena:<br>
+And maybe, just maybe... ...your subconscious fear of fire was what caused you to withdraw from the world.
+
+Sarge:<br>
+What do you mean, Corpswoman Cykes?
+
+Athena:<br>
+In the outside world, you were bound to come across all sorts of fire. Candles, cigarettes... heck, even the grill at a diner. Even if it's not that often, just the idea that you might see them... ...grew bigger and bigger until you couldn't shut it out.
+
+Sarge:<br>
+...! I... I think you might be onto something. Candles, cigarettes... Just thinking about them sends a chill down my spine.
+
+Apollo:<br>
+{{Color|#0070C0|(Wow, the things I take for granted.)}}
+
+Sarge:<br>
+Now I see. I was afraid... Afraid of the fire. Strange, I didn't even realize it myself.
+
+Apollo:<br>
+About that fire, Sarge... Can you tell me what it was burning?
+
+Athena:<br>
+Just stay calm and maybe something will come to you.
+
+Sarge:<br>
+Oh, umm... ............. ..................Oh! I'm starting to remember! I-It was...! It was that relic! That relic Papa was studying... It was on fire!
+
+Apollo:<br>
+The orb... was on fire?
+
+Sarge:<br>
+Mm-hm. It's still kind of fuzzy...  ...but yes, the "orb" was burning right in front of Papa. And there... in the flames was... ...Mama? Yes! Now I remember... I saw {{Color|#E16935|Mama}} appear amid the dancing flames!
+
+Apollo:<br>
+Wait... WHAAAAAAAAAT?!
+
+<center>'''NOISE LEVEL<br>30%'''</center>
+
+
+Apollo:<br>
+Wh-What's going on here?
+
+Athena:<br>
+Maybe it's a memory from the fire that killed his mother. Hmm... He might be confusing it with what really happened when his father died.
+
+Apollo:<br>
+So let me guess... More therapy?
+
+Athena:<br>
+Yep. But this time, it seems there's an {{Color|#E16935|inconsistency}} in his statements. And I think we should be able to prove that with the evidence at hand.
+
+Apollo:<br>
+{{Color|#0070C0|(I hope this inconsistency is the key... ...to proving that the relic is really the Founder's Orb!)}}
+
+-----
+
+Sarge:<br>
+{{Color|green|Datz was still hanging around after he got kicked out when...}}
+
+Sarge:<br>
+{{Color|green|...I heard more fighting, and I got worried about Papa.}}
+
+Sarge:<br>
+{{Color|green|So I left my room, but suddenly, I got dizzy and passed out.}}
+
+Sarge:<br>
+{{Color|green|I remember a flame lighting up the room, and Papa grinning with delight.}}
+
+Sarge:<br>
+{{Color|green|The relic was on fire, and I saw Mama's face inside.}}
+
+Sarge:<br>
+{{Color|green|That's when he must have been killed. If only I hadn't passed out!}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Founder's Orb
+}}
+
+{{NavBox row
+|
+|
+Apollo:<br>
+[[File:SoJ Objection!.png|260px]]
+
+''Leads to:''<br>
+"Don't blame yourself, Sarge."
+}}
+{{Boxes end}}
+
+Athena:<br>
+I believe Sarge's fear of fire is triggering a past memory. As a result, the memory of what he really saw is being suppressed. When he tries to remember, the past memory is being overlaid onto the more recent one.
+
+Apollo:<br>
+Wow, the mind sure is a tricky beast. So, I'll just have to find an inconsistency?
+
+Athena:<br>
+Right. Once you find an inconsistent statement... ...present the evidence that proves it.
+
+Apollo:<br>
+{{Color|#0070C0|(The main issue here is when the doctor was murdered. Was he really killed while Datz was there?)}}
+
+-----
+
+Apollo:<br>
+Don't blame yourself, Sarge. After all, even if you hadn't passed out... ...the outcome would've been the same.
+
+Sarge:<br>
+What do you mean?
+
+Apollo:<br>
+I'm talking about the time of death. Your father wasn't killed right after you left your room.
+
+Sarge:<br>
+Wh-What?! Explain yourself at once, Private Justice!
+
+Apollo:<br>
+You said you saw your father burning the orb, right? But that night, he went out to hide it in a cave. So, what you saw, Sarge... ...was something that happened {{Color|#E16935|before your father left}} to hide the orb.
+
+Sarge:<br>
+Ah!
+
+Apollo:<br>
+So you see, you didn't pass out right before he was killed. You passed out right before he left for the cave, to hide the orb in the ruins within.
+
+Sarge:<br>
+S-So, even if I hadn't passed out...
+
+Apollo:<br>
+That's right. The outcome would've been exactly the same. That's because your father, Dr. Buff, was killed after he returned from the ruins. And therefore, Sarge, there's no need to blame yourself.
+
+Sarge:<br>
+Oh... I see... .............. ................................ Private Justice... Can... Can you really say I bear no blame in this?
+
+Apollo:<br>
+...Why do you ask?
+
+Sarge:<br>
+.........Because... the truth is... ...if I hadn't engaged in my siege defense, Papa would still be alive.
+
+Apollo:<br>
+Sarge...
+
+Sarge:<br>
+Papa wished nothing more than for me to lead a happy, healthy life. That's why he quit his job and moved us out, away from the big city. But even then, I didn't have the courage to set foot into the outside world. And in the end... 
+
+<center>...I failed to make Papa's wish come true.</center>
+
+
+Sarge:<br>
+.....................
+
+???:<br>
+...Um, Sarge?
+
+Athena:<br>
+If you want to make your father's wish come true... If that's what you really want... ...then who's to say it's too late? Why don't you take the first step now?
+
+Sarge:<br>
+...My first step?
+
+Athena:<br>
+That's right. You can cast off all your regret. You can stop standing still and start moving forward. You have the power within you. I know from experience. I know what's it like to feel like you do. But only you... only you can decide to take the first step!
+
+Sarge:<br>
+................................ 
+
+Apollo:<br>
+If you don't change your tactics now, Sarge... ...the victory you seek in the war you're waging will always lie beyond your grasp.
+
+Sarge:<br>
+................................................ Hmm... I think I understand now. I've... I've made up my mind! 
+
+Apollo:<br>
+!
+
+Sarge:<br>
+As of this moment... ...I will suspend my siege defense indefinitely!
+
+-----
+
+Apollo:<br>
+...............Huh?
+
+???:<br>
+S-Sergeant Buff, r-reporting for duty.
+
+Apollo:<br>
+WHAAAAAAAAAAAAT?! I-I-I thought you were a guy!
+
+Athena:<br>
+You're DEFINTELY not the gruff drill sergeant I envisioned!
+
+???:<br>
+W-Well, my mama was in the Russian army.
+
+Phoenix:<br>
+I was just as shocked, but it certainly explained a few things when I found out, too. {{tt|May I introduce to you Miss Armie Buff, age twelve.|Changed from [May I introduce to you Miss Armie Buff, age 12.] in the original release}}
+
+Apollo:<br>
+N-No way...
+
+Armie:<br>
+Careful, soldier! Don't forget I could blow you away at a moment's notice!
+
+Athena:<br>
+S-She's just too cute...
+
+Apollo:<br>
+So... Have you always been in a wheelchair, Sarge?
+
+Armie:<br>
+Negative. Only since I was injured... in the fire.
+
+Judge:<br>
+Umm... Your voice sounds awfully different from before.
+
+Armie:<br>
+My drone features a voice modulation device. It's just one of my army's many technological marvels.
+
+Judge:<br>
+Well, you fooled me. I thought some twenty-something military fanatic was at the controls.
+
+Armie:<br>
+I-If it's all the same to you, troops, I'd like to continue my testimony! I've just remembered something! And it's as crisp and clear as a trumpet at roll call.
+
+Apollo:<br>
+What did you remember?
+
+Armie:<br>
+It wasn't my mother who appeared in the burning orb. It was some lady Papa had shown me a picture of a long time ago. He said it was {{Color|#E16935|the Holy Mother, the founder of Khura'inism}}. She appeared right there, right in the burning orb!
+
+Apollo:<br>
+Huh...?!
+
+Phoenix:<br>
+What did you just say?!
+
+<center>'''NOISE LEVEL<br>0%<br>BYE BYE'''</center>
+
+
+Athena:<br>
+The Holy Mother of Khura'inism was in the burning orb? Wh-What does that even mean?
+
+Phoenix:<br>
+...I have a bad feeling about this.
+
+Apollo:<br>
+Could it be...? {{Color|green|Could this explain what Sarge means by the Holy Mother appearing in the burning orb?}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Research Notes
+}}
+
+{{NavBox row
+|
+|
+Apollo:<br>
+[[File:SoJ Take that!.png|260px]]
+
+''Leads to:''<br>
+"Dr. Buff's research notes? What do they have to do with this?"
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present anything else
+}}
+
+{{NavBox row
+|
+|
+Apollo:<br>
+[[File:SoJ Take that!.png|260px]]
+
+Armie:<br>
+What's that?
+
+Apollo:<br>
+A piece of related evidence. Wouldn't you agree? Although, to be honest, I'd have to plead the fifth if you asked me how certain I was.
+
+Sarge:<br>
+Private! Did you really think such a cockamamie plan would rout out the enemy?!
+
+Apollo:<br>
+Yiiiiiikes! {{Color|#0070C0|{I'd better be more careful!)}}
+
+Athena:<br>
+If the orb was burning, maybe the evidence you're looking for has to do with fire.
+
+Apollo:<br>
+Yeah, I know.
+
+''Leads back to:''<br>
+"Could this explain what Sarge means by the Holy Mother appearing in the burning orb?"
+}}
+{{Boxes end}}
+
+Athena:<br>
+Dr. Buff's research notes? What do they have to do with this?
+
+Apollo:<br>
+{{Color|green|Look at this! The burning orb, the appearance of the founder -- this part points to both!}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present third stanza of Song of Ceremony
+}}
+
+{{NavBox row
+|
+|
+Apollo:<br>
+[[File:SoJ Take that!.png|260px]]
+
+''Leads to:''<br>
+"There's a legend about the orb involving a mysterious riddle."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present anywhere else
+}}
+
+{{NavBox row
+|
+|
+Apollo:<br>
+[[File:SoJ Take that!.png|260px]]
+
+Apollo:<br>
+It's all... right here!
+
+Athena:<br>
+Umm.. I'm not seeing it.
+
+Apollo:<br>
+Well, it's... Maybe you can explain it, Athena.
+
+Athena:<br>
+I'M not the one who's supposed to explain things when YOU'RE the one presenting!
+
+Apollo:<br>
+{{Color|#0070C0|(Yikes, she's really mad. I'd better come up with something before her anger burns me to a crisp.)}}
+
+''Leads back to:''<br>
+"Look at this! The burning orb, the appearance of the founder -- this part points to both!"
+}}
+{{Boxes end}}
+
+Apollo:<br>
+There's a legend about the orb involving a mysterious riddle. And this song, in turn, is said to contain the key to solving it. If the legend is true, then I believe the answer lies in this part of the song: "{{Color|#E16935|Offer thy prayers as fervent as fire Only then shall the Holy Mother return}}." ...Well? Anyone see where I'm going with this?
+
+Phoenix:<br>
+Prayers as fervent as fire... ...Ah! You're supposed to... set the orb on fire?
+
+Apollo:<br>
+The whole stanza seems to suggest that {{Color|#E16935|the founder will appear if the orb is set on fire}}.
+
+Athena:<br>
+...Wait! S-So the doctor! He...!
+
+Apollo:<br>
+...Yes, Athena. He had solved the ancient riddle of the Founder's Orb!
+
+Judge:<br>
+Oh, my!
+
+Armie:<br>
+Papa was a great archeologist. So I believe in him... and I want to believe... I want to believe he achieved his long-time dream of solving that riddle before he died.
+
+Apollo:<br>
+Well, we won't know for sure... until we try it for ourselves.
+
+Armie:<br>
+Yes, do it, Private Justice. Please! I want to see what Papa was searching for with my own eyes!
+
+Phoenix:<br>
+[[File:SoJ Objection!.png|260px]]
+
+Phoenix:<br>
+The, uh... The plaintiff must object to this!
+
+Apollo:<br>
+[[File:SoJ Objection!.png|260px]]
+
+Apollo:<br>
+The plaintiff will stand down and be quiet!
+
+Phoenix:<br>
+[[File:SoJ Objection!.png|260px]]
+
+Phoenix:<br>
+Y-You don't have the right to set a precious relic like that on fire!
+
+Apollo:<br>
+[[File:SoJ Objection!.png|260px]]
+
+Apollo:<br>
+Oh, but I do. All I needed was Sarge's permission. Since we still don't know if this treasure is the Founder's Orb or the Crystal of Ami Fey... ...any ownership rights the doctor had now belong to his daughter. Therefore, you have absolutely no right to stop us!
+
+Phoenix<br>
+...Gnrk!
+
+Judge:<br>
+Very well, Mr. Justice. I never thought I'd be saying this, but you may burn the evidence.
+
+Apollo:<br>
+All right, here we go!
+
+------
+
+Apollo:<br>
+Look!
+
+Athena:<br>
+A-Apollo! The inside of the orb... It's melting!
+
+Apollo:<br>
+There's something in there... Ahhhhhhhhhh! Dh-Dhurke! Isn't she...?
+
+Dhurke:<br>
+Her garb leaves no room for doubt. It's the founder herself! Face and all...
+
+------
+
+Dhurke:<br>
+I-I don't understand. The greatest of taboos in Khura'inism... ...is the depiction of the founder's face. Yet here it is, hidden within this orb!
+
+{{Color|#0070C0|Founder's Orb updated in the Court Record.}}
+
+Apollo:<br>
+Sorry, Mr. Wright, but as you can see, the issue is "crystal" clear. This figure is the Holy Mother, founder of Khura'inism. And based on that, this must be none other than the Founder's Orb!
+
+Phoenix:<br>
+[[File:SoJ Objection!.png|260px]]
+
+Phoenix:<br>
+B-Be that as it may, Mr. Are'bal still may have killed the doctor! If so, it would render the Orb Transfer Agreement null and void!
+
+Apollo:<br>
+Don't play dumb, Mr. Wright. The truth of the matter has already been proven! Dr. Buff wasn't killed right after Sarge saw Mr. Are'bal. It happened after the doctor came back from hiding the orb. And you've no proof that Mr. Are'bal was still around at the time!
+
+Phoenix:<br>
+...Urrrrrrrgh.
+
+Apollo:<br>
+Your claim that the Defiant Dragons were behind the crime doesn't hold water. And that means the Orb Transfer Agreement is still perfectly valid. 
+
+Phoenix:<br>
+...Arrrrrrrgh.
+
+Apollo:<br>
+Admit it, Mr. Wright. I just burned your whole case to the ground!
+
+Phoenix:<br>
+Ooh... NOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO!
+
+Apollo:<br>
+{{Color|#0070C0|(I won? I actually won?)}}
+
+Judge:<br>
+M-Mr. Wright! Would you care to respond?
+
+Phoenix:<br>
+.........R-Respond? ...Um...
+
+Apollo:<br>
+{{Color|#0070C0|(I didn't think so!)}}
+
+Athena:<br>
+Wait, did we just win? Did we actually beat the Turnabout Terror?! You're amazing, Apollo!
+
+Atishon:<br>
+Don't just stand there, Wright! Do something!
+
+Phoenix:<br>
+...Umm, well... I don't think there's any digging out of this hole.
+
+Apollo:<br>
+Mr. Atishon-Wimperson, I think it's time for your concession speech. I have proven beyond a shadow of a doubt that this is the Founder's Orb. The facts don't lie, but you obviously do. How's that for a campaign slogan?
+
+Atishon:<br>
+Wh-Why you contemptuous peasant...!
+
+Judge:<br>
+...Hmmm. I think this is a good time to wrap up this trial. If both parties have no further objections, I will render my verdict.
+
+Apollo:<br>
+No objections here, Your Honor.
+
+Phoenix:<br>
+Err... Um... No ob--
+
+Atishon:<br>
+[[File:SoJ Hold it!.png|260px]]
+
+Atishon:<br>
+You can't do this. The crystal is mine! I'll lose the election if I lose that crystal!
+
+Phoenix:<br>
+I'm sorry, but there's really nothing more I can do.
+
+Atishon:<br>
+...You haven't forgotten about our little chat... have you?
+
+Phoenix:<br>
+! ..........
+
+Apollo:<br>
+{{Color|#0070C0|(What's going on here?)}}
+
+Phoenix:<br>
+[[File:SoJ Objection!.png|260px]]
+
+Phoenix:<br>
+...Y-Your Honor. I...I object to the defense's last claim!
+
+Apollo:<br>
+What?!
+
+Phoenix:<br>
+I don't believe they have truly proven that the relic is indeed the Founder's Orb.
+
+Apollo:<br>
+[[File:SoJ Objection!.png|260px]]
+
+Apollo:<br>
+Mr. Wright. I don't think even you could bluff your way out of this one! What possible argument could you have to claim that this isn't the Founder's Orb?
+
+Phoenix<br>
+.........Um, about that... ...................Oh, of course!
+
+Apollo:<br>
+.......... {{Color|#0070C0|(H-He can't possibly have hit on something...)}}
+
+Phoenix<br>
+The defense's assertion is incomplete, and here's why. {{tt|Their claim that this relic is the Founder's Orb is based on a legend.|Changed from [The defense is basing their claim that this relic is the Founder's Orb on a legend.] in the original release}} And that legend claims that {{Color|#E16935|the founder will return when the riddle is solved at last}}. 
+
+Apollo:<br>
+Right. And that's what happened. The founder was revealed for all to see.
+
+Phoenix:<br>
+But Mr. Justice, what about the rest of the legend? 
+
+Apollo:<br>
+Huh?
+
+Phoenix:<br>
+According to the legend, once the founder returned... ...she would {{Color|#E16935|bestow spiritual power}} onto the person who solved the riddle.
+
+Apollo:<br>
+..........Y-You're kidding, right?
+
+Phoenix:<br>
+Well, Mr. Justice? Do you feel great spiritual power coursing through your veins?
+
+Apollo:<br>
+Um.......... no. B-But receiving spiritual powers and stuff... It's all just mystic mumbo-jumbo, right?
+
+Phoenix:<br>
+Maybe so, but you're the one basing your claim on said legend. And what we saw here does not fully fulfill it, does it?
+
+Apollo:<br>
+N-No, but...
+
+Phoenix:<br>
+Consequently... You cannot rightfully claim that this is the Founder's Orb!
+
+Judge:<br>
+..........
+
+Atishon:<br>
+..........
+
+Apollo:<br>
+..........
+
+<center>..........</center>
+
+
+Apollo:<br>
+{{Color|#0070C0|(What's gotten into him? Why is Mr. Wright doing this?)}}
+
+Judge:<br>
+Hmm... It would appear that Mr. Wright has lost a few of his marbles.
+
+Phoenix:<br>
+...Th-That couldn't be further from the truth, Your Honor.
+
+Judge:<br>
+In any case... {{tt|I believe this a good time for a recess. Both sides will have twenty minutes to prepare.|Changed from [I believe this a good time for a recess. Both sides will have 20 minutes to prepare.] in the original release}} I ask that all arguments be ready by then. Oh, and Mr. Wright? You'd do well to wash up and find your missing marbles by then, too.
+
+Phoenix:<br>
+....................
+
+-----
+
+<center>{{Color|green|May 17<br>District Court - Defendant Lobby No. 3}}</center>
+
+
+Athena:<br>
+Mr. Wright is sure acting funny. I mean, he's famous for going out on a limb, but that last assertion was just plain crazy.
+
+Apollo:<br>
+It's either a bluff or a Hail Mary. Either way, it doesn't make much sense.
+
+Trucy:<br>
+...Maybe there's something we're missing here. Although, he seemed perfectly normal when we spoke earlier.
+
+Athena:<br>
+...Apollo, I have a bad feeling about this. I'm going to go check up on him.
+
+Apollo:<br>
+{{Color|#0070C0|(What's going on with you, Mr. Wright...?)}}
+
+???:<br>
+Hey. Private Justice.
+
+Apollo:<br>
+...Oh, Sarge.
+
+Armie:<br>
+I forgot to mention something. O-On the night of Papa's murder, a strange thing happened.
+
+Apollo:<br>
+Oh? But why are you only telling me about it now?
+
+Armie:<br>
+Well... I didn't say anything before because I thought Papa's death was an accident. But now that we know otherwise, I figured it might be important.
+
+Apollo:<br>
+{{Color|#0070C0|(There's still more to this case?)}}
+
+Armie:<br>
+When I left my room and lost consciousness, I passed out right here. 
+
+Apollo:<br>
+That's right above the coffee bar.
+
+Armie:<br>
+Mm-hm. But when I came to... ...someone was pushing my wheelchair.
+
+Apollo:<br>
+What?!
+
+Armie:<br>
+I was so scared, I beat a hasty retreat -- as fast as my wheels could take me!
+
+Apollo:<br>
+Do you know who it was?
+
+Armie:<br>
+No. It was pitch black. Plus, I fled to my room so fast, I didn't even have a chance to turn on the lights.
+
+Apollo:<br>
+Maybe it was your father.
+
+Armie:<br>
+No, he would have said something to me. Besides, I'd have known if it was him.
+
+Apollo:<br>
+So then, it could've been... ...your father's real killer?
+
+Armie:<br>
+My thoughts exactly.
+
+Apollo:<br>
+But you didn't report this to the police?
+
+Armie:<br>
+...I-It didn't even occur to me.
+
+Apollo:<br>
+It's okay. You were obviously still upset, so don't beat yourself up over it.
+
+Dhurke:<br>
+Apollo, this could be really important information. I think the act of pushing Sarge's wheelchair could be part of some bigger scheme. It's hard to see why else the killer would do such a thing.
+
+Apollo:<br>
+{{Color|#0070C0|(Guess I should take her statement down as evidence.)}}
+
+{{Color|#0070C0|Armie's Statement added to the Court Record.}}
+
+Apollo:<br>
+Oh, welcome back, Athena. ...Hm? {{Color|#0070C0|(What's with the long face?)}}
+
+Athena:<br>
+..........
+
+Apollo:<br>
+How'd it go with Mr. Wright?
+
+Athena:<br>
+.......... What should I...?
+
+Apollo:<br>
+Athena?
+
+Athena:<br>
+Oops, sorry! Zoned out there for a sec. The recess is almost over, so let's go! Ha, a-ha ha.
+
+Apollo:<br>
+........ {{Color|#0070C0|(What was that all about?)}}
+
+-----
+
+<center>{{Color|green|May 17<br>District Court - Courtroom No. 6}}</center>
+
+
+Judge:<br>
+All right. Court is, once again, back in session. Now, umm... Mr. Wright. About that last objection you raised...
+
+Phoenix:<br>
+We, the plaintiffs, still believe that the defense has yet to sufficiently prove its case. They claim that, according to legend, the Founder's Orb would bestow spiritual power... ...yet the relic in question has failed to do so. Therefore, it has failed its own test.
+
+Judge:<br>
+I-I see...
+
+Apollo:<br>
+{{Color|#0070C0|(He's sticking with that ridiculous argument?)}} 
+
+Phoenix:<br>
+Furthermore... ...even if is the Founder's Orb, it can't be awarded to the Defiant Dragons. After all, they were the ones who killed Dr. Buff.
+
+Apollo:<br>
+[[File:SoJ Objection!.png|260px]]
+
+Apollo:<br>
+What are you talking about? That was already proven to be false. There are no grounds for asserting that the Defiant Dragons murdered the doctor!
+
+Phoenix:<br>
+Oh, but I'm afraid there are, Mr. Justice. ...Your Honor. I would like to present new testimony to this court. Testimony that will show that Datz Are'bal did, in fact, kill Dr. Buff!
+
+Apollo:<br>
+What?!
+
+Judge:<br>
+Very well. You may call your witness.
+
+Athena:<br>
+I guess Mr. Wright found another new angle.
+
+Apollo:<br>
+What new testimony could there be this late in the game?
+
+-----
+
+Atishon:<br>
+Fellow citizens! It is I, Paul Atishon, the once and future representative of the people!
+
+Apollo:<br>
+{{Color|#0070C0|(Jeez, not him again.)}} 
+
+Phoenix:<br>
+My client divulged new information to me during the recess. He remembered something he saw, you see -- something crucial to this case.
+
+Apollo:<br>
+{{Color|#0070C0|(How very convenient...)}} 
+
+-----
+
+<center>{{Color|blue|Witness Testimony}}</center>
+<center>{{Color|#E16935|-- Datz's Crime --}}</center>
+
+Atishon:<br>
+It was around 11 at night, and I was out on a mobile meet-and-greet around the village.<br>
+That's when I saw Dr. Buff being murdered from outside his study window!<br>
+Mr. Are'bal snuck up from behind and struck him on the head.<br>
+His weapon of choice: a suitcase.<br>
+A big, strong man like him could easily swing a heavy suitcase into someone's head.<br>
+
+-----
+
+Apollo:<br>
+You saw the murder as it happened?! And you're just telling us now because...?
+
+Atishon:<br>
+Heh heh heh. I saved the best for last. It's a tactic known to all the political greats.
+
+Phoenix:<br>
+The murder weapon was a complete mystery... ...but my client's eyewitness account has finally brought it to light.
+
+Judge:<br>
+According to the autopsy report... ...Dr. Buff was struck in the head by the corner of some object. I suppose that could very well be the corner of a suitcase.
+
+Apollo:<br>
+[[File:SoJ Objection!.png|260px]]
+
+Apollo:<br>
+But eyewitness testimony isn't the same as hard evidence!
+
+Phoenix:<br>
+Oh, I wouldn't worry about that if I were you.
+
+Apollo:<br>
+What's that supposed to mean?
+
+Phoenix:<br>
+We have physical evidence, too. A luminol test revealed... ...the doctor's blood on Mr. Are'bal's suitcase.
+
+Apollo:<br>
+R-Really?! But how does that prove that Mr. Are'bal used it as a weapon?
+
+Phoenix:<br>
+[[File:SoJ Objection!.png|260px]]
+
+Phoenix:<br>
+You should know the answer to that, Mr. Justice. Since you know was well as I that the suitcase is covered in his fingerprints.
+
+Apollo:<br>
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAH! {{Color|#0070C0|(I forgot we'd dusted it right in front of Ema!)}}
+
+Athena:<br>
+The Turnabout Terror strikes again.
+
+Judge:<br>
+Hmm... This is quite convincing testimony and evidence. Nevertheless, you may proceed with your cross-examination, Mr. Justice.
+
+----
+
+<center>{{Color|red|Cross Examination}}</center>
+<center>{{Color|#E16935|-- Datz's Crime --}}</center>
+
+Atishon:<br>
+{{Color|green|It was around 11 at night, and I was out on a mobile meet-and-greet around the village.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Apollo:<br>
+[[File:SoJ Hold it!.png|260px]]
+
+Apollo:<br>
+You were on a so-called "mobile-meet-and-greet" at 11 at night?
+
+Atishon:<br>
+That's right. It's the perfect time because everyone is at home. You should have seen how the villagers' eyes teared up when they heard what I had to say.
+
+Apollo:<br>
+{{Color|#0070C0|(With tears of frustration, no doubt.)}} You weren't riding around in your palanquin?
+
+Atishon:<br>
+That's right. Some village idiot reported me to the police. I've been banned from using it after dark.
+
+Athena:<br>
+No wonder, what with all the noise he makes.
+
+Apollo:<br>
+So, what exactly did you see, then?
+}}
+{{Boxes end}}
+
+Atishon:<br>
+{{Color|green|That's when I saw Dr. Buff being murdered from outside his study window!}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Apollo:<br>
+[[File:SoJ Hold it!.png|260px]]
+
+Apollo:<br>
+Sounds like you witnessed something rather shocking.
+
+Atishon:<br>
+Indeed. I didn't even believe it at first. I mean, a vicious murder, in Kurain?
+
+Apollo:<br>
+There haven't been many murders there, I take it?
+
+Atishon:<br>
+If I'm elected, I promise you that such a terrible tragedy will never happen again! A vote for me is a vote to banish murder forever from our beloved Kurain Village!
+
+Apollo:<br>
+{{Color|#0070C0|(Yeah, good luck with that.)}}
+
+Judge:<br>
+Mr. Atishon-Wimperson, please tell the court what you saw at the scene of the crime.
+}}
+{{Boxes end}}
+
+Atishon:<br>
+{{Color|green|Mr. Are'bal snuck up from behind and struck him on the head.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Apollo:<br>
+[[File:SoJ Hold it!.png|260px]]
+
+Apollo:<br>
+He snuck up from behind? So you're saying the doctor never even realized Mr. Are'bal was there?
+
+Atishon:<br>
+That's right. He was utterly absorbed in a book. 
+
+Apollo:<br>
+...I see. What did you see Mr. Are'bal do next?
+
+Atishon:<br>
+He climbed up the bookshelf ladder and dumped a bunch of books down on the body. I believe he was trying to make it look like an accident. But that idiot didn't realize I could see everything from outside the window.
+
+Apollo:<br>
+{{Color|#0070C0|(One of those statements doesn't feel right.)}} {{Color|green|Your Honor, I believe the witness made an important statement just now about how...}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The crime was clearly visible
+}}
+
+{{NavBox row
+|
+|
+Apollo:<br>
+If the crime was visible through the window, that's earth-shattering testimony!
+
+Judge:<br>
+...Is it? Because to my ears, it sounds like a rather obvious fact.
+
+Apollo:<br>
+...Oh, sorry. I'm good, then.
+
+Judge:<br>
+Hmmm... Very well. Will the witness please continue with his testimony?
+
+''Leads back to cross-examination''
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The doctor was reading a book
+}}
+
+{{NavBox row
+|
+|
+Apollo:<br>
+The doctor was reading a book at the time of the murder...? That's vital testimony!
+
+Judge:<br>
+Very well. The witness will please add that statement to his testimony.
+
+''Adds statement "The doctor was standing in front of the bookshelves, absorbed in a book." if not already added''
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Datz is an idiot
+}}
+
+{{NavBox row
+|
+|
+Apollo:<br>
+The witness said Mr. Are'bal is an idiot. That's a key piece of information!
+
+Datz:<br>
+Don't you jump on the bandwagon, AJ! I'm no idiot, you hear!
+
+Judge:<br>
+Hmm... I fail to see how that is a key piece of information.
+
+Apollo:<br>
+...Yeah, I guess it's not, is it?
+
+Judge:<br>
+Then it seems there is no need to add it into the witness's testimony. So let's get on with it, shall we?
+
+''Leads back to cross-examination''
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+Atishon:<br>
+{{Color|green|The doctor was standing in front of the bookshelves, absorbed in a book.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Apollo:<br>
+[[File:SoJ Hold it!.png|260px]]
+
+Apollo:<br>
+You watched a murderer commit his crime and did nothing to stop it? That doesn't sound like a good way to score points with the voting public.
+
+Atishon:<br>
+I'm a politician, not a superhero! I'm under no obligation to risk life and limb.
+
+Athena:<br>
+He's sure quick to deny his obligations when there's nothing in it for him.
+
+Apollo:<br>
+I'm getting tired of listening to his endless campaigning and flimsy rationalizations.
+
+Phoenix:<br>
+About your testimony, Mr. Atishon-Wimperson... You said Mr. Are'bal struck the doctor from behind when he was absorbed in a book.
+
+Atishon:<br>
+Yes, that's exactly what happened.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Doctor's Reading Glasses
+}}
+
+{{NavBox row
+|
+|
+Apollo:<br>
+[[File:SoJ Objection!.png|260px]]
+
+''Leads to:''<br>
+"The doctor was standing in front of the bookshelves, absorbed in a book, you say?"
+}}
+{{Boxes end}}
+
+Atishon:<br>
+{{Color|green|His weapon of choice: a suitcase.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Apollo:<br>
+[[File:SoJ Hold it!.png|260px]]
+
+Apollo:<br>
+Are you sure?
+
+Atishon:<br>
+Positive. I saw it with my own two eyes.
+
+Apollo:<br>
+Yet, despite your certainty, you kept quiet about it until now?
+
+Atishon:<br>
+No, I was waiting. I knew there would be a perfect chance to talk about it later. Information must always be disclosed in a strategic manner. That is one of the lessons of kingcraft, as taught by the Atishon clan.
+
+Apollo:<br>
+{{Color|#0070C0|(Is there a lesson, by chance, in the Atishon Kingcraft Guidebook on being honest?)}}
+
+Atishon:<br>
+Anyway, I saw Mr. Are'bal commit that heinous crime.
+}}
+{{Boxes end}}
+
+Atishon:<br>
+{{Color|green|A big, strong man like him could easily swing a heavy suitcase into someone's head.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Apollo:<br>
+[[File:SoJ Hold it!.png|260px]]
+
+Apollo:<br> 
+I would have to agree, that suitcase is really heavy. ...Wait a second. How did you know it was so heavy? For all you knew, it could've been empty.
+
+Atishon:<br>
+Gnrk!
+
+Phoenix:<br>
+[[File:SoJ Objection!.png|260px]]
+
+Phoenix:<br>
+My client witnessed the crime in progress. So naturally, he saw Mr. Are'bal straining to lift what was obviously a heavy suitcase. I can't say I'm a fan of you trying to discredit my client by tripping him up, Mr. Justice.
+
+Apollo:<br>
+{{Color|#0070C0|(But I'm just doing what you always do, Mr. Wright!)}}
+}}
+{{Boxes end}}
+
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Before adding statement
+}}
+
+{{NavBox row
+|
+|
+Athena:<br>
+Talk about new testimony. He's totally changed his story.
+
+Apollo:<br>
+If he had really seen the murder taking place, you'd think he'd have said so from the start.
+
+Athena:<br>
+Maybe he had some reason to hide what he really saw?
+
+Apollo:<br>
+{{Color|#0070C0|(If so, that might be our only opening.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = After adding statement
+}}
+
+{{NavBox row
+|
+|
+Athena:<br>
+Dr. Buff was struck from behind while he was absorbed in a book? He must've been really into it.
+
+Apollo:<br>
+Hmm... It doesn't add up.
+
+Athena:<br>
+What doesn't?
+
+Apollo:<br>
+{{Color|#0070C0|(That Paul Atishon is lying. I'm sure of it.)}}
+}}
+{{Boxes end}}
+
+-----
+
+Apollo:<br>
+The doctor was standing in front of the bookshelves, absorbed in a book, you say? I'm sorry, but it seems your testimony is completely unreliable.
+
+Atishon:<br>
+That's quite a bold statement. Well, let's hear you back it up. {{tt|I challenge you to prove that I am anything but one hundred percent reliable.|Changed from [I challenge you to prove that I am anything but 100% reliable.] in the original release}}
+
+Apollo:<br>
+It would be my pleasure. Lately, it seems that the doctor's eyes had gotten so bad, he needed reading glasses. However, his reading glasses were over on his desk. So you see, there's no way he could've been reading a book in front of the bookshelves!
+
+Atishon:<br>
+Hrrrrrrngh!
+
+Apollo:<br>
+I'm sorry, Mr. Atishon-Wimperson, but... ...I'm going to have to ask you to explain this discrepancy to the voting public!
+
+Atishon:<br>
+Ngah, gah gah gah! I-I-I...
+
+Apollo:<br>
+You what?
+
+Atishon:<br>
+I-I'll explain it, you lowly cur! I simply made a mistake, you see. The doctor was actually sitting at his desk when Mr. Are'bal hit him over the head!
+
+Apollo:<br>
+But then the doctor would have been facing him. Surely he would've seen him and tried to run?
+
+Atishon:<br>
+D-Dr. Buff was nodding off! I could tell because he his eyes were closed, and he wasn't moving!
+
+Apollo:<br>
+{{Color|#0070C0|(Sounds more like what you would do.)}} Then how do you explain the back that he was {{Color|#E16935|struck in the back of the head}}? Isn't that something that should be impossible from the front of the desk?
+
+Atishon:<br>
+...Oh, um... About that... H-He... He bowed his head when he nodded off. That's when he was clobbered.
+
+Judge:<br>
+Hmm... So that's what you saw. Well, Mr. Justice, that sounds like a perfectly reasonable explanation to me. {{Color|green|Do you have a problem with the proposal that the doctor was struck while nodding off?}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = No problem
+}}
+
+{{NavBox row
+|
+|
+Apollo:<br>
+No problem here, Your Honor. The doctor was probably dozing, just as the witness said.
+
+Athena:<br>
+N-No, Apollo! Wait! If you accept that, then you might as well admit Datz killed the doctor.
+
+Apollo:<br>
+...Your Honor! I, uh, actually do have a problem with that statement...
+
+Judge:<br>
+Very well. But let's avoid careless answers like that, or I will have a problem with you!
+
+Apollo:<br>
+{{Color|#0070C0|(Guess I blew that one.)}}
+
+Judge:<br>
+Now, as you were saying, Mr. Justice?
+
+''Leads to:''<br>
+"There is a problem. A very big problem."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = A big problem
+}}
+
+{{NavBox row
+|
+|
+''Leads to:''<br>
+"There is a problem. A very big problem."
+}}
+{{Boxes end}}
+
+Apollo:<br>
+There is a problem. A very big problem. The witness's statement doesn't hold up under the slightest bit of scrutiny!
+
+Judge:<br>
+Is that so? Then will you please show this court what evidence you have to justify this?
+
+Apollo:<br>
+Gladly, Your Honor. {{Color|green|This shows the problem with the witness's claim that he saw the doctor nodding off!}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Study Diagram
+}}
+
+{{NavBox row
+|
+|
+Apollo:<br>
+[[File:SoJ Take that!.png|260px]]
+
+''Leads to:''<br>
+"...A diagram of the study?"
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present anything else
+}}
+
+{{NavBox row
+|
+|
+Apollo:<br>
+[[File:SoJ Take that!.png|260px]]
+
+Apollo:<br>
+This shows the glaring problem with the witness's statement!
+
+Atishon:<br>
+...............Zzz...
+
+Apollo:<br>
+See? The witness has passed out from the overwhelming power of my evidence!
+
+Phoenix:<br>
+No, Mr. Justice. Your lackadaisical attempt to refute him put my client to sleep. That's all.
+
+Judge:<br>
+I feel a yawn coming on myself. Perhaps giving you this penalty will wake me up.
+
+Apollo:<br>
+Surely there are better ways to stay awake, Your Honor?
+
+Athena:<br>
+Apollo, think about the relative positions of the witness and doctor again.
+
+Apollo:<br>
+Right. That's where we'll find the contradiction.
+
+Judge:<br>
+Now then, Mr. Justice. See that you avoid these snooze-incusing answers in the future.
+
+''Leads back to:''<br>
+"This shows the problem with the witness's claim that he saw the doctor nodding off!"
+}}
+{{Boxes end}}
+
+Judge:<br>
+...A diagram of the study?
+
+Apollo:<br>
+Mr. Atishon-Wimperson allegedly viewed the murder from... ...here. And the doctor was allegedly nodding off... ...here. But from his vantage point, the bookcase would've blocked the witness's line of sight.
+
+Judge:<br>
+Why, yes, I believe you're right!
+
+Atishon:<br>
+B-B-But...! Arrrgh!
+
+Phoenix:<br>
+[[File:SoJ Objection!.png|260px]]
+
+Phoenix:<br>
+The fact remains, my client knew that the suitcase was the murder weapon. So he definitely had first-hand knowledge of the crime scene!
+
+Apollo:<br>
+I'm afraid I have to agree with you there, Mr. Wright. But then we have to ask ourselves, from what vantage point did he see the murder?
+
+Phoenix:<br>
+What are you insinuating, Mr. Justice?
+
+Apollo:<br>
+From what vantage point could Mr. Atishon-Wimperson have seen the dozing doctor? Once we determine that, I believe we'll finally see the truth behind this incident. {{Color|green|The witness saw the murder from... right here!}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present area between Bookshelf and Coffee Bar
+}}
+
+{{NavBox row
+|
+|
+Apollo:<br>
+[[File:SoJ Take that!.png|260px]]
+
+''Leads to:''<br>
+"You've got to be kidding!"
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present anywhere else
+}}
+
+{{NavBox row
+|
+|
+Apollo:<br>
+[[File:SoJ Take that!.png|260px]]
+
+Phoenix:<br>
+How could he have seen it from there?
+
+Apollo:<br>
+Oh, umm... He just did somehow? I mean, I just feel like it must've been from there.
+
+Athena:<br>
+Um, Apollo? for some reason, I feel like you're wrong.
+
+Judge:<br>
+Hmm... And for some reason, I feel like giving you a penalty.
+
+Apollo:<br>
+{{Color|#0070C0|(So much for that spot.)}}
+
+Athena:<br>
+Hmm... Looking at it in another way... ...where must Mr. Atishon-Wimperson have been standing to see the doctor nodding off?
+
+Apollo:<br>
+Someplace where the bookcase wasn't blocking his view, I guess.
+
+Judge:<br>
+Now then. Will the defense please indicate where the witness saw the murder from?
+
+''Leads back to:''<br>
+"The witness saw the murder from... right here!"
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+You've got to be kidding!
+
+Judge:<br>
+B-But that's--!
+
+Apollo:<br>
+It is indeed. But everything only makes sense if the witness was there in the study.
+
+Athena:<br>
+I-Inside the study? But that's the scene of the crime!
+
+Apollo:<br>
+I know. Mr. Atishon-Wimperson -- the man who claims to be a witness to the murder... ...was most certainly in that very room.
+
+Athena:<br>
+A-Apollo, are you suggesting...?
+
+Apollo:<br>
+Mr. Atishon-Wimperson! Weren't YOU the one who actually swung that suitcase?
+
+Atishon:<br>
+Gaaaaaaaaaaah!
+
+Phoenix:<br>
+[[File:SoJ Objection!.png|260px]]
+
+Phoenix:<br>
+What you're proposing is ludicrous! My client is a small, thin man, whereas Mr. Are'bal had the musculature to pull it off.
+
+Apollo:<br>
+......... {{Color|#0070C0|(He has a point... I gave up trying to lift that thing after one go.)}}
+
+Atishon:<br>
+That's right. He's the only one who could've lifted such a heavy object. Now do you understand? The rebel Datz Are'bal is the doctor's killer!
+
+Athena:<br>
+As long as the suitcase is the murder weapon, the suspicion falls entirely on Datz. You'll have to poke a hole in Mr. Wright's argument somehow, Apollo.
+
+Apollo:<br>
+Oh, I will. And with his own technique, no less. If Mr. Atishon-Wimperson couldn't swing the suitcase around... ...we'll just have to consider another way he could've used it as a murder weapon instead. I'm going to turn this case on its head, Mr. Wright, just like you taught me.
+
+Phoenix:<br>
+...You talk big, Mr. Justice, but do you have what it takes?
+
+Judge:<br>
+Well, this should be interesting...
+
+Apollo::<br>
+Mr. Atishon-Wimperson's testimony has been filled with one inaccuracy after another. First he stated Dr. Buff was in front of the bookshelves. Now he claims that the doctor was sitting at his desk. So where was the victim REALLY when he was killed? Also, where was his killer, and how was the murder weapon REALLY used?
+
+Judge:<br>
+So the important thing here is the position of the victim and killer related to each other?
+
+Apollo:<br>
+Yes, Your Honor. If they were {{Color|#E16935|positioned a certain way}}... ...it would be possible to use the suitcase as a weapon without lifting a finger.
+
+Phoenix:<br>
+You can't mean...!
+
+Apollo:<br>
+I would ask the court to recall the study's layout. It's quite distinctive, as you can see. Now, if Dr. Buff were sitting in a certain spot, and his killer was at a certain other spot... ...the suitcase would become a weapon ANYONE could use!
+
+Judge:<br>
+Hmm... Very well, Mr. Justice. {{Color|green|Where was Dr. Buff's killer at the time of the crime?}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present balcony west of Coffee Bar
+}}
+
+{{NavBox row
+|
+|
+Apollo:<br>
+[[File:SoJ Take that!.png|260px]]
+
+''Leads to:''<br>
+"Th-There...?!"
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present anywhere else
+}}
+
+{{NavBox row
+|
+|
+Apollo:<br>
+[[File:SoJ Take that!.png|260px]]
+
+Judge:<br>
+How could the murder have been committed from there?
+
+Phoenix:<br>
+Yes, I would love to see a demonstration.
+
+Apollo:<br>
+...Um, well... I can't from here.
+
+Judge:<br>
+Well, I have a demonstration for you from here... on how to give a penalty.
+
+Apollo:<br>
+{{Color|#0070C0|(So much for that spot.)}}
+
+Athena:<br>
+If the killer didn't swing the suit case, there aren't many other ways to use it as a weapon.
+
+Apollo:<br>
+I know. And there aren't that many places to use it from, either.
+
+Judge:<br>
+Now then. I hope the defense is ready to try again.
+
+''Leads back to:''<br>
+"Where was Dr. Buff's killer at the time of the crime?"
+}}
+{{Boxes end}}
+
+Judge:<br>
+Th-There...?!
+
+Phoenix:<br>
+Oh... That's...
+
+Apollo:<br> 
+This should wrap things up nice and pretty for you, Mr. Wright. I would ask the court to recall the study's layout. But this time, instead of thinking in two dimensions... ...let's think in {{Color|#E16935|three}}. Only then can we clearly see the killer's method at work. The killer didn't have to swing the suitcase. ...If he used {{Color|#E16935|gravity}} to his advantage, that is. That's right. It was the plaintiff -- one Paul Atishon-Wimperson -- who used the suitcase. He pushed it from the second floor... ...and sent it hurtling down onto Dr. Buff, who was sitting at the coffee bar!
+
+Atishon:<br>
+Yaaaaaaargh!
+
+Apollo:<br> 
+That psychology book had been at the coffee bar, no doubt. The doctor must have set it down there after he'd finished reading it, or the like. But his blood got on it, which is why the killer thought to hide it in that mountain of books!
+
+Phoenix:<br>
+[[File:SoJ Objection!.png|260px]]
+
+Phoenix:<br>
+That's quite an entertaining theory you have there, Mr. Justice. But there's no evidence that the murder took place at the coffee bar.
+
+Apollo:<br>
+......... {{Color|#0070C0|(I'm not so sure about that, Mr. Wright. I'd say that evidence of the murder occurring at the coffee bar...)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Exists
+}}
+
+{{NavBox row
+|
+|
+''Leads to:''<br>
+"The evidence does exist, and I'm going to show you."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Does not exist
+}}
+
+{{NavBox row
+|
+|
+Apollo:<br>
+Obviously, there is none!
+
+Phoenix:<br>
+Just as I thought. So, if the coffee bar isn't where the doctor was killed... ...the defense's little theory fails to bear fruit.
+
+Judge:<br>
+Hmm... Mr. Wright is correct, of course.
+
+Apollo:<br>
+Urk! ...Umm...
+
+Athena:<br>
+Don't just stand there, Apollo! If you don't do something quick, we're going to lose both the orb AND the creep, together!
+
+Apollo:<br>
+I'm thinking... I'm thinking... Oh! {{Color|#0070C0|(Wait a second... There IS a piece of evidence that proves the doctor was killed at the coffee bar!)}}
+
+Phoenix:<br>
+So, such evidence never existed in the first place, did it?
+
+''Leads to:''<br>
+"The evidence does exist, and I'm going to show you."
+}}
+{{Boxes end}}
+
+Apollo:<br>
+The evidence does exist, and I'm going to show you.
+
+Phoenix:<br>
+Y-You are?
+
+Apollo:<br>
+{{Color|green|This, right here, is proof that the murder took place at the coffee bar.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present stained book
+}}
+
+{{NavBox row
+|
+|
+Apollo:<br>
+[[File:SoJ Take that!.png|260px]]
+
+''Leads to:''<br>
+"This brown stain was determined to be coffee."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present anything else
+}}
+
+{{NavBox row
+|
+|
+Apollo:<br>
+[[File:SoJ Take that!.png|260px]]
+
+Judge:<br>
+Hmm... I don't understand how that could be proof of anything.
+
+Apollo:<br>
+You don't, Your Honor? Well, I believe Mr. Wright understands perfectly.
+
+Phoenix:<br>
+All I know is, it's perfectly clear you don't understand what you're talking about.
+
+Judge:<br>
+Now that is something I can understand.
+
+Apollo:<br>
+{{Color|#0070C0|(Me too... Oww.)}}
+
+Athena:<br>
+Apollo, let's take another look at that crime scene photo. Maybe there's something in it related to the coffee bar.
+
+Apollo:<br>
+I've got it this time!
+
+''Leads back to:''<br>
+"This, right here, is proof that the murder took place at the coffee bar."
+}}
+{{Boxes end}}
+
+Apollo:<br>
+This brown stain was determined to be coffee. What's more, it was still a bit damp when we saw it yesterday morning.
+
+Phoenix:<br>
+Ah!
+
+Apollo:<br>
+One look at this book speaks volumes, I'm afraid, Mr. Wright. It tells us the doctor was having a cup of coffee at the coffee bar. That's when the suitcase came hurtling down, striking him on the head... ...causing both his blood and his coffee to spatter onto it!
+
+Phoenix:<br>
+Ack!
+
+Atishon:<br>
+Aaaaaaagh!
+
+Apollo:<br>
+Well, Mr. Atishon-Wimperson?!
+
+Atishon:<br>
+.........Wh-Wh-Wh-Wh-Wh... What motive could I have possibly had to kill Dr. Buff?!
+
+Apollo:<br>
+{{Color|#0070C0|(And there it is. That final excuse cornered killers are so fond of.)}} Well, the doctor never returned your "crystal" to you, did he? Instead, he hid it in the cave ruins. 
+
+Atishon:<br>
+Nngh...
+
+Apollo:<br>
+Telling him that the Defiant Dragons were a dangerous bunch was a huge blunder. All it did was make him hide the orb. Your lie came back to bite you in the end.
+
+Atishon:<br>
+Uhhh...
+
+Apollo:<br>
+Even worse, the doctor saw the news reports, so he knew the relic was the Founder's Orb. Being the conscientious researcher he was, he knew he had to return it to its rightful place... ...and that meant keeping it out of your hands.
+
+Atishon:<br>
+Aaaaaaaaaaaaah...
+
+Apollo:<br>
+You were so angry that he refused to return the relic to you... ...that you killed him with your own hands. Isn't that right, Mr. Atishon-Wimperson?
+
+Atishon:<br>
+Arrrrrraaaaaagh! .........I-I-I... Th-That is...
+
+Phoenix:<br>
+[[File:SoJ Hold it!.png|260px]]
+
+Phoenix:<br>
+...A-Apollo! Don't! Please don't accuse my client of murder!
+
+Apollo:<br>
+.........Huh? What do you mean, "don't accuse him"? Why would you even say that, Mr. Wright?
+
+Phoenix:<br>
+...Er, what I meant was, um... He's a promising politician with a bright future ahead of him. It's in our nation's best interests to avoid burdening him with the taint of scandal.
+
+Apollo:<br>
+Say what?
+
+Atishon:<br>
+Wright! You'd better do something to change the current courtroom climate... ...or I'll be charged with murder! And you know what will happen to her if that happens.
+
+Phoenix:<br>
+...Arngh!
+
+Apollo:<br>
+{{Color|#0070C0|(What's he talking about? Well, I can ponder that later. For now...)}} Mr. Wright, you can't possibly believe that Mr. Are'bal is the killer. Are you really going to send an innocent man to prison? I thought you were better than that.
+
+Phoenix:<br>
+Uhhh... Ummm... 
+
+Apollo:<br>
+Well, Mr. Wright? Answer me!
+
+Phoenix:<br>
+Errr... Ummm... UUHWOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOH!
+
+Apollo:<br>
+M-M-Mr. Wright? ...What in the world's going on here?
+
+Athena:<br>
+.........
+
+Apollo:<br>
+...If you won't say anything, then...! Mr. Atishon-Wimperson, the defense hereby accuses you of--
+
+Athena:<br>
+[[File:SoJ Hold it!.png|260px]]
+
+Athena:<br>
+A-Apollo! Wait!
+
+Apollo:<br>
+Not you, too, Athena!
+
+Athena:<br>
+Umm... It's just, uhhh... I wasn't sure whether I should say anything, but... ...during that last recess, when I went to check on Mr. Wright... ...I overheard something I shouldn't have.
+
+-----
+
+Phoenix:<br>
+I trust Maya is unharmed.
+
+Atishon:<br>
+I can't really say. But just remember... If I'm arrested or fail to obtain the treasure... ...there will be consequences. {{Color|#E16935|Consequences of the worst kind}}, if you catch my drift.
+
+Phoenix:<br>
+Augh!
+
+Atishon:<br>
+Relax. All you have to do is ensure I get my hands on that relic. I must deliver it to my {{Color|#E16935|benefactor}} at all costs.
+
+Phoenix:<br>
+What do they want that relic for anyway?
+
+Atishon:<br>
+Heh heh heh. It's something to do with an old legend. My patron seeks the great power said to be granted to whoever solves its secret.
+
+-----
+
+Apollo:<br>
+....Maya? As in Maya Fey?
+
+Athena:<br>
+Yes, the boss's legendary former assistant. 
+
+Apollo:<br>
+Ms. Fey's {{Color|#E16935|being held hostage}}?
+
+Athena:<br>
+So it seems.
+
+Apollo:<br>
+Why didn't you tell me as soon as you heard this?
+
+Athena:<br>
+Sorry. It's just, Mr. Wright spotted me before I could slip away... ...and made me promise not to tell you. He said it would make things more difficult if you found out.
+
+Apollo:<br>
+Arngh! As if things weren't already hard enough! {{Color|#0070C0|(So that's why Mr. Wright was acting so strange. I had no idea. This must've been excruciating for him. Think, Justice... There's got to be something you can do!)}}
+
+Judge:<br>
+Mr. Justice, about that last statement of yours... I believe you were in the middle of accusing the plaintiff of murdering Dr. Buff... Would you care to continue?
+
+Apollo:<br>
+Ack! I-I...
+
+Phoenix:<br>
+Nngh... I'm sorry, Apollo... I'm really, really sorry.
+
+Judge:<br>
+What's gotten into you two?
+
+Apollo:<br>
+......... {{Color|#0070C0|(If I accuse that slimebag, I put Ms. Fey's life in jeopardy.)}}
+
+Atishon:<br>
+Heh heh heh. It seems you've finally caught on. I'm far too important to be accused of murder. After all, our nation's future rests squarely on my shoulders. 
+
+Apollo:<br>
+{{Color|#0070C0|(Nnrgh... Either I give up, or...)}}
+
+Atishon:<br>
+Once I present the crystal to my patron, my victory is assured! Then one day, I'll become president -- and then, king! I'll have every politician at my command! Now, retract your accusation!
+
+Apollo:<br>
+Arrrrrrnnngh! {{Color|#0070C0|(I can't kowtow to him, but... but...)}} The defense would... It would like to retract... the previous accusati--
+
+???:<br>
+[[File:English- Objection! (Animated) (Transparent).gif|300px]]
+
+Dhurke:<br>
+...Apollo.
+
+Apollo:<br>
+Dh-Dhurke?
+
+Dhurke:<br>
+I don't know what's going on here... ...but a lawyer should never look the way you do right now... ...with "defeat" and "resignation" written all over your face.
+
+Apollo:<br>
+!
+
+<center>.........A dragon never yields.</center>
+
+
+Dhurke:<br>
+Even when wounded, a dragon bites down hard, and never lets go till its dying breath. It glares, it roars, and it latches its jaws firmly onto its prey till the bitter end. That's what lawyers do to get to the truth!
+
+Apollo:<br>
+...Dhurke. {{Color|#0070C0|(A dragon never yields... ...He's right. It's all over if I give up now! If Mr. Wright's hands are tied, it's up to me to do what must be done! He's saved my neck so many times. Now... it's my turn to save his!)}} ...Dhurke, thanks for that wake up call.
+
+Dhurke:<br>
+Heh, now that's the face of a lawyer you've got there, son.
+
+Apollo:<br>
+{{Color|#0070C0|(Where there's a will, there's a way. And I'm going to find the way to save Ms. Fey AND see that justice is served!)}}
+
+-----
+
+Apollo:<br>
+That scumbag is holding Ms. Fey hostage to ensure he gets the orb for his patron. And it seems said patron believes in the orb's legend. Thing is, the founder DID appear when the orb was exposed to fire, as the legend said. {{Color|green|If the legend is true, then we've already solved the riddle, right?}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Yes, we have
+}}
+
+{{NavBox row
+|
+|
+Apollo:<br>
+Yes, we've definitely solved the riddle! ...And yet... ...we still don't understand what the part about "bestowing power" is talking about. I need to rethink this!
+
+''Leads back to:''<br>
+"If the legend is true, then we've already solved the riddle, right?"
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = No, not yet
+}}
+
+{{NavBox row
+|
+|
+''Leads to:''<br>
+"We have not solved the riddle yet"
+}}
+{{Boxes end}}
+
+<center>'''We have not solved the riddle yet'''</center>
+
+
+Apollo:<br>
+The legend says that the founder will bestow great spiritual power when she returns. But if that's true, it means we haven't solved the whole riddle yet. But how can that be? Are we missing something? ...Wait, maybe... Maybe the part about the founder returning should be taken literally. {{Color|green|But how would it be possible for a dead person to return to the world of the living?}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Cloning
+}}
+
+{{NavBox row
+|
+|
+Apollo:<br>
+Oh, I know! Cloning technology! I bet some of the founder's DNA is hidden somewhere in the orb. ...Argh, what am I talking about? They didn't know about DNA and cloning back then. I'd better think of something else.
+
+''Leads back to:''<br>
+"But how would it be possible for a dead person to return to the world of the living?"
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Channeling
+}}
+
+{{NavBox row
+|
+|
+''Leads to:''<br>
+"The founder can return though channeling"
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Time travel
+}}
+
+{{NavBox row
+|
+|
+Apollo:<br>
+Oh, I know! Time travel! We could go back to the past and bring the founder here to the present. ...Wait, what am I saying? Maybe I should cut back on the sci-fi movies. I'd better think of something else.
+
+''Leads back to:''<br>
+"But how would it be possible for a dead person to return to the world of the living?"
+}}
+{{Boxes end}}
+
+<center>'''The founder can return though channeling'''</center>
+
+
+Apollo:<br>
+Oh, I know! There IS a way for the dead to return -- spirit channeling! Of course, you'd have to know what the founder looks like first... ...but the orb has revealed her face to us, so what if it's a sign that we should channel her? {{Color|green|Given the facts, in order to solve the riddle and receive the founder's power, I'd need...}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = A spirit medium
+}}
+
+{{NavBox row
+|
+|
+''Leads to:''<br>
+"A MEDIUM IS NEEDED TO OBTAIN THE POWER"
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = To practice channeling
+}}
+
+{{NavBox row
+|
+|
+Apollo:<br>
+All I have to do is train as a spirit medium, so I can channel spirits myself! ...Wait, it can't be that easy. And if I ever did become a medium, I wouldn't need the founder's power anymore anyway.
+
+''Leads back to:''<br>
+"Given the facts, in order to solve the riddle and receive the founder's power, I'd need..."
+}}
+{{Boxes end}}
+
+<center>'''A MEDIUM IS NEEDED TO OBTAIN THE POWER'''</center>
+
+
+Apollo:<br>
+The ability of a medium to channel spirits is the final key to unlocking the orb's secret. That means Mr. Atishon-Wimperson's patron will need one, too. And once that slimy politician realizes that, he won't be able to lay a finger on Ms. Fey!
+
+-----
+
+Apollo:<br>
+Everything is going to be okay, Mr. Wright. Because Mr. Paul Atishon-Wimperson can't afford to harm a hair on Ms. Fey's head.
+
+Phoenix:<br>
+............Huh?
+
+Apollo:<br>
+Mr. Atishon-Wimperson! It seems you've chosen the wrong person to take hostage.
+
+Atishon:<br>
+Wh-What do you mean?
+
+Apollo:<br>
+Your patron seeks to solve the orb's riddle... ...and thereby receive great spiritual power. However, only Maya Fey can truly give them what they really want.
+
+Phoenix:<br>
+She can?
+
+Atishon:<br>
+What do you mean, "only Maya Fey"?
+
+Apollo:<br>
+Think about what the {{Color|#E16935|return of the founder}} really means. We should have considered it more literally. After all, the orb was made in the Kingdom of Khura'in -- the birthplace of spirit mediums.
+
+Phoenix:<br>
+...Ahh, I think I see now. You need to know what the deceased looks like in order to channel them. But in Khura'inism, depicting the face of the founder is taboo. However, her true face was hidden in the orb. So maybe the orb is telling us... to try channeling the founder.
+
+Apollo:<br>
+Exactly. Through a spirit medium, the founder can quite literally return. And if the legend is true... ...the founder just might bestow spiritual power on someone when she does.
+
+Phoenix:<br>
+It's like when Pearls imbued my magatama with spiritual power. If a human could be imbued with such power in a similar manner...
+
+Dhurke:<br>
+It is said the founder possesses immense spiritual power. Such a great feat would not necessarily be beyond her-- W-Wait a second! Th-Then the legend is true?!
+
+Apollo:<br>
+Do you understand now, Mr. Atishon-Wimperson? You are holding hostage the final key to unlocking the orb's secret. And if anything were to happen to her, the riddle would remain unsolved, forever!
+
+Atishon:<br>
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAH!
+
+Atishon:<br>
+[[File:SoJ Hold it!.png|260px]]
+
+Atishon:<br>
+Th-Th-There's always Pearl Fey! I could simply ask her to help! If she wants money, I have plenty to offer!
+
+Apollo:<br>
+She's not the kind of person to be tempted by material gain. And she certainly wouldn't help you if anything were to happen to her cousin.
+
+Atishon:<br>
+Urhgk.
+
+Apollo:<br>
+Or maybe you'd like to go ask the queen of Khura'in to channel the founder for you.
+
+Phoenix:<br>
+He could, but he'd probably get executed for requesting such a thing.
+
+Apollo:<br>
+...It's over. Now, confess! You killed Dr. Buff, didn't you?
+
+Atishon:<br>
+Ack! Hrrrrrrrrrrrrrngh! It wasn't supposed to end this way!
+
+Judge:<br>
+Mr. Atishon-Wimperson. Are you admitting to committing the crime?
+
+Atishon:<br>
+Errr... Um, I-I-I... You're my lawyer, Wright! Do something!
+
+Phoenix:<br>
+It's true that I'm your lawyer. And as such, it's my job to defend you. ...However, defending my client isn't the only job a lawyer has. There's something else that's equally as important. And that is finding the truth. 
+
+Atishon:<br>
+Wh-What?
+
+Phoenix<br>
+Mr. Atishon-Wimperson, you have sought to twist the truth in the dirtiest of ways. I was complicit in your hostage-taking, but in a way, I was being held hostage, too. Even so, there's still time for me to make things right. And I owe it all to you, Apollo.
+
+Apollo:<br>
+! {{Color|#0070C0|(Mr. Wright...)}}
+
+Phoenix:<br>
+I can't allow a murderer to walk away scot-free! Therefore, Mr. Atishon-Wimperson, I must resign as your attorney.
+
+Atishon:<br>
+No no no no noooo! D-Does this mean... I'm under arrest? NOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO! ........................ ............... .................................... ........................
+
+Apollo:<br>
+...Well?
+
+Atishon:<br>
+...I've nothing to confess.
+
+Apollo:<br>
+What?!
+
+Atishon:<br>
+I said, I've nothing to confess! I don't and I won't, especially not to a plebeian like you!
+
+Apollo:<br>
+{{Color|#0070C0|(This guy doesn't know when to give up.)}}
+
+Atishon:<br>
+Besides, there's no truth to these allegations! I mean, look at the suitcase. You won't find a single print of mine on it!
+
+Apollo:<br>
+All that means is that you wiped them off, taking care to only leave Mr. Are'bal's.
+
+Atishon:<br>
+Heh heh heh. As many a great politician has said before me: no comment.
+
+Phoenix:<br>
+In that case, try switching things up, Apollo. Look at the situation from a different angle. Is there really nothing that points to the suitcase being dropped from up above?
+
+Apollo:<br>
+Hmmm... Evidence that points to the suitcase being dropped from the second floor...
+
+Athena:<br>
+Hmm... If the killer pushed the suitcase from the second floor hallway over the coffee bar... ...that would place him right around here.
+
+Apollo:<br>
+Ah! Maybe... Just maybe...!
+
+Phoenix:<br>
+Thought of something, Apollo?
+
+Apollo:<br>
+{{Color|green|I believe this piece of evidence to be connected to the dropping of the suitcase.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Armie's Statement
+}}
+
+{{NavBox row
+|
+|
+Apollo:<br>
+[[File:SoJ Take that!.png|260px]]
+
+''Leads to:''<br>
+"That... appears to be a statement. But how is that related to this case?"
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present anything else
+}}
+
+{{NavBox row
+|
+|
+Apollo:<br>
+[[File:SoJ Take that!.png|260px]]
+
+Atishon:<br>
+Wh-What is that?!
+
+Phoenix:<br>
+Apollo, I don't see how that could possibly be related.
+
+Atishon:<br>
+...Oh, it's not? Tsk, I just wasted a perfectly good reaction! Your Honor! Penalize this pernicious peon!
+
+Judge:<br>
+Hmm.. Yes, well, we all must be held accountable for our words and actions.
+
+Apollo:<br>
+{{Color|#0070C0|(What do you think I'm trying to do with Mr. Atishon-Wimperson, Your Honor?!)}}
+
+Athena:<br>
+So the killer dropped the suitcase from above the coffee bar.
+
+Apollo:<br>
+Right. Let's look again to see if we have any evidence related to that event.
+
+Phoenix:<br>
+Come on, Apollo. I'm counting on you.
+
+''Leads back to:''<br>
+"I believe this piece of evidence to be connected to the dropping of the suitcase."
+}}
+{{Boxes end}}
+
+Judge:<br>
+That... appears to be a statement. But how is that related to this case?
+
+Apollo:<br>
+On the night of the murder, Your Honor, Miss Armie Buff physically left her room. That's when she saw the doctor burning the orb, and subsequently passed out. ...Right above the coffee bar. But with her there in her wheelchair... ...the killer wouldn't have been able to drop the suitcase down onto the doctor.
+
+Phoenix:<br>
+Good point!
+
+Apollo:<br>
+However, according to Sarge... ...she woke up just as someone was trying to move her in her wheelchair.
+
+Phoenix:<br>
+Ah!
+
+-----
+
+Armie:<br>
+...someone was pushing my wheelchair.
+
+Apollo:<br>
+What?!
+
+Armie:<br>
+I was so scared, I beat a hasty retreat -- as fast as my wheels could take me!
+
+----
+
+Apollo:<br>
+She must've been in the killer's way and had to be moved. Isn't that right, Mr. Atishon-Wimperson?
+
+Atishon:<br>
+...Agrk!
+
+Phoenix:<br>
+And if the killer had pushed the wheelchair with his bare hands... ...we may yet find the conclusive evidence we need.
+
+Apollo:<br> 
+Exactly. Fortunately for us, that evidence slipped right through the killer's fingers. If only he'd been able to hold on to it just a little tighter. But now, he is neither able to discard nor alter it.
+
+Phoenix:<br>
+Honestly, that piece of evidence wasn't even supposed to be here in this courtroom today. And yet... it looks like sometimes, things DO get better.
+
+Atishon:<br>
+Unngh! B-B-B-B-But...! Th-This... This wasn't supposed to happen!
+
+Apollo:<br>
+No? Well, too bad. Because the evidence that sped away from you that night... ...has come back to haunt you! Right here at this very trial!
+
+Atishon:<br>
+ARGH! UHWAHHHHHHHHHHHHHHHH!!!
+
+Apollo:<br>
+{{Color|green|Your Honor! The defense's final piece of evidence is on this person!}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Armie Buff profile
+}}
+
+{{NavBox row
+|
+|
+Apollo:<br>
+[[File:SoJ Take that!.png|260px]]
+
+''Leads to:''<br>
+"Th-That's...!"
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present anyone else
+}}
+
+{{NavBox row
+|
+|
+Apollo:<br>
+[[File:SoJ Take that!.png|260px]]
+
+Phoenix:<br>
+...Apollo?
+
+Apollo:<br>
+Yes, Mr. Wright?
+
+Athena:<br>
+Umm, I think he's saying that that doesn't jive with anything you've said so far.
+
+Judge:<br>
+It seems Ms. Cykes is the more sensible of you two.
+
+Apollo:<br>
+{{Color|#0070C0|(Ugh... No need to compare the two of us...)}}
+
+Phoenix:<br>
+What did the killer have to move in order to drop the suitcase? Consider that, and the rest should follow.
+
+Apollo:<br>
+Okay, I'll get it for sure this time!
+
+''Leads back to:''<br>
+"Your Honor! The defense's final piece of evidence is on this person!"
+}}
+{{Boxes end}}
+
+Atishon:<br>
+Th-That's...!
+
+Apollo:<br>
+On the night of the murder, Sarge passed out... ...only to come to and find that someone was pushing her wheelchair. That's when she fled back into her room.
+
+Phoenix:<br>
+She didn't physically see a single soul after that... Not until Athena drew her out through that therapy session, that is.
+
+Apollo:<br>
+{{tt|While the killer was able to wipe the prints on the suitcase off...|Changed from [While the killer was able to wipe the prints on the suitcase...] in the original release}} ...the same can't be said for the prints that got away.
+
+Atishon:<br>
+Ah. Ah. M-My fellow Kurainians...
+
+Apollo:<br>
+Well, Mr. Paul Atishon-Wimperson? Try to explain your way out of this one! The podium is all yours!
+
+Atishon:<br>
+Ah. Ah. P-Paul Atishon, savior of Kurain... I-I... I am not a crook... I... My political career...! It can't end like this! I-I'm destined for great things! Something's wrong... This isn't real! It's a dream! No, a nightmare! Ooooooooooooh. Huh? What? ...Wait? ...Really? Ah!
+
+<center>'''Election Results<br>WINNER'''</center>
+
+
+Atishon:<br>
+Ahhhhhh! Whoa, no waaaaaaaaay!!! BANZAI! BANZAI! BANZAI! BANZAI!!!
+
+<center>'''Breaking News<br>Paul Atishon arrested on murder charges and stripped of his electoral win.'''</center>
+
+
+Atishon:<br>
+...Wait, what? ...............No, please. Wait. Don't go! No... No... Please...Whoa! Grandpaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaah! ........................
+
+-----
+
+Judge:<br>
+M-Mr. Atishon-Wimperson? Are you all right? ...B-Bailiff! Get him to the first-aid station, on the double!
+
+-----
+
+Judge:<br>
+Well, this was yet another unexpected turn of events. In light of everything that's been revealed, it seems that this relic is indeed the Founder's Orb. And it seems Mr. Paul Atishon-Wimperson can be considered a suspect in Dr. Buff's murder.
+
+Phoenix:<br>
+Apollo, I want to thank you for everything.
+
+Apollo:<br>
+!
+
+Phoenix:<br>
+Thanks to you, I didn't have to keep bending the truth. I don't know what I would've done without you.
+
+Apollo:<br>
+Er, don't mention it, ha ha ha...
+
+Athena:<br>
+You were amazing today, Apollo!
+
+Apollo:<br>
+{{Color|#0070C0|(Well, I couldn't have done it without Dhurke.)}}
+
+-----
+
+<center>.........A dragon never yields.</center>
+
+
+Dhurke:<br>
+Even when wounded, a dragon bites down hard, and never lets go till its dying breath. It glares, it roars, and it latches its jaws firmly onto its prey till the bitter end. That's what lawyers do to get the truth!
+
+-----
+
+Apollo:<br>
+{{Color|#0070C0|(A dragon never yields... Every lawyer should take that to heart.)}}
+
+Judge:<br>
+As it seems both sides have no further objections... ...would Dhurke Sahdmadhi please take the stand?
+
+Dhurke:<br>
+..........
+
+Judge:<br>
+This court awards the orb to the Defiant Dragons per the stated transfer agreement. Should the Kingdom of Khura'in claim ownership... ...the matter may have to be deliberated in court all over again. I just hope, or shall I say pray, that I'm not the judge presiding over that one!
+
+Dhurke:<br>
+Hah-ha ha ha ha ha! Indeed! A trial like that might spark an international incident. Still, there are bigger and more momentous things astir in the air!
+
+Apollo:<br>
+{{Color|#0070C0|(The revolution... Dhurke's really serious about this.)}}
+
+Judge:<br>
+This court is adjourned!
+
+-----
+
+<center>{{Color|green|May 17<br>District Court - Defendant Lobby No. 3}}</center>
+
+
+Dhurke:<br>
+Nice work, son! We've finally broken through the last obstacle on the road to revolution!
+
+Apollo:<br>
+Revolution... It just doesn't seem real.
+
+Dhurke:<br>
+Yes, well, to think you actually defeated the Fighting Phoenix... All I can say is, that's my boy! Hah-ha ha ha ha ha!
+
+Apollo:<br>
+{{Color|#0070C0|(Well, Mr. Wright did have his hands tied. Who knows if I'd have won if he'd been able to fight me head-on.)}}
+
+Athena:<br>
+I see it more like you saved Mr. Wright.
+
+Apollo:<br>
+...Saved him?
+
+Athena:<br>
+Yeah, remember what he said? He didn't have to bend the truth anymore, and it was all thanks to you!
+
+Apollo:<br>
+I don't know about that. {{Color|#0070C0|(Still, I guess it IS kinda nice to be appreciated.)}}
+
+Trucy:<br>
+...Um, Mr. Dhurke? Now that the Holy Mother's face has been revealed... ...are you going to have a spirit medium try channeling her? I, for one, would love to see the return of the legendary founder!
+
+Apollo:<br>
+Yeah, just think about it. Being able to speak to someone right out of the history books...
+
+Dhurke:<br>
+Unfortunately, it's not that easy. 
+
+Apollo:<br>
+What? Why?
+
+Dhurke:<br>
+A face isn't enough. You also need the true name of the one you're attempting to channel.
+
+Apollo:<br>
+Oh, right. Pearl mentioned something like that.
+
+Dhurke:<br>
+And the founder's name is only known to {{Color|#E16935|the priestess who's been crowned queen}}. In short, the only living person who knows it is the current queen of Khura'in, Ga'ran.
+
+Apollo:<br>
+Oh, so without her help, we won't be seeing the founder anytime soon?
+
+Trucy:<br>
+Tsk, that's no fun.
+
+{{Color|#0070C0|Founder's Orb updated in the Court Record.}}
+
+Apollo:<br>
+So, Dhurke, what will you do now?
+
+Dhurke:<br>
+First, I'll start by tracing the route by which the orb came into Dr. Buff's hands.
+
+Apollo:<br>
+Since we now know it was Paul Atishon that asked the doctor to study it... ...isn't he the one who stole it?
+
+Dhurke:<br>
+No, a political nobody like him couldn't get anywhere near the orb, let alone steal it. He must've had inside help. My money is on someone connected to the royal family.
+
+Apollo:<br>
+Oh, right. You said something to that effect back in the cave.
+
+Dhurke:<br>
+Whoever it may be, we need to expose their dirty scheme to the light of day.
+
+Apollo:<br>
+Well, I'm sure Mr. Wright has plenty of information, courtesy of his dirty client. He might be able to shed some light on this.
+
+???:<br>
+Private Justice! 
+
+Sarge:<br>
+That was fine work you did at the trial today! You did your sergeant proud!
+
+Apollo:<br> 
+Back at you, Sarge! It took real courage to leave your room like that.
+
+Armie:<br>
+It's all thanks to you and Corpswoman Cykes. With my siege defense over, I can finally sally forth. 
+
+Sarge:<br>
+But the battle's only just begun! One for me, and me alone, to fight!
+
+Athena:<br>
+To lose your mother, and then your father... What a terrible thing to endure.
+
+Apollo:<br>
+Yeah... {{Color|#0070C0|(And being wheelchair-bound doesn't help.)}}
+
+Armie:<br>
+...Private Justice! I've been thinking... It's about time I stood on my own two feet. After all, I no longer have Papa to coddle me!
+
+Apollo:<br>
+Huh? I'm afraid I don't follow.
+
+Armie:<br>
+...Take a good look, soldier. This is one small step for man... ...and one giant leap for me! ......... Hold my drone for me, would you, Private Justice?
+
+Apollo:<br>
+Y-Yes, sir. {{Color|#0070C0|(What she is up to?)}}
+
+-----
+
+Armie:<br>
+.........Hrgh! Wh-Whoa...
+
+-----
+
+Apollo:<br>
+Sh-Sh-She's... standing?!
+
+Dhurke:<br>
+Wh-What's this?! Sarge! You mean your legs... They're...?!
+
+Armie:<br>
+The doctor told me that I was ready to walk again months ago. But if I admitted I could walk, I knew I would have to leave the house. So I... I faked it. 
+
+Apollo:<br>
+{{Color|#0070C0|(Makes sense, but...)}}
+
+Armie:<br>
+I kept pretending I couldn't walk. But I know Papa is watching over me now, and I'd hate to disappoint him. So, from this day forth, I'm going to march forward on my own two feet!
+
+Apollo:<br>
+{{Color|#0070C0|(What a brave kid, trying to move forward like this. But it must be so hard this soon after her father's death.)}}
+
+Dhurke:<br>
+Don't you ever stop. You just keep on walking... comrade. Stay brave, because there will be days when you want to stop... ...but I have faith you'll find a way to muster the strength to push through them.
+
+Apollo:<br>
+Yeah, you can do it.
+
+Trucy:<br>
+Hey, Daddy's back!
+
+Phoenix:<br>
+..................
+
+Apollo:<br>
+Mr. Wright! {{Color|#0070C0|(What's that look on his face for?)}}
+
+Phoenix:<br>
+Oh, Apollo!
+
+Apollo:<br>
+Um, is everything all right with Ms. Fey?
+
+Phoenix:<br>
+She's safe... for now.
+
+Athena:<br>
+Well then, we'd better go save her, quick! Where is she, anyway?
+
+Phoenix:<br>
+...I'm afraid I have some bad news.
+
+Apollo:<br>
+Huh?
+
+Phoenix:<br>
+Maya's... not here in the States. She's still in Khura'in. And she's still being held hostage by the mastermind behind this whole thing.
+
+Apollo:<br>
+The mastermind?
+
+Phoenix:<br>
+...That's right. Paul Atishon-Wimperson was nothing more than a pawn. Maya's true abductor is in the Kingdom of Khura'in.
+
+Apollo:<br>
+Wh-Whaaaaaaaaaaaat?! I-I don't understand, Mr. Wright! What in the world's going on over there?!
+
+-----
+
+Apollo:<br>
+But as shocking as that news was... ...it was only the beginning. The beginning of something big -- big enough to shake Khura'in to its very core. ...Revolution. I was being swept up in a mighty wave that nothing could stop. Of course, at the time... I had no idea what the days ahead had in store for us...
+
+<div style="text-align: right;">To be continued</div>
+
+-----
+-----
+-----
+
+{{NavBox
+|bgcolor = black
+|fgcolor = wheat
+|name    = Presenting wrong evidence during testimony
+}}
+
+{{NavBox row
+|
+|
+Apollo:<br>
+[[File:SoJ Objection!.png|260px]]
+
+Apollo:<br>
+Please take a look at this piece of evidence.
+
+Judge:<br>
+I'm looking... But what am I supposed to see?
+
+Apollo:<br>
+Oh, um... Uhhh...
+
+Phoenix:<br>
+As your boss and mentor, here's a bit of advice: Never present evidence before you have a good grasp of the situation at hand.
+
+Apollo:<br>
+R-Right... Sorry...
+
+Judge:<br>
+And as the presiding judge, here's a penalty.
+
+Apollo:<br>
+{{Color|#0070C0|(Ouch. Double-teamed for doing what Mr. Wright always does anyway.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = black
+|fgcolor = wheat
+|name    = Presenting wrong evidence during testimony
+}}
+
+{{NavBox row
+|
+|
+Apollo:<br>
+[[File:SoJ Objection!.png|260px]]
+
+Apollo:<br>
+That statement contradicts with this piece of evidence!
+
+Judge:<br>
+Hmmm... And just how does it contradict with the evidence, Mr. Justice?
+
+Apollo:<br>
+Um... Could I have about five minutes to figure out the answer to that?
+
+Judge:<br>
+The defense will figure it out before he presents his evidence next time!
+
+Apollo:<br>
+{{Color|#0070C0|(Sounds like a plan...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = black
+|fgcolor = wheat
+|name    = Presenting wrong evidence during testimony
+}}
+
+{{NavBox row
+|
+|
+Apollo:<br>
+[[File:SoJ Objection!.png|260px]]
+
+Apollo:<br>
+There's... something off about that statement...
+
+Judge:<br>
+Hmm... It seemed perfectly reasonable to me.
+
+Apollo:<br>
+No, something's definitely not right if you listen really carefully!
+
+Phoenix:<br>
+A gambler once sang, you've got to know when to hold 'em, when to fold 'em...
+
+Judge:<br>
+Oh, I love this one! ...Know when to walk away, know when to run!
+
+Apollo:<br>
+{{Color|#0070C0|(I don't know which penalty hurts more: the judge's or their singing.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = black
+|fgcolor = wheat
+|name    = Consult (when evidence must be presented)
+}}
+
+{{NavBox row
+|
+|
+Athena:<br>
+Is it just me, or does that statement sound a bit dubious?
+
+Apollo:<br>
+You know what... you're right. Thanks, Athena!
+
+Athena:<br>
+Anytime!
+
+Apollo:<br>
+{{Color|#0070C0|(Now to take another look at the evidence...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = black
+|fgcolor = wheat
+|name    = Consult (when statements must be pressed)
+}}
+
+{{NavBox row
+|
+|
+Athena:<br>
+You look like you've hit a brick wall, Apollo.
+
+Apollo:<br>
+Yeah. It feels like I have, too.
+
+Athena:<br>
+Maybe you just haven't brought all the facts to light. Why don't you try pressing a little more?
+
+Apollo:<br>
+Good idea. {{Color|#0070C0|(Okay, time to turn up the pressure!)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = black
+|fgcolor = wheat
+|name    = Pinpoint wrong emotion (during Mood Matrix segment in the chapter "Cross-Examining Sarge")
+}}
+
+{{NavBox row
+|
+|
+Apollo:<br>
+[[File:SoJ Got it!.png|260px]]
+
+Athena:<br>
+Hmm... This emotion isn't that out of place, given this statement... Apollo, are you just looking at his emotions as they relate to only a single statement? It's really important to look for emotional fluctuation between different statements, too.
+
+Apollo:<br>
+Oh, right. Thanks for the reminder, Athena. {{Color|#0070C0|(All right, let's try that again.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = black
+|fgcolor = wheat
+|name    = Probe wrong area (during Mood Matrix segment in the chapter "Cross-Examining Sarge")
+}}
+
+{{NavBox row
+|
+|
+Apollo:<br>
+[[File:SoJ Got it!.png|260px]]
+
+Athena:<br>
+That doesn't seem to be the cause of his current emotional state.
+
+Apollo:<br>
+I could sure use a clue or two right about now.
+
+Athena:<br>
+A person's personality and past shapes their emotional responses. Consider everything you know about Sarge. That's where you'll find the clues you need.
+
+Apollo:<br>
+{{Color|#0070C0|(Everything I know about Sarge...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = black
+|fgcolor = wheat
+|name    = Presenting wrong evidence during the Mood Matrix
+}}
+
+{{NavBox row
+|
+|
+Apollo:<br>
+[[File:SoJ Objection!.png|260px]]
+
+Apollo:<br>
+There's an inconsistency in Sarge's testimony!
+
+Judge:<br>
+Is that so? Would you be so kind as to point it out to the court?
+
+Apollo:<br>
+...Well if you're going to put me on the spot like that, I admit my confidence is waning.
+
+Judge:<br>
+...I could say the same about my confidence in you, Mr. Justice.
+
+Apollo:<br>
+Ugh. {{Color|#0070C0|(I wish you wouldn't, Your Honor.)}}
+
+Athena:<br>
+Say, Apollo... Sarge is saying that his father was burning the orb when he was killed... ...but doesn't that seem funny to you? Considering what the doctor was up that night, it doesn't add up.
+
+Apollo:<br>
+Well, now that you mention it... {{Color|#0070C0|(All right, I'd better look through the evidence one more time.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = black
+|fgcolor = wheat
+|name    = Too many penalties
+}}
+
+{{NavBox row
+|
+|
+Judge:<br>
+That's enough! I see no need to further prolong this trial. The Defiant Dragons have failed to sufficiently show their right to the item in question. Therefore, ownership is hereby awarded to... ...the plaintiff, Mr. Paul Atishon.
+
+-----
+
+Apollo:<br>
+That creep Paul Atishon stole the Founder's Orb right out of our hands. The dream of revolution in the Kingdom of Khura'in died that day. And we returned to our daily lives. As for my relationship with Mr. Wright... The word awkward comes to mind. Let's just say it was never really the same.
+}}
+{{Boxes end}}
+
+[[Category:Transcripts]]
+[[Category:Phoenix Wright: Ace Attorney - Spirit of Justice]]

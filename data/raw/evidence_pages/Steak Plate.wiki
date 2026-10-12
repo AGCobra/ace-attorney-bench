@@ -1,0 +1,17 @@
+:''For the similarly-named evidence in [[The Adventure of the Great Departure]], see [[Plate of Steak]].''
+{{EvidenceInfo
+|name        = Steak plate
+|image       = Steak Plate.png
+|description = Found in the [[Employee Area|employee area]]. On it are traces of [[Sleeping Pill Bottle|sleeping pills]] and a large bone.
+|type        = Evidence
+|obtained    = Retrieved from the [[Employee Area]].
+|episode     = ''[[Turnabout Samurai]]''
+}}
+A '''plate used for a steak''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Turnabout Samurai|the murder]] of [[Jack Hammer]].
+
+== Hammer's murder ==
+:''Main article: [[Turnabout Samurai]]''
+Wright added the steak plate to the [[court record]] after [[Dick Gumshoe]] confirmed that there were sleeping pills on it. He later used it to prove to [[Wendy Oldbag]] that Hammer had drugged [[Will Powers]] with sleeping pills. Later, he used it to prove that [[Dee Vasquez]] hadn't eaten her t-bone steak, as if she had, she would have left a large bone on it.{{Stub}}
+{{EvidenceNavBoxPW}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney]]

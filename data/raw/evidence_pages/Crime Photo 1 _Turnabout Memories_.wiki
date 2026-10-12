@@ -1,0 +1,15 @@
+:''This article is about the piece of evidence in ''[[Turnabout Memories]]''. For other pieces of evidence with the same name, see [[Crime Photo 1 (disambiguation)]]. For similarly-named evidence, see [[Crime photo]].''
+{{EvidenceInfo
+|name        = Crime photo 1
+|image       = Generic Photo.png
+|description = The crime took place behind an [[Ivy University|Ivy U.]] building. Click [[Media:Electrocutionphoto.png|here]] for details.
+|type        = Photographs
+|obtained    = Submitted as evidence by [[Winston Payne|Prosecutor Payne]].
+|episode     = ''[[Turnabout Memories]]''
+}}
+The '''first of [[Crime Photo 2 (Turnabout Memories)|two]] [[crime photo]]s''' that were evidence in the [[trial]] of [[Phoenix Wright]] for [[Turnabout Memories|the murder]] of [[Doug Swallow]].
+
+{{Stub}}
+{{EvidenceNavBoxT&T}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Trials and Tribulations]]

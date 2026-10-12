@@ -1,0 +1,14 @@
+{{EvidenceInfo
+|name        = Security camera photo
+|image       = Generic Photo.png
+|description = Photo of [[Basement Warehouse|storeroom entrance]] taken by the camera. Click [[Media:Mask Atmey.png|here]] for details.
+|type        = Photographs
+|obtained    = Received from [[Luke Atmey]].
+|episode     = ''[[The Stolen Turnabout]]''
+}}
+A '''security camera photo''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[The Stolen Turnabout|the murder]] of [[Kane Bullard]].
+
+{{Stub}}
+{{EvidenceNavBoxT&T}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Trials and Tribulations]]

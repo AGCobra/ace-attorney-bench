@@ -1,0 +1,14 @@
+{{EvidenceInfo
+|name        = Victor's note
+|image       = Kudo 01.png
+|description = [[Jean Armstrong|"Convicted before, a wicked man or woman, repeat offender]] -- [[Victor Kudo]]"
+|type        = Documents
+|obtained    = Received from [[Victor Kudo]].
+|episode     = ''[[Recipe for Turnabout]]''
+}}
+A '''note written by [[Victor Kudo]]''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Recipe for Turnabout|the murder]] of [[Glen Elg]].
+
+{{Stub}}
+{{EvidenceNavBoxT&T}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Trials and Tribulations]]

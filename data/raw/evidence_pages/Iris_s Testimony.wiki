@@ -1,0 +1,15 @@
+{{EvidenceInfo
+|name        = Iris's testimony
+|image       = GenericPaper (T&T).png
+|description = Rang lights out bell at 10 PM and was then in [[Iris|her]] room until the murder was discovered.
+|type        = Documents
+|obtained    = Received from [[Iris]].
+|episode     = ''[[Bridge to the Turnabout]]''
+}}
+'''Testimony given by [[Iris]]''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Bridge to the Turnabout|the murder]] of [[Misty Fey]].
+
+{{Stub}}
+{{EvidenceNavBoxT&T}}
+[[Category:Evidence]]
+[[Category:Statements]]
+[[Category:Phoenix Wright: Ace Attorney - Trials and Tribulations]]

@@ -1,0 +1,21 @@
+{{EvidenceInfo
+|name        = Zeh'lot's autopsy report
+|image       = Autopsy Report HD.png
+|description = Cause of death was a spinal cord injury from being stabbed in the upper back by a bladed weapon.
+|obtained    = Received from [[Ema Skye]] at the [[Plaza of Devotion]].
+|episode     = ''[[The Rite of Turnabout]]''
+}}
+'''[[Puhray Zeh'lot]]'s [[autopsy report]]''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[The Rite of Turnabout|the murders]] of [[Tahrust Inmee]] and Zeh'lot.
+
+==Contents==
+===Original version===
+{{Quote||Time of death: May 10, 4 AM - 5 AM <br> <br> Cause of death: Spinal cord injury from a stab wound to his back. The weapon is thought to be the [[Warbaa'd Dagger]], the same weapon used to kill the [[Tahrust Inmee|high priest]].}}
+
+===Updated version===
+{{Quote||Time of death: May 8, 12 PM - 3 PM (Based on [[Divination Séance]]) <br> <br> Cause of death: Spinal cord injury from a stab wound to his back. The weapon is thought to be the Warbaa'd Dagger, the same weapon used to kill the high priest.}}
+
+{{Stub}}
+{{EvidenceNavBoxSoJ}}
+[[Category:Evidence]]
+[[Category:Autopsy reports]]
+[[Category:Phoenix Wright: Ace Attorney - Spirit of Justice]]

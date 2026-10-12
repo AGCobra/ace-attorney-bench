@@ -1,0 +1,636 @@
+This page contains a list of the evidence in [[Apollo Justice]] and [[Phoenix Wright]]'s [[court record]] for each case in ''[[Apollo Justice: Ace Attorney]]''.
+
+==''[[Turnabout Trump]]''==
+{{Evidence
+|image       = Badge.png{{!}}70px
+|name        = Attorney's Badge
+|type        = Other
+|obtained    = One of [[Apollo Justice|my]] possessions.
+|description = How long did I yearn for one of these? Just putting it on makes me feel... ready.
+}}
+{{Evidence
+|image       = AJ Autopsy Report.png{{!}}70px
+|name        = Smith's Autopsy Report
+|type        = Reports
+|obtained    = Received during the preliminary hearing.
+|description = The time of death was around 2 AM, April 17. Death caused by a single blow to the forehead.
+}}
+{{Evidence
+|image       = Shadi Crime Scene Photo.png{{!}}70px
+|name        = [[Crime Photo 1 (Turnabout Trump)|{{Color|#000|Crime Photo 1}}]]
+|type        = Photographs
+|obtained    = Received during the preliminary hearing.
+|description = The sub-basement at the [[Borscht Bowl Club]]. Click [[Media:Shadi crime scene.png|here]] for details.
+}}
+{{Evidence
+|image        = Grape Juice Bottle HD.png{{!}}70px
+|name         = Deadly Bottle
+|type         = Weapons
+|obtained     = Submitted as evidence by [[Winston Payne|Prosecutor Payne]].
+|description  = Grape juice bottle used as the murder weapon. Bears the defendant [[Phoenix Wright|Mr. Wright]]'s prints.
+|description2 = Grape juice bottle used as the murder weapon. Mr. Wright's prints on it are upside-down.
+}}
+{{Evidence
+|image       = AJ Nick's phone.png{{!}}70px
+|name        = Wright's Cell Phone
+|type        = Other
+|obtained    = Submitted as evidence during the [[trial]].
+|description = Used by the defendant to notify the police from the restaurant's first floor.
+}}
+{{Evidence
+|image       = Shadi and Nick.png{{!}}70px
+|name        = Olga's Photo
+|type        = Photographs
+|obtained    = Submitted as evidence by [[Olga Orly]].
+|description = The defendant & [[Shadi Smith|Mr. Smith]] at the Borscht Bowl Club. Click [[Media:Talking to Shadi.png|here]] for details.
+}}
+{{Evidence
+|image       = Poker Photo HD.png{{!}}70px
+|name        = Chip Photo
+|type        = Photographs
+|obtained    = Submitted as evidence by Prosecutor Payne.
+|description = Defendant & victim's chips when crime took place. Click [[Media:Poker table.png|here]] for details.
+}}
+{{Evidence
+|image       = Dead Shadi Photo.png{{!}}70px
+|name        = [[Crime Photo 2 (Turnabout Trump)|{{Color|#000|Crime Photo 2}}]]
+|type        = Photographs
+|obtained    = Submitted as evidence by Prosecutor Payne.
+|description = Photo of forehead. Hat removed during investigation. Click [[Media:Dead Shadi.png|here]] for details.
+}}
+{{Evidence
+|image       = Wright's hand.png{{!}}70px 
+|name        = [[Wright's Hand|{{Color|#000|Wright's Hand}}]] {{tt|*|Wright's hand and Victim's hand are two different pieces of evidence, with Wright's hand being entirely optional}}
+|type        = Evidence
+|obtained    = Submitted as evidence during the trial.
+|description = Defendant Wright's hand. Was left at the scene. A full house.
+}}
+{{Evidence
+|image       = Shadi's hand HD.png{{!}}70px
+|name        = Victim's Hand
+|type        = Evidence
+|obtained    = Submitted as evidence during the trial.
+|description = Victim Smith's hand. Was left at the scene. A full house.
+}}
+{{Evidence
+|image       = Bloody Ace HD.png{{!}}70px
+|name        = Bloody Ace
+|type        = Evidence
+|obtained    = Received from [[Trucy Wright|a mysterious girl]].
+|description = Received from a mysterious girl. Could this be the missing "fifth ace"?
+}}
+
+==''[[Turnabout Corner]]''==
+{{Evidence
+|image       = Badge.png{{!}}70px
+|name        = Attorney's Badge
+|type        = Other
+|obtained    = One of [[Apollo Justice|my]] possessions.
+|description = How long did I yearn for one of these? Just putting it on makes me feel... ready.
+}}
+{{Evidence
+|image       = People Park Map HD.png{{!}}70px
+|name        = Map
+|type        = Maps
+|obtained    = Received from [[Phoenix Wright]].
+|description = Shows the area around [[Wright Anything Agency|Mr. Wright's office]]. Click [[Media:People Park Area.png|here]] for details.
+}}
+{{Evidence
+|image       = Noodle bowl.png{{!}}70px
+|name        = Bowl
+|type        = Other
+|obtained    = Retrieved from [[Eldoon's house|Eldoon's House]].
+|description = Custom-made [[Guy Eldoon|Eldoon]]'s Noodles bowl. Decorated with the Eldoon's Noodles mascot.
+}}
+{{Evidence
+|image        = Slippers.png{{!}}70px
+|name         = Slippers
+|type         = Other
+|obtained     = Retrieved from [[Kitaki Mansion|the entrance to]] [[People Park]].
+|description  = Slippers for patients at the [[Meraktis Clinic]]. Was found in front of [[Kitaki Mansion]].
+|description2 = Slippers used by patients at the [[Meraktis Clinic]]. Big toe print found in left slipper. 
+}}
+{{Evidence
+|image        = Wing mirror.png{{!}}70px
+|name         = Mirror
+|type         = Other
+|obtained     = Retrieved from the entrance to People Park.
+|description  = Torn off the car that hit Mr. Wright. Was found in front of Kitaki Mansion.
+|description2 = Torn off the car that hit Mr. Wright. Fits car at the Meraktis Clinic.
+}}
+{{Evidence
+|image        = Stickler's phone HD.png{{!}}70px
+|name         = [[Cell Phone (Turnabout Corner)|{{Color|#000|Cell Phone}}]]
+|type         = Other
+|obtained     = Retrieved from [[Garage|Meraktis Clinic - Garage]].
+|description  = Found in the Meraktis Clinic garage beneath a car. Who could have dropped it?
+|description2 = Found in the Meraktis Clinic garage beneath a car. Property of Wesley Stickler.
+}}
+{{Evidence
+|image       = Magic panties HD.png{{!}}70px
+|name        = Trucy's Panties
+|type        = Other
+|obtained    = Retrieved from Meraktis Clinic - Garage.
+|description = Prop for performing magic. Found in exhaust pipe of a car at the Meraktis Clinic.
+}}
+{{Evidence
+|image       = Alita's request.png{{!}}70px
+|name        = Letter of Request
+|type        = Documents
+|obtained    = Received from [[Alita Tiala]].
+|description = Letter of request from Alita Tiala for the legal defense of her fiancé, [[Wocky Kitaki]].
+}}
+{{Evidence
+|image        = Fingerprint Powder (AJ).png{{!}}70px
+|name         = White Powder
+|name2        = Fingerprint Powder
+|type         = Other
+|obtained     = Retrieved from [[Wright Anything Agency]].
+|description  = Mysterious white powder with the alleged ability to improve [[Ema Skye|Detective Skye]]'s mood.
+|description2 = [[Rise from the Ashes|A memento]] of Wright and Skye. Examine fingerprints to detect and match prints.
+}}
+{{Evidence
+|image        = Bloomers.png{{!}}70px
+|name         = Bloomers
+|name2        = [[Plum Kitaki|Little Plum]]'s Bloomers
+|type         = Other
+|obtained     = Retrieved from People Park.
+|description  = Found in a trash can at People Park. Distinctive bloomers, to say the least.
+|description2 = Found in a trash can at People Park. Stolen by Wesley Stickler.
+}}
+{{Evidence
+|image       = Wocky's shiv HD.png{{!}}70px
+|name        = [[Knife (Turnabout Corner)|{{Color|#000|Knife}}]]
+|type        = Evidence
+|obtained    = Retrieved from People Park.
+|description = Also known as a "shiv". Found at the crime scene bearing Wocky's prints.
+}}
+{{Evidence
+|image       = AJ Autopsy Report.png{{!}}70px
+|name        = Meraktis's Autopsy Report
+|type        = Reports
+|obtained    = Received from [[Ema Skye]].
+|description = Time of death: June 14, after 10 PM. Cause of death: Single bullet to the right temple.
+}}
+{{Evidence
+|image       = Noodle stand HD.png{{!}}70px
+|name        = Noodle Stand
+|type        = Other
+|obtained    = Retrieved from People Park.
+|description = Mr. Eldoon's noodle stand. Victim died pulling it.
+}}
+{{Evidence
+|image       = Wocky's medical records HD.png{{!}}70px
+|name        = Wocky's Check-Up Report
+|type        = Documents
+|obtained    = Submitted as evidence by [[Klavier Gavin|Prosecutor Gavin]].
+|description = Results from a check-up performed in June. Metallic object found near heart.
+}}
+{{Evidence
+|image       = Kitaki handgun HD.png{{!}}70px
+|name        = [[Pistol (Turnabout Corner)|{{Color|#000|Pistol}}]]
+|type        = Weapons
+|obtained    = Submitted as evidence by Prosecutor Gavin.
+|description = Weapon left at the crime scene. Two rounds were fired. Fingerprints were wiped.
+}}
+{{Evidence
+|image       = Ema's note.png{{!}}70px
+|name        = Detective Skye's Orders
+|type        = Documents
+|obtained    = Received from Ema Skye.
+|description = "Allow clinic access to [[Trucy Wright|this magician]] and [[Apollo Justice|attorney]], in Prosecutor Gavin's name."
+}}
+{{Evidence
+|image        = Alita's shoes.png{{!}}70px
+|name         = Sandals
+|name2        = Alita's Sandals
+|type         = Other
+|obtained     = Retrieved from [[Reception|Meraktis Clinic - Reception]].
+|description  = Cute women's sandals. Found in the Meraktis Clinic foyer.
+|description2 = Women's sandals found in the Meraktis Clinic foyer. Big toe print found on left sandal.
+|description3 = Present from Wocky, found in Meraktis Clinic foyer. Big toe print found on left sandal.
+}}
+{{Evidence
+|image       = Lamp.png{{!}}70px
+|name        = Lamp
+|type        = Other
+|obtained    = Retrieved from [[Office (Meraktis Clinic)|Meraktis Clinic - Office]].
+|description = Found in the Meraktis Clinic office with a broken bulb and a red stain on the cord.
+}}
+{{Evidence
+|image       = Wocky's charts HD.png{{!}}70px
+|name        = Wocky's Chart
+|type        = Documents
+|obtained    = Retrieved from Meraktis Clinic - Office.
+|description = Found in the Meraktis Clinic safe.  Signed by nurse Alita Tiala.
+}}
+{{Evidence
+|image       = Squished bullet.png{{!}}70px
+|name        = [[Bullet (Turnabout Corner)|{{Color|#000|Bullet}}]]
+|type        = Evidence
+|obtained    = Retrieved from Meraktis Clinic - Office.
+|description = Found in the Meraktis Clinic safe. Squished from impact with the back of the safe.
+}}
+
+==''[[Turnabout Serenade]]''==
+{{Evidence
+|image       = Badge.png{{!}}70px
+|name        = Attorney's Badge
+|type        = Other
+|obtained    = One of [[Apollo Justice|my]] possessions.
+|description = How long did I yearn for one of these? Just putting it on makes me feel... ready.
+}}
+{{Evidence
+|image       = Generic photo (AJ).png{{!}}70px
+|name        = Postcard
+|type        = Other
+|obtained    = Retrieved from [[Gavinners's dressing room|Gavinners's Dressing Room]].
+|description = [[Lamiroir]]'s own publicity postcard. Click [[Media:Landscape Painter in Sound.png|here]] for details.
+}}
+{{Evidence
+|image       = Lyrics.png{{!}}70px
+|name        = Lyrics Sheet
+|type        = Documents
+|obtained    = Received from [[Klavier Gavin|Prosecutor Gavin]].
+|description = Contains the lyrics to [[The Guitar's Serenade|Lamiroir's ballad]]. Click here for details.
+}}
+{{Evidence
+|image       = Generic letter (AJ).png{{!}}70px
+|name        = Investigation Request
+|type        = Documents
+|obtained    = Received from Prosecutor Gavin.
+|description = Information concerning the crime to be restricted to police and related parties.
+}}
+{{Evidence
+|image        = Lamiroir's brooch HD.png{{!}}70px
+|name         = Brooch
+|type         = Other
+|obtained     = Retrieved from [[Lamiroir's dressing room|Lamiroir's Dressing Room]].
+|description  = Found at the crime scene. Seems strangely familiar...
+|description2 = Found at the crime scene. Turns out it belongs to Lamiroir.
+}}
+{{Evidence
+|image        = Revolver.png{{!}}70px
+|name         = [[Revolver (Turnabout Serenade)|{{Color|#000|Revolver}}]]
+|type         = Weapons
+|obtained     = Retrieved from Lamiroir's Dressing Room.
+|description  = The murder weapon.  A deadly, high-caliber revolver.
+|description2 = The murder weapon. A deadly, high-caliber revolver belonging to [[Romein LeTouse|Mr. LeTouse]].
+}}
+{{Evidence
+|image        = Klavier's keys.png{{!}}70px
+|name         = Key Ring
+|type         = Evidence
+|obtained     = Retrieved from Lamiroir's Dressing Room.
+|description  = Mr. LeTouse died clutching this. Note the heart-shaped ring.
+|description2 = Found in the victim's left hand. Holds keys to a guitar case and a motorcycle.
+}}
+{{Evidence
+|image       = Soundequipment.png{{!}}70px
+|name        = Mixing Board
+|type        = Other
+|obtained    = Received from Prosecutor Gavin.
+|description = Allows music to be played in separate tracks. Click [[List of episode-specific game mechanics#Audio mixer|here]] to use.
+}}
+{{Evidence
+|image       = AJ Autopsy Report.png{{!}}70px
+|name        = LeTouse's Autopsy Report
+|type        = Reports
+|obtained    = Submitted as evidence by Prosecutor Gavin.
+|description = Death due to loss of blood from a gunshot wound. Est. time of death: 9:00-9:30 PM.
+}}
+{{Evidence
+|image       = LeTouse murder photo.png{{!}}70px
+|name        = [[Crime Photo (Turnabout Serenade)|{{Color|#000|Crime Photo}}]]
+|type        = Photographs
+|obtained    = Submitted as evidence by Prosecutor Gavin.
+|description = Victim shot in shoulder in Lamiroir's room. Click [[Media:Romein's message.png|here]] for details.
+}}
+{{Evidence
+|image       = Dressing room diagram.png{{!}}70px
+|name        = Diagram
+|type        = Maps
+|obtained    = Submitted as evidence by Prosecutor Gavin.
+|description = The crime scene was Lamiroir's dressing room. Click [[Media:Lamiroir dressing room diagram.png|here]] for details.
+}}
+{{Evidence
+|image       = Blue tape.png{{!}}70px
+|name        = [[Video Tape (Turnabout Serenade)|{{Color|#000|Video Tape}}]]
+|type        = Other
+|obtained    = Received from [[Valant Gramarye]].
+|description = Taped recording of Lamiroir's performance. Click [https://www.youtube.com/watch?v=sRd4jfZ9hZQ here] for details.
+}}
+{{Evidence
+|image        = Earpiece.png{{!}}70px
+|name         = Headset
+|type         = Evidence
+|obtained     = Received from [[Valant Gramarye]].
+|description  = Retrieved from [[Backstage hallway|Backstage Hallway]]. Receiver/transmitter for voice signals. All concert staff wore one.
+|description2 = Receiver/transmitter for voice signals with a 30-foot range. All concert staff wore one.
+}}
+{{Evidence
+|image        = Remote switch HD.png{{!}}70px
+|name         = Switch
+|name2        = Remote Trigger
+|type         = Other
+|obtained     = Retrieved from [[Stage (Sunshine Coliseum)|the stage]].
+|description  = Found on the stage. It's a switch for something, and that's about all I know.
+|description2 = Found on the stage. Triggers an igniter. Use with caution.
+|description3 = Found on the stage. Triggers an igniter within 30 feet.
+}}
+{{Evidence
+|image       = Forum diagram map.png{{!}}70px
+|name        = Forum Diagram
+|type        = Maps
+|obtained    = Received from [[Ema Skye]].
+|description = Cross-section diagram of the [[Sunshine Coliseum]]. Click [[Media:Stage map.png|here]] for details.
+}}
+{{Evidence
+|image        = Igniter.png{{!}}70px
+|image2       = Igniter (used) HD.png{{!}}70px
+|name         = Igniter
+|type         = Evidence
+|obtained     = Retrieved from Lamiroir's Dressing Room.
+|description  = Found at the crime scene. Emits a flame when triggered by remote control.
+|description2 = Identical igniters in Gavin's guitar and at the crime scene. Triggered by "Remote Trigger".
+}}
+{{Evidence
+|image       = Borginian newspaper HD.png{{!}}70px
+|name        = Borginian Newspaper
+|type        = Documents
+|obtained    = Received at [[Prosecutor Gavin's office|Prosecutor Gavin's Office]].
+|description = Article about the case. It doesn't mention the lyrics of Lamiroir's ballad.
+}}
+{{Evidence
+|image       = Burnt guitar.png{{!}}70px
+|name        = Prosecutor Gavin's Guitar
+|type        = Other
+|obtained    = Received at Prosecutor Gavin's Office.
+|description = A gift from Lamiroir, sent from [[Borginia]]. Burned the night of the concert.
+}}
+{{Evidence
+|image        = Sample HD.png{{!}}70px
+|name         = Replica
+|type         = Evidence
+|obtained     = Received at Prosecutor Gavin's Office.
+|description  = Replica of something, held by Mr. LeTouse. Apparently the focus of his investigation.
+|description2 = [[Borginian cocoon|Borginia Cocoon]] replica, held by Mr. LeTouse.
+|description3 = Replica of a cocoon from which a remedy for "[[incuritis]]" may be extracted.
+}}
+{{Evidence
+|image       = Incuritis news.png{{!}}70px
+|name        = [[Newspaper Article (Turnabout Serenade)|{{Color|#000|Newspaper Article}}]]
+|type        = Documents
+|obtained    = Received from a court bailiff.
+|description = Article about the Chief Justice's son, who is inflicted with "incuritis".
+}}
+{{Evidence
+|image       = Burnt fragments HD.png{{!}}70px
+|name        = [[Burnt Fragments (Turnabout Serenade)|{{Color|#000|Burnt Fragments}}]]
+|type        = Evidence
+|obtained    = Received from [[Phoenix Wright]].
+|description = Found at the crime scene, bearing a gunpowder residue. Possibly a firecracker?
+}}
+
+==''[[Turnabout Succession]]''==
+{{Evidence
+|image        = Badge.png{{!}}70px
+|name         = Attorney's Badge
+|type         = Other
+|obtained     = One of my possessions.
+|description  = How long did [[Apollo Justice|I]] yearn for one of these? Just putting it on makes me feel... ready.{{tt|*|when playing as Apollo Justice}}
+|description2 = It's [[Phoenix Wright|my]] all-important badge. It shows that I am a defense attorney.{{tt|*|when playing as Phoenix Wright}}
+}}
+{{Evidence
+|image       = Magic show ticket.png{{!}}70px
+|name        = Magic Show Ticket
+|type        = Other
+|obtained    = Received from [[Trucy Wright]].
+|description = For premier showing of a grand illusion, to be performed by the magician, [[Valant Gramarye]].
+}}
+{{Evidence
+|image       = Letter to Trucy HD.png{{!}}70px
+|name        = Gramarye Envelope
+|type        = Documents
+|obtained    = Received from [[Phoenix Wright]].
+|description = Envelope from Mr. Wright. Do not open until the time is right.
+}}
+{{Evidence
+|image       = Vera's card HD.png{{!}}70px
+|name        = Vera's Card
+|type        = Documents
+|obtained    = Received from [[Vera Misham]].
+|description = Defendant's business card. The address for [[Drew Studio]] is on the front.
+}}
+{{Evidence
+|image       = Painting 1.png{{!}}70px
+|name        = Portrait
+|type        = Other
+|obtained    = Retrieved from Drew Studio.
+|description = Obtained at Drew Studio. That bit in the middle is supposed to be a person.
+}}
+{{Evidence
+|image       = Painting 2.png{{!}}70px
+|name        = Acrylic
+|type        = Other
+|obtained    = Retrieved from Drew Studio.
+|description = Obtained at Drew Studio. An undersea scene in vivid colors.
+}}
+{{Evidence
+|image       = Painting 3.png{{!}}70px
+|name        = Landscape
+|type        = Other
+|obtained    = Retrieved from Drew Studio.
+|description = Obtained at Drew Studio. Only half finished, the rough sketch is still visible.
+}}
+{{Evidence
+|image        = Drew's coffee mug.png{{!}}70px
+|name         = Coffee Mug
+|type         = Evidence
+|obtained     = Retrieved from Drew Studio.
+|description  = The victim's last mug of coffee. The scrawl on the side is [[Drew Misham]]'s signature.
+|description2 = Traces of the slow-acting deadly poison [[atroquinine]] were found on the rim.
+}}
+{{Evidence
+|image       = Hidden painting HD.png{{!}}70px
+|name        = Hidden Painting
+|type        = Other
+|obtained    = Retrieved from Drew Studio.
+|description = Found at Drew Studio. Notable for the large peach in the foreground.
+}}
+{{Evidence
+|image        = Red envelope.png{{!}}70px
+|name         = Red Envelope
+|type         = Documents
+|obtained     = Retrieved from Drew Studio.
+|description  = Found in the victim's desk drawer. Appears to have been opened once and resealed.
+|description2 = Found in the victim's desk drawer. Contains two sheets of writing paper.
+}}
+{{Evidence
+|image       = Letterbox.png{{!}}70px
+|name        = Letter Box
+|type        = Other
+|obtained    = Retrieved from Drew Studio.
+|description = Drew Misham's contact with the outside world. It's empty.
+}}
+{{Evidence
+|image       = Tiny frame.png{{!}}70px
+|name        = Tiny Frame
+|type        = Evidence
+|obtained    = Retrieved from Drew Studio.
+|description = Frame measuring two inches by two inches. Bears traces of deadly poison atroquinine.
+}}
+{{Evidence
+|image       = Brushel's card.png{{!}}70px
+|name        = Brushel's Card
+|type        = Documents
+|obtained    = Received from [[Ema Skye]].
+|description = This business card reads "[[Spark Brushel]], Freelance Journalist".
+}}
+{{Evidence
+|image       = AJ Autopsy Report.png{{!}}70px
+|name        = Misham's Autopsy Report
+|type        = Reports
+|obtained    = Submitted as evidence by [[Klavier Gavin|Prosecutor Gavin]].
+|description = Death by atroquinine poisoning. Estimated time of death: 9:00-9:30 PM.
+}}
+{{Evidence
+|image       = Magnifi crime photo.png{{!}}70px
+|name        = [[Crime Photo (Turnabout Succession)|{{Color|#000|Crime Photo}}]]
+|type        = Photographs
+|obtained    = Received during the preliminary hearing.
+|description = Body found in hospital room, shot in the forehead. Click [[Media:MagnifiDead.png|here]] for details.
+}}
+{{Evidence
+|image       = AJ Autopsy Report.png{{!}}70px
+|name        = Magnifi's Autopsy Report
+|type        = Reports
+|obtained    = Received during the preliminary hearing.
+|description = Cause of death: single gunshot to the head. Estimated time of death: 11:00-11:30 PM.
+}}
+{{Evidence
+|image        = Forged page HD.png{{!}}70px
+|name         = Notebook Page
+|type         = Documents
+|obtained     = Received from [[Trucy Wright|Trucy Enigmar]].
+|obtained2    = Submitted as evidence by Prosecutor Gavin.
+|description  = Mysterious paper received just before the trial. Click [[Media:Forged letter.png|here]] for details.
+|description2 = Forged to look like a page of [[Magnifi Gramarye|Magnifi]]'s diary. Click [[Media:Forged letter.png|here]] for details.
+}}
+{{Evidence
+|image       = Generic letter (AJ).png{{!}}70px
+|name        = Magnifi's Chart
+|type        = Documents
+|obtained    = Submitted as evidence by Prosecutor Gavin.
+|description = Diagnosed with a malignant tumor. Given 3 months. Click [[Magnifi's Chart#Contents|here]] for details.
+}}
+{{Evidence
+|image       = Syringe.png{{!}}70px
+|name        = Small Syringe
+|type        = Evidence
+|obtained    = Submitted as evidence by Prosecutor Gavin.
+|description = Used for administering insulin shots. Has been washed and shows no sign of use.
+}}
+{{Evidence
+|image       = Magnifi's letter.png{{!}}70px
+|name        = Magnifi's Letter
+|type        = Documents
+|obtained    = Submitted as evidence by Prosecutor Gavin.
+|description = Letter asking [[Zak Gramarye|Zak]] to shoot him. Click [[Media:Letter to Zak.png|here]] for details.
+}}
+{{Evidence
+|image       = Stage pistol.png{{!}}70px
+|name        = Stage Pistol
+|type        = Weapons
+|obtained    = Submitted as evidence by [[Dick Gumshoe|Detective Gumshoe]].
+|description = Fires one real bullet. Rifling marks match bullet found in victim. No fingerprints found.
+}}
+{{Evidence
+|image       = Magnifi's Letter 2.png{{!}}70px
+|name        = Magnifi's Letter 2
+|type        = Documents
+|obtained    = Submitted as evidence by Prosecutor Gavin.
+|description = Letter telling Valant to come at 11:20 PM. Click [[Media:Valantletter.png|here]] for details.
+}}
+{{Evidence
+|image       = Generic letter (AJ).png{{!}}70px
+|name        = IV Report
+|type        = Reports
+|obtained    = Submitted as evidence by Prosecutor Gavin.
+|description = IV stopped 10 min. after administration began. Click [[IV Report#Contents|here]] for details.
+}}
+{{Evidence
+|image       = Magnifi's diary HD.png{{!}}70px
+|name        = Magnifi's Diary
+|type        = Documents
+|obtained    = Submitted as evidence by Prosecutor Gavin.
+|description = A memoir of sorts. Written in up to just before he died.
+}}
+{{Evidence
+|image       = Mr. Hat.png{{!}}70px
+|name        = The Amazing Mr. Hat
+|type        = Other
+|obtained    = Received from Trucy Enigmar.
+|description = Trucy's favorite trick. Startlingly realistic.
+}}
+{{Evidence
+|image       = Locket.png{{!}}70px
+|name        = Trucy's Locket
+|type        = Other
+|obtained    = Received from Trucy Enigmar.
+|description = Contains a photo of Trucy's mother, [[Thalassa Gramarye|Thalassa]].
+}}
+{{Evidence
+|image       = Generic letter (AJ).png{{!}}70px
+|name        = Transferal of Rights
+|type        = Documents
+|obtained    = Received from [[Shadi Smith]].
+|description = Document tranferring the right to perform the [[Troupe Gramarye|Gramarye]] repertoire to daughter Trucy.
+}}
+{{Evidence
+|image       = Nail Polish HD.png{{!}}70px
+|name        = Nail Polish
+|type        = Other
+|obtained    = Received from [[Solitary Cell 13]].
+|description = Retrieved from [[Kristoph Gavin]]'s cell. The nail polish is colorless.
+}}
+{{Evidence
+|image        = Gramarye stamp HD.png{{!}}70px
+|name         = Commemorative Stamp
+|type         = Other
+|obtained     = Received from Drew Studio.
+|description  = Commemorative stamp showing [[Troupe Gramarye]]. Click [[Media:En-gramaryestamp.png|here]] for details.
+|description2 = Sent from the real "client". Click [[Media:En-gramaryestamp.png|here]] for details.
+}}
+{{Evidence
+|image       = Thalassa's photo.png{{!}}70px
+|name        = Thalassa's Portrait
+|type        = Other
+|obtained    = Received from Spark Brushel.
+|description = Photo of a young Thalassa, Trucy's mother. Click [[Media:Thalassa photo.png|here]] for details.
+}}
+{{Evidence
+|image       = Zak's confession HD.png{{!}}70px
+|name        = Zak's Confession
+|type        = Documents
+|obtained    = Received from Shadi Smith.
+|description = Confession to the slaying of [[Magnifi Gramarye]]. Click [[Media:Zak confession.png|here]] for details.
+}}
+{{Evidence
+|image       = Yellow letter.png{{!}}70px
+|name        = Letter from Misham
+|type        = Evidence
+|obtained    = Retrieved from Solitary Cell 13.
+|description = Letter posted by Drew Misham just before dying. Poison traces found on the stamp.
+}}
+{{Evidence
+|image       = Generic letter (AJ).png{{!}}70px
+|name        = Letter from Mr. Wright
+|type        = Evidence
+|obtained    = Received from Phoenix Wright.
+|description = Reproduction of information found by Mr. Wright during his investigation.
+}}
+{{EvidenceNavBoxAJ}}
+
+[[Category:Evidence lists|Apollo Justice: Ace Attorney, List of Evidence in]]
+[[Category:Apollo Justice: Ace Attorney]]

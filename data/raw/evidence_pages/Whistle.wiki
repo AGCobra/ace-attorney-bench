@@ -1,0 +1,11 @@
+{{EvidenceInfo
+|image        = Whistle.png
+|description = A whistle for issuing instructions to [[Orla Shipley|Orla]]. Anyone can use one to command her, as long as they know the right signals. <br> ↳ Orla performs one trick per signal. She can't do two at a time.
+|episode     = ''[[Turnabout Reclaimed]]''
+}}
+A '''whistle''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Turnabout Reclaimed|the murder]] of [[Jack Shipley]].
+
+{{Stub}}
+{{EvidenceNavBoxDD}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Dual Destinies]]

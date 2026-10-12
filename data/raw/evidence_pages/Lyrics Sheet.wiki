@@ -1,0 +1,19 @@
+{{EvidenceInfo
+|name        = Lyrics sheet
+|image       = Lyrics.png
+|description = Contains the lyrics to [[The Guitar's Serenade|Lamiroir's ballad]]. Click here for details.
+|type        = Documents
+|obtained    = Received from [[Klavier Gavin|Prosecutor Gavin]].
+|episode     = ''[[Turnabout Serenade]]''
+}}
+A '''lyrics sheet''' was a piece of evidence in [[Apollo Justice]]'s [[investigation]] into [[Turnabout Serenade|the murder]] of [[Romein LeTouse]].
+
+==Contents==
+<gallery>
+Guitar's Serenade lyrics.png
+</gallery>
+
+{{Stub}}
+{{EvidenceNavBoxAJ}}
+[[Category:Evidence]]
+[[Category:Apollo Justice: Ace Attorney]]

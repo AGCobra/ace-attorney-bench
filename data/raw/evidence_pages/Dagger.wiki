@@ -1,0 +1,17 @@
+:''This article is about the piece of evidence in ''[[Bridge to the Turnabout]]''. For similar pieces of evidence, see [[Knife (disambiguation)]].''
+{{EvidenceInfo
+|image        = Bloody dagger.png
+|description  = Found behind a tree in the [[Inner Temple]] [[garden]]. The blood is being analyzed now. <br> ↳ Found stuck in a pine tree in Inner Temple Garden. The blood doesn't match [[Misty Fey|the victim]]'s.
+|type         = Weapons
+|obtained     = Submitted as evidence by [[Godot]].
+|episode      = ''[[Bridge to the Turnabout]]''
+}}
+A '''dagger''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Bridge to the Turnabout|the murder]] of [[Misty Fey]].
+
+==Murder of Elise Deauxnim==
+:''Main article: [[Bridge to the Turnabout]]''
+Upon being channeled by Misty Fey, [[Dahlia Hawthorne]] attempted to use this weapon to assassinate [[Maya Fey]]. When Prosecutor [[Godot]] intervened, Hawthorne struck back, knocking off his visor and leaving a wound on his face. Godot later submitted the dagger as evidence, and the blood on it was determined not to have belonged to the victim. [[Phoenix Wright]] used this information to try to prove his accusation against Godot, suggesting that another test be performed, deciding the matter once and for all. Unfortunately for him, this decisive evidence had the fatal flaw of being submitted by the man whom he was accusing, nullifying any possibility that the bloodstain on it at that point belonged to him, even if the dagger had drawn blood from him in the past. Moreover, Godot had no visible wound, and had had no opportunity to change his clothing. Wright, having had every other possibility eliminated, correctly deduced that the wound was underneath Godot's visor, finally solving the case.
+{{Stub}}
+{{EvidenceNavBoxT&T}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Trials and Tribulations]]

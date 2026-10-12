@@ -1,0 +1,15 @@
+{{EvidenceInfo
+|name        = Robbery report
+|image       = Voiceprint Analysis.png
+|description = A report filed a year ago by one [[Paul Atishon|Mr. Paul Atishon-Wimperson]] for the theft of the Crystal of [[Ami Fey]].
+|episode     = ''[[Turnabout Revolution]]''
+}}
+A '''robbery report''' was a piece of evidence in the [[Turnabout Revolution|civil trial]] to determine ownership of the [[Founder's Orb]]. It was filed by [[Paul Atishon]] regarding the theft of the Crystal of [[Ami Fey]].
+
+==Contents==
+{{Quote||The Crystal of Ami Fey was discovered to be missing from the Atishon storehouse at 10 AM. The storehouse lock had been picked. <br><br> Paul Atishon-Wimperson}}
+
+{{Stub}}
+{{EvidenceNavBoxSoJ}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Spirit of Justice]]

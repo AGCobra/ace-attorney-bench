@@ -1,0 +1,22 @@
+{{EvidenceInfo
+|image       = Wire tap.png
+|description = Found in [[April May|Miss May]]'s [[Gatewater Hotel|hotel room]].
+|type        = Evidence
+|obtained    = Retrieved at [[Gatewater Hotel]].
+|episode     = ''[[Turnabout Sisters]]''
+}}
+{{Quote|April May|Isn't tippity-tapping er... irrelevant?|''[[Turnabout Sisters]]''}}
+
+A '''[[Wikipedia:Telephone tapping|wiretap]]''' is a concealed device connected to a telephone or other communications system that allows a third party to listen in on or record conversations. One such device was covertly installed in [[Mia Fey|Mia Fey's]] [[Fey & Co. Law Offices|office]] phone prior to [[Turnabout Sisters|her murder]].
+
+==Role in the Mia Fey murder investigation==
+:''Main article: [[Turnabout Sisters]]''
+Prior to Mia Fey's murder, Redd White of [[Bluecorp]] had [[April May]] install the wiretap on Fey's phone. The receiving end was then put in the hotel room the two were staying in. Using the wiretap, they found out that Fey had a list of people Bluecorp was blackmailing.
+
+During his [[investigation]] into the murder, [[Phoenix Wright]] discovered the wiretap in a drawer in April May's [[Gatewater Hotel|hotel room]]. When May later testified in court, Wright presented the wiretap to prove that the only reason she had known that [[The Thinker]] statue in Fey's office was a clock was because she had tapped [[Maya's Cell Phone|Fey's phone call]] with [[Maya Fey|her younger sister]]. As a result, May was arrested for wiretapping.
+
+The next day, Prosecutor [[Miles Edgeworth]] suggested that White was actually the one who placed the wiretap. That way, he'd know that there was a lamp in Fey's office despite the fact that it couldn't have been seen from the hotel room, framing Wright as Fey's killer. However, Wright presented the [[Receipt|lamp's receipt]], showing the court that the lamp wasn't there at the time White allegedly put the wiretap in the office.
+
+{{EvidenceNavBoxPW}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney]]
