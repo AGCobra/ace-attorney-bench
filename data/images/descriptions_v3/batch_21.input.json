@@ -1,0 +1,170 @@
+[
+ {
+  "file": "Dead Dustin.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Dead_Dustin-baa72d44.png",
+  "size": "1920x1080",
+  "tiles": [
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Dead_Dustin-baa72d44/r1c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Dead_Dustin-baa72d44/r1c2.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Dead_Dustin-baa72d44/r2c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Dead_Dustin-baa72d44/r2c2.png"
+  ],
+  "role": [
+   "evidence detail (what the Check screen shows)"
+  ],
+  "court_record_item": [
+   "Crime Photo 1"
+  ],
+  "game": [
+   "Justice for All"
+  ],
+  "candidates": []
+ },
+ {
+  "file": "Emasdrawing.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Emasdrawing-8ac8310f.png",
+  "size": "1920x1080",
+  "tiles": [
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Emasdrawing-8ac8310f/r1c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Emasdrawing-8ac8310f/r1c2.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Emasdrawing-8ac8310f/r2c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Emasdrawing-8ac8310f/r2c2.png"
+  ],
+  "role": [
+   "evidence detail (what the Check screen shows)"
+  ],
+  "court_record_item": [
+   "Evidence List"
+  ],
+  "game": [
+   "Phoenix Wright: Ace Attorney"
+  ],
+  "candidates": []
+ },
+ {
+  "file": "Lotta Channeling Photo 2.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Lotta_Channeling_Photo_2-38e601c3.png",
+  "size": "1920x1080",
+  "tiles": [
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Lotta_Channeling_Photo_2-38e601c3/r1c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Lotta_Channeling_Photo_2-38e601c3/r1c2.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Lotta_Channeling_Photo_2-38e601c3/r2c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Lotta_Channeling_Photo_2-38e601c3/r2c2.png"
+  ],
+  "role": [
+   "evidence detail (what the Check screen shows)"
+  ],
+  "court_record_item": [
+   "Lotta's Photo 2"
+  ],
+  "game": [
+   "Justice for All"
+  ],
+  "candidates": []
+ },
+ {
+  "file": "Secretchamber.jpg",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Secretchamber-41186597.png",
+  "size": "1920x1080",
+  "tiles": [
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Secretchamber-41186597/r1c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Secretchamber-41186597/r1c2.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Secretchamber-41186597/r2c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Secretchamber-41186597/r2c2.png"
+  ],
+  "role": [
+   "evidence detail (what the Check screen shows)"
+  ],
+  "court_record_item": [
+   "Rebel Hideout Photo"
+  ],
+  "game": [
+   "Spirit of Justice"
+  ],
+  "candidates": []
+ },
+ {
+  "file": "WatchPhoto.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/WatchPhoto-09b7a7c9.png",
+  "size": "1920x1080",
+  "tiles": [
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/WatchPhoto-09b7a7c9/r1c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/WatchPhoto-09b7a7c9/r1c2.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/WatchPhoto-09b7a7c9/r2c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/WatchPhoto-09b7a7c9/r2c2.png"
+  ],
+  "role": [
+   "evidence detail (what the Check screen shows)"
+  ],
+  "court_record_item": [
+   "Crime Photo 2"
+  ],
+  "game": [
+   "Trials and Tribulations"
+  ],
+  "candidates": []
+ },
+ {
+  "file": "Mask Atmey.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Mask_Atmey-aa28a38c.png",
+  "size": "1920x1080",
+  "tiles": [
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Mask_Atmey-aa28a38c/r1c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Mask_Atmey-aa28a38c/r1c2.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Mask_Atmey-aa28a38c/r2c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Mask_Atmey-aa28a38c/r2c2.png"
+  ],
+  "role": [
+   "evidence detail (what the Check screen shows)"
+  ],
+  "court_record_item": [
+   "Security Camera Photo"
+  ],
+  "game": [
+   "Trials and Tribulations"
+  ],
+  "candidates": []
+ },
+ {
+  "file": "Eagle River Map.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Eagle_River_Map-4b79273e.png",
+  "size": "1920x1080",
+  "tiles": [
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Eagle_River_Map-4b79273e/r1c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Eagle_River_Map-4b79273e/r1c2.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Eagle_River_Map-4b79273e/r2c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Eagle_River_Map-4b79273e/r2c2.png"
+  ],
+  "role": [
+   "evidence detail (what the Check screen shows)"
+  ],
+  "court_record_item": [
+   "Dusky Bridge Map"
+  ],
+  "game": [
+   "Trials and Tribulations"
+  ],
+  "candidates": []
+ },
+ {
+  "file": "Unstable Jar (English Trilogy) 3.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Unstable_Jar_English_Trilogy_3-2114b5b3.png",
+  "size": "1920x1080",
+  "tiles": [
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Unstable_Jar_English_Trilogy_3-2114b5b3/r1c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Unstable_Jar_English_Trilogy_3-2114b5b3/r1c2.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Unstable_Jar_English_Trilogy_3-2114b5b3/r2c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Unstable_Jar_English_Trilogy_3-2114b5b3/r2c2.png"
+  ],
+  "role": [
+   "evidence detail (what the Check screen shows)"
+  ],
+  "court_record_item": [
+   "Unstable Jar"
+  ],
+  "game": [
+   "Phoenix Wright: Ace Attorney"
+  ],
+  "candidates": []
+ }
+]

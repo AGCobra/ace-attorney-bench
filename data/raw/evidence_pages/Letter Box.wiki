@@ -1,0 +1,14 @@
+{{EvidenceInfo
+|name        = Letter box
+|image       = Letterbox.png
+|description = [[Drew Misham]]'s contact with the outside world. It's empty.
+|type        = Other
+|obtained    = Retrieved from [[Drew Studio]].
+|episode     = ''[[Turnabout Succession]]''
+}}
+A '''letter box''' was a piece of evidence in [[Apollo Justice]] and [[Phoenix Wright]]'s [[investigation]] into [[Turnabout Succession|the murder]] of [[Drew Misham]].
+
+{{Stub}}
+{{EvidenceNavBoxAJ}}
+[[Category:Evidence]]
+[[Category:Apollo Justice: Ace Attorney]]

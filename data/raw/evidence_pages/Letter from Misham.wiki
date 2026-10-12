@@ -1,0 +1,26 @@
+{{EvidenceInfo
+|name        = Letter from Misham
+|image       = Yellow letter.png
+|description = Letter posted by [[Drew Misham]] just before dying. [[Atroquinine|Poison]] traces found on the [[Commemorative Stamp|stamp]].
+|type        = Evidence
+|obtained    = Retrieved from [[Solitary Cell 13]].
+|episode     = ''[[Turnabout Succession]]''
+}}
+A '''letter from [[Drew Misham]]''' was a piece of evidence in [[Apollo Justice]] and [[Phoenix Wright]]'s [[investigation]] into [[Turnabout Succession|Misham's murder.]]
+
+
+
+==Letter of death==
+:''Main article: [[Turnabout Succession]]''
+[[Drew Misham]] wrote this letter to an anonymous client named "David Krisler", a pseudonym for [[Kristoph Gavin]]. Seven years earlier, Gavin had bought [[Notebook Page|a forged diary page]] from Drew and given his daughter [[Vera Misham|Vera]] a special "magic charm". Said charm was [[Nail Polish|a bottle of nail polish]] laced with [[atroquinine]] to keep Vera from talking about the page she made, but Drew never found out about this.
+
+Eventually, reporter [[Spark Brushel]] learned about Drew's double life as a forger and set up an interview. By then, Drew had grown fearful of Vera's secret charm and wrote a letter to Gavin, telling him to remove the "spell" he had put on Vera while reassuring him that he would never talk to anyone about his requested forgery. The only available stamp for Drew to use was a [[Troupe Gramarye]] [[Commemorative Stamp|commemorative stamp]] he received from "Krisler" seven years ago; Gavin had requested that he use the stamp to confirm that he received the payment for the page, but Vera loved Troupe Gramarye so much that she had kept the stamp. Unbeknown to Drew, the stamp also had atroquinine on it. Misham put the letter in his [[Letter Box|letter box]] just before beginning his interview with Brushel; fifteen minutes later, he succumbed to the poison from the stamp and died.
+
+==Contents==
+[[File:Letter from Misham contents.png|thumb|left]]
+{{Quote||The interview request came, <br> like you said it would, and <br> they're looking into the case. <br> I swear on my life I won't <br> tell them about you. <br> So please, release the "spell" <br> you've put on my daughter. <br> I'll write later with a <br> report. <br>
+::Drew Misham}}
+
+{{EvidenceNavBoxAJ}}
+[[Category:Evidence]]
+[[Category:Apollo Justice: Ace Attorney]]

@@ -1,0 +1,26 @@
+{{EvidenceInfo
+|name        = Dl-6 Incident photo
+|image       = DL-6 Incident Photo.png
+|description = Photograph of the scene of [[DL-6 Incident|the murder]]. Click [[Media:Gregcrimescene.png|here]] for details.
+|type        = Photographs
+|obtained    = Retrieved from the [[Records Room]].
+|episode     = ''[[Turnabout Goodbyes]]''
+}}A '''photograph of the [[DL-6 Incident]]''' [[crime scene]] was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Turnabout Goodbyes|the murder]] of [[Robert Hammond]].
+
+== DL-6 resolution ==
+:''Main article: [[Turnabout Goodbyes]]''
+Wright added it to the [[court record]] shortly after reading the DL-6 case file. He later used it to prove that there were two gunshots, as there were bullet holes in both the body and the door.
+
+== In other media ==
+In the [[Ace Attorney (anime)|anime adaptation]], the placement of Gregory's corpse and background are altered; particularly his body is next to the door and the elevator is solid wood with no windows or panels.
+
+== Contents ==
+<gallery>
+Gregcrimescene.png|Game version
+File:Shin Mitsurugi.png|Anime version
+</gallery>
+
+{{Stub}}
+{{EvidenceNavBoxPW}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney]]

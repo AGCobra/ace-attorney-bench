@@ -1,0 +1,17 @@
+{{EvidenceInfo
+|name        = Jack's autopsy report
+|image       = Autopsy report.png
+|description = Time of death: 10/15 at 2:30 PM. Cause: Pierced through the chest by [[Samurai Spear|a spear]].
+|type        = Reports
+|obtained    = Received from Detective [[Dick Gumshoe]].
+|episode     = ''[[Turnabout Samurai]]''
+}}
+'''[[Jack Hammer]]'s [[autopsy report]]''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Turnabout Samurai|Hammer's murder]].
+
+==Hammer's murder==
+:''Main article: [[Turnabout Samurai]]''
+Wright received the report from [[Dick Gumshoe]].{{Stub}}
+{{EvidenceNavBoxPW}}
+[[Category:Evidence]]
+[[Category:Autopsy reports]]
+[[Category:Phoenix Wright: Ace Attorney]]

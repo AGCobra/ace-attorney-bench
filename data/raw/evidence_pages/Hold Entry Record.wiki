@@ -1,0 +1,15 @@
+{{EvidenceInfo
+|name        = Hold entry record
+|image       = Voiceprint Analysis.png
+|description = A record of the key cards used to access [[Flying Chapel|the airship]] [[hold]].
+|episode     = ''[[Turnabout Time Traveler]]''
+}}
+A '''[[hold]] entry record''' for the [[Flying Chapel]] was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Turnabout Time Traveler|the murder]] of [[Dumas Gloomsbury]].
+
+==Contents==
+{{Quote||Entry No. 34: [[Dumas Gloomsbury]] <br> Entry No. 35: [[Pierce Nichody]] <br> Entry No. 36: [[Ellen Wyatt]]}}
+
+{{Stub}}
+{{EvidenceNavBoxSoJ}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Spirit of Justice]]

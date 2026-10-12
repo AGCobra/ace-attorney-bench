@@ -1,0 +1,18 @@
+{{EvidenceInfo
+|name        = Inga's autopsy report
+|image       = Autopsy Report HD.png
+|description = Stabbed from behind. Cause of death is blood loss. Time of death is approximately 3 PM.
+|type        = Reports
+|obtained    = Received from [[Ema Skye]] in [[Amara's Tomb]].
+|episode     = ''[[Turnabout Revolution]]''
+}}
+'''[[Inga Karkhuul Khura'in]]'s [[autopsy report]]''' was a piece of evidence in [[Apollo Justice]]'s [[investigation]] into [[Turnabout Revolution|Minister Inga's murder]].
+
+==Contents==
+{{Quote||Time of death: May 18, approx. 3 PM <br> <br> Cause of death: Blood loss from the stab wound in his back.}}
+
+{{Stub}}
+{{EvidenceNavBoxSoJ}}
+[[Category:Evidence]]
+[[Category:Autopsy reports]]
+[[Category:Phoenix Wright: Ace Attorney - Spirit of Justice]]

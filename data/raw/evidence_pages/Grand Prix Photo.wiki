@@ -1,0 +1,14 @@
+{{EvidenceInfo
+|name        = Grand Prix photo
+|image       = Generic Photo.png
+|description = Photo of [[Max Galactica|Max]]'s [[Magician's Grand Prix|Award Ceremony]]. Click [[Media:The Magician's Grand Prix.png|here]] for details.
+|type        = Photographs
+|obtained    = Received from [[Max Galactica|Max]].
+|episode     = ''[[Turnabout Big Top]]''
+}}
+A '''photograph from the 2017 [[Magician's Grand Prix]]''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Turnabout Big Top|the murder]] of [[Russell Berry]].
+
+{{Stub}}
+{{EvidenceNavBoxJFA}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Justice for All]]

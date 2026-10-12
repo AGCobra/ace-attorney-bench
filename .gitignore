@@ -1,0 +1,16 @@
+.env
+__pycache__/
+*.pyc
+.DS_Store
+
+# regenerated on demand from data/images/*.png
+data/images/tiles/
+data/images/model/
+
+# live-only run files (results themselves are kept)
+results/**/events.jsonl
+results/**/STOP
+results/**/.*.tmp
+
+# logs from background runs
+/*.log

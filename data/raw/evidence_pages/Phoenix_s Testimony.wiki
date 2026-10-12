@@ -1,0 +1,14 @@
+{{EvidenceInfo
+|name        = Phoenix's testimony
+|image       = GenericPaper (T&T).png
+|description = [[Doug Swallow|The victim]] fell on top of his [[umbrella]]. There was a loud sound when this happened.
+|type        = Documents
+|obtained    = Submitted as evidence during the [[trial]].
+|episode     = ''[[Turnabout Memories]]''
+}}
+'''Testimony given by [[Phoenix Wright]]''' was evidence in Wright's [[trial]] for [[Turnabout Memories|the murder]] of [[Doug Swallow]].
+
+{{Stub}}
+{{EvidenceNavBoxT&T}}
+[[Category:Statements]]
+[[Category:Phoenix Wright: Ace Attorney - Trials and Tribulations]]

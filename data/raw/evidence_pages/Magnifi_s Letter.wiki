@@ -1,0 +1,14 @@
+{{EvidenceInfo
+|name        = Magnifi's letter
+|image       = Magnifi's letter.png
+|description = Letter asking [[Zak Gramarye|Zak]] to shoot [[Magnifi Gramarye|him]]. Click [[Media:Letter to Zak.png|here]] for details.
+|type        = Documents
+|obtained    = Submitted as evidence by [[Klavier Gavin|Prosecutor Gavin]].
+|episode     = ''[[Turnabout Succession]]''
+}}
+The '''first of [[Magnifi's Letter 2|two]] letters written by [[Magnifi Gramarye]]''' was a piece of evidence in [[Apollo Justice]] and [[Phoenix Wright]]'s [[investigation]] into [[Turnabout Succession|the murder]] of [[Drew Misham]].
+
+{{Stub}}
+{{EvidenceNavBoxAJ}}
+[[Category:Evidence]]
+[[Category:Apollo Justice: Ace Attorney]]

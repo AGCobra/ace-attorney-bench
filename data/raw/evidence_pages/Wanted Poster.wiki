@@ -1,0 +1,17 @@
+{{EvidenceInfo
+|name        = Wanted poster
+|image       = Wanted Poster.png
+|description = A wanted poster describing [[Datz Are'bal|the escaped prisoner]]. Mentions a sizeable reward.
+|obtained    = Retrieved from the [[high priest's house]].
+|episode     = ''[[The Rite of Turnabout]]''
+}}
+A '''wanted poster''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[The Rite of Turnabout|the murders]] of [[Tahrust Inmee]] and [[Puhray Zeh'lot]]. It concerns [[Datz Are'bal]], a member of the insurgent group called the [[Defiant Dragons]], who escaped from [[Royal Penitentiary No. 4]]. A sizeable reward is mentioned, although [[Rayfa Padma Khura'in|the crown princess]] implied she was going to lower this reward, seemingly to prevent damage to the welfare of [[Khura'in]]'s taxpayers.
+
+==Contents==
+{{Quote|2 = Datz Are'bal <br>
+Reward: 3 million dahmas <br><br>Senior member of [[Defiant Dragons|insurgent leadership]], and former paratrooper of a foreign land. Wanted for crimes against the kingdom. Consider armed and dangerous. Contact authorities with any information!}}
+
+{{Stub}}
+{{EvidenceNavBoxSoJ}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Spirit of Justice]]

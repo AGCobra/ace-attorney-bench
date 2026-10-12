@@ -1,0 +1,6176 @@
+{{Case Tab|Rise from the Ashes}}
+[[File:Case5art.png|thumb|200px|center]]
+{{Transcript Tab6|Rise from the Ashes}}
+
+<center>{{Color|green|February 23, 2:15 PM<br>Wright & Co. Law Offices}}</center>
+
+
+Ema:<br>
+Uh... um, Mr. Wright! So... What's going on with the case, anyway!? I... I'm a little confused.
+
+Phoenix:<br>
+Huh!? W-well, um... let's see. {{Color|#0070C0|(What is going on?)}} The victim, Detective Bruce Goodman, was stabbed to death after 5:00 PM on the 21st. He died in the Prosecutor's parking lot... and the Police Department's evidence room.
+
+Ema:<br>
+What's this "and the evidence room" part!? The Prosecutor's Office and the Police Department are 30 minutes apart by car.
+
+Phoenix:<br>
+... Well... that's what we're going to find out. {{Color|#0070C0|(Or try to, at least...)}}
+
+Ema:<br>
+... Alright! Let's do it!
+
+Phoenix:<br>
+{{Color|#0070C0|(Glad she's in good spirits, but I'm not sure she's going to be much help with this...)}}
+
+Ema:<br>
+Don't be so sure, Mr. Wright.
+
+Phoenix:<br>
+Huh?
+
+Ema:<br>
+{{tt|Look, we're in this together, right?|Changed from [Would you mind coming with me?] in the original release}} I'll prove that these thick-rimmed glasses of mine aren't just for show! Let's go! Science awaits us!
+
+-----
+
+<center>{{Color|green|February 23<br>Prosecutor's Office<br>Underground Parking Lot}}</center>
+
+
+Ema:<br>
+You know, I really don't think we should worry about the Police Department murder! There wasn't even a body found there! Who cares?
+
+Phoenix:<br>
+{{tt|{{Color|#0070C0|(Yeah! It was only our victim who was killed in their evidence room. No biggie.)}}|Changed from [Of course it was our victim who was killed at the Department...] in the original release}}
+
+Ema:<br>
+{{tt|Besides, my sister would never do such a thing! I know it...|Changed from [And my sister would never do such a thing! I know it...] in the original release}}
+
+-----
+
+Edgeworth:<br>
+That oil drum... Was it empty?
+
+Angel:<br>
+The oil drum kicked over by the Chief Prosecutor... was brimming with water!
+
+-----
+
+Ema:<br>
+My sister, erasing evidence at the crime scene? Never!
+
+Phoenix:<br>
+{{Color|#0070C0|(Even though she says they don't get along, Ema really likes her sister...)}}
+
+Ema:<br>
+That's not it at all! It's just... We're both professionals at what we do... and I trust her!
+
+Phoenix:<br>
+{{Color|#0070C0|(Big words for a high school student.)}} Well, whether there was blood stains or not... The water in that oil drum washed it all away.
+
+Ema:<br>
+He he heh. Ignore the strength of my science at your own peril, Mr. Wright!
+
+Phoenix:<br>
+Huh? What's that grin for?
+
+Ema:<br>
+This situation calls for one thing, and that is... Luminol testing fluid!
+
+Phoenix:<br>
+L-luminol?
+
+Ema:<br>
+Blood is sticky stuff, you know. You can't just wash it away with a little water. Even if you can't see it, it's still there...
+
+Phoenix:<br>
+But wouldn't the police have already done those tests?
+
+Ema:<br>
+Never trust anyone's eyes but your own, Mr. Wright! Just give it a try!
+
+Phoenix:<br>
+M-me? Why do I have to do it!?
+
+Ema:<br>
+I'm a minor! I can't even drink yet!
+
+Phoenix:<br>
+{{Color|#0070C0|(We're testing blood stains with this stuff, not drinking it...)}}
+
+Ema:<br>
+Here, look, I'll lend you these glasses.
+
+Phoenix:<br>
+Huh? You had an extra pair of those things?
+
+Ema:<br>
+To test for a blood reaction, just spray the luminol on it. Like this, see? {{tt|Press [the {{Color|#E16935|A Button}} / Enter] to spray it on.|Changed from [Touch the screen to spray it on.] in the original release}} Okay! Let's find us some bloodstains!
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Spray between oil drum and red car
+}}
+
+{{NavBox row
+|
+|
+''Leads to:''<br>
+"I can see her eyes shining behind those glasses..."
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+{{Color|#0070C0|(I can see her eyes shining behind those glasses...)}} So, is this a bloodstain?
+
+Ema:<br>
+Uhhhh... It's so... ugh!
+
+Phoenix:<br>
+Ema, you're shaking.
+
+Ema:<br>
+It's just... this is my first time seeing real blood!
+
+Phoenix:<br>
+{{Color|#0070C0|(Scientific investigation in action...)}}
+
+Ema:<br>
+O-okay, well, we definitely know that this is a bloodstain. But, doesn't something strike you as odd? Scientifically speaking, of course?
+
+Phoenix:<br>
+{{Color|#0070C0|(What's odd about this... scientifically?)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The bloodstain's location
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+{{tt|Why, the bloodstain's location of course! Elementary!|Changed from [Why, the blood stain's location is odd! Elementary!] in the original release}}
+
+Ema:<br>
+H-huh? Why is that "elementary"? I mean, I would think that if there was a fight, you'd expect some bloodstains here.
+
+Phoenix:<br>
+... I suppose you might think that.
+
+Ema:<br>
+C'mon, Mr. Wright! We're all counting on you!
+
+Phoenix:<br>
+{{Color|#0070C0|(There is something odd about this bloodstain... But if it's not the location of the blood, then maybe...)}} Maybe it's the amount of blood that's odd?
+
+''Leads to:''<br>
+"I definitely think so!"
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The amount of blood
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+The perpetrator and Detective Goodman fought here, right? Don't you think there'd be a little more blood?
+
+''Leads to:''<br>
+"I definitely think so!"
+}}
+{{Boxes end}}
+
+Ema:<br>
+I definitely think so! I mean... Look at all the blood on the sole of the victim's shoe!
+
+Phoenix:<br>
+{{Color|#0070C0|({{tt|It IS pretty strange!|Changed from [It's strange!] in the original release}} {{tt|If they fought here, there'd have to have been more blood than this.|Changed from [If they fought here, there'd have to be more bloodstains than this.] in the original release}})}}
+
+Ema:<br>
+Uh, h-hey, Mr. Wright! {{tt|I'm gonna mark up {{Color|#E16935|the floor plans}} when we find a bloodstain, okay?|Changed from [See how I'm marking up the floor plans when we find a blood stain?] in the original release}} See... I'm pretty handy to have around, right?
+
+Phoenix:<br>
+{{tt|Uh, yeah. And this stuff's pretty handy, too.|Changed from [Uh, yeah. That's very... useful information to have.] in the original release}}
+
+Ema:<br>
+{{tt|I saved up my allowance to buy that!|Changed from [I saved up my allowance to buy this!] in the original release}}
+
+Phoenix:<br>
+{{tt|{{Color|#0070C0|Luminol Testing Fluid received from one very proud-looking Ema Skye.}}|Changed from [Luminol Testing Fluid information received from Ema.] in the original release}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine evidence
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Luminol Testing Fluid
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Scrawled name on bottom
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+{{Color|#0070C0|(Someone used a marker to write their name on this.)}} "Ema Skye" Don't tell me you bring this with you everywhere you go.
+
+Ema:<br>
+Well, you never know where something might go down!
+
+Phoenix:<br>
+{{Color|#0070C0|(Just what kind of a world do you think we live in...?)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+Ema:<br>
+We can't be sure that the police will reveal all their evidence in court. Sometimes they fail to mention evidence that doesn't fit with their view of the case.
+
+Phoenix:<br>
+{{tt|Then let's drag that "{{Color|#E16935|hidden evidence}}" out into the light of day!|Changed from [And we'll drag that 'hidden evidence' out into the light of day!] in the original release}}
+
+Ema:<br>
+Yeah! It feels like we're really investigating a crime now, doesn't it?
+
+Phoenix:<br>
+{{tt|{{Color|#0070C0|(Guess I should give this a spray on anything suspicious.)}}|Changed from [This luminol stuff is going to come in handy.] in the original release}}
+
+???:<br>
+Hah!
+
+Angel:<br>
+I wonder how that fluid of yours would react to a nice Deli Box?
+
+Ema:<br>
+Ms. Starr!
+
+Angel:<br>
+You only trust your own eyes, hm? Not bad, you two... This day-old Deli Box is on the house...
+
+Phoenix:<br>
+Sorry, it's just, that kind of lead in doesn't really get my mouth watering.
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Security room
+}}
+
+{{NavBox row
+|
+|
+Ema:<br>
+So that's where Ms. Starr saw the incident from.
+
+Phoenix:<br>
+You can probably see quite a lot from up there. {{Color|#0070C0|(Hmm... That probably means she wasn't lying when she saw Ms. Skye stab him...)}} Where's the security guard, anyway?
+
+Ema:<br>
+Well, this is just something I heard... But apparently he went out to buy coffee for Ms. Starr.
+
+Phoenix:<br>
+{{Color|#0070C0|(That woman is a force to be reckoned with...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Wall
+}}
+
+{{NavBox row
+|
+|
+Ema:<br>
+So, this is the famous divider.
+
+Phoenix:<br>
+It sure helped us knock a hole in that testimony today. Come to think of it, this divider helped our case more than the actual witness.
+
+Ema:<br>
+The great divider! A chip off the old parking block!
+
+Phoenix:<br>
+It's just a wall. {{Color|#0070C0|(Scientifically speaking...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Oil drum
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+So, this is the famous oil drum.
+
+Ema:<br>
+Well, no time like the present! I'll try to kick it over myself! Hii-yah! ......
+
+Phoenix:<br>
+Th-that's okay. Don't cry. {{Color|#0070C0|(That Lana Skye must be a powerful woman...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Car
+}}
+
+{{NavBox row
+|
+|
+Ema:<br>
+That's about as red as a sports car can get.
+
+Phoenix:<br>
+Yup, it's pretty red alright. {{Color|#0070C0|(The body was found in Edgeworth's car trunk... And the lock on the trunk was broken too... So, the question is why did Ms. Skye chose his car?)}}
+
+Ema:<br>
+So, what model car is it?
+
+Phoenix:<br>
+... I think it was called a "Sedan" or a "Coupe." Something like that.
+
+Ema:<br>
+Those are car types, Mr. Wright. Not models. You're a guy, aren't you, Mr. Wright? Your supposed to know these things!
+
+Phoenix:<br>
+{{Color|#0070C0|(Maybe it is about time I got my driver's license...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Trunk
+}}
+
+{{NavBox row
+|
+|
+Ema:<br>
+That's where we found that note.
+
+Phoenix:<br>
+"2/21 SL-9"... The SL-9 Incident.
+
+Ema:<br>
+A case that was due for transferal the day of the murder.
+
+Phoenix:<br>
+{{Color|#0070C0|(And the detective in charge of the case was the victim.)}}
+
+Ema:<br>
+I wonder what kind of case this SL-9 Incident thing was?
+
+Phoenix:<br>
+It's kind of hard to guess just knowing the case number.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Fence
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+"B Block" is through there. That's where visitors park.
+
+Ema:<br>
+So... Ms. Starr climbed over this fence!?
+
+Phoenix:<br>
+I-it seems so, yeah. {{Color|#0070C0|(That fence is 9 feet high at least!)}}
+
+Ema:<br>
+Well no time like the present! I think I'll give it a little try! Eeeek! ......
+
+Phoenix:<br>
+I-it's okay, don't cry. {{Color|#0070C0|(Maybe there's a Lunchland Olympics team?)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Today's trial
+}}
+
+{{NavBox row
+|
+|
+Angel:<br>
+You certainly put me in a tight spot today.
+
+Phoenix:<br>
+My apologies, Ms. Starr, but...
+
+Angel:<br>
+No, no, it's okay. It was my fault.
+
+Ema:<br>
+Oh, we know.
+
+Angel:<br>
+I witnessed everything from that security room right there. But... I was afraid that wouldn't sound convincing enough, you see... I was wrong to think that. I'm sorry.
+
+Ema:<br>
+Sorry? You lied on the witness stand! That's unforgivable!
+
+Angel:<br>
+... Little girl, don't forget what's important here. Even if the place I witnessed the events from was different, I still saw what I saw. I saw Chief Prosecutor Skye stab a man in cold blood, and that testimony still stands!
+
+Ema:<br>
+Ah...
+
+Angel:<br>
+I swear it on my honor as a detective! She stabbed Goodman!
+
+Ema:<br>
+...!
+
+Phoenix:<br>
+{{Color|#0070C0|(I know this photograph has something important to tell us... but what?)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Detective Starr
+}}
+
+{{NavBox row
+|
+|
+Ema:<br>
+So... you were a detective, weren't you, Ms. Starr?
+
+Angel:<br>
+Yes... It was a long time ago. Well, two years ago. No matter how hardened the criminal, when they faced me... They coughed it up.
+
+Phoenix:<br>
+Coughed it... up?
+
+Angel:<br>
+They confessed. They babbled like babies. You know, I may seem like a demon sometimes... But I can be an angel, too.
+
+Phoenix:<br>
+I wouldn't doubt it.
+
+Angel:<br>
+Every day, I dragged the dirt out of the mouths of suspect after suspect... And before long, they called me... The Cough-up Queen!
+
+Ema:<br>
+Oh, and here I had thought someone had gotten food poisoning from your lunches.
+
+Phoenix:<br>
+And... you were "let go"? Er... fired?
+
+-----
+
+Angel:<br>
+I felt that I had found my dream job when I became an investigator... And if these prim and proper prosecutors hadn't let me go, I'd still be one today.
+
+-----
+
+Angel:<br>
+It's all because of that case... {{Color|#E16935|The SL-9 Incident}}.
+
+Phoenix:<br>
+{{tt|SL-9!? {{Color|#0070C0|(Wait! She doesn't mean...!)}}|Changed from [Ess... el..? (Wait! She doesn't mean...!)] in the original release}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = SL-9 Incident (appears after "Detective Starr", presenting Victim's Note or Switchblade Knife, and presenting Crime Photo)
+}}
+
+{{NavBox row
+|
+|
+Angel:<br>
+{{tt|That incident really opened up my eyes to the truth.|Changed from [That's when I learned the truth.] in the original release}} We're nothing to them. Disposable.
+
+Ema:<br>
+{{tt|Disposable? To who?|Changed from [Disposable?] in the original release}}
+
+Angel:<br>
+Two years ago... it was the biggest case I'd ever handled. The police and the prosecutors were desperate for decisive evidence.
+
+Ema:<br>
+So... they didn't solve it?
+
+Angel:<br>
+On the contrary. It was solved quite cleanly. The criminal was caught and executed.
+
+Phoenix:<br>
+{{Color|#0070C0|(E-executed...?)}}
+
+Angel:<br>
+Yes, the criminal got what was coming to him. It doesn't get any cleaner than that. {{tt|The only problem was... they never did find decisive evidence. Not a shred.|Changed from [The only problem was... they never did find decisive evidence. Not even a little.] in the original release}}
+
+Phoenix:<br>
+What!? But the criminal was executed, right?
+
+Angel:<br>
+{{tt|On the basis of evidence... of a sort. Made up evidence.|Changed from [Evidence... of a sort. Made up evidence.] in the original release}}
+
+Ema:<br>
+Wh-what? You mean they executed someone with fabricated evidence!?
+
+Angel:<br>
+... The best part came several months after the trial. Every detective involved with the case was dealt with. Some were demoted to patrolmen, others found themselves out of a job...
+
+Ema:<br>
+And... you were one of those?
+
+Angel:<br>
+Myself, and one other person you know well.
+
+Phoenix:<br>
+{{Color|#0070C0|(Wait, could it be...?)}}
+
+Angel:<br>
+{{tt|Exactly. Detective Jake Marshall.|Changed from [Exactly. Officer Jake Marshall.] in the original release}} {{tt|Oops, I mean, Police Department security detail "Officer" Jake Marshall.|Changed from [He's on security detail in the Police Department, isn't he?] in the original release}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Detective Marshall (appears after "SL-9 Incident")
+}}
+
+{{NavBox row
+|
+|
+Angel:<br>
+As professional detectives, we investigated that case from every angle. Jake was particularly determined. And then... it was over. And he was demoted. However... He hasn't forgotten. And neither have I!
+
+Phoenix:<br>
+You haven't forgotten {{Color|#E16935|SL-9}}?
+
+Angel:<br>
+There was another side to that case, a hidden side. That's what we're after now. And no one up in their fancy offices can stop us.
+
+Ema:<br>
+Wait! Th-those lunches you sell...
+
+Angel:<br>
+There is only one reason I come to sell lunches in this accursed office. I come here to meet old friends... boyfriends that can help me investigate.
+
+Phoenix:<br>
+{{Color|#0070C0|(Ms. Starr's old boyfriends... How many does she have, anyway? Just when the detectives on this case have disappeared, we find new evidence...)}}
+
+Ema:<br>
+There has to be a connection!
+
+Angel:<br>
+So, Rookie...
+
+Phoenix:<br>
+Wh-what!
+
+Angel:<br>
+It seems like you're serious about investigating this case...
+
+Phoenix:<br>
+Yes.
+
+Angel:<br>
+Then you should take this.
+
+Phoenix:<br>
+A... Salisbury Steak Lunch?
+
+Angel:<br>
+I know a certain guy who might help you if you tempt him with this treat...
+
+{{Color|#0070C0|Steak Lunch received from Ms. Starr.}}
+
+Ema:<br>
+Um, Ms. Starr...? Officer Marshall... is he your... uh, are you his...? Are you g-g-g-going out!?
+
+Angel:<br>
+Why do you want to know?
+
+Ema:<br>
+I was just wondering what happened to him? A long time ago, when he was helping my sister do cases, he was so nice. He got along so well with my sister, it made me jealous. And... he was nice to me too, back then.
+
+Phoenix:<br>
+{{Color|#0070C0|(This would be when Officer Marshall was a detective.)}}
+
+Ema:<br>
+But now... now he's so cold!
+
+Angel:<br>
+... Jake and I are merely cooperating on this investigation. We're putting the past to rest, as it were. Nothing more than that.
+
+Ema:<br>
+I... I see. Thank you.
+
+Phoenix:<br>
+{{Color|#0070C0|(Officer Jake Marshall... Hmm...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Detective Marshall (subsequent times)
+}}
+
+{{NavBox row
+|
+|
+Angel:<br>
+As professional detectives, we investigated that case from every angle. Jake was particularly determined. And then... it was over. And he was demoted. However... He hasn't forgotten. And neither have I!
+
+Phoenix:<br>
+You haven't forgotten {{Color|#E16935|SL-9}}?
+
+Angel:<br>
+There was another side to that case, a hidden side. That's what we're after now. And no one up in their fancy offices can stop us.
+
+Ema:<br>
+Wait! Th-those lunches you sell...
+
+Angel:<br>
+There is only one reason I come to sell lunches in this accursed office. I come here to meet old friends... boyfriends that can help me investigate.
+
+Phoenix:<br>
+{{Color|#0070C0|(Ms. Starr's old boyfriends... How many does she have, anyway?)}}
+}}
+{{Boxes end}}
+}} 
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Attorney's Badge
+}}
+
+{{NavBox row
+|
+|
+Angel:<br>
+That looks like a petrified piece of provolone.
+
+Phoenix:<br>
+Huh? I-it's not! It's my attorney's badge!
+
+Angel:<br>
+... I'd think a petrified piece of provolone would fetch more on the open market.
+
+Phoenix:<br>
+Look, my badge isn't up for sale. Not yet, at least.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Goodman's ID
+}}
+
+{{NavBox row
+|
+|
+Angel:<br>
+I had one of those up until two years ago...
+
+Ema:<br>
+Back when you were the Cough-up Queen, right?
+
+Phoenix:<br>
+We found this ID card here in this parking lot...
+
+Angel:<br>
+Well, there's no mistaking that. It's definitely Goodman's.
+
+Phoenix:<br>
+But... It's the same ID as the man who was killed at the Police Department.
+
+Angel:<br>
+... That's impossible.
+
+Phoenix:<br>
+{{Color|#0070C0|(I wish I could be so sure...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Edgeworth's Knife
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+A body with Edgeworth's knife stuck in it was found in Edgeworth's car.
+
+Angel:<br>
+I'd think he owes me his gratitude.
+
+Phoenix:<br>
+Gratitude?
+
+Angel:<br>
+Why, if I hadn't witnessed the crime...
+
+Ema:<br>
+Mr. Edgeworth would have been the suspect!
+
+Phoenix:<br>
+{{Color|#0070C0|(Hmm... I wonder.)}}
+
+Angel:<br>
+Still, it's strange. Why didn't our Chief Prosecutor have her own murder weapon ready?
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Victim's Note or Switchblade Knife
+}}
+
+{{NavBox row
+|
+|
+Ema:<br>
+Um... What do you think about this?
+
+Angel:<br>
+{{tt|The "{{Color|#E16935|SL-9 Incident}}"... It's written on that knife...|Changed from ["SL-9 Incident"... On that knife...] in the original release}} And on that note... Goodman... Goodman was the head detective on that case, you know.
+
+Ema:<br>
+Really?
+
+Angel:<br>
+That knife was evidence from that case... the murder weapon. It was due for transferal the very day that Goodman was killed. As I suspected... SL-9 isn't over! Not yet!
+
+Phoenix:<br>
+Do you think you could tell us more about the {{Color|#E16935|SL-9 Incident}}?
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Lana's Cell Phone
+}}
+
+{{NavBox row
+|
+|
+Angel:<br>
+It was when I grabbed the Chief Prosecutor on the shoulder... She dropped that phone on the pavement.
+
+Phoenix:<br>
+That's when you heard her talking about the "{{Color|#E16935|muffler}}," right?
+
+Angel:<br>
+Little did I know... it was a trap! The red car's muffler, and the prosecutor's red muffler!
+
+Phoenix:<br>
+{{Color|#0070C0|(What was Ms. Skye really trying to say, I wonder?)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Crime Photo
+}}
+
+{{NavBox row
+|
+|
+Angel:<br>
+If you think about it, I could have taken that picture from the guard room. But... even I get flustered sometimes.
+
+Phoenix:<br>
+So, you went straight to the scene of the crime?
+
+Angel:<br>
+{{tt|I rushed towards the chain link fence in an effort to stop the murder.|Changed from [And climbed the chain link fence in an effort to stop the murder?] in the original release}} That's when I took this photo, yes.
+
+Ema:<br>
+In other words... five minutes after the crime?
+
+Angel:<br>
+Those five minutes are the whole problem... The hole in my testimony, as it were.
+
+Ema:<br>
+The five minutes weren't the problem, Ms. Starr, you lying was the problem!
+
+Angel:<br>
+Listen, little girl. I've had my testimony "disregarded" before... And I wasn't going to have it disregarded again! Just like that time...
+
+Phoenix:<br>
+{{Color|#0070C0|(That time...?)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Steak Lunch
+}}
+
+{{NavBox row
+|
+|
+Angel:<br>
+You'll give that to Jake like I asked, won't you?
+
+Ema:<br>
+Um...! Y-you, and Officer M-Marshall, you... uh... A-a-a-a-are y-you... Are you going out!?
+
+Angel:<br>
+... Jake and I are cooperating on an investigation, that's all. We're just putting the past to rest.
+
+Ema:<br>
+Thank you.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Anything else
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Could you take a look at this?
+
+Angel:<br>
+You!
+
+Phoenix:<br>
+Y-yes!?
+
+Angel:<br>
+You said you wanted some hot tea, right?
+
+Phoenix:<br>
+Uh, no, but thanks. {{Color|#0070C0|(She didn't even look at it.)}}
+
+Ema:<br>
+Mmm! You must have to brew the leaves a long time to get rich flavor like this!
+
+Angel:<br>
+We "pre-infuse" the leaves with steam before brewing.
+
+Ema:<br>
+I knew it! So that's the secret to their aroma! Exquisite!
+
+Phoenix:<br>
+{{Color|#0070C0|(The only thing I'm smelling here is wasted time...)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine evidence
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Steak Lunch
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Steak
+}}
+
+{{NavBox row
+|
+|
+Ema:<br>
+Wow, my mouth is watering! I can almost hear the sound of steak frying on the grill!
+
+Phoenix:<br>
+No doubt it's all cold and tough by now.
+
+Ema:<br>
+No, I'm sure it's delicious! Ms. Starr poured her heart into making this!
+
+Phoenix:<br>
+So long as she didn't put any other organs in there...
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Label on bottom of box
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Let's see... "Ingredients: Meat"
+
+Ema:<br>
+She must mean "beef." She probably just wrote it generically.
+
+Phoenix:<br>
+Uh... yeah. Let's hope so.
+
+Ema:<br>
+Of course, as a scientist I have to check what additives she used.
+
+Phoenix:<br>
+Go to town.
+
+Ema:<br>
+Huh? It says here... "Hours of sweat and labor."
+
+Phoenix:<br>
+So that's why the sauce is so salty...
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Spray luminol
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Phone
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+This blood must be from when Lana...
+
+Ema:<br>
+No! My sister isn't the murderer!
+
+Phoenix:<br>
+But she did call you, didn't she? At the time of the crime?
+
+Ema:<br>
+...
+
+Phoenix:<br>
+And her right hand is bandaged.
+
+Ema:<br>
+Hey! Just whose side are you on!?
+
+Phoenix:<br>
+This has nothing to do with "taking sides." {{Color|#0070C0|(So... This means that Lana's hand had blood on it. This just keeps getting worse...)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+''Wright & Co. Law Offices''
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Bookshelf
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Difficult-looking legal books stand in a formidable row. They mock me.
+
+Ema:<br>
+Oh, I tried studying one of those just now. Remember what they were talking about in the trial today...?
+
+Phoenix:<br>
+Oh, right, evidence law. So, did you learn anything?
+
+Ema:<br>
+Well, when I tried reading it made my head hurt.
+
+Phoenix:<br>
+Oh...
+
+Ema:<br>
+Then, when I closed it, it slipped out of my hand and fell on my foot.
+
+Phoenix:<br>
+{{Color|#0070C0|(Oddly enough I find myself identifying with her on this one...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Charley the plant
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Mia's plant, "Charley." I've been taking care of him in Maya's absence. Huh? He looks a little yellow today...
+
+Ema:<br>
+Oh, I watered him just now. I mixed in a lot, too.
+
+Phoenix:<br>
+Mixed in... what?
+
+Ema:<br>
+Why my very own scientific additive! Well, Charley? You like it?
+
+Phoenix:<br>
+I told you, he's turning yellow!
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Desk
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Mia's desk. I sit here even less now that I've stopped taking cases.
+
+Ema:<br>
+Uh oh! I have a history test coming up next week! I'd better study! I'm borrowing this desk, okay? Let's see... George Washington was the first king of America...
+
+Phoenix:<br>
+{{Color|#0070C0|(Sorry, Mia...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Window
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Looks like it's cleaning day again at the hotel across the way. I hear they're planning a second branch outside the city. Egad! The bellboy was staring right at me.
+
+Ema:<br>
+He looks wimpy, but you can tell, there's a sharp edge under that facade. That bellboy is going to be someone someday.
+
+Phoenix:<br>
+{{Color|#0070C0|(Wish someone would say that about me...)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = What to do
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Well... where should we begin?
+
+Ema:<br>
+Oh, well, isn't it obvious? We should begin with that, y'know... that thing.
+
+Phoenix:<br>
+The mystery of the victim I guess. How could one man, Detective Goodman... be killed in two places {{Color|#E16935|simultaneously}}?
+
+Ema:<br>
+Oh, well, you see...
+
+Phoenix:<br>
+We should go to the Police Department... the evidence room was it?
+
+Ema:<br>
+Uh... I'm not being very useful here, am I...
+
+Phoenix:<br>
+{{Color|#0070C0|(No, no! You're being very... helpful.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Any ideas
+}}
+
+{{NavBox row
+|
+|
+Ema:<br>
+Poor Mr. Edgeworth...
+
+-----
+
+Gant:<br>
+{{tt|I know you're going through a tough time, Worthy... What with all those rumors...|Changed from [You are becoming a thorn in my side, Worthy... There've been rumors...] in the original release}} {{tt|You were even in the defendant's chair just this past December...!|Chagned from [After all, you were in the defendant's chair just last year...!] in the original release}}
+
+Edgeworth:<br>
+...!
+
+-----
+
+Ema:<br>
+There was that business with him not reading that officer's report...
+
+Phoenix:<br>
+Ah, about the killing at the Police Department, right. {{Color|#0070C0|(The Chief of Police was right about that... But I can't help but think... Someone at the Police Department doesn't like Edgeworth...)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Goodman's ID
+}}
+
+{{NavBox row
+|
+|
+Ema:<br>
+That number was the clincher, wasn't it!
+
+Phoenix:<br>
+5842189... It's in the record.
+
+Ema:<br>
+The ID number of the detective killed at {{Color|#E16935|the Police Department}} that day at 5:15. But... we found this card in {{Color|#E16935|the parking lot}} at the Prosecutor's Office.
+
+Phoenix:<br>
+... {{Color|#0070C0|(Something to think about later when I'm not so busy.)}}
+
+Ema:<br>
+Don't leave me here to do all the thinking alone!
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Prosecutor Trophy
+}}
+
+{{NavBox row
+|
+|
+Ema:<br>
+I bet you'd be pretty happy with a "King of Attorneys" shield, too, huh?
+
+Phoenix:<br>
+We defense attorneys are a scattered, unrecognized bunch.
+
+Ema:<br>
+Still... I wonder why the trophy shield is broken?
+
+Phoenix:<br>
+It is pretty odd, huh? {{Color|#0070C0|(I doubt it has anything to do with this case though...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Edgeworth's Knife
+}}
+
+{{NavBox row
+|
+|
+Ema:<br>
+So... Mr. Edgeworth's knife was the murder weapon.
+
+Phoenix:<br>
+Right... or so the witness, Ms. Starr, claims. She saw your sister stab Mr. Goodman with this knife.
+
+Ema:<br>
+Ugh... You know, all of this is that Angel Starr's fault!
+
+Phoenix:<br>
+She's not the one on trial here.
+
+Ema:<br>
+Well, no, but she must have seen it wrong!
+
+Phoenix:<br>
+Her eyesight isn't on trial here, either.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Lana's Cell Phone
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+According to Ms. Starr's testimony... Ms. Skye used her phone right after the murder... she called you, right?
+
+Ema:<br>
+B-but...! She hung up right away. And it was a bad connection. I couldn't hear anything.
+
+Phoenix:<br>
+{{Color|#0070C0|(Because it was an underground parking lot, I suppose...)}}
+
+Ema:<br>
+She did say something about a "muffler"... but got cut off...
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Crime Photo
+}}
+
+{{NavBox row
+|
+|
+Ema:<br>
+Th-this photograph... Ms. Starr must have been seeing things!
+
+Phoenix:<br>
+And photographing things? {{Color|#0070C0|(This proves Ms. Skye was there at the scene of the crime! She is connected to this crime somehow... but how?)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Switchblade Knife
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Why would this have been in the car's exhaust pipe?
+
+Ema:<br>
+It's evidence from an old case, right?
+
+Phoenix:<br>
+Right... the SL-9 incident. It was already solved, apparently. {{Color|#0070C0|(This knife was stolen on the day of the evidence transferal... Maybe I should look into this "{{tt|{{Color|#E16935|S-L9}}|[sic]}} Incident"...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Luminol Testing Fluid
+}}
+
+{{NavBox row
+|
+|
+Ema:<br>
+This stuff is pretty expensive.
+
+Phoenix:<br>
+You don't say. How much does it cost?
+
+Ema:<br>
+I'd say about $10 per gram! I save up my allowance to buy it.
+
+Phoenix:<br>
+Your allowance...? Does your sister give you that?
+
+Ema:<br>
+Yes. We don't have parents...
+
+Phoenix:<br>
+R-right...
+
+Ema:<br>
+Sometimes she even gives me a bottle instead of my allowance!
+
+Phoenix:<br>
+A bottle of luminol testing fluid...? {{Color|#0070C0|(Man, I'd just take the allowance myself...)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+<center>{{Color|green|February 23<br>Detention Center<br>Visitor's Room}}</center>
+
+
+Phoenix:<br>
+Looks like Ms. Skye is in questioning...
+
+Ema:<br>
+I hope the detectives aren't yelling at her... "How did you kill him in two places at the same time!" Can you imagine?
+
+Phoenix:<br>
+How's she supposed to answer that! {{Color|#0070C0|(Wait a second... The Chief said they'd caught the criminal at the Police Department!)}}
+
+Ema:<br>
+Let's come back later!
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Security guard
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+This guard monitors the visitor's room. One murder at the Prosecutor's Office... one at the Police Department... He must be frozen with fear thinking that he might be next...
+
+Ema:<br>
+Don't scare the poor guy!
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+<center>{{Color|green|February 23<br>High Prosecutor's Office<br>Room 1202}}</center>
+
+
+Ema:<br>
+Well, this place is certainly tidy today.
+
+Phoenix:<br>
+And it will be tidy tomorrow, too. Incidentally, he's not here.
+
+Ema:<br>
+I'm sure he's off doing important investigations!
+
+Phoenix:<br>
+I hope that's what he's doing.
+
+Ema:<br>
+...?
+
+Phoenix:<br>
+{{Color|#0070C0|(I guess we'll have to come back.)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Window
+}}
+
+{{NavBox row
+|
+|
+Ema:<br>
+Whoa! What a view! It must be nice to have an office on the 12th floor.
+
+Phoenix:<br>
+I guess you would feel... important.
+
+Ema:<br>
+Incidentally... Were you to jump out this window, the speed at the time of impact would be... ... Got it! Approximately 70.71 miles per hour!
+
+Phoenix:<br>
+{{Color|#0070C0|(That's handy to know...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Trophy
+}}
+
+{{NavBox row
+|
+|
+Ema:<br>
+He won such a prestigious award. Why would he just leave it on the couch?
+
+Phoenix:<br>
+Better this than that giant Steel Samurai. {{Color|#0070C0|(Edgeworth has always been like that.)}}
+
+Ema:<br>
+Really? Hey, I should write this down. Tell me what he was like as a kid!
+
+Phoenix:<br>
+Back in elementary school, he won awards for all kinds of things. Speech contests, essays, playing the flute, golf tournaments...
+
+Ema:<br>
+That doesn't exactly sound like typical elementary school stuff.
+
+Phoenix:<br>
+But he always hated receiving awards. He'd make some smart remark like,
+
+-----
+
+Edgeworth:<br>
+"I know the path I've walked. No one else needs to tell me."
+
+-----
+
+Phoenix:<br>
+That's how he's always been.
+
+Ema:<br>
+Kind of gets under your skin, doesn't it?
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Spray luminol
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Ground in front of desk
+}}
+
+{{NavBox row
+|
+|
+Ema:<br>
+What? It looks like some blood has dripped down here!
+
+Phoenix:<br>
+Judging by the amount, my guess is it's from a nosebleed.
+
+Ema:<br>
+A nosebleed, hm? Maybe in his wrath, Mr. Edgeworth slapped someone for their incompetence.
+
+Phoenix:<br>
+{{Color|#0070C0|(Why does Detective Gumshoe's face come to mind...?)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+<center>{{Color|green|February 23<br>Police Department<br>Entrance}}</center>
+
+
+Phoenix:<br>
+It's even busier here today than it was yesterday.
+
+Ema:<br>
+The detectives are running around so fast they're blurring.
+
+Phoenix:<br>
+{{tt|{{Color|#0070C0|(I suppose it makes sense--a detective did get killed here, after all.)}}|Changed from [I suppose it makes sense--a detective did get killed in their own department.] in the original release}}
+
+Ema:<br>
+So... the evidence room. The scene of the crime! According to the pamphlet we got at the front desk... Here it is!
+
+Phoenix:<br>
+{{Color|#0070C0|(She's like a kid at an amusement park.)}}
+
+Ema:<br>
+Ooh, a real crime scene! Let's go take a look!
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Blue Badger
+}}
+
+{{NavBox row
+|
+|
+Ema:<br>
+The Blue Badger is still writhing around today.
+
+Phoenix:<br>
+Let's give him the benefit of the doubt and say he's dancing. {{Color|#0070C0|(Speaking of "dancing"... The whole Police Department has been dancing around like crazy since yesterday...)}}
+
+Ema:<br>
+Can I take out his batteries? I just can't help but feel he's going to do something naughty!
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Officers
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Look, that patrolman is saluting the other guy. He must be a detective!
+
+Police:<br>
+You idiot! What were you thinking!? Where's your head?
+
+Patrolman:<br>
+S-sir, it's r-right here sir.
+
+Ema:<br>
+... I guess he wasn't saluting, he was showing the detective where his head was.
+
+Phoenix:<br>
+They make a good pair.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+<center>{{Color|green|February 23<br>Police Department<br>Criminal Affairs}}</center>
+
+
+Phoenix:<br>
+Wow, everyone looks deadly serious here...
+
+Ema:<br>
+Well, there was a vicious murder of a detective in this department, after all.
+
+Phoenix:<br>
+Yes, but the same detective was also killed at the same time in the Prosecutor's lot.
+
+Ema:<br>
+Ugh... It makes my head hurt.
+
+Phoenix:<br>
+Well, first things first. I want to check out the crime scene here.
+
+Ema:<br>
+Yes, you sound "dead"-set on investigating! But don't mess up, or we could wind up... dead!
+
+Phoenix:<br>
+I doubt anyone wants more mysteries or dead bodies around here right now. {{Color|#0070C0|(But... it doesn't look like anyone's going to help us much, either.)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Poster
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+A poster of a female police officer... Wait, no. That's the latest "Babes in Uniform" calendar. My bad.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Detective
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+That must be one of the detectives. He's mumbling something to himself.
+
+Police:<br>
+"I know! The killer used dry ice! If you put it between the latch and the door, the room could be sealed shut!" This is good! I'll win a writer's award for sure.
+
+Phoenix:<br>
+... He's not writing a report... he's writing a novel.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Desk
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+These are the detectives' desks. There are computers and files on each one. Funny, they're a lot tidier than I'd expect. I guess the detectives don't spend a lot of time at their desks.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Blue Badger
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+So this is the police mascot, is it?
+
+Chief:<br>
+The Blue Badger! The future star of the police force!
+
+Ema:<br>
+The design's a little changed from the one outside...
+
+Chief:<br>
+Ah, well, the Dancing Blue Badger(tm) is still under development, you see.
+
+Ema:<br>
+You have it trademarked?
+
+Chief:<br>
+Absolutely! It's cutting edge stuff. Very "now." I showed this doll here to my daughter and she burst into tears!
+
+Phoenix:<br>
+{{Color|#0070C0|(Don't show her the moving mock-up outside then, you'll give her nightmares.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Chief
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+{{tt|That must be the Chief of Detectives.|Changed from [That must be the Head Detective.] in the original release}} He's glued to his computer screen.
+
+Chief:<br>
+Wha...!? "Detective killed in the evidence room"! "Tell no one outside the Police Department"!? Nooo! I told the old lady at the restaurant everything!
+
+Phoenix:<br>
+{{Color|#0070C0|(Someone's getting a demotion...)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+<center>{{Color|green|February 23<br>Evidence Room Entrance<br>Guard Station}}</center>
+
+
+Phoenix:<br>
+What's with the decor in this place? It's very... eccentric.
+
+Ema:<br>
+According to the pamphlet, this is the guard station for the evidence room.
+
+Phoenix:<br>
+So, beyond that door is the evidence room... the scene of the crime?
+
+Ema:<br>
+It sure seems that way... Oh. Ohhh...
+
+Phoenix:<br>
+What's wrong?
+
+Ema:<br>
+It's those cacti! They're so prickly... so imposing! It's hard to think straight.
+
+Phoenix:<br>
+{{Color|#0070C0|(If you can't handle the cacti, stay out of the desert...)}} What I want to know is, if this is a guard station, where is the guard?
+
+Ema:<br>
+I have a feeling I know who this guard is already...
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Ponchos
+}}
+
+{{NavBox row
+|
+|
+Ema:<br>
+There's a security guard uniform hanging there.
+
+Phoenix:<br>
+It looks more like a costume than a uniform, honestly.
+
+Ema:<br>
+A leather jacket, leather pants, a leather... What was that called again? A punchy? A paunchy? A pinchy? I know! A poochy! Hmm... Wait, maybe that wasn't it.
+
+Phoenix:<br>
+{{Color|#0070C0|(It's a "poncho," but I think I'll keep that information to myself for the time being.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Cacti
+}}
+
+{{NavBox row
+|
+|
+Ema:<br>
+Yipes, that sure is prickly. It must be the real deal.
+
+Phoenix:<br>
+I would think just one big one would be sufficient.
+
+Ema:<br>
+This cactus... is a lot like my sister, actually.
+
+Phoenix:<br>
+M-Ms. Skye?
+
+Ema:<br>
+Encased in a cold, rigid shell, with thorns pointing in every direction... Just like her.
+
+Phoenix:<br>
+... You know, I've been looking at this cactus a while now, and I don't see the resemblance.
+
+Ema:<br>
+... It's more an attitude thing than a physical similarity.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Monitors
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+It looks like there's a video feed from the evidence room here.
+
+Ema:<br>
+There's a light blinking below the monitor. It says "Recording"! I bet we could use this computer to check on who went in and out of here!
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Swinging door
+}}
+
+{{NavBox row
+|
+|
+Ema:<br>
+This swinging door makes the place look like some kind of saloon!
+
+Phoenix:<br>
+But look, it's nailed shut. You can't get in that way.
+
+Ema:<br>
+Of course not! If you went in through here.. The cactus would fall over. Ouch!
+
+Phoenix:<br>
+I'd say it'd be more of an "Yeeeeaargh," myself.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Lasso
+}}
+
+{{NavBox row
+|
+|
+Ema:<br>
+Look, on the floor, a lasso!
+
+Phoenix:<br>
+Hmm... looks like it's set up to trap something.
+
+Ema:<br>
+A trap, here? Wait, I know! Maybe someone was trying to catch a wild bull in here... But the lasso missed!
+
+Phoenix:<br>
+You sure have an active imagination.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Door
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+The evidence room is beyond that door.
+
+Ema:<br>
+Let's just walk in! ... It won't open.
+
+Phoenix:<br>
+You thought it'd be open? {{Color|#0070C0|(I think we'd need someone's permission to go in there first...)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Spray luminol
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Top of large cactus
+}}
+
+{{NavBox row
+|
+|
+Ema:<br>
+Wow! We got a reaction!
+
+Phoenix:<br>
+Hm. There's clearly blood around the thorns here. This room's pretty messy. Someone must have tripped over something... and planted their head right in these thorns.
+
+Ema:<br>
+... I think that might be more painful than being murdered.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+''After clearing "Detective Marshall" Talk option in Prosecutor's Office - Underground Parking Lot and visiting Guard Station:''
+
+<center>{{Color|green|February 23<br>Police Department<br>Entrance}}</center>
+
+
+Phoenix:<br>
+{{Color|#0070C0|(This place is charge with frantic energy, as always.)}}
+
+???:<br>
+Please!!!
+
+Ema:<br>
+Huh? Wasn't that...
+
+Gumshoe:<br>
+One steak lunch, please! Oh, it's you.
+
+Phoenix:<br>
+Detective Gumshoe!
+
+Gumshoe:<br>
+Now's no time for chit-chat, pal. I'm a busy man! What I really need is a steak lunch from Lunchland.
+
+Ema:<br>
+Oh... you mean one of these? Actually, it's not for sale...
+
+Gumshoe:<br>
+... ...
+
+Phoenix:<br>
+{{Color|#0070C0|(I think I just heard the sound of his heart breaking.)}}
+
+Gumshoe:<br>
+Now's no time for despair! We've caught our criminal! Now we just need evidence!
+
+Phoenix:<br>
+The criminal... You mean...?
+
+Gumshoe:<br>
+{{tt|You heard about the stabbing in {{Color|#E16935|the Police Department evidence room}}, right, pal?|Changed from [You heard about the stabbing in the Police Department evidence room, pal?] in the original release}}
+
+-----
+
+Phoenix:<br>
+On the same day that a detective was killed in the Prosecutor's parking lot... Another detective... was killed at the Police Department!?
+
+-----
+
+Edgeworth:<br>
+And the perpetrator? Do you have a suspect?
+
+Gant:<br>
+Well, there was a suspect. Just arrested 'em, in fact.
+
+-----
+
+Gumshoe:<br>
+It's the biggest scandal to hit the station in ages! Everything's topsy-turvy.
+
+Phoenix:<br>
+But, Detective Gumshoe, who was it?
+
+Gumshoe:<br>
+Listen, pal, all I know is I need me a steak lunch, pronto! Standing around here talking isn't going to fill my belly!
+
+Ema:<br>
+W-wait! Don't leave!
+
+Gumshoe:<br>
+If you want to know more, head on down to the detention center, pal. Questioning should be over, so I figure he's down there having a good cry. Later!
+
+Ema:<br>
+He ran off to the evidence room...
+
+Phoenix:<br>
+Well, this investigation is off to a running start.
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Officers
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Look, that patrolman is saluting the other guy. He must be a detective!
+
+Police:<br>
+Answer me! How many fingers do you see!?
+
+Patrolman:<br>
+... I-I'm sorry! I don't know!
+
+Police:<br>
+Well, that's 20 for the left, but nowhere near that for the right... Get glasses, officer!
+
+Ema:<br>
+... That wasn't a salute... it was an eye test!
+
+Phoenix:<br>
+They make a good pair.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+<center>{{Color|green|February 23<br>Detention Center<br>Visitor's Room}}</center>
+
+
+Ema:<br>
+Still, I do feel better about things. A little. I mean, they caught the person who stabbed Detective Goodman, didn't they?
+
+Phoenix:<br>
+Uh, yeah, I guess they did. {{Color|#0070C0|(Best to not go too far down that road right now. Things will just get confusing.)}}
+
+{{Color|green|*WHEEEEEEEEEEEEN*}}
+
+Ema:<br>
+Wh-what was that!?
+
+???:<br>
+Sir! That's what I'm saying! Me, a perpetrator? I-I-I'd say I-I-I was the perpetrated against, sir! That's what I'd say! Ah, oh, uh. Hi. Greetings, sir!
+
+Ema:<br>
+Wait, I know who you are...
+
+-----
+
+Officer:<br>
+Excuse me! But is Mr. Edgeworth, uh... anywhere on the premises? I'm here, sir, at the request of the Chief, sir! I've got your report, sir!
+
+-----
+
+Ema:<br>
+Officer Meekins! So you're a guard here at the detention center?
+
+Officer:<br>
+No, sir! I'm not, sir! I'm a little lost patrolman, like a little lost lamb, sir!
+
+Ema:<br>
+Oh, I get it. You're here to deliver a report?
+
+Officer:<br>
+No, sir, I, uh, how should I say this...
+
+Phoenix:<br>
+{{Color|#0070C0|(Wait... he isn't... is he?)}} You... Officer Meekins... You didn't... did you?
+
+Officer:<br>
+Err..........
+
+Meekins:<br>
+Perpetrator Officer Meekins reporting, sir!!!
+
+Ema:<br>
+What...!? Whaaaaaaaaat!?
+
+Phoenix:<br>
+{{Color|#0070C0|(Now this is an unexpected turn of events...)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Surveillance camera
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Smile for the camera... Poor Officer Meekins... I think he knows he's being watched.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Security guard
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+This guard monitors the visitor's room. Seeing a fellow patrolman in here must make him worry about his own fate in life.
+
+Ema:<br>
+No comments from the peanut gallery!
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The day of the crime
+}}
+
+{{NavBox row
+|
+|
+Meekins:<br>
+Sir! I'm a patrolman with General Affairs, sir! SIR!
+
+Phoenix:<br>
+Ow. I can hear you fine, Officer Meekins.
+
+Meekins:<br>
+I had some business that day, sir, and so I went to the evidence room, sir... The guard office in front of the room was empty, sir!
+
+Ema:<br>
+So, normally there's a guard at the evidence room?
+
+Meekins:<br>
+That's right, sir! Because evidence is kept in the evidence room, sir! Now, the security officer... was none other than Officer Marshall!
+
+Phoenix:<br>
+{{Color|#0070C0|(M-Marshall!?)}}
+
+Meekins:<br>
+Then, sir, I happened to glance at the security room monitor! That's when I saw him, sir! A suspicious person in the evidence room! A suspicious person, sir! A suspicious person! Yowwowowowowowow!!!
+
+Phoenix:<br>
+{{Color|#0070C0|(What the heck is this guy doing?)}}
+
+Ema:<br>
+So what happened then?
+
+Meekins:<br>
+After that, sir, I... I... everything went white! I saw red! I blacked out! And... when I came to, I was here. In the detention center.
+
+Phoenix:<br>
+{{Color|#0070C0|(How long were you out!? Days!?)}}
+
+Ema:<br>
+Um, might I ask... what happened to your hand?
+
+Meekins:<br>
+Sir! There was no one to bandage me, sir! So I did what I could to wrap it up, sir!
+
+Phoenix:<br>
+{{Color|#0070C0|(A bandage on his hand... just like Ms. Skye.)}}
+
+Ema:<br>
+Yet another similarity between this case and the one at the Prosecutor's Office...
+
+Phoenix:<br>
+First things first... tell us how you hurt your hand!
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The victim
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Um, I don't mean to pry, but you are the perpetrator, correct? You killed Detective Bruce Goodman in the evidence room... right?
+
+Meekins:<br>
+Sir... Please don't look at me with those sad puppy dog eyes, sir! If you have to label me as persecutor or victim, sir... Then label me victim!
+
+Phoenix:<br>
+Um, I would, but you happen to be in detention. And alive and well at that.
+
+Meekins:<br>
+Ah, yes, well, that's true, sir. I suppose you could say that.
+
+Phoenix:<br>
+Did you know the victim, Detective Goodman?
+
+Meekins:<br>
+Well, sir, if I had to label him as a "stranger" or a "total stranger"... Then I'd say he leans heavily on the "total stranger" side!
+
+Phoenix:<br>
+So... you didn't know him?
+
+Meekins:<br>
+Sir! I work in a tiny department, devoid of light or other creature comforts! I don't know any detectives!
+
+Ema:<br>
+So, if he was a total stranger, why did you stab him?
+
+Meekins:<br>
+Sir! I had n-no intention of killing him, sir! None! N-nor do I have any recollection of k-killing him, sir!
+
+Phoenix:<br>
+{{Color|#0070C0|(At least someone around here is more confused than I am.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Crime details (appears after "The victim" and presenting Goodman's ID)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Can you tell me what it is you do "remember"?
+
+Meekins:<br>
+Well sir, you might say I'm a lost little patrolman. A lost little lamb, if you will! I didn't know Mr. Detective Goodman who was in the evidence room.
+
+Phoenix:<br>
+And that's why you thought he looked suspicious...
+
+Meekins:<br>
+{{tt|Sir, I entered the evidence room, and asked the man to show me his ID card!|Changed from [Sir, I entered the evidence room, and asked the man to display his ID card!] in the original release}}
+
+Ema:<br>
+Well, that sounds pretty much by the book so far.
+
+Meekins:<br>
+Th-that's right, sir! That's what I've been trying to tell you!
+
+Phoenix:<br>
+So you asked Detective Goodman to show his ID card. What did he do?
+
+Meekins:<br>
+That's the thing! Suddenly he pointed a knife at me!
+
+Ema:<br>
+What...!?
+
+Meekins:<br>
+Sir, I assure you I was as flustered as you are right now! So I whooped and leapt at him!
+
+Phoenix:<br>
+{{Color|#0070C0|(Detective Goodman pointed a knife at him?)}}
+
+Meekins:<br>
+"Do unto others before they do unto you"! My own father's words, sir!
+
+Ema:<br>
+Wh-what happened then?
+
+Meekins:<br>
+Well... My eyes, sir... everything went white. When I awoke, I was here.
+
+Phoenix:<br>
+{{Color|#0070C0|(Right...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Bandaged hand (appears after "The day of the crime")
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+And your hand... that happened when Detective Goodman was stabbed?
+
+Meekins:<br>
+Well! You see, sir, I, er...
+
+Ema:<br>
+Don't you think you should just confess?
+
+Meekins:<br>
+But, sir! Sir! But! There was nothing I could do!
+
+Phoenix:<br>
+"Nothing you could do"...?
+
+Meekins:<br>
+Sir, to tell the truth, sir, when it happened... When the detective pointed that knife at me, I just hollered, sir! And the next thing I knew, I was unconscious!
+
+Phoenix:<br>
+The next thing you knew you were... huh?
+
+Meekins:<br>
+Then, when I opened my eyes... I was alone in the evidence room, sir! All alone! Alone, because... Because Detective Goodman had disappeared!!!
+
+Ema:<br>
+What!?
+
+Meekins:<br>
+Then when I looked down, I was gushing blood from my hand, sir! Oh, the shock! Oh, the sorrow, sir! Can you imagine how I felt?
+
+Phoenix:<br>
+{{Color|#0070C0|(The victim's body... disappeared...?)}}
+
+Ema:<br>
+Hmm... That's some story.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Reason for arrest (appears after "Crime details")
+}}
+
+{{NavBox row
+|
+|
+Ema:<br>
+So, Officer Meekins, why was it that they arrested you?
+
+Phoenix:<br>
+What do you mean, Ema?
+
+Ema:<br>
+Let's look at what we know. Now, Officer Meekins didn't know Detective Goodman... And the "victim" whom he met at the scene of the crime didn't show his ID card.
+
+Phoenix:<br>
+In other words, we have no way of knowing if the victim was really the victim!
+
+Ema:<br>
+And if this "{{Color|#E16935|body}}" just "{{Color|#E16935|disappeared}}" from the evidence room... We don't even know if anyone actually died!
+
+Meekins:<br>
+That's it, sir! That! That's what I wanted to say! That is... I did say something along those lines.
+
+Ema:<br>
+Huh? But you still ended up here...?
+
+Meekins:<br>
+They told me that it had to be him, sir. "On that day, at that time... Detective Goodman was definitely in the evidence room." That's what they said.
+
+Phoenix:<br>
+But... you don't remember the events clearly?
+
+Meekins:<br>
+No... but the video tape is quite clear.
+
+Ema:<br>
+Huh? {{Color|#E16935|Video tape}}...?
+
+Meekins:<br>
+From {{Color|#E16935|the security camera}}. The crime, my crime, the crime I swore to stamp out! It's there! It's me! It's on tape!
+
+Phoenix:<br>
+...
+
+Ema:<br>
+...
+
+Meekins:<br>
+...
+
+Ema:<br>
+And you wait until now to tell us this!?
+
+Meekins:<br>
+I'm sorry, really sorry, sir! I'll hand over my badge! I don't deserve it!
+
+Phoenix:<br>
+N-no thanks, I have my own. {{Color|#0070C0|(Well, guess we'd better go check out the crime scene.)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Attorney's Badge
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Officer Meekins, have a look at this.
+
+Meekins:<br>
+... Go ahead, sir, laugh! Laugh at me, sir!
+
+Phoenix:<br>
+Ha ha... huh?
+
+Meekins:<br>
+I know what you want to say! You're going to tell me how she has one just like it!
+
+Ema:<br>
+M-me? Why would I...?
+
+Meekins:<br>
+I know, sir, I know. I'm the only one without a girl with matching badges! Nowhere! I'm alone! All alone! Is that so wrong!? Life isn't all about high school sweethearts and youthful romance, sir!
+
+Phoenix:<br>
+{{Color|#0070C0|(Is he talking about those badges on her coat?)}}
+
+Ema:<br>
+Hmph.
+
+Phoenix:<br>
+{{Color|#0070C0|(I'd like to think there's a difference between my badge and a fashion accessory...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Goodman's ID
+}}
+
+{{NavBox row
+|
+|
+Ema:<br>
+Um... do you think you could take a look at this?
+
+Meekins:<br>
+... Hey! That's it, sir! That's it! That's it!!!
+
+Ema:<br>
+That's what!?
+
+Meekins:<br>
+My head was a blank until this very moment! But, sir, now I remember! I remember, sir!
+
+Phoenix:<br>
+You mean you remember what happened?
+
+Meekins:<br>
+Correct! That card, that card was the cause of it all!
+
+Ema:<br>
+This... ID card?
+
+Meekins:<br>
+Exactly, sir! That's exactly it! Nothing could be more exact, sir! Nothing!
+
+Phoenix:<br>
+{{Color|#0070C0|(I'd better pry into this one a little deeper.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Edgeworth's Knife or Switchblade Knife
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Officer Meekins, this is for you!
+
+Meekins:<br>
+Eeeek! I-I'm scared of knives, sir!
+
+Phoenix:<br>
+It's okay, I just wanted you to take a look at it.
+
+Meekins:<br>
+That's it, sir! Last night, sir! That's the one! I was an apple sir, in my dream, sir, and I was... I was being peeled!
+
+Ema:<br>
+On second thought, you don't have to look at the knife.
+
+Phoenix:<br>
+{{Color|#0070C0|(Hmm... He's overreacting to the knife, but I guess he's been through a lot.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Crime Photo
+}}
+
+{{NavBox row
+|
+|
+Meekins:<br>
+Hey! Why do you have that? That's...
+
+Phoenix:<br>
+From the day... It was taken at the Prosecutor's Office.
+
+Ema:<br>
+The day that Detective Goodman's body was found in the trunk...
+
+Meekins:<br>
+So this means... This means I'm a free man! Innocent! If this is a dream, sir... Then I hope I never wake up!
+
+Phoenix:<br>
+{{Color|#0070C0|(If this is a dream you'd better wake up right now!)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Anything else
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Officer Meekins, could you take a look at this?
+
+Meekins:<br>
+I'm sorry, sir, really sorry, but I have no idea what that is. Maybe you should ask Mr. Edgeworth, sir?
+
+Ema:<br>
+He's passing the buck, Mr. Wright.
+
+Phoenix:<br>
+It takes a special kind of man to pass the buck to Edgeworth...
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+''After clearing "Reason for arrest" Talk option in Detention Center - Visitor's Room:''
+
+<center>{{Color|green|February 23<br>Police Department<br>Criminal Affairs}}</center>
+
+
+Ema:<br>
+{{tt|H-hey, Mr. Wright! Look who's standing at the Chief of Detectives' desk!|Changed from [H-hey, Mr. Wright! Look who's standing at the Head Detective's desk!] in the original release}}
+
+Phoenix:<br>
+{{tt|{{Color|#0070C0|(It's Police Chief Gant!)}}|Changed from [It's Chief Gant!] in the original release}}
+
+Gant:<br>
+{{tt|And you're sure this is all, hmm?|Changed from [Are you sure this is all, hmm?] in the original release}} You know what it means if there is anything missing!
+
+Chief:<br>
+Sir! I'm sure it's most likely totally perfect! {{tt|We checked all of his drawers, lockers, garbage cans, bags, coat pockets, hats...|Changed from [We checked the drawers, the lockers, the garbage cans, the coat pockets...] in the original release}} {{tt|under his seat cushion, behind his computer monitor, inside his personal coffee machine...|Changed from [the pillowcases, behind the computer monitors, the coffee machine...] in the original release}}
+
+Gant:<br>
+I see. Well, if anything does turn up, you call me right away, deal?
+
+Chief:<br>
+Y-y-y-yessir!!! We'll scour the place again, sir!
+
+Phoenix:<br>
+{{tt|{{Color|#0070C0|(The Chief of Detectives looks a little flustered...)}}|Changed from [The Head Detective looks a little flustered...] in the original release}}
+
+Gant:<br>
+Ah hah! Wrighto, my boy! How ya been? Swim much?
+
+Phoenix:<br>
+Oh ho ho, Chief Gant! Reporting for duty, sir!
+
+Ema:<br>
+Why are you saluting him, Mr. Wright!?
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Detective
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+That must be one of the detectives. He's mumbling something to himself.
+
+Police:<br>
+"I know! The killer used a cassette tape! What a crafty trick! That gunshot was a fake!" This is good! No one will expect a cassette tape in this day and age!
+
+Phoenix:<br>
+... He's not writing a report... he's writing a novel.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Chief
+}}
+
+{{NavBox row
+|
+|
+Chief:<br>
+Ooh, sorry you had to see that.
+
+Ema:<br>
+Uh... what exactly did the Chief of Police want you to do?
+
+Chief:<br>
+Well, see over there? That's Goodman's desk. He wanted me to check it for anything that might be a clue... They took away every last piece of garbage in the trash can.
+
+Ema:<br>
+So, nothing belonging to Detective Goodman is still here?
+
+Chief:<br>
+Of course not! Well, except for this.
+
+Ema:<br>
+What!? You kept something!?
+
+Chief:<br>
+Sure, why not? It's not important. He didn't even finish writing it! It's a lost item report but it's only half complete.
+
+Ema:<br>
+A lost item? Did Detective Goodman lose something?
+
+Phoenix:<br>
+The date on it is February 21. {{Color|#0070C0|(I'll make a note of that just in case.)}}
+
+{{Color|#0070C0|Goodman's Lost Item Report added to the Court Record.}}
+
+Phoenix:<br>
+{{tt|{{Color|#0070C0|(I should really get back to investigating {{Color|#E16935|the Police Department crime scene}}...)}}|Changed from [I should probably get a quick look around the crime scene...] in the original release}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Chief (subsequent times)
+}}
+
+{{NavBox row
+|
+|
+Chief:<br>
+Ooh, sorry you had to see that.
+
+Ema:<br>
+Uh... what exactly did the Chief of Police want you to do?
+
+Chief:<br>
+Well, see over there? That's Goodman's desk. He wanted me to check it for anything that might be a clue... They took away every last piece of garbage in the trash can.
+
+Ema:<br>
+So, nothing belonging to Detective Goodman is still here?
+
+Chief:<br>
+Of course not! Well, except for this.
+
+Ema:<br>
+What!? You kept something!?
+
+Chief:<br>
+Sure, why not? It's not important. He didn't even finish writing it! It's a lost item report but it's only half complete.
+
+Ema:<br>
+A lost item? Did Detective Goodman lose something?
+
+Phoenix:<br>
+The date on it is February 21. {{Color|#0070C0|(I'll make a note of that just in case.)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Edgeworth
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Um... is Edgeworth going to be okay?
+
+Gant:<br>
+Oh, Worthy? Oh, you know, they're doing a little inquiry committee with him.
+
+Ema:<br>
+Sounds like an inquisition...!
+
+Gant:<br>
+Yep, well, we've had no end of trouble with the boy since last year...
+
+Phoenix:<br>
+You mean... the incident on Gourd Lake?
+
+Gant:<br>
+{{tt|It doesn't look good having a top prosecutor sit in the defendant's seat, does it?|Changed from [It doesn't look good having one of our top people sitting in the defendant's seat.] in the original release}} {{tt|And you! You got someone else found guilty in that case, right, Wrighto?|Changed from [Now, you got someone else found guilty in that case, right, Wrighto?] in the original release}}
+
+Phoenix:<br>
+{{Color|#0070C0|(von Karma...)}}
+
+Gant:<br>
+A legend he was, undefeated in his forty year career! But in court you fixed it so he was caught for forging evidence...
+
+Phoenix:<br>
+W-wait! I didn't do anything wrong! He did forge evidence.
+
+Gant:<br>
+In any case, the Prosecutor's Office is in a bit of turmoil, you might say. Why, they'd do just about anything to restore their reputation. Now, depending on what that inquiry committee decides... it could be bad for Worthy.
+
+Ema:<br>
+Wh-what!?
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = {{tt|Evidence room incident|Changed from [Evident incident] in the original release}}
+}}
+
+{{NavBox row
+|
+|
+Gant:<br>
+{{tt|It's downright odd, I tell you. The detective getting killed on their turf, too, I mean!|Changed from [It's downright odd, I tell you. I mean, it happened at exactly the same time!] in the original release}}
+
+Phoenix:<br>
+{{tt|{{Color|#0070C0|("Their" being... the "prosecutors'", I assume?)}}|Changed from [The murder at the Prosecutor's Office...] in the original release}}
+
+Ema:<br>
+Scientifically speaking, it's impossible!
+
+Gant:<br>
+Yes, but that's what the evidence is saying. "{{Color|#E16935|Goodman was stabbed in two locations at the same time!}}" That's what it says.
+
+Phoenix:<br>
+What evidence is this...?
+
+Gant:<br>
+Now, now, Wrighto, I can't give away all our secrets just like that! And this in particular, well it's a little sensitive... and I can't talk about it.
+
+Phoenix:<br>
+{{Color|#0070C0|(I wasn't expecting much anyway.)}}
+
+Gant:<br>
+You know, one thing I hate most of all is hiding stuff. Secrets. Can't stand 'em! But you know... {{tt|It's a full time job just keeping the Chief of Detectives' trap shut!|Changed from [It's a full time job just keeping the Head Detective's trap shut!] in the original release}}
+
+Ema:<br>
+Ah, he was the one you were picking on earlier?
+
+Gant:<br>
+Huh? You saw that? Whoops!
+
+Phoenix:<br>
+{{tt|{{Color|#0070C0|(I wonder what it was that he wanted the Chief of Detectives to do?)}}|Changed from [I wonder what it was that he wanted the Head Detective to do?] in the original release}}
+
+Ema:<br>
+Let's see if we can kind of discreetly ask him.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Permission granted (appears after "Edgeworth" and "Evidence room incident", and examining Chief)
+}}
+
+{{NavBox row
+|
+|
+''Leads to:''<br>
+"Actually, I was wondering if I could ask you a favor?"
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Anything
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+I was wondering, could you have a look at this?
+
+Gant:<br>
+Ah, sorry, Wrighto. I'm through with that stuff. Through, I say. Go find that guy who can't seem to sit still out there. The busy one...
+
+Ema:<br>
+The guy who can't sit still... does he mean Detective Gumshoe?
+
+Phoenix:<br>
+Either him or the Dancing Blue Badger.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+Actually, I was wondering if I could ask you a favor?
+
+Gant:<br>
+Hmm? Well, I never thought the day would come when Wrighto asked me for help!
+
+Phoenix:<br>
+I was wondering if we could investigate the evidence room?
+
+Gant:<br>
+Now, Wrighto...
+
+Phoenix:<br>
+A-actually, I'm sorry, I d-don't need to investigate after all!
+
+Gant:<br>
+Wrighto, please, do I look like a selfish man?
+
+Phoenix:<br>
+Huh?
+
+Gant:<br>
+Heck, if anyone asked me "sir, can I borrow $50?" I'd give them $50, no problem. So, go ahead! Investigate that room to your heart's content! Knock yourself out!
+
+Ema:<br>
+It just goes to show, you never know until you ask!
+
+Gant:<br>
+And for you, here, you can borrow this.
+
+Ema:<br>
+Huh... hey! This is a detective's ID card, isn't it?
+
+Gant:<br>
+That's a special card for guests, so don't lose it.
+
+Ema:<br>
+Y-yessir! It's an honor!
+
+Gant:<br>
+You just run along and do your best, now. Later, folks!
+
+Ema:<br>
+Heh heh! It looks pretty cool on my lapel, doesn't it? Just think, a real ID!
+
+Phoenix:<br>
+You seem... happy.
+
+Ema:<br>
+Yes, sir! Because, sir, we get to go into the evidence room now, sir!
+
+Phoenix:<br>
+{{Color|#0070C0|(I think this place is a bad influence on the girl.)}}
+
+-----
+
+''Guard Station''
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Door
+}}
+
+{{NavBox row
+|
+|
+''Leads to:''<br>
+"The evidence room is beyond that door."
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+The evidence room is beyond that door.
+
+Ema:<br>
+And we have the ID card from Chief Gant! Let's just walk in! ... It won't open.
+
+Phoenix:<br>
+Ah hah! The card reader is turned off, see?
+
+Ema:<br>
+What is that security guard thinking?
+
+???:<br>
+Howdy, pardners. Well, well, what's made my Bambina's skies so gray?
+
+Phoenix:<br>
+{{tt|O-Officer Marshall! {{Color|#0070C0|(Why does it have to be him?)}}|Changed from [O-Officer Marshall! (Somehow, I knew...)] in the original release}}
+
+Marshall:<br>
+{{tt|What's that "Why does it have to be him" look for?|Changed from [What's that 'somehow I knew' look for?] in the original release}} As you may have surmised, this here's my saloon.
+
+Ema:<br>
+Um... we're here to investigate the crime scene.
+
+Marshall:<br>
+... Yeehaw! That card you got there on your chest. That's better than a sheriff's badge in these parts.
+
+Ema:<br>
+Y-yeehaw?
+
+Marshall:<br>
+Well, what ya standin' there for? Get along, little dogies. The crime scene's a waiting!
+
+<center>{{Color|#E16935|*beep*}}</center>
+
+
+Phoenix:<br>
+{{Color|#0070C0|(Looks like the card reader's on again.)}} While we're here, I was wondering if we could ask you some questions?
+
+Marshall:<br>
+Sorry, cowboy, but I got no mind to tangle with you hombres.
+
+Phoenix:<br>
+You're... busy, then?
+
+Marshall:<br>
+Did I say that? I only said I didn't wish to speak with you.
+
+Phoenix:<br>
+{{Color|#0070C0|(Actually, you said you had "no mind to tangle with us hombres.")}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Ponchos
+}}
+
+{{NavBox row
+|
+|
+Ema:<br>
+A leather jacket, leather pants, and a leather...
+
+Marshall:<br>
+Those aren't pants, those are chaps. And that's a poncho up there.
+
+Ema:<br>
+Ah hah! A poncho! It sure looks cool, but the name is a little silly.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Cacti
+}}
+
+{{NavBox row
+|
+|
+Ema:<br>
+This cactus sure is prickly. It must be real.
+
+Marshall:<br>
+Best keep your distance from Billy there. You're liable to get hurt.
+
+Phoenix:<br>
+Billy... The cactus has a name?
+
+Ema:<br>
+Billy, you're wearing your cowboy hat on your hand.
+
+Marshall:<br>
+Ah, my rawhide cow skin 10-gallon hat! I just picked that up, but Billy took a fancy to it.
+
+Phoenix:<br>
+{{Color|#0070C0|(Looks like it got stuck on the thorns and he couldn't get it off.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Monitors
+}}
+
+{{NavBox row
+|
+|
+Ema:<br>
+You sure have a lot of monitors in here!
+
+Marshall:<br>
+There's eight cameras in the evidence room in all. One for each section.
+
+Ema:<br>
+Which monitor shows the section where the crime took place?
+
+Marshall:<br>
+Why do cattle sit before the rains come? It's not for man to know.
+
+Ema:<br>
+Unless you're the security guard responsible!
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Swinging door
+}}
+
+{{NavBox row
+|
+|
+Ema:<br>
+Look at this swinging door! Just like a wild west saloon!
+
+Marshall:<br>
+Ah... Sorry, pardner, but we're closed for the day.
+
+Phoenix:<br>
+Huh?
+
+Marshall:<br>
+Y'all get along home now!
+
+Ema:<br>
+I think Officer Marshall really wanted to be a wild west bartender.
+
+Marshall:<br>
+I always wanted to say that.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Lasso
+}}
+
+{{NavBox row
+|
+|
+Ema:<br>
+Look, on the floor, it's a lasso.
+
+Phoenix:<br>
+Hmm... looks like it's set up to trap something.
+
+Marshall:<br>
+I just roped me a steer with this here lasso.
+
+Ema:<br>
+What!?
+
+Marshall:<br>
+It was a' bellowing "moo, pal! moo!"
+
+Phoenix:<br>
+{{Color|#0070C0|(Detective Gumshoe, I presume...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Door
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+The evidence room is beyond that door.
+
+Marshall:<br>
+I turned on the card reader. Go have yourself a ball, pardners!
+
+Ema:<br>
+And I have the ID card! A real ID card!
+
+Phoenix:<br>
+{{Color|#0070C0|(Let's get this investigation started already...)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Any option
+}}
+
+{{NavBox row
+|
+|
+Ema:<br>
+Um, I was wondering if we could talk to you...
+
+Marshall:<br>
+Sorry, Bambina. But I'm off to roam the lands, like a tumbleweed on the wide prairie. Like a gunslinger loading his six-shooter, I say a little prayer. GRROOOOORRK
+
+Ema:<br>
+What was that all about, Mr. Wright?
+
+Phoenix:<br>
+I think he was just too hungry to talk.
+
+Ema:<br>
+You're just saying that because his stomach was growling! You have no idea what he was talking about either!
+
+Phoenix:<br>
+{{Color|#0070C0|(Well, in any case, we need to get cracking on this investigation, pronto!)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Steak Lunch
+}}
+
+{{NavBox row
+|
+|
+''Leads to:''<br>
+"........."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Anything else
+}}
+
+{{NavBox row
+|
+|
+Marshall:<br>
+The sheriffs back in the wild west didn't place much faith in evidence. About the only thing they trusted was their shooting hand.
+
+Ema:<br>
+Um... this is neither "Wild" nor "West" here...
+
+Marshall:<br>
+Ah hah! But that and this are two different things entirely!
+
+Ema:<br>
+... I... guess so? Huh? I'm lost.
+
+Phoenix:<br>
+{{Color|#0070C0|(Looks like we need some evidence to get anywhere with this guy.)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+Marshall:<br>
+......... That smell... Ah! Reminds me of Texas!
+
+Ema:<br>
+So, Officer Marshall... You're from Texas?
+
+Marshall:<br>
+No, I just saw a special on television the other day. Is this from my baby?
+
+Ema:<br>
+Uh, yeah, Ms. Starr...
+
+Marshall:<br>
+Wh-what's this!?
+
+Ema:<br>
+What? What's wrong?
+
+Marshall:<br>
+A filet steak lunch! I see... I see!
+
+Ema:<br>
+I don't see. I wonder what it means?
+
+{{Color|#0070C0|Steak Lunch given to Officer Marshall.}}
+
+Marshall:<br>
+Alright, Bambina. You win. Ask mmph mmph munch munch Anything mmph munch snack.
+
+Phoenix:<br>
+{{Color|#0070C0|(Finally, it seems like...)}}
+
+Ema:<br>
+He's willing to talk!
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Guard office
+}}
+
+{{NavBox row
+|
+|
+Ema:<br>
+Officer Marshall, you're in charge of security for the evidence room, right?
+
+Marshall:<br>
+You got good eyes, pardner. It's an easy job, and I'm grateful for it.
+
+Phoenix:<br>
+Actually, Officer Meekins at the detention center told us.
+
+Marshall:<br>
+Ah, that poor little dogie? Poor guy, I keep getting his name wrong and calling him "Meekly."
+
+Phoenix:<br>
+He told us something. He said that, when the stabbing occurred... you weren't at your station.
+
+Marshall:<br>
+... Well, maybe I shouldn't be telling you this... But since I got demoted from detective two years ago... Well, it might not look it, but I lost my fire for the job, you know?
+
+Ema:<br>
+So... what were you doing around 5:15 when the murder took place?
+
+Marshall:<br>
+Well... I reckon I was galloping down the highway on the back of my steed, Zippy.
+
+Ema:<br>
+Note: he was riding down the highway on his horse named "Zippy."
+
+Marshall:<br>
+There's no need for people here, anyhow. These newfangled machines do a bang-up job of keeping an eye on the place.
+
+Phoenix:<br>
+You mean {{Color|#E16935|the security camera system}}?
+
+Marshall:<br>
+I don't take to machines much. Kinda like that stewed broccoli they sneak in next to your steak, you know?
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Marshall
+}}
+
+{{NavBox row
+|
+|
+Ema:<br>
+Ms. Starr told us something... She said that you were a detective until two years ago.
+
+Marshall:<br>
+It was always my dream to be a rawhide wrangler on the scene of the crime... That's all gone now... Like a drinking hole in a prairie fire.
+
+Ema:<br>
+You're still investigating the SL-9 Incident with Ms. Starr, aren't you?
+
+Marshall:<br>
+That was my case... It's all "solved" on the record books. But it smells like a bad game of poker. I can't let it go... That's all there is to it.
+
+Ema:<br>
+What kind of case was it, anyway? We've heard the name so many times, but no one tells us what actually happened.
+
+Marshall:<br>
+... There are some things you're better off not knowing, Bambina. Anyway, that case is officially dead as of two days ago.
+
+Phoenix:<br>
+Two days ago... the day of our case!
+
+Marshall:<br>
+That's right... {{Color|#E16935|The evidence transferals}}.
+
+Phoenix:<br>
+{{Color|#0070C0|(Edgeworth was talking about the transferals, too.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Security system (appears after "Guard office")
+}}
+
+{{NavBox row
+|
+|
+Marshall:<br>
+I know what maybe two of the machines in here do.
+
+Ema:<br>
+O-only two of them? There must be a dozen!
+
+Marshall:<br>
+Like I said, Bambina, Me and machines, well... I like them about as much as I like stewed cauliflower with my steaks. The easiest ones to understand are these here {{Color|#E16935|security cameras}}.
+
+Phoenix:<br>
+{{Color|#0070C0|(Those are the ones that Officer Meekins mentioned.)}}
+
+Marshall:<br>
+If nothing happens, the tapes are automatically erased every few hours.
+
+Ema:<br>
+And Officer Meekins and Detective Goodman, are they on one of those tapes?
+
+Marshall:<br>
+I reckon they might be.
+
+Phoenix:<br>
+{{Color|#0070C0|(You're the security guard and you "reckon"!?)}}
+
+Marshall:<br>
+One more thing. When you go into the evidence room... You need an {{Color|#E16935|ID card}}.
+
+Phoenix:<br>
+{{Color|#0070C0|(Thus the card reader by the door.)}}
+
+Marshall:<br>
+The card reader leaves a record of every ID card passed through.
+
+Phoenix:<br>
+{{Color|#0070C0|(So this is the ID card record...)}}
+
+Ema:<br>
+Hey! I've seen that somewhere before!
+
+Marshall:<br>
+Sorry, Bambina. I can't show you more than that.
+
+Ema:<br>
+Huh?
+
+Marshall:<br>
+I haven't heard whether this is related to the case, yet.
+
+Ema:<br>
+Mr. Wright! I saw a number on that record just now! I've seen that number before!
+
+Phoenix:<br>
+{{Color|#0070C0|(Maybe there's some way I can prove that record is tied to the stabbing.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Transferal (appears after "Marshall")
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Sorry, but could you explain what this whole "transferal" thing is about?
+
+Marshall:<br>
+We keep only evidence from solved cases in this room. They're kept here under the presiding detective's supervision for two years. So we can re-investigate them if it turns out there was a mistake, see?
+
+Phoenix:<br>
+So, what happens to the evidence after two years?
+
+Marshall:<br>
+It goes to sleep forever in the underground vault at the Police Station. That's what we call "transferal." We do it every February.
+
+Ema:<br>
+I see now...
+
+Marshall:<br>
+"Transferal" is like a funeral for old cases. Two years after a case is solved... it's closed forever. Dead. Never to be reopened again. Never to be reinvestigated.
+
+Phoenix:<br>
+{{Color|#0070C0|(And that happened to SL-9 two days ago...)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Goodman's ID (after clearing "Security system" Talk option)
+}}
+
+{{NavBox row
+|
+|
+Ema:<br>
+See this? This is the victim's ID card.
+
+Marshall:<br>
+Ah, the one that was on the ground in the parking lot?
+
+Phoenix:<br>
+The number on this is... "{{Color|#E16935|5842189}}."
+
+Ema:<br>
+{{tt|Officer Marshall! Show us that {{Color|#E16935|ID card record}} again!|Changed from [Officer Marshall! Show us the ID number on that ID card record!] in the original release}} Look, the fourth number! It's a perfect match!
+
+Phoenix:<br>
+It was used at... 5:14. Right before the stabbing!
+
+Marshall:<br>
+What's more, there's only one of them cards in the world!
+
+Ema:<br>
+So, when the incident occurred, Detective Goodman was in the evidence room!
+
+Phoenix:<br>
+{{Color|#0070C0|(But wait, what did Officer Meekins say?)}}
+
+-----
+
+Meekins:<br>
+Sir, I entered the evidence room, and asked the man to display his ID card!
+
+Phoenix:<br>
+So you asked Detective Goodman to show his ID card. What did he do?
+
+Meekins:<br>
+That's the thing! Suddenly he pointed a knife at me!
+
+-----
+
+Phoenix:<br>
+{{Color|#0070C0|(If he had his ID card then... Why would he have pointed a knife at Officer Meekins?)}}
+
+Marshall:<br>
+Alright, compadre, you win. I guess I can give you this ID card record.
+
+{{Color|#0070C0|ID Card Record added to the Court Record.}}
+
+Phoenix:<br>
+{{Color|#0070C0|(I've got an idea... Maybe I should show this list to other people with IDs here...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Goodman's ID (after clearing "Security system" Talk option; subsequent times)
+}}
+
+{{NavBox row
+|
+|
+Ema:<br>
+See this? This is the victim's ID card.
+
+Marshall:<br>
+Ah, the one that was on the ground in the parking lot?
+
+Phoenix:<br>
+The number on this is... "{{Color|#E16935|5842189}}."
+
+Ema:<br>
+{{tt|Officer Marshall! Show us that {{Color|#E16935|ID card record}} again!|Changed from [Officer Marshall! Show us the ID number on that ID card record!] in the original release}} Look, the fourth number! It's a perfect match!
+
+Phoenix:<br>
+It was used at... 5:14. Right before the stabbing!
+
+Marshall:<br>
+What's more, there's only one of them cards in the world!
+
+Ema:<br>
+So, when the incident occurred, Detective Goodman was in the evidence room!
+
+Phoenix:<br>
+{{Color|#0070C0|(But wait, what did Officer Meekins say?)}}
+
+-----
+
+Meekins:<br>
+Sir, I entered the evidence room, and asked the man to display his ID card!
+
+Phoenix:<br>
+So you asked Detective Goodman to show his ID card. What did he do?
+
+Meekins:<br>
+That's the thing! Suddenly he pointed a knife at me!
+
+-----
+
+Phoenix:<br>
+{{Color|#0070C0|(If he had his ID card then... Why would he have pointed a knife at Officer Meekins?)}}
+
+Marshall:<br>
+Alright, compadre, you win. I guess I can give you this ID card record.
+
+Phoenix:<br>
+{{Color|#0070C0|(I've got an idea... Maybe I should show this list to other people with IDs here...)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+<center>{{Color|green|February 23<br>Evidence Room<br>Sector Three}}</center>
+
+
+Phoenix:<br>
+{{Color|#0070C0|(It's quiet... the investigation must be over here.)}}
+
+Ema:<br>
+So this is the evidence room? It really is kind of like a graveyard.
+
+Phoenix:<br>
+Graveyards are supposed to have grass and trees. This feels more like a morgue.
+
+Ema:<br>
+N-nice try, M-Mr. Wright. Y-you can't scare me! Eeeeeeek!
+
+Gumshoe:<br>
+Whoooooah!
+
+Ema:<br>
+S-sorry, I thought you were a ghost!
+
+Gumshoe:<br>
+I wouldn't recommend going around smacking ghosts on the head, pal. So, is it true what I heard?
+
+-----
+
+Gant:<br>
+Wrighto, please, do I look like a selfish man? Heck, if anyone asked me "sir, can I borrow $50?" I'd give them $50, no problem. So, go ahead! Investigate that room to your heart's desire! Knock yourself out!
+
+-----
+
+Phoenix:<br>
+Yeah, it's true.
+
+Gumshoe:<br>
+So, Chief of Police Gant... will loan anyone 50 bucks? Even me!?
+
+Ema:<br>
+Oh, so that's what you were talking about...
+
+Gumshoe:<br>
+Actually, I was put in charge of the investigation for today.
+
+Phoenix:<br>
+Just for today?
+
+Ema:<br>
+Boss for a day...
+
+Gumshoe:<br>
+But guess what!? You got permission from the Chief... So now you're boss for a day!
+
+Phoenix:<br>
+{{Color|#0070C0|(Gee, thanks...)}}
+
+Gumshoe:<br>
+First of all, you'll want to have this.
+
+{{Color|#0070C0|Evidence Room Floor Plans added to the Court Record.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Door
+}}
+
+{{NavBox row
+|
+|
+Ema:<br>
+That's the door we just came in through.
+
+Phoenix:<br>
+Looks like you don't need an ID card to get out.
+
+Ema:<br>
+I wonder what would happen if Officer Marshall cut the power while we were inside?
+
+Phoenix:<br>
+... {{Color|#0070C0|(Let's hope he remembers we're in here.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Junk near door
+}}
+
+{{NavBox row
+|
+|
+Ema:<br>
+Wow! Look at this big pile of junk in the corner!
+
+Phoenix:<br>
+That looks like... a car door.
+
+Ema:<br>
+There's a pair of handcuffs attached to the frame.
+
+Phoenix:<br>
+Maybe the guy they caught was some sort of escape artist and he got away.
+
+Ema:<br>
+Hey, that's one of those human profiles for range testing.
+
+Phoenix:<br>
+He's been shot square in the forehead.
+
+Ema:<br>
+Better him than us.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Locker with white cloth
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+There's something sticking out of here.
+
+Ema:<br>
+Looks like a shirt. I guess it must be evidence for some case.
+
+Phoenix:<br>
+I wonder if Detective Gumshoe put this here.
+
+Gumshoe:<br>
+There you go, pal, making me out to be some kinda slob! I'm not responsible for the evidence here. That said... I bet that evidence locker was opened recently.
+
+Ema:<br>
+How do you know?
+
+Gumshoe:<br>
+If you leave things hanging out like that, the evidence gets dirty or ripped. The guard checks on that kind of stuff and notifies the detective responsible. How many times have I had him breathing down my neck about some silly evidence...
+
+Ema:<br>
+Sounds like Detective Gumshoe leaves evidence hanging out a lot, too.
+
+Phoenix:<br>
+I bet he doesn't tuck in his shirt under that trench coat, either.
+
+Gumshoe:<br>
+If you're going to talk behind someone's back, don't do it right in front of them, pal!
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Closed lockers
+}}
+
+{{NavBox row
+|
+|
+Ema:<br>
+This place is stuffed with evidence... stuffed with dreams.
+
+Phoenix:<br>
+I'm not so sure about the dreams.
+
+Ema:<br>
+Mmph! It won't open.
+
+Phoenix:<br>
+I guess I should have known.
+
+Gumshoe:<br>
+Hey, pal, our security is high-tech around here!
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Junk between lockers
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Some sort of bulky equipment is gathering dust here.
+
+Ema:<br>
+What a sorry looking fishing pole that is.
+
+Gumshoe:<br>
+Ah! That's my personal pole! I never did get around to using it...
+
+Phoenix:<br>
+Wait, I've seen that somewhere before...
+
+Gumshoe:<br>
+Right, pal. That's that metal detector! The one that led to the solving of that case out on Gourd Lake, remember?
+
+Phoenix:<br>
+Oh, right! Wow, that feels like it was ages ago. And... hmm, I don't think I've seen this one before.
+
+Gumshoe:<br>
+Oh, that! That's a radiolocator! I'm sure it will come in handy in solving some case sooner or later.
+
+Phoenix:<br>
+{{Color|#0070C0|(That cheap-looking box?)}}
+
+Gumshoe:<br>
+You can't judge a person or a machine by their cover! You gotta look at their heart!
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Locker with bloody handprint
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Wh-what's this...!? {{Color|#E16935|Blood}}!
+
+Ema:<br>
+It's a little worn... but there's definitely a {{Color|#E16935|handprint}} here!
+
+Phoenix:<br>
+It looks like someone tried to wipe it off.
+
+Ema:<br>
+Mr. Wright! What if there are other bloodstains left in the room!?
+
+Phoenix:<br>
+{{Color|#0070C0|(We should use her testing fluid to check it out.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Clay shards
+}}
+
+{{NavBox row
+|
+|
+Ema:<br>
+Wow, someone must have broken something big to make all these pieces.
+
+Phoenix:<br>
+Detective Gumshoe, perhaps?
+
+Gumshoe:<br>
+There you go, pal, making me out to be some kind of hooligan! That's apparently from "the" case.
+
+Ema:<br>
+"The" case?
+
+Gumshoe:<br>
+The SL-9 Incident, pal. See the sticker on one of the pieces there?
+
+Phoenix:<br>
+{{Color|#0070C0|(Another piece of {{Color|#E16935|SL-9}} evidence...)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = {{tt|Take a closer look|Changed from [Check it out closer.] in the original release}}
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+I wonder what shape these pieces were in before whatever it was broke?
+
+Ema:<br>
+You want to try to put it back together?
+
+Gumshoe:<br>
+Hah! Good luck, pal. That's no job for amateurs. Why, I spent a good three hours on that before I had to give up!
+
+Ema:<br>
+That's why I always carry around a tube of glue!
+
+Phoenix:<br>
+{{Color|#0070C0|(Well, this piece looks like the bottom. Let's try putting the rest in place!)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Combine available pieces
+}}
+
+{{NavBox row
+|
+|
+Ema:<br>
+H-huh? Well, I think we did it. But some of the pieces are missing.
+
+Gumshoe:<br>
+{{tt|Yeah, I got that far too in two minutes myself! The problem is finishing it!|Changed from [That only took me two minutes to do! The problem is finishing it!] in the original release}}
+
+Ema:<br>
+Were some pieces stolen?
+
+Phoenix:<br>
+I bet they were missing to begin with.
+
+Gumshoe:<br>
+Still... It doesn't look like the most stable kind of jar.
+
+Ema:<br>
+I kind of understand how it got broken.
+
+{{Color|#0070C0|Unstable Jar added to the Court Record.}}
+
+''Leads back to examination''
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Go back
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+It's no use. These pieces just don't add up to anything!
+
+Ema:<br>
+Maybe some of the pieces are missing? Let's just try to put as many of the pieces in place as we can!
+
+Phoenix:<br>
+{{Color|#0070C0|(Hmm... maybe I'll give it another shot later.)}}
+
+''Leads back to examination''
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = {{tt|Look for other evidence|Period added in the original release}}
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+{{Color|#0070C0|(Let's not waste too much time with this now.)}}
+
+Ema:<br>
+We can check it out later.
+
+''Leads back to examination''
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Clay shards (after Unstable Jar is added to the Court Record)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+If you put these pieces together, it makes a jar.
+
+Ema:<br>
+There are two things that bother me. One: why are some of the pieces missing? Two: doesn't it seem a little unstable!? No wonder it broke!
+
+Phoenix:<br>
+I'll make sure to remember that next time I make a jar.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Open locker
+}}
+
+{{NavBox row
+|
+|
+Ema:<br>
+Look, this one's open! And there's a indicator tag stuck on it still!
+
+Gumshoe:<br>
+That locker is coded with Detective Goodman's fingerprint.
+
+Phoenix:<br>
+{{Color|#0070C0|(Detective Goodman's locker!)}}
+
+Ema:<br>
+Are you sure it's okay to leave it open like that?
+
+Gumshoe:<br>
+Well, it'd be hard to get it open again if we closed it.
+
+Phoenix:<br>
+{{Color|#0070C0|(It's empty... they must have taken the contents elsewhere.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Rubber glove
+}}
+
+{{NavBox row
+|
+|
+Ema:<br>
+Someone left a glove here... but only one.
+
+Phoenix:<br>
+Detective Gumshoe, maybe?
+
+Gumshoe:<br>
+There you go, pal, making me out to be some kind of absent-minded detective! That's evidence from "the" case, you know.
+
+Phoenix:<br>
+You mean {{Color|#E16935|SL-9}}? {{Color|#0070C0|(It does have a tag on it...)}}
+
+{{Color|#0070C0|Rubber Glove added to the Court Record.}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Rubber glove (subsequent times)
+}}
+
+{{NavBox row
+|
+|
+Ema:<br>
+Someone left a glove here... but only one.
+
+Phoenix:<br>
+Detective Gumshoe, maybe?
+
+Gumshoe:<br>
+There you go, pal, making me out to be some kind of absent-minded detective! That's evidence from "the" case, you know.
+
+Phoenix:<br>
+You mean {{Color|#E16935|SL-9}}? {{Color|#0070C0|(It does have a tag on it...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Saw and paint cans
+}}
+
+{{NavBox row
+|
+|
+Ema:<br>
+What is a saw and paint doing here?
+
+Gumshoe:<br>
+Since the dawn of time... True art has always been a war against oppression.
+
+Ema:<br>
+True art...? I noticed that there's blue and yellow paint here.
+
+Phoenix:<br>
+Perhaps we're witnessing the birthplace of the Blue Badger?
+
+Gumshoe:<br>
+Well... You might say this is my studio...
+
+Phoenix:<br>
+{{Color|#0070C0|(Here? In the evidence room!?)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Boss for a day
+}}
+
+{{NavBox row
+|
+|
+Ema:<br>
+So, Detective Gumshoe, you're boss for the day?
+
+Gumshoe:<br>
+That's right! It's an honor! After all, the murder took place right here, in the Police Department!
+
+Ema:<br>
+But, if you're boss... why are you all alone!? Where are your underlings?
+
+Gumshoe:<br>
+... {{tt|They're using yesterday's findings to prepare for tomorrow's trial.|Changed from [They're using our findings from yesterday's investigation to prepare for the trial.] in the original release}}
+
+Phoenix:<br>
+{{tt|{{Color|#0070C0|(In other words, you got kicked out of the investigation... again.)}}|Changed from [In other words, Detective Gumshoe got kicked out of the investigation again...] in the original release}}
+
+Gumshoe:<br>
+I'm adamant, though! I'm going to take control and put this case to rest! {{tt|In my own evidence locker, pal!|Changed from [And in my own evidence locker, pal!] in the original release}}
+
+Phoenix:<br>
+You have a locker in here, too, Detective Gumshoe?
+
+Gumshoe:<br>
+Hah hah, of course! I am a detective, after all. They gave me a locker that only I can open, pal!
+
+Ema:<br>
+"Only you can open"...?
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Edgeworth
+}}
+
+{{NavBox row
+|
+|
+Gumshoe:<br>
+I'll always believe in Mr. Edgeworth, no matter what happens.
+
+Ema:<br>
+So... Mr. Edgeworth is with the inquiry committee now, right?
+
+Gumshoe:<br>
+They're trying to figure out who's responsible for the mess-up in court today.
+
+Phoenix:<br>
+I see...
+
+Gumshoe:<br>
+I guess this is what you call "fate." Mr. Edgeworth just can't get away from that case...
+
+Phoenix:<br>
+That case...?
+
+Gumshoe:<br>
+Yeah, that case! {{Color|#E16935|The SL-9 Incident}}, of course! That was the beginning of the end for Mr. Edgeworth.
+
+Phoenix:<br>
+{{Color|#0070C0|(Maybe we can get him to tell us more about the case...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = {{tt|Evidence lockers|Changed from [Evidence safe] in the original release}} (appears after "Boss for a day")
+}}
+
+{{NavBox row
+|
+|
+Gumshoe:<br>
+This place is more high-tech than you might think. Every locker is fixed so that only one detective can open it.
+
+Phoenix:<br>
+{{tt|Using their ID card?|Changed from [Using this ID card?] in the original release}}
+
+Gumshoe:<br>
+Well, that's the thing, pal. ID cards can be lost. Why, I'm on my third card since entering the force already.
+
+Ema:<br>
+That sounds like a lot.
+
+Gumshoe:<br>
+Yes, but even I can't lose my own right hand!
+
+Ema:<br>
+"Right hand"...? Oh! You mean, your {{Color|#E16935|fingerprint}}?
+
+Gumshoe:<br>
+Exactly, pal! The lock for each locker is coded with a {{Color|#E16935|fingerprint}}! {{tt|So the only locker we can open is our own.|Changed from [And that's the only locker we can open.] in the original release}}
+
+Ema:<br>
+Funny, they look like normal lockers...
+
+Gumshoe:<br>
+These are the latest model! There's a trick to the handles, see?
+
+Ema:<br>
+The handles?
+
+Gumshoe:<br>
+On the other side of the handles is a sensor, and if the wrong person touches it...
+
+Ema:<br>
+Bzzzap! You get a shock!
+
+Gumshoe:<br>
+If that's what happened, my hand would be black and smoking every day! In any case, the locks aren't that obvious. {{tt|There are even some people on the force that don't know about the fingerprint locks!|Changed from [There's even some people in the force that don't know about the fingerprint locks!] in the original release}}
+
+{{Color|#0070C0|Evidence Locker added to the Court Record.}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = {{tt|Evidence lockers|Changed from [Evidence safe] in the original release}} (subsequent times)
+}}
+
+{{NavBox row
+|
+|
+Gumshoe:<br>
+This place is more high-tech than you might think. Every locker is fixed so that only one detective can open it.
+
+Phoenix:<br>
+{{tt|Using their ID card?|Changed from [Using this ID card?] in the original release}}
+
+Gumshoe:<br>
+Well, that's the thing, pal. ID cards can be lost. Why, I'm on my third card since entering the force already.
+
+Ema:<br>
+That sounds like a lot.
+
+Gumshoe:<br>
+Yes, but even I can't lose my own right hand!
+
+Ema:<br>
+"Right hand"...? Oh! You mean, your {{Color|#E16935|fingerprint}}?
+
+Gumshoe:<br>
+Exactly, pal! The lock for each locker is coded with a {{Color|#E16935|fingerprint}}! {{tt|So the only locker we can open is our own.|Changed from [And that's the only locker we can open.] in the original release}}
+
+Ema:<br>
+Funny, they look like normal lockers...
+
+Gumshoe:<br>
+These are the latest model! There's a trick to the handles, see?
+
+Ema:<br>
+The handles?
+
+Gumshoe:<br>
+On the other side of the handles is a sensor, and if the wrong person touches it...
+
+Ema:<br>
+Bzzzap! You get a shock!
+
+Gumshoe:<br>
+If that's what happened, my hand would be black and smoking every day! In any case, the locks aren't that obvious. {{tt|There are even some people on the force that don't know about the fingerprint locks!|Changed from [There's even some people in the force that don't know about the fingerprint locks!] in the original release}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = SL-9 Incident (appears after presenting Victim's Note or Switchblade Knife)
+}}
+
+{{NavBox row
+|
+|
+Gumshoe:<br>
+Now that was a bloody, violent case.
+
+Phoenix:<br>
+Violent... so it was a murder?
+
+Gumshoe:<br>
+A serial killing!
+
+Phoenix:<br>
+{{Color|#0070C0|(A serial killing... Maybe I don't want to get involved in this after all.)}}
+
+Gumshoe:<br>
+But the killer made a mistake, and Mr. Edgeworth built his case around that to nab him.
+
+Ema:<br>
+And this was two years ago?
+
+Gumshoe:<br>
+That put Mr. Edgeworth right in the spotlight... and started the rumor-mill.
+
+Phoenix:<br>
+Rumors... {{Color|#0070C0|(About forged evidence?)}}
+
+Gumshoe:<br>
+It was supposed to be all cleaned up with the "transferal" the other day. It was the last job he ever did... Detective Goodman, that is.
+
+Ema:<br>
+Huh? What do you mean?
+
+Gumshoe:<br>
+{{Color|#E16935|Detective Goodman}} was the detective in charge of {{Color|#E16935|the SL-9 Incident}}, see.
+
+Ema:<br>
+So, so... That switchblade knife...
+
+Phoenix:<br>
+The victim took the knife out of the evidence locker himself?
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Attorney's Badge
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Detective... here's my attorney's badge.
+
+Gumshoe:<br>
+You show this to me every time we meet, pal. Real men show their police badge. 'Nuff said!
+
+Ema:<br>
+I wish had a badge... Even an ID card would be nice...
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Goodman's ID
+}}
+
+{{NavBox row
+|
+|
+Gumshoe:<br>
+That's the victim, Detective Goodman's ID card. These days, everything's cards and secret numbers. I can never relax!
+
+Phoenix:<br>
+That's only because you always lose your card.
+
+Gumshoe:<br>
+I always forget my secret number, too. Scary, huh? My face should be ID enough! What's the world coming to!?
+
+Phoenix:<br>
+{{Color|#0070C0|(Detective Gumshoe, rebel against the system.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Prosecutor Trophy
+}}
+
+{{NavBox row
+|
+|
+Gumshoe:<br>
+Hey, that's it! That's the "King of Prosecutors" award that Mr. Edgeworth got recently!
+
+Phoenix:<br>
+Were you at the awards ceremony, Detective Gumshoe?
+
+Gumshoe:<br>
+Of course, pal! I got an award for diligence, myself.
+
+Phoenix:<br>
+Ah... congratulations.
+
+Ema:<br>
+I was wondering, why is the award a shield? And... why is it broken?
+
+Gumshoe:<br>
+Oh, there's a reason. Erm... I'll tell you what it is later.
+
+Phoenix:<br>
+{{Color|#0070C0|(Apparently, he's forgotten.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Edgeworth's Knife or Parking Stub
+}}
+
+{{NavBox row
+|
+|
+Gumshoe:<br>
+Found in Mr. Edgeworth's car, stabbed with Mr. Edgeworth's knife, huh... What would drive Chief Prosecutor Skye to do such a thing?
+
+Ema:<br>
+...
+
+Gumshoe:<br>
+W-wait, I didn't mean... I mean, sure, of course someone else really did it! Someone who must have, um... Someone who must have a grudge against Mr. Edgeworth!
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Blue Badger Panel
+}}
+
+{{NavBox row
+|
+|
+Gumshoe:<br>
+This is my crowning achievement, my masterpiece, you might say. But... art is always misunderstood, pal.
+
+Ema:<br>
+Art...?
+
+Gumshoe:<br>
+He was dancing proudly on the day of the awards ceremony... But there were a lot of people coming and going after the ceremony... So they took the Blue Badger away for a while!
+
+Phoenix:<br>
+Really? Why?
+
+Gumshoe:<br>
+Oh, they said it was "shameful" or something like that. "Shameful"! I toiled night and day...
+
+Phoenix:<br>
+{{Color|#0070C0|(I sympathize with Detective Gumshoe... but I can see why they moved it.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Victim's Note or Switchblade Knife
+}}
+
+{{NavBox row
+|
+|
+Gumshoe:<br>
+Detective Goodman's note... and that switchblade knife. I bet Edgeworth was the most surprised of anyone.
+
+Phoenix:<br>
+Because of the SL-9 connection?
+
+Gumshoe:<br>
+That was Mr. Edgeworth's first big case you know, two years ago. That was the first time the world knew Edgeworth was a man to be feared!
+
+Phoenix:<br>
+But, why would evidence from that case turn up now?
+
+Gumshoe:<br>
+I guess it's not over, pal. Maybe there are some loose ends left on that case...
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Crime Photo
+}}
+
+{{NavBox row
+|
+|
+Gumshoe:<br>
+That's the photo that Ms. Starr took.
+
+Phoenix:<br>
+Anything you can tell us about it?
+
+Gumshoe:<br>
+That Ms. Starr is quite the lady. Why, I remember it was winter... I was 16. She was the only one who ever got me to talk about what happened.
+
+Ema:<br>
+16... that's how old I am now! I wonder what happened?
+
+Phoenix:<br>
+{{Color|#0070C0|(I wonder if Detective Gumshoe wore a trench coat in high school, too.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = ID Card Record
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Could you take a look at this? This is the ID card of the person who came here on the day of the stabbing.
+
+Gumshoe:<br>
+Ah, I heard the rumors. So it was Goodman who came in here at the time of the murder... Whoooooooooah!!!
+
+Ema:<br>
+Wh-what is it?
+
+Gumshoe:<br>
+Th-th-th-th-th-th! That second number...
+
+Phoenix:<br>
+It's not your ID number is it, Detective Gumshoe?
+
+Gumshoe:<br>
+Mr. Edgeworth!
+
+Ema:<br>
+What...?
+
+Gumshoe:<br>
+The second number on this list... belongs to {{Color|#E16935|Mr. Edgeworth}}!
+
+Ema:<br>
+What... Whaaaaaaaaat!?
+
+{{Color|#0070C0|ID Card Record updated in the Court Record.}}
+
+Phoenix:<br>
+{{Color|#0070C0|(Why would Edgeworth have come to the evidence room!?)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = ID Card Record (subsequent times)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Could you take a look at this? This is the ID card of the person who came here on the day of the stabbing.
+
+Gumshoe:<br>
+Ah, I heard the rumors. So it was Goodman who came in here at the time of the murder... Whoooooooooah!!!
+
+Ema:<br>
+Wh-what is it?
+
+Gumshoe:<br>
+Th-th-th-th-th-th! That second number...
+
+Phoenix:<br>
+It's not your ID number is it, Detective Gumshoe?
+
+Gumshoe:<br>
+Mr. Edgeworth!
+
+Ema:<br>
+What...?
+
+Gumshoe:<br>
+The second number on this list... belongs to {{Color|#E16935|Mr. Edgeworth}}!
+
+Ema:<br>
+What... Whaaaaaaaaat!?
+
+Phoenix:<br>
+{{Color|#0070C0|(Why would Edgeworth have come to the evidence room!?)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Evidence Locker
+}}
+
+{{NavBox row
+|
+|
+Gumshoe:<br>
+You can't open the lockers if your fingerprint doesn't match. If you can open it... they'll give you 50 cents!
+
+Ema:<br>
+Note: the Police Department lacks faith in its lock system.
+
+Gumshoe:<br>
+After all, Detective Goodman was stabbed here after opening his locker... But at the same time he was found dead over at the Prosecutor's Office!
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Anything else
+}}
+
+{{NavBox row
+|
+|
+Gumshoe:<br>
+Allow me to say one thing, speaking as a detective. If I see a piece of evidence I know nothing about, I say nothing! Nothing!
+
+Phoenix:<br>
+That's... fine.
+
+Gumshoe:<br>
+You bet it's fine, pal!
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Spray luminol
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Locker with white cloth
+}}
+
+{{NavBox row
+|
+|
+Ema:<br>
+...! Why am I getting a reaction here?
+
+Phoenix:<br>
+There's no reason for the murderer to touch this spot if he fled out the door. {{Color|#0070C0|(This just might be something significant!)}}
+
+Gumshoe:<br>
+Hey... That's some pretty amazing stuff you got there, pal!
+
+Ema:<br>
+What, this? It's called "Luminol Testing Fluid"!
+
+Gumshoe:<br>
+Where'd you get your hands on that!?
+
+Ema:<br>
+Huh?
+
+Gumshoe:<br>
+I'd like to get some too! I'll just borrow 50 bucks from the Chief!
+
+Phoenix:<br>
+Where do you get this, Ema?
+
+Ema:<br>
+I always buy it by mail order.
+
+Phoenix:<br>
+{{Color|#0070C0|(Well, I'd better jot this down on the floor plans.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Locker with bloody handprint
+}}
+
+{{NavBox row
+|
+|
+Ema:<br>
+I knew it! This is someone's right handprint!
+
+Gumshoe:<br>
+WHAAAAAAT!!?
+
+Phoenix:<br>
+What's the matter, Detective?
+
+Gumshoe:<br>
+Th-this locker... It's mine!
+
+Ema:<br>
+It's yours?
+
+Gumshoe:<br>
+Please! You have to help me... When they come to take me away... Promise you'll testify that I wouldn't harm a fly! You'll do that for me, won't you, pals!?
+
+Phoenix:<br>
+{{Color|#0070C0|(This is an important clue! I'll jot it down on the floor plans...)}}
+
+Gumshoe:<br>
+I'm counting on you guys! Believe me, you can't trust the police!
+
+Ema:<br>
+What? But you're a detective!
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Clay shards
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+{{tt|That must've been one massive pool of blood... {{Color|#0070C0|(Never seen anything like it.)}}|Changed from [There must have been a massive amount of blood here. I've never seen so much before...)] in the original release}} I'm not a professional. What's your opinion, Detective?
+
+Gumshoe:<br>
+Hmm... Pale blue blood... Maybe Detective Goodman... was actually an alien?
+
+Ema:<br>
+This proves that something really happened in front of this locker.
+
+Phoenix:<br>
+I'll make a note of it on the floor plans.
+
+Gumshoe:<br>
+Hey! If you didn't want my opinion, you shouldn't have asked!
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine evidence
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Rubber Glove
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Tag
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+The tag says, "SL-9 11." I guess this is another piece of evidence from that case.
+
+Ema:<br>
+You know, I never did care for the word, "tag." It's confusing.
+
+Phoenix:<br>
+Huh? What's so confusing about that?
+
+Ema:<br>
+Do you know how many other words sound like it? "Bag," "Gag," "Nag," "Lag," "Xag"...
+
+Phoenix:<br>
+"Xag"...? Is that a word?
+
+Ema:<br>
+Do you challenge me...?
+
+Phoenix:<br>
+What, are we playing a word game now?
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Unstable Jar
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Bloodstain
+}}
+
+{{NavBox row
+|
+|
+Ema:<br>
+Hey, look here! It's hard to make out, but there's a dark red stain here.
+
+Phoenix:<br>
+Hmm... Looks like blood.
+
+Ema:<br>
+Do you think Detective Goodman's blood somehow got on it when he was stabbed?
+
+Phoenix:<br>
+Not likely. This blood looks like it's been here for months, maybe longer. {{Color|#0070C0|(This jar was evidence in the SL-9 Incident... That might be when the blood got on it.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Base
+}}
+
+{{NavBox row
+|
+|
+Ema:<br>
+Huh? This thing doesn't have a bottom!
+
+Phoenix:<br>
+That's weird.
+
+Ema:<br>
+I wonder which side is "up"?
+
+Phoenix:<br>
+Better yet... What's the purpose of a bottomless jar?
+
+Ema:<br>
+... At least it doesn't collect dust inside, right?
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+''After clearing all Talk options, examining rubber glove, assembling Unstable Jar upon examining clay shards, presenting ID Card Record, and spraying luminol on all three areas:''
+
+Gumshoe:<br>
+Hey, pal, look at the time!!
+
+Phoenix:<br>
+Was there something you needed to be going to?
+
+Gumshoe:<br>
+It's just that Mr. Edgeworth's inquiry committee should be letting out soon. I'm going to go give them my report for the day. It might help, you know...
+
+Ema:<br>
+R-report? You mean the note written on the back of that flyer?
+
+Phoenix:<br>
+The one that says nothing but "No problems"!?
+
+Gumshoe:<br>
+Hey, it's Mr. Edgeworth we're talking about! I'm sure he can use a report like this. I believe in him!
+
+Phoenix:<br>
+{{Color|#0070C0|(Who needs enemies when you've got friends like Detective Gumshoe..)}}
+
+Gumshoe:<br>
+I'm off, pal! Later!
+
+Phoenix:<br>
+{{Color|#0070C0|(I should probably see what Edgeworth has to say, too.)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Locker with white cloth
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+A piece of white cloth is sticking out... looks like a shirt.
+
+Ema:<br>
+You'd better tidy it up or it will get wrinkled!
+
+Phoenix:<br>
+Hey, don't look at me! I didn't leave it hanging out like that!
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Closed lockers
+}}
+
+{{NavBox row
+|
+|
+Ema:<br>
+This place is stuffed with evidence... stuffed with dreams.
+
+Phoenix:<br>
+I'm not so sure about the dreams.
+
+Ema:<br>
+Mmph! It won't open.
+
+Phoenix:<br>
+I guess I should have known.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Junk between lockers
+}}
+
+{{NavBox row
+|
+|
+Ema:<br>
+A pile of junk lies battered, worn and forsaken!
+
+Phoenix:<br>
+Aren't you being a little dramatic? Looks like a fishing pole... and a metal detector. Not sure what this one is.
+
+Ema:<br>
+They cast a withering gaze in our direction that screams, "dust me!"
+
+Phoenix:<br>
+Can't junk just be plain old junk?
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Open locker
+}}
+
+{{NavBox row
+|
+|
+Ema:<br>
+Detective Goodman's evidence locker. It's empty.
+
+Phoenix:<br>
+Only Detective Goodman himself can open this locker.
+
+Ema:<br>
+So, the person who took out this knife had to have been Detective Goodman.
+
+Phoenix:<br>
+{{Color|#0070C0|(And why was it wrapped in the "scarf" muffler stuck inside the "car" muffler?)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Rubber glove
+}}
+
+{{NavBox row
+|
+|
+Ema:<br>
+That yellow crime scene tape! You know, yesterday was my first time seeing that! It was always my dream to push through the crowd and just step over the tape! It's a little daunting to encounter it again so soon!
+
+Phoenix:<br>
+{{Color|#0070C0|(I think maybe you're overreacting a little...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Saw and paint cans
+}}
+
+{{NavBox row
+|
+|
+Ema:<br>
+There's blue and yellow paint here. This is all I'd need to paint a portrait of you, Mr. Wright!
+
+Phoenix:<br>
+I am wearing a red necktie, you know...
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+<center>{{Color|green|February 23<br>High Prosecutor's Office<br>Room 1202}}</center>
+
+
+Bellboy:<br>
+Ah, guests! My apologies.
+
+Phoenix:<br>
+Oh! It's you!
+
+Bellboy:<br>
+Have we met somewhere...?
+
+Phoenix:<br>
+Huh!?
+
+Bellboy:<br>
+Mr. Edgeworth! I beg your leave. So long!
+
+Phoenix:<br>
+{{Color|#0070C0|(Is Edgeworth here...?)}}
+
+Ema:<br>
+There, standing by the window, a teacup in his hand!
+
+Edgeworth:<br>
+{{tt|Wright.|Changed from [Ah, it's you.] in the original release}}
+
+Phoenix:<br>
+{{Color|#0070C0|(He has the hotel bring him tea service!?)}}
+
+Ema:<br>
+Mr. Edgeworth... you're back from the District Prosecutor's Office inquiry?
+
+Edgeworth:<br>
+{{tt|I am.|Changed from [Precisely.] in the original release}}
+
+Phoenix:<br>
+By the way, Detective Gumshoe was looking for you.
+
+Edgeworth:<br>
+{{tt|Ah, yes... He brought me the latest information, it seems.|Changed from [Oh yes... He brought me some information, it seems.] in the original release}}
+
+Ema:<br>
+Really? Was it helpful?
+
+Edgeworth:<br>
+Apparently, a new French restaurant is opening near here. I think he was trying to console me, somehow.
+
+Phoenix:<br>
+{{tt|{{Color|#0070C0|(Um, the real info is on the other side, Edgeworth...)}}|Changed from [Er, I think the report is on the other side, Edgeworth...] in the original release}}
+
+Ema:<br>
+Poor Mr. Edgeworth... I think this whole thing is really taking a toll on him.
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Inquiry committee
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+So, how did the inquiry committee go?
+
+Edgeworth:<br>
+Actually, they decided to treat this not as a case of concealing evidence... But as a communications error during the investigation.
+
+Ema:<br>
+"Concealing evidence"...?
+
+Edgeworth:<br>
+Yes. Apparently, there are some who believe... that I concealed evidence. They gave me a warning. "You were lucky this time... again."
+
+Phoenix:<br>
+"Again"...?
+
+Edgeworth:<br>
+I've heard them say that so many times. Ever since that case two years ago...
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Tomorrow's trial
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Are you okay for the trial tomorrow?
+
+Edgeworth:<br>
+Well, I'm still the presiding prosecuting attorney. However...
+
+Phoenix:<br>
+Something happened?
+
+Edgeworth:<br>
+They gave control of the investigation over to the Police Department.
+
+Ema:<br>
+The Police Department!
+
+Edgeworth:<br>
+Yes. Any further investigation for this case will be directed by the Chief of Police Gant. I can do nothing but wait for his results...
+
+Phoenix:<br>
+I... see.
+
+Edgeworth:<br>
+Why, I ask you? Why!? All along, I've done only what I believe is right. I have nothing to be ashamed of! But still...
+
+Phoenix:<br>
+{{Color|#0070C0|(Wow, I've never seen him this out of sorts...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Allegations of forgery (appears after presenting Victim's Note or Switchblade Knife)
+}}
+
+{{NavBox row
+|
+|
+Edgeworth:<br>
+The SL-9 Incident was a heinous serial killing case. The head of investigation was the Deputy Chief of Police at the time... Damon Gant.
+
+Phoenix:<br>
+{{Color|#0070C0|(That wacky old coot was involved in the case two years ago too then...)}}
+
+Edgeworth:<br>
+{{tt|He was a top officer, and it was my first time working with him... I was nervous.|Changed from [He was the best we had, and it was my first time working with him... I was nervous.] in the original release}}
+
+Ema:<br>
+Wow, you get nervous, too, Mr. Edgeworth?
+
+Phoenix:<br>
+{{Color|#0070C0|(What I want to know is why was a Deputy Chief of Police on the investigation?)}}
+
+Edgeworth:<br>
+In truth, I used slightly more... extreme methods than normal. We were dealing with a vicious murderer. If I let him go, the blood would be on my hands. We won our guilty verdict, and the killer was executed.
+
+Phoenix:<br>
+Wait, you didn't...
+
+Edgeworth:<br>
+Of course not! I didn't touch the evidence. Yes, I will do anything in my power to win a trial. However... I do have a code, and I follow it faithfully.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Victim's Note or Switchblade Knife
+}}
+
+{{NavBox row
+|
+|
+Edgeworth:<br>
+... I know you. You've probably got a hold of some information already, right?
+
+Phoenix:<br>
+It all has to do with that case you were on... the SL-9 Incident. And some "dark suspicion" you were wrapped up in.
+
+Edgeworth:<br>
+{{tt|You are the man who revived the worst memory of my life.|Changed from [You are the man who revived the worst memory of my life, as I recall.] in the original release}} I figured I'd be telling you about this sooner or later.
+
+Phoenix:<br>
+{{tt|{{Color|#0070C0|(He must be talking about... his father's murder in that elevator...)}}|Changed from [A bad memory... he's talking about the murder in the elevator...] in the original release}} Okay, Edgeworth. Why don't you tell me about it. Tell me the truth.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = ID Card Record
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Oh, right! I'd better check this now...
+
+Edgeworth:<br>
+As I was saying, I... ! What's this? A record of ID card usage?
+
+Phoenix:<br>
+Edgeworth, you went into the evidence room that day, didn't you? Just before the incident occurred, no less.
+
+Edgeworth:<br>
+Yes, that's true.
+
+Ema:<br>
+W-why, Mr. Edgeworth?
+
+Edgeworth:<br>
+Please don't look at me like that. I... was asked to go. By Chief Gant no less.
+
+Ema:<br>
+The Chief of Police...?
+
+Edgeworth:<br>
+He wanted evidence for a case that wrapped up half a year ago. He told me he wanted me to keep it here in the Prosecutor's Office.
+
+Phoenix:<br>
+But... it was solved, right? It would have to be if the evidence was already filed...
+
+Edgeworth:<br>
+The Chief is never one to explain himself. In any case, on the day of the stabbings, I brought this back here.
+
+Ema:<br>
+Can I ask what kind of case it was?
+
+Edgeworth:<br>
+I... can't say. It really has nothing to do with the current case.
+
+Phoenix:<br>
+{{Color|#0070C0|(Now I'm curious about this other case. I'd better make a note of it.)}}
+
+{{Color|#0070C0|Unrelated evidence: Screwdriver added to the Court Record.}}
+
+Edgeworth:<br>
+Stubborn as always. I told you this has nothing to do with the current case.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = ID Card Record (subsequent times)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Oh, right! I'd better check this now...
+
+Edgeworth:<br>
+As I was saying, I... ! What's this? A record of ID card usage?
+
+Phoenix:<br>
+Edgeworth, you went into the evidence room that day, didn't you? Just before the incident occurred, no less.
+
+Edgeworth:<br>
+Yes, that's true.
+
+Ema:<br>
+W-why, Mr. Edgeworth?
+
+Edgeworth:<br>
+Please don't look at me like that. I... was asked to go. By Chief Gant no less.
+
+Ema:<br>
+The Chief of Police...?
+
+Edgeworth:<br>
+He wanted evidence for a case that wrapped up half a year ago. He told me he wanted me to keep it here in the Prosecutor's Office.
+
+Phoenix:<br>
+But... it was solved, right? It would have to be if the evidence was already filed...
+
+Edgeworth:<br>
+The Chief is never one to explain himself. In any case, on the day of the stabbings, I brought this back here.
+
+Ema:<br>
+Can I ask what kind of case it was?
+
+Edgeworth:<br>
+I... can't say. It really has nothing to do with the current case.
+
+Phoenix:<br>
+{{Color|#0070C0|(Now I'm curious about this other case. I'd better make a note of it.)}}
+
+Edgeworth:<br>
+Stubborn as always. I told you this has nothing to do with the current case.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Anything else
+}}
+
+{{NavBox row
+|
+|
+Edgeworth:<br>
+... Wright, please. I'm the prosecutor on this case! You don't expect me to sit here and discuss the case with you over a cup of tea!?
+
+Phoenix:<br>
+I'll pass on the tea. Just tell me about the case...
+
+Ema:<br>
+Mr. Wright! Mr. Edgeworth just told you "no" in a very polite manner!
+
+Phoenix:<br>
+{{Color|#0070C0|(Whose side are you on, anyway? Maybe if I just show him my best evidence I can get some reaction out of him.)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine evidence
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Screwdriver
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Tag
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+The tag says, "AI-16."
+
+Ema:<br>
+What's that got to do with anything?
+
+Phoenix:<br>
+Nothing, apparently. At least, that's what Edgeworth said.
+
+Ema:<br>
+Hm. That makes it seem all the more suspicious. Who knows? This might turn out to be the clue that breaks the case!
+
+Phoenix:<br>
+Wouldn't that be nice...
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+''After clearing all Talk options and presenting ID Card Record:''
+
+Edgeworth:<br>
+By the way, Ema. The Chief Prosecutor wanted to know something...
+
+Ema:<br>
+M-my sister? What?
+
+Edgeworth:<br>
+{{tt|If you were still studying forensic science?|Chagned from [You still working on that scientific investigation?] in the original release}}
+
+Ema:<br>
+Huh? Y-yes! Of course! Why, just today Mr. Wright and I were using this...
+
+Edgeworth:<br>
+{{tt|Luminol testing fluid, hm?|Changed from [Luminol testing fluid... Hm?] in the original release}} Well then... You might have use for this.
+
+Ema:<br>
+Aluminum powder for taking {{Color|#E16935|fingerprints}}!
+
+Edgeworth:<br>
+It's been chemically treated for better adhesion.
+
+Ema:<br>
+F-for me? Are you sure? We are the "enemy" you know.
+
+Edgeworth:<br>
+I've no say in today's investigation... do as you will.
+
+Phoenix:<br>
+Edgeworth... I'm really--
+
+Edgeworth:<br>
+No need to thank me. Here, take your powder and these fingerprint files for everyone involved.
+
+Phoenix:<br>
+I, uh, th-thanks! {{Color|#0070C0|(How about giving these to Detective Gumshoe as well!?)}}
+
+{{Color|#0070C0|Fingerprinting Set and fingerprint file received.}}
+
+Ema:<br>
+Well, let's get going! One last investigation!
+
+Phoenix:<br>
+Right! {{Color|#0070C0|(I do seem to remember seeing a {{Color|#E16935|suspicious handprint somewhere}}...)}}
+
+-----
+
+<center>{{Color|green|February 23<br>Evidence Room<br>Sector Three}}</center>
+
+
+Phoenix:<br>
+{{Color|#0070C0|(Our investigation turned up a suspicious {{Color|#E16935|handprint}}.)}}
+
+Ema:<br>
+Here, in this blood on the detective's evidence locker.
+
+Phoenix:<br>
+Let's use the secret weapon we just borrowed!
+
+Ema:<br>
+Right. Let's get started! First... choose a finger.
+
+Phoenix:<br>
+A finger...?
+
+Ema:<br>
+Each finger leaves behind a slightly different imprint. So let's choose the finger that will have left behind the clearest print!
+
+Phoenix:<br>
+I really can't tell the difference at a glance...
+
+Ema:<br>
+Quit procrastinating and choose a finger!
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine any bloody fingermark
+}}
+
+{{NavBox row
+|
+|
+''Leads to:''<br>
+"Okay. Now it's time to check for prints!"
+}}
+{{Boxes end}}
+
+Ema:<br>
+Okay. Now it's time to check for prints! Let me show you how it's done.
+
+Phoenix:<br>
+{{Color|#0070C0|(Ema's starting to get that sparkle in her eyes...)}}
+
+Ema:<br>
+First, we sprinkle the aluminum powder around.
+
+Phoenix:<br>
+Huh? How do you do that?
+
+Ema:<br>
+{{tt|With [the {{Color|#E16935|A Button}} / Enter]... See?|Changed from [Just touch the screen... See?] in the original release}}
+
+Phoenix:<br>
+Ah... it looks like that did the trick.
+
+Ema:<br>
+The aluminum powder adheres completely to the print. Once the powder is well spread... just blow away the excess.
+
+Phoenix:<br>
+Huh? How do I do that?
+
+Ema:<br>
+{{tt|With [the {{Color|#E16935|X Button}} / E]. Exciting, I know.|Changed from [You just blow. With your breath.] in thhe original release}} Imagine you're blowing out the candles on a birthday cake. See?
+
+Phoenix:<br>
+Wow... that looks like fun! {{Color|#0070C0|(It might take some getting used to though...)}}
+
+Ema:<br>
+It's fine! It won't go up your nose or anything. You just pour the powder on thick, and blow away the extra! Those are the basics of fingerprinting, Mr. Wright!
+
+Phoenix:<br>
+{{Color|#0070C0|(I guess I'd better give it a try...)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Obtain flat print
+}}
+
+{{NavBox row
+|
+|
+''Leads to:''<br>
+"Aha! You did it! You found one!"
+}}
+{{Boxes end}}
+
+Ema:<br>
+Aha! You did it! You found one!
+
+Phoenix:<br>
+But... this looks nothing like a fingerprint.
+
+Ema:<br>
+Hmm... now that you mention it, I guess it doesn't...
+
+Phoenix:<br>
+What does it mean?
+
+Ema:<br>
+It think it means... we're out of luck.
+
+Phoenix:<br>
+Out of luck...?
+
+Ema:<br>
+The person who left this handprint must have worn {{Color|#E16935|gloves}}.
+
+Phoenix:<br>
+... Don't tell me we've been wasting out time here!
+
+Ema:<br>
+Hey, calm down. That's just the way it goes sometimes with scientific investigations. But... it does seem a shame. While we're at it, why don't we look for other prints?
+
+Phoenix:<br>
+Other prints...?
+
+Ema:<br>
+Looking at the locker door again closely...
+
+Ema:<br>
+it seems like there are fingerprints outside the bloody handprint as well. Let's see if we can find a {{Color|#E16935|clear print}}!
+
+Phoenix:<br>
+{{Color|#0070C0|(Hmm... fingerprints outside the blood...)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Top non-bloody finger
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Obtain fingerprint
+}}
+
+{{NavBox row
+|
+|
+''Leads to:''<br>
+"Yay! A print so clear it's dazzling!"
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+Ema:<br>
+Yay! A print so clear it's dazzling!
+
+Phoenix:<br>
+D-dazzling...?
+
+Ema:<br>
+Anyway, this print took a lot of effort to find. Let's match it up right away!
+
+Phoenix:<br>
+So we're not over yet? This is quite a process...
+
+Ema:<br>
+Well, there's no point in finding a fingerprint... and not knowing who the owner is, right?
+
+Phoenix:<br>
+{{Color|#0070C0|(I guess she's right...)}}
+
+Ema:<br>
+Look at the fingerprint data we got from Mr. Edgeworth... and point out the person you think left these prints!
+
+Phoenix:<br>
+Huh? How am I supposed to know who it was?
+
+Ema:<br>
+I could make a pretty good guess. The bloody handprint and the fingerprints are in different places right? That means that the prints probably don't have anything to do with our case. So, whose fingerprints would we most likely find on this evidence locker?
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Compare Dick Gumshoe profile
+}}
+
+{{NavBox row
+|
+|
+<center>Comparing...<br>Comparison complete.<br><br>'''{{tt|Match Found|Changed from [Match found.] in the original release}}'''</center>
+
+
+''Leads to:''<br>
+"Ah hah!"
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Compare anyone else
+}}
+
+{{NavBox row
+|
+|
+<center>Comparing...<br>Comparison complete.<br><br>'''{{tt|No Match Found|Changed from [No matches found.] in the original release}}'''</center>
+
+
+Ema:<br>
+Hmm... no match.
+
+Phoenix:<br>
+C'mon! How am I supposed to guess whose they are?
+
+Ema:<br>
+Isn't it obvious? The bloody handprint and the fingerprints are in different places right? That means that the prints probably don't have anything to do with our case. They most likely belong to the owner of this evidence locker.
+
+Phoenix:<br>
+...
+
+Ema:<br>
+S-something wrong?
+
+Phoenix:<br>
+I was just thinking, if you're so sure who it is, why don't you match the fingerprints?
+
+Ema:<br>
+Mr. Wright! I was doing this for your benefit, so you'd learn!
+
+Phoenix:<br>
+F-fine, fine! {{Color|#0070C0|(Let me think... who could have left these prints...?)}}
+
+''Leads back to profile selection''
+}}
+{{Boxes end}}
+
+Ema:<br>
+Ah hah! So these prints belonged to Detective Gumshoe!
+
+Phoenix:<br>
+...
+
+Ema:<br>
+Something wrong, Mr. Wright? You gave me this "so what?" look.
+
+Phoenix:<br>
+I guess that's probably because I was thinking "so what?"
+
+Ema:<br>
+Okay, so we came up with nothing this time, but there's always next time! Sometimes you hit, sometimes you miss! You gotta roll with the punches, Mr. Wright!
+
+Phoenix:<br>
+Thanks for the sympathy. {{Color|#0070C0|(Wait... If I remember correctly... there was {{Color|#E16935|one other handprint}} in this room. Let's check it out!)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Locker with white cloth
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+This is where we got a luminol fluid reaction, right?
+
+Ema:<br>
+Right! There was a {{Color|#E16935|handprint}} here! Okay! Want to try using this?
+
+Phoenix:<br>
+{{Color|#0070C0|(There go her eyes sparkling again...)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Check for prints
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Okay, let's check for prints!
+
+Ema:<br>
+That's the spirit! Oh! But I have to warn you about something first.
+
+Phoenix:<br>
+What?
+
+Ema:<br>
+The area with the blood was wiped away, right?
+
+Phoenix:<br>
+We only ended up finding it using chemical means.
+
+Ema:<br>
+Any prints in that area will have been wiped away too.
+
+Phoenix:<br>
+Oh... right. So... that means {{Color|#E16935|no prints}}.
+
+Ema:<br>
+Would you say the probability of your hypothesis is high?
+
+Phoenix:<br>
+D-don't ask me!
+
+Ema:<br>
+Anyway... We must try to find prints that weren't wiped away.
+
+Phoenix:<br>
+{{Color|#0070C0|(Prints other than the ones left by the bloody hand...)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Leftmost non-bloody finger
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Obtain incomplete print
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Hmm... I gave it my best shot.
+
+Ema:<br>
+That kind of result won't be any good for matching prints, will it?
+
+Phoenix:<br>
+But it doesn't look like we'll get a clearer result from this print.
+
+Ema:<br>
+Ok, let's try a different finger, then!
+
+''Leads back to finger selection''
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Second non-bloody finger from left
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Obtain fingerprint
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Compare Jake Marshall profile
+}}
+
+{{NavBox row
+|
+|
+<center>Comparing...<br>Comparison complete.<br><br>'''{{tt|Match Found|Changed from [Match found.] in the original release}}'''</center>
+
+''Leads to:''<br>
+"Hey, these fingerprints, they..."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Compare anyone else
+}}
+
+{{NavBox row
+|
+|
+<center>Comparing...<br>Comparison complete.<br><br>'''{{tt|No Match Found|Changed from [No matches found.] in the original release}}'''</center>
+
+''Leads back to profile selection''
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Leave it be
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Actually, let's not check.
+
+Ema:<br>
+What!? Why not!? Try my patience any longer and I'll dump this powder over your head!
+
+Phoenix:<br>
+{{Color|#0070C0|(Hmm... maybe I better check for those prints after all.)}}
+
+''Leads back to examination''
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+Hey, these fingerprints, they...
+
+Ema:<br>
+Whose are they? Whose!? Is it someone I know?
+
+Phoenix:<br>
+It's Officer Marshall!!!
+
+Ema:<br>
+Huh? O-Officer Jake Marshall!?
+
+{{Color|#0070C0|Marshall's Fingerprints added to the Court Record.}}
+
+Ema:<br>
+Th-that's got to be a coincidence! He's not involved in the crime!
+
+Phoenix:<br>
+Ema. {{tt|This is decidedly different from Detective Gumshoe's prints.|Changed from [This are [sic] decidedly different from Detective Gumshoe's prints.] in the original release}}
+
+Ema:<br>
+...!
+
+Phoenix:<br>
+{{Color|#E16935|The luminol reaction}}. The blood and the fingerprints are in the same place.
+
+Ema:<br>
+Oh... Oh!!!
+
+Phoenix:<br>
+{{Color|#0070C0|(So, we have {{Color|#E16935|Jake Marshall's fingerprints}}... on a wiped bloodstain!)}}
+
+Ema:<br>
+But why would Officer Marshall...
+
+Phoenix:<br>
+It looks like our investigation is finally turning up some results!
+
+Ema:<br>
+...!
+
+Phoenix:<br>
+I guess this is what you'd call "{{Color|#E16935|decisive evidence}}"!
+
+Ema:<br>
+I... I don't believe it!
+
+<div style="text-align: right;">To be continued.</div>
+
+-----
+-----
+-----
+
+{{NavBox
+|bgcolor = black
+|fgcolor = wheat
+|name    = Examine insignificant area on evidence
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+No clues here.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = black
+|fgcolor = wheat
+|name    = Nothing to examine during investigation
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+No clues here.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = black
+|fgcolor = wheat
+|name    = Exit fingerprinting session
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+{{Color|#0070C0|(I think I'd like to try one of the other fingerprints.)}}
+
+Ema:<br>
+Okay, let's move on to a different finger!
+}}
+{{Boxes end}}
+
+[[Category:Transcripts]]
+[[Category:Phoenix Wright: Ace Attorney]]

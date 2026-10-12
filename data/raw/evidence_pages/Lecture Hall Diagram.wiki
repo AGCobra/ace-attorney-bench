@@ -1,0 +1,12 @@
+{{EvidenceInfo
+|name        = Lecture hall diagram
+|image       = Lecture Hall Diagram.png
+|description = A diagram of the [[Lecture Hall|lecture hall]] where the mock trial took place.
+|episode     = ''[[Turnabout Academy]]''
+}}
+A '''diagram of the [[Lecture Hall|lecture hall]]''' at [[Themis Legal Academy]] was a piece of evidence in [[Athena Cykes]]'s [[investigation]] into [[Turnabout Academy|the murder]] of [[Constance Courte]].
+
+{{Stub}}
+{{EvidenceNavBoxDD}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Dual Destinies]]

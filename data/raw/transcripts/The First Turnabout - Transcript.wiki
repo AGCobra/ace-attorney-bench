@@ -1,0 +1,2358 @@
+{{CaseTab2|The First Turnabout}}
+:''This transcript is a prototype. All other transcripts should be modeled after this one. Any changes to be made to the layout of a transcript should be made here.''
+:''Note: This transcript was created from a [[wikipedia:PAL region|PAL]] version of ''[[Phoenix Wright: Ace Attorney]]'' for the [[Nintendo DS]], with the text changes and corrections from ''[[Phoenix Wright: Ace Attorney Trilogy]]''.
+[[File:Case1art.png|thumb|200px|center]]
+
+<div style="text-align: right;">Episode 1<br>The First Turnabout</div>
+
+
+<nowiki>*</nowiki>gasp*... *gasp*... Dammit! ...Why me? I can't get caught... Not like this! I-I've gotta find someone to pin this on... Someone like... him! I'll make it look like HE did it!
+
+-----
+
+<center>{{Color|green|August 3, 9:47 AM<br>District Court<br>Defendant Lobby No. 2}}</center>
+
+
+Phoenix:<br>
+{{Color|#0070C0|(Boy am I nervous!)}}
+
+Mia:<br>
+Wright!
+
+Phoenix:<br>
+Oh, h-hiya, Chief.
+
+Mia:<br>
+Whew, I'm glad I made it on time. Well, I have to say Phoenix, I'm impressed! Not everyone takes on a murder trial right off the bat like this. It says a lot about you... and your client as well.
+
+Phoenix:<br>
+Um... thanks. Actually, it's because I owe him a favor.
+
+Mia:<br>
+A favor? You mean, you knew the defendant before this case?
+
+Phoenix:<br>
+Yes. Actually, I kind of owe my current job to him. He's one of the reasons I became an attorney.
+
+Mia:<br>
+Well, that's news to me!
+
+Phoenix:<br>
+I want to help him out any way I can! I just... really want to help him. I owe him that much.
+
+???:<br>
+{{Color|green|(It's over! My life, everything, it's all over!)}}
+
+Mia:<br>
+... {{tt|Is that your client screaming over there?|Changed from [Isn't that your client screaming over there?] in the original release}}
+
+Phoenix:<br>
+{{tt|Yeah... it's him.|Changed from [Yeah... that's him.] in the original release}}
+
+???:<br>
+{{Color|green|(Death! Despair! Ohhhh! I'm gonna do it, I'm gonna die!!!)}}
+
+Mia:<br>
+It sounds like he wants to die...
+
+Phoenix:<br>
+Um, yeah. *sigh*
+
+Butz:<br>
+Nick!!!
+
+Phoenix:<br>
+Hey. Hey there, Larry.
+
+Butz:<br>
+Dude, I'm so guilty!! Tell them I'm guilty!!! Gimme the death sentence! I ain't afraid to die!
+
+Phoenix:<br>
+What!? What's wrong, Larry?
+
+Butz:<br>
+Oh, it's all over... I... I'm finished. Finished! I can't live in a world without her! I can't! Who... who took her away from me, Nick? Who did this!? Aww, Nick, ya gotta tell me! Who took my baby away!?
+
+Phoenix:<br>
+{{Color|#0070C0|(Hmm... The person responsible for your girlfriend's death? The newspapers say it was {{Color|#E16935|you}}...)}}
+
+-----
+
+Phoenix:<br>
+My name is Phoenix Wright. Here's the story: My first case is a fairly simple one. A young woman was killed in her apartment. The guy they arrested was the unlucky sap dating her: Larry Butz... my best friend since grade school. Our school had a saying: "{{Color|#E16935|When something smells, it's usually the Butz.}}" In the 23 years I've known him, it's usually been true. He has a knack for getting himself in trouble. One thing I can say though: it's usually not his fault. He just has terrible luck. But I know better than anyone, that he's a good guy at heart. That and I owe him one. Which is why I took the case... to clear his name. And that's just what I'm going to do!
+
+-----
+
+<center>{{Color|green|August 3, 10:00 AM<br>District Court<br>Courtroom No. 2}}</center>
+
+
+Judge:<br>
+{{tt|Court is now in session for the trial of Mr. Larry Butz.|Changed from [The court is now in session for the trial of Mr. Larry Butz.] in the original release}}
+
+Payne:<br>
+The prosecution is ready, Your Honor.
+
+Phoenix:<br>
+The, um, defense is ready, Your Honor.
+
+Judge:<br>
+Ahem. Mr. Wright? This is your first trial, is it not?
+
+Phoenix:<br>
+Y-Yes, Your Honor. I'm, um, a little nervous.
+
+Judge:<br>
+Your conduct during this trial will decide the fate of your client. Murder is a serious charge. For your client's sake, I hope you can control your nerves.
+
+Phoenix:<br>
+Thank... thank you, Your Honor.
+
+Judge:<br>
+... Mr. Wright, given the circumstances... I think we should have a test to ascertain your readiness.
+
+Phoenix:<br>
+Yes, Your Honor. {{Color|#0070C0|(Gulp... Hands shaking... Eyesight... fading...)}}
+
+Judge:<br>
+The test will consist of a few simple questions. Answer them clearly and concisely. Please state the name of {{Color|#E16935|the defendant}} in this case.
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Phoenix Wright
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+{{tt|Um... the defendant... is me... right?|Changed from [Um... the defendant... is me, right?] in the original release}}
+
+Mia:<br>
+Wright! Have you completely lost your mind? Focus! The defendant is the person on trial! You're his lawyer!
+
+Phoenix:<br>
+Um, er, eh? Oh yeah, right! Eh heh heh.
+
+Mia:<br>
+This is no laughing matter! You did pass the bar, didn't you?
+
+Judge:<br>
+Sorry, I couldn't hear your answer. I'll ask once more:
+
+''Leads back to:''<br>
+"Please state the name of the defendant in this case."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Larry Butz
+}}
+
+{{NavBox row
+|
+|
+''Leads to:''<br>
+"The defendant? Well, that's Larry Butz, Your Honor."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Mia Fey
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+The, um, defendant? That's... er... Mia Fey?
+
+Mia:<br>
+Wrong, Wright. Look, I have to leave. I have to go home. I'm... I'm expecting a delivery.
+
+Phoenix:<br>
+Aw, c'mon Chief. There's no need to be going so soon, is there?
+
+Mia:<br>
+{{tt|Listen, Wright!|Changed from [Wright!] in the original release}} {{tt|The defendant is the one on trial--your client!|Changed from [Listen: the defendant is the one on trial--your client!] in the original release}} I mean, that's about as basic as you can get!
+
+Phoenix:<br>
+{{Color|#0070C0|(I put my foot in it this time! I've got to relax!)}}
+
+Judge:<br>
+Sorry, I couldn't hear your answer. I'll ask once more:
+
+''Leads back to:''<br>
+"Please state the name of the defendant in this case."
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+The defendant? Well, that's Larry Butz, Your Honor.
+
+Judge:<br>
+Correct. Just keep your wits about you and you'll do fine. Next question: This is a murder trial. Tell me, what's the {{Color|#E16935|victim's name}}?
+
+Phoenix:<br>
+{{Color|#0070C0|(Whew, I know this one! Glad I read the case report cover to cover so many times. It's... wait... Uh-oh! No... no way! I forgot! I'm drawing a total blank here!)}}
+
+Mia:<br>
+Phoenix! Are you absolutely SURE you're up to this? You don't even know the victim's name!?
+
+Phoenix:<br>
+Oh, the victim! O-Of course I know the victim's name! {{tt|I, um, just forgot. ...Temporarily.|Changed from [I, um, just forgot. ... Temporarily.] in the original release}}
+
+Mia:<br>
+I think I feel a migraine coming on. Look, the victim's name is listed in the {{Color|#E16935|Court Record}}. {{tt|Just press [the {{Color|#E16935|R Button}} / Tab] to check it at any time, okay?|Changed from [Just touch the Court Record button to check it at any time, okay?] in the original release}} Remember to check it often. Do it for me, please. I'm begging you.
+
+Judge:<br>
+Mr. Wright. Who is the {{Color|#E16935|victim}} in this case?
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Mia Fey
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Um... Mia Fey?
+
+Mia:<br>
+W-W-What!? How can I be the victim!?
+
+Phoenix:<br>
+Oh! Right! Sorry! I, er, it was the first name that popped into my head, and--
+
+Mia:<br>
+{{tt|The {{Color|#E16935|Court Record}}, Wright! Remember to use it when you're in a pinch with [the {{Color|#E16935|R Button}} / Tab].|Changed from [The Court Record button! Remember to use it when you're in a pinch.] in the original release}}
+
+Judge:<br>
+Let me ask that one again:
+
+''Leads back to:''<br>
+"Mr. Wright. Who is the victim in this case?"
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Cinder Block
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Oh, um, wasn't it Ms. Block? Ms. Cinder Block?
+
+Judge:<br>
+The person in question was a victim of murder, not ill-conceived naming, Mr. Wright.
+
+Mia:<br>
+Wright? {{tt|If you forget something, use [the {{Color|#E16935|R Button}} / Tab] to check the Court Record and jog your memory.|Changed from [If you forget something, [just touch the Court Record button to help you remember.] in the original release}} A mistake in court could cost you the case.
+
+Judge:<br>
+I'll ask you again:
+
+''Leads back to:''<br>
+"Mr. Wright. Who is the victim in this case?"
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Cindy Stone
+}}
+
+{{NavBox row
+|
+|
+''Leads to:''<br>
+"Um... the victim's name is Cindy Stone."
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+Um... the victim's name is Cindy Stone.
+
+Judge:<br>
+Correct. Now, tell me, what was the cause of death? She died because she was...?
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Poisoned
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Oh, right! Wasn't she, um, poisoned by er... poison?
+
+Judge:<br>
+You're asking me!?
+
+Phoenix:<br>
+Um... Chief! Help me out!
+
+Mia:<br>
+{{tt|Check the court record. [The {{Color|#E16935|R Button}} / Tab]... remember?|Changed from [Check the court record. The Court Record button... remember?] in the original release}}
+
+Phoenix:<br>
+{{Color|#0070C0|(Geez. Give a guy a break!)}}
+
+Judge:<br>
+Let me ask again.
+
+''Leads back to:''<br>
+"She died because she was...?"
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Hit with a blunt object
+}}
+
+{{NavBox row
+|
+|
+''Leads to:''<br>
+"She was struck once, by a blunt object."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Strangled
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Right... she was strangled, wasn't she?
+
+Mia:<br>
+Please tell me that was you talking to yourself.
+
+Judge:<br>
+If you wish to hang yourself, Mr. Wright, you're welcome to, but not inside my courtroom. I suppose there's nothing to do but give you another try:
+
+''Leads back to:''<br>
+"She died because she was...?"
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+She was struck once, by a blunt object.
+
+Judge:<br>
+Correct. You've answered all my questions. I see no reason why we shouldn't proceed. You seem much more relaxed, Mr. Wright. Good for you.
+
+Phoenix:<br>
+Thank you, Your Honor. {{Color|#0070C0|(Because I don't FEEL relaxed, that's for sure.)}}
+
+Judge:<br>
+Well, then... First, a question for the prosecution. Mr. Payne?
+
+Payne:<br>
+Yes, Your Honor?
+
+Judge:<br>
+As Mr. Wright just told us, the victim was struck with a blunt object. Would you explain to the court just what that "object" was?
+
+Payne:<br>
+The murder weapon was this statue of "The Thinker." It was found lying on the floor, next to the victim.
+
+Judge:<br>
+{{tt|I see... The court accepts it into evidence.|Changed from [I see... the court accepts it into evidence.] in the original release}}
+
+{{Color|#0070C0|Statue added to the Court Record.}}
+
+Mia:<br>
+Wright... Be sure to pay attention to any evidence added during the trial. That evidence is the only ammunition you have in court. {{tt|Use [the {{Color|#E16935|R Button}} / Tab] to check the Court Record frequently.|Changed from [Touch the Court Record button to check the Court Record frequently.] in the original release}}
+
+Judge:<br>
+Mr. Payne, the prosecution may call its first witness.
+
+Payne:<br>
+The prosecution calls the defendant, Mr. Butz, to the stand.
+
+Phoenix:<br>
+Um, Chief, what do I do now?
+
+Mia:<br>
+Pay attention. You don't want to miss any information that might help your client's case. You'll get your chance to respond to the prosecution later, so be ready! Let's just hope he doesn't say anything... unfortunate.
+
+Phoenix:<br>
+{{tt|{{Color|#0070C0|(Uh oh, Larry gets excited easily... This could be bad.)}}|Changed from [Uh oh, Larry gets excited easily... this could be bad.] in the original release}}
+
+-----
+
+Payne:<br>
+Ahem. Mr. Butz. Is it not true that the victim had recently dumped you?
+
+Butz:<br>
+Hey, watch it buddy! We were great together! We were Romeo and Juliet, Cleopatra and Mark Anthony!
+
+Phoenix:<br>
+{{Color|#0070C0|(Um... didn't they all die?)}}
+
+Butz:<br>
+I wasn't dumped! She just wasn't taking my phone calls. Or seeing me... Ever. WHAT'S IT TO YOU, ANYWAY!?
+
+Payne:<br>
+Mr. Butz, what you describe is generally what we mean by "dumped." In fact, she had completely abandoned you... and was seeing other men! She had just returned from overseas with one of them the day before the murder!
+
+Butz:<br>
+Whaddya mean, "one of them"!? Lies! All of it, lies! I don't believe a word of it!
+
+Payne:<br>
+Your Honor, the victim's passport. According to this, she was in Paris until the day before she died.
+
+{{Color|#0070C0|Passport added to the Court Record.}}
+
+Judge:<br>
+Hmm... Indeed, she appears to have returned the day before the murder.
+
+Butz:<br>
+Dude... no way...
+
+Payne:<br>
+The victim was a model, but did not have a large income. It appears that she had several "Sugar Daddies."
+
+Butz:<br>
+Daddies? Sugar?
+
+Payne:<br>
+Yes. Older men, who gave her money and gifts. She took their money and used it to support her lifestyle.
+
+Butz:<br>
+Duuude!
+
+Payne:<br>
+We can clearly see what kind of woman this Ms. Stone was. Tell me, Mr. Butz, {{Color|#E16935|what do you think of her now?}}
+
+Mia:<br>
+Wright... I don't think you want him to answer that question.
+
+Phoenix:<br>
+{{Color|#0070C0|(Yeah... Larry has a way of running his mouth in all the wrong directions. Should I...?)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Wait and see what happens
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+{{Color|#0070C0|(Might be better not to get involved in this one...)}}
+
+Payne:<br>
+Well, Mr. Butz?
+
+Butz:<br>
+Dude, no way! That cheatin' she-dog!
+
+''Leads to:''<br>
+"I'm gonna die. I'm just gonna drop dead!"
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Stop him from answering
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+My client had no idea the victim was seeing other men! That question is irrelevant to this case!
+
+Payne:<br>
+Oof! *wince*
+
+Butz:<br>
+Dude! Nick! Whaddya mean, "irrelevant"!? That cheatin' she-dog!
+
+''Leads to:''<br>
+"I'm gonna die. I'm just gonna drop dead!"
+}}
+{{Boxes end}}
+
+Butz:<br>
+I'm gonna die. I'm just gonna drop dead! Yeah, and when I meet her in the afterlife... I'm going to get to the bottom of this!
+
+Judge:<br>
+Let's continue with the trial, shall we?
+
+Payne:<br>
+I believe the accused's motive is clear to everyone.
+
+Judge:<br>
+Yes, quite.
+
+Phoenix:<br>
+{{Color|#0070C0|(Oh boy. This is so not looking good.)}}
+
+Payne:<br>
+Next question! You went to the victim's apartment on the day of the murder, did you not?
+
+Butz:<br>
+Gulp!
+
+Payne:<br>
+Well, did you, or did you not?
+
+Butz:<br>
+Heh? Heh heh. Well, maybe I did, and maybe I didn't!
+
+Phoenix:<br>
+{{Color|#0070C0|(Uh oh. He went. What do I do?)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Have him answer honestly
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+{{Color|#0070C0|(I know! I'll send him a signal...)}}
+<center>{{Color|#0070C0|(TELL THE TRUTH)}}</center>
+
+
+Butz:<br>
+Er... Yeah! Yeah! I was there! I went!
+
+Judge:<br>
+Order! Well, Mr. Butz?
+
+Butz:<br>
+Dude, chill! She wasn't home, man... So, like, I didn't see her.
+
+Payne:<br>
+[[File:Objection.gif]]
+
+Payne:<br>
+Your Honor, the defendant is lying.
+
+Judge:<br>
+Lying?
+
+Payne:<br>
+The prosecution would like to call a {{Color|#E16935|witness}} who can prove Mr. Butz is lying.
+
+''Leads to:''<br>
+"Well, that simplifies matters. Who is your witness?"
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Stop him from answering
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+{{Color|#0070C0|(I'll send him a signal...)}}
+<center>{{Color|#0070C0|(LIE LIKE A DOG)}}</center>
+
+
+Butz:<br>
+Um, well, see, it's like this: I don't remember.
+
+Payne:<br>
+You "don't remember"? Well then, we'll just have to remind you!
+
+Phoenix:<br>
+{{Color|#0070C0|(I got a bad feeling about this...)}}
+
+Payne:<br>
+We have a {{Color|#E16935|witness}} that can prove he DID go to the victim's apartment that day!
+
+''Leads to:''<br>
+"Well, that simplifies matters. Who is your witness?"
+}}
+{{Boxes end}}
+
+Judge:<br>
+Well, that simplifies matters. Who is your witness?
+
+Payne:<br>
+The man who found the victim's body. Just before making the gruesome discovery... He saw the defendant fleeing the scene of the crime!
+
+Judge:<br>
+Order! Order in the court! Mr. Payne, the prosecution may call its witness.
+
+Payne:<br>
+Yes, Your Honor.
+
+Phoenix:<br>
+{{Color|#0070C0|(This is bad...)}}
+
+Payne:<br>
+On the day of the murder, my witness was selling newspapers at the victim's building. Please bring Mr. Frank Sahwit to the stand!
+
+-----
+
+Payne:<br>
+Mr. Sahwit, you sell newspaper subscriptions, is this correct?
+
+Sahwit:<br>
+Oh, oh yes! Newspapers, yes!
+
+Judge:<br>
+Mr. Sahwit, you may proceed with your testimony. Please tell the court what you saw on the day of the murder.
+
+-----
+
+<center>{{Color|blue|Witness Testimony}}</center>
+<center>{{Color|#E16935|-- Witness's Account --}}</center>
+
+Sahwit:<br>
+I was going door-to-door, selling subscriptions when I saw a man fleeing an apartment.<br>
+I thought he must be in a hurry because he left the door half-open behind him.<br>
+Thinking it strange, I looked inside the apartment.<br>
+Then I saw her lying there... A woman... not moving... dead!<br>
+I quailed in fright and found myself unable to go inside.<br>
+I thought to call the police immediately!<br>
+However, the phone in her apartment wasn't working.<br>
+I went to a nearby park and found a public phone.<br>
+I remember the time exactly: It was 1:00 PM.<br>
+The man who ran was, without a doubt, the defendant sitting right over there.
+
+-----
+
+Judge:<br>
+Hmm...
+
+Phoenix:<br>
+{{Color|#0070C0|(Larry! Why didn't you tell the truth? I can't defend you against a testimony like that!)}}
+
+Judge:<br>
+Incidentally, why wasn't the phone in the victim's apartment working?
+
+Payne:<br>
+Your Honor, at the time of the murder, there was a blackout in the building.
+
+Judge:<br>
+Aren't phones supposed to work during a blackout?
+
+Payne:<br>
+Yes, Your Honor... However, some cordless phones do not function normally. The phone that Mr. Sahwit used was one of those. Your Honor... I have a record of the blackout, for your perusal.
+
+{{Color|#0070C0|Blackout Record added to the Court Record.}}
+
+Judge:<br>
+Now, Mr. Wright...
+
+Phoenix:<br>
+Yes! Er... yes, Your Honor?
+
+Judge:<br>
+You may begin your {{Color|#E16935|cross-examination}}.
+
+Phoenix:<br>
+{{Color|#E16935|C-Cross-examination}}, Your Honor?
+
+Mia:<br>
+Alright, Wright, this is it. The real deal!
+
+Phoenix:<br>
+Uh... what exactly am I supposed to do?
+
+Mia:<br>
+Why, you expose the {{Color|#E16935|lies}} in the testimony the witness just gave!
+
+Phoenix:<br>
+Lies! What?! He was lying!?
+
+Mia:<br>
+Your client is innocent, right? Then that witness must have lied in his testimony! Or is your client really... guilty?
+
+Phoenix:<br>
+!!! How do I prove he's not?
+
+Mia:<br>
+You hold the key! It's in the {{Color|#E16935|evidence}}! Compare the witness's testimony to the evidence at hand. There's bound to be a {{Color|#E16935|contradiction}} in there! First, find contradictions between the {{Color|#E16935|Court Record}} and the witness's testimony. Then, once you've found the contradicting {{Color|#E16935|evidence}}... {{Color|#E16935|present}} it and rub it in the witness's face!
+
+Phoenix:<br>
+Um... okay.
+
+Mia:<br>
+{{tt|Open the Court Record with [the {{Color|#E16935|R Button}} / Tab], then point out {{Color|#E16935|contradictions}} in the testimony!|Changed from [Touch the Court Record button and point out contradictions in the testimony!] in the original release}}
+
+-----
+
+<center>{{Color|red|Cross Examination}}</center>
+<center>{{Color|#E16935|-- Witness's Account --}}</center>
+
+Sahwit:<br>
+{{Color|green|I was going door-to-door, selling subscriptions when I saw a man fleeing an apartment.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Holdit.gif]]
+
+Phoenix:<br>
+Isn't a man leaving an apartment a common sight? I find it odd you would take notice of him...
+
+Sahwit:<br>
+Er... heh. I don't know. He just seemed strange to me, that's all. Like he was mad, and yet frightened at the same time. Just like... a criminal fleeing the scene of a crime!
+
+Phoenix:<br>
+The defense requests that the witness refrain from conjecture!
+
+Payne:<br>
+Of course. What the witness means is that the man he saw looked suspicious. So, what happened next?
+}}
+{{Boxes end}}
+
+Sahwit:<br>
+{{Color|green|I thought he must be in a hurry because he left the door half-open behind him.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Holdit.gif]]
+
+Phoenix:<br>
+Half-open... you say?
+
+Sahwit:<br>
+Yes, yes, the door was open halfway. Yes. I watched for a moment, but no one came to close the door. "That's odd, in a big city like this," I thought...
+
+Payne:<br>
+I see. And what happened next?
+}}
+{{Boxes end}}
+
+Sahwit:<br>
+{{Color|green|Thinking it strange, I looked inside the apartment.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Holdit.gif]]
+
+Phoenix:<br>
+What gave you the idea to do that?
+
+Sahwit:<br>
+Well, the door was half-open, you see. Isn't it only human to want to... peek? We climb mountains because they are there! It's the same thing.
+
+Payne:<br>
+Truer words have never been spoken! Anyone would look inside!
+
+Phoenix:<br>
+{{Color|#0070C0|(Hmm... why did Payne cut him off so quickly?)}}
+
+Payne:<br>
+So, you looked into the apartment. What happened then?
+}}
+{{Boxes end}}
+
+Sahwit:<br>
+{{Color|green|Then I saw her lying there... A woman... not moving... dead!}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Holdit.gif]]
+
+Phoenix:<br>
+Are you sure she was dead?
+
+Sahwit:<br>
+W-Well, no, I guess I wasn't. But, she wasn't moving at all, and there was blood everywhere.
+
+Phoenix:<br>
+{{Color|#0070C0|(I guess that would look fatal to anyone...)}} Very well, what happened next?
+}}
+{{Boxes end}}
+
+Sahwit:<br>
+{{Color|green|I quailed in fright and found myself unable to go inside.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Holdit.gif]]
+
+Phoenix:<br>
+So, you didn't touch ANYTHING in the apartment?
+
+Sahwit:<br>
+Um, yes. I mean no! Nothing.
+
+Phoenix:<br>
+Okay. What happened next?
+}}
+{{Boxes end}}
+
+Sahwit:<br>
+{{Color|green|I thought to call the police immediately!}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Holdit.gif]]
+
+Phoenix:<br>
+You "thought" to call the police? Does that mean you didn't actually call them!?
+
+Payne:<br>
+Please, please... Listen to the rest of the testimony. You thought to call the police... What happened next?
+}}
+{{Boxes end}}
+
+Sahwit:<br>
+{{Color|green|However, the phone in her apartment wasn't working.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Holdit.gif]]
+
+Phoenix:<br>
+The phone in her apartment wasn't working?
+
+Sahwit:<br>
+{{tt|Yes. I mean, no. No, it wasn't. Right.|Changed from [Yes. I mean, no, no it wasn't. Right.] in the original release}}
+
+Phoenix:<br>
+But you said you didn't go into the apartment... or did you!?
+
+Sahwit:<br>
+Oh, oh, that? I can explain that! There was a cordless phone on a shelf in the entranceway. I reached inside and tried using that to call...
+
+Payne:<br>
+And the phone wasn't working, correct? What happened next?
+}}
+{{Boxes end}}
+
+Sahwit:<br>
+{{Color|green|I went to a nearby park and found a public phone.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Holdit.gif]]
+
+Phoenix:<br>
+Why use a public phone?
+
+Sahwit:<br>
+Well, you see, I don't have a cell phone. And, being the middle of the afternoon, there was no answer at the nearby apartments.
+
+Phoenix:<br>
+Ah, right... what time did you call again?
+}}
+{{Boxes end}}
+
+Sahwit:<br>
+{{Color|green|I remember the time exactly: It was 1:00 PM.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Holdit.gif]]
+
+Phoenix:<br>
+1:00 PM! Are you certain?
+
+Sahwit:<br>
+Yes. Absolutely.
+
+Phoenix:<br>
+{{Color|#0070C0|(Hmm... He seems really confident.)}}
+
+Mia:<br>
+{{Color|#E16935|1:00 PM}}? Wright. Doesn't that seem strange to you? Present some {{Color|#E16935|evidence}} to {{Color|#E16935|contradict}} him!
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Cindy's Autopsy Report
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Objection.gif]]
+
+''Leads to:''<br>
+"You found the body at 1:00 PM. You're sure?"
+}}
+{{Boxes end}}
+
+Sahwit:<br>
+{{Color|green|The man who ran was, without a doubt, the defendant sitting right over there.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Holdit.gif]]
+
+Phoenix:<br>
+Are you absolutely, 100% positive?
+
+Sahwit:<br>
+Yes, it was him. No mistake about it.
+
+Payne:<br>
+The witness says he's certain!
+}}
+{{Boxes end}}
+
+Mia:<br>
+That's all of it. There must be a contradiction in there somewhere. {{tt|Examine the Court Record with [the {{Color|#E16935|R Button}} / Tab] if something strikes you as being suspicious.|Changed from [Examine the Court Record button if something strikes you as being suspicious.] in the original release}} Then, find the evidence that contradicts his testimony, and {{Color|#E16935|present}} it to the court!
+
+-----
+
+Phoenix:<br>
+You found the body at 1:00 PM. You're sure?
+
+Sahwit:<br>
+Yes. It was 1:00 PM, for certain.
+
+Phoenix:<br>
+Frankly, I find that hard to believe! Your statement directly contradicts the autopsy report. The autopsy notes the time of death at sometime after {{Color|#E16935|4PM}}. There was nobody to... er... no "body" to find at 1:00 PM! How do you explain this three-hour gap?
+
+Sahwit:<br>
+!!! Oh, that! Oh, er...
+
+Payne:<br>
+[[File:Objection.gif]]
+
+Payne:<br>
+This is trivial! The witness merely forgot the time!
+
+Judge:<br>
+After his testimony, I find that hard to believe. Mr. Sahwit... Why were you so certain that you found the body at 1:00 PM?
+
+Sahwit:<br>
+I... er... well, I... Gee, that's a really good question!
+
+Mia:<br>
+Great job, Wright! Way to put him on the spot! That's all you have to do: point out contradictions! Lies always beget more lies! See through one, and their whole story falls apart!
+
+Sahwit:<br>
+Wait! I remember now!
+
+Judge:<br>
+Would you care to give your testimony again?
+
+-----
+
+<center>{{Color|blue|Witness Testimony}}</center>
+<center>{{Color|#E16935|-- The Time of Discovery --}}</center>
+
+Sahwit:<br>
+You see, when I found the body, I heard the time.<br>
+There was a voice saying the time... It was probably coming from the television.<br>
+Oh, but it was three hours off, wasn't it?<br>
+I guess the victim must have been watching a video of a taped program!<br>
+That's why I thought it was 1:00 PM!<br>
+Terribly sorry about the misunderstanding...
+
+-----
+
+Judge:<br>
+Hmm... I see. You heard a voice saying the time on a taped program. Mr. Wright, you may cross-examine the witness.
+
+Mia:<br>
+Wright! You know what to do!
+
+Phoenix:<br>
+I've got this one.
+
+-----
+
+<center>{{Color|red|Cross Examination}}</center>
+<center>{{Color|#E16935|-- The Time of Discovery --}}</center>
+
+Sahwit:<br>
+{{Color|green|You see, when I found the body, I heard the time.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Holdit.gif]]
+
+Phoenix:<br>
+You said "heard"... Not "saw"?
+
+Sahwit:<br>
+Yes, heard. All I saw was the body lying there... I didn't think to look at anything else, least of all my watch.
+
+Phoenix:<br>
+Hmm... Isn't that a little strange? So you're saying you "heard" something. But if you were so shocked by the body, you wouldn't hear anything at all!
+
+Payne:<br>
+[[File:Objection.gif]]
+
+Payne:<br>
+The witness did say he actually heard the time. It's ludicrous to suggest he "wouldn't hear anything"!
+
+Judge:<br>
+Hmm... I have to agree with the prosecution. Witness, continue your testimony.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Blackout Record
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Objection.gif]]
+
+''Leads to:''<br>
+"Hold it right there!"
+}}
+{{Boxes end}}
+
+Sahwit:<br>
+{{Color|green|There was a voice saying the time... It was probably coming from the television.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Holdit.gif]]
+
+Phoenix:<br>
+Are you sure it was a television and not... a radio?
+
+Sahwit:<br>
+Well, no, I guess it might have been a radio.
+
+Payne:<br>
+Incidentally, there was no radio on the premises. There was only one large television.
+
+Mia:<br>
+Wright! I can't put my finger on it, but something about this seems fishy. Something about "hearing" the television...
+
+Payne:<br>
+The witness has testified. He heard the time.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Blackout Record
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Objection.gif]]
+
+''Leads to:''<br>
+"Hold it right there!"
+}}
+{{Boxes end}}
+
+Sahwit:<br>
+{{Color|green|Oh, but it was three hours off, wasn't it?}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Holdit.gif]]
+
+Phoenix:<br>
+How do you explain the gap!
+
+Judge:<br>
+Well, witness? Can you explain this?
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Blackout Record
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Objection.gif]]
+
+''Leads to:''<br>
+"Hold it right there!"
+}}
+{{Boxes end}}
+
+Sahwit:<br>
+{{Color|green|I guess the victim must have been watching a video of a taped program!}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Holdit.gif]]
+
+Phoenix:<br>
+A... video?
+
+Sahwit:<br>
+Yes, that would explain why the time was wrong!
+
+Phoenix:<br>
+True, true...
+
+Mia:<br>
+Wright! I think the problem lies someplace else...
+
+Judge:<br>
+We're agreed that you heard the time at the scene, then.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Blackout Record
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Objection.gif]]
+
+''Leads to:''<br>
+"Hold it right there!"
+}}
+{{Boxes end}}
+
+Sahwit:<br>
+{{Color|green|That's why I thought it was 1:00 PM!}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Holdit.gif]]
+
+Phoenix:<br>
+Are you sure the voice you heard said it was 1:00 PM?
+
+Sahwit:<br>
+Yes, I can practically hear it now. It was quite clear.
+
+Judge:<br>
+Mr. Payne, has the prosecution verified this testimony?
+
+Payne:<br>
+My apologies, Your Honor. I, too, have only just learned that the witness "heard" the time.
+
+Sahwit:<br>
+Oh, I'm really sorry. I only remembered it just now.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Blackout Record
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Objection.gif]]
+
+''Leads to:''<br>
+"Hold it right there!"
+}}
+{{Boxes end}}
+
+Sahwit:<br>
+{{Color|green|Terribly sorry about the misunderstanding...}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Holdit.gif]]
+
+Phoenix:<br>
+Well, you just watch it! {{Color|#0070C0|(Hmm... Not much point pressing him on that one, was there?)}}
+}}
+{{Boxes end}}
+
+Mia:<br>
+Notice anything suspicious?
+
+-----
+
+Phoenix:<br>
+Hold it right there! The prosecution has said there was a blackout at the time of the discovery! And this record proves it!
+
+Sahwit:<br>
+...!
+
+Phoenix:<br>
+You couldn't have heard a television... or a video!
+
+Sahwit:<br>
+Gah!!! I... well... urk!
+
+Judge:<br>
+The defense has a point. Do you have an explanation for this, Mr. Sahwit?
+
+Sahwit:<br>
+No, I... I find it quite puzzling myself! Quite! ... Aah! W-wait! I remember now!
+
+Judge:<br>
+Mr. Sahwit? The court would prefer to hear an accurate testimony from the very beginning. These constant corrections are harming your credibility. That, and you seem rather... distraught.
+
+Sahwit:<br>
+...! M-my apologies, Your Honor! It... er, it must have been the shock of finding the body!
+
+Judge:<br>
+Very well, Mr. Sahwit. Let's hear your testimony once more please.
+
+-----
+
+<center>{{Color|blue|Witness Testimony}}</center>
+<center>{{Color|#E16935|-- Hearing the Time --}}</center>
+
+Sahwit:<br>
+Actually, I didn't "hear" the time... I "saw" it!<br>
+There was a table clock in the apartment, wasn't there!<br>
+Yeah, the murder weapon! The killer used it to hit the victim!<br>
+That must have been what I saw.
+
+-----
+
+Judge:<br>
+You saw a clock? I guess that would explain it. The defense may cross-examine the witness.
+
+Phoenix:<br>
+Gladly.
+
+-----
+
+<center>{{Color|red|Cross Examination}}</center>
+<center>{{Color|#E16935|-- Hearing the Time --}}</center>
+
+Sahwit:<br>
+{{Color|green|Actually, I didn't "hear" the time... I "saw" it!}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Holdit.gif]]
+
+Phoenix:<br>
+That strikes me as a very suspicious mistake.
+
+Sahwit:<br>
+Yes, I can see how you'd be a little doubtful... I'm really sorry. I only just remembered that table clock!
+
+Judge:<br>
+A "table clock"?
+}}
+{{Boxes end}}
+
+Sahwit:<br>
+{{Color|green|There was a table clock in the apartment, wasn't there!}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Holdit.gif]]
+
+Phoenix:<br>
+A "table clock"? Was there a clock at the scene?
+
+Judge:<br>
+This is the first I've heard of it!
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Statue
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Objection.gif]]
+
+''Leads to:''<br>
+"Wait just a moment!"
+}}
+{{Boxes end}}
+
+Sahwit:<br>
+{{Color|green|Yeah, the murder weapon! The killer used it to hit the victim!}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Holdit.gif]]
+
+Phoenix:<br>
+The... murder weapon?
+
+Sahwit:<br>
+Yes, the table clock that was used as a weapon! That's what I just said. Did you doze off in the middle of my testimony or something?
+
+Phoenix:<br>
+{{Color|#0070C0|(Something's fishy here...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Statue
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Objection.gif]]
+
+''Leads to:''<br>
+"Wait just a moment!"
+}}
+{{Boxes end}}
+
+Sahwit:<br>
+{{Color|green|That must have been what I saw.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Holdit.gif]]
+
+Phoenix:<br>
+Why didn't you tell us that in the first place?
+
+Sahwit:<br>
+I guess it just slipped my mind! I'm not really sure how it happened myself...
+
+Payne:<br>
+The witness says he saw the table clock. End of story.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Statue
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Objection.gif]]
+
+''Leads to:''<br>
+"Wait just a moment!"
+}}
+{{Boxes end}}
+
+Mia:<br>
+Now, find the contradiction!
+
+-----
+
+Phoenix:<br>
+Wait just a moment! The murder weapon wasn't a clock. It was this statue! Now how is this supposed to be a clock?
+
+Sahwit:<br>
+Whaa!? Y-you with your "objections," and your "evidence"... Just who do you think you are!?
+
+Phoenix:<br>
+Just answer the question, Mr. Sahwit.
+
+Sahwit:<br>
+Hey, I... I saw it there, okay! That's a clock!
+
+Payne:<br>
+Your Honor! If I may...
+
+Judge:<br>
+Yes, Mr. Payne?
+
+Payne:<br>
+As the witness stated, this statue is indeed a clock. The neck is a switch. You just tilt it, and it says the time out loud. As it doesn't look like a clock, I submitted it as a statue. My apologies.
+
+Judge:<br>
+I see. So the murder weapon was a table clock after all. Well, Mr. Wright? It appears that the witness's testimony was correct. This is a clock. Do you have any problems with his testimony now?
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = No
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+I guess not. There was a clock on the scene, so, no problem.
+
+Mia:<br>
+Wright! Are you out of your mind!? That clock doesn't look like a clock at all! The witness couldn't have possibly known it was a clock just by seeing it! He said himself, he never entered the apartment! It was in his testimony!
+
+Phoenix:<br>
+Hey! You're right!
+
+Judge:<br>
+Is something the matter? Does the defense have anything to add?
+
+Phoenix:<br>
+Yes... Yes I do!
+
+''Leads to:''<br>
+"The only way he could have known the weapon was a clock is to hold it in his hand."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Yes
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Your Honor, there is a gaping hole in the witness's testimony!
+
+''Leads to:''<br>
+"The only way he could have known the weapon was a clock is to hold it in his hand."
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+The only way he could have known the weapon was a clock is to hold it in his hand. Yet the witness testified that he never entered the apartment! Clearly, a contradiction!
+
+Judge:<br>
+Hmm... indeed!
+
+Phoenix:<br>
+The witness knew it was a clock, because he...
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Went into the apartment
+}}
+
+{{NavBox row
+|
+|
+''Leads to:''<br>
+"You're lying!"
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Knew the victim
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Tell me, isn't it true that you knew the victim? In fact, you were one of her "sugar daddies"! Be frank with us, Mr. Sahwit!
+
+Sahwit:<br>
+Hmph. "Frank"? I'm always "Frank"!
+
+Payne:<br>
+Your Honor. We have complete records of the victim's relationships. Mr. Frank Sahwit does not appear anywhere.
+
+Phoenix:<br>
+Huh? Oh, really?
+
+Judge:<br>
+{{tt|Please, Mr. Wright... Is "Huh?" the best response you can muster up?|Changed from [Please, Mr. Wright... Is 'Huh' the best response you can muster up?] in the original release}} Try to refrain from making off-the-cuff accusations in the future.
+
+Phoenix:<br>
+Y-yes, Your Honor. Let me think this over.
+
+''Leads back to:''<br>
+"The witness knew it was a clock, because he..."
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+You're lying! You were inside the apartment on the day of the murder!
+
+Sahwit:<br>
+Oh yeah? Prove it! Prove I went in there!
+
+Phoenix:<br>
+I'll do better than that! I can prove you were the one who killed her! You struck her with the clock, and the shock of the blow triggered the clock's voice! That was the sound you heard!
+
+Judge:<br>
+Order in the court! Intriguing. Please continue, Mr. Wright.
+
+Phoenix:<br>
+Yes, Your Honor. Mr. Sahwit. The sound must have left quite an impression on you. Understandable, since the murder weapon spoke just as you hit the victim! That voice was burned into your mind. That's why you were so certain about the time!
+
+Payne:<br>
+[[File:Objection.gif]]
+
+Payne:<br>
+W-w-what's the meaning of this? This is all baseless conjecture!
+
+Phoenix:<br>
+Baseless...? Just look at the witness's face!
+
+Sahwit:<br>
+Ngh... grrrah!
+
+Judge:<br>
+Would the witness care to elaborate? Did you strike the victim with the clock?
+
+Sahwit:<br>
+I... I...! That... that day... I... I never! Look... I... the clock... I heard, no! I mean, I saw...Saw... nggg! Gwaaaaaaaaaaaaah! Shutupshutupshutup! I hate you! I-it was him, I tell you! I saw him! H-he killed her and he should burn! Burn! Give him death!
+
+Judge:<br>
+Order! Order in the court I say!
+
+Payne:<br>
+Your Honor, a-a moment please! There isn't a shred of evidence supporting the defense's claims!
+
+Judge:<br>
+Mr. Wright!
+
+Phoenix:<br>
+Your Honor?
+
+Judge:<br>
+You claim the sound the witness heard came from the clock... Do you have any evidence?
+
+Phoenix:<br>
+{{Color|#0070C0|(The whole case is riding on this! I'd better think it through carefully!)}} Y-Your Honor. The sound Mr. Sahwit heard was definitely this clock. A fact which is clear if you simply...
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine the clock's batteries
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+All you have to do is examine the batteries!
+
+Judge:<br>
+{{tt|Hmm... The batteries are... in the right way. The clock seems to be working fine.|Changed from [Indeed? The batteries are... in the right way. The clock seems to be working fine.] in the original release}} What exactly did you mean, Mr. Wright?
+
+Phoenix:<br>
+{{tt|That the clock was working fine!|Changed from [Yes, the clock was working fine!] in the original release}}
+
+Payne:<br>
+Yes, and...?
+
+Phoenix:<br>
+... Umm, I'm sorry, I think I got confused back there with all those testimonies.
+
+Judge:<br>
+Mr. Wright! I expect more from a lawyer in this court. Even if it is your first day. I'm afraid I have to penalize you! Try to think things through more carefully.
+
+Phoenix:<br>
+{{tt|Y-yes, Your Honor! A-as I was saying...!|Changed from [Y-yes, Your Honor. As I was saying...] in the original release}}
+
+''Leads back to:''<br>
+"The whole case is riding on this! I'd better think it through carefully!"
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Ask the neighbors
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+All you have to do is talk to the victim's neighbors!
+
+Judge:<br>
+Talk to the neighbors...?
+
+Phoenix:<br>
+I'm sure one of them heard the clock tell the time when the incident occurred!
+
+Judge:<br>
+I see... Does the prosecution have anything to say, Mr. Payne?
+
+Payne:<br>
+We have already made all the necessary inquiries. Everyone living near the victim's apartment was out at the time of the murder. Furthermore, even if a neighbor had heard the clock, that would not prove that Mr. Sahwit had heard anything.
+
+Judge:<br>
+Hmm... That is true. I believe you may be wrong, Mr. Wright. You'll receive a penalty for that, unfortunately.
+
+Phoenix:<br>
+I-I'm sorry, Your Honor! Let me think about it again!
+
+''Leads back to:''<br>
+"The whole case is riding on this! I'd better think it through carefully!"
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Try sounding the clock
+}}
+
+{{NavBox row
+|
+|
+''Leads to:''<br>
+"Let's sound the clock now, here in this court."
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+Let's sound the clock now, here in this court. Your Honor, may I have the clock? I ask the court to listen very carefully...
+
+Alarm Clock:
+<center>{{Color|#E16935|...*beep*...}} {{Color|green|[I think it's 8:25.]}}</center>
+
+
+Judge:<br>
+That certainly is a strange way to announce the time.
+
+Phoenix:<br>
+Well, he is "The Thinker," after all.
+
+Judge:<br>
+So, we've heard the clock. What are your conclusions, Mr. Wright?
+
+Phoenix:<br>
+Mr. Payne... can you tell me what time it is now?
+
+Payne:<br>
+It's 11:25... Ack!
+
+Phoenix:<br>
+As you can see, this clock is exactly three hours slow! Precisely the discrepancy between what Mr. Sahwit heard and the actual time of death! So, Mr. Sahwit... Try to talk your way out of this one!
+
+Sahwit:<br>
+... ...Hah! Hah hah! You forgot one thing!
+
+Phoenix:<br>
+{{Color|#0070C0|(Uh oh... What's he talking about now...?)}}
+
+Sahwit:<br>
+While it may seem like that clock IS running three hours slow... It proves nothing! How do you know it was running three hours slow on {{Color|#E16935|the day of the murder}}!? If you can't prove that, you don't have a case!
+
+Phoenix:<br>
+...! {{Color|#0070C0|(He's right! How am I going to prove that!? Dammit! I was so close!)}}
+
+Judge:<br>
+Mr. Wright? It seems you lack the critical evidence to support your claim.
+
+Phoenix:<br>
+...! Yes, Your Honor.
+
+Judge:<br>
+This means I cannot let you indict the witness. Unfortunately... This ends the cross-examination of Mr. Frank Sahwit.
+
+Sahwit:<br>
+I come all the way down here to testify, and look what happens! You treat me like a criminal! A criminal! You lawyers are all slime!
+
+Phoenix:<br>
+{{Color|#0070C0|(Grr! I almost had him! Sorry, Larry... I failed you. There's nothing I can do about it now...)}}
+
+Mia:<br>
+Not so fast, Mr. Sahwit!
+
+Phoenix:<br>
+Mia! I mean, Chief!
+
+Mia:<br>
+Listen up, Wright! Don't throw this one away, not like this! Think!
+
+Phoenix:<br>
+But, Chief, it's over. I can't prove the clock was slow the day of the murder! Nobody can prove that!
+
+Mia:<br>
+Um... well, yes. But that doesn't mean you can't still win! Try thinking out of the box! Don't waste time doubting the facts. Assume the clock was three hours slow and... Think through it! {{tt|Ask yourself, {{Color|#E16935|"Why was the clock three hours slow?"}}|Changed from [Ask yourself, 'Why was the clock three hours slow'?] in the original release}} Figure out the reason, and you'll have your proof! Right, Wright? Can you think of a reason as to why the clock would be three hours slow?
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Yes
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+... Wait! Maybe I can prove it!
+
+Mia:<br>
+You must have evidence somewhere that can prove it, Wright! Find it and let them have it!
+
+Judge:<br>
+Well, Mr. Wright? You say the clock was already running slow on the day of the murder... Have you found evidence to support this claim?
+
+Phoenix:<br>
+Of course. There is a piece of evidence in the Court Record that can prove my claim beyond a doubt!
+
+Sahwit:<br>
+Hah! Tough words! Let's see you pull this one off!
+
+''Leads to:''<br>
+"Let's see this evidence that proves why the clock was running slow!"
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = No
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+H-how am I supposed to know that!?
+
+Mia:<br>
+I know you can figure it out! There must be some evidence in the Court Record... Something that can show why that clock was three hours slow! Find it, and he won't have a foot to stand on!
+
+Judge:<br>
+Mr. Wright?
+
+Phoenix:<br>
+Y-y-yes, Your Honor!
+
+Judge:<br>
+You say the clock was already running slow on the day of the murder... Do you have evidence to prove this?
+
+Phoenix:<br>
+{{tt|{{Color|#0070C0|(This is it... All or nothing!)}}|Changed from [This is it... all or nothing!] in the original release}} Yes, Your Honor. I believe I have the evidence that can prove my claim!
+
+Sahwit:<br>
+Hah hah! I'd like to see THAT!
+
+''Leads to:''<br>
+"Let's see this evidence that proves why the clock was running slow!"
+}}
+{{Boxes end}}
+
+Judge:<br>
+Let's see this evidence that proves why the clock was running slow!
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Passport
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+''Leads to:''<br>
+"The victim had just returned home from abroad the day before the murder."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present anything else
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+Judge:<br>
+Um, excuse me. This proves your claim... how? I can't see what that evidence has to do with the clock.
+
+Phoenix:<br>
+{{Color|#0070C0|(D'oh! That wasn't it!)}} One more chance... Give me just one more chance!
+
+Judge:<br>
+Alright, Mr. Wright, but time is not on your side. Be quick about it.
+
+''Leads back to:''<br>
+"Let's see this evidence that proves why the clock was running slow!"
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+The victim had just returned home from abroad the day before the murder. As we all know, the time difference between here and Paris is nine hours! When it's 4:00 PM here, it's 1:00 AM the next day there. The clock wasn't three hours slow, it was nine hours fast! The victim hadn't reset her clock since returning home! That's why the time you heard when you struck her dead in her apartment was wrong! Proof enough for you, Mr. Sahwit? Or should I say... Mr. Did It!
+
+Sahwit:<br>
+Ngh! ...!
+
+Judge:<br>
+O-order! Order, I say!
+
+-----
+
+Judge:<br>
+Well... This case has certainly turned out differently than we all expected. {{tt|Mr. Payne... Your witness?|Changed from [Mr. Payne... your client?] in the original release}}
+
+Payne:<br>
+{{tt|He... er... He was arrested and has been taken away, Your Honor.|Changed from [He... er... he was arrested and has been taken away, Your Honor.] in the original release}}
+
+Judge:<br>
+Very well. Mr. Wright?
+
+Phoenix:<br>
+Yes, Your Honor.
+
+Judge:<br>
+I have to say, I'm impressed. I don't think I've ever seen someone complete a defense so quickly... ...and find the true culprit at the same time!
+
+Phoenix:<br>
+Thank you, Your Honor.
+
+Judge:<br>
+At this point, this is only a formality, but... This court finds the defendant, Mr. Larry Butz...
+
+<center>'''Not Guilty'''</center>
+
+
+Judge:<br>
+And with that... This court is adjourned.
+
+-----
+
+Phoenix:<br>
+It turns out that Frank Sahwit was a common burglar! He posed as a newspaper sales-man to check and see when people were out of the house! That day... When Larry went to her apartment, the victim wasn't home. After he left, Mr. Sahwit let himself in to do his dirty work! While he was searching her place, the victim returned! Flustered, Mr. Sahwit grabbed the nearest blunt object he could find...
+
+-----
+
+<center>{{Color|green|August 3, 2:32 PM<br>District Court<br>Defendant Lobby No. 2}}</center>
+
+
+Phoenix:<br>
+{{Color|#0070C0|(Whew... I still can't believe we won!)}}
+
+Mia:<br>
+Wright! Good job in there! Congratulations!
+
+Phoenix:<br>
+Th-thanks, Chief. I owe it all to you.
+
+Mia:<br>
+Not at all, not at all! You fought your own battles in there. It's been a while since I've seen a trial end on such a satisfying note!
+
+Phoenix:<br>
+{{Color|#0070C0|(I've never seen the chief looking this happy... If she's this glad, imagine how Larry must feel!)}}
+
+Butz:<br>
+My life is over...
+
+Phoenix:<br>
+Larry! You're supposed to be happy! What's wrong now!?
+
+Butz:<br>
+Aww, Nick... Don't worry 'bout me! I'll be dead and gone soon!
+
+Phoenix:<br>
+Good! Wait, no! I mean... Bad! Bad bad bad! Larry, you're innocent! The case is closed.
+
+Butz:<br>
+... But... but my Cindy-windy's gone, man! Gone forever!
+
+Phoenix:<br>
+{{Color|#0070C0|(Larry, she was a... Nah... Never mind.)}}
+
+Mia:<br>
+Congratulations, Harry!
+
+Butz:<br>
+H-Harry...?
+
+Mia:<br>
+Yes, you! I can practically see the headlines now: "Harry Butz, Innocent!"
+
+Butz:<br>
+Heh... um... thanks! I really owe you one. I won't forget this, ever! Let's celebrate! Dinner? Movie? My treat!
+
+Mia:<br>
+Oh, no, I couldn't.
+
+Phoenix:<br>
+{{Color|#0070C0|(Hey, I was the one who got you off the hook!)}}
+
+Butz:<br>
+Oh, hey! H-here, take this! It's a present!
+
+Mia:<br>
+A present? For me? Wait... Wasn't this the evidence that...
+
+Butz:<br>
+Actually, I made this clock for her! I made one for her and one for me.
+
+Mia:<br>
+R-really? You? You made this? ... Well, thank you. I'll keep it as a memento.
+
+Butz:<br>
+Yo, Nick... Can you believe it? I was so into that chick... {{tt|And... And she was just playing me for a fool!|Changed from [And... and she was just playing me for a fool!] in the original release}} Don't that make you wanna just cry? *sob*
+
+Phoenix:<br>
+Larry...
+
+Mia:<br>
+... Are you so sure?
+
+Butz:<br>
+Ex-squeeze me?
+
+Mia:<br>
+I think she thought quite a lot of you, in her own way.
+
+Butz:<br>
+Nah, you don't gotta sympathize with me, 'sokay.
+
+Mia:<br>
+Oh, I'm not just sympathizing, really. Isn't that right, Wright? Don't you have something to show your friend? Something that proves how she felt about him?
+
+Phoenix:<br>
+H-huh? Oh, yeah, right! {{Color|#0070C0|(What the heck is she talking about?)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Statue
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+Phoenix:<br>
+Check this out, Larry. Proof Positive you weren't just some chump to her.
+
+Butz:<br>
+Huh...? What about that clock?
+
+Phoenix:<br>
+This is the clock YOU made for her, Larry! And she took it with her when she traveled.
+
+Butz:<br>
+Whatever. She probably just needed a clock, that's all.
+
+Phoenix:<br>
+You think so? It's a pretty heavy clock to take traveling.
+
+Butz:<br>
+...
+
+Phoenix:<br>
+Well, make of it what you will.
+
+Butz:<br>
+... Hey, Nick. I'm glad I asked you to be my lawyer. Really, I am. Thanks.
+
+Phoenix:<br>
+{{Color|#0070C0|(Hope that made him feel a little better...)}}
+
+''Leads to:''<br>
+"Wright?"
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present anything else
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+Phoenix:<br>
+Here you go, Larry. Proof.
+
+Butz:<br>
+... Eh... heh heh? It's okay, Nick. Don't worry about me. I'll forget about her soon enough. Look, I'm gonna head home. Thanks a ton, eh?
+
+Phoenix:<br>
+{{Color|#0070C0|(Guess that wasn't the right thing to show him...)}}
+
+''Leads to:''<br>
+"Wright?"
+}}
+{{Boxes end}}
+
+-----
+
+Mia:<br>
+Wright? I hope you see the importance of evidence now. Also, hopefully you realize, things change depending on how you look at them. People, too. We never really know if our clients are guilty or innocent. All we can do is believe in them. And in order to believe in them, you have to believe in yourself. Wright... Listen. Learn. Grow strong. Never let go of what you believe in. Never.
+
+-----
+
+Mia:<br>
+Well, I think our work here is done! Shall we be off?
+
+Phoenix:<br>
+Yeah, I guess so!
+
+Mia:<br>
+Say, how about dinner. On me? We'll drink a toast to innocent Butz!
+
+Phoenix:<br>
+Yeah!
+
+Mia:<br>
+Oh, speaking of Harry... You were saying part of why you became a lawyer was because of him.
+
+Phoenix:<br>
+Er, yeah. Part, at least.
+
+Mia:<br>
+You'll have to tell me more about it sometime! Maybe... over drinks?
+
+-----
+
+Phoenix:<br>
+And so, my first trial came to a close. Larry slapped me on the back and said, "Gee, Nick, it's good to have friends!" But I'm pretty sure he's not going to pay us. Unless you count the clock he gave Mia. ... I didn't know it then... ...but that clock was soon going to be at the center of another incident. And my promise to tell the chief about me and Larry... ...would be one promise that I wouldn't be able to keep.
+
+<div style="text-align: right;">THE END</div>
+
+-----
+-----
+-----
+
+{{NavBox
+|bgcolor = black
+|fgcolor = wheat
+|name    = Presenting wrong evidence during testimony
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Objection.gif]]
+
+Phoenix:<br>
+Your Honor! That statement contradicts this evidence!
+
+Judge:<br>
+...? It does? I don't see anything contradictory...
+
+Phoenix:<br>
+Huh? Really?
+
+Judge:<br>
+Objection overruled. Try to think before you make accusations, Mr. Wright!
+
+Phoenix:<br>
+{{Color|#0070C0|(Whoops! That didn't go so well.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = black
+|fgcolor = wheat
+|name    = Presenting wrong evidence during testimony
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Objection.gif]]
+
+Phoenix:<br>
+Your Honor! What do you think about the witness's statement?
+
+Judge:<br>
+Uh... I'm not sure I follow?
+
+Phoenix:<br>
+It clearly, er, contradicts the... um... I thought...
+
+Judge:<br>
+You don't sound very convinced, Mr. Wright. Objection overruled.
+
+Phoenix:<br>
+{{Color|#0070C0|(I don't think that won me any points with the judge...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = black
+|fgcolor = wheat
+|name    = Presenting wrong evidence during testimony
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Objection.gif]]
+
+Phoenix:<br>
+This evidence clearly reveals the contradiction in that statement, Your Honor!
+
+Judge:<br>
+How exactly are that evidence and the statement just now related...?
+
+Phoenix:<br>
+They aren't, are they...
+
+Judge:<br >
+Not at all. Mr. Wright, please think the facts over before making accusations.
+
+Phoenix:<br>
+{{Color|#0070C0|(I don't think that won me any points with the judge...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = black
+|fgcolor = wheat
+|name    = Presenting wrong evidence during testimony
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Objection.gif]]
+
+Phoenix:<br>
+The witness's statement is clearly faulty, Your Honor!
+
+Judge:<br>
+... I'm sorry, but I can see nothing faulty. Unfortunately, I will have to penalize you, Mr. Wright.
+
+Phoenix:<br>
+{{Color|#0070C0|(Ugh. I must be on the wrong track?)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = black
+|fgcolor = wheat
+|name    = Too many penalties
+}}
+
+{{NavBox row
+|
+|
+Judge:<br>
+That's enough! This court sees no reason to further prolong the trial. The defense has failed to give the court sufficient reason to doubt the prosecution's claim. This court finds the defendant, Mr. Larry Butz...
+
+<center>'''Guilty'''</center>
+
+
+Judge:<br>
+The accused will surrender to the court immediately, to be held pending trial at a higher court within a month from today's date. That is all. This court is adjourned!
+}}
+{{Boxes end}}
+[[Category:Transcripts]]
+[[Category:Phoenix Wright: Ace Attorney]]
+
+[[zh:第一次的逆转 - 抄本]]

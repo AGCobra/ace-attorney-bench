@@ -1,0 +1,12 @@
+{{EvidenceInfo
+|name        = "Hope" capsule
+|image       = Hope Capsule.png
+|description = Found in [[Clay Terran|the victim]]'s possession. It recently returned from [[Hope probe|a seven-year mission]] and contains asteroid samples. <br> (''[[The Cosmic Turnabout]]'') <hr/> Found in [[Clay Terran|the victim]]'s possession. It recently returned from [[Hope probe|a seven-year mission]] and contains asteroid samples. <br> ↳ It was at [[Robotics lab|the crime scene]] [[UR-1 Incident|seven years ago]]. It was launched into space and only returned to Earth a few days ago. <br> (''[[Turnabout for Tomorrow]]'')
+|episode     = ''[[The Cosmic Turnabout]]'' <br> ''[[Turnabout for Tomorrow]]''
+}}
+The '''[[Hope probe]] capsule''' was a piece of evidence in [[Apollo Justice]] and [[Phoenix Wright]]'s [[investigation]] into [[The Cosmic Turnabout|the]] [[Turnabout for Tomorrow|murders]] of [[Clay Terran]] and [[Metis Cykes]].
+
+{{Stub}}
+{{EvidenceNavBoxDD}}
+[[Category:Evidence|Hope Capsule]]
+[[Category:Phoenix Wright: Ace Attorney - Dual Destinies|Hope Capsule]]

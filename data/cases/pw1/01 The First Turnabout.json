@@ -1,0 +1,2723 @@
+{
+ "game": "pw1",
+ "game_title": "Phoenix Wright: Ace Attorney",
+ "case_index": 1,
+ "case": "The First Turnabout",
+ "transcript_pages": [
+  "The First Turnabout - Transcript"
+ ],
+ "case_info": {
+  "date": "Aug. 3, 2016",
+  "defense": "Phoenix Wright",
+  "assistants": "Mia Fey",
+  "prosecutor": "Winston Payne",
+  "defendant": "Larry Butz",
+  "victim": "Cindy Stone",
+  "charge": "Murder"
+ },
+ "court_record": [
+  {
+   "kind": "evidence",
+   "name": "Attorney's Badge",
+   "names": [
+    "Attorney's Badge"
+   ],
+   "descriptions": [
+    "No one would believe I was a defense attorney if I didn't carry this."
+   ],
+   "type": "Other",
+   "obtained": "One of my possessions.",
+   "images": [
+    "Attorney's badge AA Trilogy 2019.png"
+   ]
+  },
+  {
+   "kind": "evidence",
+   "name": "Cindy's Autopsy Report",
+   "names": [
+    "Cindy's Autopsy Report"
+   ],
+   "descriptions": [
+    "Time of death: 7/31, 4PM-5PM. Cause of death: loss of blood due to blunt trauma."
+   ],
+   "type": "Reports",
+   "obtained": "Received from Mia Fey.",
+   "images": [
+    "Autopsy report.png"
+   ]
+  },
+  {
+   "kind": "evidence",
+   "name": "Statue",
+   "names": [
+    "Statue"
+   ],
+   "descriptions": [
+    "A statue in the shape of \"The Thinker\". It's rather heavy."
+   ],
+   "type": "Weapons",
+   "obtained": "Submitted as evidence by Prosecutor Payne.",
+   "images": [
+    "Thinker Statue HD.png"
+   ],
+   "page": "The Thinker"
+  },
+  {
+   "kind": "evidence",
+   "name": "Passport",
+   "names": [
+    "Passport"
+   ],
+   "descriptions": [
+    "The victim apparently arrived home from Paris on 7/30, the day before the murder."
+   ],
+   "type": "Evidence",
+   "obtained": "Submitted as evidence by Prosecutor Payne.",
+   "images": [
+    "En Passport.png"
+   ],
+   "page": "Passport (The First Turnabout)"
+  },
+  {
+   "kind": "evidence",
+   "name": "Blackout Record",
+   "names": [
+    "Blackout Record"
+   ],
+   "descriptions": [
+    "Electricity to Ms. Stone's building was out from noon to 6 PM on the day of the crime."
+   ],
+   "type": "Documents",
+   "obtained": "Submitted as evidence by Prosecutor Payne.",
+   "images": [
+    "Envelope.png"
+   ]
+  },
+  {
+   "kind": "profile",
+   "name": "Mia Fey",
+   "names": [
+    "Mia Fey"
+   ],
+   "descriptions": [
+    "Chief Attorney at Fey & Co.. My boss, and a very good defense attorney."
+   ],
+   "age": "27",
+   "gender": "Female",
+   "images": [
+    "Mia Fey (Trilogy).png"
+   ]
+  },
+  {
+   "kind": "profile",
+   "name": "Larry Butz",
+   "names": [
+    "Larry Butz"
+   ],
+   "descriptions": [
+    "The defendant in this case. A likeable guy who was my friend in grade school."
+   ],
+   "age": "23",
+   "gender": "Male",
+   "images": [
+    "Larry Butz Mugshot.png"
+   ]
+  },
+  {
+   "kind": "profile",
+   "name": "Cindy Stone",
+   "names": [
+    "Cindy Stone"
+   ],
+   "descriptions": [
+    "The victim in this case. A model, she lived in an apartment by herself."
+   ],
+   "age": "22",
+   "gender": "Female",
+   "images": [
+    "Cindy Stone.png"
+   ]
+  },
+  {
+   "kind": "profile",
+   "name": "Winston Payne",
+   "names": [
+    "Winston Payne"
+   ],
+   "descriptions": [
+    "The prosecutor for this case. Lacks presence. Generally bad at getting his points across."
+   ],
+   "age": "52",
+   "gender": "Male",
+   "images": [
+    "Mugshot-payne.png"
+   ]
+  },
+  {
+   "kind": "profile",
+   "name": "Frank Sahwit",
+   "names": [
+    "Frank Sahwit"
+   ],
+   "descriptions": [
+    "Discovered Ms. Stone's body. Newspaper salesman who saw Larry flee the scene."
+   ],
+   "age": "36",
+   "gender": "Male",
+   "images": [
+    "Frank Sahwit Mugshot.png"
+   ]
+  }
+ ],
+ "generic_wrong_present": [
+  {
+   "label": "Presenting wrong evidence during testimony",
+   "dialogue": [
+    {
+     "speaker": "Phoenix",
+     "text": "Objection!"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "Your Honor! That statement contradicts this evidence!"
+    },
+    {
+     "speaker": "Judge",
+     "text": "...? It does? I don't see anything contradictory..."
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "Huh? Really?"
+    },
+    {
+     "speaker": "Judge",
+     "text": "Objection overruled. Try to think before you make accusations, Mr. Wright!"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "(Whoops! That didn't go so well.)"
+    }
+   ]
+  },
+  {
+   "label": "Presenting wrong evidence during testimony",
+   "dialogue": [
+    {
+     "speaker": "Phoenix",
+     "text": "Objection!"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "Your Honor! What do you think about the witness's statement?"
+    },
+    {
+     "speaker": "Judge",
+     "text": "Uh... I'm not sure I follow?"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "It clearly, er, contradicts the... um... I thought..."
+    },
+    {
+     "speaker": "Judge",
+     "text": "You don't sound very convinced, Mr. Wright. Objection overruled."
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "(I don't think that won me any points with the judge...)"
+    }
+   ]
+  },
+  {
+   "label": "Presenting wrong evidence during testimony",
+   "dialogue": [
+    {
+     "speaker": "Phoenix",
+     "text": "Objection!"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "This evidence clearly reveals the contradiction in that statement, Your Honor!"
+    },
+    {
+     "speaker": "Judge",
+     "text": "How exactly are that evidence and the statement just now related...?"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "They aren't, are they..."
+    },
+    {
+     "speaker": "Judge",
+     "text": "Not at all. Mr. Wright, please think the facts over before making accusations."
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "(I don't think that won me any points with the judge...)"
+    }
+   ]
+  },
+  {
+   "label": "Presenting wrong evidence during testimony",
+   "dialogue": [
+    {
+     "speaker": "Phoenix",
+     "text": "Objection!"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "The witness's statement is clearly faulty, Your Honor!"
+    },
+    {
+     "speaker": "Judge",
+     "text": "... I'm sorry, but I can see nothing faulty. Unfortunately, I will have to penalize you, Mr. Wright."
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "(Ugh. I must be on the wrong track?)"
+    }
+   ]
+  }
+ ],
+ "cross_exams": [
+  {
+   "id": "pw1-01-01",
+   "number": 1,
+   "title": "Witness's Account",
+   "witnesses": [
+    "Sahwit"
+   ],
+   "in_benchmark": true,
+   "modes": [
+    "text",
+    "multimodal"
+   ],
+   "gimmicks": [],
+   "solution_kinds": [
+    "present"
+   ],
+   "solutions": [
+    {
+     "action": "present",
+     "statement": 9,
+     "item": "Cindy's Autopsy Report"
+    }
+   ],
+   "has_hidden_statements": false,
+   "attorney": "Phoenix",
+   "court_record": [
+    {
+     "kind": "evidence",
+     "name": "Attorney's Badge",
+     "display_name": "Attorney's Badge",
+     "description": "No one would believe I was a defense attorney if I didn't carry this.",
+     "type": "Other",
+     "version": 0,
+     "images": [
+      {
+       "file": "Attorney's badge AA Trilogy 2019.png",
+       "name": "Attorney's Badge",
+       "path": "data/images/Attorney_s_badge_AA_Trilogy_2019-48d57af1.png",
+       "kind": "object",
+       "description": "A round gold badge shaped like a flower with petal-like segments around the rim, with a set of balance scales engraved in the center.",
+       "lyrics": false
+      }
+     ],
+     "icon": "data/images/Attorney_s_badge_AA_Trilogy_2019-48d57af1.png"
+    },
+    {
+     "kind": "evidence",
+     "name": "Cindy's Autopsy Report",
+     "display_name": "Cindy's Autopsy Report",
+     "description": "Time of death: 7/31, 4PM-5PM. Cause of death: loss of blood due to blunt trauma.",
+     "type": "Reports",
+     "version": 0,
+     "images": [
+      {
+       "file": "Autopsy report.png",
+       "name": "Cindy's Autopsy Report",
+       "path": "data/images/Autopsy_report-e7b45aee.png",
+       "kind": "object",
+       "description": "A flat manila/tan envelope lying at an angle, with a flap at the top closed by a string wound around two dark button fasteners.",
+       "lyrics": false
+      }
+     ],
+     "icon": "data/images/Autopsy_report-e7b45aee.png"
+    },
+    {
+     "kind": "evidence",
+     "name": "Statue",
+     "display_name": "Statue",
+     "description": "A statue in the shape of \"The Thinker\". It's rather heavy.",
+     "type": "Weapons",
+     "version": 0,
+     "images": [
+      {
+       "file": "Thinker Statue HD.png",
+       "name": "Statue",
+       "path": "data/images/Thinker_Statue_HD-3bbc1e85.png",
+       "kind": "object",
+       "description": "A bronze statue of a seated nude man resting his chin on his hand in a thinking pose, mounted on a silver-white rectangular pedestal with a black plaque slot on the front.",
+       "lyrics": false
+      }
+     ],
+     "icon": "data/images/Thinker_Statue_HD-3bbc1e85.png"
+    },
+    {
+     "kind": "evidence",
+     "name": "Passport",
+     "display_name": "Passport",
+     "description": "The victim apparently arrived home from Paris on 7/30, the day before the murder.",
+     "type": "Evidence",
+     "version": 0,
+     "images": [
+      {
+       "file": "En Passport.png",
+       "name": "Passport",
+       "path": "data/images/En_Passport-10208018.png",
+       "kind": "object",
+       "description": "A dark navy-blue passport booklet seen at an angle, with a gold eagle emblem and gold text reading \"PASSPORT\" above and \"United States\\nof America\" below, with a small chip symbol at the bottom.",
+       "lyrics": false
+      }
+     ],
+     "icon": "data/images/En_Passport-10208018.png"
+    },
+    {
+     "kind": "evidence",
+     "name": "Blackout Record",
+     "display_name": "Blackout Record",
+     "description": "Electricity to Ms. Stone's building was out from noon to 6 PM on the day of the crime.",
+     "type": "Documents",
+     "version": 0,
+     "images": [
+      {
+       "file": "Envelope.png",
+       "name": "Blackout Record",
+       "path": "data/images/Envelope-eef10f63.png",
+       "kind": "generic_icon",
+       "description": "A plain white elongated envelope seen at an angle, with a white sheet of paper sticking out of its open top end.",
+       "lyrics": false
+      }
+     ],
+     "icon": "data/images/Envelope-eef10f63.png"
+    },
+    {
+     "kind": "profile",
+     "name": "Mia Fey",
+     "display_name": "Mia Fey",
+     "description": "Chief Attorney at Fey & Co.. My boss, and a very good defense attorney.",
+     "age": "27",
+     "gender": "Female",
+     "version": 0,
+     "images": [
+      {
+       "file": "Mia Fey (Trilogy).png",
+       "name": "Mia Fey",
+       "path": "data/images/Mia_Fey_Trilogy_-d11dda16.png",
+       "kind": "person",
+       "description": "Head portrait of a woman with long brown hair swept to one side, a gentle smile, pearl earrings, a beauty mark below her lip, and a beige scarf.",
+       "lyrics": false
+      }
+     ],
+     "icon": "data/images/Mia_Fey_Trilogy_-d11dda16.png"
+    },
+    {
+     "kind": "profile",
+     "name": "Larry Butz",
+     "display_name": "Larry Butz",
+     "description": "The defendant in this case. A likeable guy who was my friend in grade school.",
+     "age": "23",
+     "gender": "Male",
+     "version": 0,
+     "images": [
+      {
+       "file": "Larry Butz Mugshot.png",
+       "name": "Larry Butz",
+       "path": "data/images/Larry_Butz_Mugshot-4d1695b8.png",
+       "kind": "person",
+       "description": "A young man with spiky brown hair, a goatee, and a lopsided smirk, wearing an orange top.",
+       "lyrics": false
+      }
+     ],
+     "icon": "data/images/Larry_Butz_Mugshot-4d1695b8.png"
+    },
+    {
+     "kind": "profile",
+     "name": "Cindy Stone",
+     "display_name": "Cindy Stone",
+     "description": "The victim in this case. A model, she lived in an apartment by herself.",
+     "age": "22",
+     "gender": "Female",
+     "version": 0,
+     "images": [
+      {
+       "file": "Cindy Stone.png",
+       "name": "Cindy Stone",
+       "path": "data/images/Cindy_Stone-0456f870.png",
+       "kind": "person",
+       "description": "Head portrait of a young woman with long mauve-brown hair with straight bangs and curled ends, dark red lipstick and a stern expression.",
+       "lyrics": false
+      }
+     ],
+     "icon": "data/images/Cindy_Stone-0456f870.png"
+    },
+    {
+     "kind": "profile",
+     "name": "Winston Payne",
+     "display_name": "Winston Payne",
+     "description": "The prosecutor for this case. Lacks presence. Generally bad at getting his points across.",
+     "age": "52",
+     "gender": "Male",
+     "version": 0,
+     "images": [
+      {
+       "file": "Mugshot-payne.png",
+       "name": "Winston Payne",
+       "path": "data/images/Mugshot-payne-3e9635b5.png",
+       "kind": "person",
+       "description": "A middle-aged man with a receding dark hairline and a tuft at the front, wearing thick black-framed glasses with opaque white lenses and a downturned, nervous mouth. He wears a gray suit, white shirt and dark tie; white background.",
+       "lyrics": false
+      }
+     ],
+     "icon": "data/images/Mugshot-payne-3e9635b5.png"
+    },
+    {
+     "kind": "profile",
+     "name": "Frank Sahwit",
+     "display_name": "Frank Sahwit",
+     "description": "Discovered Ms. Stone's body. Newspaper salesman who saw Larry flee the scene.",
+     "age": "36",
+     "gender": "Male",
+     "version": 0,
+     "images": [
+      {
+       "file": "Frank Sahwit Mugshot.png",
+       "name": "Frank Sahwit",
+       "path": "data/images/Frank_Sahwit_Mugshot-91ec9887.png",
+       "kind": "person",
+       "description": "A smiling man with short neatly parted brown hair, eyes squeezed shut in a broad grin, rosy cheeks, and a small mole on his forehead. He wears a purple jacket over a light shirt.",
+       "lyrics": false
+      }
+     ],
+     "icon": "data/images/Frank_Sahwit_Mugshot-91ec9887.png"
+    }
+   ],
+   "testimony": [
+    {
+     "speaker": "Sahwit",
+     "text": "I was going door-to-door, selling subscriptions when I saw a man fleeing an apartment."
+    },
+    {
+     "speaker": "Sahwit",
+     "text": "I thought he must be in a hurry because he left the door half-open behind him."
+    },
+    {
+     "speaker": "Sahwit",
+     "text": "Thinking it strange, I looked inside the apartment."
+    },
+    {
+     "speaker": "Sahwit",
+     "text": "Then I saw her lying there... A woman... not moving... dead!"
+    },
+    {
+     "speaker": "Sahwit",
+     "text": "I quailed in fright and found myself unable to go inside."
+    },
+    {
+     "speaker": "Sahwit",
+     "text": "I thought to call the police immediately!"
+    },
+    {
+     "speaker": "Sahwit",
+     "text": "However, the phone in her apartment wasn't working."
+    },
+    {
+     "speaker": "Sahwit",
+     "text": "I went to a nearby park and found a public phone."
+    },
+    {
+     "speaker": "Sahwit",
+     "text": "I remember the time exactly: It was 1:00 PM."
+    },
+    {
+     "speaker": "Sahwit",
+     "text": "The man who ran was, without a doubt, the defendant sitting right over there."
+    }
+   ],
+   "statements": [
+    {
+     "index": 1,
+     "speaker": "Sahwit",
+     "text": "I was going door-to-door, selling subscriptions when I saw a man fleeing an apartment.",
+     "press": [
+      {
+       "label": "Press",
+       "dialogue": [
+        {
+         "speaker": "Phoenix",
+         "text": "Hold it!"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "Isn't a man leaving an apartment a common sight? I find it odd you would take notice of him..."
+        },
+        {
+         "speaker": "Sahwit",
+         "text": "Er... heh. I don't know. He just seemed strange to me, that's all. Like he was mad, and yet frightened at the same time. Just like... a criminal fleeing the scene of a crime!"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "The defense requests that the witness refrain from conjecture!"
+        },
+        {
+         "speaker": "Payne",
+         "text": "Of course. What the witness means is that the man he saw looked suspicious. So, what happened next?"
+        }
+       ],
+       "solves": false
+      }
+     ],
+     "present": [],
+     "other": []
+    },
+    {
+     "index": 2,
+     "speaker": "Sahwit",
+     "text": "I thought he must be in a hurry because he left the door half-open behind him.",
+     "press": [
+      {
+       "label": "Press",
+       "dialogue": [
+        {
+         "speaker": "Phoenix",
+         "text": "Hold it!"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "Half-open... you say?"
+        },
+        {
+         "speaker": "Sahwit",
+         "text": "Yes, yes, the door was open halfway. Yes. I watched for a moment, but no one came to close the door. \"That's odd, in a big city like this,\" I thought..."
+        },
+        {
+         "speaker": "Payne",
+         "text": "I see. And what happened next?"
+        }
+       ],
+       "solves": false
+      }
+     ],
+     "present": [],
+     "other": []
+    },
+    {
+     "index": 3,
+     "speaker": "Sahwit",
+     "text": "Thinking it strange, I looked inside the apartment.",
+     "press": [
+      {
+       "label": "Press",
+       "dialogue": [
+        {
+         "speaker": "Phoenix",
+         "text": "Hold it!"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "What gave you the idea to do that?"
+        },
+        {
+         "speaker": "Sahwit",
+         "text": "Well, the door was half-open, you see. Isn't it only human to want to... peek? We climb mountains because they are there! It's the same thing."
+        },
+        {
+         "speaker": "Payne",
+         "text": "Truer words have never been spoken! Anyone would look inside!"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "(Hmm... why did Payne cut him off so quickly?)"
+        },
+        {
+         "speaker": "Payne",
+         "text": "So, you looked into the apartment. What happened then?"
+        }
+       ],
+       "solves": false
+      }
+     ],
+     "present": [],
+     "other": []
+    },
+    {
+     "index": 4,
+     "speaker": "Sahwit",
+     "text": "Then I saw her lying there... A woman... not moving... dead!",
+     "press": [
+      {
+       "label": "Press",
+       "dialogue": [
+        {
+         "speaker": "Phoenix",
+         "text": "Hold it!"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "Are you sure she was dead?"
+        },
+        {
+         "speaker": "Sahwit",
+         "text": "W-Well, no, I guess I wasn't. But, she wasn't moving at all, and there was blood everywhere."
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "(I guess that would look fatal to anyone...) Very well, what happened next?"
+        }
+       ],
+       "solves": false
+      }
+     ],
+     "present": [],
+     "other": []
+    },
+    {
+     "index": 5,
+     "speaker": "Sahwit",
+     "text": "I quailed in fright and found myself unable to go inside.",
+     "press": [
+      {
+       "label": "Press",
+       "dialogue": [
+        {
+         "speaker": "Phoenix",
+         "text": "Hold it!"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "So, you didn't touch ANYTHING in the apartment?"
+        },
+        {
+         "speaker": "Sahwit",
+         "text": "Um, yes. I mean no! Nothing."
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "Okay. What happened next?"
+        }
+       ],
+       "solves": false
+      }
+     ],
+     "present": [],
+     "other": []
+    },
+    {
+     "index": 6,
+     "speaker": "Sahwit",
+     "text": "I thought to call the police immediately!",
+     "press": [
+      {
+       "label": "Press",
+       "dialogue": [
+        {
+         "speaker": "Phoenix",
+         "text": "Hold it!"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "You \"thought\" to call the police? Does that mean you didn't actually call them!?"
+        },
+        {
+         "speaker": "Payne",
+         "text": "Please, please... Listen to the rest of the testimony. You thought to call the police... What happened next?"
+        }
+       ],
+       "solves": false
+      }
+     ],
+     "present": [],
+     "other": []
+    },
+    {
+     "index": 7,
+     "speaker": "Sahwit",
+     "text": "However, the phone in her apartment wasn't working.",
+     "press": [
+      {
+       "label": "Press",
+       "dialogue": [
+        {
+         "speaker": "Phoenix",
+         "text": "Hold it!"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "The phone in her apartment wasn't working?"
+        },
+        {
+         "speaker": "Sahwit",
+         "text": "Yes. I mean, no. No, it wasn't. Right."
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "But you said you didn't go into the apartment... or did you!?"
+        },
+        {
+         "speaker": "Sahwit",
+         "text": "Oh, oh, that? I can explain that! There was a cordless phone on a shelf in the entranceway. I reached inside and tried using that to call..."
+        },
+        {
+         "speaker": "Payne",
+         "text": "And the phone wasn't working, correct? What happened next?"
+        }
+       ],
+       "solves": false
+      }
+     ],
+     "present": [],
+     "other": []
+    },
+    {
+     "index": 8,
+     "speaker": "Sahwit",
+     "text": "I went to a nearby park and found a public phone.",
+     "press": [
+      {
+       "label": "Press",
+       "dialogue": [
+        {
+         "speaker": "Phoenix",
+         "text": "Hold it!"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "Why use a public phone?"
+        },
+        {
+         "speaker": "Sahwit",
+         "text": "Well, you see, I don't have a cell phone. And, being the middle of the afternoon, there was no answer at the nearby apartments."
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "Ah, right... what time did you call again?"
+        }
+       ],
+       "solves": false
+      }
+     ],
+     "present": [],
+     "other": []
+    },
+    {
+     "index": 9,
+     "speaker": "Sahwit",
+     "text": "I remember the time exactly: It was 1:00 PM.",
+     "press": [
+      {
+       "label": "Press",
+       "dialogue": [
+        {
+         "speaker": "Phoenix",
+         "text": "Hold it!"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "1:00 PM! Are you certain?"
+        },
+        {
+         "speaker": "Sahwit",
+         "text": "Yes. Absolutely."
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "(Hmm... He seems really confident.)"
+        },
+        {
+         "speaker": "Mia",
+         "text": "1:00 PM? Wright. Doesn't that seem strange to you? Present some evidence to contradict him!"
+        }
+       ],
+       "solves": false
+      }
+     ],
+     "present": [
+      {
+       "label": "Present Cindy's Autopsy Report",
+       "dialogue": [
+        {
+         "speaker": "Phoenix",
+         "text": "Objection!"
+        },
+        {
+         "note": "Leads to: \"You found the body at 1:00 PM. You're sure?\"",
+         "action": {
+          "type": "solve",
+          "target": "You found the body at 1:00 PM. You're sure?"
+         }
+        }
+       ],
+       "correct": true,
+       "progress": false,
+       "items": [
+        "Cindy's Autopsy Report"
+       ]
+      }
+     ],
+     "other": []
+    },
+    {
+     "index": 10,
+     "speaker": "Sahwit",
+     "text": "The man who ran was, without a doubt, the defendant sitting right over there.",
+     "press": [
+      {
+       "label": "Press",
+       "dialogue": [
+        {
+         "speaker": "Phoenix",
+         "text": "Hold it!"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "Are you absolutely, 100% positive?"
+        },
+        {
+         "speaker": "Sahwit",
+         "text": "Yes, it was him. No mistake about it."
+        },
+        {
+         "speaker": "Payne",
+         "text": "The witness says he's certain!"
+        }
+       ],
+       "solves": false
+      }
+     ],
+     "present": [],
+     "other": []
+    }
+   ],
+   "lead_in": [
+    {
+     "speaker": "Judge",
+     "text": "Hmm..."
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "(Larry! Why didn't you tell the truth? I can't defend you against a testimony like that!)"
+    },
+    {
+     "speaker": "Judge",
+     "text": "Incidentally, why wasn't the phone in the victim's apartment working?"
+    },
+    {
+     "speaker": "Payne",
+     "text": "Your Honor, at the time of the murder, there was a blackout in the building."
+    },
+    {
+     "speaker": "Judge",
+     "text": "Aren't phones supposed to work during a blackout?"
+    },
+    {
+     "speaker": "Payne",
+     "text": "Yes, Your Honor... However, some cordless phones do not function normally. The phone that Mr. Sahwit used was one of those. Your Honor... I have a record of the blackout, for your perusal."
+    },
+    {
+     "note": "Blackout Record added to the Court Record."
+    },
+    {
+     "speaker": "Judge",
+     "text": "Now, Mr. Wright..."
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "Yes! Er... yes, Your Honor?"
+    },
+    {
+     "speaker": "Judge",
+     "text": "You may begin your cross-examination."
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "C-Cross-examination, Your Honor?"
+    },
+    {
+     "speaker": "Mia",
+     "text": "Alright, Wright, this is it. The real deal!"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "Uh... what exactly am I supposed to do?"
+    },
+    {
+     "speaker": "Mia",
+     "text": "Why, you expose the lies in the testimony the witness just gave!"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "Lies! What?! He was lying!?"
+    },
+    {
+     "speaker": "Mia",
+     "text": "Your client is innocent, right? Then that witness must have lied in his testimony! Or is your client really... guilty?"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "!!! How do I prove he's not?"
+    },
+    {
+     "speaker": "Mia",
+     "text": "You hold the key! It's in the evidence! Compare the witness's testimony to the evidence at hand. There's bound to be a contradiction in there! First, find contradictions between the Court Record and the witness's testimony. Then, once you've found the contradicting evidence... present it and rub it in the witness's face!"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "Um... okay."
+    },
+    {
+     "speaker": "Mia",
+     "text": "Open the Court Record with [the R Button / Tab], then point out contradictions in the testimony!"
+    }
+   ],
+   "pre_testimony": [
+    {
+     "speaker": "Payne",
+     "text": "Mr. Sahwit, you sell newspaper subscriptions, is this correct?"
+    },
+    {
+     "speaker": "Sahwit",
+     "text": "Oh, oh yes! Newspapers, yes!"
+    },
+    {
+     "speaker": "Judge",
+     "text": "Mr. Sahwit, you may proceed with your testimony. Please tell the court what you saw on the day of the murder."
+    }
+   ],
+   "resolution": [
+    {
+     "speaker": "Phoenix",
+     "text": "You found the body at 1:00 PM. You're sure?"
+    },
+    {
+     "speaker": "Sahwit",
+     "text": "Yes. It was 1:00 PM, for certain."
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "Frankly, I find that hard to believe! Your statement directly contradicts the autopsy report. The autopsy notes the time of death at sometime after 4PM. There was nobody to... er... no \"body\" to find at 1:00 PM! How do you explain this three-hour gap?"
+    },
+    {
+     "speaker": "Sahwit",
+     "text": "!!! Oh, that! Oh, er..."
+    },
+    {
+     "speaker": "Payne",
+     "text": "Objection!"
+    },
+    {
+     "speaker": "Payne",
+     "text": "This is trivial! The witness merely forgot the time!"
+    },
+    {
+     "speaker": "Judge",
+     "text": "After his testimony, I find that hard to believe. Mr. Sahwit... Why were you so certain that you found the body at 1:00 PM?"
+    },
+    {
+     "speaker": "Sahwit",
+     "text": "I... er... well, I... Gee, that's a really good question!"
+    },
+    {
+     "speaker": "Mia",
+     "text": "Great job, Wright! Way to put him on the spot! That's all you have to do: point out contradictions! Lies always beget more lies! See through one, and their whole story falls apart!"
+    },
+    {
+     "speaker": "Sahwit",
+     "text": "Wait! I remember now!"
+    },
+    {
+     "speaker": "Judge",
+     "text": "Would you care to give your testimony again?"
+    }
+   ],
+   "oracle_actions": 1
+  },
+  {
+   "id": "pw1-01-02",
+   "number": 2,
+   "title": "The Time of Discovery",
+   "witnesses": [
+    "Sahwit"
+   ],
+   "in_benchmark": true,
+   "modes": [
+    "text",
+    "multimodal"
+   ],
+   "gimmicks": [],
+   "solution_kinds": [
+    "present"
+   ],
+   "solutions": [
+    {
+     "action": "present",
+     "statement": 1,
+     "item": "Blackout Record"
+    },
+    {
+     "action": "present",
+     "statement": 2,
+     "item": "Blackout Record"
+    },
+    {
+     "action": "present",
+     "statement": 3,
+     "item": "Blackout Record"
+    },
+    {
+     "action": "present",
+     "statement": 4,
+     "item": "Blackout Record"
+    },
+    {
+     "action": "present",
+     "statement": 5,
+     "item": "Blackout Record"
+    }
+   ],
+   "has_hidden_statements": false,
+   "attorney": "Phoenix",
+   "court_record": [
+    {
+     "kind": "evidence",
+     "name": "Attorney's Badge",
+     "display_name": "Attorney's Badge",
+     "description": "No one would believe I was a defense attorney if I didn't carry this.",
+     "type": "Other",
+     "version": 0,
+     "images": [
+      {
+       "file": "Attorney's badge AA Trilogy 2019.png",
+       "name": "Attorney's Badge",
+       "path": "data/images/Attorney_s_badge_AA_Trilogy_2019-48d57af1.png",
+       "kind": "object",
+       "description": "A round gold badge shaped like a flower with petal-like segments around the rim, with a set of balance scales engraved in the center.",
+       "lyrics": false
+      }
+     ],
+     "icon": "data/images/Attorney_s_badge_AA_Trilogy_2019-48d57af1.png"
+    },
+    {
+     "kind": "evidence",
+     "name": "Cindy's Autopsy Report",
+     "display_name": "Cindy's Autopsy Report",
+     "description": "Time of death: 7/31, 4PM-5PM. Cause of death: loss of blood due to blunt trauma.",
+     "type": "Reports",
+     "version": 0,
+     "images": [
+      {
+       "file": "Autopsy report.png",
+       "name": "Cindy's Autopsy Report",
+       "path": "data/images/Autopsy_report-e7b45aee.png",
+       "kind": "object",
+       "description": "A flat manila/tan envelope lying at an angle, with a flap at the top closed by a string wound around two dark button fasteners.",
+       "lyrics": false
+      }
+     ],
+     "icon": "data/images/Autopsy_report-e7b45aee.png"
+    },
+    {
+     "kind": "evidence",
+     "name": "Statue",
+     "display_name": "Statue",
+     "description": "A statue in the shape of \"The Thinker\". It's rather heavy.",
+     "type": "Weapons",
+     "version": 0,
+     "images": [
+      {
+       "file": "Thinker Statue HD.png",
+       "name": "Statue",
+       "path": "data/images/Thinker_Statue_HD-3bbc1e85.png",
+       "kind": "object",
+       "description": "A bronze statue of a seated nude man resting his chin on his hand in a thinking pose, mounted on a silver-white rectangular pedestal with a black plaque slot on the front.",
+       "lyrics": false
+      }
+     ],
+     "icon": "data/images/Thinker_Statue_HD-3bbc1e85.png"
+    },
+    {
+     "kind": "evidence",
+     "name": "Passport",
+     "display_name": "Passport",
+     "description": "The victim apparently arrived home from Paris on 7/30, the day before the murder.",
+     "type": "Evidence",
+     "version": 0,
+     "images": [
+      {
+       "file": "En Passport.png",
+       "name": "Passport",
+       "path": "data/images/En_Passport-10208018.png",
+       "kind": "object",
+       "description": "A dark navy-blue passport booklet seen at an angle, with a gold eagle emblem and gold text reading \"PASSPORT\" above and \"United States\\nof America\" below, with a small chip symbol at the bottom.",
+       "lyrics": false
+      }
+     ],
+     "icon": "data/images/En_Passport-10208018.png"
+    },
+    {
+     "kind": "evidence",
+     "name": "Blackout Record",
+     "display_name": "Blackout Record",
+     "description": "Electricity to Ms. Stone's building was out from noon to 6 PM on the day of the crime.",
+     "type": "Documents",
+     "version": 0,
+     "images": [
+      {
+       "file": "Envelope.png",
+       "name": "Blackout Record",
+       "path": "data/images/Envelope-eef10f63.png",
+       "kind": "generic_icon",
+       "description": "A plain white elongated envelope seen at an angle, with a white sheet of paper sticking out of its open top end.",
+       "lyrics": false
+      }
+     ],
+     "icon": "data/images/Envelope-eef10f63.png"
+    },
+    {
+     "kind": "profile",
+     "name": "Mia Fey",
+     "display_name": "Mia Fey",
+     "description": "Chief Attorney at Fey & Co.. My boss, and a very good defense attorney.",
+     "age": "27",
+     "gender": "Female",
+     "version": 0,
+     "images": [
+      {
+       "file": "Mia Fey (Trilogy).png",
+       "name": "Mia Fey",
+       "path": "data/images/Mia_Fey_Trilogy_-d11dda16.png",
+       "kind": "person",
+       "description": "Head portrait of a woman with long brown hair swept to one side, a gentle smile, pearl earrings, a beauty mark below her lip, and a beige scarf.",
+       "lyrics": false
+      }
+     ],
+     "icon": "data/images/Mia_Fey_Trilogy_-d11dda16.png"
+    },
+    {
+     "kind": "profile",
+     "name": "Larry Butz",
+     "display_name": "Larry Butz",
+     "description": "The defendant in this case. A likeable guy who was my friend in grade school.",
+     "age": "23",
+     "gender": "Male",
+     "version": 0,
+     "images": [
+      {
+       "file": "Larry Butz Mugshot.png",
+       "name": "Larry Butz",
+       "path": "data/images/Larry_Butz_Mugshot-4d1695b8.png",
+       "kind": "person",
+       "description": "A young man with spiky brown hair, a goatee, and a lopsided smirk, wearing an orange top.",
+       "lyrics": false
+      }
+     ],
+     "icon": "data/images/Larry_Butz_Mugshot-4d1695b8.png"
+    },
+    {
+     "kind": "profile",
+     "name": "Cindy Stone",
+     "display_name": "Cindy Stone",
+     "description": "The victim in this case. A model, she lived in an apartment by herself.",
+     "age": "22",
+     "gender": "Female",
+     "version": 0,
+     "images": [
+      {
+       "file": "Cindy Stone.png",
+       "name": "Cindy Stone",
+       "path": "data/images/Cindy_Stone-0456f870.png",
+       "kind": "person",
+       "description": "Head portrait of a young woman with long mauve-brown hair with straight bangs and curled ends, dark red lipstick and a stern expression.",
+       "lyrics": false
+      }
+     ],
+     "icon": "data/images/Cindy_Stone-0456f870.png"
+    },
+    {
+     "kind": "profile",
+     "name": "Winston Payne",
+     "display_name": "Winston Payne",
+     "description": "The prosecutor for this case. Lacks presence. Generally bad at getting his points across.",
+     "age": "52",
+     "gender": "Male",
+     "version": 0,
+     "images": [
+      {
+       "file": "Mugshot-payne.png",
+       "name": "Winston Payne",
+       "path": "data/images/Mugshot-payne-3e9635b5.png",
+       "kind": "person",
+       "description": "A middle-aged man with a receding dark hairline and a tuft at the front, wearing thick black-framed glasses with opaque white lenses and a downturned, nervous mouth. He wears a gray suit, white shirt and dark tie; white background.",
+       "lyrics": false
+      }
+     ],
+     "icon": "data/images/Mugshot-payne-3e9635b5.png"
+    },
+    {
+     "kind": "profile",
+     "name": "Frank Sahwit",
+     "display_name": "Frank Sahwit",
+     "description": "Discovered Ms. Stone's body. Newspaper salesman who saw Larry flee the scene.",
+     "age": "36",
+     "gender": "Male",
+     "version": 0,
+     "images": [
+      {
+       "file": "Frank Sahwit Mugshot.png",
+       "name": "Frank Sahwit",
+       "path": "data/images/Frank_Sahwit_Mugshot-91ec9887.png",
+       "kind": "person",
+       "description": "A smiling man with short neatly parted brown hair, eyes squeezed shut in a broad grin, rosy cheeks, and a small mole on his forehead. He wears a purple jacket over a light shirt.",
+       "lyrics": false
+      }
+     ],
+     "icon": "data/images/Frank_Sahwit_Mugshot-91ec9887.png"
+    }
+   ],
+   "testimony": [
+    {
+     "speaker": "Sahwit",
+     "text": "You see, when I found the body, I heard the time."
+    },
+    {
+     "speaker": "Sahwit",
+     "text": "There was a voice saying the time... It was probably coming from the television."
+    },
+    {
+     "speaker": "Sahwit",
+     "text": "Oh, but it was three hours off, wasn't it?"
+    },
+    {
+     "speaker": "Sahwit",
+     "text": "I guess the victim must have been watching a video of a taped program!"
+    },
+    {
+     "speaker": "Sahwit",
+     "text": "That's why I thought it was 1:00 PM!"
+    },
+    {
+     "speaker": "Sahwit",
+     "text": "Terribly sorry about the misunderstanding..."
+    }
+   ],
+   "statements": [
+    {
+     "index": 1,
+     "speaker": "Sahwit",
+     "text": "You see, when I found the body, I heard the time.",
+     "press": [
+      {
+       "label": "Press",
+       "dialogue": [
+        {
+         "speaker": "Phoenix",
+         "text": "Hold it!"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "You said \"heard\"... Not \"saw\"?"
+        },
+        {
+         "speaker": "Sahwit",
+         "text": "Yes, heard. All I saw was the body lying there... I didn't think to look at anything else, least of all my watch."
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "Hmm... Isn't that a little strange? So you're saying you \"heard\" something. But if you were so shocked by the body, you wouldn't hear anything at all!"
+        },
+        {
+         "speaker": "Payne",
+         "text": "Objection!"
+        },
+        {
+         "speaker": "Payne",
+         "text": "The witness did say he actually heard the time. It's ludicrous to suggest he \"wouldn't hear anything\"!"
+        },
+        {
+         "speaker": "Judge",
+         "text": "Hmm... I have to agree with the prosecution. Witness, continue your testimony."
+        }
+       ],
+       "solves": false
+      }
+     ],
+     "present": [
+      {
+       "label": "Present Blackout Record",
+       "dialogue": [
+        {
+         "speaker": "Phoenix",
+         "text": "Objection!"
+        },
+        {
+         "note": "Leads to: \"Hold it right there!\"",
+         "action": {
+          "type": "solve",
+          "target": "Hold it right there!"
+         }
+        }
+       ],
+       "correct": true,
+       "progress": false,
+       "items": [
+        "Blackout Record"
+       ]
+      }
+     ],
+     "other": []
+    },
+    {
+     "index": 2,
+     "speaker": "Sahwit",
+     "text": "There was a voice saying the time... It was probably coming from the television.",
+     "press": [
+      {
+       "label": "Press",
+       "dialogue": [
+        {
+         "speaker": "Phoenix",
+         "text": "Hold it!"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "Are you sure it was a television and not... a radio?"
+        },
+        {
+         "speaker": "Sahwit",
+         "text": "Well, no, I guess it might have been a radio."
+        },
+        {
+         "speaker": "Payne",
+         "text": "Incidentally, there was no radio on the premises. There was only one large television."
+        },
+        {
+         "speaker": "Mia",
+         "text": "Wright! I can't put my finger on it, but something about this seems fishy. Something about \"hearing\" the television..."
+        },
+        {
+         "speaker": "Payne",
+         "text": "The witness has testified. He heard the time."
+        }
+       ],
+       "solves": false
+      }
+     ],
+     "present": [
+      {
+       "label": "Present Blackout Record",
+       "dialogue": [
+        {
+         "speaker": "Phoenix",
+         "text": "Objection!"
+        },
+        {
+         "note": "Leads to: \"Hold it right there!\"",
+         "action": {
+          "type": "solve",
+          "target": "Hold it right there!"
+         }
+        }
+       ],
+       "correct": true,
+       "progress": false,
+       "items": [
+        "Blackout Record"
+       ]
+      }
+     ],
+     "other": []
+    },
+    {
+     "index": 3,
+     "speaker": "Sahwit",
+     "text": "Oh, but it was three hours off, wasn't it?",
+     "press": [
+      {
+       "label": "Press",
+       "dialogue": [
+        {
+         "speaker": "Phoenix",
+         "text": "Hold it!"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "How do you explain the gap!"
+        },
+        {
+         "speaker": "Judge",
+         "text": "Well, witness? Can you explain this?"
+        }
+       ],
+       "solves": false
+      }
+     ],
+     "present": [
+      {
+       "label": "Present Blackout Record",
+       "dialogue": [
+        {
+         "speaker": "Phoenix",
+         "text": "Objection!"
+        },
+        {
+         "note": "Leads to: \"Hold it right there!\"",
+         "action": {
+          "type": "solve",
+          "target": "Hold it right there!"
+         }
+        }
+       ],
+       "correct": true,
+       "progress": false,
+       "items": [
+        "Blackout Record"
+       ]
+      }
+     ],
+     "other": []
+    },
+    {
+     "index": 4,
+     "speaker": "Sahwit",
+     "text": "I guess the victim must have been watching a video of a taped program!",
+     "press": [
+      {
+       "label": "Press",
+       "dialogue": [
+        {
+         "speaker": "Phoenix",
+         "text": "Hold it!"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "A... video?"
+        },
+        {
+         "speaker": "Sahwit",
+         "text": "Yes, that would explain why the time was wrong!"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "True, true..."
+        },
+        {
+         "speaker": "Mia",
+         "text": "Wright! I think the problem lies someplace else..."
+        },
+        {
+         "speaker": "Judge",
+         "text": "We're agreed that you heard the time at the scene, then."
+        }
+       ],
+       "solves": false
+      }
+     ],
+     "present": [
+      {
+       "label": "Present Blackout Record",
+       "dialogue": [
+        {
+         "speaker": "Phoenix",
+         "text": "Objection!"
+        },
+        {
+         "note": "Leads to: \"Hold it right there!\"",
+         "action": {
+          "type": "solve",
+          "target": "Hold it right there!"
+         }
+        }
+       ],
+       "correct": true,
+       "progress": false,
+       "items": [
+        "Blackout Record"
+       ]
+      }
+     ],
+     "other": []
+    },
+    {
+     "index": 5,
+     "speaker": "Sahwit",
+     "text": "That's why I thought it was 1:00 PM!",
+     "press": [
+      {
+       "label": "Press",
+       "dialogue": [
+        {
+         "speaker": "Phoenix",
+         "text": "Hold it!"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "Are you sure the voice you heard said it was 1:00 PM?"
+        },
+        {
+         "speaker": "Sahwit",
+         "text": "Yes, I can practically hear it now. It was quite clear."
+        },
+        {
+         "speaker": "Judge",
+         "text": "Mr. Payne, has the prosecution verified this testimony?"
+        },
+        {
+         "speaker": "Payne",
+         "text": "My apologies, Your Honor. I, too, have only just learned that the witness \"heard\" the time."
+        },
+        {
+         "speaker": "Sahwit",
+         "text": "Oh, I'm really sorry. I only remembered it just now."
+        }
+       ],
+       "solves": false
+      }
+     ],
+     "present": [
+      {
+       "label": "Present Blackout Record",
+       "dialogue": [
+        {
+         "speaker": "Phoenix",
+         "text": "Objection!"
+        },
+        {
+         "note": "Leads to: \"Hold it right there!\"",
+         "action": {
+          "type": "solve",
+          "target": "Hold it right there!"
+         }
+        }
+       ],
+       "correct": true,
+       "progress": false,
+       "items": [
+        "Blackout Record"
+       ]
+      }
+     ],
+     "other": []
+    },
+    {
+     "index": 6,
+     "speaker": "Sahwit",
+     "text": "Terribly sorry about the misunderstanding...",
+     "press": [
+      {
+       "label": "Press",
+       "dialogue": [
+        {
+         "speaker": "Phoenix",
+         "text": "Hold it!"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "Well, you just watch it! (Hmm... Not much point pressing him on that one, was there?)"
+        }
+       ],
+       "solves": false
+      }
+     ],
+     "present": [],
+     "other": []
+    }
+   ],
+   "lead_in": [
+    {
+     "speaker": "Judge",
+     "text": "Hmm... I see. You heard a voice saying the time on a taped program. Mr. Wright, you may cross-examine the witness."
+    },
+    {
+     "speaker": "Mia",
+     "text": "Wright! You know what to do!"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "I've got this one."
+    }
+   ],
+   "pre_testimony": [
+    {
+     "speaker": "Phoenix",
+     "text": "You found the body at 1:00 PM. You're sure?"
+    },
+    {
+     "speaker": "Sahwit",
+     "text": "Yes. It was 1:00 PM, for certain."
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "Frankly, I find that hard to believe! Your statement directly contradicts the autopsy report. The autopsy notes the time of death at sometime after 4PM. There was nobody to... er... no \"body\" to find at 1:00 PM! How do you explain this three-hour gap?"
+    },
+    {
+     "speaker": "Sahwit",
+     "text": "!!! Oh, that! Oh, er..."
+    },
+    {
+     "speaker": "Payne",
+     "text": "Objection!"
+    },
+    {
+     "speaker": "Payne",
+     "text": "This is trivial! The witness merely forgot the time!"
+    },
+    {
+     "speaker": "Judge",
+     "text": "After his testimony, I find that hard to believe. Mr. Sahwit... Why were you so certain that you found the body at 1:00 PM?"
+    },
+    {
+     "speaker": "Sahwit",
+     "text": "I... er... well, I... Gee, that's a really good question!"
+    },
+    {
+     "speaker": "Mia",
+     "text": "Great job, Wright! Way to put him on the spot! That's all you have to do: point out contradictions! Lies always beget more lies! See through one, and their whole story falls apart!"
+    },
+    {
+     "speaker": "Sahwit",
+     "text": "Wait! I remember now!"
+    },
+    {
+     "speaker": "Judge",
+     "text": "Would you care to give your testimony again?"
+    }
+   ],
+   "resolution": [
+    {
+     "speaker": "Phoenix",
+     "text": "Hold it right there! The prosecution has said there was a blackout at the time of the discovery! And this record proves it!"
+    },
+    {
+     "speaker": "Sahwit",
+     "text": "...!"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "You couldn't have heard a television... or a video!"
+    },
+    {
+     "speaker": "Sahwit",
+     "text": "Gah!!! I... well... urk!"
+    },
+    {
+     "speaker": "Judge",
+     "text": "The defense has a point. Do you have an explanation for this, Mr. Sahwit?"
+    },
+    {
+     "speaker": "Sahwit",
+     "text": "No, I... I find it quite puzzling myself! Quite! ... Aah! W-wait! I remember now!"
+    },
+    {
+     "speaker": "Judge",
+     "text": "Mr. Sahwit? The court would prefer to hear an accurate testimony from the very beginning. These constant corrections are harming your credibility. That, and you seem rather... distraught."
+    },
+    {
+     "speaker": "Sahwit",
+     "text": "...! M-my apologies, Your Honor! It... er, it must have been the shock of finding the body!"
+    },
+    {
+     "speaker": "Judge",
+     "text": "Very well, Mr. Sahwit. Let's hear your testimony once more please."
+    }
+   ],
+   "oracle_actions": 1
+  },
+  {
+   "id": "pw1-01-03",
+   "number": 3,
+   "title": "Hearing the Time",
+   "witnesses": [
+    "Sahwit"
+   ],
+   "in_benchmark": true,
+   "modes": [
+    "text",
+    "multimodal"
+   ],
+   "gimmicks": [],
+   "solution_kinds": [
+    "present"
+   ],
+   "solutions": [
+    {
+     "action": "present",
+     "statement": 2,
+     "item": "Statue"
+    },
+    {
+     "action": "present",
+     "statement": 3,
+     "item": "Statue"
+    },
+    {
+     "action": "present",
+     "statement": 4,
+     "item": "Statue"
+    }
+   ],
+   "has_hidden_statements": false,
+   "attorney": "Phoenix",
+   "court_record": [
+    {
+     "kind": "evidence",
+     "name": "Attorney's Badge",
+     "display_name": "Attorney's Badge",
+     "description": "No one would believe I was a defense attorney if I didn't carry this.",
+     "type": "Other",
+     "version": 0,
+     "images": [
+      {
+       "file": "Attorney's badge AA Trilogy 2019.png",
+       "name": "Attorney's Badge",
+       "path": "data/images/Attorney_s_badge_AA_Trilogy_2019-48d57af1.png",
+       "kind": "object",
+       "description": "A round gold badge shaped like a flower with petal-like segments around the rim, with a set of balance scales engraved in the center.",
+       "lyrics": false
+      }
+     ],
+     "icon": "data/images/Attorney_s_badge_AA_Trilogy_2019-48d57af1.png"
+    },
+    {
+     "kind": "evidence",
+     "name": "Cindy's Autopsy Report",
+     "display_name": "Cindy's Autopsy Report",
+     "description": "Time of death: 7/31, 4PM-5PM. Cause of death: loss of blood due to blunt trauma.",
+     "type": "Reports",
+     "version": 0,
+     "images": [
+      {
+       "file": "Autopsy report.png",
+       "name": "Cindy's Autopsy Report",
+       "path": "data/images/Autopsy_report-e7b45aee.png",
+       "kind": "object",
+       "description": "A flat manila/tan envelope lying at an angle, with a flap at the top closed by a string wound around two dark button fasteners.",
+       "lyrics": false
+      }
+     ],
+     "icon": "data/images/Autopsy_report-e7b45aee.png"
+    },
+    {
+     "kind": "evidence",
+     "name": "Statue",
+     "display_name": "Statue",
+     "description": "A statue in the shape of \"The Thinker\". It's rather heavy.",
+     "type": "Weapons",
+     "version": 0,
+     "images": [
+      {
+       "file": "Thinker Statue HD.png",
+       "name": "Statue",
+       "path": "data/images/Thinker_Statue_HD-3bbc1e85.png",
+       "kind": "object",
+       "description": "A bronze statue of a seated nude man resting his chin on his hand in a thinking pose, mounted on a silver-white rectangular pedestal with a black plaque slot on the front.",
+       "lyrics": false
+      }
+     ],
+     "icon": "data/images/Thinker_Statue_HD-3bbc1e85.png"
+    },
+    {
+     "kind": "evidence",
+     "name": "Passport",
+     "display_name": "Passport",
+     "description": "The victim apparently arrived home from Paris on 7/30, the day before the murder.",
+     "type": "Evidence",
+     "version": 0,
+     "images": [
+      {
+       "file": "En Passport.png",
+       "name": "Passport",
+       "path": "data/images/En_Passport-10208018.png",
+       "kind": "object",
+       "description": "A dark navy-blue passport booklet seen at an angle, with a gold eagle emblem and gold text reading \"PASSPORT\" above and \"United States\\nof America\" below, with a small chip symbol at the bottom.",
+       "lyrics": false
+      }
+     ],
+     "icon": "data/images/En_Passport-10208018.png"
+    },
+    {
+     "kind": "evidence",
+     "name": "Blackout Record",
+     "display_name": "Blackout Record",
+     "description": "Electricity to Ms. Stone's building was out from noon to 6 PM on the day of the crime.",
+     "type": "Documents",
+     "version": 0,
+     "images": [
+      {
+       "file": "Envelope.png",
+       "name": "Blackout Record",
+       "path": "data/images/Envelope-eef10f63.png",
+       "kind": "generic_icon",
+       "description": "A plain white elongated envelope seen at an angle, with a white sheet of paper sticking out of its open top end.",
+       "lyrics": false
+      }
+     ],
+     "icon": "data/images/Envelope-eef10f63.png"
+    },
+    {
+     "kind": "profile",
+     "name": "Mia Fey",
+     "display_name": "Mia Fey",
+     "description": "Chief Attorney at Fey & Co.. My boss, and a very good defense attorney.",
+     "age": "27",
+     "gender": "Female",
+     "version": 0,
+     "images": [
+      {
+       "file": "Mia Fey (Trilogy).png",
+       "name": "Mia Fey",
+       "path": "data/images/Mia_Fey_Trilogy_-d11dda16.png",
+       "kind": "person",
+       "description": "Head portrait of a woman with long brown hair swept to one side, a gentle smile, pearl earrings, a beauty mark below her lip, and a beige scarf.",
+       "lyrics": false
+      }
+     ],
+     "icon": "data/images/Mia_Fey_Trilogy_-d11dda16.png"
+    },
+    {
+     "kind": "profile",
+     "name": "Larry Butz",
+     "display_name": "Larry Butz",
+     "description": "The defendant in this case. A likeable guy who was my friend in grade school.",
+     "age": "23",
+     "gender": "Male",
+     "version": 0,
+     "images": [
+      {
+       "file": "Larry Butz Mugshot.png",
+       "name": "Larry Butz",
+       "path": "data/images/Larry_Butz_Mugshot-4d1695b8.png",
+       "kind": "person",
+       "description": "A young man with spiky brown hair, a goatee, and a lopsided smirk, wearing an orange top.",
+       "lyrics": false
+      }
+     ],
+     "icon": "data/images/Larry_Butz_Mugshot-4d1695b8.png"
+    },
+    {
+     "kind": "profile",
+     "name": "Cindy Stone",
+     "display_name": "Cindy Stone",
+     "description": "The victim in this case. A model, she lived in an apartment by herself.",
+     "age": "22",
+     "gender": "Female",
+     "version": 0,
+     "images": [
+      {
+       "file": "Cindy Stone.png",
+       "name": "Cindy Stone",
+       "path": "data/images/Cindy_Stone-0456f870.png",
+       "kind": "person",
+       "description": "Head portrait of a young woman with long mauve-brown hair with straight bangs and curled ends, dark red lipstick and a stern expression.",
+       "lyrics": false
+      }
+     ],
+     "icon": "data/images/Cindy_Stone-0456f870.png"
+    },
+    {
+     "kind": "profile",
+     "name": "Winston Payne",
+     "display_name": "Winston Payne",
+     "description": "The prosecutor for this case. Lacks presence. Generally bad at getting his points across.",
+     "age": "52",
+     "gender": "Male",
+     "version": 0,
+     "images": [
+      {
+       "file": "Mugshot-payne.png",
+       "name": "Winston Payne",
+       "path": "data/images/Mugshot-payne-3e9635b5.png",
+       "kind": "person",
+       "description": "A middle-aged man with a receding dark hairline and a tuft at the front, wearing thick black-framed glasses with opaque white lenses and a downturned, nervous mouth. He wears a gray suit, white shirt and dark tie; white background.",
+       "lyrics": false
+      }
+     ],
+     "icon": "data/images/Mugshot-payne-3e9635b5.png"
+    },
+    {
+     "kind": "profile",
+     "name": "Frank Sahwit",
+     "display_name": "Frank Sahwit",
+     "description": "Discovered Ms. Stone's body. Newspaper salesman who saw Larry flee the scene.",
+     "age": "36",
+     "gender": "Male",
+     "version": 0,
+     "images": [
+      {
+       "file": "Frank Sahwit Mugshot.png",
+       "name": "Frank Sahwit",
+       "path": "data/images/Frank_Sahwit_Mugshot-91ec9887.png",
+       "kind": "person",
+       "description": "A smiling man with short neatly parted brown hair, eyes squeezed shut in a broad grin, rosy cheeks, and a small mole on his forehead. He wears a purple jacket over a light shirt.",
+       "lyrics": false
+      }
+     ],
+     "icon": "data/images/Frank_Sahwit_Mugshot-91ec9887.png"
+    }
+   ],
+   "testimony": [
+    {
+     "speaker": "Sahwit",
+     "text": "Actually, I didn't \"hear\" the time... I \"saw\" it!"
+    },
+    {
+     "speaker": "Sahwit",
+     "text": "There was a table clock in the apartment, wasn't there!"
+    },
+    {
+     "speaker": "Sahwit",
+     "text": "Yeah, the murder weapon! The killer used it to hit the victim!"
+    },
+    {
+     "speaker": "Sahwit",
+     "text": "That must have been what I saw."
+    }
+   ],
+   "statements": [
+    {
+     "index": 1,
+     "speaker": "Sahwit",
+     "text": "Actually, I didn't \"hear\" the time... I \"saw\" it!",
+     "press": [
+      {
+       "label": "Press",
+       "dialogue": [
+        {
+         "speaker": "Phoenix",
+         "text": "Hold it!"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "That strikes me as a very suspicious mistake."
+        },
+        {
+         "speaker": "Sahwit",
+         "text": "Yes, I can see how you'd be a little doubtful... I'm really sorry. I only just remembered that table clock!"
+        },
+        {
+         "speaker": "Judge",
+         "text": "A \"table clock\"?"
+        }
+       ],
+       "solves": false
+      }
+     ],
+     "present": [],
+     "other": []
+    },
+    {
+     "index": 2,
+     "speaker": "Sahwit",
+     "text": "There was a table clock in the apartment, wasn't there!",
+     "press": [
+      {
+       "label": "Press",
+       "dialogue": [
+        {
+         "speaker": "Phoenix",
+         "text": "Hold it!"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "A \"table clock\"? Was there a clock at the scene?"
+        },
+        {
+         "speaker": "Judge",
+         "text": "This is the first I've heard of it!"
+        }
+       ],
+       "solves": false
+      }
+     ],
+     "present": [
+      {
+       "label": "Present Statue",
+       "dialogue": [
+        {
+         "speaker": "Phoenix",
+         "text": "Objection!"
+        },
+        {
+         "note": "Leads to: \"Wait just a moment!\"",
+         "action": {
+          "type": "solve",
+          "target": "Wait just a moment!"
+         }
+        }
+       ],
+       "correct": true,
+       "progress": false,
+       "items": [
+        "Statue"
+       ]
+      }
+     ],
+     "other": []
+    },
+    {
+     "index": 3,
+     "speaker": "Sahwit",
+     "text": "Yeah, the murder weapon! The killer used it to hit the victim!",
+     "press": [
+      {
+       "label": "Press",
+       "dialogue": [
+        {
+         "speaker": "Phoenix",
+         "text": "Hold it!"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "The... murder weapon?"
+        },
+        {
+         "speaker": "Sahwit",
+         "text": "Yes, the table clock that was used as a weapon! That's what I just said. Did you doze off in the middle of my testimony or something?"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "(Something's fishy here...)"
+        }
+       ],
+       "solves": false
+      }
+     ],
+     "present": [
+      {
+       "label": "Present Statue",
+       "dialogue": [
+        {
+         "speaker": "Phoenix",
+         "text": "Objection!"
+        },
+        {
+         "note": "Leads to: \"Wait just a moment!\"",
+         "action": {
+          "type": "solve",
+          "target": "Wait just a moment!"
+         }
+        }
+       ],
+       "correct": true,
+       "progress": false,
+       "items": [
+        "Statue"
+       ]
+      }
+     ],
+     "other": []
+    },
+    {
+     "index": 4,
+     "speaker": "Sahwit",
+     "text": "That must have been what I saw.",
+     "press": [
+      {
+       "label": "Press",
+       "dialogue": [
+        {
+         "speaker": "Phoenix",
+         "text": "Hold it!"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "Why didn't you tell us that in the first place?"
+        },
+        {
+         "speaker": "Sahwit",
+         "text": "I guess it just slipped my mind! I'm not really sure how it happened myself..."
+        },
+        {
+         "speaker": "Payne",
+         "text": "The witness says he saw the table clock. End of story."
+        }
+       ],
+       "solves": false
+      }
+     ],
+     "present": [
+      {
+       "label": "Present Statue",
+       "dialogue": [
+        {
+         "speaker": "Phoenix",
+         "text": "Objection!"
+        },
+        {
+         "note": "Leads to: \"Wait just a moment!\"",
+         "action": {
+          "type": "solve",
+          "target": "Wait just a moment!"
+         }
+        }
+       ],
+       "correct": true,
+       "progress": false,
+       "items": [
+        "Statue"
+       ]
+      }
+     ],
+     "other": []
+    }
+   ],
+   "lead_in": [
+    {
+     "speaker": "Judge",
+     "text": "You saw a clock? I guess that would explain it. The defense may cross-examine the witness."
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "Gladly."
+    }
+   ],
+   "pre_testimony": [
+    {
+     "speaker": "Phoenix",
+     "text": "Hold it right there! The prosecution has said there was a blackout at the time of the discovery! And this record proves it!"
+    },
+    {
+     "speaker": "Sahwit",
+     "text": "...!"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "You couldn't have heard a television... or a video!"
+    },
+    {
+     "speaker": "Sahwit",
+     "text": "Gah!!! I... well... urk!"
+    },
+    {
+     "speaker": "Judge",
+     "text": "The defense has a point. Do you have an explanation for this, Mr. Sahwit?"
+    },
+    {
+     "speaker": "Sahwit",
+     "text": "No, I... I find it quite puzzling myself! Quite! ... Aah! W-wait! I remember now!"
+    },
+    {
+     "speaker": "Judge",
+     "text": "Mr. Sahwit? The court would prefer to hear an accurate testimony from the very beginning. These constant corrections are harming your credibility. That, and you seem rather... distraught."
+    },
+    {
+     "speaker": "Sahwit",
+     "text": "...! M-my apologies, Your Honor! It... er, it must have been the shock of finding the body!"
+    },
+    {
+     "speaker": "Judge",
+     "text": "Very well, Mr. Sahwit. Let's hear your testimony once more please."
+    }
+   ],
+   "resolution": [
+    {
+     "speaker": "Phoenix",
+     "text": "Wait just a moment! The murder weapon wasn't a clock. It was this statue! Now how is this supposed to be a clock?"
+    },
+    {
+     "speaker": "Sahwit",
+     "text": "Whaa!? Y-you with your \"objections,\" and your \"evidence\"... Just who do you think you are!?"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "Just answer the question, Mr. Sahwit."
+    },
+    {
+     "speaker": "Sahwit",
+     "text": "Hey, I... I saw it there, okay! That's a clock!"
+    },
+    {
+     "speaker": "Payne",
+     "text": "Your Honor! If I may..."
+    },
+    {
+     "speaker": "Judge",
+     "text": "Yes, Mr. Payne?"
+    },
+    {
+     "speaker": "Payne",
+     "text": "As the witness stated, this statue is indeed a clock. The neck is a switch. You just tilt it, and it says the time out loud. As it doesn't look like a clock, I submitted it as a statue. My apologies."
+    },
+    {
+     "speaker": "Judge",
+     "text": "I see. So the murder weapon was a table clock after all. Well, Mr. Wright? It appears that the witness's testimony was correct. This is a clock. Do you have any problems with his testimony now?"
+    },
+    {
+     "choices": [
+      {
+       "label": "No",
+       "dialogue": [
+        {
+         "speaker": "Phoenix",
+         "text": "I guess not. There was a clock on the scene, so, no problem."
+        },
+        {
+         "speaker": "Mia",
+         "text": "Wright! Are you out of your mind!? That clock doesn't look like a clock at all! The witness couldn't have possibly known it was a clock just by seeing it! He said himself, he never entered the apartment! It was in his testimony!"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "Hey! You're right!"
+        },
+        {
+         "speaker": "Judge",
+         "text": "Is something the matter? Does the defense have anything to add?"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "Yes... Yes I do!"
+        },
+        {
+         "note": "Leads to: \"The only way he could have known the weapon was a clock is to hold it in his hand.\""
+        }
+       ]
+      },
+      {
+       "label": "Yes",
+       "dialogue": [
+        {
+         "speaker": "Phoenix",
+         "text": "Your Honor, there is a gaping hole in the witness's testimony!"
+        },
+        {
+         "note": "Leads to: \"The only way he could have known the weapon was a clock is to hold it in his hand.\""
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "The only way he could have known the weapon was a clock is to hold it in his hand. Yet the witness testified that he never entered the apartment! Clearly, a contradiction!"
+    },
+    {
+     "speaker": "Judge",
+     "text": "Hmm... indeed!"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "The witness knew it was a clock, because he..."
+    },
+    {
+     "choices": [
+      {
+       "label": "Went into the apartment",
+       "dialogue": [
+        {
+         "note": "Leads to: \"You're lying!\""
+        }
+       ]
+      },
+      {
+       "label": "Knew the victim",
+       "dialogue": [
+        {
+         "speaker": "Phoenix",
+         "text": "Tell me, isn't it true that you knew the victim? In fact, you were one of her \"sugar daddies\"! Be frank with us, Mr. Sahwit!"
+        },
+        {
+         "speaker": "Sahwit",
+         "text": "Hmph. \"Frank\"? I'm always \"Frank\"!"
+        },
+        {
+         "speaker": "Payne",
+         "text": "Your Honor. We have complete records of the victim's relationships. Mr. Frank Sahwit does not appear anywhere."
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "Huh? Oh, really?"
+        },
+        {
+         "speaker": "Judge",
+         "text": "Please, Mr. Wright... Is \"Huh?\" the best response you can muster up? Try to refrain from making off-the-cuff accusations in the future."
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "Y-yes, Your Honor. Let me think this over."
+        },
+        {
+         "note": "Leads back to: \"The witness knew it was a clock, because he...\""
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "You're lying! You were inside the apartment on the day of the murder!"
+    },
+    {
+     "speaker": "Sahwit",
+     "text": "Oh yeah? Prove it! Prove I went in there!"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "I'll do better than that! I can prove you were the one who killed her! You struck her with the clock, and the shock of the blow triggered the clock's voice! That was the sound you heard!"
+    },
+    {
+     "speaker": "Judge",
+     "text": "Order in the court! Intriguing. Please continue, Mr. Wright."
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "Yes, Your Honor. Mr. Sahwit. The sound must have left quite an impression on you. Understandable, since the murder weapon spoke just as you hit the victim! That voice was burned into your mind. That's why you were so certain about the time!"
+    },
+    {
+     "speaker": "Payne",
+     "text": "Objection!"
+    },
+    {
+     "speaker": "Payne",
+     "text": "W-w-what's the meaning of this? This is all baseless conjecture!"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "Baseless...? Just look at the witness's face!"
+    },
+    {
+     "speaker": "Sahwit",
+     "text": "Ngh... grrrah!"
+    },
+    {
+     "speaker": "Judge",
+     "text": "Would the witness care to elaborate? Did you strike the victim with the clock?"
+    },
+    {
+     "speaker": "Sahwit",
+     "text": "I... I...! That... that day... I... I never! Look... I... the clock... I heard, no! I mean, I saw...Saw... nggg! Gwaaaaaaaaaaaaah! Shutupshutupshutup! I hate you! I-it was him, I tell you! I saw him! H-he killed her and he should burn! Burn! Give him death!"
+    },
+    {
+     "speaker": "Judge",
+     "text": "Order! Order in the court I say!"
+    },
+    {
+     "speaker": "Payne",
+     "text": "Your Honor, a-a moment please! There isn't a shred of evidence supporting the defense's claims!"
+    },
+    {
+     "speaker": "Judge",
+     "text": "Mr. Wright!"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "Your Honor?"
+    },
+    {
+     "speaker": "Judge",
+     "text": "You claim the sound the witness heard came from the clock... Do you have any evidence?"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "(The whole case is riding on this! I'd better think it through carefully!) Y-Your Honor. The sound Mr. Sahwit heard was definitely this clock. A fact which is clear if you simply..."
+    },
+    {
+     "choices": [
+      {
+       "label": "Examine the clock's batteries",
+       "dialogue": [
+        {
+         "speaker": "Phoenix",
+         "text": "All you have to do is examine the batteries!"
+        },
+        {
+         "speaker": "Judge",
+         "text": "Hmm... The batteries are... in the right way. The clock seems to be working fine. What exactly did you mean, Mr. Wright?"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "That the clock was working fine!"
+        },
+        {
+         "speaker": "Payne",
+         "text": "Yes, and...?"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "... Umm, I'm sorry, I think I got confused back there with all those testimonies."
+        },
+        {
+         "speaker": "Judge",
+         "text": "Mr. Wright! I expect more from a lawyer in this court. Even if it is your first day. I'm afraid I have to penalize you! Try to think things through more carefully."
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "Y-yes, Your Honor! A-as I was saying...!"
+        },
+        {
+         "note": "Leads back to: \"The whole case is riding on this! I'd better think it through carefully!\""
+        }
+       ]
+      },
+      {
+       "label": "Ask the neighbors",
+       "dialogue": [
+        {
+         "speaker": "Phoenix",
+         "text": "All you have to do is talk to the victim's neighbors!"
+        },
+        {
+         "speaker": "Judge",
+         "text": "Talk to the neighbors...?"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "I'm sure one of them heard the clock tell the time when the incident occurred!"
+        },
+        {
+         "speaker": "Judge",
+         "text": "I see... Does the prosecution have anything to say, Mr. Payne?"
+        },
+        {
+         "speaker": "Payne",
+         "text": "We have already made all the necessary inquiries. Everyone living near the victim's apartment was out at the time of the murder. Furthermore, even if a neighbor had heard the clock, that would not prove that Mr. Sahwit had heard anything."
+        },
+        {
+         "speaker": "Judge",
+         "text": "Hmm... That is true. I believe you may be wrong, Mr. Wright. You'll receive a penalty for that, unfortunately."
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "I-I'm sorry, Your Honor! Let me think about it again!"
+        },
+        {
+         "note": "Leads back to: \"The whole case is riding on this! I'd better think it through carefully!\""
+        }
+       ]
+      },
+      {
+       "label": "Try sounding the clock",
+       "dialogue": [
+        {
+         "note": "Leads to: \"Let's sound the clock now, here in this court.\""
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "Let's sound the clock now, here in this court. Your Honor, may I have the clock? I ask the court to listen very carefully..."
+    },
+    {
+     "note": "Alarm Clock:"
+    },
+    {
+     "note": "...*beep*... [I think it's 8:25.]"
+    },
+    {
+     "speaker": "Judge",
+     "text": "That certainly is a strange way to announce the time."
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "Well, he is \"The Thinker,\" after all."
+    },
+    {
+     "speaker": "Judge",
+     "text": "So, we've heard the clock. What are your conclusions, Mr. Wright?"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "Mr. Payne... can you tell me what time it is now?"
+    },
+    {
+     "speaker": "Payne",
+     "text": "It's 11:25... Ack!"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "As you can see, this clock is exactly three hours slow! Precisely the discrepancy between what Mr. Sahwit heard and the actual time of death! So, Mr. Sahwit... Try to talk your way out of this one!"
+    },
+    {
+     "speaker": "Sahwit",
+     "text": "... ...Hah! Hah hah! You forgot one thing!"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "(Uh oh... What's he talking about now...?)"
+    },
+    {
+     "speaker": "Sahwit",
+     "text": "While it may seem like that clock IS running three hours slow... It proves nothing! How do you know it was running three hours slow on the day of the murder!? If you can't prove that, you don't have a case!"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "...! (He's right! How am I going to prove that!? Dammit! I was so close!)"
+    },
+    {
+     "speaker": "Judge",
+     "text": "Mr. Wright? It seems you lack the critical evidence to support your claim."
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "...! Yes, Your Honor."
+    },
+    {
+     "speaker": "Judge",
+     "text": "This means I cannot let you indict the witness. Unfortunately... This ends the cross-examination of Mr. Frank Sahwit."
+    },
+    {
+     "speaker": "Sahwit",
+     "text": "I come all the way down here to testify, and look what happens! You treat me like a criminal! A criminal! You lawyers are all slime!"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "(Grr! I almost had him! Sorry, Larry... I failed you. There's nothing I can do about it now...)"
+    },
+    {
+     "speaker": "Mia",
+     "text": "Not so fast, Mr. Sahwit!"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "Mia! I mean, Chief!"
+    },
+    {
+     "speaker": "Mia",
+     "text": "Listen up, Wright! Don't throw this one away, not like this! Think!"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "But, Chief, it's over. I can't prove the clock was slow the day of the murder! Nobody can prove that!"
+    },
+    {
+     "speaker": "Mia",
+     "text": "Um... well, yes. But that doesn't mean you can't still win! Try thinking out of the box! Don't waste time doubting the facts. Assume the clock was three hours slow and... Think through it! Ask yourself, \"Why was the clock three hours slow?\" Figure out the reason, and you'll have your proof! Right, Wright? Can you think of a reason as to why the clock would be three hours slow?"
+    },
+    {
+     "choices": [
+      {
+       "label": "Yes",
+       "dialogue": [
+        {
+         "speaker": "Phoenix",
+         "text": "... Wait! Maybe I can prove it!"
+        },
+        {
+         "speaker": "Mia",
+         "text": "You must have evidence somewhere that can prove it, Wright! Find it and let them have it!"
+        },
+        {
+         "speaker": "Judge",
+         "text": "Well, Mr. Wright? You say the clock was already running slow on the day of the murder... Have you found evidence to support this claim?"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "Of course. There is a piece of evidence in the Court Record that can prove my claim beyond a doubt!"
+        },
+        {
+         "speaker": "Sahwit",
+         "text": "Hah! Tough words! Let's see you pull this one off!"
+        },
+        {
+         "note": "Leads to: \"Let's see this evidence that proves why the clock was running slow!\""
+        }
+       ]
+      },
+      {
+       "label": "No",
+       "dialogue": [
+        {
+         "speaker": "Phoenix",
+         "text": "H-how am I supposed to know that!?"
+        },
+        {
+         "speaker": "Mia",
+         "text": "I know you can figure it out! There must be some evidence in the Court Record... Something that can show why that clock was three hours slow! Find it, and he won't have a foot to stand on!"
+        },
+        {
+         "speaker": "Judge",
+         "text": "Mr. Wright?"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "Y-y-yes, Your Honor!"
+        },
+        {
+         "speaker": "Judge",
+         "text": "You say the clock was already running slow on the day of the murder... Do you have evidence to prove this?"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "(This is it... All or nothing!) Yes, Your Honor. I believe I have the evidence that can prove my claim!"
+        },
+        {
+         "speaker": "Sahwit",
+         "text": "Hah hah! I'd like to see THAT!"
+        },
+        {
+         "note": "Leads to: \"Let's see this evidence that proves why the clock was running slow!\""
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "Judge",
+     "text": "Let's see this evidence that proves why the clock was running slow!"
+    },
+    {
+     "choices": [
+      {
+       "label": "Present Passport",
+       "dialogue": [
+        {
+         "speaker": "Phoenix",
+         "text": "Take that!"
+        },
+        {
+         "note": "Leads to: \"The victim had just returned home from abroad the day before the murder.\""
+        }
+       ]
+      },
+      {
+       "label": "Present anything else",
+       "dialogue": [
+        {
+         "speaker": "Phoenix",
+         "text": "Take that!"
+        },
+        {
+         "speaker": "Judge",
+         "text": "Um, excuse me. This proves your claim... how? I can't see what that evidence has to do with the clock."
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "(D'oh! That wasn't it!) One more chance... Give me just one more chance!"
+        },
+        {
+         "speaker": "Judge",
+         "text": "Alright, Mr. Wright, but time is not on your side. Be quick about it."
+        },
+        {
+         "note": "Leads back to: \"Let's see this evidence that proves why the clock was running slow!\""
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "The victim had just returned home from abroad the day before the murder. As we all know, the time difference between here and Paris is nine hours! When it's 4:00 PM here, it's 1:00 AM the next day there. The clock wasn't three hours slow, it was nine hours fast! The victim hadn't reset her clock since returning home! That's why the time you heard when you struck her dead in her apartment was wrong! Proof enough for you, Mr. Sahwit? Or should I say... Mr. Did It!"
+    },
+    {
+     "speaker": "Sahwit",
+     "text": "Ngh! ...!"
+    },
+    {
+     "speaker": "Judge",
+     "text": "O-order! Order, I say!"
+    }
+   ],
+   "oracle_actions": 1
+  }
+ ]
+}

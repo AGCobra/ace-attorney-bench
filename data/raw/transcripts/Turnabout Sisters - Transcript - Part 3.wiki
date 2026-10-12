@@ -1,0 +1,3381 @@
+{{CaseTab2|Turnabout Sisters}}
+[[File:Case2art.png|thumb|200px|center]]
+
+
+{{Transcript Tab|Turnabout Sisters}}
+
+<center>{{Color|green|September 7, 3:11 PM<br>Detention Center<br>Visitor's Room}}</center>
+
+
+April:<br>
+Well hello! I didn't expect anyone to visit me in such a dank place as this... It's really quite... moving. Not! You stinking lawyer! I hope you die! Have you come to laugh? Yes, laugh at the fallen Miss May!
+
+Phoenix:<br>
+No, not really, there's something I wanted to ask.
+
+April:<br>
+Unfortunately, there is nothing I want to BE asked. Haven't you done enough questioning, you...! Spiky-head!
+
+Phoenix:<br>
+{{Color|#0070C0|(Here we go again...)}} Please, you're scaring the security guard.
+
+April:<br>
+... So? What is it you wish to ask of me, then? Hmm?
+
+Phoenix:<br>
+{{Color|#0070C0|(For starters, how did you get to be so totally whacked!?)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Security camera
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Smile for the camera...
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Security guard
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+This guard monitors the visitor's room. He hasn't moved an inch. A real pro, this guy. Or maybe he just doesn't get to see a lot of women like Miss May in here.
+}}
+{{Boxes end}}
+
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = That "man"
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+About the man who stayed with you in your hotel room...
+
+April:<br>
+...
+
+Phoenix:<br>
+Can you tell me about him? Where is he? C'mon...
+
+April:<br>
+No way, Jose.
+
+Phoenix:<br>
+{{Color|#0070C0|(Hmm... maybe if I had something to get her to talk...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The wiretap
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Why did you place a wiretap on Mia's phone?
+
+April:<br>
+Aww, when you say it like that it sounds so... cold. So criminal!
+
+Phoenix:<br>
+Um... tapping people's phones is a crime, Miss May.
+
+April:<br>
+Oh, and I suppose you learned that in Lawyer School, hmm? Creep!
+
+Phoenix:<br>
+{{Color|#0070C0|(This woman is impossible to talk to...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Your attitude
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Say... Why are you so... angry? I mean, you don't look like a bad person...
+
+April:<br>
+Ooh, that does it! Bottom-feeding, scum-sucking lawyer!
+
+Phoenix:<br>
+B-bottom...? {{Color|#0070C0|(I can't tell, does she have a thing against lawyers... or just against me?)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Anything
+}}
+
+{{NavBox row
+|
+|
+April:<br>
+Hey, guess what. Actually, I, um, really hate your guts. So get lost. Because, well, I'm not cooperating.
+
+Phoenix:<br>
+{{Color|#0070C0|(Thanks, I noticed.)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+<center>{{Color|green|September 7<br>Fey & Co. Law Offices}}</center>
+
+
+Phoenix:<br>
+Looks like forensics is taking the day off today. Detective Gumshoe's nowhere in sight. The police really gave this place a working over. I doubt there are any valuable clues left. Suppose it can't hurt to take a look around, though.
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Bookshelf
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+You couldn't cram more legal books in here, even if you wanted to. All the cases that the chief worked on are filed here. Hmm. Are some of the files missing...? Nah, I'm imagining things.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+<center>{{Color|green|September 7<br>Grossberg Law Offices}}</center>
+
+
+Phoenix:<br>
+{{Color|#0070C0|(Huh. Looks like Grossberg is out today... again. Maybe he's avoiding me for some reason?)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Photos on desk
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+What's this? Old photos? There are two lying here. Something's been written in pencil on the backs. "DL-6 Incident - Exhibit A," "DL-6 Incident - Exhibit B"... Let's take a look at these...
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = "DL-6 Incident - Exhibit A"
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+... I'm sure I've seen this person somewhere... Perhaps I'll borrow this photo. I'm sure no one will miss just one little photo. And it might be a valuable clue... I'll take it for now.
+
+{{Color|#0070C0|Photograph quietly added to the Court Record.}}
+
+''Leads back to examination''
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = "DL-6 Incident - Exhibit B"
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Why would Grossberg have a picture of this man...? This might be a valuable clue... I'll take it for now. I'm just borrowing it. I'll return it later.
+
+{{Color|#0070C0|Photograph quietly added to the Court Record.}}
+
+''Leads back to examination''
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Leave them alone
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+I don't need it now, whatever it is. If I ever run out of clues, I'll know where to find these. {{Color|#0070C0|(Although I can't be sure the photos will still be here then...)}}
+
+''Leads back to examination''
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Photos on desk (after one has been added to the Court Record)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+A photo lies on the desk. Maybe I should switch it with the one I took?
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Swap photos
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+I think I'll swap them...
+
+{{Color|#0070C0|Photograph added to the Court Record.}}
+
+''Leads back to examination''
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Leave it alone
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+No, on second thought, I'd better not.
+
+''Leads back to examination''
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Vacant wall
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Wait a second... Wasn't there a giant painting hanging on that wall...? Yeah... yeah, it was a painting of...
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Sunflowers
+}}
+
+{{NavBox row
+|
+|
+''Leads to:''<br>
+"Wasn't it? It wasn't a very memorable painting, anyhow."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Marvin Grossberg
+}}
+
+{{NavBox row
+|
+|
+''Leads to:''<br>
+"Wasn't it? It wasn't a very memorable painting, anyhow."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Fishermen
+}}
+
+{{NavBox row
+|
+|
+''Leads to:''<br>
+"Wasn't it? It wasn't a very memorable painting, anyhow."
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+Wasn't it? It wasn't a very memorable painting, anyhow.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+''Detention Center (after visiting Grossberg Law Offices)''
+
+April:<br>
+YOU AGAIN!? Can't you take a hint and stay gone?
+
+Phoenix:<br>
+Hey, the only reason I'm back here is because YOU won't talk to me!
+
+April:<br>
+Oh, so it's MY fault now? You don't just have spiky hair, you also have a spiky heart.
+
+Phoenix:<br>
+{{Color|#0070C0|(That does it. When this case is done I'm shaving my head.)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = That "man"
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+About the man who stayed with you in your hotel room... Can you tell me about him? Where is he?
+
+April:<br>
+I'm not telling!
+
+Phoenix:<br>
+Look, he's being accused of murder! I don't think you want to be protecting him.
+
+April:<br>
+Hmm. Would you have sold out the late Ms. Fey to the cops?
+
+Phoenix:<br>
+No.
+
+April:<br>
+See?
+
+Phoenix:<br>
+{{Color|#0070C0|(Damn! Hmm... maybe if I had something to get her to talk...)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Photograph (DL-6 Incident - Exhibit A)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Any thoughts about this photograph?
+
+April:<br>
+... Who's that? Your mother?
+
+Phoenix:<br>
+{{Color|#0070C0|(... *sigh* Looks like I've just been wasting my time.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Photograph (DL-6 Incident - Exhibit B)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Have a look at this.
+
+April:<br>
+Look, I've said several times, I'm not telling you... ! Where did you...?
+
+Phoenix:<br>
+{{Color|#0070C0|(Ah hah! A reaction!)}} This is him, isn't it?
+
+April:<br>
+What? Who? When? Why...?
+
+Phoenix:<br>
+It IS him. This is the man who stayed in your hotel room the night of the murder!
+
+April:<br>
+No! No, that's not right.
+
+Phoenix:<br>
+{{Color|#0070C0|(Nice try, Miss Cooperative.)}}
+
+April:<br>
+D-do you have proof that was him? Hmm? Y-yeah! Proof! Show me proof!
+
+Phoenix:<br>
+{{Color|#0070C0|(I'm so close!)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+<center>{{Color|green|September 7<br>Gatewater Hotel<br>Room 303}}</center>
+
+
+Bellboy:<br>
+Ah, welcome, sir! Quite the performance today, if I dare say so myself.
+
+Phoenix:<br>
+Oh, um, thanks. Sorry for putting you on the spot like that.
+
+Bellboy:<br>
+No, no, not at all, sir! Your efforts today can only help the Gatewater's "rep," as they say.
+
+Phoenix:<br>
+Huh? "Rep"?
+
+Bellboy:<br>
+Yes! Our reputation will swell as the hotel where the murderer used a wiretap! We can charge a premium for the room, of course. It will be great for business, sir!
+
+Phoenix:<br>
+Whoa, whoa! Miss May hasn't been charged with murder.
+
+Bellboy:<br>
+I, too, will become famous! "The Bellboy who brought the murderer ice coffee"...!
+
+Phoenix:<br>
+{{Color|#0070C0|(Why do I feel like we're both stuck in the same bad dream...)}}
+
+Bellboy:<br>
+So! You are our honored guest. Please let me know if there is anything I can bring you!
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Flowers
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+A vase, as expected. I'm not good with flower names, except maybe tulips and sunflowers.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Open drawer
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Huh? There's still a screwdriver stuck in that drawer!
+
+Bellboy:<br>
+Ah, please leave that as it is, sir. That's the "Drawer of Terror, Hiding Place of the Murderer's Wiretap." It's set to become one of the most popular attractions here.
+
+Phoenix:<br>
+{{Color|#0070C0|(This guy's serious! I don't believe it...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Table
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+A bottle and two glasses rest on the table. Why hasn't he cleaned these up by now?
+
+Bellboy:<br>
+Ah, I beg your pardon, sir, but if you could please refrain from touching those... It's part of the decor. I call it: "The last drink... before murder!" We'll be famous! The talk of the hotel industry!
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Window
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Nice weather again today. I can see the Fey & Co. Law Offices, of course.
+
+Bellboy:<br>
+Ah, yes. We plan to install a telescope in that window, of course. Just $5.00 will earn you three minutes of a "view to a kill"!
+
+Phoenix:<br>
+...
+
+Bellboy:<br>
+J-just kidding, sir. Oh hoh hoh hoh!
+
+Phoenix:<br>
+{{Color|#0070C0|(By that look in his eyes I'd say he was more than serious...)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Miss May
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+About Miss May...
+
+Bellboy:<br>
+Oh, her? Sir, not to boast but I knew the moment I saw her... "She'd do it!" I said!
+
+Phoenix:<br>
+{{Color|#0070C0|(Do WHAT!? I'm starting to think the most suspicious person here is this guy!)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The man with May
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+I wanted to ask you about the man who was with Miss May...?
+
+Bellboy:<br>
+Ah, yes... He struck me as a real "Lady Killer," if you'll pardon the expression. I knew it from the moment I saw him, sir. He and I are of the same ilk. We both carry the scent of... danger.
+
+Phoenix:<br>
+{{Color|#0070C0|(There we are in total agreement, Mr. Psycho Bellboy.)}}
+
+Bellboy:<br>
+If you had a photo of that man, I'm quite sure I could identify him.
+
+Phoenix:<br>
+{{Color|#0070C0|(A photo. Hmm...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The hotel
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Could you tell me about this hotel?
+
+Bellboy:<br>
+Absolutely! And on that subject, I have an excellent idea, sir! Currently, this hotel is known as the "Gatewater." I propose that we add a subtitle!
+
+Phoenix:<br>
+A subtitle!?
+
+Bellboy:<br>
+<center>The Gatewater Hotel {{Color|#E16935|-- Murder Manor --}}</center>
+Well? What do you think?
+
+Phoenix:<br>
+Um... sounds great! {{Color|#0070C0|(Whatever floats your tea set...)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Photograph (DL-6 Incident - Exhibit A)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+What about this photo?
+
+Bellboy:<br>
+Well, it's a fine photo, sir. However, the person Miss May was accompanied by was, well, a man.
+
+Phoenix:<br>
+{{Color|#0070C0|(Oh... yeah. Right.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Photograph (DL-6 Incident - Exhibit B)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Take a look at this photo.
+
+Bellboy:<br>
+... That's him, Detective.
+
+Phoenix:<br>
+Um... I'm the lawyer.
+
+Bellboy:<br>
+Oh, I know that! I just wanted to say "Detective" once. You know how it is.
+
+Phoenix:<br>
+{{Color|#0070C0|(No. No I don't.)}}
+
+Bellboy:<br>
+Without a doubt, that is the man who checked in with Miss April May. How about I write an affidavit swearing that that's him!
+
+Phoenix:<br>
+An affidavit? {{Color|#0070C0|(This guy is way too excited about this...)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Have him write it
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Well, sure. Why not?
+
+Bellboy:<br>
+Yes! I've always wanted to write an affidavit, sir. {{tt|From hence forth I will be known as "The Bellboy who swore the affidavit"!|Changed from [From hence forth I will be known as the 'bellboy who swore the affidavit'!] in the original release}}
+
+Phoenix:<br>
+Just hurry up and write it.
+
+{{Color|#0070C0|Bellboy's Affidavit added to the Court Record.}}
+
+Phoenix:<br>
+{{Color|#0070C0|(Not even Miss May can play dumb to this!)}}
+
+''Leads back to Court Record''
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Turn him down
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Well thanks, but I don't think that will be necessary.
+
+Bellboy:<br>
+Oh? Oh, I see. Well later then, if you need it.
+
+''Leads back to Court Record''
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Photograph (DL-6 Incident - Exhibit B) (after Bellboy's Affidavit is added to the Court Record)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Sorry to press the matter, but are you sure this is him?
+
+Bellboy:<br>
+I, too, am sorry to press the matter, but that is him, Detective!
+
+Phoenix:<br>
+Umm... thanks.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Bellboy's Affidavit
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Thanks for this.
+
+Bellboy:<br>
+No no no, not at all, sir! I hope you'll use it to take that Miss May down hard, sir! Hard!
+
+Phoenix:<br>
+{{Color|#0070C0|(Why do I sense an unhealthy level of excitement behind that unchanging smile? His tea set is rattling!)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Anything else
+}}
+
+{{NavBox row
+|
+|
+Bellboy:<br>
+I'm sorry... All I could think about during the trial was the hotel... I wasn't paying much attention to the evidence.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+''Grossberg Law Offices (after Bellboy's Affidavit is added to the Court Record)''
+
+Phoenix:<br>
+{{Color|#0070C0|(*sigh* He's out again? Huh? No more photos on the desk...)}}
+
+-----
+
+''Detention Center''
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Bellboy's Affidavit
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Could you have a look at this?
+
+April:<br>
+What's that?
+
+Phoenix:<br>
+{{tt|The bellboy's affidavit! It tells us everything he saw.|Changed from [The bellboy's affidavit! He told us everything he saw.] in the original release}} {{tt|Such as the man you checked in with.|Changed from [He told us about the man you checked in with.] in the original release}} {{tt|Who was most definitely this guy.|Changed from [He told us who he was.] in the original release}}
+
+April:<br>
+...!
+
+Phoenix:<br>
+{{Color|#0070C0|(Now I'm getting somewhere!)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Ease her fears
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+{{Color|#0070C0|(Okay, okay... she's vulnerable now. I should be gentle.)}} Miss May... It would be easy for me to hand this affidavit to the police.
+
+April:<br>
+...
+
+Phoenix:<br>
+If they get involved, wouldn't your boss be even more... er... inconvenienced? All I want to do is have a little chat with him. You won't tell me?
+
+April:<br>
+... Is that all you have to say?
+
+Phoenix:<br>
+Yes.
+
+April:<br>
+If it's so easy for you to "get the police involved," then why don't you? Somehow I think you're not up to it, hmm?
+
+Phoenix:<br>
+{{Color|#0070C0|(Show them a little kindness and they jump all over you! That had the opposite effect to what I hoped...)}}
+
+April:<br>
+Aww. *smirk* Poor little lawyer... And you were so close!
+
+Phoenix:<br>
+{{Color|#0070C0|(This isn't working... I think I've worn out this piece of paper's usefulness.)}} Dammit!
+
+{{tt|{{Color|#0070C0|Bellboy's Affidavit discarded.}}|Changed from [Discarded the Bellboy's Affidavit.] in the original release}}
+
+Phoenix:<br>
+{{Color|#0070C0|(The man in this photo is the one I want! Why did April May not want to talk about it... she must know him!)}}
+
+''Leads back to Court Record''
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Push her hard
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+{{Color|#0070C0|(This is it, all or nothing! Time to do a little bluff.)}} No use playing dumb! {{Color|#0070C0|(If, indeed, that's an act.)}} If you don't talk, I'm taking this photo to the press!
+
+April:<br>
+Whaaaaat!?
+
+Phoenix:<br>
+{{tt|Even though he should've been witness to murder, your little "friend" is missing.|Changed from [Even though he should be a witness to murder, this man is in hiding.] in the original release}} I'm sure the press would have a field day with his reputation!
+
+April:<br>
+...! Ooooh! Fine! I'll talk! You... you win, Lawyer.
+
+Phoenix:<br>
+{{Color|#0070C0|(Yes! Man, that felt good! It's great to be alive!)}}
+
+April:<br>
+Why are you pumping your fists in the air?
+
+Phoenix:<br>
+<nowiki>*</nowiki>cough* Now, tell me about the man you were with.
+
+April:<br>
+That man... He's my boss. Redd White, the president of the information gathering conglomerate, Bluecorp.
+
+Phoenix:<br>
+{{Color|#0070C0|(Redd... White?)}} "Information gathering?"
+
+April:<br>
+{{tt|Well... I suppose you could call it a detective agency.|Changed from [Well... I suppose you could call them a detective agency.] in the orignal release}}
+
+Phoenix:<br>
+Hmm... So this is the man that was with you the night of the murder?
+
+April:<br>
+... I'm... I'm scared to talk. I don't want to end up like her!
+
+Phoenix:<br>
+{{Color|#0070C0|(...!)}} It's okay, I'll just ask Mr. White himself. Can you tell me where Bluecorp is located?
+
+April:<br>
+...
+
+Phoenix:<br>
+{{Color|#0070C0|(Mr. Redd White, at last! Finally, a lead on this guy! If April May couldn't have done it, that leaves him! Time to take action!)}}
+
+{{tt|{{Color|#0070C0|Bellboy's Affidavit discarded.}}|Changed from [Discarded the Bellboy's Affidavit.] in the original release}}
+
+''Leads back to Court Record''
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Photograph (DL-6 Incident - Exhibit B) (after presenting Bellboy's Affidavit)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+How about this photograph?
+
+April:<br>
+You're wasting your time! Miss May's lips are sealed!
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+''Gatewater Hotel (after presenting Bellboy's Affidavit in Detention Center - Visitor's Room)''
+
+Phoenix:<br>
+Hmm. The bellboy seems to be out. Huh? The sound of water coming from the shower...
+
+Bellboy:<br>
+"La-dee-da! Money-Makin'... Money-Makin'... I got the Money-Makin' bluuuues..."
+
+Phoenix:<br>
+Someone seems to enjoy washing the showers.
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Open drawer
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+The screwdriver is still stuck in the drawer. I'd better not touch it. No telling what the bellboy would do to me.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Table
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+A bottle and two glasses rest on the table. I'd better not touch them. No telling what the bellboy would do to me.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Window
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Nice weather again today. I can see the Fey & Co. Law Offices, of course.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+''Grossberg Law Offices (after presenting Bellboy's Affidavit in Detention Center - Visitor's Room)''
+
+Phoenix:<br>
+{{Color|#0070C0|(Alright, this is getting ridiculous. Where the heck is that loafer?)}}
+
+Grossberg:<br>
+<nowiki>*</nowiki>Ah-HHHHEM!*
+
+Phoenix:<br>
+{{Color|#0070C0|(Ah, that old familiar clearing of the throat...)}}
+
+Grossberg:<br>
+Ah hah! You again.
+
+Phoenix:<br>
+Um, hello, Mr. Grossberg.
+
+Grossberg:<br>
+... Well, well. You were quite the thing, my boy.
+
+Phoenix:<br>
+Excuse me...?
+
+Grossberg:<br>
+The trial! The trial!
+
+Phoenix:<br>
+{{Color|#0070C0|(He was there...?)}}
+
+Grossberg:<br>
+Reminded me of myself when I was a youth!
+
+Phoenix:<br>
+{{Color|#0070C0|(I guess something got passed down through Mia... maybe?)}}
+
+Grossberg:<br>
+It brings back memories, it does! "Ah... the days of my youth... like the scent of fresh lemon..." you see. ... I apologize.
+
+Phoenix:<br>
+?
+
+Grossberg:<br>
+I... It was all a bit too much for me, my boy. Seeing you today, I... well, I... ...
+
+Phoenix:<br>
+{{Color|#0070C0|(I appreciate the reminiscing, but I'd much rather you gave me some information!)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Today's trial
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+So you came to see the trial?
+
+Grossberg:<br>
+Yes, yes I did. Something was bothering me all last night, you see. I couldn't get a wink of sleep.
+
+Phoenix:<br>
+Really? What was that?
+
+Grossberg:<br>
+Well, you see, it's just... Mia's sister, that poor girl. My boy, I owe you my thanks, truly. I don't know what I would have done if things had gone poorly for the girl.
+
+Phoenix:<br>
+{{Color|#0070C0|(If you were that worried about it, why didn't you offer to defend her!?)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Your refusal
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+I asked before, but, why did you refuse her request for defense? I think I have a right to know.
+
+Grossberg:<br>
+A right, Mr. Wright? No, no, I'm sorry. It's just, I need more time to think about it, my boy.
+
+Phoenix:<br>
+... {{Color|#0070C0|(He does seem troubled about something... Maybe I can find something that will inspire him to talk.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = That painting
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+The other day I'm sure there was a big, pretentious-looking painting on that wall...
+
+Grossberg:<br>
+"Pretentious-looking"...?
+
+Phoenix:<br>
+Well... you know the one I mean. Anyway, where did it go?
+
+Grossberg:<br>
+Ah, yes, well... I... got rid of it. Got quite tired of the thing, really. I, er, sold it, you see. Yes, that's right.
+
+Phoenix:<br>
+{{Color|#0070C0|(Sold it!? I'm not sure I buy that...)}} Wasn't that painting rather important to you, sir? Did something happen?
+
+Grossberg:<br>
+I don't see how it's any of your business! Please, speak no more of that accursed painting. I didn't... I... *mumble* *mumble*
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Any option (after presenting Photograph (DL-6 Incident - Exhibit B))
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Mr. Grossberg...?
+
+Grossberg:<br>
+... Ah, my apologies. I need to think about things. Alone.
+
+Phoenix:<br>
+{{Color|#0070C0|(He barely even glanced in my direction...)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Photograph (DL-6 Incident - Exhibit B) (if "Ease her fears" was selected upon presenting Bellboy's Affidavit in Detention Center - Visitor's Room)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Excuse me, I was wondering about this photograph...
+
+Grossberg:<br>
+...! Where did you get that!?
+
+Phoenix:<br>
+I borrowed it.
+
+Grossberg:<br>
+Well, give it back at once!
+
+Phoenix:<br>
+Mr. Grossberg. Tell me about the man in this photo. He may have been in that hotel room with April May on the night of the murder. Do you know something about him... anything?
+
+Grossberg:<br>
+...! Hmm. Ahem! Very well. I'll tell you what I know. However... You didn't hear it from me, if you follow.
+
+Phoenix:<br>
+I follow.
+
+Grossberg:<br>
+That man is Mr. Redd White. He's the President of Bluecorp.
+
+Phoenix:<br>
+{{Color|#0070C0|(Redd White... Hmm.)}} Bluecorp... they're something like a detective agency, right?
+
+Grossberg:<br>
+They're information pros. They sell information, you see. Sensitive information. Despite his name, Mr. White has the blackest reputation of any man in this country. Should you run across him, watch what you say. You wouldn't want him digging up any dirt on you.
+
+Phoenix:<br>
+{{Color|#0070C0|(Hmm... selling information. Sounds like blackmail.)}} Can you tell me where Bluecorp is located?
+
+Grossberg:<br>
+Hmm... I suppose.
+
+Phoenix:<br>
+{{Color|#0070C0|(Mr. Redd White, at last! Finally, a lead on this guy! Even if April May couldn't have done it, he could have! Time to take action!)}}
+
+{{Color|#0070C0|Returned photograph to Mr. Grossberg.}}
+
+Grossberg:<br>
+Now, I must ask you to leave. I need to think about things. Alone.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Photograph (DL-6 Incident - Exhibit B) (if "Push her hard" was selected upon presenting Bellboy's Affidavit in Detention Center - Visitor's Room)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Excuse me, I was wondering about this photograph...
+
+Grossberg:<br>
+Where did you get that!? Give it back at once!
+
+Phoenix:<br>
+I'm sorry to have taken it without your knowledge. But... I have to know. Who is this man? He was most likely in April May's room the night of the murder.
+
+Grossberg:<br>
+<nowiki>!</nowiki> What's that you say!? A-are you QUITE sure? My boy?
+
+Phoenix:<br>
+{{Color|#0070C0|(What has him so flustered I wonder...?)}}
+
+Grossberg:<br>
+I... I beg your pardon, but I must ask you to leave. I need to be alone.
+
+Phoenix:<br>
+{{Color|#0070C0|(...! He's fallen silent as a stone. A rather large stone. I guess I should return that photo.)}}
+
+{{Color|#0070C0|Returned photograph to Mr. Grossberg.}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Anything else
+}}
+
+{{NavBox row
+|
+|
+Grossberg:<br>
+I beg your pardon, but I am not at liberty to speak on the matter.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+''After selecting "Push her hard" upon presenting Bellboy's Affidavit in Detention Center - Visitor's Room, or selecting "Ease her fears" upon presenting Bellboy's Affidavit in Detention Center - Visitor's Room, then presenting Photograph (DL-6 Incident - Exhibit B) in Grossberg Law Offices:''
+
+<center>{{Color|green|September 7<br>Bluecorp Inc.<br>CEO's Office}}</center>
+
+
+Phoenix:<br>
+... {{Color|#0070C0|(What's with the surreal décor...?)}}
+
+???:<br>
+Welcome! Please furnish me with the title of your personage!
+
+Phoenix:<br>
+{{Color|#0070C0|(What the...?)}}
+
+White:<br>
+Your name! What's your name? I was just inquirably asking the title that you go by.
+
+Phoenix:<br>
+Uh... Wright. Phoenix Wright. {{Color|#0070C0|("Inquirably"...?)}}
+
+White:<br>
+Mr. Wright, is it? Right, I see... Splendiferous. Perhaps I have intimidated you with my giantesque vocabulary...?
+
+Phoenix:<br>
+{{Color|#0070C0|(What is this guy's problem!)}}
+
+White:<br>
+I'm Redd White, CEO of Bluecorp. You know, Corporate Expansion Official? My business dealings bring me into contact with the elite of the elite. So I'm afraid I am not used to conversing with the wordily-challenged.
+
+Phoenix:<br>
+{{Color|#0070C0|(What a fruitcake!)}}
+
+White:<br>
+Hmmm, let me guess... You are an attorney fresh out of law school, are you not? That's the only explanation for why you would come to meet me like this!
+
+Phoenix:<br>
+{{Color|#0070C0|(What does he mean by that?)}}
+
+White:<br>
+No matter. So, what business does a "mighty" lawyer have with a man such as myself?
+
+Phoenix:<br>
+{{Color|#0070C0|(Yipes! This guy's arrogance meter is off the scale!)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Desk
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+I'm guessing this is supposed to be a desk? My my... This is quite the... thing.
+
+White:<br>
+It is modeled on my body, see? Well? Does its sleek roundature not... inspire you?
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Painting
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+...? Haven't I seen this somewhere...? Is this a replica?
+
+White:<br>
+Ridiculosity! I have no interest in anything but originals. That right there is a bona fide original! Worth five million, for sure.
+
+Phoenix:<br>
+Hmmm...
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Statue
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+A statue of a man holding up the world. The "Bluecorp" sign certainly stands out enough... The model for the man is, of course, Mr. White.
+
+White:<br>
+Truly a work of art! But, probably to beautacious for you to appreciate, correct?
+
+Phoenix:<br>
+{{Color|#0070C0|(I think it's a little too "beautacious" for just about anyone to appreciate.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Trophy display
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+An impressive line-up of trophies. "Judges Special Runner-up" "Best Participation" "Judges Cooperation Award" "Special Good Try Prize" Hmm. The words "Judges" and "Special" kind of stand out.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Window
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+This is the top floor of a 20-story building. The view is quite... presidential.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Miss May
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Miss May is an employee of Bluecorp, is she not?
+
+White:<br>
+Correct. She was my secretariat. What a shock it was to hear what she has done!
+
+Phoenix:<br>
+"What she has done"... You mean the wiretap?
+
+White:<br>
+Indeed! She is paid to answer phones. Tapping them is NOT in her job description. She does gather information for us as part of her duties. But, I assure you, we do not condone illegal methods! It is ineffable that she would do this.
+
+Phoenix:<br>
+{{Color|#0070C0|(It sounds like he's trying to turn Miss May into a scapegoat...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Night of the murder
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+On the night of the murder were you in April May's hotel room?
+
+White:<br>
+Who can say? I seldom pay attention to mundane details such as time and place. My motto is: "Don't worry, be happy!"
+
+Phoenix:<br>
+Still, Mr. White... The hotel bellboy has stated on the record that he does remember you very clearly.
+
+White:<br>
+... No matter! The bellboy can say what he pleases. I still won't talk to you. If you want me to speak, put me on the witness stand! Although I doubt you'd be capable of doing that.
+
+Phoenix:<br>
+{{Color|#0070C0|(Hmm. He raises a good question, actually... Why didn't prosecution call him as a witness? He should have "seen" the same thing as April May!)}}
+
+White:<br>
+Oh hoh hoh. {{tt|The police... The courts...|Changed from [The police... the courts...] in the original release}} To me they are mere toys. Playthings for my amusement!
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Bluecorp
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+What kind of company is Bluecorp, anyway?
+
+White:<br>
+Ah, excellent question! We buy and sell various kinds of information. We are a company of the future! You might say, we ARE the future!
+
+Phoenix:<br>
+{{Color|#0070C0|(Sell... information?)}}
+
+White:<br>
+In just 10 years, I've built this business up into the grand office you see now. Ah, in case you were wondering, Bluecorp was named after the color "blue"! I, Redd White of Bluecorp, as founder and CEO, named it so! And why, you ask? Because I like the color blue of course! Fantabulistic, is it not?
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = That painting (appears after "Miss May" and "Night of the murder")
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Uh... there's something that's been bothering me.
+
+White:<br>
+Yes? What might that be?
+
+Phoenix:<br>
+That big painting on the wall over there...
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = It's gorgeous
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+It's a very striking piece of art.
+
+White:<br>
+Magnificentatious, isn't it!
+
+Phoenix:<br>
+Yeah. ... {{Color|#0070C0|(Why am I making small talk...?)}}
+
+''Leads back to Talk options''
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = I've seen it before
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+You know, I've actually seen that painting before.
+
+White:<br>
+Oh?
+
+Phoenix:<br>
+Just yesterday, actually.
+
+White:<br>
+Your point being...?
+
+Phoenix:<br>
+My point is simple. Er, rather, my question is simple: Why is that painting hanging on your wall?
+
+''Leads to:''<br>
+"..."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = When did you get it?
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Say, when did you get that painting?
+
+White:<br>
+... Hmm... no idea! I forgot!
+
+Phoenix:<br>
+I've seen that painting before. Yesterday, in fact. Why do I find that painting here today?
+
+''Leads to:''<br>
+"..."
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Wiretap
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+About this wiretap...
+
+White:<br>
+Ah, the one that Miss May used, right? Bad girl. Bad, bad girl.
+
+Phoenix:<br>
+She testified that she placed the wiretap at your request.
+
+White:<br>
+How pathetic. I guess she's trying to pass the buck. Bad, bad girl. Sorry I can't help you. I know nothing.
+
+Phoenix:<br>
+{{Color|#0070C0|(I'm going to need hard evidence to get anything out of this guy...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Photograph (DL-6 Incident - Exhibit B)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+About this picture...
+
+White:<br>
+Gorgeous! That's a picture of me! Ah, I see it was taken in the prime of my youth. About 10 years ago, at a guess.
+
+Phoenix:<br>
+The hotel bellboy says he saw this man on the night of the murder.
+
+White:<br>
+... On closer inspection, he does look a lot like me, but I'm afraid this is someone else. Nope. That's definitely not me. He's far too young.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Anything else
+}}
+
+{{NavBox row
+|
+|
+White:<br>
+I am terribly sorry. But that really doesn't seem to concern me at all.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+White:<br>
+... Mr. Wrong, was it?
+
+Phoenix:<br>
+Wright.
+
+White:<br>
+It appears you do not fully grasp your position here. I ask again. Who are you?
+
+Phoenix:<br>
+Umm... huh? A lawyer?
+
+White:<br>
+No, my feeble friend. A "mere" lawyer. Worth nothing. Zilch. Zippo. Nada! Just like that sorry excuse for an attorney, Grodyburger!
+
+Phoenix:<br>
+{{Color|#0070C0|(Wh-what!?)}} Ungh! Oof...! Unh... uhhh... {{Color|#0070C0|(He... he punched me!)}}
+
+White:<br>
+Well, Mr. Lawyer. What will you do, eh? Charge me with assault? Charge away, I welcome it! For it is YOU who will be found guilty!
+
+Phoenix:<br>
+What...?
+
+White:<br>
+Heed my exposition! The police, the courts, they all do my bidding.
+
+Phoenix:<br>
+{{Color|#0070C0|(So you say... But I wonder... Is that kind of control really possible?)}}
+
+White:<br>
+I don't expect you to understand. It is a world beyond your compensation. ... You came here from Grodyburger's, I presume?
+
+Phoenix:<br>
+Mr. Grossberg's... yes.
+
+White:<br>
+Then you must ask him: Why is it that this painting of his hangs here? Perhaps then he will tell you? Perhaps he will explain how a man can live life purely for personal profit! ... Go now! Skedaddle! There is nothing more to discuss!
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Desk
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+I'm guessing this is supposed to be a desk? My my... This is quite the... thing.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Painting
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+This painting was, until yesterday, hanging in Mr. Grossberg's office. Why does White have it now? It's not hard to imagine a few possibilities.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Statue
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+A statue of a man holding up the world. The "Bluecorp" sign certainly stands out enough... The model for the man is, of course, Mr. White.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Trophy display
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+An impressive line-up of trophies. "Judges Special Runner-up" "Best Participation" "Judges Cooperation Award" "Special Good Try Prize" Hmm. The words "Judges" and "Special" kind of stand out. He probably strong-armed them into giving him something.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Any option
+}}
+
+{{NavBox row
+|
+|
+White:<br>
+Would you be kind enough to cease your inane chattering and vacate the premises? Let me put it in language you are sure to understand: Shut up and get out! I have nothing more to say.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Anything
+}}
+
+{{NavBox row
+|
+|
+White:<br>
+Would you be kind enough to cease your inane chattering and vacate the premises? Let me put it in language you are sure to understand: Shut up and get out! I have nothing more to say.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+''Detention Center (after selecting ""I've seen it before" or "When did you get it?" upon selecting "That painting" Talk option in Bluecorp)''
+
+Phoenix:<br>
+Apparently, Miss May is in questioning. I doubt they'll let me talk to her today.
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Security guard
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+This guard monitors the visitor's room. He hasn't moved an inch. A real pro, this guy.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+-----
+
+''Grossberg Law Offices (after selecting ""I've seen it before" or "When did you get it?" upon selecting "That painting" Talk option in Bluecorp)''
+
+Grossberg:<br>
+... ... ...
+
+Phoenix:<br>
+{{Color|#0070C0|(Huh? I don't think he's noticed me standing here. Maybe I should... clear my throat?)}} Aaa-HHHEM!
+
+Grossberg:<br>
+Jumping Jehosephats! Oh! You!
+
+Phoenix:<br>
+What's wrong? You looked so pensive... like an old man at the end of his days.
+
+Grossberg:<br>
+Hmm? I'm not senile yet! I was just thinking about this whole mess...
+
+Phoenix:<br>
+{{Color|#0070C0|(Something's really bothering him, that much is clear.)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Today's trial
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+So you came to see the trial?
+
+Grossberg:<br>
+Yes, yes I did. Something was bothering me all last night, you see, couldn't get a wink of sleep.
+
+Phoenix:<br>
+Really? What was that?
+
+Grossberg:<br>
+Well, you see, it's just... Mia's sister, that poor girl. My boy, I owe you my thanks, truly. I don't know what I would have done if things had gone poorly for the girl.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Your refusal
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+I asked before, but, why did you refuse her request for defense? I think I have a right to know.
+
+Grossberg:<br>
+A right, Mr. Wright? No, no, I'm sorry. It's just, I need more time to think about it, my boy.
+
+Phoenix:<br>
+... {{Color|#0070C0|(He does seem troubled about something... I'm starting to have a feeling I know what it is.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Mr. White
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+So, I paid Bluecorp a visit.
+
+Grossberg:<br>
+Oh? Oh, I see.
+
+Phoenix:<br>
+Mr. Grossberg... I have to admit, something has been bothering me.
+
+Grossberg:<br>
+Oh? What is it? Well, out with it, my boy!
+
+Phoenix:<br>
+You see, it's just...
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = That big painting
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Mr. Grossberg, sir... There was a giant painting hanging right there the other day, was there not? The one you said you had "no intention of parting with"? Well, I saw it. Today. It was in the CEO's office at Bluecorp. Redd White's office.
+
+Grossberg:<br>
+... So... you noticed. I suppose I should have guessed you would. It is a large painting...
+
+Phoenix:<br>
+Mr. Grossberg, I know you and Mr. White are connected somehow!
+
+Grossberg:<br>
+C-connected, you say?
+
+Phoenix:<br>
+Yes! And I know what it is...
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = He's giving you information
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+You're his client, aren't you? He's giving you information!
+
+Grossberg:<br>
+What's that now?
+
+Phoenix:<br>
+You've been protecting him all along. You protect him because you need his services!
+
+Grossberg:<br>
+...
+
+Phoenix:<br>
+You gave him that painting in exchange for some valuable information, didn't you?
+
+Grossberg:<br>
+Utterly ridiculous. Me, his client? I would never willingly deal with that man. Never!
+
+Phoenix:<br>
+{{Color|#0070C0|(Huh? Did I get it wrong?)}}
+
+''Leads back to Talk options''
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = He's blackmailing you
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Mr. White has something on you doesn't he? Blackmail?
+
+Grossberg:<br>
+...!
+
+Phoenix:<br>
+I think that painting is fairly gaudy proof.
+
+Grossberg:<br>
+... Very well. This may be the chance I've been waiting for. Maybe it's time to get this off my chest, so I can finally rest easy again. After all, you were Mia's understudy. Perhaps it was fate?
+
+Phoenix:<br>
+{{Color|#0070C0|(What's he talking about...?)}}
+
+''Leads to:''<br>
+"Redd White is a man who makes his living through intimidation."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = You're lovers
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+It's not something I can claim to understand... But you and Mr. White are lovers, aren't you!
+
+Grossberg:<br>
+W-w-what! My boy!
+
+Phoenix:<br>
+You sent that painting to him! As a sign! A sign of undying love!
+
+Grossberg:<br>
+M-m-my boy, please! You're letting your fancies run away with you! Where do you get these bizarre ideas?
+
+Phoenix:<br>
+I... I don't understand how you could...
+
+Grossberg:<br>
+That's because I'm not, we're not... Don't be ridiculous! ... Enough. I'll swallow my pride and tell you all.
+
+Phoenix:<br>
+{{Color|#0070C0|(I knew it! They are lovers!)}}
+
+Grossberg:<br>
+N-no! We are NOT lovers!
+
+''Leads to:''<br>
+"Redd White is a man who makes his living through intimidation."
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = That photo of Mr. White
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+That photo of Mr. White... Why would you have his photo, Mr. Grossberg?
+
+Grossberg:<br>
+Umm... yes, well. It's been a long time since then...
+
+Phoenix:<br>
+A long time ago? I'm sorry... but I think not. I think you still have ties to Mr. White even today.
+
+Grossberg:<br>
+R-really! Whatever gave you that idea! W-what connection could I possibly have to an individual such as he?
+
+Phoenix:<br>
+It's pretty straightforward, actually...
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = You go drinking together
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+You go drinking together! You're friends, aren't you?
+
+Grossberg:<br>
+... Now you're being foolish, my boy. Why in the world would I ever drink with the likes of him!?
+
+Phoenix:<br>
+{{Color|#0070C0|(Huh? Whoops... maybe that wasn't it.)}}
+
+''Leads back to Talk options''
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = He's blackmailing you
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Mr. White has something on you doesn't he? Blackmail?
+
+Grossberg:<br>
+...! I don't... I don't know what you're talking about!
+
+Phoenix:<br>
+Mr. Grossberg, sir... There was a giant painting hanging right there the other day, was there not? The one you said you had "no intention of parting with"? Well, I saw it. Today. It was in the CEO's office at Bluecorp. Redd White's office.
+
+Grossberg:<br>
+... So... you noticed. I suppose I should have guessed you would. It is a large painting...
+
+Phoenix:<br>
+Mr. Grossberg... tell me what happened.
+
+''Leads to:''<br>
+"Redd White is a man who makes his living through intimidation."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = He's giving you information
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Redd White is supplying you with information, obviously!
+
+Grossberg:<br>
+What's that now?
+
+Phoenix:<br>
+You've been protecting him all along. You protect him because you need his services!
+
+Grossberg:<br>
+... Now you're being foolish, my boy. What possible use could I have for the services of the likes of him!?
+
+Phoenix:<br>
+{{Color|#0070C0|(Huh? Whoops... maybe that wasn't it.)}}
+
+''Leads back to Talk options''
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Why wouldn't you defend Maya?
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+I thought it was strange. Here was Maya, your own apprentice's little sister, in desperate need... Accused of killing her own sister no less, and you wouldn't take the case! I finally realized why. You and Redd White are connected. He's...
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Your boss
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+I'll bet you and White go way back! He's your boss now, and was before, I bet!
+
+Grossberg:<br>
+My what? Boss? Are you serious?
+
+Phoenix:<br>
+Yeah! You both have that sort of "we're in the same club together" feel to you.
+
+Grossberg:<br>
+Please, stop. You have a very peculiar sense of humor, Mr. Wright. Very well, I'll talk.
+
+Phoenix:<br>
+{{Color|#0070C0|(What does he mean... "sense of humor"? I was serious!)}}
+
+''Leads to:''<br>
+"Redd White is a man who makes his living through intimidation."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Blackmailing you
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Mr. White has something on you doesn't he? Blackmail?
+
+Grossberg:<br>
+...! I don't... I don't know what you're talking about!
+
+Phoenix:<br>
+Mr. Grossberg, sir... There was a giant painting hanging right there the other day, was there not? The one you said you had "no intention of parting with"? Well, I saw it. Today. It was in the CEO's office at Bluecorp. Redd White's office.
+
+Grossberg:<br>
+... So... you noticed. I suppose I should have guessed you would. It is a large painting...
+
+Phoenix:<br>
+Mr. Grossberg... tell me what happened.
+
+''Leads to:''<br>
+"Redd White is a man who makes his living through intimidation."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Your lover
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+It's not something I can claim to understand... But you and Mr. White are lovers, aren't you!
+
+Grossberg:<br>
+W-w-what! My boy!
+
+Phoenix:<br>
+Mr. Grossberg. The other day, there was a giant painting hanging on that wall. I saw that painting again, today. It was in the CEO's office of Bluecorp. It was a present, wasn't it?
+
+Grossberg:<br>
+Well, my boy, you have a splendid imagination!
+
+Phoenix:<br>
+I... I don't understand how you could...
+
+Grossberg:<br>
+That's because I'm not, we're not... Don't be ridiculous!
+
+Phoenix:<br>
+{{Color|#0070C0|(Hmm... I guess I was wrong. But it just seemed so right!)}}
+
+''Leads back to Talk options''
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Photograph (DL-6 Incident - Exhibit B)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Sorry, sir. I borrowed this.
+
+Grossberg:<br>
+Ah,  so it was you, my boy.
+
+Phoenix:<br>
+Who is this man?
+
+Grossber:<br>
+Umm... it's a long story. I'll be needing that back now.
+
+Phoenix:<br>
+{{Color|#0070C0|(He doesn't want to talk about it for some reason... I'd better give him back this photograph.)}}
+
+{{Color|#0070C0|Photograph returned to Mr. Grossberg.}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Anything else
+}}
+
+{{NavBox row
+|
+|
+Grossberg:<br>
+Sorry, my boy. I don't think I can help you with that.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+Grossberg:<br>
+Redd White is a man who makes his living through intimidation. Bluecorp is a company that excels in finding people's weaknesses, I'm afraid. I've been paying them for 15 years now...
+
+Phoenix:<br>
+{{Color|#0070C0|(15 years...!)}}
+
+Grossberg:<br>
+All because of the "DL-6 Incident," as you may have guessed.
+
+Phoenix:<br>
+{{Color|#0070C0|(The name on the back of those photographs!)}}
+
+Grossberg:<br>
+As you suspected, I could not stand in defense of Maya because of this. White would have destroyed me if I did.
+
+Phoenix:<br>
+{{Color|#0070C0|(So that's the connection!)}}
+
+Grossberg:<br>
+It is hard for me to tell you this, my boy. But arresting Redd White will be nigh on impossible.
+
+Phoenix:<br>
+Impossible? Why!?
+
+Grossberg:<br>
+He has information on everyone. It gives him an iron grip! He owns judges, attorneys, prosecutors, police... and politicians.
+
+Phoenix:<br>
+What!?
+
+Grossberg:<br>
+They are bound, unable to do harm to themselves, and therefore, to him. Don't look at me like that. What you see is nothing more than the weight of many years.
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The DL-6 Incident
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+What is the "DL-6 Incident"?
+
+Grossberg:<br>
+"DL-6" is nothing more than the sorting code the police gave the case. It was 15 years ago now... I received a request from a medium. A spirit medium.
+
+Phoenix:<br>
+{{Color|#0070C0|(A medium...?)}}
+
+Grossberg:<br>
+Her name was {{Color|#E16935|Misty Fey.}}
+
+Phoenix:<br>
+{{Color|#0070C0|(Fey!)}}
+
+Grossberg:<br>
+Indeed. She was Mia's mother. She had been investigating a murder at the bequest of the police. And... she failed. As a result, the police called her a fraud.
+
+Phoenix:<br>
+{{Color|#0070C0|(This is what Maya was talking about the other day!)}}
+
+Grossberg:<br>
+I did all I could for her, and in the end, cleared her of wrongdoing. That murder case, however remains unsolved to this day. That case, is the DL-6 Incident.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Reason for blackmail
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+But why were you blackmailed over this, Mr. Grossberg?
+
+Grossberg:<br>
+The DL-6 Incident was top-secret at the time. It made sense. The police didn't want people to know they were using a medium! They couldn't let people know. But one person found out. I... I told him.
+
+Phoenix:<br>
+You told {{Color|#E16935|White}}?
+
+Grossberg:<br>
+He offered me riches... It is an embarrassment to me now. Because I talked, the police were mocked far and wide. In secret, they began looking for the one who sold them out. Of course White heard about it, and he came to me. Only this time, the offer was blackmail.
+
+Phoenix:<br>
+... I see.
+
+Grossberg:<br>
+... White controls the law of this country as he sees fit. Yet if you would still challenge him... Have a close look at Mia's office.
+
+Phoenix:<br>
+Mia's office...?
+
+Grossberg:<br>
+She followed his every move for years. She may have recorded something of what she found.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+''Fey & Co. Law Offices (after clearing "Reason for blackmail" Talk option in Grossberg Law Offices)''
+
+Phoenix:<br>
+It's funny, looking at this room, it seems... so normal. Hard to imagine a murder took place here. Mr. Grossberg said there would be clues... Maybe I should have another look.
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Bookshelf
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+All the cases the chief ever worked on are filed here. They're in alphabetical order. Let's take a look... Which file should I look at...?
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = File "A-I"
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Let's see if there's "A" record in this file that catches my "I." "A"... "B"... "F"! {{Color|#E16935|"Misty Fey."}} That's Mia and Maya's mother. Hmmm... Should I take a look?
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Read it
+}}
+
+{{NavBox row
+|
+|
+Mia:<br>
+{{Color|green|"'I have tarnished the Fey name.' Leaving only these words, my mother vanished. I was determined to find the ones who had made my mother blame herself in this way. {{tt|Using the power that runs in my family, I held an audience with the dead.|Changed from [Using the E.S.P. that runs in my family, I held an audience with the dead.] in the original release}} Finally, the names of {{Color|#E16935|two men}} surfaced. One was {{Color|#E16935|Marvin Grossberg}}, a lawyer who sold my mother's information for riches. The other was the man who sold that information to the press. This {{Color|#E16935|parasite}}, who makes his fortune on threats and coercion... His name is..."}}
+
+Phoenix:<br>
+Hmm. The record stops there. ... So Mia knew Grossberg...
+
+''Leads back to examination''
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Leave it be
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+I don't think it has much to do with the current case. I'd be interested to know what it contains... but I'll leave it alone for now.
+
+''Leads back to examination''
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = File "J-S"
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Let's see... "J" through "S"... Nothing much in here. Maybe I'll just skim some of this?
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Skim
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+<nowiki>*</nowiki>sigh* Well, no harm in flipping through a bit, I guess... The biggest part's here at the end in "S"... "Suicide"? Eww... She has a collection of suicide reports. There's politicians... policemen... ... ...! There's writing on most of these in pencil. "White"...? This is Mia's handwriting. Wait, I get it! Mia thought he was involved in these "suicides"! White drove them all to... ... I can use these newspaper clippings. Hmm... let's find the most disturbing one...
+
+{{Color|#0070C0|Newspaper Clipping added to the Court Record.}}
+
+''Leads back to examination''
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Leave it be
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Nah... this is taking too long. Later. *yawn* I've never been good at reading these things.
+
+''Leads back to examination''
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = File "T-Z"
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+"T"... "U"... I know, "W"! "White"! ... ! The entire "W" section is missing! Was it taken...?
+
+''Leads back to examination''
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Bookshelf (after Newspaper Clipping is added to the Court Record)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Shall I check Mia's files once more?
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Check 'em
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Which file to check?
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = File "J-S"
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Hmm... not much in the "J-S" section. I'm not sure reading suicide accounts will be very good for my mood... I think that's enough reading for today.
+
+''Leads back to examination''
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Leave 'em
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+I don't see much point in checking files that are missing all the key parts. *yawn* I give up.
+
+''Leads back to examination''
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+''Grossberg Law Offices''
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Newspaper Clipping
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+I found this in Mia's files...
+
+Grossberg:<br>
+So she was investigating Redd White, as I expected. Well, if you wanted to challenge him, you could present this in court.
+
+Phoenix:<br>
+{{Color|#0070C0|(Not a bad idea...)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+''Bluecorp (after Newspaper Clipping is added to the Court Record)''
+
+White:<br>
+Well, aren't you persistent.
+
+Phoenix:<br>
+Sorry, but there's something I have to ask you.
+
+White:<br>
+Mr. Lawyer, I really hate having to repeat myself... But it seems the message has not yet penetrated your thick skull... Stop bothering me! If you try my patience further, I fear a nasty accident may occur. Do I make myself clear?
+
+Phoenix:<br>
+{{Color|#0070C0|(Transparent...)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Miss May
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+{{Color|#0070C0|(I think we're past needing to talk about April May. I've got to put this guy on the spot, and quick!)}}
+
+White:<br>
+Hmm? What's the matter? You seem... distressed!
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Night of the murder
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+{{Color|#0070C0|(This guy is a pro at pulling the wool over people's eyes. I've got to put him on the spot, and quick!)}}
+
+White:<br>
+Stop that! Your hot gaze is giving me goosebumps!
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Blackmail
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+{{Color|#0070C0|(There's no point asking someone this crooked a straight question! I need some evidence I can use as ammo...)}}
+
+White:<br>
+What's wrong? Is something stuck to my face? Why yes! There's my eyes, and my nose, and my mouth... But of course I jest. You need not restrain your mirth, my friend! It is okay to indulge in my cosmopolitan sense of humor. I will not think less of you.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Newspaper Clipping
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+{{Color|#0070C0|(This is the only clue that Mia left me... I'd better make this one count!)}} Mr. White... see this? It's an article describing the suicide of a politician.
+
+White:<br>
+...
+
+Phoenix:<br>
+He was embezzling secret government funds. Then, one day, word got leaked to the press. The very next day he took his own life.
+
+White:<br>
+And this concerns me how...?
+
+Phoenix:<br>
+I found this article in Mia's office.
+
+White:<br>
+Miss Mia...?
+
+Phoenix:<br>
+She had a file filled with articles like this. Every one of them was labeled with a single word... "White."
+
+White:<br>
+...!
+
+Phoenix:<br>
+Mr. White, I know what you did to this politician.
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = You bribed him
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+You bribed him!
+
+White:<br>
+B-bribed!? ... What exactly has led you to say this?
+
+Phoenix:<br>
+{{Color|#0070C0|(Um... gee, that's a good question. I guess I got ahead of myself there...)}}
+
+White:<br>
+Hmph. You certainly have an active imagination.
+
+Phoenix:<br>
+{{Color|#0070C0|(Dammit!)}}
+
+''Leads back to Court Record''
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = You spied on him
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+You were spying on him, weren't you?
+
+White:<br>
+"Spying"...?
+
+Phoenix:<br>
+You snooped on him, and found out about the embezzlement. Then, when you revealed it, he was driven to suicide!
+
+White:<br>
+Mr. Lawyer. I know nothing of this. And, even in the highly unlikely event that I did do such a thing... All I would have done is provide "information." That is not a crime in this country.
+
+Phoenix:<br>
+{{Color|#0070C0|(Gah! This guy's as cool as a cucumber...!)}}
+
+''Leads back to Court Record''
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = You blackmailed him
+}}
+
+{{NavBox row
+|
+|
+''Leads to:''<br>
+"You were blackmailing him!"
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Anything else
+}}
+
+{{NavBox row
+|
+|
+White:<br>
+I have no intention of parleying with you about this matter.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+You were blackmailing him!
+
+White:<br>
+Blackmail?
+
+Phoenix:<br>
+Not just him, either. You were threatening and coercing hundreds of others! You were involved in all of the suicide cases that Mia investigated! This company is built on blackmail! I'm right, aren't I?
+
+White:<br>
+What a bizarre accusation. Mr. Wrong... What is it that you should be doing now? Investigating me? No no no. I think not! You should be searching for the one who killed Miss Mia!
+
+Interphone:<br>
+<center>{{Color|#E16935|*beep*}}</center>
+{{Color|green|[Secretary's Office, hello?]}}
+
+White:<br>
+Mr. Wrong will be leaving now.
+
+Interphone:<br>
+{{Color|green|[Yes, sir. I'll send someone right away.]}}
+
+Phoenix:<br>
+Wait a second, Mr. White...
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = You're right
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+You are absolutely right. I should be looking for the killer now. And actually, I've done better. I've found him. He's sitting right in front of me.
+
+''Leads to:''<br>
+"Just what are you insinuating?"
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = You're wrong
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+You're wrong, Mr. White.
+
+White:<br>
+Excuse me?
+
+Phoenix:<br>
+What I should be doing now is going after you!
+
+''Leads to:''<br>
+"Just what are you insinuating?"
+}}
+{{Boxes end}}
+
+White:<br>
+Just what are you insinuating?
+
+Phoenix:<br>
+Mia was on to you. She was keeping tabs. For this reason you had April May tapping her phone. Then, Mia was murdered, and all the documents about you mysteriously disappeared. So, the culprit would be...?
+
+White:<br>
+...
+
+Phoenix:<br>
+Even a child could work it out, Mr. White. You did it!
+
+White:<br>
+...
+
+Interphone:<br>
+<center>{{Color|#E16935|*beep*}}</center>
+{{Color|green|[Secretary's office.]}}
+
+White:<br>
+We won't be needing an escort for Mr. Wrong. Instead, please connect me to the public prosecutor's office.
+
+Interphone<br>
+{{Color|green|[Of course, sir. One moment please...] ... [White? That you? What are you doing calling me at a time like this!?]}}
+
+White:<br>
+Hello. Chief Prosecutor? I've changed my mind. I want to testify tomorrow.
+
+Interphone:<br>
+{{Color|green|[What's this about?]}}
+
+White:<br>
+The Mia Fey case. I witnessed the murder, you see. And, thus, as a very important witness, I would like to testify.
+
+Interphone:<br>
+{{Color|green|[What? Why now? I thought you said you didn't want to go to court?]}}
+
+White:<br>
+Quietude...! I told you I changed my mind, didn't I? Oh, and one other thing. Send the police over here right away. The man is standing right in front of me. He looks dazed but could be violent!
+
+Interphone:<br>
+{{Color|green|[What? What man?]}}
+
+White:<br>
+Are you even listening? The executioner! The hatchet-man! The liquidator... The killer, man!
+
+Phoenix:<br>
+What!?
+
+Interphone:<br>
+{{Color|green|[Mr. White... this isn't another one of those...]}}
+
+White:<br>
+Chief Prosecutor. I do not believe you are in a position to freely offer your opinions to me, correct? I'm telling you to send the police, now!
+
+Interphone:<br>
+<center>{{Color|#E16935|*beep*}}</center>
+
+
+White:<br>
+... Did I not tell you, Mr. Wrong? You are a mere lawyer! As was Miss Mia.
+
+Phoenix:<br>
+How dare you!
+
+White:<br>
+I'll point the finger at you, and you will be tried as Miss Mia's killer! The case is as good as settled. No lawyer of any worth will defend you. I have friends in the local lawyer's association, you see. You'll be given a lawyer so stupendously inept that they make even you look competent.
+
+Phoenix:<br>
+{{Color|#0070C0|(I... I feel faint.)}}
+
+Gumshoe:<br>
+Detective Gumshoe, reporting, sir! Aaa! Butz! Hairy Butz!
+
+Phoenix:<br>
+Wright, actually. Phoenix Wright. And my friend's name is "Larry"...
+
+Gumshoe:<br>
+Oh, right! Sorry, pal. Butz was that murderer, right?
+
+White:<br>
+Detective Gumshoe. I present to you, the man who killed Miss Mia Fey!
+
+Gumshoe:<br>
+W-what!?
+
+White:<br>
+Take this despicable human being into custody. ... Farewell, Mr. Wrong!
+
+-----
+
+<center>{{Color|green|September 8, 3:37 PM<br>Detention Center<br>Visitor's Room}}</center>
+
+
+Phoenix:<br>
+I can't believe it's only been a day since the first trial. My trial begins tomorrow. White's going to set a trap for me. And the prosecution will be in on it, of course. Edgeworth, included. An attorney was assigned to me by the state, yesterday. I refused. I had an idea.
+
+Maya:<br>
+... Wright! Mr. Wright!
+
+Phoenix:<br>
+Oh, Maya! Great, they let you out of detention.
+
+Maya:<br>
+Just now, yes. It's all thanks to you!
+
+Phoenix:<br>
+Hah. Now I'm afraid we've switched places.
+
+Maya:<br>
+What? You mean, you...?
+
+-----
+
+Phoenix:<br>
+I explained what had happened to Maya. ...
+
+-----
+
+Maya:<br>
+I don't believe it! How many people does that man need to destroy before he's satisfied!? My mother... My sister... And now you! This has gone too far! Mr. Wright, please tell me, is there anything I can do?
+
+Phoenix:<br>
+Um... well...
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Defend me in court
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Alright, you can be my defense lawyer tomorrow!
+
+Maya:<br>
+Alright!
+
+Phoenix:<br>
+Huh?
+
+Maya:<br>
+Leave it to me! I am Mia's sister, after all! Lawyership runs in our blood!
+
+Phoenix:<br>
+{{tt|{{Color|#0070C0|(Wasn't it ghost powers that ran in your blood...?)}}|Changed from [Wasn't it E.S.P. that ran in your blood...?] in the original release}}
+
+Maya:<br>
+I'd better run to the bookstore and pick up a copy of "Law for Rookies."
+
+''Leads to:''<br>
+"..."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Cheer me on in court
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Well, you could cheer for me in court.
+
+Maya:<br>
+Cheer for you? You mean... like a cheerleader?
+
+Phoenix:<br>
+Huh? Um, yeah, like that.
+
+Maya:<br>
+Alright! Leave it to me!
+
+Phoenix:<br>
+Huh?
+
+Maya:<br>
+I'd better go get a uniform and some pom-poms...!
+
+''Leads to:''<br>
+"..."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Help me break out of here
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Right. Okay, listen up. I want you to help me break out of here!
+
+Maya:<br>
+You mean... a jail break?
+
+Phoenix:<br>
+Yeah. Tonight's our only chance!
+
+Maya:<br>
+Alright!
+
+Phoenix:<br>
+Huh?
+
+Maya:<br>
+Oh, I'd better go get a hacksaw while the stores are still open. Oh, oh! And a rope ladder, and a getaway car! Can you drive?
+
+''Leads to:''<br>
+"..."
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+... W-wait. Wait wait wait.
+
+Maya:<br>
+What what what?
+
+Phoenix:<br>
+I'm kidding! It was a joke!
+
+Maya:<br>
+No way!
+
+Phoenix:<br>
+No really, I was kidding. But thanks. It's good to know you're on my side. {{Color|#0070C0|(And there really isn't anything you can do for me anyway...)}}
+
+Maya:<br>
+But... but I can't just sit here and do nothing! I've got to give that man a piece of my mind!
+
+Phoenix:<br>
+{{Color|#0070C0|(Just a piece...?)}} Okay. {{tt|Then, come to the trial tomorrow.|Changed from [Then, come to the court tomorrow.] in the original release}}
+
+Maya:<br>
+O-okay! I'll be there! I'll show them a thing or two!
+
+-----
+
+Phoenix:<br>
+{{tt|Times may change, yet with crime it's the same old story.|Changed from [It's the beginning of a new century, yet with crime it's the same old story.] in the original release}} In fact, it's gotten worse. Lengthy court proceedings are no longer realistic. Beginning a few years ago, a limit of three days was put on initial court trials. Almost all finish in a day. Most with a guilty verdict. {{tt|I never thought I would end up in the defendant's chair myself for this case.|Changed from [I never thought I would end up in the defendant's chair myself.] in the original release}} {{tt|With the true culprit appearing as the star witness.|Changed from [Tomorrow the true culprit will appear as a witness.] in the original release}} {{tt|This is it! Tomorrow, it's me or him!|Changed from [This is it! It's me or him!] in the original release}}
+
+<div style="text-align: right;">To be continued.</div>
+
+-----
+-----
+-----
+
+{{NavBox
+|bgcolor = black
+|fgcolor = wheat
+|name    = Nothing to examine during investigation
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+No clues here.
+}}
+{{Boxes end}}
+
+[[Category:Phoenix Wright: Ace Attorney]]
+[[Category:Transcripts]]

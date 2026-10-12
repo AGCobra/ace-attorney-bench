@@ -1,0 +1,23 @@
+{{Released}}
+{{EvidenceInfo
+|name        = Radio transceiver
+|image       = Radio_Transceiver.png
+|description = Originally from [[Shelly de Killer|the Bellboy]]. It can transmit and receive signals over great distances. <br> ↳ Originally from [[Maya Fey|Maya]]'s kidnapper, who goes by the name of "[[Shelly de Killer|De Killer]]".
+|type        = Other
+|obtained    = Received from [[Will Powers]].
+|episode     = ''[[Farewell, My Turnabout]]''
+}}{{Quote|???|...Mr. Attorney, you're not answering a phone.|''[[Farewell, My Turnabout]]''}}
+
+A '''radio transceiver''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Farewell, My Turnabout|the murder]] of [[Juan Corrida]]. It was used by [[Shelly de Killer]] to communicate with [[Phoenix Wright]] after kidnapping [[Maya Fey]].
+
+The transceiver was given to Wright by [[Will Powers]] in the [[Hotel Lobby|hotel lobby]] at the [[Gatewater Hotel]]. Power's himself didn't know why he was requested to give it to him. The transceiver can only receive calls from de Killer, not make them. Wright is very defensive about disclosing information about the device.
+
+{{Quote|Matt Engarde|Mr. Lawyer dude? Who was that...?}}{{Quote|Phoenix Wright|Ah, um... No one. It has nothing to do with you, so forget you heard anything!|''[[Farewell, My Turnabout]]''}}
+
+The same radio transceiver was later found in the hidden [[51st Floor Storeroom]] of the [[Bigg Building]]; although initially mistaken by [[Ema Skye]] as a walkie-talkie while investigating the location, upon the resolution [[A Turnabout Forsaken|of the case at hand]], Shelly de Killer once again used it, contacting [[Miles Edgeworth]] and subtly informing him of the presence of [[Simeon Saint|a mastermind]] behind the murder he had just solved.
+
+{{Stub}}
+
+{{EvidenceNavBoxJFA}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Justice for All]]

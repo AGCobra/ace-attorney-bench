@@ -1,0 +1,15 @@
+:''This article is about the piece of evidence in ''[[Turnabout Big Top]]''. For other pieces of evidence with the same name, see [[Crime photo]].''
+{{EvidenceInfo
+|name        = Crime photo
+|image       = Generic Photo.png
+|description = A picture of [[Lodging house plaza|the crime scene]]. Click [[Media:Dead Russell.png|here]] for details.
+|type        = Photographs
+|obtained    = Received from [[Dick Gumshoe|Detective Gumshoe]].
+|episode     = ''[[Turnabout Big Top]]''
+}}
+A '''photograph of the [[crime scene]]''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Turnabout Big Top|the murder]] of [[Russell Berry]].
+
+{{Stub}}
+{{EvidenceNavBoxJFA}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Justice for All]]

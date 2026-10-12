@@ -1,0 +1,22 @@
+{{EvidenceInfo
+|name        = Commemorative stamp
+|image       = Gramarye stamp HD.png
+|description = Commemorative stamp showing [[Troupe Gramarye]]. Click [[Media:En-gramaryestamp.png|here]] for details. <br> ↳ Sent from [[Kristoph Gavin|the real "client"]]. Click [[Media:En-gramaryestamp.png|here]] for details.
+|type        = Other
+|obtained    = Received from [[Drew Studio]].
+|episode     = ''[[Turnabout Succession]]''
+}}
+A '''commemorative [[Troupe Gramarye]] stamp''' was a piece of evidence in [[Apollo Justice]] and [[Phoenix Wright]]'s [[investigation]] into [[Turnabout Succession|the murder]] of [[Drew Misham]].
+
+==Poisoned postage==
+:''Main article: [[Turnabout Succession]]''
+Using the alias "David Krisler", [[Kristoph Gavin]] sent [[Red Envelope|a letter]] to the forgery artist Drew Misham, saying he had deposited $100,000 in the latter's account for a [[Notebook Page|forged diary page]]. In the same letter, he also told Misham to send a receipt confirming payment using an enclosed envelope and stamp. The stamp had to be licked to be able to adhere to the envelope. Unbeknown to the artist, Gavin had secretly laced said stamp with the deadly poison [[atroquinine]] in order to silence him. Unfortunately for Gavin, Drew's daughter, [[Vera Misham|Vera]], adored the Troupe Gramarye design on the stamp. Unwilling to use a stamp featuring something his daughter loved, Drew instead kept it in a [[Tiny Frame|frame]] on his desk, with another stamp being used in its place.
+
+Seven years later, Drew grew fearful about a "[[Nail Polish|magic charm]]" that "Krisler" had given to Vera. Writing [[Letter from Misham|a letter to his former client]] demanding that he remove said charm, he used the commemorative stamp as he had no other substitute at the time. He later succumbed to atroquinine poisoning from the stamp during an interview with [[Spark Brushel]]. Although Vera was soon arrested as the prime suspect for her father's death, Justice was eventually able to convince a [[Jurist System|jury]] of her innocence.
+
+==Version differences==
+[[File:Gramarye stamp.png|thumb|left|Image from the Japanese [[Nintendo DS]] version.]]
+The pricing on the stamp changes between the Japanese and English versions due to differing currencies. The stamp costs 41 cents in the English version and 120 yen in the Japanese version.
+{{EvidenceNavBoxAJ}}
+[[Category:Evidence]]
+[[Category:Apollo Justice: Ace Attorney]]

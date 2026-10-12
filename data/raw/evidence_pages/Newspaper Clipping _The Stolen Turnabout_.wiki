@@ -1,0 +1,15 @@
+:''This article is about the piece of evidence in ''[[The Stolen Turnabout]]''. For other pieces of evidence with the same name, see [[Newspaper Clipping (disambiguation)]].''
+{{EvidenceInfo
+|name        = Newspaper clipping
+|image       = Generic Newspaper Clipping.png
+|description = An article on [[Mask☆DeMasque]]'s first heist. Click [[Media:Newspaper about heist.png|here]] for details. <br> ↳ About first heist. Guard in photo is [[Ron DeLite]]. Click [[Media:Newspaper about heist.png|here]] for details.
+|type        = Other
+|obtained    = Received from [[Dick Gumshoe|Detective Gumshoe]].
+|episode     = ''[[The Stolen Turnabout]]''
+}}
+A '''newspaper clipping''' about [[Mask☆DeMasque]]'s first heist was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[The Stolen Turnabout|the murder]] of [[Kane Bullard]].
+
+{{Stub}}
+{{EvidenceNavBoxT&T}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Trials and Tribulations]]

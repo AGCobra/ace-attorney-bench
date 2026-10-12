@@ -1,0 +1,14 @@
+{{EvidenceInfo
+|name        = Sports paper
+|image       = Newspaper.png
+|description = Dates from December 3rd, the day of the incident. Click [[Media:AhaHaHaHa.png|here]] for details. <br> ↳ Left by a costumer in [[Trés Bien]] on Dec. 3rd. Click [[Media:AhaHaHaHa.png|here]] for details. <br> ↳ Left by [[Glen Elg|the victim]]. Doodle is in victim's handwriting. Click [[Media:AhaHaHaHa.png|here]] for details.
+|type        = Other
+|obtained    = Obtained at [[Trés Bien]].
+|episode     = ''[[Recipe for Turnabout]]''
+}}
+A '''sports paper''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Recipe for Turnabout|the murder]] of [[Glen Elg]].
+
+{{Stub}}
+{{EvidenceNavBoxT&T}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Trials and Tribulations]]

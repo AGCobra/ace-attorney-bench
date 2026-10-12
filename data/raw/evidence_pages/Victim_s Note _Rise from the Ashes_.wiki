@@ -1,0 +1,29 @@
+:''This article is about the piece of evidence in ''[[Rise from the Ashes]]''. For other pieces of evidence with the same name, see [[Victim's Note (disambiguation)]].''
+
+{{EvidenceInfo
+|name        = Victim's note
+|image       = <gallery>
+               Sl9 note.png|Right-side-up
+               Goodman note.png|Upside-down
+               </gallery>
+|description = [[Bruce Goodman|Victim]]'s memo found in [[Underground parking lot|the car trunk]].
+|type        = Documents
+|obtained    = Retrieved from the [[Underground parking lot|Underground Parking Lot]].
+|episode     = ''[[Rise from the Ashes]]''
+}}
+A '''note written by [[Bruce Goodman]]''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Rise from the Ashes|Goodman's murder]].
+
+== Goodman's murder ==
+:''Main article: [[Rise from the Ashes]]''
+Wright added it to the court record after finding it in the trunk of [[Miles Edgeworth]]'s car. He later used it to prove a connection between the knife found in Edgeworth's car and Goodman, as the note really read "2/21 SL-9".
+
+== Contents ==
+<gallery>
+Victim's note (upside down).png|The note, upside down.
+Victim's Note (right side up).png|The note, right-side up.
+</gallery>
+
+{{Stub}}
+{{EvidenceNavBoxPW}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney]]

@@ -1,0 +1,16 @@
+{{EvidenceInfo
+|name        = Letter of resignation
+|image       = Resignation.png
+|description = [[Miles Edgeworth|Edgeworth]]'s discarded letter of resignation. He's serious.
+|type        = Documents
+|obtained    = Retrieved from [[Room 1202|the High Prosecutor's Office]].
+|episode     = ''[[Rise from the Ashes]]''
+}}
+A '''letter of resignation''' written by [[Miles Edgeworth]] was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Rise from the Ashes|the murder]] of [[Bruce Goodman]].
+
+== Goodman's murder ==
+:''Main article: [[Rise from the Ashes]]''
+Wright found the letter in [[Room 1202|Edgeworth's office]] after the second day of the [[trial]] of [[Lana Skye]]. He later showed it to [[Dick Gumshoe]], convincing the detective to help him gain access to the [[Chief's office]].{{Stub}}
+{{EvidenceNavBoxPW}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney]]

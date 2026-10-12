@@ -1,0 +1,15 @@
+:''This article is about the piece of evidence in ''[[Reunion, and Turnabout]]''. For similarly-named evidence, see [[Floor Plans (disambiguation)]].''
+{{EvidenceInfo
+|name        = Floor plans (crime scene)
+|image       = Generic Photo.png
+|description = A diagram of the [[Channeling Chamber]]. Click [[Media:Chamber Map.png|here]] for details.
+|type        = Maps
+|obtained    = Submitted as evidence during the [[trial]].
+|episode     = ''[[Reunion, and Turnabout]]''
+}}
+'''Floor plans of the [[crime scene]]''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Reunion, and Turnabout|the murder]] of [[Turner Grey]].
+
+{{Stub}}
+{{EvidenceNavBoxJFA}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Justice for All]]

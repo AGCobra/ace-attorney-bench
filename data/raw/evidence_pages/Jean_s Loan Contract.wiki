@@ -1,0 +1,14 @@
+{{EvidenceInfo
+|name        = Jean's loan contract
+|image       = Loan Contract.png
+|description = [[Jean Armstrong|Jean]]'s debt is half a million dollars. The owner of the loan is [[Tender Lender]].
+|type        = Documents
+|obtained    = Received from [[Dick Gumshoe|Detective Gumshoe]].
+|episode     = ''[[Recipe for Turnabout]]''
+}}
+'''[[Jean Armstrong]]'s loan contract''' with [[Tender Lender]] was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Recipe for Turnabout|the murder]] of [[Glen Elg]].
+
+{{Stub}}
+{{EvidenceNavBoxT&T}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Trials and Tribulations]]

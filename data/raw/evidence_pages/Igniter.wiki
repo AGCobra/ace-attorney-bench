@@ -1,0 +1,20 @@
+{{EvidenceInfo
+|image       = <gallery>
+               Igniter (used) HD.png|Used
+               Igniter.png|Intact
+               </gallery>
+|description = Found at [[Lamiroir's dressing room|the crime scene]]. Emits a flame when triggered by remote control. <br> ↳ Identical igniters in [[Klavier Gavin|Gavin]]'s [[Prosecutor Gavin's Guitar|guitar]] and at the crime scene. Triggered by "[[Remote Trigger]]".
+|type        = Evidence
+|obtained    = Retrieved from [[Lamiroir]]'s [[Lamiroir's dressing room|Dressing Room]].
+|episode     = ''[[Turnabout Serenade]]''
+}}
+[[File:Igniter (used).png|thumb|left]]
+An '''igniter''' was a piece of evidence in [[Apollo Justice]]'s [[investigation]] into [[Turnabout Serenade|the murder]] of [[Romein LeTouse]].
+
+== "Burn My Love Away" ==
+Two igniters were found during the investigation into LeTouse's murder. One was found inside the [[Prosecutor Gavin's Guitar|guitar]] that [[Klavier Gavin]] used during his performance of "[[The Guitar's Serenade]]" with [[Lamiroir]] during the second act of the concert, and the other was found in [[Lamiroir's dressing room]]. The igniter in the guitar was set up by [[Machi Tobaye]] and [[Daryan Crescend]] in order to dispose of the [[Borginian cocoon]] they were smuggling, should their plan go awry. After being confronted by LeTouse during the second act, Crescend gave an order to Tobaye to activate the [[Remote Trigger]] in order to dispose of the cocoon. In doing so, Gavin's guitar also caught fire during the performance, but due to the lyrics playing, everyone assumed it was part of the show.
+
+The igniter found in the dressing room was personally set up by Crescend for the purpose of creating an alibi for LeTouse's murder. It was attached to a [[Burnt Fragments (Turnabout Serenade)|firecracker]], which was set off to imitate the sound of gunshots in order to trick [[Ema Skye]] and [[Apollo Justice]] into believing the shooting occurred during the third act instead of the second.{{Stub}}
+{{EvidenceNavBoxAJ}}
+[[Category:Evidence]]
+[[Category:Apollo Justice: Ace Attorney]]

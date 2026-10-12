@@ -1,0 +1,13 @@
+:''This article is about the piece of evidence in ''[[The Cosmic Turnabout]]''. For other pieces of evidence with the same name, see [[Bullet (disambiguation)]].''
+{{EvidenceInfo
+|name        = Bullet
+|image       = Bullet.png
+|description = Discovered in a gutter that runs along the south wall of [[Boarding Lounge 1|the boarding lounge]]. It was fired from a .10 caliber handgun.
+|episode     = ''[[The Cosmic Turnabout]]''
+}}
+A '''bullet''' was a piece of evidence in [[Apollo Justice]] and [[Phoenix Wright]]'s [[investigation]] into [[The Cosmic Turnabout|the murder]] of [[Clay Terran]].
+
+{{Stub}}
+{{EvidenceNavBoxDD}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Dual Destinies]]

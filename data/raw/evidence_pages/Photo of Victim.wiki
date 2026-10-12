@@ -1,0 +1,22 @@
+:''This article is about a piece of evidence in ''[[Turnabout Time Traveler]]''. For similar evidence, see [[Crime photo]].''
+{{EvidenceInfo
+|name        = Photo of victim
+|image       = Photo of Victim.png
+|description = [[Dumas Gloomsbury|The victim]] was discovered inside of [[Broken Lantern|the lanterns]] in the [[reception hall]].
+|episode     = ''[[Turnabout Time Traveler]]''
+}}
+A '''photograph of the victim''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Turnabout Time Traveler|the murder]] of [[Dumas Gloomsbury]].
+
+==Contents==
+===Page 1===
+<gallery>
+Dead Gloomsbury.png
+</gallery>
+===Page 2===
+{{Quote||
+The victim's body was found collapsed inside one of the Pegabull lanterns. Scattered around his body were flower petals, a note and broken parts of the lantern. The petals were from flowers not found inside the reception hall.}}
+
+{{Stub}}
+{{EvidenceNavBoxSoJ}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Spirit of Justice]]

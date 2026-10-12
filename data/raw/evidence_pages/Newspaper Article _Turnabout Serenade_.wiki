@@ -1,0 +1,20 @@
+:''This article is about the piece of evidence in ''[[Turnabout Serenade]]''. For other pieces of evidence with the same name, see [[Newspaper Article (disambiguation)]].''
+{{EvidenceInfo
+|name        = Newspaper article
+|image       = Incuritis news.png
+|description = Article about the Chief Justice's son, who is inflicted with "[[incuritis]]".
+|type        = Documents
+|obtained    = Received from a court bailiff.
+|episode     = ''[[Turnabout Serenade]]''
+}}
+A '''newspaper article''' was a piece of evidence in [[Apollo Justice]]'s [[investigation]] into [[Turnabout Serenade|the murder]] of [[Romein LeTouse]].
+
+==Contents==
+<gallery>
+Incuritis article.png
+</gallery>
+
+{{Stub}}
+{{EvidenceNavBoxAJ}}
+[[Category:Evidence]]
+[[Category:Apollo Justice: Ace Attorney]]

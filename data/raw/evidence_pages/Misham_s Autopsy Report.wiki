@@ -1,0 +1,21 @@
+{{EvidenceInfo
+|name        = Misham's autopsy report
+|image       = AJ Autopsy Report.png
+|description = Death by [[atroquinine]] poisoning. Estimated time of death: 9:00-9:30 PM.
+|type        = Reports
+|obtained    = Submitted as evidence by [[Klavier Gavin|Prosecutor Gavin]].
+|episode     = ''[[Turnabout Succession]]''
+}}
+'''[[Drew Misham]]'s [[autopsy report]]''' was a piece of evidence in [[Apollo Justice]]'s [[investigation]] into [[Turnabout Succession|Misham's murder]].
+
+==Contents==
+{{Quote||
+* Victim's Name <br> Drew Misham (Age: 52), Male
+* Estimated Time of Death <br> October 6 <br> Between 9:00 and 9:30 PM.
+* Cause of Death <br> Atroquinine poisoning.}}
+
+{{Stub}}
+{{EvidenceNavBoxAJ}}
+[[Category:Evidence]]
+[[Category:Autopsy reports]]
+[[Category:Apollo Justice: Ace Attorney]]

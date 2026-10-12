@@ -1,0 +1,15 @@
+{{EvidenceInfo
+|name        = Vera's card
+|image       = Vera's card HD.png
+|description = [[Vera Misham|Defendant]]'s business card. The address for [[Drew Studio]] is on the front.
+|type        = Documents
+|obtained    = Received from [[Vera Misham]].
+|episode     = ''[[Turnabout Succession]]''
+}}
+[[File:Vera's card.png|thumb|left]]
+'''[[Vera Misham]]'s business card''' was a piece of evidence in [[Apollo Justice]] and [[Phoenix Wright]]'s [[investigation]] into [[Turnabout Succession|the murder]] of [[Drew Misham]].
+
+{{Stub}}
+{{EvidenceNavBoxAJ}}
+[[Category:Evidence]]
+[[Category:Apollo Justice: Ace Attorney]]

@@ -1,0 +1,14 @@
+{{EvidenceInfo
+|name        = Small seasoning bottle
+|image       = Pepper.png
+|description = Found inside the [[Wooden Box]] [[Russell Berry|the victim]] was hunched over. It contains pepper.
+|type        = Evidence
+|obtained    = Submitted as evidence by [[Dick Gumshoe|Detective Gumshoe]].
+|episode     = ''[[Turnabout Big Top]]''
+}}
+A '''small seasoning bottle''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Turnabout Big Top|the murder]] of [[Russell Berry]].
+
+{{Stub}}
+{{EvidenceNavBoxJFA}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Justice for All]]

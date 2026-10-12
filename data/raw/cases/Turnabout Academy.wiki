@@ -1,0 +1,133 @@
+{{CaseTabIT|Turnabout Academy}}
+{{CaseData
+|theme=dd
+|image = TurnaboutAcademy.png{{!}}400px
+|release=''[[Phoenix Wright: Ace Attorney - Dual Destinies]]'' release
+|japanese=''逆転学園'' (''Gyakuten gakuen''; lit. "''Turnabout Academy''")
+|korean=''역전 학원'' (''Yeogjeon Hag-won''; lit. "''Turnabout Academy''")
+|type=Violent death
+|date = October 24-26, 2027
+|time = October 23, 2027; Between 6 and 8 PM
+|victim = [[Constance Courte]]
+|cause = Blood loss from a deep stab wound
+|chars = [[Phoenix Wright]] <br> [[Klavier Gavin]] <br> [[Trucy Wright]]
+|locations={{Themis Legal Academy}}
+[[Detention center]] - [[visitor's room]] <br> [[District Court]] - [[Defendant lobby|Defendant Lobby No. 3]] <br> [[Wright Anything Agency]]
+|evidence={{EvidenceDD3}}
+|summaries=
+*[[Investigation (October 24, 2027)]]
+*[[Trial (October 25, 2027)]]
+*[[Investigation (October 25, 2027)]]
+*[[Trial (October 26, 2027)]]
+|index=55
+|french=Volte-face sur les bancs (lit. "Turnabout at the benches")|german=Wandel an der Akademie (lit. "Turnabout at the academy")}}
+{{quote|Aristotle Means|All right, class is now in session!}}
+
+'''''Episode 3: Turnabout Academy''''' is the third episode of the game ''[[Phoenix Wright: Ace Attorney - Dual Destinies]]''. When a murder occurs at the [[Themis Legal Academy]] matching the one depicted in a mock trial, [[Juniper Woods]], who set up the mock trial, finds herself as the defendant in a real [[trial|one]]. Woods's friend [[Athena Cykes]] takes up her case, with [[Apollo Justice]] as co-counsel, against the mysterious convict prosecutor [[Simon Blackquill]]. Meanwhile, Woods is rumored to be involved in a love triangle between the cool and intelligent [[Hugh O’Conner]] and the hot-blooded [[Robin Newman]], but Cykes senses that there is something else going on beneath the surface.
+
+==Intro==
+{{quote||Themis Legal Academy. A prestigious high school with alumni in the highest echelons of the legal world.}}
+The intro shows the Themis Legal Academy building from the front, then one of the classrooms, full of students in blue and white uniforms. Outside, [[Dark age of the law|dark reddish clouds]] begin to form, and in a hallway, students begin to disappear. As the camera comes closer to three particular students, flashes of other scenes appear, including someone whispering to someone else, some monetary bills being tossed, and an eye. The final scene is of a seemingly blood-stained [[awl]] dropping to the floor beside a [[Constance Courte|woman's dead body]], with the [[Juniper Woods|three]] [[Hugh O'Conner|aforementioned]] [[Robin Newman|students]] surrounding her.
+
+==Acts and chapters==
+{| class="wikitable"
+!Screenshot
+!Act
+!Chapters
+!Event(s) covered
+|-
+|[[File:Themis Law School.png|180px]]
+|"Investigation - Day 1"
+|
+*"Investigation - Day 1"
+*"A Body Is Found"
+* "[[Juniper Woods|Juniper]] Is Arrested"
+*"The Mock Mock Trial"
+*"Questions, Questions"
+*"Interview with Juniper"
+|[[Investigation (October 24, 2027)]]
+|-
+| [[File:Cloaked Newman.png|180px]]
+|"Trial - Day 1"
+|
+*"Trial - Day 1"
+*"Cross-Examining [[Myriam Scuttlebutt|Scuttlebutt]]"
+*"Cross-Examining [[Robin Newman|Newman]]"
+*"Cross-Examining [[Hugh O'Conner|O'Conner]]"
+|[[Trial (October 25, 2027)]]
+|-
+|[[File:TurnaboutAcademyPicture2.png|180px]]
+|"Investigation - Day 2"
+|
+*"Investigation - Day 2"
+*"The [[outdoor stage|Outdoor Stage]]"
+*"Questions for Scuttlebutt"
+*"Questions for O'Conner"
+*"The [[art room|Art Room]]"
+*"A Fabrication Exposed"
+*"Figuring Out Juniper"
+|[[Investigation (October 25, 2027)]]
+|-
+| [[File:Themis Trio.png|180px]]
+|"Trial - Day 2"
+|
+*"Trial - Day 2"
+*"Another Way to Move a Body"
+*"O'Conner's Mood Matrix"
+*"A Lecture in Court"
+*"The Final Cross-Examination"
+*"Seeking the Truth"
+*"Post-Trial Wrap-Up"
+|[[Trial (October 26, 2027)]]
+|}
+==Timeline==
+{{sub-timeline}}
+
+==References to other cases== 
+*The [[1F Hallway|1st floor hallway]] contains a poster advertising "Guilty Dogs" with a picture of a hot dog. This is a reference to ''[[Turnabout Reminiscence]]'', where a 13 year-old [[Franziska von Karma]], unimpressed by the slogan of the hot dogs sold from a [[Hallway (District Court)|vending machine]] in the [[District Court]] ("When you're in hot water, you might need a hot dog" - [[Winston Payne]] entry in a public contest to choose a slogan), came up with the arguably equally poor replacement: "If you leave matters in a Von Karma's hands, everyone in court will be found guilty dogs!"
+*Juniper Woods's costume design for the festival concert is almost identical to that worn by [[Lamiroir]] in ''[[Turnabout Serenade]]''. Neither Apollo Justice, [[Trucy Wright]], nor Klavier Gavin make any comment on this, despite all three having met Lamiroir in said costume. Additionally, the song "The Guitar's Serenade" is the one that Gavin performs with Woods during the concert in said episode. The canon in-universe explanation is that Woods just so-happened to design the exact same costume by coincidence, whereas out of universe this was done as a way to tie into the sub-plot regarding Woods' crush on Justice (as it allowed the cutscene in which Juniper gains "brownie points" with Justice, who is a fan of Lamiroir's music).<ref>(2015). "The Art of Phoenix Wright: Ace Attorney - Dual Destinies -". UDON. [https://aceattorney.fandom.com/wiki/Special:BookSources/9781927925447 ISBN 978-1927925447].</ref>
+*If the academy newspaper is presented to Phoenix Wright, he mentions that he was an arts major at university. When Cykes asks how he became a lawyer instead, he responds that it was a very complicated situation, and she reads a lot of complex emotions from him. This is all in reference to the events of ''[[Turnabout Memories]]''.
+*The object of art hanging from the ceiling in the art room is actually [[Phony Phanty]], a piece of evidence in ''[[Turnabout Countdown]]''. Additionally, when lamenting that Woods' script was chosen over hers, Scuttlebutt says, "My script had it all! A bum rap and phony evidence!" This is likely a reference to Phony Phanty and [[Bum Rap Rhiny]].
+**Additionally, [[Gaspen Payne]] mentioned in that case that Woods had previously been falsely accused. This case is when it happened.
+*Fulbright demanding proof that the clock in the art room, which appears to be running slow, was running slow on the day of the murder, hearkens back to [[Frank Sahwit]] demanding the same thing in regard to the [[The Thinker]], in ''[[The First Turnabout]]''.
+
+== Cultural references==
+*After investigating the body, Wright says to Cykes, "Nice work, Athena. Your face only turned five shades of pale. I was expecting fifty." This is a reference to the title of the novel ''[[wikipedia:Fifty Shades of Grey|Fifty Shades of Grey]]''.
+*If Justice fails to perceive [[Myriam Scuttlebutt]]'s tell, Cykes will mention that Justice's ability is like a razor-sharp box cutter, to which he replies, "I'm a lawyer, not a superhero." This may be a reference to the "[[w:c:memory-alpha:I'm a doctor, not a...|I'm a doctor, not a...]]" catchphrase often used by [[w:c:memory-alpha:Leonard McCoy|Dr. Leonard "Bones" McCoy]] in the science-fiction television series ''[[wikipedia:Star Trek: The Original Series|Star Trek: The Original Series]]'', but also repeated with variations by other characters in the ensuing [[wikipedia:Star Trek|''Star Trek'' franchise]].
+* When Cykes and Justice are talking to Scuttlebutt, Justice says, "Myriam, wouldn't you feel better if you came out of the dark and into the light?" This may be a reference to the [[wikipedia:Falco (musician)|Falco]] album ''[[wikipedia:Out of the Dark (Into the Light)|Out of the Dark (Into the Light)]]''.
+*There are numerous references to the [[w:c:Metalgear:Metal Gear series|''Metal Gear'' video game series]], in particular the [[w:c:Metalgear:Cardboard box|cardboard boxes]] often used in the series as mobile disguises, which revolve around the cardboard box-wearing Myriam Scuttlebutt. The first is when Justice notices her box, and he says, "Don't let it be a SNAAAAAAAAAAAAAAAKE," which refers not only to the code name used by the [[w:c:Metalgear:Solid Snake|main protagonist]] of the series, but also to the phrase used in the Game Over screen in many of the games ("Snake? Snake? SNAAAAAAAAAAAKE!") The final reference is after Woods's acquittal, when Cykes thinks to herself, "Myriam's got this Tactical Espionage Action stuff down to a science..." This is a reference to the "Tactical Espionage Action" tagline commonly used for the ''Metal Gear'' series.
+*Newman calls Prosecutor Blackquill "Birdman" at one point during the first day of the trial due to his pet hawk, [[Taka]]. This may be a reference to the [[wikipedia:Adult Swim|Adult Swim]] animated television comedy series ''[[wikipedia:Harvey Birdman, Attorney at Law|Harvey Birdman, Attorney at Law]]'', of which Capcom produced an [[wikipedia:Harvey Birdman: Attorney at Law (video game)|''Ace Attorney''-style game]].
+* While Cykes is rebuilding the Lady Justice statue, Justice asks what she's doing, to which she replies, "Don't stop me now. The artist inside me wants to get out and have a good time." This is a reference to the first two lines ("Don't stop me now, I'm having such a good time") of the chorus of the rock song "[[wikipedia:Don't Stop Me Now|Don't Stop Me Now]]" by the band [[wikipedia:Queen (band)|Queen]].
+*As Cykes is questioning O'Conner about why he was running late, she at one point says to the [[judge]], "Et tu, Your Honor...?!". This is a paraphrase of "[[wikipedia:Et tu, Brute?|Et tu, Brute?]]" These are the last words of the [[wikipedia:Roman dictator|Roman dictator]] [[wikipedia:Julius Caesar|Julius Caesar]] in the [[wikipedia:Julius Caesar (play)|eponymous play]] about him by [[wikipedia:William Shakespeare|William Shakespeare]]. Caesar says these words upon seeing that even his friend [[wikipedia:Marcus Junius Brutus the Younger|Marcus Brutus]] had joined those who had come to [[wikipedia:Assassination of Julius Caesar|assassinate him]].
+*While discussing the statues of Phoenix Wright and Klavier Gavin that she had created, Newman states that she is thinking about rebuilding them, but this time by simply dropping the two men into a big bowl of plaster instead. When Cykes questions the safety of this idea, Newman exclaims, "Full on YOLO is what art's all about!", referencing the [[wikipedia:YOLO (motto)|acronym]] of the saying, "You only live once."
+*When asked about the "proof of friendship" in the beginning stages of the case, Newman is quoted as saying, "Proof?! We don't need no stinkin' proof!..." This is a reference to a [[wikipedia:Stinking badges|well-known and widely (mis)quoted line]] that originally comes from the 1927 novel ''[[wikipedia:The Treasure of the Sierra Madre|The Treasure of the Sierra Madre]]'': "'All right,' Curtin shouted back. 'If you are the police, where are your badges? Let's see them.' 'Badges, to god-damned hell with badges! We have no badges. In fact, we don't need badges. I don't have to show you any stinking badges, you god-damned ''cabrón'' and ''<nowiki>chinga tu madre!'</nowiki>'' The [[wikipedia:The Treasure of the Sierra Madre (film)|film adaptation]] of the book says, "'If you're the police where are your badges?' 'Badges? We ain't got no badges. We don't need no badges! I don't have to show you any stinkin' badges!'"
+* Before the start of the second trial day, Cykes says, "Okay, all that's left now is to reach out to the truth!" This may be a reference to the song "Reach Out to the Truth" from the game ''[[w:c:megamitensei:Persona 4|Persona 4]]''.
+*During the second trial day, examining Scuttlebutt in her box on the outdoor stage leads to Cykes commenting, "so this is the future cardboard box technology has afforded us, huh?". This could be a reference to the Level-5 franchise ''[[Wikipedia:Little Battlers Experience |Little Battlers Experience]]'' (also known as ''Danball Senki''; lit. Cardboard War-chronicles). The franchise takes place in the near future, akin to ''Ace Attorney'', and features the invention of super reinforced cardboard technology as part of its backstory.
+*During Hugh's Mood Matrix section, he strikes a pose similar to the iconic ''[[Wikipedia:Lupin III|Lupin III]]'' run.
+
+==Development==
+*Underneath his coat, [[Eustace Winner]] from ''[[Ace Attorney Investigations 2: Prosecutor's Gambit]]'' wears a blue Themis Legal Academy uniform. It was confirmed by the ''Gyakuten Saiban 5 Official Complete Guidebook'' that he studied there, and that the blue uniform he wears was previously the uniform for students taking the prosecutor course until it was changed in later years to the red uniform seen in ''Turnabout Academy''.
+* Excluding a brief sequence in ''[[Farewell, My Turnabout]]'' wherein the player controls [[Maya Fey]], ''Turnabout Academy'' is the only episode in the entire ''[[Ace Attorney]]'' series in which a female character is playable during an [[investigation]].
+
+==Errors==
+[[File:Means staff.png|thumb|right|iOS (top) vs. 3DS (bottom)]] 
+*In the English 3DS version of ''[[Phoenix Wright: Ace Attorney - Dual Destinies]]'', Means is erroneously holding his staff during the first encounter with him, which should not be the case as before the mock trial, it had been stabbed into Courte's body. This error is corrected in subsequent releases.
+*During Means's breakdown while he is writing "G", the sound effects of the chalk still sound like he is writing "有", making it sound out of sync. This was corrected in ''[[Apollo Justice: Ace Attorney Trilogy]]''.
+*After the trial has been won, Newman says, "I think I'll stick with '''become '''a prosecutor after all." which should be '''becoming'''.
+*When pressing the final statement in Aristotle Means's first testimony, he says "You cannot '''possible''' overturn my claims." which should be '''possibly.'''
+*After the cutscene with Juniper on stage, Athena says, "Wow! That '''what''' SO much fun!" This should be '''was'''.
+*When Apollo is telling Athena not to lose hope against Means, he says, "The truth will always '''wins''' against people like him." This should be '''win''' for subject-verb agreement.
+*When Blackquill objects to Athena calling Professor Means to the stand, he says, "He said it's often all too easy to '''overlooked''' critical symptoms!".
+*During the trial when O'Conner claims to have used a body double, Blackquill says, "Your Baldness, summon an ambulance this '''instance'''. The witness is stark, raving mad." which should be '''instant'''.
+*When discussing the case with Gavin, in reference to the killer and the statue-smasher, Gavin says, "Nein, I suspect they might be one '''in''' the same." This should be '''and'''.
+*As Athena is pointing out how the school banner could be used to carry the body, she declares "What do think this one could have carried?!" It is missing a word, and should be "what do '''you''' think".
+*When Hugh confesses that his "genius" was fake, he says "I '''accidently''' learned that my parents have been paying good money for my grades." This should be '''accidentally'''.
+{{episodes}}
+
+==References==
+<references />
+[[Category:Cases]]
+[[Category:Phoenix Wright: Ace Attorney - Dual Destinies]]
+
+[[de:Wandel an der Akademie]]
+[[Category:Game episodes]]

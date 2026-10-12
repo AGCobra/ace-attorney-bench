@@ -1,0 +1,4541 @@
+{{Case Tab|Turnabout Succession}}
+[[File:Turnabout Succession.png|thumb|400px|center]]
+{{Transcript Tab5|Turnabout Succession}}
+
+<center>...Showdown time.</center>
+
+
+I... I lost.
+
+It's only a game of poker.
+
+A game I've played for a long time... and only lost twice.
+
+...Who was the first?
+
+The man I "killed"... of course.
+
+......
+
+...Well. It seems I've found the partner I've been looking for all along.
+
+...Over a game of cards?
+
+Why, yes. Over a game of cards.
+
+Phoenix:<br>
+That was how we first met. ...Seven years ago.
+
+<center>{{Color|#0070C0|-- Seven Years Earlier --<br>Phoenix Wright's Final Trial}}</center>
+
+-----
+
+<center>{{Color|green|April 19, 9:27 AM<br>District Court<br>Defendant Lobby No. 2}}</center>
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine evidence
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Attorney's Badge
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Back side
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Each attorney's badge has a number engraved on the back. No two numbers are the same. So if you drop it, people will know it was you. Better make sure I don't lose mine.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+{{Color|#0070C0|(Whew, OK. It's been a long time since I've felt like such a rookie. Got to try and relax.)}} Ah, good morning, Mr. Enigmar.
+
+Enigmar:<br>
+I'm... sorry to have sprung this on you so suddenly.
+
+Phoenix:<br>
+I received the files from your previous attorney only yesterday. Honestly, I'm not entirely sure I'm prepared.
+
+Enigmar:<br>
+...I understand I am asking the impossible of you.
+
+Phoenix:<br>
+Yes, well, you haven't really told me what happened yet! All we did... was play cards.
+
+Enigmar:<br>
+And that was enough.
+
+Phoenix:<br>
+{{Color|#0070C0|(Actually, it wasn't. Trust me.)}}
+
+???:<br>
+Ooh! Morning, Daddy!
+
+Enigmar:<br>
+Ah, I'm so glad you came.
+
+???:<br>
+You OK, Daddy? They picking on you?
+
+Enigmar:<br>
+Ha ha ha ha ha ha ha. I am fine, as always. This old boy is here to help me, after all.
+
+Phoenix:<br>
+{{Color|#0070C0|(That's "young man" to you.)}} Good morning. That's a cute outfit you have on.
+
+???:<br>
+Thanks! My first show's today, after all!
+
+Phoenix:<br>
+Oh, I'm sure it is! {{Color|#0070C0|(What the heck is she talking about?)}}
+
+???:<br>
+Oh... Old boy!
+
+Phoenix:<br>
+Huh? Me? {{Color|#0070C0|(Look what he's started.)}}
+
+???:<br>
+Um, uh... Here.
+
+Phoenix:<br>
+What's this...?
+
+???:<br>
+I dunno! I just got it over there in the hall. They told me to give it to the "old boy in the blue suit with the spiky hair". They said it was really important!
+
+Enigmar:<br>
+...What's this? A memo for you or some such?
+
+Phoenix:<br>
+Hmm... Not from the looks of it. {{Color|#0070C0|(What is this? Looks like a page from someone's diary.)}} I'll give it a read later.
+
+{{Color|#0070C0|Notebook Page added to the Court Record.}}
+
+Enigmar:<br>
+Well, how do you feel about the trial today?
+
+Phoenix:<br>
+We'll get through it. Somehow. Incidentally... the prosecutor today is a new guy, I hear.
+
+Enigmar:<br>
+Ah... An easy win, then, yes?
+
+Phoenix:<br>
+They're calling him a "true thoroughbred in the history of the prosecutor's office". ...Of course, there's one of those every year.
+
+Enigmar:<br>
+...The switching of attorneys just before the trial... ...I know it is a difficult situation I put you in. But... allow me to say one thing, Mr. Wright.
+
+Phoenix:<br>
+...Yes?
+
+Enigmar:<br>
+They will not be able to pronounce me guilty today. So, do your best, but do not worry.
+
+Phoenix:<br>
+{{Color|#0070C0|(First time a defendant's ever given me a pep speech...)}} I'll do what I can.
+
+Enigmar:<br>
+Ha ha ha ha ha ha ha. I see you do not understand. You see, it will be {{Color|#E16935|impossible}} for them to declare a verdict.
+
+Phoenix:<br>
+I-Impossible?
+
+Enigmar:<br>
+Yes. Isn't that right, Trucy?
+
+Trucy:<br>
+Yup! You bet, Daddy.
+
+Phoenix:<br>
+{{Color|#0070C0|(My first look at the case was only yesterday. And the information I was given was a tad bit lacking, to be honest. Still, I'll do what I can. ...For their sake.)}}
+
+Enigmar:<br>
+I believe the curtains will be lifting any time now. I am in your capable hands, Mr. Wright.
+
+Phoenix:<br>
+My client is Shadi Enigmar. Known to the world as {{Color|#E16935|Zak Gramarye}}. A wildly popular magician, star of Troupe Gramarye. His mentor, {{Color|#E16935|Magnifi Gramarye}}, was a rare breed of magician. He single-handedly ushered in a golden age of stage magic... until he was shot dead. And Zak Gramarye is the {{Color|#E16935|suspect}}.
+
+-----
+
+<center>{{Color|green|April 19, 10:00 AM<br>District Court<br>Courtroom No. 7}}</center>
+
+
+Judge:<br>
+Court is now in session for the trial of Shadi Enigmar.
+
+Phoenix:<br>
+The defense is ready, Your Honor.
+
+???:<br>
+......
+
+Judge:<br>
+Is the prosecution ready?
+
+???:<br>
+I was just thinking, is this what all the fuss is about? Bit of a buzz-kill, really.
+
+Judge:<br>
+"Buzz-kill"...? Is this some new kind of crime?
+
+???:<br>
+One of the worst. This is a trial, ja? Where are the sweaty palms? The pounding hearts? A Gavinners concert's got ten times the thrill this gig's got.
+
+Judge:<br>
+Who... were you, again?
+
+Klavier:<br>
+Klavier. Klavier Gavin. I came... to get the party started. Legally, ja?
+
+Judge:<br>
+Gavin? Defense Attorney Kristoph Gavin's...?
+
+Klavier:<br>
+Ah, figures my bro's more famous in this part of town.
+
+Phoenix:<br>
+{{Color|#0070C0|(Klavier Gavin... Lead singer for the megahit band, the Gavinners. You're out of your league, rock-boy.)}}
+
+Klavier:<br>
+I know what you're thinking: "You're out of your league, rock-boy."
+
+Phoenix:<br>
+......
+
+Klavier:<br>
+True, my debut single, "13 Years Hard Time for Love", went platinum overnight... ...but that's just a hobby to me compared to this, ja?
+
+Phoenix:<br>
+...Talkative, aren't you? I like your affected Euro-rock accent, by the way.
+
+Klavier:<br>
+I'm just getting warmed up, Herr Attorney Wright.
+
+Judge:<br>
+Perhaps you would be so kind as to fill us in on the case?
+
+Klavier:<br>
+...Achtung, baby. Time to call on the opening act. ...What was his name again? Ah yes... Detective Gumshoe! Hit it!
+
+-----
+
+Klavier:<br>
+...And you are?
+
+Gumshoe:<br>
+Hey, you were the one who called me up here... sir. Name's Dick Gumshoe. I'm a homicide detective down at the precinct.
+
+Phoenix:<br>
+{{Color|#0070C0|(Detective Gumshoe... Long time no see.)}}
+
+Gumshoe:<br>
+Hey, you!
+
+Phoenix:<br>
+H-Huh? Me?
+
+Gumshoe:<br>
+Today's the day, pal. Today, I win, and you lose! I got confidence in my testimony today, see.
+
+Phoenix:<br>
+{{Color|#0070C0|(What, you normally lack confidence in your testimony...?)}}
+
+Klavier:<br>
+...Herr Detective, this is my stage. Can the antics.
+
+Gumshoe:<br>
+Huh...?
+
+Klavier:<br>
+All this "hey you"-ing and such. And I could care less about your history together.
+
+Gumshoe:<br>
+Urk.
+
+Judge:<br>
+...Very well, Detective Gumshoe, if you would. Please tell us about the case at hand.
+
+Gumshoe:<br>
+It happened six days back, in a room at the General Hospital! The facts are as simple as they come. Here's the crime scene. The victim was a patient, asleep in a hospital bed. The killer comes in, puts a pistol to his forehead, and bam. Lights out. ...Them's the facts.
+
+Judge:<br>
+Hmm... Not so long ago, the victim, Magnifi Gramarye was a famous man. He had the entire country under his "magical spell", as it were.
+
+Klavier:<br>
+Ah yes, the great magician. He retired years ago, though. Say the name "Magnifi" to one of my generation... and you'd be lucky to get a blank stare.
+
+Judge:<br>
+Yes, though I'm sure the youngsters today know his disciples even better. I daresay {{Color|#E16935|Troupe Gramarye}} has made quite a name for themselves.
+
+Gumshoe:<br>
+Anyhow, the retired Magnifi's been in the hospital for the last year. Hmm, what was it? A mall-ignorant tutor or something. Doing something to his liver, I think. Yeah.
+
+Judge:<br>
+A "malignant tumor", perhaps?
+
+Klavier:<br>
+In other words, he had {{Color|#E16935|liver cancer}}. He had only three months left to live, in fact.
+
+{{Color|#0070C0|Magnifi's Chart added to the Court Record.}}
+
+Judge:<br>
+Hmm... The facts do seem simple enough. But... something's not right.
+
+Klavier:<br>
+...The victim was already climbing a three-month stairway to heaven. ...Why not wait for him to knock-knock-knock on heaven's door? Why {{Color|#E16935|shoot}} him?
+
+Phoenix:<br>
+{{Color|#0070C0|(I wouldn't have put it quite so lyrically, but it's true. Why make the effort to commit murder when the victim was about to die?)}}
+
+Gumshoe:<br>
+Incidentally, the victim had a serious case of diabetes.
+
+Phoenix:<br>
+Diabetes?
+
+Klavier:<br>
+In fact, he was about to "shoot up" with insulin... ...when he was shot with a pistol. The syringe was found at the crime scene. Chronic diabetes... and cancer. As much as it pains me to say it... ...the victim was clearly at the end of his life.
+
+{{Color|#0070C0|Small Syringe added to the Court Record.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine evidence
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Small Syringe
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Syringe barrel
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+...I always hated getting shots. I guess Magnifi was giving himself the insulin shots... There's no way I could do that... *shudder* ...! Wait! If Magnifi used this to inject his insulin... ...why are there no traces of it having been used? Hmm... Something to keep in mind.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+Judge:<br>
+Hmm... I believe the question before us is clear, then. Why did the killer have to shoot this dying man? What reason could he have had?
+
+Klavier:<br>
+...Very well, Detective. Perhaps you can enlighten us as to the {{Color|#E16935|circumstances}} of the shooting.
+
+Gumshoe:<br>
+Y-Yes, sir! 
+
+-----
+
+<center>{{Color|blue|Witness Testimony}}</center>
+<center>{{Color|#E16935|-- The Circumstances --}}</center>
+
+Gumshoe:<br>
+Actually... the victim kind of ordered the defendant to do him in.<br>
+A few days before it happened, the victim sent a letter "ordering" his own murder.<br>
+The defendant did what was asked of him, and shot the old man in the forehead!<br>
+The bullet was fired from the pistol found at the scene, no doubt about it.<br>
+And the pistol definitely belonged to the old man, sir!
+
+-----
+
+Judge:<br>
+Wh-Whaaat!? You're saying the victim {{Color|#E16935|ordered}} his own shooting?
+
+Klavier:<br>
+Those are the facts. I have here the letter in question.
+
+{{Color|#0070C0|Magnifi's Letter added to the Court Record.}}
+
+Judge:<br>
+...Very unusual, indeed! Although, could such a thing as a letter really cause one to pull a trigger, I wonder?
+
+Klavier:<br>
+I believe the answer to that question can be found at the end of the letter.
+
+Judge:<br>
+Ah... "You cannot refuse, and we both know the reason why." Detective Gumshoe, can you explain this to the court?
+
+Gumshoe:<br>
+Unfortunately, even the defendant won't say a peep about that bit, sir.
+
+Phoenix:<br>
+One thing bothers me about this. Why didn't he just say "{{Color|#E16935|11}}"? Why have him come at "{{Color|#E16935|11:05}}" without some specific reason...?
+
+Klavier:<br>
+The devil is in the details, Herr Attorney...
+
+Judge:<br>
+Well? Was there some reason?
+
+Klavier:<br>
+As it turns out, there was. Every night, for a half hour, starting at 11:00... ...the victim, Magnifi Gramarye, was given an IV.
+
+Phoenix:<br>
+An IV...?
+
+Judge:<br>
+There it is in the picture, off to the side of the bed.
+
+Klavier:<br>
+At 11:00, a doctor would come to set up the IV. Thirty minutes later, he would come back for the empty bag. This happened every night, without fail.
+
+Phoenix:<br>
+So that was the only time they could meet without the chance of an untimely interruption. ...During his IV.
+
+Judge:<br>
+Very well, shall we begin? ...Mr. Wright, your cross-examination, if you would!
+
+Phoenix:<br>
+{{Color|#0070C0|(What's this "{{Color|#E16935|reason he couldn't refuse}}", I wonder? He could have at least mentioned it to me...)}}
+
+-----
+
+<center>{{Color|red|Cross Examination}}</center>
+<center>{{Color|#E16935|-- The Circumstances --}}</center>
+
+Gumshoe:<br>
+{{Color|green|Actually... the victim kind of ordered the defendant to do him in.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Holdit.gif]]
+
+Phoenix:<br>
+Just because he got the letter doesn't mean he went through with it!
+
+Klavier:<br>
+Oh? I disagree. The victim was, indeed, shot in the forehead, after all. Just as he had commanded.
+
+Phoenix:<br>
+It could be a set-up. But let's not be in such a hurry. Maybe we should let the witness talk for a change.
+
+Gumshoe:<br>
+...Thanks, pal.
+
+Klavier:<br>
+...... Fine. I can play it slow as well as I can play it fast. On with the testimony, Detective Gumshoe.
+}}
+{{Boxes end}}
+
+Gumshoe:<br>
+{{Color|green|A few days before it happened, the victim sent a letter "ordering" his own murder.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Holdit.gif]]
+
+Phoenix:<br>
+...And this letter was sent by the victim?
+
+Gumshoe:<br>
+There it is! Gotcha! You're all mine this time, pal.
+
+Phoenix:<br>
+...Huh?
+
+Gumshoe:<br>
+I had the handwriting checked out, of course. It's the victim's, no mistake!
+
+Phoenix:<br>
+Ah, I see...
+
+Gumshoe:<br>
+Ha ha ha ha ha! Score one for the boys!
+
+Phoenix:<br>
+{{Color|#0070C0|(I didn't "lose". I was just ascertaining the facts. ...So why am I so annoyed?)}}
+
+Judge:<br>
+But... a letter ordering your own death? Things aren't what they used to be, I guess.
+
+Phoenix:<br>
+I'm not sure this is exactly "commonplace", even now, Your Honor.
+
+Gumshoe:<br>
+...So anyway, guess I'll keep going while I'm ahead!
+}}
+{{Boxes end}}
+
+Gumshoe:<br>
+{{Color|green|The defendant did what was asked of him, and shot the old man in the forehead!}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Holdit.gif]]
+
+Phoenix:<br>
+...How can you be so sure!?
+
+Gumshoe:<br>
+Hey, you gotta learn to stop relying on people to do your thinking for you, pal. Learn to think for yourself! Get that noggin cranking!
+
+Phoenix:<br>
+{{Color|#0070C0|(You fail to grasp the concept of "questioning", detective.)}}
+
+Gumshoe:<br>
+First, we got this letter. It says "{{Color|#E16935|shoot... in the forehead}}" loud and clear.
+
+Phoenix:<br>
+I can see that. But I still wouldn't do it.
+
+Gumshoe:<br>
+Well, maybe you need to grow yourself a backbone, pal.
+
+Phoenix:<br>
+{{Color|#0070C0|(You fail to grasp the concept of "shooting people is bad", detective.)}}
+
+Gumshoe:<br>
+We also found the defendant's pistol at the scene.
+
+Klavier:<br>
+Traces of gunpowder residue shows that it had been fired recently.
+
+Judge:<br>
+...Well, Mr. Wright? As far as I can tell from looking at this photo... ...there seems to be no issue with the prosecution's claim.
+
+Phoenix:<br>
+{{Color|#0070C0|(The photo... Maybe there's something in there I can use. So they're saying the defendant "{{Color|#E16935|shot the victim in the forehead}}"? I think there's a {{Color|#E16935|hole}} in the prosecution's argument! Clearly, Mr. Enigmar...)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = I have no clue.
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Unfortunately, nothing in this picture suggests he didn't do it.
+
+Judge:<br>
+Ah, I see. That is unfortunate.
+
+Phoenix:<br>
+...Huh?
+
+Klavier:<br>
+Well, let's pay it no mind and carry on, shall we? I like a fast tempo.
+
+Phoenix:<br>
+...Huh?
+
+Gumshoe:<br>
+Hey, I still got stuff to talk about, pal!
+
+Phoenix:<br>
+{{Color|#0070C0|(...Everyone's so eager to move on. So of course, I want to slow down. ...Is there really not a single clue in this picture?)}}
+
+Judge:<br>
+Back to the testimony, if you would, detective.
+
+''Leads back to cross-examination''
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = didn't pull the trigger.
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+People don't normally commit murder just because their teacher told them to. Which means the defendant didn't fire that pistol!
+
+Klavier:<br>
+[[File:Objection.gif]]
+
+Klavier:<br>
+...This is your position, then?
+
+Phoenix:<br>
+Um, well, yes.
+
+Klavier:<br>
+This is the sort of occasion when my brother would present some "evidence".
+
+Phoenix:<br>
+...Ah.
+
+Klavier:<br>
+Did you have some evidence you wanted to show us? Something proving it wasn't the defendant who shot the old man?
+
+Phoenix:<br>
+...... ......
+
+Judge:<br>
+Penalty for excessive perspiration, Mr. Wright!
+
+Phoenix:<br>
+{{Color|#0070C0|(But it's a cold sweat, Your Honor...)}}
+
+''Leads back to cross-examination''
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = shot something else.
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Looking at this photo, {{Color|#E16935|another possibility}} occurs to me.
+
+Judge:<br>
+Yes...?
+
+Phoenix:<br>
+What does the letter tell us? That the defendant had a "{{Color|#E16935|reason he couldn't refuse}}" his teacher's wishes.
+
+Gumshoe:<br>
+Bingo, pal! That's why the defendant popped him one in the forehead!
+
+Phoenix:<br>
+Oh? The defense disagrees. You see, the defendant had {{Color|#E16935|another choice}} he could make.
+
+Klavier:<br>
+[[File:Objection.gif]]
+
+Klavier:<br>
+What, and you can prove that with this photo!?
+
+Phoenix:<br>
+...I can prove he had a {{Color|#E16935|choice}}, yes.
+
+Judge:<br>
+"The defendant might have fired, like he was ordered. But he didn't shoot the victim's forehead." Well, let's hear what you're thinking, Mr. Wright. {{color|green|If he didn't shoot the victim's forehead, what did the defendant shoot?}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present clown doll's forehead
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+Judge:<br>
+The clown doll...?
+
+Phoenix:<br>
+Take a closer look. See? It's been {{Color|#E16935|shot}} in the forehead, too.
+
+Judge:<br>
+Ah...! There's a {{Color|#E16935|hole}} in its forehead!
+
+Phoenix:<br>
+Yes, and a {{Color|#E16935|hole}} in the prosecution's claim!
+
+Klavier:<br>
+[[File:Objection.gif]]
+
+Klavier:<br>
+Hah! And I suppose you have a reason as to why he'd shoot the clown doll?
+
+Phoenix:<br>
+He didn't just shoot the {{Color|#E16935|doll}}. He shot the doll's {{Color|#E16935|forehead}}.
+
+Klavier:<br>
+His "forehead"...? Aah...!
+
+Phoenix:<br>
+Let's read the "orders" once more, shall we? "...You will shoot, one shot, square in the forehead." ...Which is exactly what he did. He shot the clown doll square in the forehead!
+
+Judge:<br>
+The defense has raised an intriguing possibility. That hole in the clown's forehead... It definitely looks like it was shot! Bailiff! Send someone to investigate this matter!
+
+Klavier:<br>
+[[File:Objection.gif]]
+
+Klavier:<br>
+I admit, I'm impressed. But I expected nothing less. Still, this doesn't mean he {{Color|#E16935|didn't shoot the victim}}!
+
+Phoenix:<br>
+[[File:Objection.gif]]
+
+Phoenix:<br>
+Perhaps he did have to shoot a forehead, as ordered. But the letter says nothing about whose forehead... This was the only way he had to follow his orders without taking a life!
+
+Judge:<br>
+Hmm. The bullet hole in the clown doll's forehead does demand an explanation. It might very well be a clue. Yet Prosecutor Gavin is right. It alone does not prove the defendant's innocence. You cannot say for sure the defendant didn't shoot the victim.
+
+Klavier:<br>
+So sorry, Mr. Wright. How sad it is to see the mighty fall.
+
+Phoenix:<br>
+{{Color|#0070C0|(...How sad it is to see the novice's overconfidence. He doesn't realize just how big this little "{{Color|#E16935|hole}}" is going to get.)}}
+
+Judge:<br>
+...Detective Gumshoe. Please take this new-found fact into account as you continue your testimony.
+
+''Adds statement "So what if he shot the clown? He still shot the victim, pal!"''
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present anything else
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+Judge:<br>
+Ah... I see! Which is to say... ...I have no idea what you're talking about. Prosecutor Gavin?
+
+Klavier:<br>
+The defendant had a choice other than shooting the victim in the forehead? ...Perhaps I might suggest one. He could have shot this attorney in the forehead!
+
+Phoenix:<br>
+...Urk!
+
+Judge:<br>
+Ah... I see. Which is to say... ...I still don't see. Still, when in doubt, give a penalty, I always say.
+
+Phoenix:<br>
+{{Color|#0070C0|(Ugh. Time to think this one through again.)}}
+
+''Leads back to cross-examination''
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press (after adding statement)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Holdit.gif]]
+
+Phoenix:<br>
+But... it might have been the clown's forehead he shot.
+
+Gumshoe:<br>
+OK, so he practiced first on the doll, then shot him!
+
+Phoenix:<br>
+He "practiced" in the middle of the hospital? Anyone could have come in at any moment!
+
+Gumshoe:<br>
+Yeah, but no one did come, did they, pal? Besides, it's what I woulda done. "Always look before you shoot," I say.
+
+Klavier:<br>
+...Might I suggest we move on? This is getting us nowhere.
+
+Phoenix:<br>
+{{Color|#0070C0|(Patience. We'll get there sooner than you think.)}}
+
+Judge:<br>
+Very well. Please continue with your testimony, detective.
+}}
+{{Boxes end}}
+
+Gumshoe:<br>
+{{Color|green|The bullet was fired from the pistol found at the scene, no doubt about it.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Holdit.gif]]
+
+Phoenix:<br>
+You mean this pistol, the one in the crime scene photo?
+
+Gumshoe:<br>
+...That's the one! It's a funny-looking gun so there's no mistaking it.
+
+Klavier:<br>
+We compared the bullet taken from the victim's skull with a bullet fired from this gun. The rifling marks on the bullets were a perfect match.
+
+Phoenix:<br>
+So... you verified the murder weapon, in other words.
+
+Gumshoe:<br>
+You bet we did!
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press (after pressing fifth statement, before Stage Pistol is added to the Court Record)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Holdit.gif]]
+
+Phoenix:<br>
+You mean this pistol, the one in the crime scene photo?
+
+Gumshoe:<br>
+...That's the one! It's a funny-looking gun so there's no mistaking it.
+
+Klavier:<br>
+We compared the bullet taken from the victim's skull with a bullet fired from this gun. The rifling marks on the bullets were a perfect match.
+
+Phoenix:<br>
+So... you verified the murder weapon, in other words.
+
+Gumshoe:<br>
+You bet we did!
+
+Judge:<br>
+...The court would like to see the pistol in question.
+
+Gumshoe:<br>
+You got it, sir! Here she is!
+
+Judge:<br>
+Well. This truly is a "blast" from the past.
+
+Gumshoe:<br>
+It's a stage pistol for magic shows, see. But it can fire real bullets.
+
+Judge:<br>
+Hmm. It looks so much bigger in real life than on TV.
+
+Gumshoe:<br>
+Yeah, but it can only hold one round. ...By the way, the pistol's firing chamber is empty. ...And it shows traces of having been fired recently.
+
+Phoenix:<br>
+So... were any fingerprints found on the gun?
+
+Klavier:<br>
+...Unfortunately, no. Of course, the defendant is known for wearing gloves. We might say that a lack of fingerprints is, in fact, a "fingerprint" of its own.
+
+Judge:<br>
+Ah ha! Intriguing point, well made!
+
+Phoenix:<br>
+Whoa whoa whoa! Not well made! Not intriguing!
+
+Judge:<br>
+In any case, the court accepts this evidence.
+
+{{Color|#0070C0|Stage Pistol added to the Court Record.}}
+
+Judge:<br>
+...My grandchild would get a kick out of seeing this. ...But now it's time to return to our testimony.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine evidence
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Stage Pistol
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Chamber
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+If you look closely, you can see how the pistol's made to bend here. It's a one-shot model, and I guess this bend is where you load it. So... this is the famous Gramarye Golden Sun. They say kids used to love pretending they had one of those. I wonder if they pretended to miss their targets, too?
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+Gumshoe:<br>
+{{Color|green|And the pistol definitely belonged to the old man, sir!}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Holdit.gif]]
+
+Phoenix:<br>
+...Why are you so certain?
+
+Gumshoe:<br>
+What pile of sand has your head been stuck in all this time, pal? You never heard of "Zak & Valant's Quick-Draw Shootem"?
+
+Phoenix:<br>
+Huh? What's that?
+
+Gumshoe:<br>
+One of the defendant's specialties. Zak and Valant stand on either side of a girl! Then, they shoot! But the bullets don't hit her! Instead, they hit everything else on stage!!! This was one of the pistols they used in their show. Got a great design, huh? The kids love it.
+
+Klavier:<br>
+Many boys and girls joined the police because of that pistol, I hear.
+
+Phoenix:<br>
+{{Color|#0070C0|(You know, that would explain a lot about the police force.)}}
+
+Gumshoe:<br>
+Troupe Gramarye stopped doing that act a while ago. The old man held on to that pistol ever since.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press (after pressing fourth statement, before Stage Pistol is added to the Court Record)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Holdit.gif]]
+
+Phoenix:<br>
+...Why are you so certain?
+
+Gumshoe:<br>
+What pile of sand has your head been stuck in all this time, pal? You never heard of "Zak & Valant's Quick-Draw Shootem"?
+
+Phoenix:<br>
+Huh? What's that?
+
+Gumshoe:<br>
+One of the defendant's specialties. Zak and Valant stand on either side of a girl! Then, they shoot! But the bullets don't hit her! Instead, they hit everything else on stage!!! This was one of the pistols they used in their show. Got a great design, huh? The kids love it.
+
+Klavier:<br>
+Many boys and girls joined the police because of that pistol, I hear.
+
+Phoenix:<br>
+{{Color|#0070C0|(You know, that would explain a lot about the police force.)}}
+
+Gumshoe:<br>
+Troupe Gramarye stopped doing that act a while ago. The old man held on to that pistol ever since.
+
+Judge:<br>
+...The court would like to see the pistol in question.
+
+Gumshoe:<br>
+You got it, sir! Here she is!
+
+Judge:<br>
+Well. This truly is a "blast" from the past.
+
+Gumshoe:<br>
+It's a stage pistol for magic shows, see. But it can fire real bullets.
+
+Judge:<br>
+Hmm. It looks so much bigger in real life than on TV.
+
+Gumshoe:<br>
+Yeah, but it can only hold one round. ...By the way, the pistol's firing chamber is empty. ...And it shows traces of having been fired recently.
+
+Phoenix:<br>
+So... were any fingerprints found on the gun?
+
+Klavier:<br>
+...Unfortunately, no. Of course, the defendant is known for wearing gloves. We might say that a lack of fingerprints is, in fact, a "fingerprint" of its own.
+
+Judge:<br>
+Ah ha! Intriguing point, well made!
+
+Phoenix:<br>
+Whoa whoa whoa! Not well made! Not intriguing!
+
+Judge:<br>
+In any case, the court accepts this evidence.
+
+{{Color|#0070C0|Stage Pistol added to the Court Record.}}
+
+Judge:<br>
+...My grandchild would get a kick out of seeing this. ...But now it's time to return to our testimony.
+}}
+{{Boxes end}}
+
+Gumshoe:<br>
+{{Color|green|So what if he shot the clown? He still shot the victim, pal!}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Holdit.gif]]
+
+Phoenix:<br>
+So let me get this straight. You're saying my client first shot the clown, then shot the victim?
+
+Gumshoe:<br>
+Hey! Not a bad summary, pal!
+
+Phoenix:<br>
+{{Color|#0070C0|(More of a confirmation than a summary, but whatever.)}}
+
+Klavier:<br>
+That was really more of a confirmation than a summary. But our defense attorney seems pleased enough with himself.
+
+Phoenix:<br>
+{{Color|#0070C0|(Do these people ever miss a chance to mock me?)}}
+
+Klavier:<br>
+Well, now that Mr. Wright's gotten that out of his system... ...shall we continue with the testimony?
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Stage Pistol
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Objection.gif]]
+
+''Leads to:''<br>
+"The trickiest cases often seem the simplest."
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+{{Color|#0070C0|(...I didn't have time to gather all the details before coming in here. This testimony might be my only source of information. Better pay attention... and read this letter carefully.)}}
+
+-----
+
+Phoenix:<br>
+The trickiest cases often seem the simplest. Prosecutor Gavin, you missed the {{Color|#E16935|bullet hole}} in the clown's forehead. If you hadn't missed that, you might have come to a very different conclusion. ...Understand?
+
+Gumshoe:<br>
+Y-Yeah, but like I just said, pal... ...after he shot the clown in the forehead, he went and...
+
+Phoenix:<br>
+[[File:Objection.gif]]
+
+Phoenix:<br>
+...Did nothing of the sort to the victim. The pistol proves he could not.
+
+Judge:<br>
+The murder weapon? How?
+
+Phoenix:<br>
+It's quite simple, Your Honor. This pistol only holds one bullet at a time.
+
+Gumshoe:<br>
+Ah...!
+
+Phoenix:<br>
+If he had shot the clown in the forehead... ...he couldn't have shot the victim, too!
+
+Gumshoe:<br>
+Yeeeeeeeeeeeeeargh!
+
+Klavier:<br>
+[[File:Objection.gif]]
+
+Klavier:<br>
+Th-That's not a contradiction. Not even close! All he had to do was reload the pistol after the first shot!
+
+Phoenix:<br>
+[[File:Objection.gif]]
+
+Phoenix:<br>
+Oh? Where did he get the extra bullet? They're not so easy to come by, you know. If you claim the defendant "{{Color|#E16935|had one ready}}"... ...then prove to us how he got it!
+
+Klavier:<br>
+Urk...! ...... Heh... Ha ha ha... I had a feeling this wasn't over yet. No... this party's just getting started. And I haven't proven anything yet, beyond my good looks, and startling record sales.
+
+Phoenix:<br>
+{{Color|#0070C0|(And utter lack of humility.)}}
+
+Judge:<br>
+Hmm... Ah... what's this? It seems that the prosecution has another witness prepared.
+
+Klavier:<br>
+Like I said, Herr Detective was just the warm-up act.
+
+Gumshoe:<br>
+...Ugh.
+
+Klavier:<br>
+Now that the audience has gotten a taste of what's to come, they're ready.
+
+Phoenix:<br>
+...Ready for what?
+
+Klavier:<br>
+For my decisive witness, of course. A witness who, you will find, can prove one thing for us: That it was Zak Gramarye who shot the victim in the forehead!
+
+Judge:<br>
+...Very well. We will pause for a 15-minute recess.
+
+Phoenix:<br>
+{{Color|#0070C0|(This might be my lucky break... I'll need that 15 minutes to talk to my client... Zak.)}}
+
+Judge:<br>
+...Court is adjourned!
+
+<div style="text-align: right;">To be continued.</div>
+
+-----
+
+<center>{{Color|green|April 19, 11:21 AM<br>District Court<br>Defendant Lobby No. 2}}</center>
+
+
+Zak:<br>
+Very impressive, Mr. Wright. I have to say, I expected nothing less.
+
+Phoenix:<br>
+...We've only just begun. I was hoping you could tell me a bit more about what happened, actually.
+
+Zak:<br>
+I did not think you would believe me if I told you. Better that you discovered the truth for yourself. I was thinking of you, you know.
+
+Phoenix:<br>
+I think we need less thinking and more talking! That night in the hospital... What really happened?
+
+Zak:<br>
+Ah, the way your eyes gleam, Mr. Wright... ...you'll scare Trucy.
+
+Phoenix:<br>
+{{Color|#0070C0|(Speaking of which, where is she?)}}
+
+Zak:<br>
+You have seen the problem yourself: the letter.
+
+Phoenix:<br>
+The "{{Color|#E16935|one shot in the forehead}}" one, right?
+
+Zak:<br>
+Yes, and the {{Color|#E16935|reason}} he speaks of. I could not deny my mentor's wishes... even if it meant my own death.
+
+Phoenix:<br>
+Why not...?
+
+Zak:<br>
+This is something I will not say... for now, at least.
+
+Phoenix:<br>
+{{Color|#0070C0|(What's this "for now" business?)}}
+
+Zak:<br>
+I have done many things in my life, some well, some poorly. But this is a cross we must bear alone to our graves.
+
+Phoenix:<br>
+..."{{Color|#E16935|We}}"?
+
+Zak:<br>
+You wanted to know about the night of the incident?
+
+Phoenix:<br>
+{{Color|#0070C0|(Finally... This guy sure likes to take his time getting to the important stuff.)}}
+
+Zak:<br>
+Of course, I had no intention of shooting my mentor. I snuck into his room that night at the appointed time. And found there upon his bedside table two pistols.
+
+Phoenix:<br>
+..."{{Color|#E16935|Two}}"?
+
+Zak:<br>
+Yes. The one I had used on stage... ...and the one that had been used by my partner, Valant.
+
+Phoenix:<br>
+Oh, for the "Zak & Valant's Quick-Draw" thing?
+
+Zak:<br>
+My mentor... had the look of one sleeping. I stood by his bedside, hearing only the light sound of his breathing. ...Then I took the pistol into my hand. I cannot deny that my resolve faltered then, for a moment.
+
+Phoenix:<br>
+You "faltered"...? You mean you thought about shooting him?
+
+Zak:<br>
+Recall {{Color|#E16935|there was a reason I could not refuse}} his request. His last such request... though not his first.
+
+Phoenix:<br>
+So... there were other requests you "couldn't refuse" before?
+
+Zak:<br>
+To be honest, I've not always been steadfast... and I fear I've brought pain upon Trucy.
+
+Phoenix:<br>
+{{Color|#0070C0|(Was Magnifi {{Color|#E16935|coercing}} his disciples somehow? Just what was going on in Troupe Gramarye...?)}}
+
+Zak:<br>
+Yet... in the end, I did not shoot him. Instead, I turned and shot the clown! I took the pistol I had fired and placed it in my pocket.
+
+Phoenix:<br>
+In your pocket?
+
+Zak:<br>
+I believe if you examine the bullet in the clown's head... ...you will find it to be different than the one in my mentor. The... What were those called?
+
+Phoenix:<br>
+"Rifling marks".
+
+Zak:<br>
+Yes. Well, that is all I have to tell you... concerning the case.
+
+Phoenix:<br>
+"Concerning the case"...? You mean, there's something else you can tell me?
+
+Zak:<br>
+Heh... Ha ha ha! You are a fascinating man, Mr. Wright.
+
+Phoenix:<br>
+...Thanks?
+
+Zak:<br>
+Yes... there is something. My mentor... his eyes opened.
+
+Phoenix:<br>
+What!? Magnifi Gramarye...?
+
+Zak:<br>
+The old devil. He was not asleep, you see. ...Of course, the gunshot would have woken him anyway. And there we had our last discussion as mentor and pupil. It was not a long discussion. Maybe five, ten minutes or so.
+
+Phoenix:<br>
+What did you talk about...?
+
+Zak:<br>
+Ha ha. Mr. Wright. ...Did I not just tell you? It does not concern this case.
+
+Phoenix:<br>
+{{Color|#0070C0|(Zak Gramarye... He seems pretty steadfast to me... or maybe just stubborn.)}}
+
+Bailiff:<br>
+Mr. Wright! Your presence is requested in the courtroom!
+
+Zak:<br>
+Once again, I am in your hands.
+
+Phoenix:<br>
+...Right. Let's get back in there.
+
+-----
+
+<center>{{Color|green|April 19, 11:37 AM<br>District Court<br>Courtroom No. 7}}</center>
+
+
+Judge:<br>
+Court is now back in session.
+
+Klavier:<br>
+During our recess, a bullet was found in and dug out from the clown's head.
+
+Judge:<br>
+Well! This is news! And the rifling marks...?
+
+Klavier:<br>
+There wasn't time to do a detailed analysis. Though they did find the weapon type matches the murder weapon.
+
+Judge:<br>
+Hmm... Well, that's not very conclusive, is it?
+
+Klavier:<br>
+Which is why I'm about to call my very decisive witness.
+
+Phoenix:<br>
+Your "decisive witness"? How many times have I heard those words... ...though they often turn out to be far less decisive than you think.
+
+Klavier:<br>
+...Oh, don't worry on my account. I'm quite confident this witness will do the job. After all, he is intimately acquainted with the players in our little production... ...being the other half of Troupe Gramarye's famous duo... "Zak & Valant"!
+
+Phoenix:<br>
+{{Color|#0070C0|(Valant Gramarye... So, we get to meet the Great Magnifi's {{Color|#E16935|other disciple}}!)}}
+
+-----
+
+Klavier:<br>
+Perhaps we'll start by asking your name and occupation?
+
+Valant:<br>
+Valant Gramarye... Magician.
+
+Judge:<br>
+Er, and you're the "decisive witness", are you? You can prove your fellow student... your partner's guilt?
+
+Valant:<br>
+"Fate"... the grand illusion, filled with traps and tricks.
+
+Phoenix:<br>
+W-Wait! The shooting took place in that hospital after 11 o'clock at night! If you're a "witness", does that mean you were there that late?
+
+Valant:<br>
+If one were to deduce this logically, the conclusion is... yes!
+
+Phoenix:<br>
+Um... OK. {{Color|#0070C0|(I always get the characters, don't I?)}}
+
+Klavier:<br>
+I have an interesting fact for you. You see, several days before the crime... ...my witness received this.
+
+Judge:<br>
+That... looks very familiar...
+
+Phoenix:<br>
+W-Wait... That's the same letter Zak Gramarye received!
+
+Valant:<br>
+Yes. Or perhaps I should say "ta da"!
+
+Judge:<br>
+Order! Order! Order! And what does it say? Surely not the same thing!
+
+Klavier:<br>
+Perhaps you should see for yourself.
+
+Judge:<br>
+Why, it's practically the same! The court accepts this into evidence!
+
+{{tt|{{Color|#0070C0|Magnifi's Second Letter added to the Court Record.}}|Changed from [Magnifi's Letter 2 added to the Court Record.] in the original release}}
+
+Judge:<br>
+This is most unusual... Exactly what was going on with you folks? What exactly was your "Troupe Gramarye" up to?
+
+Valant:<br>
+...By which you mean?
+
+Judge:<br>
+I'm just having trouble envisioning a man who would ask his students to kill him. Both of them, no less!
+
+Klavier:<br>
+It's just my opinion, Herr Judge. But from these letters, I'd say he was coercing them, not asking them.
+
+Valant:<br>
+We walked the magician's path together, and in so doing, shared much of our lives. When people are so close, there is strain... a warping of relations, you might say. ...Yet this has nothing to do with the case at hand.
+
+Phoenix:<br>
+{{Color|#0070C0|(By which you mean you're not going to tell us. ...Which makes me wonder even more about this "{{Color|#E16935|reason they couldn't refuse}}".)}}
+
+Judge:<br>
+...Well, let's get on with the testimony for starters. The defendant, Zak Gramarye stands accused. Tell us why.
+
+Valant:<br>
+...Oh, I'll do more than that. "For where he walks, the red roses rise singing hymns to the miracle that is magic!"
+
+Phoenix:<br>
+Fascinating. Though, I hardly need to remind you... ...that the evidence could just as clearly point to you as the suspect. The {{Color|#E16935|letter}}, the {{Color|#E16935|murder weapon}}... ...and now, the {{Color|#E16935|two bullets}} found at the scene.
+
+Judge:<br>
+In fact, the only difference seems to be the designated time...
+
+Valant:<br>
+Ha ha ha ha ha ha ha ha! As every magician knows... {{Color|#E16935|timing}} is everything.
+
+Klavier:<br>
+Yes... And now it's time to get this party fired up! 
+
+-----
+
+<center>{{Color|blue|Witness Testimony}}</center>
+<center>{{Color|#E16935|-- The Night of the Crime --}}</center>
+
+Valant:<br>
+That night, I visited the hospital room at the time Magnifi requested.<br>
+The smell of gunpowder hung in the room... and my mentor had taken his final bow.<br>
+I did not imagine my fellow student might have received the same instructions!<br>
+Yet a deal with the dead is still a deal. Death's sweet kiss... I gave to the clown.<br>
+Then I informed the doctor and the police.
+
+-----
+
+Judge:<br>
+Hmm... So you were the one who reported the crime?
+
+Valant:<br>
+Indeed. I would think... ...this fact alone would clear my name of suspicion!
+
+Phoenix:<br>
+Let's not jump to any conclusions!
+
+Judge:<br>
+Yes, the cross-examination generally comes before the conclusions in this court. But, if your testimony proves to be true... ...then the defendant, Zak Gramarye, is guilty.
+
+Phoenix:<br>
+{{Color|#0070C0|(And if it wasn't Zak Gramarye, then the killer was you, Valant! And no disappearing act will get you out of that.)}}
+
+-----
+
+<center>{{Color|red|Cross Examination}}</center>
+<center>{{Color|#E16935|-- The Night of the Crime --}}</center>
+
+Valant:<br>
+{{Color|green|That night, I visited the hospital room at the time Magnifi requested.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Holdit.gif]]
+
+Phoenix:<br>
+...Which, according to the letter, was 11:20 PM?
+
+Valant:<br>
+...Indeed. In magic, timing is everything.
+
+Phoenix:<br>
+...Right.
+
+Valant:<br>
+Consider, the illusion of teleportation. If I were to appear on stage before my stunt double has left, how would that look? Why, it would reveal the very secrets of my magic!
+
+Klavier:<br>
+Now that you've revealed the very secrets of your magic for all of us, let's move on. You went at the designated time... and what did you see?
+}}
+{{Boxes end}}
+
+Valant:<br>
+{{Color|green|The smell of gunpowder hung in the room... and my mentor had taken his final bow.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Holdit.gif]]
+
+Phoenix:<br>
+So... you weren't worried for your own safety at all? I mean, you smelled gunpowder, yes? What if the shooter was still nearby?
+
+Valant:<br>
+I... I did not consider this, to be honest. It is forbidden for a magician to have a good imagination.
+
+Phoenix:<br>
+...Uh, really? {{Color|#0070C0|(Isn't magic all about illusions and imagination?)}} How about this: you were the shooter, which is why you weren't afraid.
+
+Valant:<br>
+N-Now you are the one imagining! It is forbidden for a lawyer to have a good imagination.
+
+Judge:<br>
+The witness will refrain from pausing so suspiciously before responding. ...My forbidden imagination is starting to imagine things.
+}}
+{{Boxes end}}
+
+Valant:<br>
+{{Color|green|I did not imagine my fellow student might have received the same instructions!}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Holdit.gif]]
+
+Phoenix:<br>
+Which brings us back to this "reason" neither of you could refuse.
+
+Valant:<br>
+So it does. And my partner, he did not refuse.
+
+Phoenix:<br>
+But Magnifi wrote the same thing to you. Why could you "refuse" if Zak couldn't?
+
+Valant:<br>
+Because I have a will of steel! Of course... ...I also do this trick where I bend steel bars. So perhaps steel isn't all so strong.
+
+Phoenix:<br>
+{{Color|#0070C0|(...So which is it!?)}}
+
+Valant:<br>
+...Mind if I continue?
+}}
+{{Boxes end}}
+
+Valant:<br>
+{{Color|green|Yet a deal with the dead is still a deal. Death's sweet kiss... I gave to the clown.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Holdit.gif]]
+
+Phoenix:<br>
+There were two bullet holes at the scene: one in the victim, and one in the clown. You're saying the one who shot the clown... was you?
+
+Valant:<br>
+No doubt my partner Zak has said much the same thing.
+
+Phoenix:<br>
+{{Color|#0070C0|(Yeah, because whoever didn't shoot the clown committed murder. I'd better dig around here a bit more... and see what I turn up.)}} Mr. Valant... Let me ask about something else concerning the crime scene, namely...
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = the bullet in the pistol.
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+In order to shoot a pistol, you need a bullet. Where was the bullet?
+
+Valant:<br>
+...I entered the room, and took the pistol in my hand. The bullet was already loaded, ready to fire at any time. A magician is always prepared, you see.
+
+Phoenix:<br>
+Prepared for...?
+
+Valant:<br>
+One never knows when a miracle will be called for. A magician always has seven doves in his pocket, and a white rabbit up each sleeve!
+
+Klavier:<br>
+Clearly, we're dealing with professionals here.
+
+Judge:<br>
+Hmm... Is this bullet that was loaded in the pistol really so important?
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Quite important
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Without a loaded bullet, we wouldn't have a murder. It's very important, Your Honor.
+
+Judge:<br>
+...Very well. Please add this detail to your testimony!
+
+Valant:<br>
+...What can I do, but obey?
+
+''Changes statement from "Yet a deal with the dead is still a deal. Death's sweet kiss... I gave to the clown." to "The pistol was already loaded. I merely had to pull the trigger."''
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Not important
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+...Actually, let me ask about something else.
+
+Judge:<br>
+Very well. The witness may continue with the testimony.
+
+Valant:<br>
+...What can I do, but obey?
+
+''Leads back to cross-examination''
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = the location of the pistol.
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Where exactly was the pistol when you entered the room?
+
+Valant:<br>
+...Atop a small bedside table, it was. As if to say, "Here I am, take me into your hand, pull my trigger. Shoot him."
+
+Klavier:<br>
+The victim clearly wanted to be shot.
+
+Judge:<br>
+But... why?
+
+Klavier:<br>
+Perhaps he wanted to go out... with a bang? ...Yet we will never hear the truth from his lips, so all we can do... is guess.
+
+Judge:<br>
+Hmm... Is the location of the pistol all that important?
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Quite important
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Without a murder weapon, there would be no murder! It's very important, Your Honor.
+
+Judge:<br>
+...Very well. Please add this detail to your testimony!
+
+Valant:<br>
+...What can I do, but obey?
+
+''Changes statement from "Yet a deal with the dead is still a deal. Death's sweet kiss... I gave to the clown." to "I took up the pistol from the small table and shot the clown."''
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Not important
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+...Actually, let me ask about something else.
+
+Judge:<br>
+Very well. The witness may continue with the testimony.
+
+Valant:<br>
+...What can I do, but obey?
+
+''Leads back to cross-examination''
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = the number of pistols.
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+How many pistols were there when you entered the room?
+
+Valant:<br>
+...By which you mean what, precisely?
+
+Phoenix:<br>
+Two pistols were used in the "Zak & Valant Quick-Draw Shootem", correct? One for each of you.
+
+Valant:<br>
+You are well informed, yet... ...only one of my "old friends" sat in the hospital room that night.
+
+Phoenix:<br>
+{{Color|#0070C0|(What did Zak tell me back in the lobby...?)}}
+
+-----
+
+Zak:<br>
+Of course, I had no intention of shooting my mentor. I snuck into his room that night at the appointed time. And found there upon his bedside table two pistols. I took the pistol I had fired and placed it in my pocket.
+
+-----
+
+Judge:<br>
+Hmm... I see no problem with that statement. Only one pistol is visible in the photograph of the crime scene, after all.
+
+Phoenix:<br>
+...... So you picked up that pistol and fired it?
+
+Valant:<br>
+Indeed I did. Allakazam... Allakazing... Allakaboom.
+
+Judge:<br>
+Hmm... Is the number of pistols really so important?
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Quite important
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+The number of pistols is quite important, Your Honor.
+
+Judge:<br>
+...Very well. Please add this detail to your testimony!
+
+Valant:<br>
+...What can I do, but obey?
+
+''Changes statement from "Yet a deal with the dead is still a deal. Death's sweet kiss... I gave to the clown." to "Only one pistol was in the hospital room that night. With it, I shot the clown."''
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Not important
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+...Actually, let me ask about something else.
+
+Judge:<br>
+Very well. The witness may continue with the testimony.
+
+Valant:<br>
+...What can I do, but obey?
+
+''Leads back to cross-examination''
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+Valant:<br>
+{{Color|green|The pistol was already loaded. I merely had to pull the trigger.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Holdit.gif]]
+
+Phoenix:<br>
+If the pistol was already loaded, something doesn't make sense. Why weren't the victim's fingerprints on it?
+
+Valant:<br>
+You should know that we of the Troupe Gramarye are capable of many things. One of these being the levitation of iron balls... without touching them.
+
+Klavier:<br>
+There's no magic involved here. The shooter was just methodical, is all. He simply wiped everything of fingerprints.
+
+Phoenix:<br>
+{{Color|#0070C0|(Can't really do much with fingerprints that weren't there. Maybe I should ask about something else?)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = the location of the pistol.
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Where exactly was the pistol when you entered the room?
+
+Valant:<br>
+...Atop a small bedside table, it was. As if to say, "Here I am, take me into your hand, pull my trigger. Shoot him."
+
+Klavier:<br>
+The victim clearly wanted to be shot.
+
+Judge:<br>
+But... why?
+
+Klavier:<br>
+Perhaps he wanted to go out... with a bang? ...Yet we will never hear the truth from his lips, so all we can do... is guess.
+
+Judge:<br>
+Hmm... Is the location of the pistol all that important?
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Quite important
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Without a murder weapon, there would be no murder! It's very important, Your Honor.
+
+Judge:<br>
+...Very well. Please add this detail to your testimony!
+
+Valant:<br>
+...What can I do, but obey?
+
+''Changes statement from "The pistol was already loaded. I merely had to pull the trigger." to "I took up the pistol from the small table and shot the clown."''
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Not important
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+...Actually, let me ask about something else.
+
+Judge:<br>
+Very well. The witness may continue with the testimony.
+
+Valant:<br>
+...What can I do, but obey?
+
+''Leads back to cross-examination''
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = the number of pistols.
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+How many pistols were there when you entered the room?
+
+Valant:<br>
+...By which you mean what, precisely?
+
+Phoenix:<br>
+Two pistols were used in the "Zak & Valant Quick-Draw Shootem", correct? One for each of you.
+
+Valant:<br>
+You are well informed, yet... ...only one of my "old friends" sat in the hospital room that night.
+
+Phoenix:<br>
+{{Color|#0070C0|(What did Zak tell me back in the lobby...?)}}
+
+-----
+
+Zak:<br>
+Of course, I had no intention of shooting my mentor. I snuck into his room that night at the appointed time. And found there upon his bedside table two pistols. I took the pistol I had fired and placed it in my pocket.
+
+-----
+
+Judge:<br>
+Hmm... I see no problem with that statement. Only one pistol is visible in the photograph of the crime scene, after all.
+
+Phoenix:<br>
+...... So you picked up that pistol and fired it?
+
+Valant:<br>
+Indeed I did. Allakazam... Allakazing... Allakaboom.
+
+Judge:<br>
+Hmm... Is the number of pistols really so important?
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Quite important
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+The number of pistols is quite important, Your Honor.
+
+Judge:<br>
+...Very well. Please add this detail to your testimony!
+
+Valant:<br>
+...What can I do, but obey?
+
+''Changes statement from "The pistol was already loaded. I merely had to pull the trigger." to "Only one pistol was in the hospital room that night. With it, I shot the clown."''
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Not important
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+...Actually, let me ask about something else.
+
+Judge:<br>
+Very well. The witness may continue with the testimony.
+
+Valant:<br>
+...What can I do, but obey?
+
+''Leads back to cross-examination''
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = No need
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+{{Color|#0070C0|(...On second thought, let's run with this testimony for a while longer.)}}
+
+''Leads back to cross-examination''
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+Valant:<br>
+{{Color|green|I took up the pistol from the small table and shot the clown.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Holdit.gif]]
+
+Phoenix:<br>
+Why did you do that? I would think calling the police would come first.
+
+Valant:<br>
+Then you know nothing of the relationship between a master and his disciple! If your master says die, you die. Do you understand?
+
+Phoenix:<br>
+So, you're going to die?
+
+Valant:<br>
+Certainly not! ...It was but an example! In any case, I wanted to fulfill my obligation. A final courtesy to a great mentor, perhaps. Or, perhaps not!
+
+Phoenix:<br>
+{{Color|#0070C0|(...Perhaps I'm totally confused. Maybe I should ask about something else?)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = the bullet in the pistol.
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+In order to shoot a pistol, you need a bullet. Where was the bullet?
+
+Valant:<br>
+...I entered the room, and took the pistol in my hand. The bullet was already loaded, ready to fire at any time. A magician is always prepared, you see.
+
+Phoenix:<br>
+Prepared for...?
+
+Valant:<br>
+One never knows when a miracle will be called for. A magician always has seven doves in his pocket, and a white rabbit up each sleeve!
+
+Klavier:<br>
+Clearly, we're dealing with professionals here.
+
+Judge:<br>
+Hmm... Is this bullet that was loaded in the pistol really so important?
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Quite important
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Without a loaded bullet, we wouldn't have a murder. It's very important, Your Honor.
+
+Judge:<br>
+...Very well. Please add this detail to your testimony!
+
+Valant:<br>
+...What can I do, but obey?
+
+''Changes statement from "I took up the pistol from the small table and shot the clown." to "The pistol was already loaded. I merely had to pull the trigger."''
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Not important
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+...Actually, let me ask about something else.
+
+Judge:<br>
+Very well. The witness may continue with the testimony.
+
+Valant:<br>
+...What can I do, but obey?
+
+''Leads back to cross-examination''
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = the number of pistols.
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+How many pistols were there when you entered the room?
+
+Valant:<br>
+...By which you mean what, precisely?
+
+Phoenix:<br>
+Two pistols were used in the "Zak & Valant Quick-Draw Shootem", correct? One for each of you.
+
+Valant:<br>
+You are well informed, yet... ...only one of my "old friends" sat in the hospital room that night.
+
+Phoenix:<br>
+{{Color|#0070C0|(What did Zak tell me back in the lobby...?)}}
+
+-----
+
+Zak:<br>
+Of course, I had no intention of shooting my mentor. I snuck into his room that night at the appointed time. And found there upon his bedside table two pistols. I took the pistol I had fired and placed it in my pocket.
+
+-----
+
+Judge:<br>
+Hmm... I see no problem with that statement. Only one pistol is visible in the photograph of the crime scene, after all.
+
+Phoenix:<br>
+...... So you picked up that pistol and fired it?
+
+Valant:<br>
+Indeed I did. Allakazam... Allakazing... Allakaboom.
+
+Judge:<br>
+Hmm... Is the number of pistols really so important?
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Quite important
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+The number of pistols is quite important, Your Honor.
+
+Judge:<br>
+...Very well. Please add this detail to your testimony!
+
+Valant:<br>
+...What can I do, but obey?
+
+''Changes statement from "I took up the pistol from the small table and shot the clown." to "Only one pistol was in the hospital room that night. With it, I shot the clown."''
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Not important
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+...Actually, let me ask about something else.
+
+Judge:<br>
+Very well. The witness may continue with the testimony.
+
+Valant:<br>
+...What can I do, but obey?
+
+''Leads back to cross-examination''
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = No need
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+{{Color|#0070C0|(...On second thought, let's run with this testimony for a while longer.)}}
+
+''Leads back to cross-examination''
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+Valant:<br>
+{{Color|green|Only one pistol was in the hospital room that night. With it, I shot the clown.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Holdit.gif]]
+
+Phoenix:<br>
+So you took the only pistol there, and fired it?
+
+Valant:<br>
+...That's correct.
+
+Phoenix:<br>
+And that pistol was this one, which was left at the crime scene?
+
+Valant:<br>
+Good show! I see you, too, are a magician of sorts.
+
+Phoenix:<br>
+{{Color|#0070C0|(And you're an idiot of sorts... Do you have any idea what you just said...?)}}
+
+Klavier:<br>
+I see the fire in your eyes as you glare at the witness. So how about heating up this trial a bit? These slow ballads bore me.
+
+Phoenix:<br>
+{{Color|#0070C0|(Hmm... I've got a hunch, but maybe that's all it is. Maybe I should ask about something else?)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = the bullet in the pistol.
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+In order to shoot a pistol, you need a bullet. Where was the bullet?
+
+Valant:<br>
+...I entered the room, and took the pistol in my hand. The bullet was already loaded, ready to fire at any time. A magician is always prepared, you see.
+
+Phoenix:<br>
+Prepared for...?
+
+Valant:<br>
+One never knows when a miracle will be called for. A magician always has seven doves in his pocket, and a white rabbit up each sleeve!
+
+Klavier:<br>
+Clearly, we're dealing with professionals here.
+
+Judge:<br>
+Hmm... Is this bullet that was loaded in the pistol really so important?
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Quite important
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Without a loaded bullet, we wouldn't have a murder. It's very important, Your Honor.
+
+Judge:<br>
+...Very well. Please add this detail to your testimony!
+
+Valant:<br>
+...What can I do, but obey?
+
+''Changes statement from "Only one pistol was in the hospital room that night. With it, I shot the clown." to "The pistol was already loaded. I merely had to pull the trigger."''
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Not important
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+...Actually, let me ask about something else.
+
+Judge:<br>
+Very well. The witness may continue with the testimony.
+
+Valant:<br>
+...What can I do, but obey?
+
+''Leads back to cross-examination''
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = the location of the pistol.
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Where exactly was the pistol when you entered the room?
+
+Valant:<br>
+...Atop a small bedside table, it was. As if to say, "Here I am, take me into your hand, pull my trigger. Shoot him."
+
+Klavier:<br>
+The victim clearly wanted to be shot.
+
+Judge:<br>
+But... why?
+
+Klavier:<br>
+Perhaps he wanted to go out... with a bang? ...Yet we will never hear the truth from his lips, so all we can do... is guess.
+
+Judge:<br>
+Hmm... Is the location of the pistol all that important?
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Quite important
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Without a murder weapon, there would be no murder! It's very important, Your Honor.
+
+Judge:<br>
+...Very well. Please add this detail to your testimony!
+
+Valant:<br>
+...What can I do, but obey?
+
+''Changes statement from "Only one pistol was in the hospital room that night. With it, I shot the clown." to "I took up the pistol from the small table and shot the clown."''
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Not important
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+...Actually, let me ask about something else.
+
+Judge:<br>
+Very well. The witness may continue with the testimony.
+
+Valant:<br>
+...What can I do, but obey?
+
+''Leads back to cross-examination''
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = No need
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+{{Color|#0070C0|(...On second thought, let's run with this testimony for a while longer.)}}
+
+''Leads back to cross-examination''
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Stage Pistol
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Objection.gif]]
+
+''Leads to:''<br>
+"According to the defendant, Zak Gramarye, when he entered the room..."
+}}
+{{Boxes end}}
+
+Valant:<br>
+{{Color|green|Then I informed the doctor and the police.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Holdit.gif]]
+
+Phoenix:<br>
+So you informed the police... What did you do then?
+
+Valant:<br>
+...What do you suppose I did? Used my magic to levitate my mentor's corpse, perhaps?
+
+Phoenix:<br>
+I don't know, that's why I'm asking. Now please answer the question and skip the sarcasm.
+
+Valant:<br>
+After I made my report, I called the doctor, and we returned to the room. While we waited for the police to arrive, we discussed... stomach medicine.
+
+Klavier:<br>
+We've confirmed this with the doctor. It all checks out. He praised Mr. Valant's knowledge of stomach medicine, in fact.
+
+Valant:<br>
+...Ah, it is an honor I do not deserve. But, I accept.
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+{{Color|#0070C0|(Both of Magnifi's students received the same letter. Both admit to having gone to the hospital that night. Two bullets were fired... and one of them killed Magnifi! Time to find the cracks in his testimony...)}}
+
+-----
+
+Phoenix:<br>
+According to the defendant, Zak Gramarye, when he entered the room... ...there were {{Color|#E16935|two}} pistols on that table.
+
+Judge:<br>
+Two...?
+
+Phoenix:<br>
+One of those pistols he used to shoot the clown in the forehead. Then he left with it in his pocket.
+
+Klavier:<br>
+Of course, this is what he would say. Unlike the hapless clown, we must assume our defendant has some brains in his head.
+
+Phoenix:<br>
+...Well, what about what Mr. Valant has told us? You see, there's something about his testimony that doesn't make sense.
+
+Valant:<br>
+...What might that be? I told you, I took the pistol that was there, and shot the clown...
+
+Phoenix:<br>
+That's your story, at least.
+
+Valant:<br>
+...?
+
+Phoenix:<br>
+But the {{Color|#E16935|rifling marks}} tell a very different story, Mr. Valant. Recall what Prosecutor Gavin told us!
+
+-----
+
+Klavier:<br>
+We compared the bullet taken from the victim's skull with a bullet fired from this gun. The rifling marks on the bullets were a perfect match.
+
+-----
+
+Valant:<br>
+Ah...
+
+Phoenix:<br>
+Mr. Valant, if you fired this pistol... ...then YOU shot the victim in the forehead!
+
+Judge:<br>
+Order! Order! Order!!! Well, this is all rather sudden...
+
+Klavier:<br>
+[[File:Objection.gif]]
+
+Klavier:<br>
+Heh heh heh heh... What have I done?
+
+Judge:<br>
+P-Prosecutor Gavin?
+
+Klavier:<br>
+I owe the court an apology. ...Sorry.
+
+Phoenix:<br>
+S-Sorry for what!?
+
+Klavier:<br>
+You see, I was unaware that {{Color|#E16935|two}} of these unique pistols were crafted. The analysis of the rifling marks only proved the {{Color|#E16935|type of gun}} that fired them.
+
+Phoenix:<br>
+[[File:Objection.gif]]
+
+Phoenix:<br>
+But... But that's not what you told us before! You said you'd {{Color|#E16935|verified the murder weapon}}!
+
+Klavier:<br>
+Which is why I'm apologizing to you now. Quite sincerely, I might add. ...Would you hold me accountable for a mistake made in my youth?
+
+Phoenix:<br>
+That was just this morning!
+
+Klavier:<br>
+...I am still young. And, I might add, it wasn't really my fault. If the defendant had only admitted he took one pistol from the scene of the crime... ...we would not be having this pleasant discussion now.
+
+Phoenix:<br>
+...!
+
+Judge:<br>
+Hmm. Valant Gramarye?
+
+Valant:<br>
+...Yes, Your Honor?
+
+Judge:<br>
+You were presented to this court as a "decisive witness". But you've proven to be more "divisive" than "decisive".
+
+Klavier:<br>
+[[File:Objection.gif]]
+
+Klavier:<br>
+...You'll see, in time.
+
+Phoenix:<br>
+...!
+
+Klavier:<br>
+The testimony so far has merely been a review of the "facts". The proof... comes next.
+
+Judge:<br>
+Care to elaborate, Prosecutor Gavin?
+
+Klavier:<br>
+When Mr. Valant entered the hospital room, the victim had already been shot. As his next testimony will prove! Herr Wright, the real fight is about to begin.
+
+Phoenix:<br>
+{{Color|#0070C0|(...Bring it.)}}
+
+Judge:<br>
+Very well. The witness will now testify to the court. Help us determine who shot what!
+
+-----
+
+<center>{{Color|blue|Witness Testimony}}</center>
+<center>{{Color|#E16935|-- Who Shot What --}}</center>
+
+Valant:<br>
+I arrived in the hospital room at the appointed time, which is to say 11:20 PM.<br>
+After discovering the body, I fulfilled my obligation... then called in the doctor.<br>
+The doctor examined the body before the police arrived...<br>
+He was quite clear about the time of death: 11:10 PM.<br>
+And the one in the room at the time was my partner... not me.
+
+-----
+
+Judge:<br>
+Hmm... Those times are rather close, you have to admit. You're talking about an alibi established over a matter of minutes. To use a 10-minute discrepancy as the basis of your alibi...
+
+Klavier:<br>
+...Is easy to explain in this situation, Herr Judge. For example... ...take our debut hit single, "13 Years Hard Time For Love". Cue to the song, press the play button, and it will play for 2 minutes, 15 seconds. Do it a hundred times, the result is the same.
+
+Phoenix:<br>
+{{Color|#0070C0|(Their debut single was only 2 minutes and 15 seconds long? What a rip-off!)}}
+
+Klavier:<br>
+Magic is a world of utmost precision! Hocus pocus... requires admirable focus. And in the time of death determined by the doctor there is an incontrovertible truth.
+
+Judge:<br>
+...Very well. The prosecution warns us that we're dealing with rather precise times. And we can expect the cross-examination to require the same level of precision.
+
+Klavier:<br>
+I would hope the defense refrains from its customarily broad, sweeping accusations. ...Lest we blur the focus this case so clearly demands.
+
+Judge:<br>
+...Point taken. Baseless remarks will result in a penalty. Carry on, Mr. Wright!
+
+Phoenix:<br>
+{{Color|#0070C0|(Carry on... Right.)}}
+
+-----
+
+<center>{{Color|red|Cross Examination}}</center>
+<center>{{Color|#E16935|-- Who Shot What --}}</center>
+
+Valant:<br>
+{{Color|green|I arrived in the hospital room at the appointed time, which is to say 11:20 PM.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Holdit.gif]]
+
+Phoenix:<br>
+11:20 PM... Can you prove that's when you arrived?
+
+Valant:<br>
+Alas, such a feat may be beyond even the Great Valant. For there was no one in that room but Magnifi, and he was departed, after a fashion.
+
+Klavier:<br>
+I have here defendant Zak Gramarye's sworn deposition. "I snuck into his room that night at the appointed time. It was 10 minutes before I left the room... and the victim was still alive."
+
+Judge:<br>
+The time indicated by this letter to Zak was {{Color|#E16935|11:05 PM}}.
+
+Klavier:<br>
+Exactly. Which means the witness could not have entered that room before 11:15! ...Because his partner was still in the middle of his crime.
+
+Judge:<br>
+I see someone did their arithmetic homework.
+
+Klavier:<br>
+You see, the defendant himself has corroborated the witness's testimony!
+
+Phoenix:<br>
+{{Color|#0070C0|(Hmm... Does that all make sense?)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Not a problem
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+I don't see any problem with that testimony.
+
+Judge:<br>
+...... If you say so. Let's continue, shall we?
+
+Valant:<br>
+Sometimes the most magical thing of all... is the truth.
+
+''Leads back to cross-examination''
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = There's a contradiction
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+...The only problem I see here is the glaring contradiction in that testimony?
+
+Judge:<br>
+...... Was that a question?
+
+Phoenix:<br>
+...... I guess it was?
+
+Klavier:<br>
+You have been warned, Herr Wright. ...Baseless remarks will be penalized.
+
+Judge:<br>
+Well put, Prosecutor Gavin! Oh, and Mr. Wright? Here's my answer to your question!
+
+Phoenix:<br>
+{{Color|#0070C0|(...Ugh...)}}
+
+''Leads back to cross-examination''
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+Valant:<br>
+{{Color|green|After discovering the body, I fulfilled my obligation... then called in the doctor.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Holdit.gif]]
+
+Phoenix:<br>
+You walk in on a murder, and the first thing you do is shoot the clown?
+
+Valant:<br>
+...The disciple does what the disciple must. My mentor's request, without reason, had caused for me a surfeit of sorrow. For what would I, Valant, be now without him? "May the soul of Magnifi the Great find greater peace above." This I muttered to myself as I pulled that lonely trigger.
+
+Klavier:<br>
+In any case, I believe this is nothing more than what we have already learned. I'm still waiting for one of those "Wright moments", Herr Attorney.
+
+Judge:<br>
+May I remind you that baseless remarks will earn penalties. Proceed with that in mind.
+
+Phoenix:<br>
+Yes, Your Honor. {{Color|#0070C0|(What a pain this is turning out to be...)}}
+}}
+{{Boxes end}}
+
+Valant:<br>
+{{Color|green|The doctor examined the body before the police arrived...}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Holdit.gif]]
+
+Phoenix:<br>
+Did the doctor say anything concerning the cause of death?
+
+Valant:<br>
+Why yes... I believe he screamed, "My God! He's been shot in the head!"
+
+Judge:<br>
+It doesn't take a doctor to notice that. I believe I would have said much the same thing.
+
+Klavier:<br>
+And I would have penned the requiem that arose in my soul at that horrid sight.
+
+Phoenix:<br>
+{{Color|#0070C0|(What ever happened to good old-fashioned investigation?)}}
+
+Klavier:<br>
+In any case, I believe this is nothing more than what we have already learned. I'm still waiting for one of those "Wright moments", Herr Attorney.
+
+Judge:<br>
+May I remind you that baseless remarks will earn penalties. Proceed with that in mind.
+
+Phoenix:<br>
+Yes, Your Honor. {{Color|#0070C0|(What a pain this is turning out to be...)}}
+}}
+{{Boxes end}}
+
+Valant:<br>
+{{Color|green|He was quite clear about the time of death: 11:10 PM.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Holdit.gif]]
+
+Phoenix:<br>
+I don't think I'm stepping out on a limb to say I have some doubts about this. How could the doctor be so precise with the time?
+
+Judge:<br>
+We do usually only get an "estimated" time of death, true. I'm not sure I've heard of a "verified" time of death.
+
+Valant:<br>
+Magic revels in making the complex appear simple, but reality is the opposite. What appears complex, in this case, is a simple matter of subtraction.
+
+Judge:<br>
+I see another person has done their arithmetic homework!
+
+Klavier:<br>
+The point here... is the {{Color|#E16935|IV}} the victim was taking. It's quite visible in the photograph of the scene. Recall what we heard earlier about the victim, Magnifi Gramarye's schedule. Every night at 11:00, Magnifi took an IV drip for thirty minutes.
+
+Judge:<br>
+I can see the IV bag right there, yes.
+
+Klavier:<br>
+Now, look a little closer. Follow the tube down from the bag to the {{Color|#E16935|end}}...
+
+Judge:<br>
+Ah...! The needle's been {{Color|#E16935|removed}}!
+
+Klavier:<br>
+Doubtlessly, it fell out when he was shot.
+
+Judge:<br>
+That would seem to be the case!
+
+Klavier:<br>
+...When the needle comes out, the IV no longer drips.
+
+Phoenix:<br>
+Ah! You could just measure the remaining IV liquid...
+
+Klavier:<br>
+...Precisely. The IV liquid functions, for our purposes, as an hourglass of sorts. This is how the doctor determined the time of death. From the amount remaining in the bag, it was determined that... ...the IV had "stopped {{Color|#E16935|10 minutes after}} administration began".
+
+{{Color|#0070C0|IV Report added to the Court Record.}}
+
+Valant:<br>
+...And so it was. When I, Valant, entered that room... ...10 minutes had passed since that horrible crime was committed! And this is proof.
+
+Judge:<br>
+Hmm... Well, Mr. Wright?
+
+Phoenix:<br>
+{{Color|#0070C0|(Hmm. Did that seem important?)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Very important
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Well, seeing how it is the {{Color|#E16935|biggest clue}} we have to the time of death... ...I'd say it's very important.
+
+Judge:<br>
+Hmm. Agreed! It would be hard to imagine a more precise way to determine the time. Behold the power of arithmetic! Very well. The witness will add this detail to his testimony!
+
+Valant:<br>
+Sometimes the most magical thing of all... is the truth.
+
+''Adds statement "The water of life springs not eternal... The remaining IV liquid proves my innocence!"''
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Not important
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+I don't see any problem with that testimony.
+
+Judge:<br>
+...... If you say so. Let's continue, shall we?
+
+Valant:<br>
+Sometimes the most magical thing of all... is the truth.
+
+''Leads back to cross-examination''
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press (subsequent times, before adding statement)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Holdit.gif]]
+
+Phoenix:<br>
+How could the doctor be so precise with the time?
+
+Judge:<br>
+We do usually only get an "estimated" time of death, true. I'm not sure I've heard of a "verified" time of death.
+
+Valant:<br>
+Magic revels in making the complex appear simple, but reality is the opposite. What appears complex, in this case, is a simple matter of subtraction.
+
+Klavier:<br>
+The point here... is the {{Color|#E16935|IV}} the victim was taking. The IV liquid functions, for our purposes, as an hourglass. You see the IV needle fell out of the victim's arm the moment he was shot.
+
+Phoenix:<br>
+Ah! You could just measure the remaining IV liquid...
+
+Klavier:<br>
+...This is how the doctor determined the time of death. From the amount remaining in the bag it was determined that... ...the IV had "stopped {{Color|#E16935|10 minutes after}} administration began".
+
+Valant:<br>
+...And so it was. When I, Valant, entered that room... ...10 minutes had passed since that horrible crime was committed! And this is proof.
+
+Judge:<br>
+Hmm... Well, Mr. Wright?
+
+Phoenix:<br>
+{{Color|#0070C0|(Hmm. Did that seem important?)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Very important
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Well, seeing how it is the {{Color|#E16935|biggest clue}} we have to the time of death... ...I'd say it's very important.
+
+Judge:<br>
+Hmm. Agreed! It would be hard to imagine a more precise way to determine the time. Behold the power of arithmetic! Very well. The witness will add this detail to his testimony!
+
+Valant:<br>
+Sometimes the most magical thing of all... is the truth.
+
+''Adds statement "The water of life springs not eternal... The remaining IV liquid proves my innocence!"''
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Not important
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+I don't see any problem with that testimony.
+
+Judge:<br>
+...... If you say so. Let's continue, shall we?
+
+Valant:<br>
+Sometimes the most magical thing of all... is the truth.
+
+''Leads back to cross-examination''
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press (after adding statement)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Holdit.gif]]
+
+Phoenix:<br>
+And he knew this by the amount of IV liquid left?
+
+Valant:<br>
+Indeed. Apparently, doctors, as well as magicians, have a few tricks up their sleeves.
+
+Klavier:<br>
+The impact of the shot caused the IV needle to drop, telling us the time of death. ...The deceased's final message to this world.
+
+Phoenix:<br>
+{{Color|#0070C0|(If I left this "alibi" go through... ...I'm finished. There has to be a hole in this somewhere. Heck, I'll take a pinprick.)}}
+}}
+{{Boxes end}}
+
+Valant:<br>
+{{Color|green|The water of life springs not eternal... The remaining IV liquid proves my innocence!}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Holdit.gif]]
+
+Phoenix:<br>
+Did you notice the IV yourself, by any chance?
+
+Valant:<br>
+When first I entered that room, the stench of gunpowder assailed me. Next, the mark of death upon my mentor's forehead! And then, his left arm did I spy, a rose, drooping and wilted. Its thorn, the discarded IV needle.
+
+Klavier:<br>
+...Knocked from the vein by the force of the shot. Luckily for you. If that IV had not been there, why... you might be a suspect.
+
+Valant:<br>
+...Indubitably so. I might say it's thanks to my lucky color.
+
+Phoenix:<br>
+Your... lucky color?
+
+Valant:<br>
+Indeed. Even today I wear it proudly 'pon my suspect self. For it always, without fail, brings me luck. Why, when "Zak & Valant" won their first Magician's Grand Prix... Yes! The very one held by the Association of International Magicians! I was adorned in this attire then, too! And our trophy: a bust. Ah, what a day that was!
+
+Phoenix:<br>
+{{Color|#0070C0|(*groan* This is one trip down memory lane no one needs.)}}
+
+Valant:<br>
+My lucky color, yes indeed! And that IV, too... ...I say, I think 'twas hued especially for me, Valant!
+
+Judge:<br>
+Hmm... That does seem to be the case, indeed. ...Well, Mr. Wright? Any thoughts on this testimony?
+
+Phoenix:<br>
+{{Color|#0070C0|(...Valant sure looks happy with himself. ...OK, how about this "lucky color" testimony?)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Not a problem
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+I don't see any problem with that testimony.
+
+Judge:<br>
+...... If you say so. Let's continue, shall we?
+
+Valant:<br>
+Sometimes the most magical thing of all... is the truth.
+
+''Leads back to cross-examination''
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = There's a contradiction
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+It certainly sounds like your lucky color's brought you plenty of luck. But not this time. Mr. Valant... your lucky color's betrayed you.
+
+Valant:<br>
+...I'm afraid you've lost me.
+
+Phoenix:<br>
+...Your Honor! The witness's testimony just now clearly contradicts the evidence!
+
+Judge:<br>
+...Whaaat!? Please recall my warning at the beginning of this cross-examination, Mr. Wright. Baseless accusations will be duly penalized! I do hope this latest accusation is well-based.
+
+Phoenix:<br>
+{{Color|#0070C0|(...Don't worry, I've got all your bases right here.)}}
+
+Judge:<br>
+...Very well. Let's hear the defense's claim. Where is your evidence that contradicts what Mr. Valant has told us?
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Crime Photo
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+''Leads to:''<br>
+"...The crime scene tells all, Your Honor."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present anything else
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+Judge:<br>
+Hmm... pity. That didn't "do it" for me, as the kids are fond of saying nowadays. Perhaps you can explain it in such a way that it would.
+
+Phoenix:<br>
+Well, I don't know whether it's the sort of evidence to "do it" for anyone but...
+
+Klavier:<br>
+[[File:Objection.gif]]
+
+Klavier:<br>
+"Do" yourself a favor and stop flailing around for excuses! ...Before you "do" yourself in! ...And "do" try to straighten your spine. All that bending over is bad for your posture.
+
+Phoenix:<br>
+...!
+
+Judge:<br>
+I've got something that should make you sit up straight.
+
+Phoenix:<br>
+{{Color|#0070C0|(Darn... I was so close on that one.)}}
+
+Judge:<br>
+...Now that we're all upstanding citizens again, back to the testimony.
+
+Valant:<br>
+Sometimes the most magical thing of all... is the truth.
+
+''Leads back to cross-examination''
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+Valant:<br>
+{{Color|green|And the one in the room at the time was my partner... not me.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Holdit.gif]]
+
+Phoenix:<br>
+You entered that hospital room at 11:20 PM. The time given by the defendant, Zak Gramarye, was 11:05 PM. ...You didn't run into him at the hospital that night?
+
+Valant:<br>
+Hmm. This is why I never perform with amateurs, you see.
+
+Phoenix:<br>
+Huh...?
+
+Valant:<br>
+Picture if you will the night-time hospital. Outside, only the pale light of the moon. If two dressed as we were to meet in such circumstances... ...I daresay that would ruin the mood completely!
+
+Phoenix:<br>
+...... The mood isn't in question here.
+
+Klavier:<br>
+I believe the witness is saying they didn't meet, ja?
+
+Valant:<br>
+For what is magic, if not the study of beauty? Us meeting was not only out of the question, it was an impossibility!
+
+Phoenix:<br>
+{{Color|#0070C0|(For what is magic, if not the study of how to make absolutely no sense at all? That said... was there a contradiction in there?)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Not a problem
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+I don't see any problem with that testimony.
+
+Judge:<br>
+...... If you say so. Let's continue, shall we?
+
+Valant:<br>
+Sometimes the most magical thing of all... is the truth.
+
+''Leads back to cross-examination''
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = There's a contradiction
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+...The only problem I see here is the glaring contradiction in that testimony?
+
+Judge:<br>
+...... Was that a question?
+
+Phoenix:<br>
+...... I guess it was?
+
+Klavier:<br>
+You have been warned, Herr Wright. ...Baseless remarks will be penalized.
+
+Judge:<br>
+Well put, Prosecutor Gavin! Oh, and Mr. Wright? Here's my answer to your question!
+
+Phoenix:<br>
+{{Color|#0070C0|(...Ugh...)}}
+
+''Leads back to cross-examination''
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+{{Color|#0070C0|(An alibi over a matter of minutes. Precise is right! Hmm. And pressing with impunity will earn me a nice penalty, too. Better focus on one thing... this "{{Color|#E16935|time of death}}".)}}
+
+-----
+
+Phoenix:<br>
+...The crime scene tells all, Your Honor.
+
+Judge:<br>
+The photo of the crime scene?
+
+Klavier:<br>
+...All this talk of color has me yearning for black and white, clear-cut simplicity. ...Tell us, Herr Wright, just where is the contradiction in this photo?
+
+Phoenix:<br>
+...My pleasure. And, I assure you, it's quite simple. ...But I can't promise anything in black and white.
+
+Judge:<br>
+...Let's hear what Mr. Wright has to say. {{Color|green|What in this photo contradicts the witness's testimony?}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present IV bag
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+''Leads to:''<br>
+"...Valant Gramarye! Let's get one thing straight about your "lucky color"."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present anywhere else
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+Judge:<br>
+...... Contrary to Mr. Wright's promises, this seems pretty black and white to me.
+
+Klavier:<br>
+...Agreed.
+
+Phoenix:<br>
+Um... how's that?
+
+Judge:<br>
+You're wrong. That black and white enough for you?
+
+Phoenix:<br>
+{{Color|#0070C0|(...Ugh. Thank you sir, may I have another... Valant's "lucky color" is the color of his clothes, right? What contradicts that?)}}
+
+''Leads back to:''<br>
+"...Let's hear what Mr. Wright has to say."
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+...Valant Gramarye! Let's get one thing straight about your "lucky color". ...It's "yellow", yes?
+
+Valant:<br>
+...Kind of takes the mystery out of it, but yes.
+
+Judge:<br>
+Something wrong with yellow, Mr. Wright?
+
+Phoenix:<br>
+Yes, there is. Decisively wrong, in fact. Take another look at the photo of the crime scene.
+
+Judge:<br>
+Wh-What's this...?
+
+Valant:<br>
+Confusion, doubt... tell us, what do your elderly eyes spy?
+
+Judge:<br>
+Even my elderly eyes can see a problem here, Mr. Valant. Look at that IV bag!
+
+Valant:<br>
+Ack! Wh-What is this...!? What foul mag... ick!
+
+Phoenix:<br>
+...It would be hard to call the IV liquid "yellow". And I'm afraid, no magic was involved in the taking of this photograph.
+
+Valant:<br>
+Ah... Alla... Allakaz... Allakanooooooooooooo!
+
+Judge:<br>
+Order! Order! Order!!! What does this mean!?
+
+Klavier:<br>
+[[File:Objection.gif]]
+
+Klavier:<br>
+This... This is some kind of mistake!
+
+Judge:<br>
+Yes, Prosecutor Gavin... Your witness's mistake.
+
+Klavier:<br>
+...!
+
+Phoenix:<br>
+{{Color|#0070C0|(The greener they are, the harder they fall... I suppose there's no substitute for experience.)}} Valant Gramarye, as you reminded us several times... ...your lucky color is {{Color|#E16935|yellow}}. But the IV is clearly not.
+
+Valant:<br>
+W-Well...
+
+Phoenix:<br>
+This contradiction can mean only one thing!
+
+Klavier:<br>
+[[File:Objection.gif]]
+
+Klavier:<br>
+...And to think... You almost had me.
+
+Phoenix:<br>
+...?
+
+Klavier:<br>
+I see your true colors now, "ace attorney" Phoenix Wright!
+
+Judge:<br>
+Something you'd like to tell us, Prosecutor Gavin? As far as this court can tell, the witness's testimony does contradict the evidence.
+
+Klavier:<br>
+Ah ha ha... Yes, a contradiction. One that I shall be pleased to hand right back to Mr. Wright!
+
+Phoenix:<br>
+How do you mean...?
+
+Klavier:<br>
+How? Because the witness has made no mistakes! I agree, at a glance, the IV liquid does appear a sort of greenish-yellow. But I assure you, the liquid itself is quite yellow.
+
+Judge:<br>
+{{Color|#E16935|Yellow liquid}}...? How can you say that? As far as I can tell from this photo, it's {{Color|#E16935|green}}...
+
+Klavier:<br>
+Yes, but what color is the IV {{Color|#E16935|bag}} itself?
+
+Phoenix:<br>
+The bag? You mean the plastic bag on the hook?
+
+Judge:<br>
+Hmm... It looks like a... I want to say "light blue"?
+
+Klavier:<br>
+Precisely. ...Figured it out yet? Put a yellow liquid in a blue bag and...?
+
+Phoenix:<br>
+...You get green.
+
+Klavier:<br>
+This, incidentally, is the liquid's true color!
+
+Judge:<br>
+...I see! Your explanation does have the ring of truth to it.
+
+Phoenix:<br>
+[[File:Objection.gif]]
+
+Phoenix:<br>
+As I thought... There's no substitute for experience, Prosecutor Gavin.
+
+Klavier:<br>
+What...?
+
+Phoenix:<br>
+You may tell a good tale. But. You've just proven something rather grave. For you, that is.
+
+Klavier:<br>
+G-Grave?
+
+Phoenix:<br>
+The liquid in the IV is yellow, yes. ...But how did this witness know that?
+
+Valant:<br>
+...!
+
+Phoenix:<br>
+It's quite unnatural when you think about it. You... did think about it, didn't you?
+
+Klavier:<br>
+...Ah... Urk!
+
+Phoenix:<br>
+Your Honor! The defense requests an explanation from the witness! At the scene of the crime, the IV liquid appears to be {{Color|#E16935|green}}! ...So let me ask! How did the witness know the IV liquid was actually yellow!?
+
+Valant:<br>
+Allakazooooooooooomg!
+
+Judge:<br>
+Order! Order! Order!!! Mr. Wright! You will explain this at once! The witness clearly knew the {{Color|#E16935|color}} of the IV liquid... ...so I'm sure it means something, but what!?
+
+Phoenix:<br>
+...I can think of only one possibility, Your Honor. The witness, Valant Gramarye... ...has testified that the IV liquid was yellow because...
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = it looked yellow.
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+There was a reason the IV liquid looked yellow to the witness! ...I bet!
+
+Judge:<br>
+...... Erm, Mr. Wright? That "I bet" at the end there... it worries me. Am I right in the assumption that you "hope" there's a reason. Not "know"?
+
+Phoenix:<br>
+...... Perhaps. Yes. Definitely.
+
+Judge:<br>
+Then allow me to crush that hope as gentle and gentlemanly as I can.
+
+Phoenix:<br>
+One more chance, please... {{Color|#0070C0|(*sigh*)}}
+
+''Leads back to:''<br>
+"...I can think of only one possibility, Your Honor."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = he'd seen it before.
+}}
+
+{{NavBox row
+|
+|
+''Leads to:''<br>
+"...From the facts before us, the answer is clear."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = he knew the IV liquid's color.
+}}
+
+{{NavBox row
+|
+|
+''Leads to:''<br>
+"...From the facts before us, the answer is clear."
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+...From the facts before us, the answer is clear. The witness knew that the IV liquid was {{Color|#E16935|yellow}}. ...Why? Because he'd seen it before. But not inside the blue bag we see in the photo. He saw the liquid by itself, in a clear, colorless bag.
+
+Judge:<br>
+I suppose he would have had to. But I'm still not clear as to what all this means.
+
+Phoenix:<br>
+Ask yourself, why would he know, if he didn't work at a hospital? ...That's where you'll find your meaning, Your Honor.
+
+Klavier:<br>
+[[File:Objection.gif]]
+
+Klavier:<br>
+I'm afraid I find nothing. So what if he knew the IV liquid's color? Leave the getting excited over absolutely nothing to our teenybopper fans, ja?
+
+Phoenix:<br>
+[[File:Objection.gif]]
+
+Phoenix:<br>
+The IV liquid is the only evidence "proving" the time of death. A 30-minute hourglass, with 20 minutes worth of sand remaining. Your claim, Prosecutor Gavin.
+
+Judge:<br>
+I remember it well.
+
+Phoenix:<br>
+However... ...there's a critical difference between an hourglass and an IV bag.
+
+Judge:<br>
+W-W-Wait! I know!!! An hourglass uses {{Color|#E16935|sand}}, but an IV bag uses {{Color|#E16935|liquid}}... ...I'm right, right?
+
+Phoenix:<br>
+As much as it pains me to say this, Your Honor, no. Unlike the sands through an hourglass, IV liquid enters the patient's body. At which point, like magic, it disappears. However! What if the amount of IV liquid had {{Color|#E16935|increased}}? You couldn't tell, could you? After all, there's no way of knowing how much went in.
+
+Klavier:<br>
+[[File:Objection.gif]]
+
+Klavier:<br>
+Let me get this straight, Herr Wright. You're saying the witness watered down the victim's IV bag!?
+
+Phoenix:<br>
+Not with water... but with IV liquid. That's how you knew the IV liquid was yellow!
+
+Valant:<br>
+Now wait. Wait. I said wait!!! How might an amateur such as myself assay to perform such a task?
+
+Phoenix:<br>
+[[File:Objection.gif]]
+
+Phoenix:<br>
+I'm an amateur, too, but I can pour water into a cup.
+
+Klavier:<br>
+[[File:Objection.gif]]
+
+Klavier:<br>
+I'm afraid there's quite a big difference between a cup and an IV bag. Quite. Can you prove our witness is capable of such a feat!?
+
+Judge:<br>
+Hmm... He has a point, amateurs. I, at least, would have some difficulty pouring IV liquid into that bag.
+
+Phoenix:<br>
+{{Color|#0070C0|(You don't need to be an expert to see the look on the witness's face! He added liquid to that IV to throw off the time of death!)}}
+
+Klavier:<br>
+...I tire of these fairy tales lacking evidence.
+
+Judge:<br>
+Well, Mr. Wright? Any solid evidence to bring us back down to earth?
+
+Phoenix:<br>
+...Valant Gramarye. I'm afraid your "magic" won't serve you well in a life of crime.
+
+Valant:<br>
+Might I ask what you're strongly suggesting?
+
+Phoenix:<br>
+...Magic relies on props. And props... become evidence. Our witness was certainly able to increase the amount of IV liquid in the bag. All he had to do was work a little magic. And the prop was...
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Small Syringe
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+''Leads to:''<br>
+"The victim's syringe..."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present anything else
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+Judge:<br>
+...... I'm afraid Mr. Wright is attempting to water down this case!
+
+Phoenix:<br>
+...Urk.
+
+Klavier:<br>
+Why add water, when you could add a penalty?
+
+Phoenix:<br>
+...Unnk.
+
+Judge:<br>
+...Why indeed!
+
+Phoenix:<br>
+{{Color|#0070C0|(That didn't go so well. I wonder if there was something at the scene... Something he could have used to add more IV liquid.)}}
+
+Judge:<br>
+Once again, Mr. Wright, if you would be so kind.
+
+''Leads back to:''<br>
+"Our witness was certainly able to increase the amount of IV liquid in the bag."
+}}
+{{Boxes end}}
+
+Judge:<br>
+The victim's syringe...
+
+Phoenix:<br>
+...It's the perfect prop for the "Magically Increasing IV" trick! And easy enough for an amateur to use.
+
+Klavier:<br>
+[[File:Objection.gif]]
+
+Klavier:<br>
+Wh-What kind of evidence is that!? The syringe was clean! Not a trace of liquid in it!
+
+Phoenix:<br>
+[[File:Objection.gif]]
+
+Phoenix:<br>
+And don't you find that odd, Prosecutor Gavin?
+
+Klavier:<br>
+Wh-What...?
+
+Phoenix:<br>
+The victim had the syringe to administer his insulin shots... ...There should have been traces of insulin left inside!
+
+Klavier:<br>
+...!
+
+Phoenix:<br>
+Well, Valant Gramarye? As you pointed out yourself, the {{Color|#E16935|IV liquid}} makes the perfect clock... ...one that you could {{Color|#E16935|manipulate}} at will!
+
+Valant:<br>
+Allak... Allakazzzzzzzaaaaaaaugh!
+
+-----
+
+Judge:<br>
+I do believe... well, with this being his first... ...that the burden of this trial has been a bit too much to bear for Prosecutor Gavin.
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine evidence
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Small Syringe
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Syringe barrel
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Valant used this to manipulate the time of death, washed it, and left the scene. ...Which is why it shows no signs of use.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+Klavier:<br>
+......
+
+Judge:<br>
+I'm afraid that, while there is a doubt as to the amount of IV liquid in that bag... ...the time of death cannot be proven. ...And that brings our trial to a close for today.
+
+Phoenix:<br>
+{{Color|#0070C0|(Well. Maybe I can squeeze an extra day out of this... I can do a little much-needed investigation work.)}}
+
+Judge:<br>
+I see there are no objections, court is adjour--
+
+Klavier:<br>
+[[File:Objection.gif]]
+
+Klavier:<br>
+Heh. Heh heh heh! ...Truly, there's no substitute for experience. Nothing blinds one to the truth so effectively.
+
+Phoenix:<br>
+...!
+
+Klavier:<br>
+A word to the wise: Underestimate the young, and they'll sweep your feet out from under you. In a way you never, ever expected. ...You see, I know exactly what you're thinking.
+
+Phoenix:<br>
+...? {{Color|#0070C0|(What's he talking about?)}}
+
+Klavier:<br>
+You say the witness used the syringe to manipulate the level of the IV liquid. But there is no proof.
+
+Phoenix:<br>
+There's no proof he didn't do it, either.
+
+Klavier:<br>
+...Yes, quite true.
+
+Phoenix:<br>
+{{Color|#0070C0|(Huh? He's admitting it?)}}
+
+Klavier:<br>
+Nor was this witness quite as decisive as I'd hoped. This, I admit. After all, why linger in the past, when the future holds so much?
+
+Judge:<br>
+You... have something in mind, Prosecutor Gavin?
+
+Klavier:<br>
+Proof, Herr Judge. I have another way to prove my case. ...With evidence, no less.
+
+Judge:<br>
+What's this...?
+
+Klavier:<br>
+This... is the victim, Magnifi Gramarye's {{Color|#E16935|diary}}.
+
+Phoenix:<br>
+Diary...?
+
+Klavier:<br>
+After going into the hospital, Magnifi began writing his memoirs, it seems. The story of his birth, his startling debut... and of meeting his disciples. It seems he intended for the last chapter to end, quite appropriately, with his death.
+
+Phoenix:<br>
+Wait... That book doesn't say what the reason was, does it? The {{Color|#E16935|reason why his disciples couldn't refuse}} his last request?
+
+Klavier:<br>
+...Sadly, it does not. What's important here... is on the last page. Apparently, the victim wrote in his journal that night. Even after the IV had begun at 11:00 PM. ...Let's read it, shall we?
+
+Judge:<br>
+Hmm... This does appear to have been written just before his death. The court accepts this into evidence.
+
+{{Color|#0070C0|Magnifi's Diary added to the Court Record.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine evidence
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Magnifi's Diary
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Pages
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+This is the last page. The diary ends here. ...! Huh?  What's this? It looks like... a page was ripped out? Well now, isn't that interesting?
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+Klavier:<br>
+Read the very last part with particular care. "This journal may end here or it may go on... but not long. That depends on his hand." Of course, by "{{Color|#E16935|his}}"... ...he refers to our defendant, Zak Gramarye.
+
+Judge:<br>
+...That would make sense, yes. He was the {{Color|#E16935|first scheduled visitor}}, after all.
+
+Klavier:<br>
+But look at what he said before that! "This journal may end here or it may go on." ..."It may go on"! Magnifi Gramarye intended to write again! That is... ...if Zak Gramarye didn't pull the trigger.
+
+Phoenix:<br>
+......
+
+Klavier:<br>
+I see the defense understands the meaning of this. The victim's diary does not "go on"... It ends! Because Magnifi's life was brought to an end by the defendant, Zak Gramarye!
+
+Judge:<br>
+Order! Order! Order!!! ...Prosecutor Gavin! Are you certain that Magnifi Gramarye wrote this!?
+
+Klavier:<br>
+...There is no mistaking his handwriting.
+
+Judge:<br>
+Well, this does seem to be significant. According to this, Magnifi did intend to continue his diary. Yet, if his diary ended here, which plainly, it did...
+
+Klavier:<br>
+...Then the one who pulled the trigger was the first visitor. ...Zak Gramarye. Well, how do you like me now, Herr Wright? Still too "green" for your tastes? Hmm?
+
+Phoenix:<br>
+...... {{Color|#0070C0|(He's right about the diary being pretty clear. Still I find it hard to believe... ...that he'd overlook such an obvious {{Color|#E16935|problem}} with his precious evidence!)}}
+
+Judge:<br>
+Well, Mr. Wright? The witness's testimony we heard was lacking... ...but put together with this evidence, it seems quite sufficient for a case.
+
+Phoenix:<br>
+{{Color|#0070C0|(...If the diary is accepted like this, the trial's over. Hmm. Maybe it's time for me to show them something.)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Show evidence
+}}
+
+{{NavBox row
+|
+|
+''Leads to:''<br>
+"I'm left with no choice but to show my own evidence."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = No need
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+{{Color|#0070C0|(I don't like anything about this situation... ...But the judge is already getting twitchy with his gavel. So I'd better show them something quick... or else.)}}
+
+''Leads to:''<br>
+"I'm left with no choice but to show my own evidence."
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+I'm left with no choice but to show my own evidence.
+
+Judge:<br>
+...What!? You have some evidence that overturns this diary!?
+
+Klavier:<br>
+Hmm... {{tt|...It's not too late to rethink this and avoid more... embarrassment.|Changed from [...It's not to [sic] late to rethink this and avoid more... embarrassment.] in the original release}}
+
+Judge:<br>
+Very well. Please show us your evidence, Mr. Wright.
+
+Klavier:<br>
+Incidentally, don't even think of showing us this diary I've just shown the court.
+
+Phoenix:<br>
+...!
+
+Klavier:<br>
+Now that we've come this far, I hope you have something a little more... decisive. Show us evidence that proves the victim continued writing his diary!
+
+Phoenix:<br>
+...Alright. I'd be happy to. The decisive evidence proving that the diary didn't end with this page is...
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Notebook Page
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+''Leads to:''<br>
+"First... take a close look at this diary."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present anything else
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+Judge:<br>
+Hmm... This evidence... You're saying this is "decisive"?
+
+Phoenix:<br>
+......
+
+Klavier:<br>
+We don't need proof that he "might" have continued his diary. We need proof that he {{Color|#E16935|did}} continue that diary! If such a thing exists, of course...
+
+Phoenix:<br>
+{{Color|#0070C0|(Time to get cozy with the Court Record... I know I've got the evidence in here somewhere.)}}
+
+''Leads back to:''<br>
+"Very well. Please show us your evidence, Mr. Wright."
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+First... take a close look at this diary. ...Note that a page has clearly {{Color|#E16935|been ripped out}}!
+
+Judge:<br>
+What's this...!? ...I hadn't noticed that at all.
+
+Phoenix:<br>
+{{Color|#0070C0|(That's why we're still here talking about this...)}} As it just so happens... ...I have here what I believe to be the missing page.
+
+Valant:<br>
+...Allaka-I-don't-believe-it.
+
+Phoenix:<br>
+Looking at this page... It's hard to imagine that the {{Color|#E16935|first visitor}} that night shot Magnifi Gramarye. That's the defense's position.
+
+Judge:<br>
+W-Wait. Let me see that! What in Sam Hill...? Why, this is the continuation of the victim's diary!
+
+Phoenix:<br>
+Note the {{Color|#E16935|torn edge}} of the page. It's a perfect match with the torn remains of the last page in Magnifi's diary!
+
+Valant:<br>
+Quite... remarkable...
+
+Klavier:<br>
+Would you care to explain what all this means, Herr Attorney?
+
+Phoenix:<br>
+The diary continued after his first visitor came. Which means that the victim was {{Color|#E16935|still alive}} after Zak Gramarye left! Leaving no one to take his life but the {{Color|#E16935|second visitor}}! Valant Gramarye!
+
+Valant:<br>
+No... Nooooo...!
+
+Judge:<br>
+The handwriting, too, matches that on the other pages. This is, without a doubt, the genuine article! Order! Order! Order!
+
+Valant:<br>
+But, but wait! This is... That's impossible! That old man couldn't have written that...
+
+Klavier:<br>
+[[File:Objection.gif]]
+
+Klavier:<br>
+...Finally. You just couldn't resist, could you, Herr Wright?
+
+Phoenix:<br>
+...Resist what? Presenting solid evidence?
+
+Klavier:<br>
+...... Herr Judge?
+
+Judge:<br>
+Y-Yes, Prosecutor Gavin?
+
+Klavier:<br>
+Might I request we put the current cross-examination on hold? The prosecution would like to call a new witness.
+
+Judge:<br>
+B-But, Prosecutor Gavin! This evidence overturns the current witness's...
+
+Klavier:<br>
+...I ask only to put it on hold! Please. My new witness has a very, very important piece of testimony to give. ...Five minutes. No more. I promise... Your Honor.
+
+Judge:<br>
+W-Well, if you put it that way... Mr. Wright, what's your take on this?
+
+Phoenix:<br>
+...... Well, Your Honor. Judging from his enthusiasm... ...we'll have to hear this new testimony sooner or later anyway. ...So it might as well be sooner.
+
+Judge:<br>
+...Then, though this is highly, highly irregular... ...we will put the current cross-examination on hold. The witness may step down. ...Now, Prosecutor Gavin! Please bring this surprise witness to the courtroom!
+
+-----
+
+Phoenix:<br>
+{{Color|#0070C0|(...I had a bad feeling just then. That ripped-out page was too obvious... ...He must have known. And I should've known it was a bad sign all around...)}}
+
+-----
+
+Judge:<br>
+Hmm... Holding trial with no audience is a first, even for me, Prosecutor Gavin.
+
+Klavier:<br>
+...I beg the court's understanding. But I had to make a judiciary deal with the witness to secure his testimony.
+
+Phoenix:<br>
+A judiciary "deal"...?
+
+Klavier:<br>
+The details of his testimony may have some "legal ramifications", shall we say. I thought it best to contain the information to this room.
+
+Judge:<br>
+Hmm... Very well. And you are the witness, I gather...?
+
+???:<br>
+Ah... Y-Yes. Yes, sir.
+
+Klavier:<br>
+...State your name and occupation for the record.
+
+Drew:<br>
+Erm... My name's Drew Misham. I'm... a painter.
+
+Judge:<br>
+A painter? And you are somehow related to this case?
+
+Drew:<br>
+No, well. Not per se...
+
+Klavier:<br>
+...I have one simple question for this witness.
+
+Phoenix:<br>
+......
+
+Klavier:<br>
+Mister... Misham, was it? Do you know what this is?
+
+Drew:<br>
+Oh... yeah. I know it well.
+
+Phoenix:<br>
+...How's that possible? Have you seen this diary page somewhere before?
+
+Drew:<br>
+Oh, yeah. I mean... I made it.
+
+Phoenix:<br>
+You... what? You "made" it!?
+
+Drew:<br>
+...Yes. You might call it one of my "{{Color|#E16935|works}}".
+
+Klavier:<br>
+...The regional prosecutor's office received a tip-off yesterday. "Illegal evidence has been prepared for the trial of Zak Gramarye."
+
+Judge:<br>
+Illegal... evidence?
+
+Klavier:<br>
+I initiated an investigation, and found this witness. A painter to the world at large, Drew Misham has another side, you might say. He is skilled in making perfect reproductions of certain things... ...{{Color|#E16935|Forgeries}}, in other words.
+
+Phoenix:<br>
+F-Forgeries...!?
+
+Judge:<br>
+W-Well! So, we are to understand that this page here is...
+
+Klavier:<br>
+...A fake. Prepared by a certain defense attorney.
+
+Phoenix:<br>
+[[File:Objection.gif]]
+
+Phoenix:<br>
+Hold it! I didn't "prepare" this evidence!
+
+Klavier:<br>
+[[File:Objection.gif]]
+
+Klavier:<br>
+...Ah, the attorney speaks. Something about this page, I presume. But what is he saying? It makes no sense! ...After all it was you who presented this evidence to us, Phoenix Wright!
+
+Judge:<br>
+...Witness! Er, Mr. Misham, was it? Who requested this forgery!? Who was your client!?
+
+Drew:<br>
+That... I don't know.
+
+Phoenix:<br>
+What...!?
+
+Drew:<br>
+Most of my clients prefer to remain anonymous, even to me. I make the {{Color|#E16935|items}} they want, and receive my {{Color|#E16935|payment}}. That's the extent of my contact with them.
+
+Phoenix:<br>
+[[File:Objection.gif]]
+
+Phoenix:<br>
+B-But...! There's no proof this is a fake!
+
+Drew:<br>
+It's a fake.
+
+Phoenix:<br>
+Huh...
+
+Drew:<br>
+To avoid just this sort of problem... I always put a special mark on my "works". I can say, without a doubt, this is mine.
+
+Judge:<br>
+...Mr. Wright. You have just presented illegal evidence to this court. My court.
+
+Phoenix:<br>
+{{Color|#0070C0|(...It was careless of me. ...That's all I can say.)}}
+
+-----
+
+Trucy:<br>
+Oh... Old boy! Um, uh... Here.
+
+Phoenix:<br>
+What's this...?
+
+Trucy:<br>
+I dunno! I just got it over there in the hall. They told me to give it to the "old boy in the blue suit with the spiky hair". They said it was really important!
+
+-----
+
+Phoenix:<br>
+{{Color|#0070C0|(It was all a trap. A fatal trap...)}}
+
+Judge:<br>
+...Mr. Wright?
+
+Phoenix:<br>
+Yes.
+
+Judge:<br>
+Do you have an explanation for yourself?
+
+Phoenix:<br>
+If I did, would the court hear it?
+
+Judge:<br>
+...... Probably not. Forging evidence is a serious crime. And presenting it in court, a serious mistake. A fatal mistake, for an attorney.
+
+Klavier:<br>
+Fatal, too, perhaps, for your client, I fear.
+
+Phoenix:<br>
+...!
+
+Klavier:<br>
+Tell me, what kind of defendant relies on forged evidence...? The answer is quite clear. A guilty one!
+
+Phoenix:<br>
+[[File:Objection.gif]]
+
+Phoenix:<br>
+...Your Honor, wait! I understand that presenting forged evidence in court is a serious crime. But you cannot hold my client responsible for actions I undertook as an individual...
+
+Judge:<br>
+...I am sorry, Mr. Wright.
+
+Phoenix:<br>
+...Your Honor?
+
+Klavier:<br>
+Another close call, I dare say. If the prosecutor's office hadn't received that hot tip... ...everything would have gone the way you wanted it to, ja?
+
+Phoenix:<br>
+......
+
+Klavier:<br>
+...I even gave you a chance. Too bad you decided not to think before embarrassing yourself...
+
+Judge:<br>
+I see no need for further discussion on this matter. Special witness dismissed!
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine evidence
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Magnifi's Diary
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Pages
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+The ripped-out page... Now I see that everything has been a set-up. All so I would present forged evidence to the court.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+Drew:<br>
+...Mr. Attorney?
+
+Phoenix:<br>
+Yes?
+
+Drew:<br>
+Could I... ask your name?
+
+Phoenix:<br>
+...? Phoenix Wright...
+
+Drew:<br>
+Mr. Wright... I have seen and studied many people, but none like you. I'll remember you, Mr. Wright.
+
+-----
+
+Judge:<br>
+...Though I deeply regret having to declare a verdict in this way... This trial is over.
+
+Zak:<br>
+......
+
+Judge:<br>
+You have the right to find a new attorney and make an appeal. However, this court must...
+
+Zak:<br>
+Ah, Your Honor?
+
+Judge:<br>
+Y-Yes, Mr. Zak?
+
+Zak:<br>
+There is one thing I wish to make clear. Today, in this courtroom... ...you cannot declare me "guilty". ...It is impossible.
+
+Judge:<br>
+...I'm afraid the defendant is quite mistaken. I most certainly have the authority to declare a verdict on you.
+
+Zak:<br>
+Except... tell me, how do you plan on announcing your verdict... ...when your defendant does not exist?
+
+Judge:<br>
+"Doesn't exist"...? What are you talking about?
+
+Zak:<br>
+I am talking... about this!
+
+Phoenix:<br>
+M-Mr. Enigmar!!!
+
+Klavier:<br>
+The defendant's escaped! Find him! Quick!
+
+Judge:<br>
+Bailiff! Close all exits from the building! On the double! He must not be allowed to escape!
+
+-----
+
+That day, in that courtroom, a miracle occurred. The defendant, Shadi Enigmar, a.k.a. Zak Gramarye, did not just "escape" from court. He literally, unbelievably, "{{Color|#E16935|vanished}}". ...Right before the bailiff's eyes. No one ever saw him again. Not since that day.
+
+...This is the "Gramarye Miracle"! Ah ha ha ha ha ha!
+
+No verdict was declared. ...After all, the defendant didn't exist. That's how it happened. The trial of magician Zak Gramarye vanished, along with him, for all eternity. The mysteries that remained behind were all solved, however. ...But not until seven years later.
+
+<div style="text-align: right;">To be continued.</div>
+
+-----
+-----
+-----
+
+{{NavBox
+|bgcolor = black
+|fgcolor = wheat
+|name    = Examine insignificant area on evidence
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+No clues here.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = black
+|fgcolor = wheat
+|name    = Presenting wrong evidence during testimony
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Objection.gif]]
+
+Phoenix:<br>
+The witness's statement is clearly faulty, Your Honor!
+
+Judge:<br>
+... I'm sorry, but I can see nothing faulty. Unfortunately, I will have to penalize you, Mr. Wright.
+
+Phoenix:<br>
+{{Color|#0070C0|(Ugh. I must be on the wrong track...?)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = black
+|fgcolor = wheat
+|name    = Presenting wrong evidence during testimony
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Objection.gif]]
+
+Phoenix:<br>
+Your Honor! That statement contradicts this evidence!
+
+Judge:<br>
+...? It does? I don't see anything contradictory...
+
+Phoenix:<br>
+Huh? Really?
+
+Judge:<br>
+Objection overruled. Try to think before you make accusations, Mr. Wright!
+
+Phoenix:<br>
+{{Color|#0070C0|(Whoops! That didn't go so well.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = black
+|fgcolor = wheat
+|name    = Presenting wrong evidence during testimony
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Objection.gif]]
+
+Phoenix:<br>
+This evidence clearly reveals a contradiction in that statement, Your Honor!
+
+Judge:<br>
+How exactly are the evidence and the statement just now related?
+
+Phoenix:<br>
+They aren't, are they...
+
+Judge:<br>
+Not at all. Mr. Wright, please think the facts over before making accusations.
+
+Phoenix:<br>
+{{Color|#0070C0|(I don't think that won me any points with the judge...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = black
+|fgcolor = wheat
+|name    = Presenting wrong evidence during testimony
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Objection.gif]]
+
+Phoenix:<br>
+Your Honor! What do you think about the witness's statement?
+
+Judge:<br>
+Uh... I'm not sure I follow you.
+
+Phoenix:<br>
+It clearly, er, contradicts the... um... I thought...
+
+Judge:<br>
+...You don't sound very sure, Mr. Wright. Objection overruled.
+
+Phoenix:<br>
+{{Color|#0070C0|(I don't think that won me any points with the judge...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = black
+|fgcolor = wheat
+|name    = Too many penalties
+}}
+
+{{NavBox row
+|
+|
+Judge:<br>
+That's enough! I see no need to further prolong this trial. The defense's case is insufficient to overturn the prosecution's claims! This court finds the defendant, Shadi Enigmar...
+
+<center>'''Guilty'''</center>
+
+
+Judge:<br>
+The defendant will surrender himself to the court's care... ...to undergo a regular trial at the High Court within a month's time. Court is adjourned!
+}}
+{{Boxes end}}
+
+[[Category:Transcripts]]
+[[Category:Apollo Justice: Ace Attorney]]

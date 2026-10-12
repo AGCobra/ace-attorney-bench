@@ -1,0 +1,170 @@
+[
+ {
+  "file": "Nickel Samurai.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Nickel_Samurai-6cb0c925.png",
+  "size": "1920x1080",
+  "tiles": [
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Nickel_Samurai-6cb0c925/r1c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Nickel_Samurai-6cb0c925/r1c2.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Nickel_Samurai-6cb0c925/r2c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Nickel_Samurai-6cb0c925/r2c2.png"
+  ],
+  "role": [
+   "evidence detail (what the Check screen shows)"
+  ],
+  "court_record_item": [
+   "The Nickel Samurai"
+  ],
+  "game": [
+   "Justice for All"
+  ],
+  "candidates": []
+ },
+ {
+  "file": "Bigpic.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Bigpic-8e752af9.png",
+  "size": "1920x1080",
+  "tiles": [
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Bigpic-8e752af9/r1c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Bigpic-8e752af9/r1c2.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Bigpic-8e752af9/r2c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Bigpic-8e752af9/r2c2.png"
+  ],
+  "role": [
+   "evidence detail (what the Check screen shows)"
+  ],
+  "court_record_item": [
+   "Lake Photo"
+  ],
+  "game": [
+   "Phoenix Wright: Ace Attorney"
+  ],
+  "candidates": []
+ },
+ {
+  "file": "Dusky Bridge Photo.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Dusky_Bridge_Photo-8c8ff4b3.png",
+  "size": "1920x1080",
+  "tiles": [
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Dusky_Bridge_Photo-8c8ff4b3/r1c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Dusky_Bridge_Photo-8c8ff4b3/r1c2.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Dusky_Bridge_Photo-8c8ff4b3/r2c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Dusky_Bridge_Photo-8c8ff4b3/r2c2.png"
+  ],
+  "role": [
+   "evidence detail (what the Check screen shows)"
+  ],
+  "court_record_item": [
+   "Dusky Bridge Photo"
+  ],
+  "game": [
+   "Trials and Tribulations"
+  ],
+  "candidates": []
+ },
+ {
+  "file": "AhaHaHaHa.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/AhaHaHaHa-2af04e40.png",
+  "size": "1920x1080",
+  "tiles": [
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/AhaHaHaHa-2af04e40/r1c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/AhaHaHaHa-2af04e40/r1c2.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/AhaHaHaHa-2af04e40/r2c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/AhaHaHaHa-2af04e40/r2c2.png"
+  ],
+  "role": [
+   "evidence detail (what the Check screen shows)"
+  ],
+  "court_record_item": [
+   "Sports Paper"
+  ],
+  "game": [
+   "Trials and Tribulations"
+  ],
+  "candidates": []
+ },
+ {
+  "file": "Floormapmiaofficelightenedup.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Floormapmiaofficelightenedup-96aa48db.png",
+  "size": "1920x1080",
+  "tiles": [
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Floormapmiaofficelightenedup-96aa48db/r1c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Floormapmiaofficelightenedup-96aa48db/r1c2.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Floormapmiaofficelightenedup-96aa48db/r2c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Floormapmiaofficelightenedup-96aa48db/r2c2.png"
+  ],
+  "role": [
+   "evidence detail (what the Check screen shows)"
+  ],
+  "court_record_item": [
+   "Floor Plans"
+  ],
+  "game": [
+   "Phoenix Wright: Ace Attorney"
+  ],
+  "candidates": []
+ },
+ {
+  "file": "Buff residence full map.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Buff_residence_full_map-dceeb75b.png",
+  "size": "1855x1304",
+  "tiles": [
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Buff_residence_full_map-dceeb75b/r1c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Buff_residence_full_map-dceeb75b/r1c2.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Buff_residence_full_map-dceeb75b/r2c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Buff_residence_full_map-dceeb75b/r2c2.png"
+  ],
+  "role": [
+   "evidence detail (what the Check screen shows)"
+  ],
+  "court_record_item": [
+   "Study Diagram"
+  ],
+  "game": [
+   "Spirit of Justice"
+  ],
+  "candidates": []
+ },
+ {
+  "file": "King Neil.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/King_Neil-6361551e.png",
+  "size": "1920x1080",
+  "tiles": [
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/King_Neil-6361551e/r1c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/King_Neil-6361551e/r1c2.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/King_Neil-6361551e/r2c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/King_Neil-6361551e/r2c2.png"
+  ],
+  "role": [
+   "evidence detail (what the Check screen shows)"
+  ],
+  "court_record_item": [
+   "Gant Team Picture"
+  ],
+  "game": [
+   "Phoenix Wright: Ace Attorney"
+  ],
+  "candidates": []
+ },
+ {
+  "file": "Unstable Jar (Japanese Trilogy) 2.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Unstable_Jar_Japanese_Trilogy_2-b8dfe16a.png",
+  "size": "1920x1080",
+  "tiles": [
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Unstable_Jar_Japanese_Trilogy_2-b8dfe16a/r1c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Unstable_Jar_Japanese_Trilogy_2-b8dfe16a/r1c2.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Unstable_Jar_Japanese_Trilogy_2-b8dfe16a/r2c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Unstable_Jar_Japanese_Trilogy_2-b8dfe16a/r2c2.png"
+  ],
+  "role": [
+   "evidence detail (what the Check screen shows)"
+  ],
+  "court_record_item": [
+   "Unstable Jar"
+  ],
+  "game": [
+   "Phoenix Wright: Ace Attorney"
+  ],
+  "candidates": []
+ }
+]

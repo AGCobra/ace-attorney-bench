@@ -1,0 +1,16 @@
+{{EvidenceInfo
+|name        = Edgeworth's request
+|image       = Envelope.png
+|description = Document proving [[Miles Edgeworth|Edgeworth]]'s request for an attorney.
+|type        = Documents
+|obtained    = Received from [[Miles Edgeworth]].
+|episode     = ''[[Turnabout Goodbyes]]''
+}}
+A '''written request from [[Miles Edgeworth]]''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Turnabout Goodbyes|the murder]] of [[Robert Hammond]].
+
+== Hammond's murder ==
+:''Main article: [[Turnabout Goodbyes]]''
+Edgeworth gave the request to Wright after finally accepting his request to defend him. He later showed it to [[Dick Gumshoe]], who had it made official. {{Stub}}
+{{EvidenceNavBoxPW}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney]]

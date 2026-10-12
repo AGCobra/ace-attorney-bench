@@ -1,0 +1,43 @@
+{{Case Tab|Phoenix Wright: Asinine Attorney}}
+{{CaseData
+|defense = [[Phoenix Wright]]
+|prosecutor = [[Miles Edgeworth]]
+|image = Phoenix Wright Asinine Attorney logo.png{{!}}400px
+|japanese = ''遊べる！ 逆転劇場 ～成歩堂龍一編～ <br> (Asoberu! Gyakuten Gekijo ~Naruhodō Ryūichi-hen~ lit. "Playable! Turnabout Theater ~Phoenix Wright Chapter~")''
+|court = [[High Court of Khura'in]]
+|judge = [[Judge (Khura'in)]]
+|assistants = [[Maya Fey]]{{tt|*|co-counsel}}
+|verdict = Pearl is Princess Rayfa
+|witnesses = [[Pearl Fey]] <br> [[Ahlbi Ur'gaid]]
+|chars = [[Rayfa Padma Khura'in]]
+|locations = [[Bazaar]] <br> [[Accused Lobby]]
+|index=77}}
+{{Quote|Pearl Fey|.........I-I... ...I am [[Rayfa Padma Khura'in|Princess Rayfa!]] Now take me away if you must, Mr. [[Defiant Dragons|Terrorist]]!}}
+
+'''Phoenix Wright: Asinine Attorney''' is the first non-canon, "what-if" short story scenario in ''[[Phoenix Wright: Ace Attorney - Spirit of Justice]]'', released as DLC on the [[Nintendo 3DS]] version. It was not brought over to the ports on iOS and Android, and also remains absent from ''[[Apollo Justice: Ace Attorney Trilogy]]''.
+
+After a [[Defiant Dragons]] rebel holds the courtroom hostage, [[Phoenix Wright]] and [[Maya Fey]] must prove that [[Pearl Fey]] is Her Benevolence [[Rayfa Padma Khura'in]]. However, both [[Miles Edgeworth]] and [[Ahlbi Ur'gaid]] are out to prove him wrong.
+
+==An unexpected trial==
+[[Phoenix Wright]] is in the Kingdom of [[Khura'in]] as a tourist. He meets up with tour guide [[Ahlbi Ur'gaid]] and fellow tourist [[Pearl Fey]], the latter explaining that she was previously interviewed, giving Wright a copy of said interview. Wondering where [[Maya Fey]] is, Ur'gaid states that she is already waiting for them at the [[High Court of Khura'in|courthouse]]. In the accused lobby, Pearl gives Wright a scroll detailing information about [[Rayfa Padma Khura'in]], such as her height and hobbies. After some confusion, Wright ends up standing at the defense's bench, with Maya reasoning that they can't hold a trial without a defense lawyer. Although puzzled as to why he is standing there, Wright's curiosity is also piqued by the appearance of American Chief Prosecutor [[Miles Edgeworth]] at the prosecutor's bench. When asked why he is in Khura'in by Wright, Edgeworth does not give a concrete answer, only stating that he did not expect Wright to be defending.
+
+Just then, a terrorist disguised as the bailiff appears, demanding that Rayfa be handed to him. As Rayfa herself is currently absent from the courtroom, Pearl claims she is Rayfa, as to stall for time. Wright plays along, and tries to signal Edgeworth, but is unsuccessful. Suddenly, Ur'gaid objects to the notion that Pearl is Rayfa, not wanting one of his clients to be taken away as that would be bad for business. The two simultaneously testify about the matter, and Wright notes that one of Ur'gaid's statements about the real Rayfa's height contradicts the scroll (the "Rayfa" that Ur'gaid saw was an actress that appeared in an episode of [[The Plumed Punisher: Warrior of Neo Twilight Realm|''The Plumed Punisher: Warrior of Neo Twilight Realm'']]).
+
+Wright then claims that Pearl is the real Rayfa based on their matching heights. When Edgeworth objects to point out that Pearl looks nothing like the picture of Rayfa on the scroll, Wright claims that the pictured person is merely Rayfa's body double, who poses as Rayfa for the purpose of public appearances. Ur'gaid objects, saying that Pearl lacks Khura'inese facial tattoos, and therefore royal lineage cannot be proven. Wright once again objects, pointing out Pearl's ability to channel spirits. To demonstrate that her power is genuine, she channels the presiding [[Judge (Khura'in)|judge]]'s father. Upon seeing his father, the judge and the gallery are firmly convinced that Pearl is the "real" Rayfa. At this, the terrorist takes Pearl away. After that, Rayfa appears in the courtroom apologizing for her lateness, saying that she overslept. Upon being addressed as a body double by the judge, Rayfa expresses confusion, and demands Wright to explain what is going on. Wright tries to tell the court that he was joking when he said that Pearl was Rayfa, but he is ignored.
+
+The gallery continue to proclaim joy at "Rayfa" (Pearl). It is also revealed that the entire events of the trial were an act as to ensure readiness for such an event (since the [[Defiant Dragons]] were rising in number), with Edgeworth being brought in as a "special guest". In fact, it appears that only Phoenix, Pearl, and Ur'gaid were oblivious to this, as the "terrorist" reveals that he is just an actor. Wright then reveals that his bluff in court resulted in Pearl becoming the new queen of Khura'in, bringing revolution to the kingdom with her. The episode ends with Rayfa's frustration at the outcome.
+
+==Bad ending==
+In the bad ending, Wright fails to prove that Pearl is the real Rayfa, and the judge orders the bailiff to bring her to the courtroom as soon as she is found. In despair for failing to save Rayfa, Wright returns to  [[Los Angeles]], where he returns to the life of a pianist.
+
+==References to other episodes==
+* The comparison between princess Rayfa herself and the actress playing her in the tv show ''The Plumed Punisher: Warrior of Neo Twilight Realm'' is once again brought up, even stressing the same "differences" pointed out in ''[[Turnabout Revolution]]''.
+
+==Notes==
+* This is the second of only two instances in ''Spirit of Justice'', the first being ''[[The Magical Turnabout]]'' with [[Betty de Famme|Betty]] and [[Bonny de Famme]], where multiple witnesses occupy the witness's stand simultaneously.
+* This marks the only time Pearl has ever given a formal testimony or occupied the witness stand at all.
+* After Pearl tells Wright about the Article on Channeling, Wright says to himself "She brought this all the way here just to show it me?" instead of "She brought this all the way here just to show it '''to''' me?".
+{{Episodes}}
+
+[[Category:Short episodes]]
+[[Category:Phoenix Wright: Ace Attorney - Spirit of Justice]]

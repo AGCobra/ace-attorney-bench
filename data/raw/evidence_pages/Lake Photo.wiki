@@ -1,0 +1,31 @@
+:''This article is about the piece of evidence in ''[[Turnabout Goodbyes]]''. For other photographs taken by [[Lotta Hart]], see [[Lotta's Photo (disambiguation)]].''
+
+{{EvidenceInfo
+|name        = Lake photo
+|image       = <gallery>
+               Lakephoto2.png|Zoomed-in
+               Lake Photo 1.png|Zoomed-out
+               </gallery>
+|description = Taken automatically on 12/25 at 12:15 AM. Click [[Media:Bigpic.png|here]] for details.
+|type        = Photographs
+|obtained    = Received from [[Lotta Hart]].
+|episode     = ''[[Turnabout Goodbyes]]''
+}}
+'''The first of [[Second Lake Photo|two]] photographs of [[Gourd Lake]]''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Turnabout Goodbyes|the murder]] of [[Robert Hammond]].
+
+== Hammond's murder ==
+:''Main article: [[Turnabout Goodbyes]]''
+[[Lotta Hart]] found the photo among the ones that [[Lotta's Camera|her camera]] had captured. Proclaiming herself to really be a witness, she enlarged the photo, but when she volunteered herself to stand in court, Prosecutor [[Manfred von Karma]] told her only to submit the original photo into evidence. During [[Miles Edgeworth]]'s [[trial]] for the murder, Wright used the original photo to show that Hart could not have seen the defendant clearly, as there was a lot of fog in the photo. Later, she attempted to reveal the enlargement to the court, but von Karma tried to shut her down. Wright eventually managed to get her to show the enlargement, which revealed that the shooter was holding the [[Pistol (Turnabout Goodbyes)|murder weapon]] in his left hand, despite Edgeworth's fingerprints on it being from his right hand.
+
+Later, during the second investigation, Wright used the photo to get the [[boat rental shop]] [[Yanni Yogi|caretaker]] to tell him about the murder.
+
+== Contents ==
+<gallery>
+Lake Photo Contents.png
+Bigpic.png
+</gallery>
+
+{{Stub}}
+{{EvidenceNavBoxPW}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney]]

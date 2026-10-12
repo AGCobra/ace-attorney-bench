@@ -1,0 +1,26 @@
+{{EvidenceInfo
+|name        = Goodman's autopsy report
+|image       = Autopsy report.png
+|description = Death due to loss of blood. One knife wound. Died within an hour and a half of 4 PM.
+|type        = Reports
+|obtained    = Received from [[Jake Marshall]].
+|episode     = ''[[Rise from the Ashes]]''
+}}
+'''[[Bruce Goodman]]'s [[autopsy report]]''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Rise from the Ashes|Goodman's murder]].
+
+== Goodman's murder ==
+:''Main article: [[Rise from the Ashes]]''
+Wright added it to the court record after [[Jake Marshall]] gave him permission to investigate the crime scene. He later used it to show that the victim had only been stabbed once.
+
+==Contents==
+{{Quote||
+* Name of deceased: <br> Bruce Goodman (36/Male)
+* Date and time of death: February 21 <br> Between 4:00 PM and 5:30 PM
+* Cause of death: Loss of blood from chest wound.
+* Assessment: Wound was caused by a 12cm knife. A single stab wound was found.}}
+
+{{Stub}}
+{{EvidenceNavBoxPW}}
+[[Category:Evidence]]
+[[Category:Autopsy reports]]
+[[Category:Phoenix Wright: Ace Attorney]]

@@ -1,0 +1,15 @@
+{{EvidenceInfo
+|name        = Voiceprint analysis
+|image       = Voiceprint Analysis.png
+|description = The results of the voice analysis performed on [[Tape Recorder|the tape recording]].
+|episode     = ''[[Turnabout Academy]]''
+}}
+An '''analysis of a [[Tape Recorder|tape recording]]''' was a piece of evidence in [[Athena Cykes]]'s [[investigation]] into [[Turnabout Academy|the murder]] of [[Constance Courte]].
+
+==Contents==
+{{Quote||Issue: Does the voice shouting "You're a goner" belong to [[Juniper Woods]]? <br> Result: The voice is a perfect match. <br> <br> Note 1: Testing is underway regarding signs of post-recording editing. <br> Note 2: The tape has about 10m 35s of noise requiring further testing.}}
+
+{{Stub}}
+{{EvidenceNavBoxDD}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Dual Destinies]]

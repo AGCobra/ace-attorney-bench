@@ -1,0 +1,12 @@
+{{EvidenceInfo
+|name        = Oxygen Tank Data
+|image       = Oxygen Tank Data.png
+|description = [[Clay Terran|The victim]]'s tank was ruptured, with 0% left. [[Solomon Starbuck|The defendant]]'s had 80%. Remaining oxygen is displayed on left shoulder. <br> ↳ The victim's oxygen tank was struck by a bullet.
+|episode     = ''[[The Cosmic Turnabout]]''
+}}
+An '''oxygen tank''' was a piece of evidence in [[Apollo Justice]] and [[Phoenix Wright]]'s [[investigation]] into [[The Cosmic Turnabout|the murder]] of [[Clay Terran]].
+
+{{Stub}}
+{{EvidenceNavBoxDD}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Dual Destinies]]

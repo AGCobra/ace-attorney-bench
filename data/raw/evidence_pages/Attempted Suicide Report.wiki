@@ -1,0 +1,14 @@
+{{EvidenceInfo
+|name        = Attempted suicide report
+|image       = Suicide Report.png
+|description = Attempter: [[Adrian Andrews]] <br> Reason: Shock from [[Celeste Inpax]]'s suicide.
+|type        = Reports
+|obtained    = Received from [[Miles Edgeworth]].
+|episode     = ''[[Farewell, My Turnabout]]''
+}}
+An '''attempted suicide report''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Farewell, My Turnabout|the murder]] of [[Juan Corrida]]. It details [[Adrian Andrews]]'s attempted suicide.
+
+{{Stub}}
+{{EvidenceNavBoxJFA}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Justice for All]]

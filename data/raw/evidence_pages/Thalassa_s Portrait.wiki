@@ -1,0 +1,14 @@
+{{EvidenceInfo
+|name        = Thalassa's portrait
+|image       = Thalassa's photo.png
+|description = Photo of a young [[Lamiroir|Thalassa]], [[Trucy Wright|Trucy]]'s mother. Click [[Media:Thalassa photo.png|here]] for details.
+|type        = Other
+|obtained    = Received from [[Spark Brushel]].
+|episode     = ''[[Turnabout Succession]]''
+}}
+A '''portrait of [[Lamiroir|Thalassa Gramarye]]''' was a piece of evidence in [[Apollo Justice]] and [[Phoenix Wright]]'s [[investigation]] into [[Turnabout Succession|the murder]] of [[Drew Misham]].
+
+{{Stub}}
+{{EvidenceNavBoxAJ}}
+[[Category:Evidence]]
+[[Category:Apollo Justice: Ace Attorney]]

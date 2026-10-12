@@ -1,0 +1,15 @@
+:''This article is about the piece of evidence in ''[[Recipe for Turnabout]]''. For other pieces of evidence with the same name, see [[Magazine Clipping (disambiguation)]].''
+{{EvidenceInfo
+|name        = Magazine clipping
+|image       = Magazine Article.png
+|description = An article from December 5th. Says [[Phoenix Wright|I]] was [[Trial|trounced]] and [[Maggey Byrde|my client]] was found guilty.
+|type        = Other
+|obtained    = Received from [[Dick Gumshoe|Detective Gumshoe]].
+|episode     = ''[[Recipe for Turnabout]]''
+}}
+A '''magazine clipping''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Recipe for Turnabout|the murder]] of [[Glen Elg]].
+
+{{Stub}}
+{{EvidenceNavBoxT&T}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Trials and Tribulations]]

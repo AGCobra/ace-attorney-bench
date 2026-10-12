@@ -1,0 +1,17 @@
+{{EvidenceInfo
+|name        = Weather data
+|image       = GenericPaper (T&T).png
+|description = A regional weather report for the night of the crime. Click [[Weather Data#Contents|here]] for details.
+|type        = Documents
+|obtained    = Received from [[Dick Gumshoe|Detective Gumshoe]].
+|episode     = ''[[Bridge to the Turnabout]]''
+}}
+'''Weather data''' for the [[Eagle Mountain]] area was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Bridge to the Turnabout|the murder]] of [[Misty Fey]].
+
+==Contents==
+{{Quote||Eagle Mountain Weather Data for Feb. 07 <br> Snow, with occasional lightning strikes. <br><br> Snow: 7 to approx. 10:50 PM <br> Lightning: 10 to approx. 11 PM <br><br> Lightning struck Dusky Bridge at 10:45. <br> Around 30 minutes passed between <br> the fire starting and going out.}}
+
+{{Stub}}
+{{EvidenceNavBoxT&T}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Trials and Tribulations]]

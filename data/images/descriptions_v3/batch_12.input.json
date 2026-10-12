@@ -1,0 +1,117 @@
+[
+ {
+  "file": "Trucy's Note 1.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Trucy_s_Note_1-1f08dbef.png",
+  "size": "2120x1280",
+  "tiles": [
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Trucy_s_Note_1-1f08dbef/r1c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Trucy_s_Note_1-1f08dbef/r1c2.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Trucy_s_Note_1-1f08dbef/r1c3.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Trucy_s_Note_1-1f08dbef/r2c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Trucy_s_Note_1-1f08dbef/r2c2.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Trucy_s_Note_1-1f08dbef/r2c3.png"
+  ],
+  "role": [
+   "evidence detail (what the Check screen shows)"
+  ],
+  "court_record_item": [
+   "Trucy's Note"
+  ],
+  "game": [
+   "Spirit of Justice"
+  ],
+  "candidates": []
+ },
+ {
+  "file": "Ellen in the hold.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Ellen_in_the_hold-3d12f222.png",
+  "size": "2120x1280",
+  "tiles": [
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Ellen_in_the_hold-3d12f222/r1c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Ellen_in_the_hold-3d12f222/r1c2.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Ellen_in_the_hold-3d12f222/r1c3.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Ellen_in_the_hold-3d12f222/r2c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Ellen_in_the_hold-3d12f222/r2c2.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Ellen_in_the_hold-3d12f222/r2c3.png"
+  ],
+  "role": [
+   "evidence detail (what the Check screen shows)"
+  ],
+  "court_record_item": [
+   "Photo of Hold"
+  ],
+  "game": [
+   "Spirit of Justice"
+  ],
+  "candidates": []
+ },
+ {
+  "file": "Turnabout Academy school newspaper.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Turnabout_Academy_school_newspaper-118ba5af.png",
+  "size": "2120x1280",
+  "tiles": [
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Turnabout_Academy_school_newspaper-118ba5af/r1c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Turnabout_Academy_school_newspaper-118ba5af/r1c2.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Turnabout_Academy_school_newspaper-118ba5af/r1c3.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Turnabout_Academy_school_newspaper-118ba5af/r2c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Turnabout_Academy_school_newspaper-118ba5af/r2c2.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Turnabout_Academy_school_newspaper-118ba5af/r2c3.png"
+  ],
+  "role": [
+   "evidence detail (what the Check screen shows)"
+  ],
+  "court_record_item": [
+   "Themis Herald"
+  ],
+  "game": [
+   "Dual Destinies"
+  ],
+  "candidates": []
+ },
+ {
+  "file": "Phony contract.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Phony_contract-27ee3183.png",
+  "size": "2120x1280",
+  "tiles": [
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Phony_contract-27ee3183/r1c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Phony_contract-27ee3183/r1c2.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Phony_contract-27ee3183/r1c3.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Phony_contract-27ee3183/r2c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Phony_contract-27ee3183/r2c2.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Phony_contract-27ee3183/r2c3.png"
+  ],
+  "role": [
+   "evidence detail (what the Check screen shows)"
+  ],
+  "court_record_item": [
+   "Contract"
+  ],
+  "game": [
+   "Spirit of Justice"
+  ],
+  "candidates": []
+ },
+ {
+  "file": "Apollosdad.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Apollosdad-f022aa81.png",
+  "size": "2120x1280",
+  "tiles": [
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Apollosdad-f022aa81/r1c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Apollosdad-f022aa81/r1c2.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Apollosdad-f022aa81/r1c3.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Apollosdad-f022aa81/r2c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Apollosdad-f022aa81/r2c2.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Apollosdad-f022aa81/r2c3.png"
+  ],
+  "role": [
+   "evidence detail (what the Check screen shows)"
+  ],
+  "court_record_item": [
+   "Photo of My Father"
+  ],
+  "game": [
+   "Spirit of Justice"
+  ],
+  "candidates": []
+ }
+]

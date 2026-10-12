@@ -1,0 +1,30 @@
+:''For similar pieces of evidence, see [[Newspaper Clipping (disambiguation)]].''
+{{EvidenceInfo
+|image       = Generic Newspaper Clipping.png
+|description = [[Mimi Miney]], nurse at [[Grey Surgical Clinic]], died after falling asleep at the wheel. <br> ↳ Articles about the car accident. Click [[Newspaper Clipping 2#Contents|here]] for details.
+|type        = Evidence
+|obtained    = Received from [[Dick Gumshoe|Detective Gumshoe]]. <br> ↳ Received from [[Hickfield|Director Hotti]].
+|episode     = ''[[Reunion, and Turnabout]]''
+}}
+The '''second of [[Newspaper Clipping 1|two]] newspaper clippings''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Reunion, and Turnabout|the murder]] of [[Turner Grey]].
+
+Although initially given to Wright by Detective [[Dick Gumshoe]], it was later expanded by "[[Hickfield|Director Hotti]]". The clipping is an article from a newspaper about a car accident in 2016 that involved both [[Miney]] sisters.
+
+==Contents==
+{{Quote||*Highway of Nightmares*<br><br>May 24 - Late last night, [[Ini Miney|two]] [[Mimi Miney|women]]'s ''[sic]''<br>car crashed into a highway center divide.<br>One of the women was not able to escape<br>the flaming wreckage and died at the site.<br><br>1/3 >}}
+
+{{Quote||*Ms. [[Mimi Miney|Ini Miney]] Holds Interview About Crash*<br><br>I was, like, really tired and I dropped off<br>to sleep. Then there was this crash, and<br>like, I woke up in a huge sea of flames. I<br>was, like, still half-asleep, but I opened the<br>right door and like, got out.<br><br>I don't, like, remember anything else.<br><br>2/3 >}}
+
+{{Quote||*Doctor Lurking in the Shadows?*<br><br>If Ms. Ini Miney is to be believed, the one<br>driving the car was her sister, [[Mimi Miney]].<br><br>Mimi Miney was the nurse at [[Turner Grey|Grey]]<br>[[Grey Surgical Clinic|Surgical Clinic]] where 14 patients were<br>accidentally overdosed to their death.<br>Is this then, just a mere coincidence...?<br><br>3/3 >}}
+
+==Role as evidence==
+:''Main article: [[Reunion, and Turnabout]]''
+Only one of the Miney sisters had survived the accident, and her face required reconstructive surgery. When she was brought to the [[Hotti Clinic]], she provided a photo of [[Ini Miney]]'s face for reference. The perverse "Hotti" took an interest in her and acquired a newspaper clipping covering the story, as well as the reference photo. A year later, [[Phoenix Wright]] came to the Hotti Clinic for information on the accident, which he needed to defend his client, [[Maya Fey]], who was accused of murdering [[Turner Grey]], the owner of the Grey Surgical Clinic.
+
+Wright had earlier received a newspaper clipping about the car accident from Dick Gumshoe, but it only contained the basic information. After speaking with "Hotti", Wright was given more of the article the clipping was from, which revealed more information about the incident. Wright later used the clipping during "Ini" Miney's [[Psyche-Lock]] interrogation to prove that she was involved in the accident. During the [[trial]], when Miney was brought to the stand, Wright accused her of the murder and presented the clipping to establish her motive. Mimi Miney had worked for Turner Grey, and it had been rumored that Grey had drugged Mimi to kill her off in order to cover up the circumstances of a major malpractice incident that had occurred at his [[Grey Surgical Clinic|clinic]]. Wright concluded that Ini Miney had acted out of revenge for her sister's death.
+
+The clipping was then used to contradict Miney's testimony concerning the car accident that had killed her sister. In particular, Miney had gotten out of the right door of the car; being a [[United Kingdom|British]]-made car, that meant that she was in the driver's seat, which led to the conclusion that "Ini" was actually Mimi. Mimi admitted her true identity and that she was the one who had murdered Grey.
+
+{{EvidenceNavBoxJFA}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Justice for All]]

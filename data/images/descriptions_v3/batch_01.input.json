@@ -1,0 +1,89 @@
+[
+ {
+  "file": "Newspaper about heist.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Newspaper_about_heist-e1de592e.png",
+  "size": "1920x1080",
+  "tiles": [
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Newspaper_about_heist-e1de592e/r1c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Newspaper_about_heist-e1de592e/r1c2.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Newspaper_about_heist-e1de592e/r2c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Newspaper_about_heist-e1de592e/r2c2.png"
+  ],
+  "role": [
+   "evidence detail (what the Check screen shows)"
+  ],
+  "court_record_item": [
+   "Newspaper Clipping"
+  ],
+  "game": [
+   "Trials and Tribulations"
+  ],
+  "candidates": [
+   {
+    "file": "Turnabout Academy school newspaper.png",
+    "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/candidates/Turnabout_Academy_school_newspaper-118ba5af.png",
+    "size": "2120x1280",
+    "tiles": [
+     "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Turnabout_Academy_school_newspaper-118ba5af/r1c1.png",
+     "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Turnabout_Academy_school_newspaper-118ba5af/r1c2.png",
+     "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Turnabout_Academy_school_newspaper-118ba5af/r1c3.png",
+     "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Turnabout_Academy_school_newspaper-118ba5af/r2c1.png",
+     "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Turnabout_Academy_school_newspaper-118ba5af/r2c2.png",
+     "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Turnabout_Academy_school_newspaper-118ba5af/r2c3.png"
+    ]
+   },
+   {
+    "file": "Themis newspaper.png",
+    "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/candidates/Themis_newspaper-f8ac8a99.png",
+    "size": "2120x1280",
+    "tiles": [
+     "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Themis_newspaper-f8ac8a99/r1c1.png",
+     "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Themis_newspaper-f8ac8a99/r1c2.png",
+     "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Themis_newspaper-f8ac8a99/r1c3.png",
+     "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Themis_newspaper-f8ac8a99/r2c1.png",
+     "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Themis_newspaper-f8ac8a99/r2c2.png",
+     "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Themis_newspaper-f8ac8a99/r2c3.png"
+    ]
+   },
+   {
+    "file": "Tenma Taro newspaper.png",
+    "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/candidates/Tenma_Taro_newspaper-29151704.png",
+    "size": "2120x1280",
+    "tiles": [
+     "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Tenma_Taro_newspaper-29151704/r1c1.png",
+     "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Tenma_Taro_newspaper-29151704/r1c2.png",
+     "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Tenma_Taro_newspaper-29151704/r1c3.png",
+     "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Tenma_Taro_newspaper-29151704/r2c1.png",
+     "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Tenma_Taro_newspaper-29151704/r2c2.png",
+     "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Tenma_Taro_newspaper-29151704/r2c3.png"
+    ]
+   },
+   {
+    "file": "Lady Kee'ra newspaper.png",
+    "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/candidates/Lady_Kee_ra_newspaper-8bcc061f.png",
+    "size": "2120x1280",
+    "tiles": [
+     "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Lady_Kee_ra_newspaper-8bcc061f/r1c1.png",
+     "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Lady_Kee_ra_newspaper-8bcc061f/r1c2.png",
+     "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Lady_Kee_ra_newspaper-8bcc061f/r1c3.png",
+     "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Lady_Kee_ra_newspaper-8bcc061f/r2c1.png",
+     "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Lady_Kee_ra_newspaper-8bcc061f/r2c2.png",
+     "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Lady_Kee_ra_newspaper-8bcc061f/r2c3.png"
+    ]
+   },
+   {
+    "file": "Treasure box newspaper.png",
+    "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/candidates/Treasure_box_newspaper-8db87143.png",
+    "size": "2120x1280",
+    "tiles": [
+     "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Treasure_box_newspaper-8db87143/r1c1.png",
+     "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Treasure_box_newspaper-8db87143/r1c2.png",
+     "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Treasure_box_newspaper-8db87143/r1c3.png",
+     "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Treasure_box_newspaper-8db87143/r2c1.png",
+     "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Treasure_box_newspaper-8db87143/r2c2.png",
+     "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Treasure_box_newspaper-8db87143/r2c3.png"
+    ]
+   }
+  ]
+ }
+]

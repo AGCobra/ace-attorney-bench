@@ -1,0 +1,14 @@
+{{EvidenceInfo
+|name        = Key card <br> ↳ CEO office key card
+|image       = KB card.png
+|description = Found inside [[Ron DeLite|Ron]]'s wallet. Apparently used for the building of [[KB Security|his part-time job]]. <br> ↳ Found in Ron's wallet. Opens the [[KB Security]] [[CEO's office]]. Leaves a record when used. <br> ↳ Found in Ron's wallet. Used on October 12th, the night of the crime, at 1 AM.
+|type        = Other <br> ↳ Evidence
+|obtained    = Received from [[Larry Butz]].
+|episode     = ''[[The Stolen Turnabout]]''
+}}
+A '''CEO office key card''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[The Stolen Turnabout|the murder]] of [[Kane Bullard]].
+
+{{Stub}}
+{{EvidenceNavBoxT&T}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Trials and Tribulations]]

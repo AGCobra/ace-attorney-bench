@@ -1,0 +1,16 @@
+{{EvidenceInfo
+|name        = Silk hat
+|image       = Silk hat.png
+|description = Made-to-order fedora that is a symbol of [[Max Galactica|Max]]'s fabulousness. Found at [[Lodging house plaza|the crime scene]].
+|type        = Evidence
+|obtained    = Received from [[Dick Gumshoe|Detective Gumshoe]].
+|episode     = ''[[Turnabout Big Top]]''
+}}
+A '''silk hat''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Turnabout Big Top|the murder]] of [[Russell Berry]].
+
+One of the three symbols of [[Max Galactica]], he began wearing the hat under [[Regina Berry]]'s suggestion. She even drew a sketch of the hat, which Galactica later brought to a hat shop in order to having it tailor-made after the sketch. However, when speaking about the silk hat with his defense lawyer, [[Phoenix Wright]], Galactica would admit to only truly liking the feather of the headpiece. Furthermore, its one-of-a-kind nature would later prove inconvenient when the silk hat was found at the crime scene of the murder of Russell Berry, becoming one of the pieces of evidence that apparently pointed to Galactica's guilt. Still, the presence of the hat on the scene proved to be a blessing in disguise, as Wright would later use it to put into question [[Moe]]'s testimony on the incident, as the clown testified to having seen who he believed to be Galactica leave the scene with the hat still on him, thusly creating a contradiction.
+
+{{Stub}}
+{{EvidenceNavBoxJFA}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Justice for All]]

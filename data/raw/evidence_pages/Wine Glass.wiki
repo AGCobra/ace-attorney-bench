@@ -1,0 +1,14 @@
+{{EvidenceInfo
+|name        = Wine glass
+|image       = Tomato Juice.png
+|description = Found next to [[Juan Corrida|the victim]]. It's filled with tomato juice. No sign it's been drank. <br> ↳ Found next to the victim. It's filled with tomato juice. Bears [[Adrian Andrews|Andrews]]' fingerprints.
+|type        = Evidence
+|obtained    = Retrieved from [[Juan Corrida|Corrida]]'s [[Corrida's hotel room|Hotel Room]].
+|episode     = ''[[Farewell, My Turnabout]]''
+}}
+A '''wine glass''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Farewell, My Turnabout|the murder]] of [[Juan Corrida]].
+
+{{Stub}}
+{{EvidenceNavBoxJFA}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Justice for All]]

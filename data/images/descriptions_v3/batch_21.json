@@ -1,0 +1,90 @@
+{
+"Dead Dustin.png": {
+ "tiles_read": {"r1c1.png": "", "r1c2.png": "", "r2c1.png": "", "r2c2.png": ""},
+ "candidates_checked": {},
+ "use": "Dead Dustin.png",
+ "use_tiles_read": {},
+ "kind": "photo",
+ "description": "A grayscale photograph in a white border, taken at night from a low angle at ground level. In the foreground lower left, a peaked uniform cap with a round badge on its front lies upside-down-tilted on the ground. Behind it, a man with short dark hair lies face down across the middle of the frame, his head turned toward the viewer with eyes closed; he wears a light short-sleeved shirt with a dark strap or tie, his left arm is bent with the index finger pointing at the ground just in front of his face, and his right arm stretches out to the right. Faint marks or scratches are visible on the ground near his pointing finger. Behind him rises a tall wall of large irregular stones. On the left, a tall post holds a round clock face whose hands point roughly to 1 o'clock area; below it at far left is the end of a bench. On the right, against the wall, stands a glass booth with a metal frame and a dark box inside, brightly lit by a lamp at upper right. Along the top of the wall runs a railing, behind which several figures lean over and look down: two on the left and two near the center-right, one of them with a hand raised to the face. Trees and a few stars appear in the night sky at upper left, and a glowing streetlight is at top center.",
+ "legibility": "no text",
+ "unreadable": "",
+ "lyrics": false
+},
+"Emasdrawing.png": {
+ "tiles_read": {"r1c1.png": "", "r1c2.png": "", "r2c1.png": "", "r2c2.png": ""},
+ "candidates_checked": {},
+ "use": "Emasdrawing.png",
+ "use_tiles_read": {},
+ "kind": "drawing",
+ "description": "A black-and-white drawing in heavy black marker on a sheet of white paper with a vertical fold line down the center and soft shading from creases. On the left half, a thick black vertical band runs along the left edge. Two black stick-like figures with white outlines extend from this band toward the right: an upper figure leans forward with arms bent, holding a small rectangular object near its round head, and a lower figure below it reaches up with one arm, a round head near the upper figure's waist. On the right half, a large solid black shape like a jester's cap or crown with three points, each ending in a round ball (one pointing up, one left, one right), sits in the center. Large black scribbled curved shapes intrude from the top-right corner and the bottom-right corner, like parts of a big arc. There is no text.",
+ "legibility": "no text",
+ "unreadable": "",
+ "lyrics": false
+},
+"Lotta Channeling Photo 2.png": {
+ "tiles_read": {"r1c1.png": "", "r1c2.png": "", "r2c1.png": "", "r2c2.png": ""},
+ "candidates_checked": {},
+ "use": "Lotta Channeling Photo 2.png",
+ "use_tiles_read": {},
+ "kind": "photo",
+ "description": "A grayscale photograph in a white border, taken at a tilted angle inside a room with wooden floors and tatami mats. In the center, a woman with long dark hair parted to the sides stands facing the camera, looking down to her right with lips parted. She wears a robe with wide sleeves, a broad sash at the waist and a necklace of large round beads with a large comma-shaped pendant; the front of her robe and chest is covered in large dark stains. In her right hand (on the left of the image) she holds a pistol pointed upward, and her left hand is raised up near the top right edge. Both wrists have thin cords wrapped around them. To the left and behind her, rows of lit candles on shelves glow brightly and blur. At upper right are a potted plant, more candles, a hanging scroll and a decorative rope with paper streamers. On the right, a man in a dark suit lies face down on the mats with legs bent, one foot in a white sock, his head at the far right with light-colored hair.",
+ "legibility": "no text",
+ "unreadable": "",
+ "lyrics": false
+},
+"Secretchamber.jpg": {
+ "tiles_read": {"r1c1.png": "[unfamiliar script characters on the hanging cloth, not readable]", "r1c2.png": "[unfamiliar script characters on the banner and pink characters on the poster, not readable]", "r2c1.png": "", "r2c2.png": ""},
+ "candidates_checked": {},
+ "use": "Secretchamber.jpg",
+ "use_tiles_read": {},
+ "kind": "photo",
+ "description": "A dimly lit, colorful room seen from the front. Two large moss-covered stone pillars, each carved with stacked diamond shapes and slightly hourglass-shaped, dominate the scene: one in the left-center and one in the right-center, which leans and has a broken patch at its top. Two dark green hand-shaped imprints are on the right pillar's middle. Each pillar stands on a stone base in a shallow channel of water; the left base has a small arched spout with water trickling out, and a stone block with a purple-framed opening sits between them. A small red splotch is on the floor at the bottom near the right pillar's base. Behind the pillars, racks of rifles stand against the back wall, below a map pinned up with blue markers, arrows and notes. A hanging cloth across the top bears large dark characters in an unfamiliar script, and on the upper left a red-lit cloth shows a dark serpent-like swirl symbol and more such characters. On the left are a wooden cart with spoked wheel, a crossbow, a quiver of arrows, a scythe, pitchfork, axe and shovel leaning on stacked green crates and tires, with a lit candle on top. On the right are a wooden counter with two candles, a figurine of a masked red-and-gold figure holding a bird and a clock, two pink stools, a poster with a masked figure and pink characters above a calendar grid, and a hanging chain at far right.",
+ "legibility": "none",
+ "unreadable": "All writing (on the banners and the poster) is in an unfamiliar fictional-looking script that cannot be transcribed as letters.",
+ "lyrics": false
+},
+"WatchPhoto.png": {
+ "tiles_read": {"r1c1.png": "coldkiller", "r1c2.png": "", "r2c1.png": "coldkiller", "r2c2.png": "IIX"},
+ "candidates_checked": {},
+ "use": "WatchPhoto.png",
+ "use_tiles_read": {},
+ "kind": "photo",
+ "description": "A grayscale close-up photograph in a white border of a hand clenched around a small clear bottle with a screw cap, lying on a plain surface. The bottle contains capsule-shaped pills and has a striped label reading \"coldkiller\". The arm extends to the right into a sleeve, and on the wrist is a wristwatch with a strap; the watch face shows two hands, one pointing toward the left near the 9 position and the other pointing down-left near the bottom, where the numeral \"IIX\" is printed at the bottom of the dial (the dial is upside-down relative to the viewer). Short tick marks are at the left and right of the dial.",
+ "legibility": "full",
+ "unreadable": "",
+ "lyrics": false
+},
+"Mask Atmey.png": {
+ "tiles_read": {"r1c1.png": "AM 00:58 43", "r1c2.png": "", "r2c1.png": "", "r2c2.png": ""},
+ "candidates_checked": {},
+ "use": "Mask Atmey.png",
+ "use_tiles_read": {},
+ "kind": "photo",
+ "description": "A grayscale security-camera still in a white border, with horizontal scan lines and white corner brackets framing the view. At top left is the timestamp \"AM\" (stacked vertically, A over M) followed by \"00:58\" and a smaller \"43\". On the left, a grinning figure in a mask covering the upper face and a wide-brimmed hat with a feather and a round emblem stands facing slightly right. He wears a long dark coat with large rope-fringed epaulettes, a white leaf-patterned front, ruffled polka-dot cuffs and white tights, and holds a light-colored box under his right arm. Behind him on the left is a door frame with mesh; to the right are a thick metal pillar on a bolted base, bars, and a diamond-plate metal floor, with bright light and large dark shadows cast across the floor and wall on the right.",
+ "legibility": "full",
+ "unreadable": "",
+ "lyrics": false
+},
+"Eagle River Map.png": {
+ "tiles_read": {"r1c1.png": "5 yds", "r1c2.png": "Eagle", "r2c1.png": "5 yds\nEagle\nRiver", "r2c2.png": "Eagle\nRiver"},
+ "candidates_checked": {},
+ "use": "Eagle River Map.png",
+ "use_tiles_read": {},
+ "kind": "map",
+ "description": "A flat, colored top-down map. A blue river labeled \"Eagle\\nRiver\" runs from top to bottom slightly left of center. A suspension bridge crosses horizontally near the top, from a light gray parking area on the left bank (with a dark car icon) to the right bank, where it continues as a light gray road that curves down and runs off the right edge. The bridge has striped planks; on the right portion, over a wide brown hatched cliff/rocky bank, several planks are missing and one loose plank lies askew near the right end. Four white anchor points with lines form an X of support cables: two lines go from the bridge's center to points on the left bank (one at top, one below on a cliff point), and two go to points on the right bank (one off the top edge, one at lower right on the cliff edge). Small white circles mark the bridge's four corners. The left bank is bordered by a brown cliff and a brown path that runs from the lower-left up to a point by the river. Dark brown tree masses fill the left side, the upper right, and the bottom corners on green grass. A scale bar at left reads \"5 yds\" above a bracket.",
+ "legibility": "full",
+ "unreadable": "",
+ "lyrics": false
+},
+"Unstable Jar (English Trilogy) 3.png": {
+ "tiles_read": {"r1c1.png": "", "r1c2.png": "", "r2c1.png": "", "r2c2.png": "TA"},
+ "candidates_checked": {},
+ "use": "Unstable Jar (English Trilogy) 3.png",
+ "use_tiles_read": {},
+ "kind": "object",
+ "description": "A close-up of a gray ceramic surface with jagged broken edges and a crack, showing large red painted marks: on the left a bracket shape like a squared \"[\" or \"E\" missing its middle bar, partly cut off by a broken gap, and on the right the letters \"TA\". A thin crack runs down from the bottom of the gap.",
+ "legibility": "full",
+ "unreadable": "",
+ "lyrics": false
+}
+}

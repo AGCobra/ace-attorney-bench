@@ -1,0 +1,17 @@
+:''This article is about the piece of evidence in ''[[Turnabout Beginnings]]''. For other pieces of evidence with similar names, see [[Camera (disambiguation)]].''
+{{EvidenceInfo
+|name        = Camera
+|image       = Pink Camera.png
+|description = [[Dahlia Hawthorne|Melissa Foster]] took the [[Witness's Photo]] with this. A small but powerful model. <br> ↳ Melissa Foster took the Witness's Photo with this. Has a timer function.
+|type        = Other
+|obtained    = Submitted as evidence by [[Dahlia Hawthorne|Melissa Foster]].
+|episode     = ''[[Turnabout Beginnings]]''
+}}
+A '''camera''' was a piece of evidence in the [[trial]] of [[Terry Fawles]] for [[Turnabout Beginnings|the murder]] of [[Valerie Hawthorne]].
+
+==A fake alibi==
+:''Main article: [[Turnabout Beginnings]]''
+[[Dahlia Hawthorne]] sought to stop her sister Valerie from meeting Fawles and admitting the truth behind an incident five years prior. She brought the camera to [[Dusky Bridge]] to set up an alibi so that she could murder Valerie and frame Fawles for the crime. Dahlia took multiple photos of herself in a nearby meadow, then set the camera on its mini-tripod, pointed toward the bridge and timed to go off at a specific moment. She disguised herself as Valerie and met Fawles, whose memory of Valerie was too faint to be able to recognize Dahlia. The resulting [[Witness's Photo|photo]] was submitted as evidence against Fawles when he was tried for the murder. Unfortunately for her, Fawles's attorney, [[Mia Fey]], was able to use evidence to expose her ruse.
+{{EvidenceNavBoxT&T}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Trials and Tribulations]]

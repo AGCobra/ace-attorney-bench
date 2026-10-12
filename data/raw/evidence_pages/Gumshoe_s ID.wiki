@@ -1,0 +1,16 @@
+{{EvidenceInfo
+|name        = Gumshoe's ID
+|image       = Gumshoe ID.png
+|description = A [[Police department|Police Department]] ID card. Allows access to areas of the P.D. open to detectives.
+|type        = Other
+|obtained    = Received from Detective [[Dick Gumshoe]].
+|episode     = ''[[Rise from the Ashes]]''
+}}
+'''[[Dick Gumshoe]]'s identification card''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Rise from the Ashes|the murder]] of [[Bruce Goodman]].  Gumshoe's rank in the police force is listed as sergeant on his ID.
+
+== Goodman's murder ==
+:''Main article: [[Rise from the Ashes]]''
+[[Dick Gumshoe]] lent his card to Wright after finding about about Edgeworth's [[Letter of Resignation|resignation letter]]. The card would give Wright access to the [[chief's office]]. Nonetheless, Gumshoe followed Wright and [[Ema Skye]] to the chief's office, making Wright question why Gumshoe had given the card in the first place if he would have just come along anyway.{{Stub}}
+{{EvidenceNavBoxPW}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney]]

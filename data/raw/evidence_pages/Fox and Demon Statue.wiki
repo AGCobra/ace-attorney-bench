@@ -1,0 +1,16 @@
+{{EvidenceInfo
+|name        = Fox and demon statue
+|image       = <gallery>
+               Fox and Demon Statue 1.png|Alone
+               Fox and Demon Statue.png|w/ cloth
+               Fox and Demon Statue 2.png|w/ dish
+               </gallery>
+|description  = A statue that was at [[Fox Chamber|the crime scene]]. It depicts [[Tenma Taro]] and the [[Nine-Tailed Fox]] locked in battle. <br> ↳ The weapon used to bludgeon [[Damian Tenma|the mayor]]. The mayor's blood was found on it, but no fingerprints could be lifted. <br> ↳ The weapon used to bludgeon the mayor. Wrapped in a large cloth. (2 pages.) <br> ↳ A token of goodwill made in secret. [[Jinxie Tenma|Jinxie]] is now the only one who knows what the original looked like.
+|episode     = ''[[The Monstrous Turnabout]]''
+}}
+A '''[[Nine-Tailed Fox|fox]] and [[Tenma Taro|demon]] statue''' was a piece of evidence in [[Apollo Justice]]'s [[investigation]] into [[The Monstrous Turnabout|the murder]] of [[Rex Kyubi]].
+
+{{Stub}}
+{{EvidenceNavBoxDD}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Dual Destinies]]

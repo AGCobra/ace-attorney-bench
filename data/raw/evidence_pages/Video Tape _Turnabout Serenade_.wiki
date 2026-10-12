@@ -1,0 +1,15 @@
+:''This article is about the piece of evidence in ''[[Turnabout Serenade]]''. For other pieces of evidence with the same name, see [[Video Tape (disambiguation)]].''
+{{EvidenceInfo
+|name        = Video tape
+|image       = Blue tape.png
+|description = Taped recording of [[Lamiroir]]'s [[The Guitar's Serenade|performance]]. Click [https://www.youtube.com/watch?v=sRd4jfZ9hZQ here] for details.
+|type        = Other
+|obtained    = Received from [[Valant Gramarye]].
+|episode     = ''[[Turnabout Serenade]]''
+}}
+A '''video tape''' was a piece of evidence in [[Apollo Justice]]'s [[investigation]] into [[Turnabout Serenade|the murder]] of [[Romein LeTouse]].
+
+{{Stub}}
+{{EvidenceNavBoxAJ}}
+[[Category:Evidence]]
+[[Category:Apollo Justice: Ace Attorney]]

@@ -1,0 +1,20 @@
+:''This article is about the piece of evidence in ''[[Farewell, My Turnabout]]''. For similarly-named evidence, see [[Pistol (disambiguation)]]. For similar firearms used as evidence, see [[Revolver (disambiguation)]] or [[Gun (disambiguation)]].''
+{{EvidenceInfo
+|name        = Pistol
+|image       = File:Pistol_(Farewell,_My_Turnabout)_HD.png
+|description = One of the items retrieved from De Killer's hideout. Nothing else is known.{{Tt|*|if not asked for details}} <br> A small caliber pistol that is thought to have been fired by De Killer at Franziska.{{Tt|*|if asked for details}}
+|type        = Weapons
+|obtained    = Submitted as evidence by [[Franziska von Karma]].
+|episode     = ''[[Farewell, My Turnabout]]''
+}}
+A '''pistol''' was a piece of evidence in [[Phoenix Wright]]'s investigation into [[Turnabout Goodbyes|the murder]] of [[Juan Corrida]].
+
+Used by [[Shelly de Killer]] to non-fatally shoot [[Franziska von Karma]] in order to prevent her from prosecuting [[Matt Engarde]]'s trial, the pistol was one of three pieces of evidence left behind by de Killer during his hurried escape from the police.
+
+==Note==
+* The pistol resembles the real-world [[Wikipedia:Luger pistol|Luger P08]].
+
+{{Stub}}
+{{EvidenceNavBoxJFA}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Justice for All]]

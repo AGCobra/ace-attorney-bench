@@ -1,0 +1,14 @@
+{{EvidenceInfo
+|name        = Names list
+|image       = Letter.png
+|description = A list of unfamiliar names and phone numbers. Members of a con artists' group...? <br> ↳ A list of con artists and their phone numbers stored on [[Cell Phone (The Lost Turnabout)|the cell phone]] [[Maggey Byrde|Maggey]] found.
+|type        = Documents
+|obtained    = Received from [[Maya Fey]].
+|episode     = ''[[The Lost Turnabout]]''
+}}
+A '''list of names''' was a piece of evidence in the [[trial]] of [[Maggey Byrde]] for [[The Lost Turnabout|the murder]] of [[Dustin Prince]].
+
+{{Stub}}
+{{EvidenceNavBoxJFA}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Justice for All]]

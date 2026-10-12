@@ -1,0 +1,12 @@
+{{EvidenceInfo
+|name        = Launch Pad 1 door lock
+|image       = Launch Pad 1 Door Lock.png
+|description = A biometric door lock operated by fingerprint recognition. Only [[Solomon Starbuck|the defendant]], [[Clay Terran|the victim]], and the [[Cosmos Space Center|Space Center]] [[Yuri Cosmos|director]] had access. <br> ↳ [[Solomon Starbuck|Starbuck]]'s prints were found on this door lock. Also see photo taken after the incident. (2 pages.) <br> (''[[The Cosmic Turnabout]]'') <hr/> [[Solomon Starbuck|Starbuck]]'s prints were found on this door lock. Also see photo taken after the incident. (2 pages.) <br> ↳ The biometric door lock. Print authentication isn't required from the launch pad side. (2 pages.) <br> (''[[Turnabout for Tomorrow]]'')
+|episode     = ''[[The Cosmic Turnabout]]'' <br> ''[[Turnabout for Tomorrow]]''
+}}
+The '''Launch Pad 1 door lock''' was a piece of evidence in [[Apollo Justice]] and [[Phoenix Wright]]'s [[investigation]] into [[The Cosmic Turnabout|the]] [[Turnabout for Tomorrow|murders]] of [[Clay Terran]] and [[Metis Cykes]].
+
+{{Stub}}
+{{EvidenceNavBoxDD}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Dual Destinies]]

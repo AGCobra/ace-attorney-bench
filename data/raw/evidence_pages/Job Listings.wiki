@@ -1,0 +1,14 @@
+{{EvidenceInfo
+|name        = Job listing
+|image       = Job Listing.png
+|description = Picked up from a bench in [[Vitamin Square]]. Thrown away by [[Victor Kudo|the old man]].
+|type        = Other
+|obtained    = Found at [[Vitamin Square]].
+|episode     = ''[[Recipe for Turnabout]]''
+}}
+A '''job listing''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Recipe for Turnabout|the murder]] of [[Glen Elg]].
+
+{{Stub}}
+{{EvidenceNavBoxT&T}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Trials and Tribulations]]

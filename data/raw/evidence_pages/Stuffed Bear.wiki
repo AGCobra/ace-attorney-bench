@@ -1,0 +1,18 @@
+{{EvidenceInfo
+|name        = Stuffed bear
+|image       = Stuffed Bear.png
+|description = The [[Spy Camera|spy camera]] was set in its right eye. Found in [[Juan Corrida|the victim]]'s [[Corrida's hotel room|room]].
+|type        = Evidence
+|obtained    = Retrieved from [[Juan Corrida|Corrida]]'s [[Corrida's hotel room|Hotel Room]].
+|episode     = ''[[Farewell, My Turnabout]]''
+}}A '''stuffed bear''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Farewell, My Turnabout|the murder]] of [[Juan Corrida]].
+
+==The spy camera==
+:''Main article: [[Farewell, My Turnabout]]''
+The bear was bought by [[Matt Engarde]], who had it delivered to [[Juan Corrida]]'s [[Corrida's hotel room|room]] at [[Gatewater Imperial Hotel]] under the pretense of being one of many bear toy presents that Corrida's fans would send him. In reality, the bear had a [[Spy Camera|spy camera]] hidden in its eye connected to a [[transmitter]]. This camera was planted in order to record a specific event, namely Corrida's assassination at the hand of [[Shelly de Killer]], whom Engarde had hired for this purpose. Engarde recorded the killing behind de Killer's back to use as insurance and a possible blackmailing tool against the assassin.
+
+Due to [[Adrian Andrews]] manipulating the crime scene, Engarde ended up being arrested and tried on charges of murdering Corrida, which were later changed to hiring de Killer to assassinate him. During the investigation into Corrida's murder, Wright found the spy camera using [[Dick Gumshoe]]'s bug sweeper. This eventually led to a raid on [[Engarde Mansion]], where a [[Video Tape (Farewell, My Turnabout)|videotape containing the recording of the assassination]] was found in the [[private lounge]]. During Engarde's trial on the following day, Wright showed the videotape to de Killer, revealing his client's treachery. De Killer swore revenge on Engarde, immediately collapsing the latter's plans and forcing him to confess as a better alternative to being hunted down.
+
+{{EvidenceNavBoxJFA}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Justice for All]]

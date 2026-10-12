@@ -1,0 +1,18 @@
+:''This article is about the piece of evidence in ''[[Turnabout for Tomorrow]]''. For similarly-named evidence, see [[Crime photo]].''
+{{EvidenceInfo
+|name        = Photo of the Crime
+|image       = Photo of the Crime.png
+|description = Taken inadvertently. It became conclusive evidence at [[Simon Blackquill]]'s [[UR-1 Incident|trial seven years ago]]. <br> ↳ The photo shows Blackquill taking [[Ponco|the robot]] apart. There's a bloodstain at the end of the robot's arm.
+|episode     = ''[[Turnabout for Tomorrow]]''
+}}
+A '''photograph of [[UR-1 Incident|the crime]]''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Turnabout for Tomorrow|the murders]] of [[Clay Terran]] and [[Metis Cykes]].
+
+==Contents==
+<gallery>
+Simon Blade.png
+</gallery>
+
+{{Stub}}
+{{EvidenceNavBoxDD}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Dual Destinies]]

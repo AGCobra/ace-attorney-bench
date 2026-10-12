@@ -1,0 +1,14 @@
+{{EvidenceInfo
+|name        = Dustin's autopsy report
+|image       = Autopsy report.png
+|description = Time of death: 9/6 at 6:28 PM. Cause: Broken neck. Body was also covered in bruises.
+|type        = Reports
+|obtained    = Received during the preliminary hearing.
+|episode     = ''[[The Lost Turnabout]]''
+}}
+'''[[Dustin Prince]]'s [[autopsy report]]''' was a piece of evidence in the [[trial]] of [[Maggey Byrde]] for [[The Lost Turnabout|Prince's murder]]. Although the report listed the cause as a broken neck, it was never noted or explained how [[Dustin Prince]] could have written Byrde's name in the sand.
+{{Stub}}
+{{EvidenceNavBoxJFA}}
+[[Category:Evidence]]
+[[Category:Autopsy reports]]
+[[Category:Phoenix Wright: Ace Attorney - Justice for All]]

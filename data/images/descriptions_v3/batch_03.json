@@ -1,0 +1,11 @@
+{"Lady Kee'ra Tome of Secrets.png": {
+ "tiles_read": {"r1c1.png": "[four red glyphs in an unfamiliar script, vertical]", "r1c2.png": "[edge of red glyphs; small red glyph on figure's forehead]", "r1c3.png": "[large black glyphs in an unfamiliar script, vertical; tops of small glyph columns]", "r2c1.png": "[bottom of a red glyph]", "r2c2.png": "", "r2c3.png": "[large black glyphs continuing vertically; six columns of small black glyphs in an unfamiliar script]"},
+ "candidates_checked": {"Lady Kee'ra letter.png": {"same": false, "reason": "Different item: an open booklet with pasted cut-out glyph clippings and a red stamp, not the painted figure page"}},
+ "use": "Lady Kee'ra Tome of Secrets.png",
+ "use_tiles_read": {},
+ "kind": "drawing",
+ "description": "A painting on aged beige paper divided into four vertical folded panels, the two middle panels slightly shaded. At center sits a figure in a dark blue-grey hooded robe with red key-pattern borders, wearing a serene golden mask with closed eyes, a small red glyph on its forehead, and a red three-pointed crown. A large collar of red petal shapes edged in gold and white zigzags surrounds the neck. A faint green ring like a halo is behind the head. The right arm is raised high with fingers in a delicate gesture; the left hand, at lower left, grips a curved golden dagger whose hilt ends in a bird's head with a red crest. Bare brown legs cross beneath the robe, feet pointing left and right. A long pink ribbon winds around the figure, trailing off at upper right and lower left. In the second panel from the left, a vertical column of four red brush-written glyphs in an unfamiliar, non-Latin script runs down beside the figure. On the far right panel, a column of eleven large black glyphs in the same script runs top to bottom along the edge, and to its left, in the lower right, six short columns of small black glyphs form a text block. No Latin-alphabet text appears.",
+ "legibility": "none",
+ "unreadable": "All text is in an invented/unfamiliar glyph script that cannot be transcribed as characters.",
+ "lyrics": false
+}}

@@ -1,0 +1,17 @@
+{{EvidenceInfo
+|name        = Victim's prescription bag
+|image       = Prescription Bag.png
+|description = [[Glen Elg|The victim]] got this from the doctor before going to [[Trés Bien]]. The bag is empty.
+|type        = Other
+|obtained    = Submitted as evidence during the [[trial]].
+|episode     = ''[[Recipe for Turnabout]]''
+}}
+The '''[[Glen Elg|victim]]'s prescription bag''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Recipe for Turnabout|the murder]] of [[Glen Elg]]. It held Elg's ear medicine.
+
+== During Elg's murder ==
+A day before his death, Elg got into a fight with a co-worker and injured his ear. He was prescribed a topical ear medicine in a [[Small Bottle|small bottle]] and held it in the bag. He brought the medicine and bag with him to [[Trés Bien]] to give [[Furio Tigre]] [[MC Bomber]]. While it was emptied of the ear medicine to be hidden, the bag was left behind and confiscated as evidence.
+
+{{Stub}}
+{{EvidenceNavBoxT&T}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Trials and Tribulations]]

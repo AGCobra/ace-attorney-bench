@@ -1,0 +1,22 @@
+{{EvidenceInfo
+|name        = Gourdy article
+|image       = Gourdypaper.PNG
+|description = Article about [[Gourdy|a monster]] sighted at [[Gourd Lake]]. Click [[Media:Gourdy article.png|here]] for details.
+|type        = Other
+|obtained    = Received from [[Larry Butz]].
+|episode     = ''[[Turnabout Goodbyes]]''
+}}An '''article about [[Gourdy]]''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Turnabout Goodbyes|the murder]] of [[Robert Hammond]].
+
+== Hammond's murder ==
+:''Main article: [[Turnabout Goodbyes]]''
+Wright learned about the article from [[Larry Butz]]. He later figured out that [[Lotta Hart]] had been at the lake to try to get a photo of Gourdy. This fact was later used to make the point that, when the [[Pistol (Turnabout Goodbyes)|murder weapon]] was fired from the boat that Hammond and [[Miles Edgeworth]] were on, Hart would have been searching for signs of Gourdy, and would not have been looking at the boat.
+
+== Contents ==
+<gallery>
+Gourdy article.png
+</gallery>
+
+{{Stub}}
+{{EvidenceNavBoxPW}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney]]

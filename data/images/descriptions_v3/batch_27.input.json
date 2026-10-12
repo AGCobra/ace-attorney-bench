@@ -1,0 +1,534 @@
+[
+ {
+  "file": "Note 1.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Note_1-481a4a1c.png",
+  "size": "312x312",
+  "tiles": [],
+  "role": [
+   "evidence icon"
+  ],
+  "court_record_item": [
+   "Note"
+  ],
+  "game": [
+   "Justice for All"
+  ],
+  "candidates": [
+   {
+    "file": "Ema's note.png",
+    "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/candidates/Ema_s_note-48079c88.png",
+    "size": "512x512",
+    "tiles": []
+   },
+   {
+    "file": "Trucy's Note.png",
+    "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/candidates/Trucy_s_Note-04b53a1d.png",
+    "size": "512x512",
+    "tiles": []
+   }
+  ]
+ },
+ {
+  "file": "Globalstudiomap.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Globalstudiomap-74bc11a8.png",
+  "size": "1280x715",
+  "tiles": [
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Globalstudiomap-74bc11a8/r1c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Globalstudiomap-74bc11a8/r1c2.png"
+  ],
+  "role": [
+   "evidence detail (what the Check screen shows)"
+  ],
+  "court_record_item": [
+   "Guidemap"
+  ],
+  "game": [
+   "Phoenix Wright: Ace Attorney"
+  ],
+  "candidates": []
+ },
+ {
+  "file": "PWAA-Overhead_Photo-HD.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/PWAA-Overhead_Photo-HD-087d2784.png",
+  "size": "1280x715",
+  "tiles": [
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/PWAA-Overhead_Photo-HD-087d2784/r1c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/PWAA-Overhead_Photo-HD-087d2784/r1c2.png"
+  ],
+  "role": [
+   "evidence detail (what the Check screen shows)"
+  ],
+  "court_record_item": [
+   "Overhead Map"
+  ],
+  "game": [
+   "Phoenix Wright: Ace Attorney"
+  ],
+  "candidates": []
+ },
+ {
+  "file": "Fingerprint powder.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Fingerprint_powder-c3323ff1.png",
+  "size": "312x312",
+  "tiles": [],
+  "role": [
+   "evidence icon"
+  ],
+  "court_record_item": [
+   "Fingerprinting Set"
+  ],
+  "game": [
+   "Phoenix Wright: Ace Attorney"
+  ],
+  "candidates": [
+   {
+    "file": "Fingerprint Powder (AJ).png",
+    "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/candidates/Fingerprint_Powder_AJ_-39169052.png",
+    "size": "512x512",
+    "tiles": []
+   }
+  ]
+ },
+ {
+  "file": "Oh!Cult! New Year's Issue.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Oh_Cult_New_Year_s_Issue-e401c345.png",
+  "size": "312x312",
+  "tiles": [],
+  "role": [
+   "evidence icon"
+  ],
+  "court_record_item": [
+   "Oh! Cult! New Year's Issue"
+  ],
+  "game": [
+   "Trials and Tribulations"
+  ],
+  "candidates": [
+   {
+    "file": "HappyNewYearnosuke.jpg",
+    "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/candidates/HappyNewYearnosuke-aaa8dab5.png",
+    "size": "875x900",
+    "tiles": []
+   }
+  ]
+ },
+ {
+  "file": "Prescription Bag.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Prescription_Bag-1f61a838.png",
+  "size": "312x312",
+  "tiles": [],
+  "role": [
+   "evidence icon"
+  ],
+  "court_record_item": [
+   "Victim's Prescription Bag"
+  ],
+  "game": [
+   "Trials and Tribulations"
+  ],
+  "candidates": [
+   {
+    "file": "DD Prescription Bag.png",
+    "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/candidates/DD_Prescription_Bag-838a4f3d.png",
+    "size": "512x512",
+    "tiles": []
+   }
+  ]
+ },
+ {
+  "file": "Loan Contract.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Loan_Contract-2ac82141.png",
+  "size": "312x312",
+  "tiles": [],
+  "role": [
+   "evidence icon"
+  ],
+  "court_record_item": [
+   "Jean's Loan Contract"
+  ],
+  "game": [
+   "Trials and Tribulations"
+  ],
+  "candidates": [
+   {
+    "file": "Merchant Community (TB8 069, Secret) - Illustration.jpg",
+    "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/candidates/Merchant_Community_TB8_069_Secret_-_Illustration-4d3c9856.png",
+    "size": "1013x1016",
+    "tiles": []
+   }
+  ]
+ },
+ {
+  "file": "Newspaper Article (TTT).png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Newspaper_Article_TTT_-a6efac6f.png",
+  "size": "512x512",
+  "tiles": [],
+  "role": [
+   "evidence icon"
+  ],
+  "court_record_item": [
+   "Newspaper Article"
+  ],
+  "game": [
+   "Spirit of Justice"
+  ],
+  "candidates": []
+ },
+ {
+  "file": "ID cad record template 3 identified.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/ID_cad_record_template_3_identified-52474993.png",
+  "size": "255x191",
+  "tiles": [],
+  "role": [
+   "evidence detail (what the Check screen shows)"
+  ],
+  "court_record_item": [
+   "ID Card Record"
+  ],
+  "game": [
+   "Phoenix Wright: Ace Attorney"
+  ],
+  "candidates": []
+ },
+ {
+  "file": "Crimescenereport2.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Crimescenereport2-fa59f6e5.png",
+  "size": "512x512",
+  "tiles": [],
+  "role": [
+   "evidence icon"
+  ],
+  "court_record_item": [
+   "Crime Scene Report"
+  ],
+  "game": [
+   "Spirit of Justice"
+  ],
+  "candidates": []
+ },
+ {
+  "file": "Lottery Ad.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Lottery_Ad-07429d69.png",
+  "size": "312x312",
+  "tiles": [],
+  "role": [
+   "evidence icon"
+  ],
+  "court_record_item": [
+   "Millionaire Radio Flyer"
+  ],
+  "game": [
+   "Trials and Tribulations"
+  ],
+  "candidates": []
+ },
+ {
+  "file": "Photo of My Father.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Photo_of_My_Father-21f0bf61.png",
+  "size": "512x512",
+  "tiles": [],
+  "role": [
+   "evidence icon"
+  ],
+  "court_record_item": [
+   "Photo of My Father"
+  ],
+  "game": [
+   "Spirit of Justice"
+  ],
+  "candidates": []
+ },
+ {
+  "file": "Themis Herald.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Themis_Herald-4231681c.png",
+  "size": "512x512",
+  "tiles": [],
+  "role": [
+   "evidence icon"
+  ],
+  "court_record_item": [
+   "Themis Herald"
+  ],
+  "game": [
+   "Dual Destinies"
+  ],
+  "candidates": []
+ },
+ {
+  "file": "Wocky Kitaki's Medical Chart.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Wocky_Kitaki_s_Medical_Chart-220f5374.png",
+  "size": "255x162",
+  "tiles": [],
+  "role": [
+   "evidence detail (what the Check screen shows)"
+  ],
+  "court_record_item": [
+   "Wocky's Chart"
+  ],
+  "game": [
+   "Apollo Justice"
+  ],
+  "candidates": []
+ },
+ {
+  "file": "People Park Area.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/People_Park_Area-36f34013.png",
+  "size": "384x190",
+  "tiles": [],
+  "role": [
+   "evidence detail (what the Check screen shows)"
+  ],
+  "court_record_item": [
+   "Map"
+  ],
+  "game": [
+   "Apollo Justice"
+  ],
+  "candidates": []
+ },
+ {
+  "file": "Lamiroir dressing room diagram.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Lamiroir_dressing_room_diagram-4203ea41.png",
+  "size": "567x413",
+  "tiles": [],
+  "role": [
+   "evidence detail (what the Check screen shows)"
+  ],
+  "court_record_item": [
+   "Diagram"
+  ],
+  "game": [
+   "Apollo Justice"
+  ],
+  "candidates": []
+ },
+ {
+  "file": "MC Bomber.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/MC_Bomber-31ac66e9.png",
+  "size": "312x312",
+  "tiles": [],
+  "role": [
+   "evidence icon"
+  ],
+  "court_record_item": [
+   "MC Bomber"
+  ],
+  "game": [
+   "Trials and Tribulations"
+  ],
+  "candidates": []
+ },
+ {
+  "file": "ID card record (1 identified) copy.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/ID_card_record_1_identified_copy-b7ef68df.png",
+  "size": "255x191",
+  "tiles": [],
+  "role": [
+   "evidence detail (what the Check screen shows)"
+  ],
+  "court_record_item": [
+   "ID Card Record"
+  ],
+  "game": [
+   "Phoenix Wright: Ace Attorney"
+  ],
+  "candidates": []
+ },
+ {
+  "file": "Space Center Pamphlet.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Space_Center_Pamphlet-06d51f83.png",
+  "size": "512x512",
+  "tiles": [],
+  "role": [
+   "evidence icon"
+  ],
+  "court_record_item": [
+   "Space Center Pamphlet"
+  ],
+  "game": [
+   "Dual Destinies",
+   "Spirit of Justice"
+  ],
+  "candidates": []
+ },
+ {
+  "file": "Special Edition Paper.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Special_Edition_Paper-64856c36.png",
+  "size": "512x512",
+  "tiles": [],
+  "role": [
+   "evidence icon"
+  ],
+  "court_record_item": [
+   "Special Edition Paper"
+  ],
+  "game": [
+   "Dual Destinies"
+  ],
+  "candidates": []
+ },
+ {
+  "file": "Unstable Jar (English Trilogy) 4.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Unstable_Jar_English_Trilogy_4-082ca06d.png",
+  "size": "312x312",
+  "tiles": [],
+  "role": [
+   "evidence detail (what the Check screen shows)",
+   "evidence icon"
+  ],
+  "court_record_item": [
+   "Unstable Jar"
+  ],
+  "game": [
+   "Phoenix Wright: Ace Attorney"
+  ],
+  "candidates": []
+ },
+ {
+  "file": "Pink Butterfly Pendant.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Pink_Butterfly_Pendant-fd671f44.png",
+  "size": "512x512",
+  "tiles": [],
+  "role": [
+   "evidence icon"
+  ],
+  "court_record_item": [
+   "Pink Butterfly Pendant"
+  ],
+  "game": [
+   "Spirit of Justice"
+  ],
+  "candidates": []
+ },
+ {
+  "file": "Generic Newspaper Clipping.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Generic_Newspaper_Clipping-645b50a2.png",
+  "size": "312x312",
+  "tiles": [],
+  "role": [
+   "evidence icon"
+  ],
+  "court_record_item": [
+   "Newspaper Clipping",
+   "Newspaper Clipping 2"
+  ],
+  "game": [
+   "Justice for All",
+   "Trials and Tribulations"
+  ],
+  "candidates": []
+ },
+ {
+  "file": "Marshall's prints.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Marshall_s_prints-d5eccff8.png",
+  "size": "247x151",
+  "tiles": [],
+  "role": [
+   "evidence detail (what the Check screen shows)"
+  ],
+  "court_record_item": [
+   "Marshall's Print"
+  ],
+  "game": [
+   "Phoenix Wright: Ace Attorney"
+  ],
+  "candidates": []
+ },
+ {
+  "file": "Wocky's charts HD.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Wocky_s_charts_HD-a7ea0809.png",
+  "size": "512x512",
+  "tiles": [],
+  "role": [
+   "evidence icon"
+  ],
+  "court_record_item": [
+   "Wocky's Chart"
+  ],
+  "game": [
+   "Apollo Justice"
+  ],
+  "candidates": []
+ },
+ {
+  "file": "Incuritis news.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Incuritis_news-78d51a82.png",
+  "size": "512x512",
+  "tiles": [],
+  "role": [
+   "evidence icon"
+  ],
+  "court_record_item": [
+   "Newspaper Article"
+  ],
+  "game": [
+   "Apollo Justice"
+  ],
+  "candidates": []
+ },
+ {
+  "file": "Unstable Jar (English Trilogy) 5.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Unstable_Jar_English_Trilogy_5-1347abfa.png",
+  "size": "312x312",
+  "tiles": [],
+  "role": [
+   "evidence detail (what the Check screen shows)",
+   "evidence icon"
+  ],
+  "court_record_item": [
+   "Unstable Jar"
+  ],
+  "game": [
+   "Phoenix Wright: Ace Attorney"
+  ],
+  "candidates": []
+ },
+ {
+  "file": "Credit Card Receipt.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Credit_Card_Receipt-62f0f55f.png",
+  "size": "312x312",
+  "tiles": [],
+  "role": [
+   "evidence icon"
+  ],
+  "court_record_item": [
+   "Credit Card Receipt"
+  ],
+  "game": [
+   "Justice for All"
+  ],
+  "candidates": []
+ },
+ {
+  "file": "Newspaper Article.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Newspaper_Article-ed8b57ee.png",
+  "size": "312x312",
+  "tiles": [],
+  "role": [
+   "evidence icon"
+  ],
+  "court_record_item": [
+   "Newspaper Clipping 1"
+  ],
+  "game": [
+   "Justice for All"
+  ],
+  "candidates": []
+ },
+ {
+  "file": "Blue Badger Panel Contents.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Blue_Badger_Panel_Contents-b6036150.png",
+  "size": "256x170",
+  "tiles": [],
+  "role": [
+   "evidence detail (what the Check screen shows)"
+  ],
+  "court_record_item": [
+   "Blue Badger Panel"
+  ],
+  "game": [
+   "Phoenix Wright: Ace Attorney"
+  ],
+  "candidates": []
+ }
+]

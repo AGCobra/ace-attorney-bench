@@ -1,0 +1,75 @@
+{{Case Tab|Turnabout Countdown (demo)}}
+
+:''For the full version of this episode, see [[Turnabout Countdown]].''
+
+{{CaseData
+|theme      = dd
+|image      = TurnaboutCountdown.png
+|date       = December 18, 2027
+|court      = 5
+|judge      = [[Judge]]
+|defense    = [[Phoenix Wright]]
+|assistants = [[Athena Cykes]]{{tt|*|co-counsel}}
+|prosecutor = [[Gaspen Payne]]
+|defendant  = [[Juniper Woods]]
+|victim     = [[Courtroom No. 4]]
+|time       = December 16, around 10 AM{{tt|*|time of the courtroom bombing}}
+|cause      = Explosion caused by a planted [[HH-3000]] bomb
+|verdict    = None
+|witnesses  = [[Ted Tonate]] <br> [[Juniper Woods]]
+|chars      = [[Apollo Justice]]
+|locations  = [[Defendant lobby|Defendant Lobby No. 5]]
+|evidence   = [[Attorney's badge]] · [[Stuffed Animal Bomb]] · Bombing Incident Report · [[Phony Phanty Tail]]
+}}
+{{quote|Judge|Hmm. A quick verdict might not be such a bad thing. There isn't much time in a demo, after all!}}
+
+The '''demo of ''Episode 1: Turnabout Countdown''''' is a demo version of the first episode of ''[[Phoenix Wright: Ace Attorney - Dual Destinies]]''. An initial demo was made playable at [[Tokyo Game Show]] 2012, along with the introduction of the character [[Athena Cykes]] and the "[[Mood Matrix]]" game mechanic. On April 2013, Capcom showed the full version of the demo at the Nico Nico Cho Kaigi 2 event. A month later, this demo was made available on the official Japanese website. An English version of the demo was playable at E3 2013, before finally being made available on the [[wikipedia:Nintendo eShop|Nintendo eShop]] on October 1, 2013, weeks before the official release of ''Dual Destinies''.
+
+==Prologue==
+A man with strange goggles smiled menacingly down at the small metal box in his hands. Wires stuck out from one side of the box, and on another side was a timer readout. The top of the box had a bright red light on it.
+
+{{quote||Heh heh heh! The best thing about bombs is how they erase and destroy... without discretion.}}
+
+Suddenly, an explosion reduced a courtroom to rubble.
+
+{{quote||Now all I have to do is pin everything on [[Juniper Woods|that little girl]]!}}
+
+==Lobby==
+:''9:22 a.m.''
+
+It was [[Phoenix Wright]]'s first time in a [[defendant lobby]] as a lawyer in a long time. He was trying to hide his nervousness while chatting with [[Athena Cykes]], a lawyer he had recently hired, and [[Juniper Woods]], his client. Also in the room was [[Apollo Justice]], Wright's other employee, who had been in the [[courtroom]] when it was bombed. Although he had been injured in the incident, he insisted that he was fine. Cykes enthusiastically assured the group that Wright would win easily.
+
+==Trial==
+:''9:46 a.m.''
+
+The [[judge]] remarked nostalgically on seeing Wright at the defense's bench again. The prosecutor, [[Gaspen Payne]], immediately had a verbal row with Cykes, calling Wright "[[Wikipedia:Rip Van Winkle|Phoenix Van Winkle]]", to which Cykes retorted that Payne would lose within ten minutes. The [[judge]] said that this was just as well, since there was only so much time available in a demo. Payne followed with his opening statement: During a trial in [[Courtroom]] No. 4, a time bomb, hidden inside an elephant doll named "Phony Phanty" that had been presented as evidence, had suddenly detonated. The remote trigger for the bomb had been found on the defendant. The burnt tail of the doll had been recovered, and the defendant's fingerprints had been found on it.
+
+[[File:DollBomb.png|thumb|The "Phony Phanty" Doll.]]
+
+Payne called his first witness: [[Ted Tonate]], a member of the bomb disposal squad. He testified that he had deactivated the bomb before it went into evidence. From the gallery, he claimed to have seen the bomb's timer reactivate. Wright pointed out that this was impossible, since the entire bomb had been hidden inside the doll. Tonate replied that he had heard the timer make a beeping sound to indicate that it had been activated.
+
+Payne then called Woods to the stand. Cykes sensed Woods's fear as she testified about the explosion and the rubble that had fallen on her. Wright knew that he needed to borrow Cykes's ability to hear the emotions of other people. Cykes turned on her [[Mood Matrix]] and went through Woods's testimony to find a feeling of happiness at the point at which Woods talked about the rubble. Wright asked Woods about this, and Woods remembered that Apollo Justice had protected her from the rubble, explaining his injuries.
+
+Woods elaborated that she had tried to escape the courtroom, but the bomb had gone off, flinging rubble her way, which was when Justice rescued her. Using the Mood Matrix again, Wright found it odd that, in addition to happiness and shock, Woods also felt grief. Woods explained that she had a "Bum Rap Rhiny" doll with her, but she had realized during the explosion that she had lost it. When she showed a picture of the doll, Wright realized that the tail that had been presented earlier was not the elephant's but the rhino's!
+
+{{quote|Phoenix Wright|Let's get Ms. Woods that not guilty verdict together, [[Athena Cykes|you]] and me! (And reclaim the legendary title of "Ace Attorney"!)}}
+
+== Differences from the full version ==
+* Wright is the case's lead attorney from the start, as apposed to substituting for Cykes, who in turn had been a substitute for an injured Justice. Consequently, the scene in which Cykes begins to breakdown upon getting [[UR-1 Incident|flashbacks to her childhood]] does not occur.
+* This is explicitly stated to be Wright's first trial since becoming an attorney again, whereas in the main game his first trial was in ''[[Turnabout Reclaimed]]''.
+* The judge breaks the [[fourth wall]] by saying that a short trial is a good one, since "there isn't much time in a demo".
+* [[Candice Arme]] is not a victim. Instead of her [[autopsy report]] and [[crime photo]], a bombing report is submitted, which states there were no deaths.
+* Woods is not initially called to the stand by Payne, and there is no mention of her [[Turnabout Academy|possible motive]].
+* [[Phony Phanty]] and [[Bum Rap Rhiny]] are never revealed to be part of a campaign to combat false evidence and false charges.
+* [[Ted Tonate]] is not shown to have his replica of the HH-3000 with him, and a lot of his interactions are cut down. This includes his explanation for the problem in his testimony being immediately accepted.
+* The discussion regarding how the bomb allegedly got rearmed in the lobby by Woods does does not occur. Consequently, the remote switch is never brought up as being missing, and was instead found in Wood's possession.
+* Woods does not display her clear signs of a crush on Justice when describing how he rescued her.
+* Upon finding out about Bum Rap Rhiny, Wright immediately asserts that it negates the prosecution's case, and the player is prompted to [[Take that!|present the evidence]]. In the main game, this takes the form of a [[Objection!|normal examination]] in the [[Mood Matrix]].
+* The optional cross-examination tutorial simply has Wright asking Cykes to help him remember the basics. In the full game, the tutorial is more integrated, presented as Wright quizzing Cykes to help her focus following a bomb scare.
+* A guard is shown trying to protect Woods during her Mood Matrix examination sequence. It is the same guard who appears in the opening cutscene of the full version of ''Countdown''.<ref>[[Janet Hsu|Hsu, Janet]] (2013-10-25). "[https://news.capcomusa.com/zeroobjections/blog/2013/10/25/intro-to-japanese-anime-production-starring-phoenix-wright Intro to Japanese Anime Production starring Phoenix Wright]". ''[https://news.capcomusa.com/ Capcom News]''. Retrieved 2024-05-09.</ref>
+
+==References==
+<references/>
+{{episodes}}
+[[Category:Phoenix Wright: Ace Attorney - Dual Destinies]]
+[[Category:Demo episodes]]

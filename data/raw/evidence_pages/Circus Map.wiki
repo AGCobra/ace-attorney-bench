@@ -1,0 +1,14 @@
+{{EvidenceInfo
+|name        = Circus map
+|image       = Generic Photo.png
+|description = A map of the [[Berry Big Circus]]. Click [[Media:Circusmap.png|here]] for details.
+|type        = Maps
+|obtained    = Received from [[Moe]].
+|episode     = ''[[Turnabout Big Top]]''
+}}
+A '''map of the [[Berry Big Circus]]''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Turnabout Big Top|the murder]] of [[Russell Berry]].
+
+{{Stub}}
+{{EvidenceNavBoxJFA}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Justice for All]]

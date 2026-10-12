@@ -1,0 +1,24 @@
+:''This article is about the piece of evidence in ''[[Turnabout Beginnings]]''. For other pieces of evidence with the same name, see [[Crime photo]].''
+{{EvidenceInfo
+|name        = Crime photo
+|image       = Generic Photo.png
+|description = A photo of the trunk of [[Terry Fawles|Fawles]]'s car. Click [[Media:Valerie in the Trunk.png|here]] for details.
+|type        = Photographs
+|obtained    = Submitted as evidence by [[Dick Gumshoe|Detective Gumshoe]].
+|episode     = ''[[Turnabout Beginnings]]''
+}}
+A '''photograph of the [[crime scene]]''' was a piece of evidence in the [[trial]] of [[Terry Fawles]] for [[Turnabout Beginnings|the murder]] of [[Valerie Hawthorne]].
+
+==Contents==
+Shows the body of Valerie Hawthorne in the trunk of a car.
+
+==Trial==
+The photo was used by [[Mia Fey]] in order to prove that the victim wasn't wearing a scarf as requested. Later, she used it to prove the contradiction between [[Scarf (Turnabout Beginnings)|the muddy scarf]] and no mud on Hawthorne's coat.
+
+==In other media==
+In the [[Ace Attorney (anime)|anime adaptation]] of ''[[Turnabout Beginnings]]'', Valerie's body is positioned in a manner that exposes her back, particularly the knife used to kill her.
+
+{{Stub}}
+{{EvidenceNavBoxT&T}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Trials and Tribulations]]

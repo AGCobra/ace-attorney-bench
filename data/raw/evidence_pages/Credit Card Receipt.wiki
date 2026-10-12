@@ -1,0 +1,14 @@
+{{EvidenceInfo
+|name        = Credit card receipt
+|image       = Credit Card Receipt.png
+|description = A receipt for $3,800. Proof [[Matt Engarde|Engarde]] bought [[Stuffed Bear|a stuffed bear identical to one in evidence]].
+|type        = Evidence
+|obtained    = Received from [[Dick Gumshoe|Detective Gumshoe]].
+|episode     = ''[[Farewell, My Turnabout]]''
+}}
+A '''credit card receipt''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Farewell, My Turnabout|the murder]] of [[Juan Corrida]].
+
+{{Stub}}
+{{EvidenceNavBoxJFA}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Justice for All]]

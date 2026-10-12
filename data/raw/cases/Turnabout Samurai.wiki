@@ -1,0 +1,253 @@
+{{Case Tab|Turnabout Samurai}}
+:''This page is about the third episode of ''[[Phoenix Wright: Ace Attorney]]''. For other uses, see [[Samurai|Samurai (disambiguation)]].''
+{{CaseData
+|image      = Case3art.png{{!}}300px
+|release    = ''[[Phoenix Wright: Ace Attorney]]'' release
+|japanese=''逆転のトノサマン'' <br>(''Gyakuten no Tonosaman''; lit. "''Turnabout [[Steel Samurai|Tonosaman]]''")
+|french=''La volte-face du samouraï'' (lit. "''The Turnabout of the Samurai''")
+|german=''Wandel des Samurai'' (lit. "''Change of the Samurai''")
+|spanish=''El caso del samurái'' <br>(lit. "''The Case of the Samurai''")
+|italian=''La caduta del samurai'' (lit. "''The Fall of the Samurai''")
+|korean=''역전의 토노사맨'' (''Yeogjeon-ui Tonosaman''; lit. "''Turnabout Tonosaman''")
+|chinese=''逆轉將軍超人'' <br>(''Nìzhuǎn Jiāngjūnchāorén''<br>; lit. "''Turnabout [[Steel Samurai|Shogun Superman]]''")
+|date       = Oct. 16-20, 2016
+|court      = [[Courtroom No. 4|4]]
+|defense    = [[Phoenix Wright]]
+|assistants = [[Maya Fey]]{{tt|*|investigative partner and co-counsel}}
+|judge      = [[Judge]]
+|prosecutor = [[Miles Edgeworth]]
+|defendant  = [[Will Powers]]
+|victim     = [[Jack Hammer]]
+|time       = Oct. 15, 2016, 2:30 p.m.
+|cause      = Impaled by a metal fencepost{{tt|*|originally speculated to be the Samurai Spear prop}}
+|witnesses  = [[Dick Gumshoe]]{{tt|*|not cross-examined}} <br> [[Wendy Oldbag]] <br> [[Sal Manella]] <br> [[Cody Hackins]] <br> [[Dee Vasquez]]{{tt|!|arrested}}
+|chars      = [[Penny Nichols]] <br> [[Mia Fey]]
+|locations  = [[Wright Anything Agency#Wright & Co. Law Offices|Wright & Co. Law Offices]] <br> [[Phoenix Wright's bedroom]] <br> [[Detention center]] <br> [[Global Studios]]
+* [[Studio - main gate|Main Gate]]
+* [[Studio One entrance]]
+* [[Employee Area]]
+* [[Dressing room (Global Studios)|Dressing room]]
+* [[Studio One]]
+* [[Studio Two]]
+** [[Trailer]]
+[[District Court]]
+* [[Defendant lobby|Defendant lobby No. 3]]
+* [[Defendant Lobby No. 1]]
+|evidence   = {{EvidencePW3}}
+|verdict=Not Guilty|type=Violent death|index=3|charge=Murder|ptbr=''A Reviravolta Samurai'' (lit. "''The Samurai Turnabout''")}}
+{{quote|Maya Fey|What!? [[Phoenix Wright|Nick]], you mean, you don't know [[the Steel Samurai]]!? He's only the most popular TV hero for young people!}}
+'''''Episode 3: Turnabout Samurai''''' is the third episode of ''[[Phoenix Wright: Ace Attorney]]''. It revolves around a murder that occurs during a production of the fictional television show ''[[The Steel Samurai: Warrior of Neo Olde Tokyo]]''. This case introduces the recurring [[Samurai (series)|''Samurai'' franchise]] and marks the first time [[Phoenix Wright]] and [[Maya Fey]] work together as an [[Investigation|investigative]] team. It also marks the first appearance of [[Will Powers]], [[Penny Nichols]], and [[Wendy Oldbag]].
+
+==Acts and chapters==
+{| class="wikitable"
+!Chapter
+|-
+|Opening
+|-
+|Day 1 - Investigation
+|-
+|Investigating G. Studios
+|-
+|Investigating Studio One
+|-
+|Day 2 - Trial
+|-
+|The Man in the Photo
+|-
+|The Other Person
+|-
+|Day 2 - Investigation
+|-
+|Talking to the Staff
+|-
+|Steel Samurai Card
+|-
+|Day 3 - Trial
+|-
+|Cross-Examining Cody
+|-
+|Day 3 - Investigation
+|-
+|Five-Year-Old Incident
+|-
+|Final Day - Trial
+|-
+|Cross-Examining Dee
+|-
+|After Finding the Body
+|-
+|Court is Adjourned
+|}
+
+==Timeline ==
+{{sub-timeline}}
+
+==Prologue==
+Two costumed men appear to be fighting in an epic struggle, namely the [[Steel Samurai]] and his archenemy the [[Evil Magistrate]], characters from the popular action television show ''[[The Steel Samurai: Warrior of Neo Olde Tokyo]]''.
+
+{{quote||You have disgraced me for the last time, Steel Samurai! The pale moon in the sky cries for your blood!}}
+{{quote||The moon? No, it is you who should gaze upon the moon... For it will be the last moon you ever see! See you in hell, Evil Magistrate!}}
+{{quote||Whoooooooaaaaaaa!}}
+{{quote||Grrrrrraaaaaaaah!}}
+{{quote||The warriors' swords gleam and strike in the moonlight! One has fallen... but who? Only the moon knows! Don't miss next week's exciting episode: "The Dark Messenger Returns!"}}
+
+==Oct. 16==
+In the morning, [[Maya Fey]] called [[Phoenix Wright]] to inform him that [[Will Powers]], the actor who played the Steel Samurai, had been arrested on suspicion of murder. The victim was [[Jack Hammer]], the actor who played the Evil Magistrate, and he was found in his costume with the [[Samurai Spear]] prop thrust into his body. Powers called Fey to request Wright's services. Wright and Fey went to the [[detention center]] to see Powers, whose appearance surprised Fey. Powers explained that he had to keep his face concealed with the Samurai mask due to his unattractive face. He then told Wright what happened and gave them directions to [[Global Studios]] and a letter of request to get in.
+
+When Wright and Fey arrived at the main gate, a grumpy and talkative security lady confronted them. She claimed to have seen Powers head for [[Studio One]], where she and others had discovered Hammer's body. She only let Wright and Fey pass by when they showed Powers's letter, though she refused them access to the [[Employee Area]], by detective [[Dick Gumshoe]]'s orders.
+
+Heading to the studios, Wright found Gumshoe, who told him that the security lady had given him a decisive piece of evidence against Powers. Wright also discovered that the path for one of the studios had been blocked since the day of the murder due to strong winds, and that the other studio was locked. Wanting to have a look at the evidence, Wright tried to talk to the security lady again, but she didn't tell him anything except that the camera on the gate took a photo automatically each time someone passed under it. However, they were now allowed into the Employee Area.
+
+[[File:Brokenlegger.png|thumb|left|The security photograph.]]
+Wright and Fey walked down to the Employee Area, entering into Powers's dressing room. They got a cardkey that allowed them to enter [[Studio One]], the crime scene. There, Wright met a stagehand called [[Penny Nichols]], who told him some information about the day of the murder. Nichols said that she sensed someone else at the crime scene. When Wright talked about this to the security lady, she went off to search for Nichols to scold her for leaking information. Without the guard around, Wright and Fey took a look at the security computer and printed the decisive evidence: a photo showing the Steel Samurai heading to the studios.
+
+==Oct. 18==
+=== Trial ===
+Prosecutor [[Miles Edgeworth]] first called detective Gumshoe to the stand to lay out the facts. Soon afterward, he called the security officer to the stand, whose name was revealed to be [[Wendy Oldbag]]. Oldbag started to flirt with Edgeworth, much to the latter's chagrin. She testified that only Powers had gone past her guard station before the murder. Wright countered by pointing out that the photo showed the Steel Samurai, not Powers, and while Powers did play the character, it did not mean he was the person in the costume. Oldbag explained that the figure in the photo was dragging his leg; earlier in the day, while Powers and Hammer were doing a run-through of some action scenes, Powers had sprained his ankle and broken the Samurai Spear, and Oldbag had been there watching the run-through and seen it happen. In response, Wright pointed out another problem with the photo; the serial number on it showed that it was the second photo taken that day, but it had also been the only photo stored in the computer. A first photo must have existed, and only Oldbag could have erased it. Oldbag acknowledged this and revealed that the person in the missing first photo was only a harmless young Steel Samurai fan sneaking around, so she had deleted it. Edgeworth jumped on this, saying that a young boy could have not have the strength to wield the Samurai Spear, thus making Powers the only possible suspect. The judge called for a recess to allow both sides to consider the information so far.
+
+In the Defense Lobby, Wright pressed Powers on his innocence, considering that someone wearing his costume had been caught on camera. Powers insisted that he had kept the costume in his room, but he had left the door unlocked. Anyone could have taken and worn the costume. Wright decided he had to point out another possible suspect in order to extend the trial.
+
+Court reconvened, and Wright fingered Oldbag as a possible suspect. Oldbag had no alibi, and she had known about Powers' injury. To his surprise, Edgeworth did not object to this possibility. Oldbag declared that she had no reason to kill Hammer; Wright replied that Powers did not have a plausible motive either. Oldbag then tried to include the young fan as a suspect, but Wright pointed out that the boy could not have had a keycard necessary to access the scene of the crime, nor could he have had access to the murder weapon. Angered at being suspected of the crime, Oldbag confessed that she had been told to hide the fact that there were other people at the studio, namely the director, the producer and some studio bigwigs. This new information required another adjournment to allow both sides to investigate further.
+
+=== Investigation ===
+Wright and Fey returned to Global Studios in order to talk to the director and producer about the day of the crime. They first came upon Penny, who was temporarily filling in for Oldbag while she was being investigated. She explained that the studio was trying to protect the producer, who had "saved" the studio in the past.
+
+Later, they found the director, [[Sal Manella]], in Powers's dressing room. After the introductions, he suddenly declared that Fey's clothing had "triggered [his] CR34T1V3 P0W3RZ" to come up with the "Pink Princess", a potential spinoff to the Steel Samurai show. Pulling Manella back on topic, Wright managed to get him to answer his questions about the day of the murder. Manella explained that from around lunchtime until 4 in the afternoon, he, the producer, and numerous bigwigs had been in meetings at the Studio Two trailer. Seeing that he had a likely alibi, Wright and Fey headed to the front gate.
+
+They came across Oldbag. She was fuming because the police had pulled out a spare Steel Samurai costume and told her to wear it. When they realized she couldn't fit, they let her go. Wright tried talking to Oldbag for more information, but she wouldn't speak. The pair left for the Employee Area, and they saw a young boy in green, wielding a camera in his hands. He introduced himself as [[Cody Hackins]], a die-hard fan of the Steel Samurai. Thinking that he was the fan that had snuck in on the day of the murder, Wright asked if Hackins knew anything. Hackins admitted that he had "seen everything", but was not willing to tell them. He ran off, but not before knocking an empty medicine bottle of sleeping pills off the lunch table. Wright wondered what the bottle's presence meant, then pocketed it.
+
+After some running around, Wright and Fey managed to speak with [[Dee Vasquez]], the producer. They asked her if anyone could have left the meeting in Studio Two. Her response was to show them the large broken head of their studio mascot, [[Mr. Monkey]]. She revealed that it had fallen at 2:15 PM, blocking the pathway. Attempts to remove it had begun at 3 p.m., meaning no one could have left for Studio One and murdered Hammer at 2:30.
+
+With leads drying up, Wright and Fey returned to the office to plan their next move. Maya channeled Mia, who then reminded Wright of the fanboy. The two returned to the studios and managed to corner Hackins in the dressing room. This time, he was charmed with Mia's presence, and he gave her a copy of his Path of Glory scrapbook, a collection of photos featuring the Steel Samurai's victories. His statements about the murder, however, did not appear to be advantageous to Wright and Fey, as he claimed to have seen the Steel Samurai defeating a bad guy. Detective Gumshoe overheard this and quickly brought Hackins under police protection.
+
+==Oct. 19==
+=== Trial ===
+[[File:Samurai_Lunch.png|thumb|left|The lunch]]
+Prosecutor Edgeworth called Manella to the stand, intending to prove that no one at Studio Two was involved. Manella testified that after overseeing the action run-through, he went to Studio Two for a meeting and did not leave his seat for the entire time. Wright asked Manella who ate at the table outside the trailer. Manella admitted that he and Vasquez had a break to eat a T-Bone steak lunch. Wright pressed for more details on the break, but stopped short of implying that someone left the studio to kill Hammer. Edgeworth reminded the court of the fallen mascot head that trapped everyone in the studio, which would have made such a feat impossible. Edgeworth then dismissed Manella and requested a recess so that he could prepare the next witness.
+
+[[File:Samurai_spotting.png|thumb|What Hackins saw]]
+After the recess, Hackins was called to the stand. The judge was dismayed that the boy had a camera with him, as cameras were not permitted within the courtroom. Edgeworth explained that Hackins was only willing to testify if he was allowed to bring it. Hackins added that he was still trying to get used to it as it was new, but he still carried it wherever he went. Hackins then testified that he snuck into the studio that day and found the Steel Samurai in battle, making him wish he had his camera. Wright quickly objected, pointing out that his testimony contradicted his claim of constantly having his camera with him. Edgeworth pounced on Wright for being harsh on the child. To this, Wright countered that he didn't care if Hackins was a child or a prosecuting attorney; no-one should lie in court.
+
+In his second testimony, Hackins claimed he had been constantly watching the Steel Samurai's fight, up to the point when the opponent stopped moving. Wright insisted on actual details of the fight and Hackins responded that the Steel Samurai had used moves like "Samurai Slap" and "Samurai Kick". Wright was not satisfied; the testimony was vague and, most importantly, lacked a description of the killing blow, despite Hackins' claim that he had paid attention to the entire fight. Wright concluded that the witness was trying to take a picture at the decisive moment, only to be stymied by the camera's controls.
+
+Hackins testified that he was about to get a picture of the finale, but the lens did not open in time so he did not take any pictures. Wright called his bluff, and Hackins quickly changed his testimony, saying his shots were too late and that he had erased the photos. Wright asked Hackins why he erased the photos instead of keeping them for his Path of Glory scrapbook. The judge took a look at the album and noted that there were no pictures from the day of the murder. Wright then guessed the meaning behind the lack of photos: Hackins had seen the Steel Samurai lose the fight and was in denial.
+
+Hackins broke into tears, affirming Wright's conclusion. Wright argued that everyone was in error about the identity of the Steel Samurai in the security photo. Wright stated that person in the costume was, in fact, Hammer, who also knew of Powers' injury and could have fake-limped to incriminate him. The judge was perplexed at the idea, but Hackins jumped in, revealing that he saw the Steel Samurai moving strangely that day, as if a different person was wearing the suit. He followed up by revealing that he did save a photo from that day.
+
+Looking at the photo, Wright discovered that it was taken at the gate to Studio Two, meaning the murder had taken place there instead of at Studio One, where the body was found. Wright pointed out the significance of this revelation, namely that Vasquez and Manella were at the scene of the crime at that time; due to the fallen mascot head; in fact, ''only'' those present in Studio Two had access. Edgeworth objected, saying this still did not explain Wright's theory that Hammer stole the costume, and asked for proof that he did. Wright brought out the empty bottle of sleeping pills, theorizing that Hammer drugged Powers so he could easily steal the costume. He asked the court to have the bottle checked for Hammer's fingerprints, as it would undoubtedly confirm his theory.
+
+Seeing that Hackins' testimony had brought new possibilities regarding what happened on the day of the murder, the Judge ordered the trial to be extended for one more day, and asked Prosecutor Edgeworth to reconsider his stance.
+
+===Investigation===
+Back at the office, Wright informed Maya of how the trial had gone and that the next day of the trial would be the last due to the [[initial trial]] system. They returned to the [[detention center]] to speak with Powers again to learn more about Vasquez, Manella, and Hammer: the producer had appeared at Global Studios five years prior to the case at the same time Hammer fell from stardom. Manella had also been a minor straight-to-video director until he met Vasquez. Powers knew not much else, though he said that he had heard rumors about Hammer and Vasquez.
+
+Wright and Maya returned to Global Studios and gathered the information they needed from Detective Gumshoe: Powers' plate from lunch on the day of the murder contained traces of sleeping pills, and Jack Hammer's fingerprints were found on the sleeping pill bottle, confirming Wright's theory.
+
+They went into their client's dressing room and met Nichols, who was grateful for their work but had to inform them that ''[[The Steel Samurai: Warrior of Neo Olde Tokyo|The Steel Samurai]]'' was going to be canceled, much to Maya's dismay. Global was also going to change its programming policy to exclude all future children's shows. Wright showed Hackins's album to Nichols, saying that Global should not halt production of kids' shows, as this would disappoint many children like Hackins. Convinced, Nichols decided to tell Wright and Maya about the incident from five years ago: Jack Hammer was working on a movie, but during shooting, he accidentally pushed a fellow actor to his doom. Dee Vasquez managed to keep the accident silent but used it to control Hammer for five long years.
+
+With this new information, Wright and Maya confronted Oldbag, who immediately defended Hammer once they mentioned the accident from five years ago, and his crime of stealing the Steel Samurai costume from Powers. When asked for proof, Wright presented both the plate from which Powers had eaten his steak and the sleeping pill bottle with Hammer's fingerprints on it. Defeated, the security lady told them more about the accident and Vasquez: Vasquez had ties to the mafia. Using those ties, she silenced a photographer who had taken a photo of the accident. However, Oldbag had managed to steal the photo; she handed it to Wright to use as evidence against the producer.
+
+They went to Studio Two to confront Vasquez about the issue from five years earlier. When presented with the photo, Vasquez asked them to come into the trailer. They accused Vasquez of blackmailing Hammer and reducing him to working on children's shows for low pay. Vasquez denied that it had been an accident and proposed that Hammer could have intentionally killed the other man. Would Hammer really let Vasquez run his life for five years over a simple "accident?" She wanted the photo, but they could not give it to her, as it was valuable evidence. That was when she summoned four mobsters out of nowhere to "erase" Wright and Maya. Just in time, Gumshoe burst in and arrested Vasquez. The motive for murder now clearer, Wright and Maya prepared to take on Dee Vasquez in court to reveal the truth behind Jack Hammer's death.
+
+==Oct. 20==
+===Trial===
+At the start of the trial, Wright noticed that Edgeworth was feeling tense, as if he'd lost control of his witness. Vasquez took the stand and testified that she was in Studio Two that day for a meeting, which had stopped at 2:30 for a 15 minute break. She and Manella had spent the whole break eating T-bone steaks, and driven the van to get to Studio One much later after the road was cleared. Upon cross-examination, Wright pointed out that there were no bones left on the plates at the studio and claimed that the witness hadn't eaten the steak but had thrown it into the incinerator; she had really spent the break meeting the Steel Samurai, and fighting and killing him.
+
+Vasquez claimed that she could not have wielded the Samurai Spear as she was "a woman of petite stature". However, the defense countered that the Samurai Spear was not the murder weapon at all. The handle of the spear was broken and fixed with duct tape, making it unfeasible as a murder weapon, especially when used against someone wearing a thick costume. When asked for the real weapon, Wright presented Oldbag's five-year-old photo to show the court the real murder method: the spiky fencepost near the trailer. He explained that all that Vasquez had to do was to push Hammer off the stairs and onto the fence, killing him in the same way Hammer had killed a fellow actor years before.
+
+Vasquez challenged Wright: If the murder had occurred in Studio Two, how had Hammer ended up in Studio One wearing his Evil Magistrate costume? Wright pointed to the studio van on which she had testified earlier; Wright theorized that she and Manella had disposed of the now bloody Steel Samurai costume, redressed Hammer in his Evil Magistrate costume, and hidden him in the van until it was time to go to Studio One after the road was cleared. With that, Vasquez conceded the possibility, but pointed out there was no true physical evidence that actually implicated her. Edgeworth agreed, but he too seemed suspicious of Vasquez. 
+
+[[File:Someactionhero.png|thumb|left|The rehearsal]]
+With nothing to hold her, Vasquez's cross-examination was set to end. In a surprising move, Edgeworth insisted on more testimony, fumbling around until he found something to ask about, namely the discovery of Hammer's body. Wright and Maya wondered whether Edgeworth might be coming to think of Vasquez as the real murderer as well. Vasquez testified that she, Oldbag, Manella, and Nichols had been the first ones to discover the body. After she called the police, Powers had come in, causing Oldbag to finger him as the murderer. Vasquez then claimed she had left the investigation proceedings that followed and returned to her trailer to retrieve her script and direction notes before going home. Wright pointed out they were doing some rehearsing, so he asked why she had not taken the script with her to Studio One. Vasquez answered that she had known that there wasn't going to be any rehearsing, especially with a murder having happened.
+
+Edgeworth objected, claiming that the only way Vasquez would have known beforehand that the rehearsal would be canceled was if she had known about the murder before going to Studio One. The judge was amazed at Edgeworth's objection, inquiring as to whether he was planning a career change to defense attorney. Edgeworth said not to worry, as he only wanted a proper explanation from the witness, regardless of what his own perceived role in the [[courtroom]] was. Vasquez, amused that both defense and prosecution were going after her, explained that she had known that Hammer was injured, and therefore couldn't perform for the rehearsal. Wright quickly pointed out that Powers, not Hammer, had been injured in the run-through. Vasquez blamed Manella for the mix-up, but Wright reminded the court that Manella had been there when Powers' injury occurred, making it impossible for him to have made such a mistake. Wright explained Vasquez could only have gotten the impression that Hammer and not Powers was injured because she witnessed Hammer alive while he was wearing the Steel Samurai suit and pretending to be Powers by limping.
+
+[[File:Hammer_dies.png|thumb|The true cause of Hammer's death]]
+Undaunted, Vasquez claimed that she had nothing to gain from Hammer's death, as he was a star, albeit a fallen one, who was doing work for her. Wright revealed to the court how Vasquez had treated Hammer since that accident five years ago, making him work low-profile roles for petty change. The judge noted that this would have given Hammer a motive to kill Vasquez, but not the other way around. Wright concurred with the judge and Vasquez; it was Hammer who had had a plan to commit murder that day. Hammer had stolen the [[Steel Samurai]] costume and worn it in order to frame Powers, and then he had gone to Studio Two to kill the woman who had treated him cruelly for five years, only for her to kill him accidentally in self defense. The truth revealed, Vasquez [[Breakdown|grimaced and clenched her pipe to the point of snapping it in two]], then calmly admitted to killing Hammer and recounted the previous incident in which the other actor, named [[Manuel]], had died. After Vasquez left the stand, the judge praised Wright for pulling off another miracle. A surly Edgeworth replied that Powers being found innocent was only natural, and not a miracle. On that note, the court found Powers not guilty of the charge of the murder of Hammer.
+
+===Defendant lobby===
+In the defendant lobby, Powers was shocked that Hammer had wanted to frame him, and asked Wright why he wanted to do so. Wright pointed how that Powers was a big star as the main character Steel Samurai, so Hammer may have been jealous of Powers's position. Powers lamented that if Hammer had just told him about his issues, Powers would have been willing to switch roles with him.
+
+Maya congratulated Powers for his verdict, but Edgeworth appeared, quickly interrupting the festivities. Wright thanked Edgeworth for his help in taking Vasquez down. Edgeworth told Wright that he had not expected to see him again, causing the prosecutor "unnecessary feelings" of unease and uncertainty. Edgeworth warned Wright not to cross paths with him again.
+
+==Aftermath==
+News of the Powers trial caused a stir due to the revelation of the cause of Manuel's death. [[Global Studios]] decided to stick with children's programming after all, and Manella's "Pink Princess" concept became a [[The Pink Princess: Warrior of Little Olde Tokyo|reality]], with Will Powers starring again as the [[Pink Princess]].
+
+==Differences in the anime adaptation==
+:''Main article: [[Gyakuten Saiban: Sono “Shinjitsu”, Igiari!]]''
+* Penny Nichols is not given a speaking role.
+* Will Powers and Jack Hammer are actually close friends, even seen enjoying lunch together by themselves. Hammer only uses the Steel Samurai suit just to feel like a hero for once and only imitated Powers to deceive Vasquez and catch her off guard (no drugging was ever involved or even implied when he took it from Powers). Powers is truly devastated by his friend's death upon discovery.
+* When Oldbag objects to Wright labeling her as a suspect in the first trial, she is given a unique "[[Objection!]]" speech bubble, where after the standard "異議あり!" (''Igiari!'') text, a bunch of "い" (''i'') kana are scattered over the place due to the way she screams the phrase.
+* Will Powers, inspired by Wendy Oldbag's confession, also confesses to having known about the suspicious crew (the director, the producer, and some studio bigwigs) there and was likewise threatened into silence. He explains how he knows Cody and how the boy doesn't know he is the Steel Samurai yet. Powers admits that he doesn't care whether people know he plays the character or not, he is merely pleased the show brings children happiness.
+* Cody Hackins is not put on the stand: Wright learns his witness testimony by talking to him at the studio on the second day, with this conversation and Hackins' subsequent outburst in the courtroom convincing Oldbag to help the defense (earlier, she overheard Wright's consoling of Cody and is moved by the exchange before gathering her thoughts in her station). This leads to Oldbag handing [[Five-Year-Old Photo|the photo of the incident from 5 years ago]] to Wright in the middle of the trial, whereas Wright received said photo on the final day of the investigation in the game.
+** This also changes the reason Wright and Maya confront Vasquez at Studio 2, rather than meeting up with her regarding the incident with Hammer, they showed up to interrogate Vasquez about Hackins' photo taken when Hammer (dressed up as the Steel Samurai) was at Studio 2.
+* During the past incident, Vasquez's possible personal connections to the victim were removed. She had Hammer treated terribly out of pure amusement rather then spite. She even admits to seeing all her employees (including Oldbag and Powers) as disposable pawns.
+* During Vasquez's final testimony, the cut-in animations show Edgeworth on the left and Vasquez on the right, instead of the standard cut-ins in the games where Wright would be on the left while Edgeworth would be on the right.
+* Vasquez's hood is let down during the final testimony, showing all of her hair. Also, unlike in the game, Vasquez's pipe is snapped by an energy shockwave produced when Wright points out the contradiction in her testimony, rather than being snapped into two by Vasquez herself. Vasquez's actual breakdown just has herself lowering her head in the defeat.
+* Instead of proving Vasquez's "motive", Vasquez is decisively cornered when she claims Hammer was injured. Hammer's plot to kill Vasquez is discussed earlier, after Wright reveals the true murder weapon.
+* After the end of the final trial, Hackins joins Wright and Maya Fey in their office to watch the ''Pink Princess'' show. Edgeworth is shown to be enjoying the show too in his own office, while Gumshoe watches the show together with Oldbag. The Steel Samurai is not cancelled, and it is clearly a woman playing the ''Pink Princess''.
+
+==Cultural references==
+* Accusing Nichols of being the individual in the Steel Samurai costume causes the judge to penalize Wright, to which the defense attorney thinks to himself: "(Nobody knows... the trouble I've seen...)". This is a reference to the song "[[wikipedia:Nobody Knows the Trouble I've Seen|Nobody Knows the Trouble I've Seen]]", which has been covered by many artists.
+* After Wright accuses Oldbag of being the Steel Samurai photographed by the main gate and explaining his reasoning, the judge complements him on his "[e]xcellent deductive reasoning". Wright then triumphantly thinks to himself "(Ohhh yeah, right here! Sherlock Holmes II, baby!)". [[Wikipedia:Sherlock Holmes|Sherlock Holmes]] is a famous fictional detective known for his [[Wikipedia:Abductive reasoning|abductive reasoning]] (often misidentified as [[Wikipedia:Deductive reasoning|deductive reasoning]]) who was created by the author [[Wikipedia:Arthur Conan Doyle|Sir Arthur Conan Doyle]]. Although fictional in the real world, a version of Sherlock Holmes actually exists in the ''[[Ace Attorney]]'' canon, appearing in ''[[The Great Ace Attorney Chronicles]]'' here named [[Herlock Sholmes]], and was furthermore close friends with [[Ryunosuke Naruhodo|Phoenix's ancestor]].
+** In the Latin American localization, added to the [[Phoenix Wright: Ace Attorney Trilogy|''Phoenix Wright: Ace Attorney Trilogy'']] in the November 19th 2025 update, the reference was slightly altered to actually directly mention Herlock Sholmes.
+* Presenting "Powers's(?) Photo" to Maya back in the office after the first trial day will cause her to wonder if maybe Powers is actually the Steel Samurai in the photo and is just lying to them. Wright finds this hard to believe as he doesn't think Powers seems to be the type of person to do that, although he can't think of anyone else it could be. He then ponders to himself "(Curiouser and curiouser...)"; this is likely a reference to same line spoken by [[Wikipedia:Alice (Alice's Adventures in Wonderland)|the titular character]] in the fantasy novel ''[[Wikipedia:Lewis Carroll|Alice's Adventures in Wonderland]]'' by [[Wikipedia:Lewis Carroll|Lewis Carroll]] (as well as [[Wikipedia:Films and television programmes based on Alice in Wonderland|its numerous adaptations]]).
+* When questioning Cody, Mia explains that Phoenix is fighting "For great justice", a line from the infamously bad translation of Zero Wing (most commonly known for being the subject of the flash animation and Laziest Men On Mars song "All Your Base").
+* When cross-examining Hackins, upon finding out that the Steel Samurai didn't win, Wright states the reason Hackins didn't take the picture is that "...He couldn't handle the truth!" This appears to be a nod to the famous "You can't handle the truth!" line spoken by the character Colonel Jessup in the 1992 American legal drama film ''[[wikipedia:A Few Good Men|A Few Good Men]]''.
+
+==Errors==
+* Despite the Samurai Spear being used to impale Hammer, [[Media:Broken Hammer.png|the image of his body being found by the staff]] shows no blood on the spear.
+* Oldbag's name tag on her dialogue boxes shows her name before it is actually revealed; Wright does not find out her name in-game until Edgeworth (eventually) gets her to state it in court.
+* When Oldbag's profile is added to the court record when Wright first meets her, it will say that she saw Powers heading towards the scene of the crime, despite the fact that she has yet to actually mention this.
+* Nichols's name shows up on the name tag on her dialogue boxes and in the [[court record]] without her ever introducing herself. In fact, the only time her name is mentioned in-game is when Oldbag accuses her of revealing the incident five years prior to Wright and Maya; she is otherwise just referred to as the "assistant".
+* During Oldbag's testimony about "The Other Person", pressing the statement "Every day, after I finish my guard duties, I have one other important job to do." causes the game to skip the next statement ("I go through the photos recorded on the security computer and check them.") and straight to "I throw out any photos that aren't suspicious lookin', you see.", meaning that the player has to go back to press the second statement.
+* Accusing Nichols of being the individual in the Steel Samurai costume causes Edgeworth to remind Wright (via a flashback) that Oldbag has already testified that the assistant was not present when Powers injured his leg. However, there are two problems: firstly, the flashback differs<ref>"'''Oldbag:''' Powers and poor Hammer were at the run-through. Oh, and me. <br> '''Phoenix:''' What about the assistant? <br> '''Oldbag''': Oh, her? She was cleaning up backdrops, I think. She didn't know about Powers's ankle. <br> ''[[Phoenix Wright: Ace Attorney]].'' [[Capcom]]. Episode: [[Turnabout Samurai]] (in English). 2005. </ref> quite notably from what is actually said<ref>"'''Oldbag:''' Well, let's see... There was Powers, he's the Steel Samurai... Then poor old Hammer, the Evil Magistrate. And... me. <br> '''Judge:''' And what exactly were you doing? <br> '''Oldbag''': Observing! Just... observing. <br> '''Phoenix:''' What about the assistant? <br> '''Oldbag:''' Oh, she was off moving backdrops around and such. <br> ''[[Phoenix Wright: Ace Attorney]].'' [[Capcom]]. Episode: [[Turnabout Samurai]] (in English). 2005. </ref> and secondly, it is possible for the player to have skipped the testimony in question entirely, as they can progress without pressing the statement that triggers it.
+* During the second day of investigation, Vasquez will still ask for the ''Steel Samurai'' script even after being given it if she is then asked about the day of the crime.
+* When examining the trailer door from Studio Two on the third day, Wright says, "The trailer door. It's locked." However, in spite of this, the Trailer can be entered before or after Dee Vasquez enters it.
+* When Maya reminds Wright that Vasquez testified to eating t-bone steaks during the final trial day (after he mistakenly claims she ate a boneless steak), the text box mistakenly names Vasquez as the speaker, rather than Maya.
+
+===Typos===
+* When first meeting Powers in the detention center, Wright asks him to explain the "''Steel Samurai''" show to him. Powers begins his explanation by stating that "The Steel Samurai is the lead character in a popular '''kid's''' show." (instead of "The Steel Samurai is the lead character in a popular '''kids'''' show.").
+* Also during their initial meeting at the detention center, Wright inquires about Powers's alibi, to which the latter claims, "Well, that morning I came '''to studios''' at 9:00." (instead of "Well, that morning I came '''to the studios''' at 9:00."). Fixed for ''Phoenix Wright: Ace Attorney Trilogy''.
+* During the cross-examination of Oldbag in the first trial, pressing the statement "Apparently, he sprained his ankle pretty bad" causes Wright to ask, "Was Mr. '''Power's''' ankle badly sprained?" (instead of "Was Mr. '''Powers's''' ankle badly sprained?").
+* If during the first trial day, Wright attempts to accuse Nichols of being the one wearing the Steel Samurai costume in the security photo, Edgeworth counters by pointing out that, "The assistant knew nothing of Mr. '''Power's''' injury!" (instead of "The assistant knew nothing of Mr. '''Powers's''' injury!").
+* Also during Edgeworth's refutation of Wright's theory that Nichols was in the costume, the prosecutor states, "But she couldn't walk '''the the''' Steel Samurai walk! She wouldn't have limped!" (instead of "But she couldn't walk '''the''' Steel Samurai walk! She wouldn't have limped!").
+* During Wright's accusation of Oldbag being the Steel Samurai in the security photo, he points out that "She could have briefly left her post to steal '''the the''' Steel Samurai costume..." (instead of "She could have briefly left her post to steal '''the''' Steel Samurai costume..."). Fixed for ''Phoenix Wright: Ace Attorney Trilogy''.
+* When examining the Studio Two flower garden on the second day of investigation, Wright tells Maya, "Don't get '''to''' close. That fence looks dangerous." (instead of "Don't get '''too''' close. That fence looks dangerous."). However, examining it again during the third day of investigation has the correct version instead.
+* Responding to the judge's question, "Why was there no picture in the album from the day of the murder?" near the end of the second trial day will make Wright reply that "I can think of only one reason, '''your honor'''." (instead of "I can think of only one reason, '''Your Honor'''."). Fixed for ''Phoenix Wright: Ace Attorney Trilogy''.
+* In Cody Hackins's testimony "What I Saw", the "saw" is uncapitalized. Fixed for ''Phoenix Wright: Ace Attorney Trilogy''.
+* While explaining his reasons for suspending the trial for the day, the judge says, "Cody '''Hackin's''' testimony has revealed new possibilities in this case." (instead of "Cody '''Hackins's''' testimony has revealed new possibilities in this case.").
+* Showing Hackins's "Path to Glory" book to Powers during the third investigation day will make him declare in surprise that, "I've never seen these Steel '''Samurais''' in my life..." (instead of "I've never seen these Steel '''Samurai''' in my life...").
+* Wright responds to the above statement by Powers by explaining that, "These are the Steel '''Samurais''' that appear at live shows." (instead of "These are the Steel '''Samurai''' that appear at live shows.").
+* During Nichols's story about the incident five years prior, she claims that, "The producer, Ms. '''Vasquez''' managed to hush it up." (instead of "The producer, Ms. '''Vasquez,''' managed to hush it up.").
+* After telling Wright and Maya about the incident five years prior, Nichols will tell them to ask Oldbag for more information, to which Wright replies, "'''Thanks,''' We'll try asking her. (If she'll talk...)" (instead of "'''Thanks.''' We'll try asking her. (If she'll talk...)"). Fixed for ''Phoenix Wright: Ace Attorney Trilogy''.
+* Trying to present evidence when asked what Vasquez's motive for killing Hammer was will result in the judge saying, "Mr. Wright! The court requests that you find your marbles immediately. And, I’m afraid I have to penalize '''your''' for this waste of the court’s time." (instead of "Mr. Wright! The court requests that you find your marbles immediately. And, I’m afraid I have to penalize '''you''' for this waste of the court’s time.").
+
+== Miscellaneous ==
+* This is the first case in the ''[[Ace Attorney]]'' series in which the homicide occurs out of self-defense, rather than from the killer initiating a violent act.
+* Upon meeting Penny Nichols for the first time, "Dick Gumshoe ~ It's Detective Gumshoe, Pal!" is used as background music; a rare use of Detective Gumshoe's [[leitmotif]] when he is not present. The track changes to, and remains, "Investigation ~ Opening 2001" if the player moves to another location and then returns, or after Nichols relates what happened on the day of the murder.
+* The case features the first use of a "[[Pursuit]]" track outside of the [[courtroom]], when Gumshoe arrives to save Wright and Maya from Vasquez.
+* Powers's tracksuit features a small illustration of a smoking pipe on the left breast; this appears to be a fictional clothing brand called PIPE, as [[Tabby Lloyd]]'s parka in ''[[Ace Attorney Investigations 2: Prosecutor's Gambit]]'' also has an illustration of a smoking pipe, as well as the word "PIPE" beneath it.
+* During Wright's accusation of Oldbag being the Steel Samurai in the security photo, she tries to point out that she lacks a motive for killing Hammer, to which Wright reminds the court that Powers lacks a clear motive as well; although the defendants in ''Ace Attorney'' games frequently lack a motive, this is one of the few instances in which this is actually brought up.
+
+==Other languages==
+* Arabic - ''تغيّر السّاموراي'' (lit. "''Samurai Change''")
+* Russian - ''Дело о самурае'' (lit. "''The Case of the Samurai''")
+* Portuguese (in the anime) - ''A Reviravolta do Tonosaman'' (lit. ''The Tonosaman Turnabout'')
+* Brazilian Portuguese ([https://jacutemsabao.bitbucket.io/ fan-translation]) - ''Reviravolta do Samurai'' (lit. "''Turnabout of the Samurai''")
+
+==References==
+<references />
+
+{{episodes}}
+
+[[de:Wandel des Samurai]]
+[[es:El caso del samurái]]
+[[fr:La volte-face du samouraï]]
+[[pt:Turnabout Samurai]]
+[[ru:Самурайский поворот]]
+[[zh:逆转将军超人]]
+
+[[Category:Game episodes]]
+[[Category:Cases]]
+[[Category:Phoenix Wright: Ace Attorney]]

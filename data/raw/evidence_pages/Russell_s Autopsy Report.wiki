@@ -1,0 +1,15 @@
+{{EvidenceInfo
+|name        = Russell's autopsy report
+|image       = Autopsy report.png
+|description = Time of death: 10:15 PM. Cause: Blunt force trauma to the back of the head.
+|type        = Reports
+|obtained    = Submitted as evidence by [[Dick Gumshoe|Detective Gumshoe]].
+|episode     = ''[[Turnabout Big Top]]''
+}}
+'''[[Russell Berry]]'s [[autopsy report]]''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Turnabout Big Top|Berry's murder]].
+
+{{Stub}}
+{{EvidenceNavBoxJFA}}
+[[Category:Evidence]]
+[[Category:Autopsy reports]]
+[[Category:Phoenix Wright: Ace Attorney - Justice for All]]

@@ -1,0 +1,554 @@
+[
+ {
+  "file": "Broken Piece.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Broken_Piece-b16453f4.png",
+  "role": [
+   "evidence detail (what the Check screen shows)"
+  ],
+  "court_record_item": [
+   "Unstable Jar"
+  ],
+  "game": [
+   "Phoenix Wright: Ace Attorney"
+  ]
+ },
+ {
+  "file": "Deadruk.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Deadruk-dec5ec2b.png",
+  "role": [
+   "evidence detail (what the Check screen shows)"
+  ],
+  "court_record_item": [
+   "Dhurke's Corpse Photo"
+  ],
+  "game": [
+   "Spirit of Justice"
+  ]
+ },
+ {
+  "file": "Gantscenephoto.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Gantscenephoto-883ee12f.png",
+  "role": [
+   "evidence detail (what the Check screen shows)"
+  ],
+  "court_record_item": [
+   "Lana's Picture"
+  ],
+  "game": [
+   "Phoenix Wright: Ace Attorney"
+  ]
+ },
+ {
+  "file": "Inner Sanctum map.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Inner_Sanctum_map-b35e21d8.png",
+  "role": [
+   "evidence detail (what the Check screen shows)"
+  ],
+  "court_record_item": [
+   "Inner Sanctum Diagram"
+  ],
+  "game": [
+   "Spirit of Justice"
+  ]
+ },
+ {
+  "file": "Max Bust.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Max_Bust-a0763a28.png",
+  "role": [
+   "evidence detail (what the Check screen shows)"
+  ],
+  "court_record_item": [
+   "Max G. Bust"
+  ],
+  "game": [
+   "Justice for All"
+  ]
+ },
+ {
+  "file": "Reception hall map.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Reception_hall_map-0f1c2463.png",
+  "role": [
+   "evidence detail (what the Check screen shows)"
+  ],
+  "court_record_item": [
+   "Flying Chapel Pamphlet"
+  ],
+  "game": [
+   "Spirit of Justice"
+  ]
+ },
+ {
+  "file": "Troupeposter.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Troupeposter-0302ecf5.png",
+  "role": [
+   "evidence detail (what the Check screen shows)"
+  ],
+  "court_record_item": [
+   "Thirteen-Year-Old Poster"
+  ],
+  "game": [
+   "Spirit of Justice"
+  ]
+ },
+ {
+  "file": "Victim's Note (right side up).png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Victim_s_Note_right_side_up_-54d7d135.png",
+  "role": [
+   "evidence detail (what the Check screen shows)"
+  ],
+  "court_record_item": [
+   "Victim's Note"
+  ],
+  "game": [
+   "Phoenix Wright: Ace Attorney"
+  ]
+ },
+ {
+  "file": "Adrian Andrews T&T Mugshot.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Adrian_Andrews_T_T_Mugshot-4545601d.png",
+  "role": [
+   "portrait"
+  ],
+  "court_record_item": [
+   "Adrian Andrews"
+  ],
+  "game": [
+   "Trials and Tribulations"
+  ]
+ },
+ {
+  "file": "Arrow.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Arrow-d55f6c0f.png",
+  "role": [
+   "evidence icon"
+  ],
+  "court_record_item": [
+   "Arrow"
+  ],
+  "game": [
+   "Dual Destinies"
+  ]
+ },
+ {
+  "file": "Black Key.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Black_Key-1b8ff5a0.png",
+  "role": [
+   "evidence icon"
+  ],
+  "court_record_item": [
+   "Black Key"
+  ],
+  "game": [
+   "Justice for All"
+  ]
+ },
+ {
+  "file": "Box.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Box-f6c8cc8b.png",
+  "role": [
+   "evidence icon"
+  ],
+  "court_record_item": [
+   "Wooden Box"
+  ],
+  "game": [
+   "Justice for All"
+  ]
+ },
+ {
+  "file": "CK87XxW.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/CK87XxW-b0720374.png",
+  "role": [
+   "portrait"
+  ],
+  "court_record_item": [
+   "Pearl Fey"
+  ],
+  "game": [
+   "Dual Destinies"
+  ]
+ },
+ {
+  "file": "Clipboard.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Clipboard-4601cc6b.png",
+  "role": [
+   "evidence icon"
+  ],
+  "court_record_item": [
+   "Clipboard"
+  ],
+  "game": [
+   "Spirit of Justice"
+  ]
+ },
+ {
+  "file": "DD Document.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/DD_Document-92e1503a.png",
+  "role": [
+   "evidence icon"
+  ],
+  "court_record_item": [
+   "Ahlbi's Statement",
+   "Armie's Statement",
+   "Article on Channeling",
+   "Aura's Statement"
+  ],
+  "game": [
+   "Dual Destinies",
+   "Spirit of Justice"
+  ]
+ },
+ {
+  "file": "Dick_Gumshoe_Mugshot.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Dick_Gumshoe_Mugshot-81f7a484.png",
+  "role": [
+   "portrait"
+  ],
+  "court_record_item": [
+   "Dick Gumshoe"
+  ],
+  "game": [
+   "Justice for All"
+  ]
+ },
+ {
+  "file": "Elise Deauxnim Mugshot.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Elise_Deauxnim_Mugshot-09a4938c.png",
+  "role": [
+   "portrait"
+  ],
+  "court_record_item": [
+   "Elise Deauxnim"
+  ],
+  "game": [
+   "Trials and Tribulations"
+  ]
+ },
+ {
+  "file": "Family Photo.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Family_Photo-d2aabaed.png",
+  "role": [
+   "evidence icon"
+  ],
+  "court_record_item": [
+   "Family Photo"
+  ],
+  "game": [
+   "Spirit of Justice"
+  ]
+ },
+ {
+  "file": "FoxMugshot.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/FoxMugshot-5d552777.png",
+  "role": [
+   "portrait"
+  ],
+  "court_record_item": [
+   "The Amazing Nine-Tails"
+  ],
+  "game": [
+   "Dual Destinies"
+  ]
+ },
+ {
+  "file": "Gloomynote.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Gloomynote-3aa3e4c1.png",
+  "role": [
+   "evidence icon"
+  ],
+  "court_record_item": [
+   "Gloomsbury's Note"
+  ],
+  "game": [
+   "Spirit of Justice"
+  ]
+ },
+ {
+  "file": "Handmade Sign.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Handmade_Sign-01adb0f2.png",
+  "role": [
+   "evidence icon"
+  ],
+  "court_record_item": [
+   "Handmade Sign"
+  ],
+  "game": [
+   "Dual Destinies"
+  ]
+ },
+ {
+  "file": "Ini Miney.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Ini_Miney-1182ed86.png",
+  "role": [
+   "evidence icon",
+   "portrait"
+  ],
+  "court_record_item": [
+   "Ini Miney",
+   "License Photo"
+  ],
+  "game": [
+   "Justice for All"
+  ]
+ },
+ {
+  "file": "Kane Bullard.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Kane_Bullard-6defe6a7.png",
+  "role": [
+   "portrait"
+  ],
+  "court_record_item": [
+   "Kane Bullard"
+  ],
+  "game": [
+   "Trials and Tribulations"
+  ]
+ },
+ {
+  "file": "Ladder Rights.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Ladder_Rights-8f499216.png",
+  "role": [
+   "evidence icon"
+  ],
+  "court_record_item": [
+   "Ladder Prints"
+  ],
+  "game": [
+   "Dual Destinies"
+  ]
+ },
+ {
+  "file": "Letter to Trucy HD.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Letter_to_Trucy_HD-b7433a4f.png",
+  "role": [
+   "evidence icon"
+  ],
+  "court_record_item": [
+   "Gramarye Envelope"
+  ],
+  "game": [
+   "Apollo Justice"
+  ]
+ },
+ {
+  "file": "Lyrics.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Lyrics-e54404f1.png",
+  "role": [
+   "evidence icon"
+  ],
+  "court_record_item": [
+   "Lyrics Sheet"
+  ],
+  "game": [
+   "Apollo Justice"
+  ]
+ },
+ {
+  "file": "Marvin Grossberg Mugshot.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Marvin_Grossberg_Mugshot-f8385029.png",
+  "role": [
+   "portrait"
+  ],
+  "court_record_item": [
+   "Marvin Grossberg"
+  ],
+  "game": [
+   "Phoenix Wright: Ace Attorney"
+  ]
+ },
+ {
+  "file": "Mima.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Mima-ffe8e434.png",
+  "role": [
+   "portrait"
+  ],
+  "court_record_item": [
+   "Paht Rohl"
+  ],
+  "game": [
+   "Spirit of Justice"
+  ]
+ },
+ {
+  "file": "Mysterious Capsule.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Mysterious_Capsule-8ab48b0d.png",
+  "role": [
+   "evidence icon"
+  ],
+  "court_record_item": [
+   "Mysterious Capsule"
+  ],
+  "game": [
+   "Dual Destinies"
+  ]
+ },
+ {
+  "file": "OlgaMugshotHD.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/OlgaMugshotHD-ea7f1784.png",
+  "role": [
+   "portrait"
+  ],
+  "court_record_item": [
+   "Olga Orly"
+  ],
+  "game": [
+   "Apollo Justice"
+  ]
+ },
+ {
+  "file": "People Park Map HD.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/People_Park_Map_HD-26e32bc9.png",
+  "role": [
+   "evidence icon"
+  ],
+  "court_record_item": [
+   "Map"
+  ],
+  "game": [
+   "Apollo Justice"
+  ]
+ },
+ {
+  "file": "Poison bottle.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Poison_bottle-9d10e37b.png",
+  "role": [
+   "evidence icon"
+  ],
+  "court_record_item": [
+   "Potassium Cyanide"
+  ],
+  "game": [
+   "Trials and Tribulations"
+  ]
+ },
+ {
+  "file": "Rare Samurai Card.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Rare_Samurai_Card-d6a78816.png",
+  "role": [
+   "evidence icon"
+  ],
+  "court_record_item": [
+   "URP Card"
+  ],
+  "game": [
+   "Phoenix Wright: Ace Attorney"
+  ]
+ },
+ {
+  "file": "Ron Delite Headshot.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Ron_Delite_Headshot-76d67e46.png",
+  "role": [
+   "portrait"
+  ],
+  "court_record_item": [
+   "Ron DeLite"
+  ],
+  "game": [
+   "Trials and Tribulations"
+  ]
+ },
+ {
+  "file": "Screwdriver.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Screwdriver-606aa355.png",
+  "role": [
+   "evidence icon"
+  ],
+  "court_record_item": [
+   "Screwdriver"
+  ],
+  "game": [
+   "Phoenix Wright: Ace Attorney"
+  ]
+ },
+ {
+  "file": "Skye photo.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Skye_photo-ebdbfb2b.png",
+  "role": [
+   "evidence icon"
+  ],
+  "court_record_item": [
+   "Crime Photo"
+  ],
+  "game": [
+   "Phoenix Wright: Ace Attorney"
+  ]
+ },
+ {
+  "file": "Steel Samurai Script.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Steel_Samurai_Script-ff20d755.png",
+  "role": [
+   "evidence icon"
+  ],
+  "court_record_item": [
+   "Script"
+  ],
+  "game": [
+   "Phoenix Wright: Ace Attorney"
+  ]
+ },
+ {
+  "file": "TV Phone.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/TV_Phone-109f3fb6.png",
+  "role": [
+   "evidence icon"
+  ],
+  "court_record_item": [
+   "TV Phone"
+  ],
+  "game": [
+   "Dual Destinies"
+  ]
+ },
+ {
+  "file": "Tomb Diagram.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Tomb_Diagram-11b53622.png",
+  "role": [
+   "evidence icon"
+  ],
+  "court_record_item": [
+   "Tomb Diagram"
+  ],
+  "game": [
+   "Spirit of Justice"
+  ]
+ },
+ {
+  "file": "VeraHD.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/VeraHD-d91bd702.png",
+  "role": [
+   "portrait"
+  ],
+  "court_record_item": [
+   "Vera Misham"
+  ],
+  "game": [
+   "Apollo Justice"
+  ]
+ },
+ {
+  "file": "White Fragments.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/White_Fragments-881ac524.png",
+  "role": [
+   "evidence icon"
+  ],
+  "court_record_item": [
+   "White Fragment"
+  ],
+  "game": [
+   "Dual Destinies"
+  ]
+ },
+ {
+  "file": "Young Klav Mugshot HD.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Young_Klav_Mugshot_HD-d0c88deb.png",
+  "role": [
+   "portrait"
+  ],
+  "court_record_item": [
+   "Klavier Gavin"
+  ],
+  "game": [
+   "Apollo Justice"
+  ]
+ }
+]

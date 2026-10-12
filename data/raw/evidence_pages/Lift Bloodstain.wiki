@@ -1,0 +1,12 @@
+{{EvidenceInfo
+|name        = Lift bloodstain
+|image       = Lift Bloodstain.png
+|description = A bloodstain that was found on the side of the lift in the [[hold]]. It's unknown whose blood it is. <br> ↳ A bloodstain that was found on the side of the lift. It matches the blood on the [[Candelabra (Turnabout Time Traveler)|candelabra]].
+|episode     = ''[[Turnabout Time Traveler]]''
+}}
+A '''bloodstain found on the lift''' in the [[hold]] of the [[Flying Chapel]] was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Turnabout Time Traveler|the murder]] of [[Dumas Gloomsbury]].
+
+{{Stub}}
+{{EvidenceNavBoxSoJ}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Spirit of Justice]]

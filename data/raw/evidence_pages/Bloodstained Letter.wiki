@@ -1,0 +1,16 @@
+{{EvidenceInfo
+|name        = Bloodstained letter
+|image       = Bloodstained Letter.png
+|description = A letter we found at the [[Inner Sanctum]]. A giant bloodstain makes it impossible to read in full.
+|location    = Retrieved from the [[Inner Sanctum]].
+|episode     = ''[[The Rite of Turnabout]]''
+}}
+A '''bloodstained letter''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[The Rite of Turnabout|the murders]] of [[Tahrust Inmee]] and [[Puhray Zeh'lot]]. Found by Wright at the [[Inner Sanctum]] in [[Khura'in]], it was eventually revealed to be the plan for [[Datz Are'bal]] to escape [[Royal Penitentiary No. 4]].
+
+==Contents==
+{{Quote||Using the lamplights as a landmark, he was to parachute down to the Inner Sanctum. Upon the rite's completion, he was to don Lady Kee'ra's robes and make his escape.}}
+
+{{Stub}}
+{{EvidenceNavBoxSoJ}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Spirit of Justice]]

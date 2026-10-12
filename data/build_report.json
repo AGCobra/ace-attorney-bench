@@ -1,0 +1,60 @@
+{
+ "totals": {
+  "cross_exams": 272,
+  "statements": 1515,
+  "press_branches": 1648,
+  "text_mode": 120,
+  "multimodal_mode": 173,
+  "gimmick:no_contradiction": 39,
+  "gimmick:dialogue_choice": 125,
+  "gimmick:evidence_prompt": 41,
+  "gimmick:image_answer": 83,
+  "gimmick:point_prompt": 17,
+  "gimmick:3d_object_answer": 70,
+  "gimmick:multi_step_present": 14,
+  "gimmick:no_solution_found": 5,
+  "gimmick:not_winnable_in_environment": 1,
+  "gimmick:examine": 2,
+  "gimmick:perceive": 6,
+  "gimmick:unreproducible_item_in_record": 16
+ },
+ "per_game": {
+  "pw1": {
+   "cases": 5,
+   "cross_exams": 55,
+   "text_mode": 32,
+   "multimodal_mode": 38
+  },
+  "jfa": {
+   "cases": 4,
+   "cross_exams": 42,
+   "text_mode": 29,
+   "multimodal_mode": 37
+  },
+  "tt": {
+   "cases": 5,
+   "cross_exams": 55,
+   "multimodal_mode": 49,
+   "text_mode": 36
+  },
+  "aj": {
+   "cases": 4,
+   "cross_exams": 38,
+   "multimodal_mode": 8,
+   "text_mode": 5
+  },
+  "dd": {
+   "cases": 6,
+   "cross_exams": 35,
+   "multimodal_mode": 18,
+   "text_mode": 9
+  },
+  "soj": {
+   "cases": 8,
+   "cross_exams": 47,
+   "text_mode": 9,
+   "multimodal_mode": 23
+  }
+ },
+ "problems": []
+}

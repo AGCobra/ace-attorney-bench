@@ -1,0 +1,24 @@
+:''This article is about the piece of evidence in ''[[Rise from the Ashes]]''. For other pieces of evidence with the same name, see [[Crime photo]].''
+{{EvidenceInfo
+|name        = Crime photo
+|image       = Skye photo.png
+|description = The moment of the crime as photographed by [[Angel Starr]]. Click [[Media:Angel'spicture.png|here]] for details. <br> ↳ Taken by Angel Starr after the crime was committed. Click [[Media:Angel'spicture.png|here]] for details.
+|type        = Photographs
+|obtained    = Submitted as evidence during the trial.
+|episode     = ''[[Rise from the Ashes]]''
+}}
+A '''photograph of the apparent murder of [[Bruce Goodman]]''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Rise from the Ashes|Goodman's murder]].
+
+== Goodman's murder ==
+:''Main article: [[Rise from the Ashes]]''
+[[Angel Starr]] submitted the photo as evidence after Wright managed to reveal to the court that she was a biased witness. He then used it to rebut Starr's claim that she was holding a knife in her right hand. This revealed that the photo had actually been taken the day before the stabbing. Afterwards, he used it to show that [[Lana Skye]] hadn't been wearing a muffler at the time of the crime.
+
+==Contents==
+<gallery>
+Angel'spicture.png
+</gallery>
+
+{{Stub}}
+{{EvidenceNavBoxPW}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney]]

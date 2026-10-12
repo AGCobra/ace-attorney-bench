@@ -1,0 +1,15 @@
+:''This article is about the piece of evidence in ''[[Turnabout Beginnings]]''. For other pieces of evidence with the same name, see [[Scarf (disambiguation)]].''
+{{EvidenceInfo
+|name        = Witness's photo
+|image       = Generic Photo.png
+|description = Seems to have been taken by [[Dahlia Hawthorne|the witness]]. Click [[Media:Meeting on the Bridge.png|here]] for details. <br> ↳ Taken by the witness. [[Dusky Bridge|Bridge]] unchanged for 5 years. Click [[Media:Meeting on the Bridge.png|here]] for details.
+|type        = Photographs
+|obtained    = Submitted as evidence by [[Dick Gumshoe|Detective Gumshoe]].
+|episode     = ''[[Turnabout Beginnings]]''
+}}
+A '''photograph taken by [[Dahlia Hawthorne|a witness]]''' was a piece of evidence in the [[trial]] of [[Terry Fawles]] for [[Turnabout Beginnings|the murder]] of [[Valerie Hawthorne]].
+
+{{Stub}}
+{{EvidenceNavBoxT&T}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Trials and Tribulations]]

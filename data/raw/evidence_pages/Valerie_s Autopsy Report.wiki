@@ -1,0 +1,15 @@
+{{EvidenceInfo
+|name        = Valerie's autopsy report
+|image       = Autopsy report.png
+|description = Stabbed with a knife in the back. Died from blood loss between 4 and 5 PM.
+|type        = Reports
+|obtained    = Received during the preliminary hearing.
+|episode     = ''[[Turnabout Beginnings]]''
+}}
+'''[[Valerie Hawthorne]]'s [[autopsy report]]''' was a piece of evidence in the [[trial]] of [[Terry Fawles]] for [[Turnabout Beginnings|Hawthorne's murder]].
+
+{{Stub}}
+{{EvidenceNavBoxT&T}}
+[[Category:Evidence]]
+[[Category:Autopsy reports]]
+[[Category:Phoenix Wright: Ace Attorney - Trials and Tribulations]]

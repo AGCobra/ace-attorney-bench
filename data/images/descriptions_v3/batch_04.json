@@ -1,0 +1,52 @@
+{
+ "Dead Shadi.png": {
+  "tiles_read": {
+   "r1c1.png": "",
+   "r1c2.png": "",
+   "r1c3.png": "",
+   "r2c1.png": "",
+   "r2c2.png": "",
+   "r2c3.png": ""
+  },
+  "candidates_checked": {
+   "Dead Rohl.png": {
+    "same": false,
+    "reason": "Different scene: a color image of a different man lying on a floor beside a cart and toppled lantern."
+   }
+  },
+  "use": "Dead Shadi.png",
+  "use_tiles_read": {},
+  "kind": "photo",
+  "description": "A black-and-white photograph with a thick white border, set on a black background. It shows a bald man with a dark goatee and dark sideburns/beard along his jaw, slumped in a dark padded armchair with his head thrown back and tilted to the right of the frame. His eyes are squeezed shut, brow furrowed, mouth open showing clenched teeth in a grimace. A dark bruise-like mark is on the top of his forehead/scalp. He wears a white jacket with wide lapels over an open-collared light shirt, exposing his neck and collarbone. The chair's rounded back rises behind his right shoulder. The background is blurred, with pale vertical shapes resembling columns or curtains. No text appears.",
+  "legibility": "no text",
+  "unreadable": "",
+  "lyrics": false
+ },
+ "Dead Gloomsbury.png": {
+  "tiles_read": {
+   "r1c1.png": "",
+   "r1c2.png": "",
+   "r1c3.png": "",
+   "r1c4.png": "",
+   "r1c5.png": "",
+   "r2c1.png": "",
+   "r2c2.png": "",
+   "r2c3.png": "",
+   "r2c4.png": "",
+   "r2c5.png": "",
+   "r3c1.png": "",
+   "r3c2.png": "",
+   "r3c3.png": "",
+   "r3c4.png": "",
+   "r3c5.png": ""
+  },
+  "candidates_checked": {},
+  "use": "Dead Gloomsbury.png",
+  "use_tiles_read": {},
+  "kind": "photo",
+  "description": "A color photograph with a thick white border on a black background. A man with shoulder-length gray hair lies on his back, eyes closed and mouth slightly open, on a large toppled yellow-gold structure made of panels with brown framing ribs, which lies diagonally across the frame from upper left to lower right; its broken framework arches over his head and upper body, and a long tapered arm or limb of the structure extends toward the upper right. Inside the structure near his right shoulder hang dark cables and a small white light bulb. He wears a black tailcoat, gray buttoned vest, white shirt, purple cravat, black trousers and black shoes; his legs bend toward the lower left. Broken wooden sticks lie across his chest and left arm. His left hand rests open near the upper left edge of the structure; beside it lies a small folded white piece of paper. His right hand, at lower center-right, is stained dark red with blood. Three red-outlined yellow teardrop-shaped markers with small notched edges are placed: one on his chest at left, one on his right thigh, and one on the panel near his right hand. A small rectangular plate with indistinct markings is on the structure's lower edge near his feet. Behind, at upper left, is a brown and tan checkered floor with dark chair legs; the floor under the structure is dark blue-gray.",
+  "legibility": "no text",
+  "unreadable": "",
+  "lyrics": false
+ }
+}

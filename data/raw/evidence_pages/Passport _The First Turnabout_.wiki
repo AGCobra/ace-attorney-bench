@@ -1,0 +1,28 @@
+{{Expand}}
+{{EvidenceInfo
+|name        = Passport
+|image       = <gallery>
+               En Passport.png|World
+               Jp Passport.png|Japan
+               Fr Passport.png|France
+               Ptbr Passport.png|Brazil
+               </gallery>
+|description = [[Cindy Stone|The victim]] apparently arrived home from [[France|Paris]] on 7/30, the day before the murder.
+|type        = Evidence
+|obtained    = Submitted as evidence by [[Winston Payne|Prosecutor Payne]].
+|episode     = ''[[The First Turnabout]]''
+}}
+'''[[Cindy Stone]]'s passport''' was submitted as evidence by Prosecutor [[Winston Payne]] during [[The First Turnabout|the trial]] of [[Larry Butz]].
+
+==Role in trial==
+:''Main article: [[The First Turnabout]]''
+Stone went to Paris, [[France]] and returned on July 30, 2016. She was murdered the next day. Her passport was used by [[Phoenix Wright]] during Butz's trial for her murder to prove that [[The Thinker|her clock]] was running nine hours ahead on the day of the murder. The reason for this was that the victim had not set the clock back to local time after returning from her trip. This proved to be the final piece of evidence needed to prove Butz's innocence and the guilt of [[Frank Sahwit]].
+
+== Gallery ==
+<gallery>
+File:En Passport PW Trilogy HD.png|Sprite (international version)<br>''Phoenix Wright: Ace Attorney Trilogy HD''
+</gallery>
+
+{{EvidenceNavBoxPW}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney]]

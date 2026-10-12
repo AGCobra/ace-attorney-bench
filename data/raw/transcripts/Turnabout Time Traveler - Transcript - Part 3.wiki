@@ -1,0 +1,3924 @@
+{{CaseTabIT|Turnabout Time Traveler}}
+[[File:Turnabout Time Traveler.png|center|400px]]
+
+{{Transcript Tab|Turnabout Time Traveler}}
+
+<center>{{Color|green|September 22, 1:48 PM<br>Wright Anything Agency}}</center>
+
+
+Athena:<br>
+Whaaaaaaaaaaaaat?! So the whole time traveling thing... ...was just a ruse put on by the guests at the reception?
+
+Phoenix:<br>
+Looks like it. I knew there had to be some kind of trick to it.
+
+Athena:<br>
+Wow. Two wedding receptions! Can you imagine? I wonder how much THAT must've cost them!
+
+Phoenix:<br>
+I-I have no idea... But if you have to ask, you're not rich enough to want to know... Still, if you've got the money, it's a pretty good way to cover things up, if you ask me.
+
+Athena:<br>
+You got that right...! I'm sure I would've been completely fooled.
+
+Maya:<br>
+Hi! I'm back!
+
+Phoenix:<br>
+Hey, Maya. Are you all set to go?
+
+Maya:<br>
+Yup! Ready when you are! So! What should we start with?
+
+Phoenix:<br>
+Hmm... Let's start with reviewing what we learned at the trial. What Ellen thought was time travel was really just a performance put on by the Sprockets. But other than that, it seems that what Ellen told us was actually all true.
+
+Maya:<br>
+So what really matters right now is... ...the identity of the mystery person Ellen said she saw while she was being attacked!
+
+Athena:<br>
+So, who IS this mystery person?
+
+Phoenix:<br>
+That's the million-dollar question, I'm afraid. But if we want to clear Ellen of any suspicion, then figuring out who they are is key.
+
+Athena:<br>
+I think I'll take "Toilets" for $200, instead, Mr. Wright...
+
+Phoenix:<br>
+Well, at least there were only so many people on that airship that night. And we know who the mastermind of the whole cover-up plot was, too, so that's good.
+
+Athena:<br>
+You mean the groom, Sorin Sprocket, right?
+
+Phoenix:<br>
+Exactly. He might know something that could help us out.
+
+???:<br>
+So then, what am I doing here?
+
+Larry:<br>
+I'm a very busy man, you know.
+
+Phoenix:<br>
+Well, all of the other people involved are Sorin's family members. So I thought I'd better start by interviewing you. {{Color|#0070C0|(Even if I probably shouldn't trust a word out of your mouth...)}}
+
+Larry:<br>
+Oh, man... I have a really tight schedule, but... aw heck, what are friends for, right? Okay, pal! Go ahead, ask me anything!
+
+Phoenix:<br>
+{{Color|#0070C0|(Um, you DO remember it was you who came to me for help in the first place, right...?)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The incident
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+I want to go over exactly WHAT happened WHEN before I step outside this office again. Since you were there, Larry, do you think you could help me get it all straight in my head?
+
+Larry:<br>
+<nowiki>*</nowiki>sigh* If I gotta...
+
+Phoenix:<br>
+Okay. So, the first reception was held at 7 PM on the day of the incident. That's the one you tried to crash, right?
+
+Larry:<br>
+Huh? Oh, yeah, that's right. And then they locked me up in a cabin! It was awful, I tell you!
+
+Phoenix:<br>
+{{Color|#0070C0|(Too bad we're not here to focus on you, Larry.)}} And then the incident occurred after this first reception, at around 10 PM. Ellen was attacked in the reception hall by Gloomsbury. He forced her out onto the vista deck and was just about to kill her... 
+
+Larry:<br>
+But Elly fought back, and ended up killing ol' Gloomsbury instead. To cover it up, the family quickly threw together a second reception. That's what Edgey is claiming, anyway. But I know my Elly didn't do it!
+
+Phoenix:<br>
+The key point here is the mystery person Ellen said she saw strike Gloomsbury... ...just before she passed out. Did you see anybody suspicious skulking around that day?
+
+Larry:<br>
+Nope. Not a soul! Because I was locked up in a cabin at the time!
+
+Phoenix:<br>
+But you managed to escape, and sneak back into the reception hall. That's when you switched the lantern in the event hall with the lantern in the hold, right? Did you see anybody then?
+
+Larry:<br>
+Nope. The place was completely deserted. I guess 'cause that Pierce butler guy had everybody gathered together somewhere.
+
+Phoenix:<br>
+That makes sense. He must've been going over the cover-up plan with them. {{Color|#0070C0|(So, clearly, the murder had already happened by the time Larry got out...)}} They must've gotten everything ready fast, and had the second reception soon after that.
+
+Larry:<br>
+Then, after that second reception, Elly went to clean up the reception hall... ...and, as luck would have it, that's when she found the body in the lantern I'd brought up. I tried to do something nice for Elly out of the goodness of my heart, and THIS happened!
+
+Phoenix:<br>
+Hmm... We still don't know exactly what happened during the actual murder itself. We'll just have to look into it, along with the identity of that mystery person...
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The cabin (appears after "The incident")
+}}
+
+{{NavBox row
+|
+|
+''Leads to:''<br>
+"So while the murder was taking place, you were locked up in a cabin."
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+So while the murder was taking place, you were locked up in a cabin. Did you see anything unusual while you were in there?
+
+Larry:<br>
+In the cabin? Let's see... Well... there was that pterodactyl flying through the sky! That's pretty unusual!
+
+Phoenix:<br>
+Oh, right. That drawing of that "pterodactyl" you "saw"...
+
+Larry:<br>
+What's with all the air quotes?! I really did see it! I swear!
+
+Phoenix:<br>
+But, Larry, the time travel thing never actually happened. Which means you couldn't have seen a real pterodactyl flying through the sky!
+
+Larry:<br>
+O-Oh... Are you doubting the eye of a super-popular picture book author?!
+
+Phoenix:<br>
+No, I'm just sure you saw something else, and mistook that for a flying reptile.
+
+Larry:<br>
+Niiiiiick! You're making me doubt my own eyes! Now I'm not even sure WHAT I saw!
+
+{{Color|#0070C0|Larry's Drawing updated in the Court Record.}}
+
+Phoenix:<br>
+Either way, you have no idea what actually happened at the real scene of the murder?
+
+Larry:<br>
+That's right! And I can say that with every confidence! Oh, wow. Would ya look at the time? I'd better go. I have a book signing to get to.
+
+Phoenix:<br>
+A book signing? Whose book?
+
+Larry:<br>
+Whose do you think?! It's mine, of course! It's a Laurice Deauxnim book signing!
+
+Phoenix:<br>
+I bet you went around and begged a bunch of bookstores to let you do one. 
+
+Larry:<br>
+O-Of course not! Th-They're the ones coming around to beg ME!
+
+Phoenix:<br>
+{{Color|#0070C0|(Looks like I guessed right...)}}
+
+Larry:<br>
+A-Anyway, I have to go! I'll send you ten copies of my new book that just got released the other day, all right?!
+
+Phoenix:<br>
+T-Ten? That's very generous of you...
+
+Larry:<br>
+What are you talking about? I'm gonna send you the bill, too, of course. Just put 'em down as office expenses or something. Well, see ya!
+
+Phoenix:<br>
+W-Wait, Larry! We don't need... ...Argh. He's gone.
+
+Athena:<br>
+I'll take a copy, Boss! Oh, and make sure it's signed!
+
+Phoenix:<br>
+Oh, boy... {{Color|#0070C0|(Trucy's not gonna like this "office expense.")}}
+
+Maya:<br>
+There goes our first lead. What do you want to tackle next, Nick?
+
+Phoenix:<br>
+Right, we should really hit the streets now, huh? How about we go see Ellen?
+
+Athena:<br>
+Sounds good, Boss! I bet I can cheer her up!
+
+Phoenix:<br>
+I thought you were going to help Trucy with her magic show again today, Athena? Weren't you supposed to go meet her right about now? Trucy said she was going to practice her new trick on you, if I recall.
+
+Athena:<br>
+"On me"...?! Really?
+
+Phoenix:<br>
+Trucy's show is an important source of income for our agency, you know. You can leave the case to us, so you go ahead and run along, now.
+
+Athena:<br>
+B-But, Boss...! 
+
+Phoenix:<br>
+Off you go, Athena!
+
+Athena:<br>
+Nooooo... I don't wanna dieeeee...
+
+Phoenix:<br>
+We'd better get going, too, Maya.
+
+Maya:<br>
+Okay!
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Any ideas?
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+............
+
+Phoenix:<br>
+Why the long face, Maya?
+
+Maya:<br>
+I can't believe time travel isn't real after all...
+
+Phoenix:<br>
+I see...
+
+Maya:<br>
+I thought I'd get to go back in time and see real dinosaurs and ninjas and stuff!
+
+Phoenix:<br>
+Yeah... Too bad, huh? {{Color|#0070C0|(I couldn't be more relieved, personally.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = What to do
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+So, what should we do?
+
+Maya:<br>
+Oh, I don't know... I mean, shouldn't we just keep investigating stuff or something?
+
+Phoenix:<br>
+{{Color|#0070C0|(She's really lost that spark... ...ever since I proved that time traveling wasn't real in court today...)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+<center>{{Color|green|September 22<br>Detention Center - Visitor's Room}}</center>
+
+
+Ellen:<br>
+Oooooh... My poor, sweet Sorin...! I wonder how he's getting along without me...
+
+Phoenix:<br>
+Hello, Ellen.
+
+Ellen:<br>
+Oh, Mr. Wright! What's going to happen with the trial, do you think?
+
+Phoenix:<br>
+Well, first and foremost... ...we have to hurry up and find this mystery person you saw just before you passed out.
+
+Ellen:<br>
+Do you think that person could be the real killer?
+
+Phoenix:<br>
+It's quite possible. And if we can prove that, we can clear you of all charges. Actually, would you happen to know where Sorin is right now?
+
+Ellen:<br>
+He's usually busy with meetings all afternoon, but he should be home by evening.
+
+Phoenix:<br>
+I think I'd better go have a chat with him later, then. {{Color|#0070C0|(Why am I being treated to a view of someone's underwear...?)}}
+
+Ellen:<br>
+Mr. Wright! Don't tell me... ...you suspect my sweet Sorin?!
+
+Phoenix:<br>
+Well, he is the one who masterminded the second reception after the "time skip"... ...so I thought he might be able to tell us something.
+
+Ellen:<br>
+How COULD you, Mr. Wright?! You can't possibly think--! My Sorin would NEVER kill anyone!
+
+Phoenix:<br>
+A-All right, all right! Just calm down!
+
+Ellen:<br>
+NO, not if you're accusing my Sorin!
+
+Phoenix:<br>
+Please! I'm not accusing anybody! So please put the pan and ladle down, all right?
+
+Ellen:<br>
+Really...?
+
+Phoenix:<br>
+C-Cross my heart. So, for now, would you mind if I ask you a few more things about the case? {{Color|#0070C0|(I'd better be careful not to provoke her...)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Sorin
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Could you tell me about Sorin?
+
+Ellen:<br>
+There's nothing to tell! He's squeaky clean!
+
+Phoenix:<br>
+A-All right, okay! {{Color|#0070C0|(Maybe I should avoid the topic of Sorin right now.)}} L-Let's talk about something else, then.
+
+Ellen:<br>
+Fine, but you won't hear a peep out of me about Sorin!
+
+Phoenix:<br>
+{{Color|#0070C0|(Talk about pulling teeth...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Pierce Nichody (appears after "Sorin")
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Could you tell me about Pierce Nichody, then?
+
+Ellen:<br>
+Pierce... He came to Sprocket Manor about a year ago. As the family butler, he's now in charge of everything in the household.
+
+Phoenix:<br>
+Only a year ago? Did he have some kind of special connection with the family?
+
+Ellen:<br>
+I'm just a maid, so I'm not privy to such things, I'm afraid.
+
+Phoenix:<br>
+{{Color|#0070C0|(It might've been Sorin's order, but Pierce is the one who coordinated the whole thing. He's the one who really orchestrated the grand "time travel" farce. He must have quite a bit of authority in that family...)}} But, no matter how good he is at his job... ...how could anybody gain that much influence in a single year?
+
+Ellen:<br>
+I really don't know... I mean, he IS an excellent butler. Wouldn't that explain it?
+
+Phoenix:<br>
+{{Color|#0070C0|(Hmm... Is it really as simple as that?)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Time travel (appears after "Pierce Nichody")
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+What you thought was time travel was really just a cover-up carried out by your in-laws. Pierce said Sorin was the one who ordered the whole thing.
+
+Ellen:<br>
+I still can't believe it. Even if the second reception was fake... ...Sorin would never use time travel for something like that! He's very serious about his time machine research, you know!
+
+Phoenix:<br>
+I heard there's a reason he's researching time machines, actually... ...Something about "something he wishes he could change"... But isn't the whole idea of traveling back in time itself a little... fantastic?
+
+Ellen:<br>
+I don't think so! After all, Sorin said real time travelers do exist!
+
+Phoenix:<br>
+Really, now? You think he knows someone who actually traveled through time?
+
+Ellen:<br>
+That's right. I haven't seen it personally, but Sorin said as much... ...so I believe it.
+
+Phoenix:<br>
+{{Color|#0070C0|(Somebody who actually traveled through time, huh? It's pretty hard to believe...)}} Thank you, Ellen.
+
+Ellen:<br>
+You're going out to do your investigation now, aren't you?
+
+Phoenix:<br>
+Yes, that's right.
+
+Ellen:<br>
+Please make sure you don't cause Sorin any trouble, okay?
+
+Phoenix:<br>
+I'm afraid... I can't promise you that.
+
+Ellen:<br>
+Whaaaaaaaaaaaaaaaaaaat?! Please! Whatever you do! Please don't upset my poor Sorin any further! I'm begging you!
+
+Phoenix:<br>
+I-I'll do my best to not cause him any unnecessary trouble.
+
+Ellen:<br>
+Ooh, I couldn't bear it if Sorin ever came under suspicion! I'd rather be found guilty myseeeeeeeelf! WAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAH!
+
+Phoenix:<br>
+Yikes! Ellen, please! Don't work yourself up like this! You don't want Sorin to worry, do you?
+
+Ellen:<br>
+N-No. You're right...
+
+Phoenix:<br>
+{{Color|#0070C0|(And the flood waters recede once more...)}}
+
+Maya:<br>
+So what do we do now, Nick?
+
+Phoenix:<br>
+Well, Ellen said Sorin is usually in meetings until the evening, so... ...let's save our house call until then. Why don't we go to the mooring dock and figure out our next move from there?
+
+Maya:<br>
+Roger, Nick!
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Time travel (subsequent times)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+What you thought was time travel was really just a cover-up carried out by your in-laws. Pierce said Sorin was the one who ordered the whole thing.
+
+Ellen:<br>
+I still can't believe it. Even if the second reception was fake... ...Sorin would never use time travel for something like that! He's very serious about his time machine research, you know!
+
+Phoenix:<br>
+I heard there's a reason he's researching time machines, actually... ...Something about "something he wishes he could change"... But isn't the whole idea of traveling back in time itself a little... fantastic?
+
+Ellen:<br>
+I don't think so! After all, Sorin said real time travelers do exist!
+
+Phoenix:<br>
+Really, now? You think he knows someone who actually traveled through time?
+
+Ellen:<br>
+That's right. I haven't seen it personally, but Sorin said as much... ...so I believe it.
+
+Phoenix:<br>
+{{Color|#0070C0|(Somebody who actually traveled through time, huh? It's pretty hard to believe...)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+''After clearing "Time travel" Talk option in Detention Center - Visitor's Room:''
+
+<center>{{Color|green|September 22<br>Sprocket Park - Mooring Dock}}</center>
+
+
+Phoenix:<br>
+So, where should we start?
+
+Maya:<br>
+Hmm... Let's see. Are there any places we haven't examined yet? We already investigated the reception hall, and Sprocket Manor...
+
+Phoenix:<br>
+...I know! We haven't looked at the vista deck or the hold yet!
+
+Maya:<br>
+Hey, you're right! We've still got some pretty important places left to examine, don't we! The vista deck is the actual scene of the murder, right?
+
+Phoenix:<br>
+And the lantern with the body in it was stored in the hold. I think there's a good chance we'll find some important clues in those locations.
+
+Maya:<br>
+Do we know how to get to the hold?
+
+Phoenix:<br>
+Good question. I think it was labeled in that diagram of the airship in this pamphlet. 
+
+Maya:<br>
+There it is!
+
+Phoenix:<br>
+Well, what are we waiting for? Let's go!
+
+-----
+
+<center>{{Color|green|September 22<br>Flying Chapel - Hold}}</center>
+
+
+Phoenix:<br>
+So this is the hold... {{Color|#0070C0|(This is where Pierce orchestrated the whole cover-up operation... We'd better go over this place with a fine-tooth comb.)}}
+
+Maya:<br>
+Hey, Nick...? Weren't we supposed to need a key card to get in here?
+
+Phoenix:<br>
+Huh, you're right. I wonder why it was unlocked?
+
+???:<br>
+How's it going, Mr. Wright?
+
+Phoenix:<br>
+Ema! What are you doing here?
+
+Ema:<br>
+Just a little independent investigating, for my own sake. Gotta keep the mind sharp!
+
+Phoenix:<br>
+{{Color|#0070C0|(Ah, so the door's security system was turned off for the police investigation.)}} We'd like to investigate the hold ourselves. Would that be all right?
+
+Ema:<br>
+Yeah, sure. The police just finished their examination anyway.
+
+Phoenix:<br>
+Thanks. We'll just take a quick look around, then.
+
+Ema:<br>
+Oh, right! You should know that the floor doubles as a huge lift. You can use that lever way back there to raise it up to the vista deck. The police inspected it already, but didn't find anything of particular interest, it seems. If you do go up to the vista deck with the lift, be careful not to fall off!
+
+Phoenix:<br>
+Got it. Thanks.
+
+Ema:<br>
+That goes double for you, Maya!
+
+Maya:<br>
+Yes, ma'am!
+
+Phoenix:<br>
+Well, let's get this show on the road.
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Engine or "VISTA DECK" sign
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+So this is the airship's engine. It's pretty impressive.
+
+Maya:<br>
+And it's all rhythmic, like a heartbeat! It's the literal heart of the Flying Chapel! Look at all those huge gears spinning around and around and around and around and... Ulp! I think I'm starting to get dizzy...
+
+Phoenix:<br>
+Yeah... Me, too...
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Glassware
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+These must be the dishes and glasses they use for receptions. Very fancy. I bet we'd be in big trouble if we broke any of them.
+
+Maya:<br>
+Ooh! I wanna see, Nick!
+
+Phoenix:<br>
+You, young lady, need to stay far, far away from them.
+
+Maya:<br>
+Nick! You think I'm going to break them, don't you?!
+
+Phoenix:<br>
+Let's just say your rap sheet for breaking things doesn't help your case.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Flowers
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+These are the flowers we saw in Larry's photo!
+
+Phoenix:<br>
+The petals make them look like little gears. The perfect flower for the Sprocket family, huh? Maybe they were going to shower the couple with the petals?
+
+Maya:<br>
+You mean, kind of like how people throw rice or confetti?
+
+Phoenix:<br>
+Yeah, like that. Only, these were found at the scene of a murder instead...
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Model plane
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+Ooh, look, Nick! It's an airplane!
+
+Phoenix:<br>
+I wonder if Sorin built that one, too.
+
+Maya:<br>
+Hey, why don't we take it for a spin? Just a quick tour around the neighborhood!
+
+Phoenix:<br>
+And who do you propose is going to pilot that wooden deathtrap?
+
+Maya:<br>
+Me, of course! Who else? Don't worry. I've seen people fly airplanes on TV plenty of times.
+
+Phoenix:<br>
+Um... I think I'll pass. {{Color|#0070C0|(I've still got my whole life ahead of me!)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Bell
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+What's that? A wedding bell?
+
+Maya:<br>
+According to the pamphlet... ...it's used on the vista deck during wedding ceremonies to bless the newlyweds.
+
+Phoenix:<br>
+I guess they disassemble and store it away here in the hold when it's not being used.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Cake
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+Ooh, it's a cake, Nick! A cake! It's so big, they wouldn't miss one little piece, would they?
+
+Phoenix:<br>
+If you're that in the mood for a mouthful of styrofoam, knock yourself out.
+
+Maya:<br>
+You mean it's not real...? Well, it sure fooled me... I was so ready to have some that I'm really craving cake now... Come on, Nick! Let's go get some!
+
+Phoenix:<br>
+Maybe after the trial is over...
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Pegacow lanterns
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+So there are two male Pegabull lanterns in the reception hall. That must mean... ...that these two are female Pegacow lanterns.
+
+Maya:<br>
+Larry got their sexes mixed up when he replaced the one in the reception hall, huh? Didn't he see the horns? The difference is pretty glaring, if you ask me.
+
+Phoenix:<br>
+And yet he managed not to notice. That's what makes Larry Larry. {{Color|#0070C0|(And Larry being Larry is why I've seen more than my fair share of trouble for a lifetime...)}}
+
+Ema:<br>
+Oh, Mr. Wright...? You know that lantern the victim was found inside of in the reception hall...? I'm just about to go piece it back together so the police can examine it.
+
+Phoenix:<br>
+Oh? Okay. We'll stop by for a look, too, once you're done fixing it.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Lever
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Oh, look. There's the lever to the lift Ema told us about.
+
+Maya:<br>
+Let's try going up on it! I'll go flip the switch. Here goes nothing!
+
+Phoenix:<br>
+Wait! I'm not even on it yet! H-Hey, Maya! Stop the lift!
+
+Maya:<br>
+Whoops, sorry! I got a little carried away!
+
+Phoenix:<br>
+Never mind that. Move over a little!
+
+Maya:<br>
+O-Okay...
+
+Phoenix:<br>
+Is that... blood?
+
+Ema:<br>
+B-Blood? Let me see!
+
+Phoenix:<br>
+Could it be Mr. Gloomsbury's blood?
+
+Ema:<br>
+Well, this lift goes up to the vista deck where the murder took place, so... ...I think that's the most logical conclusion.
+
+Phoenix:<br>
+{{Color|#0070C0|(But I thought the victim was clubbed to death and that there wasn't much blood...? Something tells me I'd better take a picture of this...)}}
+
+{{Color|#0070C0|Lift Bloodstain added to the Court Record.}}
+
+Phoenix:<br>
+{{Color|#0070C0|(I should ask Ema about it some more later.)}} Maya, can you bring the lift back down now?
+
+Maya:<br>
+You got it! I'll go flip the switch again! There! Done!
+
+Phoenix:<br>
+I want to find out some more about that bloodstain... But, for now, I guess we should go up to the vista deck... ...and take a look around the actual crime scene for ourselves.
+
+Maya:<br>
+The view must be great from up there! I bet it'll be awesome!
+
+Phoenix:<br>
+...You mean, it would be, if it wasn't the scene of a murder...
+
+Maya:<br>
+Okay! To the vista deck we go! Make sure you actually get ON the lift this time, Nick!
+
+Phoenix:<br>
+I know, I know.
+
+Maya:<br>
+Okay, I'll just flip the switch again, and... awaaaay we go!
+
+-----
+
+Maya:<br>
+Wow! Look at the gorgeous view!
+
+Phoenix:<br>
+So this is where Ellen was attacked, and Mr. Gloomsbury was killed... Yeesh. One wrong step, and it's "kersplat!" on the ground below.
+
+Maya:<br>
+Should we go investigate the stuff that's a little closer to the edge?
+
+Phoenix:<br>
+Well, I don't see much of anything over there. The police investigation didn't turn up any clues either, so... Maybe we don't need to?
+
+Maya:<br>
+Oh, I get it! You're SCARED, aren't you, Nick?
+
+Phoenix:<br>
+O-Of course not! C'mon, let's go back down and finish checking out the hold!
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Lever (subsequent times)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+{{Color|green|It's the lever for the lift... What should we do?}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Go up to the vista deck
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Let's go up to the vista deck again.
+
+Maya:<br>
+Okey-dokey! Aaaand up we go!
+
+-----
+
+Phoenix:<br>
+Ugh... Well, I guess there really isn't anything to see up here... Let's go back down to the hold.
+
+Maya:<br>
+But we just got here! Let's enjoy the view a little more!
+
+Phoenix:<br>
+Time's a-wasting! L-Let's go, Maya!
+
+Maya:<br>
+Aww...
+
+''Leads back to examination''
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Check out the bloodstain
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Maya, could you operate the lift for me? I want to see that bloodstain again.
+
+Maya:<br>
+You got it! I just have to stop it partway up, right? So, first I'll throw the switch... there! Then, I'll press stop!
+
+Phoenix:<br>
+Yeah... That's quite a bit of blood, all right. It's dry, but it doesn't look all that old.
+
+Maya:<br>
+Do you think it's from the murder?
+
+Phoenix:<br>
+I think so, but I'd need more info to be sure. Could you bring the lift back down now?
+
+Maya:<br>
+Aye-aye, sir!
+
+''Leads back to examination''
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Leave it alone
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+We'd better just leave it alone.
+
+Maya:<br>
+Awwwww! I wanted to throw the switch!
+
+Phoenix:<br>
+Maybe later...
+
+''Leads back to examination''
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Candelabra
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Huh? It looks like there are some fingerprints on this candelabra.
+
+Ema:<br>
+Yeah. I just got done dusting that. I was able to pull a set of left hand prints.
+
+Phoenix:<br>
+Do you know whose prints they are?
+
+Ema:<br>
+Yes. The prints belong to the victim, Dumas Gloomsbury.
+
+Maya:<br>
+Nick! I just figured out something amazing!
+
+Phoenix:<br>
+You did?
+
+Maya:<br>
+Get this -- if the fingerprints on the candelabra were from his left hand... ...then Mister Doom-n'-Gloom must've been... left-handed! What do you think of that? Do I have the makings of a great detective, or what?
+
+Phoenix:<br>
+{{tt|{{Color|#0070C0|(You're a real silly Sally if you thought THAT deduction was in any way Encyclopedic...)}}|Changed from [Oh, yes. Your deductive reasoning skills are nearly Encyclopedic...] in the original release}}
+
+Ema:<br>
+Hey, you're pretty good, Maya! I looked into it myself, and sure enough, the victim really was left-handed.
+
+Maya:<br>
+Really? I got it right? Awesome!
+
+Phoenix:<br>
+Uh, good for you, Maya.
+
+Maya:<br>
+"Good for you"? That's all you've got to say?
+
+Phoenix:<br>
+I, uh, think you did a real great job, Maya. Way to go! {{Color|#0070C0|(I guess one can never have too much info...)}}
+
+Maya:<br>
+Now you're talking! Heh heh heh!
+
+Phoenix:<br>
+But, come to think of it... ...this candelabra isn't in the photo Larry took of the hold, is it?
+
+Maya:<br>
+That picture was taken when they were getting ready for the first reception, right? The candelabra must've been brought in here sometime after that, then.
+
+Phoenix:<br>
+Hmm... It's still possible it has something to do with the incident, though. I'd better add it to the evidence file, just in case.
+
+{{Color|#0070C0|Candelabra added to the Court Record.}}
+
+Ema:<br>
+Oh, by the way, Mr. Wright... You can have this fingerprint powder, if you like.
+
+Phoenix:<br>
+You're giving this to us?
+
+Ema:<br>
+Sure. I have four other sets.
+
+Phoenix:<br>
+Th-Thanks... {{Color|#0070C0|(I feel like there's something more to the candelabra, but I can't put my finger on it...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Candelabra (subsequent times)
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+I wonder where they sell candelabras like these...
+
+Phoenix:<br>
+What, are you looking to buy some?
+
+Maya:<br>
+I was thinking they'd be perfect for the altar candles in the Channeling Chamber at home. It might class up the place a little!
+
+Phoenix:<br>
+I dunno... I can't really see them fitting in with the vibe of Kurain Village...
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The incident
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Any progress with your investigation?
+
+Ema:<br>
+Nothing conclusive yet, I'm afraid. Almost everybody was involved with the cover-up... ...so it's hard to know who or what to believe.
+
+Phoenix:<br>
+I know what you mean.
+
+Ema:<br>
+Unless you have some compelling evidence, I'm afraid it's going to be a tough trial for you.
+
+Phoenix:<br>
+You're telling me... There isn't much time left, so I've just got to make do and see what I can turn up.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The candelabra (appears after examining candelabra)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Ema, can we check out this candelabra a little more?
+
+Ema:<br>
+A little more? What do you-- Oops!
+
+Phoenix:<br>
+Wh-What happened?!
+
+Ema:<br>
+I almost dropped the candelabra, and the candles slipped off.
+
+Phoenix:<br>
+Well, let's be careful with that. It might be important evidence.
+
+Ema:<br>
+Wait a minute... 
+
+Phoenix:<br>
+Now what?
+
+Ema:<br>
+One of the pins that hold the candles is broken.
+
+Phoenix:<br>
+What?
+
+Ema:<br>
+There's definitely something fishy about this candelabra!
+
+Phoenix:<br>
+There is? What makes you say that?
+
+Ema:<br>
+Call it forensic investigator's intuition! We already dusted this for prints earlier... ...so let's test it with luminol this time!
+
+Phoenix:<br>
+{{Color|#0070C0|(Knowing Ema, she'd use every test she has at the same time if she could...)}}
+
+Ema:<br>
+Just hang on. This will only take a second.
+
+Phoenix:<br>
+{{Color|#0070C0|(I hope this turns up a new lead somehow...)}} Well, Ema? Did you find anything?
+
+Ema:<br>
+Take a look at this, Mr. Wright!
+
+Phoenix:<br>
+What is all that blood doing on there?!
+
+{{Color|#0070C0|Candelabra updated in the Court Record.}}
+
+Ema:<br>
+Maybe somebody got hurt while they were setting up for the reception? These pins are pretty sharp.
+
+Phoenix:<br>
+But if one of the pins is broken... ...it means there was some force involved. Do you think maybe somebody got stabbed?
+
+Ema:<br>
+B-But nobody reported anything like that...
+
+Phoenix:<br>
+{{Color|#0070C0|(That's quite a bit of blood. I wonder whose it is... If I have anything that might shed some light on that, I should probably show it to Ema...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The candelabra (subsequent times)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Ema, can we check out this candelabra a little more?
+
+Ema:<br>
+A little more? What do you-- Oops!
+
+Phoenix:<br>
+Wh-What happened?!
+
+Ema:<br>
+I almost dropped the candelabra, and the candles slipped off.
+
+Phoenix:<br>
+Well, let's be careful with that. It might be important evidence.
+
+Ema:<br>
+Wait a minute... 
+
+Phoenix:<br>
+Now what?
+
+Ema:<br>
+One of the pins that hold the candles is broken.
+
+Phoenix:<br>
+What?
+
+Ema:<br>
+There's definitely something fishy about this candelabra!
+
+Phoenix:<br>
+There is? What makes you say that?
+
+Ema:<br>
+Call it forensic investigator's intuition! We already dusted this for prints earlier... ...so let's test it with luminol this time!
+
+Phoenix:<br>
+{{Color|#0070C0|(Knowing Ema, she'd use every test she has at the same time if she could...)}}
+
+Ema:<br>
+Just hang on. This will only take a second.
+
+Phoenix:<br>
+{{Color|#0070C0|(I hope this turns up a new lead somehow...)}} Well, Ema? Did you find anything?
+
+Ema:<br>
+Take a look at this, Mr. Wright!
+
+Phoenix:<br>
+What is all that blood doing on there?!
+
+Ema:<br>
+Maybe somebody got hurt while they were setting up for the reception? These pins are pretty sharp.
+
+Phoenix:<br>
+But if one of the pins is broken... ...it means there was some force involved. Do you think maybe somebody got stabbed?
+
+Ema:<br>
+B-But nobody reported anything like that...
+
+Phoenix:<br>
+{{Color|#0070C0|(That's quite a bit of blood. I wonder whose it is... If I have anything that might shed some light on that, I should probably show it to Ema...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The bloodstain (appears after presenting Lift Bloodstain; before clearing "The candelabra" Talk option)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Ema, about this bloodstain...
+
+Ema:<br>
+I'm thinking it's probably the victim's blood.
+
+Phoenix:<br>
+But the victim was clubbed to death, right?
+
+Ema:<br>
+Yeah, but he could've been bleeding from his nose, or maybe he spat it out. I won't really know for sure until I look into it some more.
+
+Phoenix:<br>
+I see. {{Color|#0070C0|(There's still something about it that bothers me, though...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The bloodstain (appears after presenting Lift Bloodstain; after clearing "The candelabra" Talk option)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+About this bloodstain...
+
+Ema:<br>
+What about it?
+
+Phoenix:<br>
+There's something about it that's been bothering me.
+
+Ema:<br>
+Oh, yeah? What's that?
+
+Phoenix:<br>
+Well, there's a {{Color|#E16935|huge bloodstain}} on the crime scene lift, and a {{Color|#E16935|bloodstained candelabra}}... {{Color|green|Now, this is only a guess, but I'm thinking maybe these two bloodstains are from...}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The same source
+}}
+{{NavBox row
+|
+|
+''Leads to:''<br>
+"I'm thinking maybe these two bloodstains are from the same source."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Different sources
+}}
+{{NavBox row
+|
+|
+Phoenix:<br>
+I'm thinking maybe these two bloodstains are from completely different sources.
+
+Ema:<br>
+Yes, that's what I'm thinking, too. So, what about it?
+
+Phoenix:<br>
+{{Color|#0070C0|(Oh, hmm... Being in agreement won't lead us anywhere new... I need to find out more about these bloodstains somehow...)}} Sorry! That's not what I meant to say... 
+
+''Leads to:''<br>
+"I'm thinking maybe these two bloodstains are from the same source."
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+I'm thinking maybe these two bloodstains are from the same source.
+
+Ema:<br>
+Hmm... I guess that IS a possibility.
+
+Phoenix:<br>
+Can we compare the two bloodstains? Would that take a lot of time?
+
+Ema:<br>
+Are you kidding? Don't underestimate the power of science! It'll be done in a jiffy!
+
+-----
+
+Ema:<br>
+And the results are in! That didn't take long, now, did it? Hmm... It seems that the blood from the lift and candelabra are from the same person.
+
+{{Color|#0070C0|Lift Bloodstain updated in the Court Record.}}
+
+{{Color|#0070C0|Candelabra updated in the Court Record.}}
+
+Phoenix:<br>
+Well, the victim was clubbed to death, and there wasn't all that much blood...
+
+Ema:<br>
+But if this isn't Mr. Gloomsbury's blood...
+
+Phoenix:<br>
+Well, this is just a guess, but... ...what if Mr. Gloomsbury stabbed somebody with the candelabra pin? That would explain both the huge bloodstain on the lift and the blood on the candelabra.
+
+Ema:<br>
+Oh, my goodness! If that's true... ...then that means there was somebody else present at the scene of the murder!
+
+Phoenix:<br>
+It does, doesn't it? {{Color|#0070C0|(This just might substantiate Ellen's statement about a third person!)}} Ema, could you have this blood analyzed?
+
+Ema:<br>
+Sure thing!
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The bloodstain (after clearing "The candelabra" Talk option; subsequent times)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+About this bloodstain...
+
+Ema:<br>
+What about it?
+
+Phoenix:<br>
+There's something about it that's been bothering me.
+
+Ema:<br>
+Oh, yeah? What's that?
+
+Phoenix:<br>
+Well, there's a {{Color|#E16935|huge bloodstain}} on the crime scene lift, and a {{Color|#E16935|bloodstained candelabra}}... {{Color|green|Now, this is only a guess, but I'm thinking maybe these two bloodstains are from...}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The same source
+}}
+{{NavBox row
+|
+|
+''Leads to:''<br>
+"I'm thinking maybe these two bloodstains are from the same source."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Different sources
+}}
+{{NavBox row
+|
+|
+Phoenix:<br>
+I'm thinking maybe these two bloodstains are from completely different sources.
+
+Ema:<br>
+Yes, that's what I'm thinking, too. So, what about it?
+
+Phoenix:<br>
+{{Color|#0070C0|(Oh, hmm... Being in agreement won't lead us anywhere new... I need to find out more about these bloodstains somehow...)}} Sorry! That's not what I meant to say... 
+
+''Leads to:''<br>
+"I'm thinking maybe these two bloodstains are from the same source."
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+I'm thinking maybe these two bloodstains are from the same source.
+
+Ema:<br>
+Hmm... I guess that IS a possibility.
+
+Phoenix:<br>
+Can we compare the two bloodstains? Would that take a lot of time?
+
+Ema:<br>
+Are you kidding? Don't underestimate the power of science! It'll be done in a jiffy!
+
+-----
+
+Ema:<br>
+And the results are in! That didn't take long, now, did it? Hmm... It seems that the blood from the lift and candelabra are from the same person.
+
+Phoenix:<br>
+Well, the victim was clubbed to death, and there wasn't all that much blood...
+
+Ema:<br>
+But if this isn't Mr. Gloomsbury's blood...
+
+Phoenix:<br>
+Well, this is just a guess, but... ...what if Mr. Gloomsbury stabbed somebody with the candelabra pin? That would explain both the huge bloodstain on the lift and the blood on the candelabra.
+
+Ema:<br>
+Oh, my goodness! If that's true... ...then that means there was somebody else present at the scene of the murder!
+
+Phoenix:<br>
+It does, doesn't it? {{Color|#0070C0|(This just might substantiate Ellen's statement about a third person!)}} Ema, could you have this blood analyzed?
+
+Ema:<br>
+Sure thing!
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Lift Bloodstain
+}}
+{{NavBox row
+|
+|
+Phoenix:<br>
+Ema, about this bloodstain... Doesn't something about it strike you as odd?
+
+Ema:<br>
+What's so odd about the victim's blood?
+
+Phoenix:<br>
+That's not exactly... There's just something about it that bothers me.
+
+Ema:<br>
+Hmm... Now that you mention it... ...I can't say I necessarily disagree with you.
+
+Phoenix:<br>
+{{Color|#0070C0|(Maybe I should talk about this some more with her...)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+''After clearing "The incident" Talk option, correctly clearing "The bloodstain" Talk option, and examining Pegacow lanterns:''
+
+Phoenix:<br>
+Hmm... A mysterious bloodstain on a candelabra with the victim's prints on it... This just might be the thing to back up Ellen's memory of seeing a third person. Next up, the reception hall. It might be worth taking another look around in there.
+
+Ema:<br>
+The reception hall? The forensics team is in there investigating right now.
+
+Phoenix:<br>
+Oh, they are?
+
+Maya:<br>
+Well, we don't have time to just sit around, so let's go check out something else!
+
+Phoenix:<br>
+Good idea. We could go question some people. {{Color|#0070C0|(Especially Sorin. I have quite a few questions for that guy.)}}
+
+Maya:<br>
+Sounds good, Nick!
+
+Ema:<br>
+Off to do some legwork, then?
+
+Phoenix:<br>
+Yup. I thought we'd head to Sorin's house for starters.
+
+Ema:<br>
+He was accompanying the police on their investigation here earlier, but... ...he's probably home by now.
+
+Phoenix:<br>
+Great, thanks. Later, Ema.
+
+-----
+
+''Wright Anything Agency or Mooring Dock''
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Lift Bloodstain
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+To think they fought for their lives here, on what was supposed to be an uplifting day...
+
+Maya:<br>
+Nick! You do realize this a murder case, right?!
+
+Phoenix:<br>
+Huh? D-Did I say something wrong?
+
+Maya:<br>
+What are you thinking, making such an insensitive pun about this {{Color|#E16935|lift}}?!
+
+Phoenix:<br>
+{{Color|#0070C0|(What pun? All I said was that it was supposed to be an {{Color|#E16935|uplifting}} day... Oh. Th-That wasn't supposed to be a pun!)}}
+
+Maya:<br>
+I strongly suggest you don't say anything like that in front of the Sprocket family!
+
+Phoenix:<br>
+Y-Yes, ma'am...
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Candelabra
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+That's quite a fancy candelabra, huh? Maybe I should get a few just like it for the altar in the Channeling Chamber at home.
+
+Phoenix:<br>
+I can't really see these things going well with the vibe of Kurain Village...
+
+Maya:<br>
+But they're perfect! They can even hold the really big candles! And they look so cool, too!
+
+Phoenix:<br>
+{{Color|#0070C0|(That's going to be one eclectic altar once Maya's done redecorating...)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+<center>{{Color|green|September 22<br>Sprocket Manor - Foyer}}</center>
+
+
+Maya:<br>
+I still can't get over how gorgeous Sprocket Manor is!
+
+Phoenix:<br>
+Just don't touch anything.
+
+Maya:<br>
+I--! I wasn't going to!
+
+Phoenix:<br>
+{{Color|#0070C0|(She was DEFINITELY going to...)}}
+
+???:<br>
+I was told I had guests...
+
+Phoenix:<br>
+Thank you for seeing us, Sorin. We know you're busy. We'd like to ask you a few questions about the case, if you wouldn't mind.
+
+Sorin:<br>
+............
+
+Phoenix:<br>
+Um... Sorin?
+
+Sorin:<br>
+You're Ellen's lawyer, right?
+
+Phoenix:<br>
+Huh...? Y-Yes, that's right. {{Color|#0070C0|(Don't tell me he doesn't remember me...?)}}
+
+Sorin:<br>
+...Will Ellen be found guilty?
+
+Phoenix:<br>
+We're doing everything we can to prevent that. That's why we're here, investigating. Will you please tell us what you know?
+
+Sorin:<br>
+............
+
+Phoenix:<br>
+Sorin...?
+
+Sorin:<br>
+.........All right. Fine.
+
+Phoenix:<br>
+{{Color|#0070C0|(What was that pause all about?)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Photos on table
+}}
+
+{{NavBox row
+|
+|
+Man:<br>
+Aha! Come back to hear more about my camera, have you?
+
+Phoenix:<br>
+I-I'm sorry, but I'm afraid I'm really busy right now.
+
+Man:<br>
+Oh. What a shame. Well, if you ever want to talk about cameras, come back and see me anytime.
+
+Phoenix:<br>
+{{Color|#0070C0|(Sounds like even his own family members don't want to listen to him...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Bouquet
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+Hey, Nick! Better watch out, or you'll be cursed by the bouquet of woe.
+
+Phoenix:<br>
+Oh, come on, Maya. Like I'm going to believe an urban legend you just made up.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The cover-up
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+It was you who gave the order for that large-scale cover-up plan, isn't that right?
+
+Sorin:<br>
+What "large-scale cover-up"...?
+
+Maya:<br>
+Don't play dumb with us! You held two wedding receptions in order to try and cover up Mr. Gloomsbury's murder!
+
+Phoenix:<br>
+Ellen thought that, through the power of the Time Keeper you built... ...she traveled back in time.
+
+Sorin:<br>
+Ah... So that's why there were two receptions...
+
+Phoenix:<br>
+{{Color|#0070C0|(Wait, does he seriously not know why the reception was held twice? Looks like I'll have to delve deeper here...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Time travel (appears after "The cover-up")
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+So, the cover-up scheme -- that fake trip through time... ...you're not the one who was behind it all? Pierce Nichody stated in court that you were the one who ordered it to be carried out.
+
+Sorin:<br>
+Pierce said that...? I see. I leave him in charge of everything around me. So whatever he decides is, in essence, my decision, too.
+
+Phoenix:<br>
+So I take it that you didn't know anything about the cover-up? 
+
+Sorin:<br>
+......That's none of your business.
+
+Phoenix:<br>
+But you were in two wedding receptions in a row! And still, you claim to know nothing?
+
+Sorin:<br>
+...I have nothing more to say to you. Please leave.
+
+Phoenix:<br>
+B-But, Sorin...! Ow!
+
+Maya:<br>
+Oh, there's something written on this paper airplane! Let's see... "Go away!"
+
+Phoenix:<br>
+It doesn't get clearer than that, huh... {{Color|#0070C0|(He's looking especially uncooperative, but... ...maybe I can grab his attention somehow. There's still that one piece of evidence I don't know much about... It's worth a try...)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Selena Sprocket Photo
+}}
+
+{{NavBox row
+|
+|
+Sorin:<br>
+Sis...
+
+Phoenix:<br>
+I'm sure your sister would want the truth of this case to be known.
+
+Sorin:<br>
+...How rude. Is intruding on the private lives of others... ...a part of your job as a lawyer?
+
+Phoenix:<br>
+Oh... I, uh... I apologize. {{Color|#0070C0|(I guess showing him the picture of his sister wasn't such a good idea after all.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Candelabra (after clearing "Time travel" Talk option)
+}}
+
+{{NavBox row
+|
+|
+''Leads to:''<br>
+"Sorin, have you ever seen this before?"
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+Sorin, have you ever seen this before?
+
+Sorin:<br>
+Th-That's... That's...!
+
+Phoenix:<br>
+Sorin, what is it?
+
+Sorin:<br>
+N-Nothing...!
+
+Phoenix:<br>
+{{Color|#0070C0|(Why did his whole demeanor change all of a sudden? He's gone pale as a ghost, too...)}}
+
+<nowiki>*</nowiki>thud*
+
+Phoenix:<br>
+S-Sorin!
+
+Maya:<br>
+Nick! Look at his stomach! He's bleeding!
+
+Phoenix:<br>
+S-Somebody, help! Sorin's collapsed!
+
+Maid:<br>
+Master Sorin!
+
+Relative:<br>
+Get him to the hospital! Quickly, now!
+
+-----
+
+Maya:<br>
+Poor Sorin... That must be one serious wound...
+
+Phoenix:<br>
+Hmm...
+
+Maya:<br>
+What is it, Nick?
+
+Phoenix:<br>
+Well, when I showed him the candelabra, his whole demeanor changed... So I was just thinking that maybe his injury is...
+
+Maya:<br>
+Huh? What's this?
+
+Phoenix:<br>
+It's Sorin's notebook. He must've dropped it in the rush to get him to the hospital.
+
+Maya:<br>
+Ooh, his notebook, huh...? I wonder what's written in it. Don't you? Come on! You know you wanna take a peek!
+
+Phoenix:<br>
+{{Color|green|Sorin's notebook... What to do, what to do...?}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Take a peek
+}}
+
+{{NavBox row
+|
+|
+''Leads to:''<br>
+"I feel guilty, snooping around in somebody's personal notebook, but..."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Don't look
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+I really don't think we should...
+
+Maya:<br>
+But it might have some really, really, REALLY important information in it!
+
+Phoenix:<br>
+Yes, that's quite possible, but still... {{Color|#0070C0|(Well, I guess it IS for Ellen's sake, at the end of the day...)}}
+
+''Leads to:''<br>
+"I feel guilty, snooping around in somebody's personal notebook, but..."
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+I feel guilty, snooping around in somebody's personal notebook, but... ...maybe we SHOULD take a little look-see. Whoa! It's filled with big words written in tiny letters! I guess he uses this notebook to write down his invention ideas? ...Huh?
+
+Maya:<br>
+What is it? Did you find something?
+
+Phoenix:<br>
+Hmm... After {{Color|#E16935|March 8th}} of last year, the content of this notebook changes dramatically.
+
+Maya:<br>
+Like how?
+
+Phoenix:<br>
+Well... Ever since that date, Sorin's been writing down every detail of his life. As in EVERY.
+
+Maya:<br>
+Maybe he decided to start keeping a diary?
+
+Phoenix:<br>
+But this is way too detailed to be an ordinary diary.
+
+Maya:<br>
+Hmm... Either he's really compulsive... ...or maybe just plain forgetful.
+
+Phoenix:<br>
+{{Color|#0070C0|(But is it really as simple as that...?)}} I feel like something happened on March 8th that made Sorin change.
+
+Maya:<br>
+Well, why don't you let me take a look at that, and I'll tell you!
+
+Phoenix:<br>
+H-Hey! Maya! Let go or we'll rip it!
+
+Maya:<br>
+Eep! Now look what you did! You dropped it! You should've just let me take a look!
+
+Phoenix:<br>
+{{Color|#0070C0|(How is this MY fault...?)}}
+
+Maya:<br>
+Oh, no! Nick...
+
+Phoenix:<br>
+Ack! It fell into that pool of Sorin's blood! I can't read a thing on these two pages now...
+
+Maya:<br>
+Uh-oh! You're gonna get it now!
+
+Phoenix:<br>
+{{Color|#0070C0|(Ugh... I guess it really is my fault after all...)}} Let's just put it away carefully for now. We can't let anything else happen to it, you hear?
+
+{{Color|#0070C0|Sorin's Notebook added to the Court Record.}}
+
+Maya:<br>
+Huh? Hey look, there's something sticking out of the notebook. It looks like a newspaper article.
+
+Phoenix:<br>
+Let's see... It's about the car accident Sorin's sister died in! It happened on... {{Color|#E16935|March 8th}}... That's the day Sorin's notebook completely changed... Oh, wow!
+
+Maya:<br>
+Wh-What else does it say?!
+
+Phoenix:<br>
+It says the driver at the time of the accident was... Dumas Gloomsbury. It says Sorin was in the car, too, and that he had sustained severe injuries. It's just like Pierce said. Sorin completely changed after the accident.
+
+{{Color|#0070C0|Newspaper Article added to the Court Record.}}
+
+Phoenix:<br>
+So Gloomsbury was driving the car when they got into that accident... That opens up the distinct possibility... 
+
+Maya:<br>
+Of...?
+
+Phoenix:<br>
+Of Sorin holding a grudge against Gloomsbury.
+
+Maya:<br>
+You think Sorin could've...?
+
+Phoenix:<br>
+I don't know. It's not like I have any proof... We should talk to Pierce about this when we return Sorin's notebook to him. ...Though he doesn't seem to be here right now. Maybe he's at the Flying Chapel.
+
+-----
+
+''Wright Anything Agency or Reception Hall''
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Sorin's Notebook
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+Oh, it's the notebook you dropped!
+
+Phoenix:<br>
+The notebook "I" dropped?! It only ended up where it did because you tried to snatch it out of my hands!
+
+Maya:<br>
+Well... maybe I was a TINY bit complicit in it... Look! No one's to blame here, right? It was just an accident! Right?!
+
+Phoenix:<br>
+Oh, I think we both know who's more to blame...
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Newspaper Article
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+This is about the car accident Sorin's sister died in... I bet she would've wanted to see her little brother get married...
+
+Phoenix:<br>
+Yeah... But with the way things are, I don't think she'll be able to rest in peace. So we'll just have to figure out the truth somehow... For her sake, too.
+
+Maya:<br>
+Yeah. Let's not leave a single stone unturned and push on in our investigation!
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+<center>{{Color|green|September 22<br>Sprocket Park - Mooring Dock}}</center>
+
+
+Phoenix:<br>
+I sure hope Pierce is around here somewhere.
+
+???:<br>
+Ah, Mr. Wright and Ms. Fey.
+
+Phoenix:<br>
+Hello, Pierce. We were just looking for you.
+
+Pierce:<br>
+I'm sorry for Master Sorin's sudden departure earlier. You have my sincerest apologies.
+
+Phoenix:<br>
+It was totally understandable, really. But shouldn't you be at his side right now?
+
+Pierce:<br>
+It's fine. The other servants are with him, and I am in constant contact with them. Do not forget to give him his pain medication, and be sure to keep him hydrated. Also, see to it that he is not up and about. He needs complete bed rest.
+
+Phoenix:<br>
+{{Color|#0070C0|(Is this what happens when you're too rich for normal, peasant phones...?)}}
+
+Pierce:<br>
+I must return to Master Sorin now, but... ...did you want something of me?
+
+Phoenix:<br>
+Actually, here's Sorin's notebook. He dropped it when he collapsed. {{Color|#0070C0|(I hope Pierce doesn't notice the bloodstain!)}}
+
+Pierce:<br>
+Oh. Thank you very much for this. I will see to it personally that Master Sorin gets it back.
+
+Phoenix:<br>
+Thank you.
+
+{{Color|green|Sorin's Notebook given to Pierce.}}
+
+Pierce:<br>
+I trust you did not look inside?
+
+Phoenix:<br>
+Oh, of course not! Aha ha!
+
+Pierce:<br>
+Because it is filled with numerous patent-worthy ideas, you see.
+
+Phoenix:<br>
+Look, I know you're busy, but would you mind if I asked you a few questions about the case?
+
+Pierce:<br>
+Well, as I said, I must be getting back to Master Sorin. So if you could make it quick, I would greatly appreciate it.
+
+Phoenix:<br>
+All right. I'll make this as quick as I can.
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The cover-up
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+I'd like to ask you about the cover-up you tried to pull off, if you don't mind.
+
+Pierce:<br>
+I told everything there is to tell in court already. Disposing of anything that may harm the Sprocket family's reputation... ...is simply a part of my job.
+
+Phoenix:<br>
+{{Color|#0070C0|(Sounds like a lovely job description...)}}
+
+Pierce:<br>
+I have nothing more to say on the matter. I will say, I do not think it's wise to spend time on topics that have already been discussed.
+
+Phoenix:<br>
+Right.
+
+''Changes "The cover-up" Talk option to "The accident"''
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The accident
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Pierce, could you tell us more about this accident?
+
+Pierce:<br>
+Where did you find that...? And did I not already tell you about that accident?
+
+Phoenix:<br>
+You did, but you conveniently left out one crucial detail: The fact that Dumas Gloomsbury was driving the car at the time.
+
+Pierce:<br>
+Oh? Did I not mention that? I suppose it simply did not come up then.
+
+Phoenix:<br>
+If Mr. Gloomsbury caused the accident... ...why didn't the Sprocket family fire him? Wouldn't that usually be the natural consequence of such a huge mistake?
+
+Pierce:<br>
+Please do not misunderstand. Gloomsbury stayed on with the family... ...on Master Sorin's request.
+
+Phoenix:<br>
+{{Color|#0070C0|(What...?)}}
+
+Pierce:<br>
+That is the type of person Master Sorin is. Perhaps it was the influence of Miss Selena's kind nature. She was such a sweet person that even in her last moments, she thought of Master Sorin.
+
+Phoenix:<br>
+{{Color|#0070C0|(Not only did Sorin NOT hold a grudge against Gloomsbury, he insisted on keeping him on. Now I REALLY don't understand how that guy's mind works...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Selena's last moments (appears after "The accident")
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+So you were present for Selena Sprocket's last moments...?
+
+Pierce:<br>
+Yes, in my professional capacity... The accident happened on the way to a certain party.
+
+Phoenix:<br>
+And what kind of a party was it?
+
+Pierce:<br>
+It was Miss Selena's engagement party. Gloomsbury's injuries were minor, but Miss Selena's and Master Sorin's were critical. They were brought to the Sprocket family's regular hospital.
+
+Phoenix:<br>
+{{Color|#0070C0|(Wow... To have such a terrible thing happen on what was to be a day of celebration...)}}
+
+Pierce:<br>
+Thanks to the surgeon in charge, Master Sorin pulled through. But Miss Selena... She...
+
+Phoenix:<br>
+............
+
+Pierce:<br>
+The last words Miss Selena said to me were...
+
+-----
+
+<center>"Please help Sorin."</center>
+
+-----
+
+Pierce:<br>
+Ever since then, I have attended Master Sorin and tried to help him in any way I can.
+
+Phoenix:<br>
+I see... Selena's fiancé must have been devastated.
+
+Pierce:<br>
+Indeed. The shock of losing Miss Selena was so great, he quit being a surgeon.
+
+Phoenix:<br>
+He was a surgeon? Wait... So the surgeon who tried to save them both, was he...?
+
+Pierce:<br>
+Yes, he was Miss Selena's fiancé.
+
+Maya:<br>
+What a terrible tragedy...
+
+Phoenix:<br>
+How awful... So where is her fiancé now?
+
+Pierce:<br>
+...Good question. I wonder that sometimes myself.
+
+Phoenix:<br>
+{{Color|#0070C0|(So Selena had a fiancé... I'd like to find out more about him, but I doubt I'll find him any time soon.)}}
+
+Pierce:<br>
+So, are we done here? I'm afraid I must be going.
+
+Phoenix:<br>
+Could you please just tell me... ...a little more about Sorin?
+
+Pierce:<br>
+There is nothing more to tell.
+
+Phoenix:<br>
+{{Color|#0070C0|(I can't seem to get any real answers out of him just by asking him questions. But there IS that piece of evidence I still don't know much about... Maybe he'll be able to tell me something about it.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Selena's last moments (subsequent times)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+So you were present for Selena Sprocket's last moments...?
+
+Pierce:<br>
+Yes, in my professional capacity... The accident happened on the way to a certain party.
+
+Phoenix:<br>
+And what kind of a party was it?
+
+Pierce:<br>
+It was Miss Selena's engagement party. Gloomsbury's injuries were minor, but Miss Selena's and Master Sorin's were critical. They were brought to the Sprocket family's regular hospital.
+
+Phoenix:<br>
+{{Color|#0070C0|(Wow... To have such a terrible thing happen on what was to be a day of celebration...)}}
+
+Pierce:<br>
+Thanks to the surgeon in charge, Master Sorin pulled through. But Miss Selena... She...
+
+Phoenix:<br>
+............
+
+Pierce:<br>
+The last words Miss Selena said to me were...
+
+-----
+
+<center>"Please help Sorin."</center>
+
+-----
+
+Pierce:<br>
+Ever since then, I have attended Master Sorin and tried to help him in any way I can.
+
+Phoenix:<br>
+I see... Selena's fiancé must have been devastated.
+
+Pierce:<br>
+Indeed. The shock of losing Miss Selena was so great, he quit being a surgeon.
+
+Phoenix:<br>
+He was a surgeon? Wait... So the surgeon who tried to save them both, was he...?
+
+Pierce:<br>
+Yes, he was Miss Selena's fiancé.
+
+Maya:<br>
+What a terrible tragedy...
+
+Phoenix:<br>
+How awful... So where is her fiancé now?
+
+Pierce:<br>
+...Good question. I wonder that sometimes myself.
+
+Phoenix:<br>
+{{Color|#0070C0|(So Selena had a fiancé... I'd like to find out more about him, but I doubt I'll find him any time soon.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Pierce's secret (appears after correctly presenting Candelabra)
+}}
+{{NavBox row
+|
+|
+Phoenix:<br>
+Pierce. You're hiding something from me about this candelabra, aren't you?
+
+Pierce:<br>
+It is one of the candelabras from the Flying Chapel, is it not? Is there something special about it?
+
+<center>'''3 PSYCHE-LOCKS'''</center>
+
+
+Phoenix:<br>
+{{Color|#0070C0|(My magatama is definitely reacting. I guess I'll just have to break those Psyche-Locks and find out what he's got to hide!)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Magatama
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:SoJ Take that!.png|260px]]
+
+<center>'''3 PSYCHE-LOCKS'''</center>
+<center>{{Color|#E16935|-- Pierce's Secret --}}</center>
+
+Phoenix:<br>
+Pierce. You're hiding something from me about this candelabra, aren't you?
+
+Pierce:<br>
+It is one of the candelabras from the Flying Chapel, is it not? Is there something special about it?
+
+Phoenix:<br>
+Actually, yes -- there's some blood on it, you see. {{Color|green|I think the blood might belong to this person.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Sorin Sprocket profile
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:SoJ Take that!.png|260px]]
+
+''Leads to:''<br>
+"Sorin has a rather nasty wound on his body, doesn't he?"
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present anyone else
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:SoJ Take that!.png|260px]]
+
+Pierce:<br>
+What does that person have to do with it?
+
+Phoenix:<br>
+{{Color|#0070C0|(Ack! That's not who I meant to name!)}}
+
+Pierce:<br>
+I do not have time for meaningless conversation...
+
+Phoenix:<br>
+I'm sorry! Please give me another chance!
+
+''Leads back to:''<br>
+"I think the blood might belong to this person."
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+Sorin has a rather nasty wound on his body, doesn't he?
+
+Pierce:<br>
+Ngh...
+
+<center>'''1 LOCK BROKEN'''</center>
+
+
+Pierce:<br>
+Yes, Master Sorin is indeed injured.
+
+Phoenix:<br>
+Are any of the other people involved with this case injured?
+
+Pierce:<br>
+N-Not as far as I know...
+
+Phoenix:<br>
+...I see. Then, let me ask you this, Pierce. Do you suppose Sorin could have been more directly involved than you're letting on?
+
+Pierce:<br>
+Wh-What in the world would make you think that...?
+
+Phoenix:<br>
+Oh, I've got my reasons. Mr. Gloomsbury's fingerprints were found on this candelabra's stem. Which leads me to believe that Mr. Gloomsbury stabbed Sorin with it.
+
+Pierce:<br>
+You cannot possibly think Master Sorin is the one responsible for the murder.
+
+Phoenix:<br>
+I don't have any conclusive evidence of that at the moment... ...but I do think he had a motive. {{Color|green|This proves that Sorin had a motive to kill Mr. Gloomsbury.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Newspaper Article
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:SoJ Take that!.png|260px]]
+
+''Leads to:''<br>
+"Even though it was an accident..."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present anything else
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:SoJ Take that!.png|260px]]
+
+Pierce:<br>
+How does that prove that Master Sorin had a motive to commit the murder?
+
+Phoenix:<br>
+Huh? {{Color|#0070C0|(Wrong piece, I guess!)}} Never mind that. I didn't mean it!
+
+Pierce:<br>
+My time is limited, Mr. Wright, so please do hurry.
+
+''Leads back to:''<br>
+"This proves that Sorin had a motive to kill Mr. Gloomsbury."
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+Even though it was an accident... ...Mr. Gloomsbury was the man responsible for taking Sorin's sister away.
+
+<center>'''1 LOCK BROKEN'''</center>
+
+
+Pierce:<br>
+Let us suppose... that Gloomsbury did stab Master Sorin with the candelabra... Can you prove that it had anything to do with this case? He might have been stabbed at some other location, for some other reason...
+
+Phoenix:<br>
+Sorry, but I can prove it WAS related to this case.
+
+Pierce:<br>
+Oh, really?
+
+Phoenix:<br>
+Sorin's stabbing and Mr. Gloomsbury's death are definitely connected.
+
+Pierce:<br>
+Are they now...?
+
+Phoenix:<br>
+{{Color|green|This is the piece of evidence that ties Sorin's injury to Mr. Gloomsbury's murder.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Lift Bloodstain
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:SoJ Take that!.png|260px]]
+
+''Leads to:''<br>
+"A bloodstain was found on the side of the lift that goes between the hold and vista deck."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present anything else
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:SoJ Take that!.png|260px]]
+
+Pierce:<br>
+...I'm not sure what you're trying to tie together with that.
+
+Phoenix:<br>
+{{Color|#0070C0|(Argh! Guess that wasn't it!)}}
+
+Pierce:<br>
+I'll have a servant send you home...
+
+Phoenix:<br>
+No, wait! Please give me another chance.
+
+Pierce:<br>
+Please, Mr. Wright. Do not detain me with nonsense any longer...
+
+''Leads back to:''<br>
+"This is the piece of evidence that ties Sorin's injury to Mr. Gloomsbury's murder."
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+A bloodstain was found on the side of the lift that goes between the hold and vista deck. Its blood matches the blood that's on the candelabra. I obtained the results straight from the police, so I can assure you this information is correct.
+
+Pierce:<br>
+............
+
+Phoenix:<br>
+{{Color|green|This bloodstain on the lift indicates an important fact. It shows us that...}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The murder was in the reception hall
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+The true scene of the murder was in the reception hall.
+
+Pierce:<br>
+............ ............ ............ ............
+
+Phoenix:<br>
+All right, so I kinda just said the first thing that popped into my mind... ...but now that I think about it, I take it back.
+
+Pierce:<br>
+...Twenty-six seconds, Mr. Wright. It took you twenty-six seconds to realize your mistake.
+
+Phoenix:<br>
+Look, just please forget about that one!
+
+Pierce:<br>
+<nowiki>*</nowiki>sigh*
+
+''Leads back to:''<br>
+"This bloodstain on the lift indicates an important fact. It shows us that..."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Sorin was there during the crime
+}}
+
+{{NavBox row
+|
+|
+''Leads to:''<br>
+"Sorin's blood is on the lift, which can only mean one thing."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Gloomsbury wasn't there
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Mr. Gloomsbury wasn't at the crime scene!
+
+Pierce:<br>
+How does the bloodstain on the lift tell you that?
+
+Phoenix:<br>
+Well, er... I guess it really doesn't, does it?
+
+Pierce:<br>
+If you insist on speaking nonsense, I will have to ask you to let me leave.
+
+Phoenix:<br>
+N-No more nonsense this time! I promise!
+
+''Leads back to:''<br>
+"This bloodstain on the lift indicates an important fact. It shows us that..."
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+Sorin's blood is on the lift, which can only mean one thing. He was there, wasn't he? Sorin was at the scene of the crime.
+
+Pierce:<br>
+You are very astute, Mr. Wright. It appears I cannot hide this from you any longer. Very well. I will tell you everything.
+
+<center>'''1 LOCK BROKEN'''</center>
+<center>{{Color|blue|Unlock Successful}}</center>
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Pierce's secret (after breaking Psyche-Locks)
+}}
+
+{{NavBox row
+|
+|
+''Leads to:''<br>
+"Could you tell me about Sorin's injury?"
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Selena Sprocket Photo
+}}
+
+{{NavBox row
+|
+|
+Pierce:<br>
+I hope you will refrain from showing this to Master Sorin. He is still suffering the loss of Miss Selena. 
+
+Phoenix:<br>
+B-But...
+
+Pierce:<br>
+I do not believe rubbing salt in people's wounds is part of a lawyer's job. Or am I mistaken?
+
+Phoenix:<br>
+A-All right. I understand.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Candelabra or Lift Bloodstain (before clearing "Selena's last moments" Talk option)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Do you recognize this, Pierce?
+
+Pierce:<br>
+...It is not really something I care to look at.
+
+Phoenix:<br>
+But it was you and the others who tried to cover things up in the hold, wasn't it?
+
+Pierce:<br>
+I left that entirely to my subordinates, so I really don't know anything about it myself.
+
+Phoenix:<br>
+{{Color|#0070C0|(Pierce was in charge of handling the guests and relatives... ...so he must know a lot more than he's letting on.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Candelabra (after clearing "Selena's last moments" Talk option, before breaking Psyche-Locks)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Pierce. Have you ever seen this candelabra before?
+
+Pierce:<br>
+I-I... No, I don't know anything about it...
+
+<center>'''3 PSYCHE-LOCKS'''</center>
+
+
+Phoenix:<br>
+{{Color|#0070C0|(My magatama reacted! Pierce must be trying to hide something from me. I have to break those Psyche-Locks and find out what!)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Candelabra or Lift Bloodstain (after breaking Psyche-Locks)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Sorin was stabbed by Mr. Gloomsbury, right?
+
+Pierce:<br>
+Yes, it is just as I told you earlier. And then, after he had been stabbed, Master Sorin did make his way to the vista deck... But that was after Gloomsbury had been murdered.
+
+Phoenix:<br>
+{{Color|#0070C0|(Well, it's a fact that Sorin was injured... But now I really don't know what's the truth and what's fiction anymore...)}}
+
+Pierce:<br>
+It matters not if you believe me or not. If this comes up in court, I will say the same thing to prove Master Sorin's innocence.
+
+Phoenix:<br>
+Well, I guess I'll believe you... for now.
+
+Pierce:<br>
+Heh.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Newspaper Article
+}}
+
+{{NavBox row
+|
+|
+Pierce:<br>
+Even now, it is painful to remember the accident. And Master Sorin is not the only one who suffers still. The entire Sprocket family was plunged into deep sorrow. A sorrow they still feel to this day.
+
+Phoenix:<br>
+{{Color|#0070C0|(Now I can understand why Sorin changed so much after the accident...)}}
+
+Pierce:<br>
+That is why I do not want you to bring up the car accident again. I hope you understand.
+
+Phoenix:<br>
+Y-Yes, I understand. {{Color|#0070C0|(So I guess that topic is out...)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+Could you tell me about Sorin's injury?
+
+Pierce:<br>
+...Very well. This is what I heard directly from Master Sorin himself. As you surmised, Master Sorin was stabbed by Gloomsbury on the day of the murder. It happened after the first wedding reception. The happy couple was in the reception hall when, suddenly, Gloomsbury appeared... He attacked Miss Ellen and tried to take her away. Master Sorin went to stop him, and found himself in a struggle with Gloomsbury. That is when Master Sorin was stabbed with the candelabra, he said. Even though Master Sorin was badly injured, he went after Gloomsbury.
+
+Phoenix:<br>
+So Sorin really was at the scene of the murder, wasn't he?
+
+Pierce:<br>
+Yes, that is correct. However, by the time Master Sorin arrived at the scene... ...Gloomsbury had already been murdered.
+
+Phoenix:<br>
+{{Color|#0070C0|(So Pierce is saying that Sorin WAS at the crime scene... ...but that he didn't have anything to do with the murder itself. Hmm...)}} Even still, why did you try to keep such an important piece of information from me?!
+
+Pierce:<br>
+I am very sorry. Master Sorin's injury and Gloomsbury's murder were not directly related... ...so I decided not to mention it, so as not to unnecessarily complicate the investigation. ...Now, then. I am sorry, but I am afraid I really must go now. Please excuse me.
+
+Phoenix:<br>
+Thank you for your time.
+
+Maya:<br>
+Pierce should've just told us everything in the first place and saved us all a lot of time!
+
+Phoenix:<br>
+Yeah... But I guess it isn't that simple for him -- he is the family butler, after all. He sure didn't make our job any easier, though, did he? But at least we learned something new. Sorin was at the scene of the crime!
+
+Maya:<br>
+That's true! One step forward is better than none! So, what next, Nick?
+
+Phoenix:<br>
+Hmm... Let's see. The forensics team might be done investigating the reception hall by now. Let's go check it out.
+
+Maya:<br>
+Sounds like a plan!
+
+-----
+
+''Wright Anything Agency, Foyer, or Hold''
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Any ideas?
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Is it just me, or does Sorin seem kinda suspicious...?
+
+Maya:<br>
+Yeah... I mean, he's so quiet, who knows what he's thinking, right? And that Pierce isn't exactly an open book, either. It seems like they're both hiding something.
+
+Phoenix:<br>
+Yeah, though that could be true of everyone involved in this case, for all we know.
+
+Maya:<br>
+Hey, I know! Let's make a new rule! The next time anybody lies in court, we get to bop them on the head with the judge's gavel!
+
+Phoenix:<br>
+Sounds more like a game of Whack-A-Mole than a trial to me... Still, I wouldn't necessarily say no...
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = What to do
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+What's wrong, Nick?
+
+Phoenix:<br>
+Oh, I was just thinking about how hard it's been to find out the truth this time around...
+
+Maya:<br>
+What are you talking about? When has it EVER been easy to find out the truth in any of our cases? You just do what you always do! Bluff your way through things, and we'll be fine!
+
+Phoenix:<br>
+{{Color|#0070C0|(But that's supposed to be my tactic of last resort...)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+<center>{{Color|green|September 22<br>Flying Chapel - Reception Hall}}</center>
+
+
+Phoenix:<br>
+It looks like the police are done with their investigation in here. I wonder if it's okay for us to take a look around now.
+
+???:<br>
+Oh, hi, Mr. Wright.
+
+Phoenix:<br>
+Hi, Ema. Would it be all right if we investigate in this room now?
+
+Ema:<br>
+Sure. The police are all done, so go for it. Oh, remember that broken lantern? I restored it to perfection! I have to say, it's some of my best work!
+
+Phoenix:<br>
+{{Color|#0070C0|(Sounds like the repair job was a resounding success...)}} Thanks, Ema. We'll take a good look at it, too.
+
+Ema:<br>
+Well, I have to be getting back to the station... Try not to mess up the crime scene if you can help it.
+
+Phoenix:<br>
+We'll be careful.
+
+Ema:<br>
+I'll be seeing you!
+
+Maya:<br>
+Bye, Ema! And thank you!
+
+Phoenix:<br>
+Well, shall we get started?
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = "EXIT" door
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Hey, take a look at that door. I wonder where it goes.
+
+Maya:<br>
+Shall we open it up and see?
+
+Maid:<br>
+Wait! Please don't open that! It's the emergency escape hatch! It leads directly outside! You'll fall to your death!
+
+Phoenix:<br>
+Whew... That was a close one, huh, Maya?
+
+Maya:<br>
+I-I'll say...
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Fog machine below model plane
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+Excuse me. Is the fog machine ready to use now?
+
+Maid:<br>
+No, I'm afraid not. We only put dry ice in it when there's an actual reception.
+
+Maya:<br>
+I see... That's too bad...
+
+Phoenix:<br>
+{{Color|#0070C0|(She still wants to blast me with a cloud of smoke, doesn't she...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Sweetheart area of reception hall
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Windows
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+It's another beautiful day outside, isn't it?
+
+Phoenix:<br>
+Yeah. If only it wasn't the scene of a murder, we could really enjoy it...
+
+Maya:<br>
+True...
+
+Phoenix:<br>
+It must be tough for the maids to have to work on a beautiful day like today.
+
+Maid:<br>
+Oh, we don't mind.
+
+Phoenix:<br>
+Whoa! I didn't think you could hear me way over here!
+
+Maid:<br>
+We don't think of it as simply cleaning. It's more like we're wiping away all of the sadness stuck to this airship...
+
+Phoenix:<br>
+{{Color|#0070C0|(Wow. Talk about devoted...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Sweetheart table
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+Hey! I think that tablecloth is new. They must've changed it since yesterday!
+
+Phoenix:<br>
+Huh? How can you tell?
+
+Maya:<br>
+Because the food stains that were there are now gone!
+
+Phoenix:<br>
+{{Color|#0070C0|(I should've known it's because it's food-related...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Smaller table
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+This is where the murder weapon, the Time Keeper, was displayed. I guess it's in police custody now. ...Huh? What's this? A key?
+
+Maya:<br>
+Let's ask the maid about it.
+
+Phoenix:<br>
+Good idea. She might be able to tell us something. Excuse me. Could I ask you a question?
+
+Maid:<br>
+Oh, of course. What would you like to know?
+
+Phoenix:<br>
+Do you know anything about this key?
+
+Maid:<br>
+It's the key that starts up the Time Keeper.
+
+Phoenix:<br>
+A startup key?
+
+Maid:<br>
+That's right. Oh, the First Startup of Love ceremony was so beautiful! The bride and groom each had a symbol of their love, and when they put them together... Oh, how romantic it was!
+
+{{Color|#0070C0|Key of Love added to the Court Record.}}
+
+Phoenix:<br>
+First Startup of Love ceremony? What exactly did that entail?
+
+Maid:<br>
+Oh, er... It's a ceremony in which the couple activated the Time Keeper together for the first time. I suppose it was kind of like a cake-cutting ceremony.
+
+Phoenix:<br>
+And what are these "symbols of their love" you mentioned?
+
+Maid:<br>
+Well... that's kind of an industry secret, so I can't really say. I'm sorry. I'd better be getting back to my work...
+
+Phoenix:<br>
+{{Color|#0070C0|(Looks like there's an order from above not to talk about it.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Smaller table (subsequent times)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+This is where the murder weapon, the Time Keeper, was displayed. I guess it's in police custody now. ...Huh? What's this? A key?
+
+Maya:<br>
+Let's ask the maid about it.
+
+Phoenix:<br>
+Good idea. She might be able to tell us something. Excuse me. Could I ask you a question?
+
+Maid:<br>
+Oh, of course. What would you like to know?
+
+Phoenix:<br>
+Do you know anything about this key?
+
+Maid:<br>
+It's the key that starts up the Time Keeper.
+
+Phoenix:<br>
+A startup key?
+
+Maid:<br>
+That's right. Oh, the First Startup of Love ceremony was so beautiful! The bride and groom each had a symbol of their love, and when they put them together... Oh, how romantic it was!
+
+Phoenix:<br>
+First Startup of Love ceremony? What exactly did that entail?
+
+Maid:<br>
+Oh, er... It's a ceremony in which the couple activated the Time Keeper together for the first time. I suppose it was kind of like a cake-cutting ceremony.
+
+Phoenix:<br>
+And what are these "symbols of their love" you mentioned?
+
+Maid:<br>
+Well... that's kind of an industry secret, so I can't really say. I'm sorry. I'd better be getting back to my work...
+
+Phoenix:<br>
+{{Color|#0070C0|(Looks like there's an order from above not to talk about it.)}}
+}}
+{{Boxes end}}
+
+''After examining windows, sweetheart table, and smaller table:''
+
+Phoenix:<br>
+I guess we've checked out everything of interest in this area.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Repaired Pegabull lantern
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Here's the broken lantern, all patched up. {{Color|#0070C0|(And I do mean "patched"...)}}
+
+Maya:<br>
+Ema said this was some of her best work, so I know she put a lot of effort into it!
+
+Phoenix:<br>
+It was pretty smashed up. It must've been a lot of work to piece it back together. {{Color|#0070C0|(Well, she gets an A for effort, at any rate...)}} ...Huh? This wheel handle on the back has some blood on it! It looks like somebody gripped it with a bloody hand...
+
+Maya:<br>
+Maybe the blood got there when the killer was putting ol' Doom-n'-Gloom's body inside? Do you see anything else worth noting?
+
+Phoenix:<br>
+Well, there's another one of these lanterns over there... ...so it might be a good idea to really compare the two later.
+
+{{Color|#0070C0|Broken Lantern updated in the Court Record.}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Repaired Pegabull lantern (subsequent times)
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+Ema must've worked really hard on this.
+
+Maid:<br>
+You mean that police lady? She was going at it like a jigsaw puzzle. All "Not this piece" here, "Not that piece" there...
+
+Phoenix:<br>
+It was pretty busted up. I can just imagine what a hard time she had figuring it all out.
+
+Maya:<br>
+She should've asked me to help! I would've loved to restore this thing with her!
+
+Phoenix:<br>
+I think it's best to leave that kind of thing to the police. {{Color|#0070C0|(Besides, who knows what kind of liberties Maya would've taken in the process...?)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Intact Pegabull lantern
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+...N-Nick!
+
+Phoenix:<br>
+What's wrong, Maya?!
+
+Maya:<br>
+......This hasn't moved an inch since the last time we looked at it.
+
+Phoenix:<br>
+{{Color|#0070C0|(It would be pretty creepy if it had...)}} Look, we're in the middle of an important investigation, so try not to shout, okay?
+
+Maya:<br>
+I was just hoping it had changed somehow. You know, so it would be more interesting.
+
+Phoenix:<br>
+The last thing we need is for things to get more "interesting."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Intact Pegabull lantern (after examining repaired Pegabull lantern)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+This is the unbroken Pegabull lantern. And this is the one that Ema restored. I wouldn't say they look exactly the same... More that they're made up of the same parts.
+
+Maya:<br>
+Wait a minute...
+
+Phoenix:<br>
+What is it, Maya?
+
+Maya:<br>
+I think there's something off about this Pegabull.
+
+Phoenix:<br>
+Just about everything about it looks off to me...
+
+Maya:<br>
+I'm not quite sure what it is, but some detail isn't quite right. Show me the restored lantern again.
+
+Phoenix:<br>
+Hey, I know! It's this, right?
+
+Maya:<br>
+What? Where?
+
+Phoenix:<br>
+{{Color|green|The thing about the restored lantern that's off is the...}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Shape of the horns
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+The shape of the horns is different, isn't it? How they're curved, and their size, and stuff?
+
+Maya:<br>
+I don't know... The curve and size seem the same as the unbroken one to me.
+
+Phoenix:<br>
+Yeah, I guess you're right. They're pretty much identical, huh. In that case...
+
+''Leads back to:''<br>
+"The thing about the restored lantern that's off is the..."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Angle of the wings
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+I've got it! The angle of that wing is different. And it's attached all wrong!
+
+Maya:<br>
+Well duh, Nick! I could've told you THAT! I mean there's something more subtle... Something that feels just slightly off. You know what I mean?
+
+Phoenix:<br>
+{{Color|#0070C0|(No, not really... Still, maybe it's...)}}
+
+''Leads back to:''<br>
+"The thing about the restored lantern that's off is the..."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Color of the wheel handle
+}}
+
+{{NavBox row
+|
+|
+''Leads to:''<br>
+"Look. It's the wheel handle. It's a different color altogether."
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+Look. It's the wheel handle. It's a different color altogether. Ema got the inside and outside wheel handles switched around.
+
+Maya:<br>
+Oh, wow! You're right! And there's blood here on this handle -- as if somebody gripped it with a bloody hand.
+
+Phoenix:<br>
+Right. Which means that the blood got on the handle from inside the lantern.
+
+{{Color|#0070C0|Broken Lantern updated in the Court Record.}}
+
+Maya:<br>
+Do you think the blood got there when the killer was putting the body in the lantern?
+
+Phoenix:<br>
+Hmm... It's really hard to say, at this point.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Any ideas?
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+I don't know... I really wonder about that Pierce...
+
+Phoenix:<br>
+Yeah, I know what you mean. He seems to have a lot of power over everybody and everything, doesn't he?
+
+Maya:<br>
+Actually, what I was really wondering about is that shoulder mech of his... I mean, it's pretty amazing how many things that tiny little contraption can do. Ooh! What if that  mech is actually Pierce's true control center, like his brain?
+
+Phoenix:<br>
+Um... Maya...?
+
+Maya:<br>
+And what if, somewhere in Sprocket Manor, he has another shiny, golden body! And then, during emergencies, he can switch bodies and become Super Pierce Nichody!
+
+Phoenix:<br>
+This is what I get for trying to have a serious conversation with a super geek...
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = What to do
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+I bet all Ellen wants is to start her happy new life with Sorin.
+
+Maya:<br>
+Yeah... I bet you're right...
+
+Phoenix:<br>
+But do you think the truth will really set her free...?
+
+Maya:<br>
+All you can do is do your job to the best of your ability! And if we can bring Ellen joy that way, all the better, right?!
+
+Phoenix:<br>
+Maya...
+
+Maya:<br>
+Either way, I think true happiness can only be found in the truth. ...Um, what are you looking at me like that for?
+
+Phoenix:<br>
+I was just thinking about how wise that sounded. Looks like our little Maya is growing up!
+
+Maya:<br>
+Would you knock it off? I'm trying to be serious here!
+
+Phoenix:<br>
+S-Sorry! Sorry!
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Broken Lantern (after examining repaired Pegabull lantern)
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+Ema did a pretty good job fixing this guy up. Is it just me, or does this Pegabull look happy to be whole again? Still...
+
+Phoenix:<br>
+Still...?
+
+Maya:<br>
+If Ema had let me do it, I could've made it ten times cooler! I would've made the wings bigger, given it three horns, and painted it all red. But that's not all!
+
+Phoenix:<br>
+It would've ceased to be a Pegabull waaay before that point, Maya...
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+''After examining "EXIT" door, smaller table, and repaired Pegabull lantern, then examining intact Pegabull lantern:''
+
+Phoenix:<br>
+Whew! Well, I think we've checked out everything relevant to this case.
+
+???:<br>
+What are you two doing here?
+
+Phoenix:<br>
+Wait, what are YOU doing here?! Sorin! Shouldn't you be resting in bed? You're injured!
+
+Sorin:<br>
+How do you know about that?! ...Um, never mind. My notebook... Have you seen my notebook? I can't find it anywhere. My notebook... I need my notebook...
+
+Phoenix:<br>
+{{Color|#0070C0|(What's the matter with him?)}}
+
+Sorin:<br>
+M-My notebook... I need... I have to have... I-I...
+
+???:<br>
+Master Sorin!
+
+Pierce:<br>
+Master Sorin! I told you to stay in bed!
+
+Sorin:<br>
+M-My notebook...!
+
+Pierce:<br>
+Here you go.
+
+Sorin:<br>
+Yes... This is it...!
+
+Phoenix:<br>
+{{Color|#0070C0|(So Sorin gets emotionally unstable without that notebook of his...?)}}
+
+Sorin:<br>
+...Phew.
+
+Phoenix:<br>
+{{Color|#0070C0|(Looks like he's calmed down now.)}} Sorin, do you mind if I talk to you for a minute?
+
+Pierce:<br>
+I cannot allow you to do that. What if his wound were to open up again? He needs to rest.
+
+Phoenix:<br>
+Arngh... I guess you're right...
+
+Pierce:<br>
+Now, if you will excuse us. Master Sorin, let us retire.
+
+Sorin:<br>
+...All right.
+
+Maya:<br>
+There they go.
+
+Phoenix:<br>
+Pierce is right. I guess he really isn't in any condition to be questioned. Well, let's go back to the agency and sort through what we've learned.
+
+-----
+
+''Mooring Dock''
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The incident
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Hey, Larry... I thought you had a book signing?
+
+Larry:<br>
+Yeah, but I snuck off early. I was worried about how your investigation was going!
+
+Phoenix:<br>
+Nobody came to get their book signed, huh?
+
+Larry:<br>
+What kind of a thing is that to say?!
+
+Phoenix:<br>
+Well, how many people showed up, then?
+
+Larry:<br>
+Well, um... Fine! It was four people, if you gotta know! Including the employees...
+
+Phoenix:<br>
+S-Sorry... I shouldn't have asked...
+
+Larry:<br>
+Quit looking at me like I'm some pitiful piglet!
+
+Phoenix:<br>
+Um, why don't you get back to your signing? Another two or three people could show up before the store closes...
+
+Larry:<br>
+They already put away the book signing table and cleaned everything up! I... I don't have anywhere else to go.
+
+Phoenix:<br>
+Gee, Larry... I'm sorry I gave you such a hard time.
+
+Larry:<br>
+I told you to quit looking at me like that!
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Ellen
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+So, have you been to see Ellen?
+
+Larry:<br>
+Nah. Edgey told me to stay away. He said things always get complicated whenever I'm around. Can you believe the guy?
+
+Phoenix:<br>
+{{Color|#0070C0|(Actually, I'd tell Larry the exact same thing if I were Edgeworth.)}}
+
+Larry:<br>
+So... How's the investigation coming along?
+
+Phoenix:<br>
+We've made some progress, but I don't feel like we've gotten to the heart of things yet.
+
+Larry:<br>
+Come on, Nick! You gotta do better than that! Me and Elly's whole future is riding on you!
+
+Phoenix:<br>
+I-I don't think I can take on the heavy responsibility of your future, Larry.
+
+Larry:<br>
+Whaaat? First, Edgey, and now YOU, Nick? Why does everybody gotta be so mean to me?
+
+Phoenix:<br>
+C'mon, Larry! I really don't have time to be standing around shooting the breeze! Why don't you just get back to your book signing, huh?
+
+Larry:<br>
+W-Will you come with me, ol' buddy...?
+
+Phoenix:<br>
+Not a chance!
+
+Larry:<br>
+Ooooooooh...!
+
+Phoenix:<br>
+{{Color|#0070C0|(Enough is enough already, Larry...)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+<center>{{Color|green|September 22<br>Wright Anything Agency}}</center>
+
+
+Phoenix:<br>
+We're back. Anybody here?
+
+Athena:<br>
+Oh, hi, Boss!
+
+Phoenix:<br>
+Athena? I thought you were with Trucy?
+
+Athena:<br>
+Um... I guess you could say that I'm... I-I'm taking a short break! B-But enough about me! What about the investigation! Did you find out anything?
+
+Phoenix:<br>
+Well, turns out that the third person Ellen says she saw at the crime scene... {{Tt|...might have been Sorin Sprocket.|Changed from [...might have be [sic] Sorin Sprocket.] in the original release}}
+
+Athena:<br>
+What? Really? I always thought he seemed suspicious...
+
+Phoenix:<br>
+Thing is, by the time Sorin got to the vista deck... ...the murder had already occurred, apparently.
+
+Athena:<br>
+No way! I don't buy that! Not for a second! It's a cover-up! A cover-up, I tell you!
+
+Phoenix:<br>
+That's... certainly a possibility. And, as a lawyer, it's certainly a possibility I have to pursue, but...
+
+Athena:<br>
+But what? It's your job, right? So pursue the heck out of it! Just do it!
+
+Phoenix:<br>
+Yeah, but... ...is that really what's best for Ellen?
+
+Maya:<br>
+Sorin could be found guilty if the truth comes out tomorrow... But if we don't pursue this possibility, Ellen could be found guilty instead...
+
+Athena:<br>
+Oh, man... Either way, it sure doesn't spell out "happily ever after" for the two of them... So what are you gonna do, Mr. Wright?!
+
+Phoenix:<br>
+I can't let an innocent person get convicted. So I guess all I can really do... is pursue the truth. Even if it ends up devastating Ellen...
+
+Athena:<br>
+What a tough call to make...
+
+Maya:<br>
+S-Still, there's always a chance, right? Maybe something will come up during the trial that will save their marriage!
+
+Phoenix:<br>
+I hope so. I really do... ......Well, Maya, let's go.
+
+Maya:<br>
+Break the news to Ellen, you mean...?
+
+Phoenix:<br>
+Yup.
+
+Athena:<br>
+Mr. Wright! Please take me with you! I bet I could help you counsel Ellen through this piece of bad news!
+
+Phoenix:<br>
+Athena... I appreciate the offer, but don't you have somewhere else to be?
+
+Athena:<br>
+...Do I?
+
+Trucy:<br>
+Athena! What are you doing here?! I've been looking all over for you! Come on, now! Let's get back to practicing!
+
+Athena:<br>
+N-No... Wait...! My body can't take it anymore! B-Boss, you gotta help me!
+
+Phoenix:<br>
+A lawyer always keeps their promises, Athena.
+
+Athena:<br>
+B-But, Boooooss...!
+
+Trucy:<br>
+If you bail on me one more time, Athena, I'm going to use a real blade on you!
+
+Athena:<br>
+Eeeeeeeeeeeeeeeeeeeeeek!
+
+Phoenix:<br>
+{{Color|#0070C0|(Sorry, Athena, but somebody's gotta do it... Better you than me, though... Hang in there, kiddo!)}} Come on, Maya. We'd better get going.
+
+-----
+
+<center>{{Color|green|September 22<br>Detention Center - Visitor's Room}}</center>
+
+
+Phoenix:<br>
+Hello, Ellen.
+
+Ellen:<br>
+How did your investigation go, Mr. Wright?
+
+Phoenix:<br>
+Before I answer that, I need to ask you something. Was Sorin with you when Mr. Gloomsbury attacked you in the reception hall?
+
+Ellen:<br>
+I, uh...... I'm sorry I kept it from you. I was afraid that he'd come under suspicion if I told you. So I kept quiet about it. I'm really sorry...
+
+Phoenix:<br>
+...I see. I thought it was probably something like that. Listen, Ellen... I'm afraid I had to make a very difficult decision based on what I found out...
+
+Ellen:<br>
+...What kind of decision?
+
+Phoenix:<br>
+This is... very hard for me to say, but... The mysterious person you saw at the scene of the crime... was most likely Sorin.
+
+Ellen:<br>
+WHAAAAAAAAAAAAAAAAAAAAT?!
+
+Phoenix:<br>
+In other words, in court tomorrow... ...I'm afraid I'll have to propose the possibility that Sorin is the true culprit.
+
+Ellen:<br>
+No... Sorin is innocent... Nooo...
+
+Phoenix:<br>
+But don't you see? If I don't try to pursue that line of thought, you'll be found guilty!
+
+Ellen:<br>
+No... Nooooo... NOOOOOOOOOOOOOOOOOOOOOOOO!
+
+Phoenix:<br>
+Please, Ellen! Calm down!
+
+Ellen:<br>
+WAAAAAAAAAAAAAAAAAAAAAAAAAAAAAH! Sorin just can't be found guilty! I'd much rather I be found guilty instead!
+
+Maya:<br>
+Ellen! You can't let yourself think like that!
+
+Ellen:<br>
+But..! But...! But...! Nooooooooooooooooooo!
+
+Maya:<br>
+Marriage is for life, right? Do you really think you can run away from the truth and still be truly happy with him?
+
+Ellen:<br>
+WAAAAAAAAAAAAAAAAAAAAAAAAAAAAH! You're not married, so how can you possibly understand?! Sometimes you've just got to do whatever it takes to make things wooooork!
+
+Maya:<br>
+But...! N-Nick, you talk to her...
+
+Phoenix:<br>
+H-Hey! Don't just dump this all on me!
+
+Ellen:<br>
+Mr. Wright! I'm innocent, and Sorin is, too! So, please...! Prove our innocence in coooourt!
+
+Phoenix:<br>
+I... I'll certainly do everything in my power... {{Color|#0070C0|(I just hope she doesn't lose control like this in court tomorrow...)}}
+
+<div style="text-align: right;">To be continued</div>
+
+-----
+-----
+-----
+
+{{NavBox
+|bgcolor = black
+|fgcolor = wheat
+|name    = Nothing to examine during investigation
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Nothing particularly interesting here.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = black
+|fgcolor = wheat
+|name    = Area already examined
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+{{Color|#0070C0|(We've already searched here, but it never hurts to take another look around.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = black
+|fgcolor = wheat
+|name    = Exit Magatama session
+}}
+{{NavBox row
+|
+|
+Phoenix:<br>
+{{Color|#0070C0|(I think I'd better take a step back and gather my thoughts a little more...)}}
+}}
+{{Boxes end}}
+
+[[Category:Transcripts]]
+[[Category:Phoenix Wright: Ace Attorney - Spirit of Justice]]

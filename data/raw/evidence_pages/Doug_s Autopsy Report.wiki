@@ -1,0 +1,15 @@
+{{EvidenceInfo
+|name        = Doug's autopsy report
+|image       = Autopsy report.png
+|description = Date and time of death: 4/9 at 3 PM. Cause of death was a fatal electric shock.
+|type        = Reports
+|obtained    = Received during the preliminary hearing.
+|episode     = ''[[Turnabout Memories]]''
+}}
+'''[[Doug Swallow]]'s [[autopsy report]]''' was a piece of evidence in the [[trial]] of [[Phoenix Wright]] for [[Turnabout Memories|Swallow's murder]].
+
+{{Stub}}
+{{EvidenceNavBoxT&T}}
+[[Category:Evidence]]
+[[Category:Autopsy reports]]
+[[Category:Phoenix Wright: Ace Attorney - Trials and Tribulations]]

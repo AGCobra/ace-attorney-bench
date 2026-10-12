@@ -1,0 +1,20 @@
+{{EvidenceInfo
+|name        = Mia's autopsy report
+|image       = Autopsy report.png
+|description = Time of death: 9/5 at 9:00PM. Cause: single blunt force trauma. Death was instantaneous. <br> ↳ Died from a blow by a blunt object. May have lived for a few minutes after being hit.
+|type        = Reports
+|obtained    = Received from Detective [[Dick Gumshoe]] at [[Fey & Co. Law Offices]]. <br> ↳ Updated version received from [[Miles Edgeworth]] in [[Courtroom No. 1]].
+|episode     = ''[[Turnabout Sisters]]''
+}}
+'''[[Mia Fey]]'s [[autopsy report]]''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into the [[Turnabout Sisters|murder]] of defense attorney Mia Fey, for which her sister [[Maya Fey|Maya]] was put on [[trial]].
+
+==Role in murder investigation==
+:''Main article: [[Turnabout Sisters]]''
+When Wright asked Detective [[Dick Gumshoe]] for Mia's autopsy report, he was given an outdated version, which stated that she had died instantaneously after being hit by [[The Thinker]]. During Maya's trial, Wright presented the report to contradict Gumshoe's claim that Mia had written Maya's name on the [[receipt]] before dying. However, Prosecutor [[Miles Edgeworth]] surprised the attorney by revealing that there was a new version of the autopsy report. It stated that there was a chance that Mia had lived for a few minutes, allowing for the possibility of Gumshoe's claim.
+
+The next day, Wright was himself put on trial for the murder. During [[Redd White]]'s testimony, Wright presented the autopsy report in order to contradict his claim that the killer had struck Fey twice.
+
+{{EvidenceNavBoxPW}}
+[[Category:Evidence]]
+[[Category:Autopsy reports]]
+[[Category:Phoenix Wright: Ace Attorney]]

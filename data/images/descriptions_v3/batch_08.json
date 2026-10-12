@@ -1,0 +1,56 @@
+{
+ "Dead Puhray.png": {
+  "tiles_read": {
+   "r1c1.png": "",
+   "r1c2.png": "",
+   "r1c3.png": "",
+   "r1c4.png": "",
+   "r1c5.png": "",
+   "r2c1.png": "",
+   "r2c2.png": "",
+   "r2c3.png": "",
+   "r2c4.png": "",
+   "r2c5.png": "",
+   "r3c1.png": "",
+   "r3c2.png": "",
+   "r3c3.png": "",
+   "r3c4.png": "",
+   "r3c5.png": ""
+  },
+  "candidates_checked": {},
+  "use": "Dead Puhray.png",
+  "use_tiles_read": {},
+  "kind": "photo",
+  "description": "A white-bordered photo on a black background shows a large, bald, gray-bearded man slumped face-down on a green carpet, kneeling with his rear raised and his forehead on the floor. He is barefoot and wears a loose orange garment tied with a purple sash, with a long red-orange scarf draped over his back and shoulders and trailing onto the floor on both sides; his sleeves have dark red cuffs. A pink peach-shaped mark is on the top of his bald head. An ornate gold-and-silver handled object with a red-and-yellow flame-like collar and a black bird's-head tip (with a curved beak and red crest) protrudes from his upper back near the base of his neck, where a patch of blood stains the garment and runs down onto his head. His left hand rests flat on the carpet in front of him and his right hand is tucked near his face. The green carpet has darker green inset rectangular and circular patterns and gold curving lines; at the top and right edges is a purple, pink and light blue geometric fret-pattern border. No text is visible.",
+  "legibility": "no text",
+  "unreadable": "",
+  "lyrics": false
+ },
+ "Buff research notes.png": {
+  "tiles_read": {
+   "r1c1.png": "Mitamal\na n\nfrom",
+   "r1c2.png": "of\nns\neri",
+   "r1c3.png": "of\nns\neriod.\nWhen dragon\nThe founder o\nWhen the butte",
+   "r1c4.png": "agon and tiger battle\nder offers divine protec\nutterfly emb",
+   "r1c5.png": "e\notection",
+   "r2c1.png": "Mitamah m\nKhura'in f",
+   "r2c2.png": "ace\ndo\nah motif from\nn founding period",
+   "r2c3.png": "ace.\ndo\nd\nWhen the butte\nThe favor of th\nOffer thy prayer\nOnly then shall t\nDescending upon u",
+   "r2c4.png": "utterfly embraces the m\nf the orb is bestowed\nayers as fervent as fire\nall the Holy Mother ret\non us in all her",
+   "r2c5.png": "he mitamah\ned\nfire\nreturn",
+   "r3c1.png": "",
+   "r3c2.png": "",
+   "r3c3.png": "Descending upon u\nThe founder bestow\nThe \"riddle\" →\nturns and bes",
+   "r3c4.png": "on us in all her glory\nstows the greatest pow\nknown\n→ the founder\nbestows spiritual\nconnection?",
+   "r3c5.png": "ry\npower\nn\nal\nn?"
+  },
+  "candidates_checked": {},
+  "use": "Buff research notes.png",
+  "use_tiles_read": {},
+  "kind": "document",
+  "description": "Left page (partly covered by a photo; handwritten fragments): \"Mitamah\" [cut off/partly hidden] \"a n\" ... \"from\" ... \"of\" ... \"ns\" ... \"eriod.\" ... \"ace.\" ... \"do\"\n\nPhoto (paper-clipped to the left page) shows the upper part of an ornate hexagonal brass-colored stand with lotus-like knob on top and green geometric motifs on its panels, set on a magenta surface; one panel's motif is circled in red with a red arrow pointing to it from a yellow sticky note reading:\n\"Mitamah motif from\nKhura'in founding period\"\n\nTyped paper taped onto the right page:\n\"When dragon and tiger battle\nThe founder offers divine protection\n\nWhen the butterfly embraces the mitamah\nThe favor of the orb is bestowed\n\nOffer thy prayers as fervent as fire\nOnly then shall the Holy Mother return\n\nDescending upon us in all her glory\nThe founder bestows the greatest power\nknown\"\n\nHandwritten below on the right page (bottom lines cut off by image edge):\n\"The \"riddle\" → the founder\n[cut off]turns and bestows spiritual\n[cut off] connection?\"\n\nAn open notebook with colored tab markers (pink, yellow, red, white/yellow, teal) on a gray background; a large black zigzag mark is drawn on the left page below the photo.",
+  "legibility": "partial",
+  "unreadable": "Handwritten text on the left page is mostly hidden behind the photo; the bottom handwritten lines are cut off by the image's lower edge (\"...turns and bestows spiritual ... connection?\" partially visible, the words before \"connection?\" are cut off).",
+  "lyrics": false
+ }
+}

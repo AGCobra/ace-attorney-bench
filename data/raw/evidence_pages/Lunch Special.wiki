@@ -1,0 +1,14 @@
+{{EvidenceInfo
+|name        = Lunch special
+|image       = Lunch Special.png
+|description = [[Trés Bien]] lunch special. Costs 20 dollars despite how unbelievably bad it tastes.
+|type        = Other
+|obtained    = Obtained at [[Trés Bien]].
+|episode     = ''[[Recipe for Turnabout]]''
+}}
+The '''lunch special''' from [[Trés Bien]] was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Recipe for Turnabout|the murder]] of [[Glen Elg]]. It was labeled as "disgusting" from numerous characters, despite being $20. It consists of a lobster, shrimp, and a garnish. Wright used this to make [[Victor Kudo]] admit he was at the restaurant to look at the waitress and not the food.
+
+{{Stub}}
+{{EvidenceNavBoxT&T}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Trials and Tribulations]]

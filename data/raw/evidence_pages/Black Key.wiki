@@ -1,0 +1,20 @@
+{{EvidenceInfo
+|name        = Black key
+|image       = Black Key.png
+|description = An old steel key. A green jewel is set in the center of the key's grip.
+|type        = Evidence
+|obtained    = Received from [[Pearl Fey]].
+|episode     = ''[[Reunion, and Turnabout]]''
+}}
+A '''black key''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Reunion, and Turnabout|the murder]] of [[Turner Grey]]. The key itself was for the door to the [[Channeling Chamber]] in [[Kurain Village]]'s [[Fey Manor]].
+
+==A locked room mystery==
+{{Main article|Reunion, and Turnabout}}
+[[Maya Fey]] used the key to lock the Channeling Chamber with her and [[Turner Grey]] inside. Unbeknownst to them, [[Mimi Miney]] was hiding in the chamber as part of a plot by Maya's aunt [[Morgan Fey|Morgan]] to kill Grey and frame Maya. After Maya was drugged, Grey was [[Knife (Reunion, and Turnabout)|stabbed]] and then [[Pistol (Reunion, and Turnabout)|shot]] to death. [[Phoenix Wright]] and [[Lotta Hart]], who were outside the room at the time, heard the gunshot and broke down the door to find Miney dressed identically to Maya, although Morgan directed them to call the police before they could do any detailed investigation. This allowed the co-conspirators Morgan and Miney to hide the key inside Miney's robes and burn them in [[Winding Way|a nearby incinerator]], leading to [[Pearl Fey]] later discovering the intact key.
+
+During the first day of Maya's [[trial]] for Grey's murder, Wright presented the key in an attempt to argue that Maya had left the chamber before Grey was killed. He argued that it wasn't on her when she was found after the murder. This convinced the [[judge]] to extend the trial for another day.
+
+{{EvidenceNavBoxJFA}}
+
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Justice for All]]

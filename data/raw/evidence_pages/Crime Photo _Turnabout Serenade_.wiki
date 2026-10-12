@@ -1,0 +1,16 @@
+{{EvidenceInfo
+|name        = Crime photo
+|image       = LeTouse murder photo.png
+|description = [[Romein LeTouse|Victim]] shot in shoulder in [[Lamiroir]]'s [[Lamiroir's dressing room|room]]. Click [[Media:Romein's message.png|here]] for details.
+|type        = Photographs
+|obtained    = Submitted as evidence by [[Klavier Gavin|Prosecutor Gavin]].
+|episode     = ''[[Turnabout Serenade]]''
+}}
+A '''photograph of the [[crime scene]]''' was a piece of evidence in [[Apollo Justice]]'s [[investigation]] into [[Turnabout Serenade|the murder]] of [[Romein LeTouse]].
+
+== A photo of a murder ==
+The picture shows LeTouse's dead body as it was found. The wound in his shoulder from the [[Revolver (Turnabout Serenade)|revolver]] he was shot with is visible. His left hand is closed in a fist, inside of which [[Klavier Gavin|Klavier Gavin's]] [[Key Ring]] was found. By his right hand, some smeared bloody writing is found. [[Luminol]] testing would later reveal that he had written his [[Interpol]] ID Number with his blood, which was rubbed out by [[Daryan Crescend|the killer]].
+{{stub}}
+{{EvidenceNavBoxAJ}}
+[[Category:Evidence]]
+[[Category:Apollo Justice: Ace Attorney]]

@@ -1,0 +1,12 @@
+{{EvidenceInfo
+|name        = Orca pool diagram
+|image       = Orca Pool Diagram.png
+|description = A cross-section view of the 1st- and 2nd-floor sections of the [[orca pool]]. The pool is about 65 feet deep. <br> ↳ A cross-section view of the 1st- and 2nd-floor sections of the orca pool. [[Pearl Fey|Pearls]] apparently entered the staff corridor. <br> ↳ It also has information about the area around the orca pool on the first and second floor. The pool is about 65 feet deep.
+|episode     = ''[[Turnabout Reclaimed]]''
+}}
+A '''diagram of the [[orca pool]]''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Turnabout Reclaimed|the murder]] of [[Jack Shipley]].
+
+{{Stub}}
+{{EvidenceNavBoxDD}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Dual Destinies]]

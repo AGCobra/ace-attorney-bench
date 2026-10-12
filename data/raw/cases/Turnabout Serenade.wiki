@@ -1,0 +1,136 @@
+{{Case Tab|Turnabout Serenade}}
+{{CaseData
+|theme      = aj
+|image      = Turnabout Serenade.png
+|release    = ''[[Apollo Justice: Ace Attorney]]'' release
+|japanese   = ''逆転のセレナード'' (''Gyakuten no Serenādo''; lit. "''Serenade of the Turnabout''")
+|french     = ''Volte-face et Sérénade'' (lit. "''Turnabout and Serenade''")
+|german     = ''Der Serenaden Wandel'' (lit. "''The Serenade Change''")
+|spanish    = ''El caso de la serenata'' (lit. "''The Case of the Serenade''")
+|italian    = ''Il canto della sirena'' (lit. "''The Song of the Siren''")
+|korean     = ''역전의 세레나데'' (''Yeogjeon-ui Serenade''; lit. "''Serenade of the Turnabout''")
+|type       = * Violent death
+* Assault
+|date       = July 7-10, 2026
+|time       = July 7, 2026 (violent death)
+* Time of shooting: 8:25-9:05 p.m.
+* Time of death: approximately 9:30 p.m.
+July 9, 2026 (assault)
+* Between 2:12 and 4:46 p.m.
+|victim     = * [[Romein LeTouse]] (violent death)
+* [[Lamiroir]] (assault)
+|cause      = .45 caliber handgun's bullet into the left shoulder (violent death)
+|chars      = [[Valant Gramarye]] <br> [[Phoenix Wright]]
+|locations  = '''[[Sunshine Coliseum]]''':
+{{Sunshine Coliseum}}
+
+[[Wright Anything Agency]] <br> [[Visitor's room]] <br> [[Prosecutor Gavin's office]] <br> [[Hickfield Clinic]] <br> [[Defendant Lobby No. 2]]
+|evidence   = {{EvidenceAJ3}}
+|summaries  = * [[Investigation (July 7, 2026)]]
+* [[Trial (July 9, 2026)]]
+* [[Investigation (July 9, 2026)]]
+* [[Trial (July 10, 2026)]]
+|index      = 17
+}}
+{{quote|Phoenix Wright|Every man has an igniter inside him.}}
+
+'''''Episode 3: Turnabout Serenade''''' is the third and penultimate episode in the video game ''[[Apollo Justice: Ace Attorney]]''. The [[Borginia]]n duo [[Lamiroir]] and [[Machi Tobaye]] are invited by the [[Gavinners]] to guest perform in their "Guilty as Charged" Tour. However, the concert comes to a shocking conclusion when Lamiroir's manager, [[Romein LeTouse]], is murdered in a series of events that seem to mimic the lyrics to the song "[[The Guitar's Serenade]]". [[Apollo Justice]] is subsequently hired to go to court for Tobaye in a highly publicized [[trial]], with [[Phoenix Wright]] busy on his own mission. Justice uncovers a darker international plot behind the scenes, but although it becomes plain who the real culprit is, he will require more than the evidence on hand to secure his case under the current court system.
+
+==Intro==
+The intro depicts the Gavinners concert in the first of three acts. There are silhouetted close-ups of [[Klavier Gavin]] and [[Daryan Crescend|another band member]]. Klavier Gavin then announces that there will be a special guest for the next act, and that there will be a 20-minute intermission.
+
+==Acts and chapters==
+{| class="wikitable"
+!Screenshot
+!Act
+!Chapters
+! Event(s) covered
+|-
+|[[File:RIP guitar.png|180px]]
+|"Investigation - Day 1"
+|
+*"Investigation - Day 1"
+* "A Backstage Murder"
+*"The Body Vanishes"
+| [[Investigation (July 7, 2026)]]
+|-
+|[[File:Through the Looking Glass.png|180px]]
+| "Trial - Day 1"
+|
+*"Trial - Day 1"
+*"Cross-Examining Ema"
+*"Cross-Examining Lamiroir"
+*"The Missing Body"
+*"Lamiroir's Secret"
+|
+[[Trial (July 9, 2026)]] 
+|-
+|[[File:In the case.png|180px]]
+|"Investigation - Day 2"
+|
+*"Investigation - Day 2"
+*"The Legwork Begins"
+*"A Mysterious Replica" 
+| [[Investigation (July 9, 2026)]]
+|-
+|[[File:Lamiroir in the vents.png|180px]]
+|"Trial - Day 2"
+|
+*"Trial - Day 2"
+* "What I Heard"
+*"Above the Ceiling"
+*"The Big Illusion"
+*"The Trial Resumes"
+*"The Final Cross-Examination"
+*"An International Conspiracy"
+*"Post-Trial Wrap-Up"
+|[[Trial (July 10, 2026)]]
+|}
+
+==Timeline==
+{{sub-timeline}}
+
+==References to popular culture==
+*When Gavin's guitar catches fire, the audience believes it to be an intentional part of the show. This is similar to [[wikipedia:Jimi Hendrix|Jimi Hendrix's]] performance at the [[wikipedia:Monterey International Pop Festival|Monterey International Pop Festival]], at the end of which he lit his guitar on fire and smashed it on the floor. This iconic event has been referenced in several other media, and Gavin's guitar catching fire may be yet another of these callbacks.
+*During a conversation in the early part of the investigation, Justice and Gavin have the following exchange: "Nobody told me there would days like these" "Strange days, indeed". "Nobody told me there would days like these. Strange days indeed" are lines in the chorus of the [[wikipedia:John Lennon|John Lennon]] song "[[wikipedia: Nobody Told Me|Nobody Told Me]]".
+*There are several references to the band [[wikipedia:The Police|The Police]] when investigating the [[Gavinners's dressing room]]. If a poster of a policeman is examined, Trucy wonders if the band are trying to "trick kids into thinking the police are some kind of band". Justice thinks "that's just silly. Who'd name a band the "police"?" Also in the dressing room, if the red light on the wall is examined, Trucy thinks that it would "be cooler if they turned that red light on". Justice, on the other hand, says that "They don't have to turn on the red light", which is a reference to The Police song [[wikipedia:Roxanne (song)|Roxanne]]. Also, when Trucy tells Apollo that the members of the Gavinners are all connected to the police, Apollo responds, "The Police?" (capitalised, indicating a name), then Trucy clarifies that she means the "real police".
+**Also in the dressing room, there is a guitar which depicts the [[Blue Badger]] mascot crying, a possible reference to the [https://en.wikipedia.org/wiki/The_Beatles Beatles] song "[https://en.wikipedia.org/wiki/While_My_Guitar_Gently_Weeps While My Guitar Gently Weeps]".
+* Before the second trial, when Valant Gramarye enters the courthouse using the front door, Justice comments that he's entering just like a regular muggle. This is a reference to the [[wikipedia:Harry Potter|''Harry Potter'' fantasy novels]], which are set at a school for magic, with non-magic users (i.e., the general public) being referred to as "muggles". 
+**This reference has been removed from the ''[[Apollo Justice: Ace Attorney Trilogy]]''.
+*During the second day of investigation, Trucy mentions Lamiroir as having "elephant ears", to which Justice replies: "Somehow I don't think it means what you think it means." Furthermore during the second day of the trial, Justice says: "That's the only logical explanation", referring to the position where Lamiroir was when she witnessed the crime. Gavin responds by saying: ""Logical"? I do not think this word means what you think it means, Herr Forehead!" These are references to a similar line said by the character Inigo Montoya to Vizzini (Vizzini: "HE DIDN'T FALL? INCONCEIVABLE." Inigo Montoya: "You keep using that word. I do not think it means what you think it means.") in the 1987 American romantic comedy adventure film ''[[wikipedia:The Princess Bride (film)|The Princess Bride]]''.
+* Examining the bouquet in Lamiroir's dressing room on the second day of investigation leads to Apollo suggesting the idea of a "magnolia made out of steel". This alludes to the 1989 American comedy-drama film ''[[wikipedia:Steel Magnolias|Steel Magnolias]]''.
+*Examining the right most poster on the wall in Lamiroir's dressing room reveals that it is an advertisement for an upcoming production called "Case Closed", which Apollo says he wouldn't mind seeing. This could be a reference to the murder mystery manga and anime series, ''[[Wikipedia:Case Closed|Case Closed]]'' (also known as ''Detective Conan'').
+*If the silk hat in the Wright Anything Agency is examined, Trucy will say "Of course! My hat's like a little universe! Bigger on the inside than on the outside!" after which Justice will reply with "Hmm... That reminds me of a sci-fi show I used to watch." This is a reference to the sci-fi show ''[[Wikipedia:Doctor Who|Doctor Who]]'', in which the main protagonist, The Doctor, travels in space and time in his TARDIS, which is bigger on the inside than it is on the outside.
+*Before going to the Gavinners' dressing room to find Lamiroir and after Valant Gramarye disappears again, Apollo thinks, "Curiouser and curiouser..." This could be a reference to Alice in Wonderland, in which Alice says the same thing.
+
+==Typos and mistakes==
+*When Justice asks Lamiroir if she is the siren that LeTouse spoke of before he died, she says, “That is the meaning of my name '''is '''Borginese, yes.” instead of “That is the meaning of my name '''in''' Borginese, yes.”
+*During Justice's investigation on the second day, Klavier Gavin, while in his office, says "...'''Too''' tell the truth, I'm not even sure what it is" instead of "...'''To''' tell the truth, I'm not even sure what it is".
+*When Klavier reveals that Machi could actually see and the bullet holes were indeed caused by kickback, his nameplate reads “Kristoph” instead of his real name.
+
+== Notes==
+[[File:Revolver.png|thumb|right|100px|The revolver.]] 
+*The 45-caliber revolver used as the murder weapon appears to be based off the real-world [[wikipedia:Smith & Wesson Model 29|Smith &amp; Wesson Model 29]].
+*Outside [[Sunshine Coliseum]] there is a figure that appears to be a man wearing orange and having a picnic with what appears to be a woman. This could conceivably be Phoenix Wright's childhood friend [[Larry Butz]] (considering his attire and his presence with a woman), although the figure is too far away to say for certain and it may just be a subtle nod by the developers. A [[Turnabout Succession|few months later]], another figure can be seen outside the Coliseum wearing pink and painting, which may also be Butz (as "[[Bridge to the Turnabout|Laurice Deauxnim]]") but, once again, he is too far away to say for certain.
+*This is one of only three cases in the series to date to have a child suspect (the others being ''[[Turnabout for the Ages]]'' and ''[[The Foreign Turnabout]]''). While Athena Cykes and Miles Edgeworth were also children when the [[UR-1 Incident]] and [[DL-6 Incident]] respectively occurred, they weren't tried for that case until they were older.
+* Of the five victims in ''[[Apollo Justice: Ace Attorney]]'', [[Romein LeTouse]] is the only one who did not partake in any known immoral activities: [[Zak Gramarye|Shadi Smith]] staged evidence that would have implicated Phoenix as a cheat (artificially destroying his reputation); [[Pal Meraktis]] was a mob doctor who hid the fact that the bullet in [[Wocky Kitaki|his patient]] was still there; [[Drew Misham]] was a dealer in forged art; and [[Magnifi Gramarye]] blackmailed both of his pupils with a death that hadn't actually happened.
+*Before Crescend takes the stand, Gavin states that he was the first detective he ever worked with, despite the fact that [[Dick Gumshoe]] was in charge of the initial investigation for [[Turnabout Succession|his first trial]]. Although seemingly a contradiction, Prosecutor [[Miles Edgeworth]] has been shown, with the assistance of detectives, investigating and solving cases that he did not end up actually prosecuting for (e.g., ''[[Turnabout Reminiscence]]'' and ''[[Turnabout Ablaze]]'').
+
+== Other languages==
+
+*Brazilian Portuguese ([https://jacutemsabao.bitbucket.io/ fan-translation]) - ''Serenata da Reviravolta'' (lit. "''Turnabout Serenade''")
+
+==Gallery==
+<gallery>
+AJPoster4.png|Episode Poster<br>''[[Apollo Justice: Ace Attorney HD]]''
+</gallery>
+
+{{episodes}}
+
+[[de:Der Serenaden-Wandel]]
+[[es:El caso de la serenata]]
+[[ru:Серенада поворота]]
+
+[[Category:Cases]]
+[[Category:Game episodes]]
+[[Category:Apollo Justice: Ace Attorney]]

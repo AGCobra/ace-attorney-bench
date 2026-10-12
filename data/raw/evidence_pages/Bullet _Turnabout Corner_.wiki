@@ -1,0 +1,23 @@
+:''This article is about the piece of evidence in ''[[Turnabout Corner]]''. For other pieces of evidence with the same name, see [[Bullet (disambiguation)]].''
+{{EvidenceInfo
+|name        = Bullet
+|image       = Squished bullet.png
+|description = Found in the [[Meraktis Clinic]] safe. Squished from impact with the back of the safe.
+|type        = Evidence
+|obtained    = Retrieved from [[Meraktis Clinic]] - [[Office (Meraktis Clinic)|Office]].
+|episode     = ''[[Turnabout Corner]]''
+}}
+A '''bullet''' was a piece of evidence in [[Apollo Justice]]'s [[investigation]] into [[Turnabout Corner|the murder]] of [[Pal Meraktis]].
+
+== Pal Meraktis' murder ==
+''Main article: [[Turnabout Corner]]''
+
+This bullet came from a [[Pistol (Turnabout Corner)|gun]] that [[Alita Tiala]] used against [[Pal Meraktis]] to get [[Wocky's Chart]]. Meraktis opened the safe, but then attacked Tiala, causing her to fire one bullet into the safe.
+
+Two days later, the bullet was found by [[Apollo Justice]] in a safe in the Meraktis Clinic. [[Trucy Wright]] loosened it so they could take it along as evidence. 
+
+The following day, Justice presented the bullet in court. He proved that it came from the same gun used to kill Meraktis at [[People Park]], revealing what had happened at the clinic.
+{{Stub}}
+{{EvidenceNavBoxAJ}}
+[[Category:Evidence]]
+[[Category:Apollo Justice: Ace Attorney]]

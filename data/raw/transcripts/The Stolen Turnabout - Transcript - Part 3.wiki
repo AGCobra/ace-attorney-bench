@@ -1,0 +1,6711 @@
+{{Case Tab|The Stolen Turnabout}}
+[[File:AA3Case2.png|thumb|200px|center]]
+{{Transcript Tab|The Stolen Turnabout}}
+
+<center>{{Color|green|October 13, 3:02 PM<br>Wright & Co. Law Offices}}</center>
+
+
+Maya:<br>
+You know, I'm glad we found the urn and all, but poor Mr. DeLite got arrested again.
+
+Phoenix:<br>
+Well, supposedly, Mr. DeLite was in the CEO's office when the murder occurred.
+
+Maya:<br>
+No way, Jose! I don't buy it!
+
+Pearl:<br>
+But the one who proved that Mr. DeLite was there... {{tt|...was Mr. Nick himself... ...At least, from what I can understand.|Changed from [It was Mr. Nick himself... ...At least, from what I can understand.] in the original release}}
+
+Maya:<br>
+Looks like you did too good of a job this time, Nick.
+
+Phoenix:<br>
+Um, ah... well, how about we get started looking into the KB Security murder?
+
+Pearl:<br>
+I think I'm going to head back to Kurain Village for a little while, if that's alright.
+
+Maya:<br>
+Sure. But why?
+
+Pearl:<br>
+I'm going to bring the Sacred Urn back and have some people take a look at it!
+
+Maya:<br>
+Oh, that's a good idea! I think I'll go with--
+
+Pearl:<br>
+No! Mystic Maya! You should stay here! I want you to spend some special quality time together, full of love and happiness!
+
+Phoenix:<br>
+{{Color|#0070C0|(...Maybe Pearls is so caught up in her fantasy she forgot there's a murder to solve.)}}
+
+{{Color|#0070C0|Sacred Urn given to Pearls.}}
+
+Pearl:<br>
+Now remember! No fighting, OK?
+
+Phoenix:<br>
+...She's gone.
+
+Maya:<br>
+OK, Nick! Time to get doing on this murder investigation!
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = What to do
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+So, what do we do now?
+
+Maya:<br>
+Isn't it obvious!? We should get out there and investigate the murder!
+
+Phoenix:<br>
+Well first, we need to find out exactly where KB Security is located.
+
+Maya:<br>
+...Hey! Why don't we ask Ms. DeLite! She should know! Besides, I want to ask her some stuff about motorcycles!
+
+Phoenix:<br>
+Motorcycles...? You're not thinking of getting one, are you?
+
+Maya:<br>
+I'm not the same little Maya who used to be happy with her dinky little bike, Nicky boy.
+
+Phoenix:<br>
+<nowiki>*</nowiki>sigh*... Speaking of asking around, I've got a few questions of my own for Mr. DeLite...
+
+Maya:<br>
+OK, well, let's make sure to go to the detention center, too!
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Sacred Urn
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+You must be relieved we got the Sacred Urn back, huh?
+
+Maya:<br>
+You bet! ...But there's something a little different about it.
+
+Phoenix:<br>
+...?
+
+Maya:<br>
+Don't "...?" at me! It's pretty obvious, isn't it? I mean, take a look at this. It clearly says, "{{Color|#E16935|I AM}}" on the urn in the poster. But the urn we got back says, "{{Color|#E16935|AMI}}", like it always used to.
+
+Phoenix:<br>
+Oh yeah... You're right.
+
+Maya:<br>
+Plus, the vase has pink splotches on it now... ...I'm sure they wasn't there before!
+
+Phoenix:<br>
+{{Color|#0070C0|(Maya doesn't know, but {{Color|#E16935|1 year ago}}... when the urn was broken... ...the repairer accidentally turned Mystic {{Color|#E16935|Ami}}'s name into "{{Color|#E16935|I AM}}". And that repairer was one mechanically unskilled little Pearls. But still... I don't remember ever seeing pink splotches on it.)}}
+
+Maya:<br>
+Is it possible that urn is a fake?
+
+Phoenix:<br>
+I'm sure Pearls'll find out about that once she gets back to Kurain Village.
+
+Maya:<br>
+Yeah, I suppose...
+
+Phoenix:<br>
+{{Color|#0070C0|(Now that I think about it... Maya hasn't been back to Kurain Village in a long time...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Kurain Village (appears after "Sacred Urn")
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+So... I guess people still go to Kurain Village to do their training, right?
+
+Maya:<br>
+Yup. If you want to become a spirit medium, you need to undergo severe training.
+
+Phoenix:<br>
+So why haven't you been training lately, Maya?
+
+Maya:<br>
+Well... Lately I've been thinking of heading to a channeling dojo to do just that.
+
+Phoenix:<br>
+A "channeling dojo", huh...? Sounds pretty serious, whatever that is.
+
+Maya:<br>
+If you're going to train, you have to be serious. Otherwise real tragedies can happen.
+
+Phoenix:<br>
+Is what happened last year still bothering you...?
+
+Maya:<br>
+...
+
+Phoenix:<br>
+{{Color|#0070C0|(That murder in her village... It happened because {{Color|#E16935|the power of channeling was misused}}.)}}
+
+Maya:<br>
+When a medium uses the Kurain Technique, she temporarily loses her own will.
+
+Phoenix:<br>
+So when an especially strong spirit is summoned... ...the spirit medium can get taken over and even forced to commit terrible crimes. What's worse, in those cases, the spirit medium has no memory of what happened.
+
+-----
+
+<center>{{Color|#E16935|*BANG*}}</center>
+
+-----
+
+Phoenix:<br>
+That murder... it wasn't your fault, Maya. You know that, don't you?
+
+Maya:<br>
+I suppose not, but... ...I guess I'm still a bit shaken up. That's all.
+
+Phoenix:<br>
+{{Color|#0070C0|(It sounds like being the Master of Kurain is going to be a heavy responsibility...)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Treasure Exhibit Poster
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+I'm glad we got the Sacred Urn back and all...
+
+Phoenix:<br>
+So then how come you don't look any happier?
+
+Maya:<br>
+Why should I!? I don't know if it should say "{{Color|#E16935|AMI}}" or "{{Color|#E16935|I AM}}" on it anymore... ...and now it's got big pink polka dots on it that weren't there anymore!
+
+Phoenix:<br>
+Don't you think you're overreacting just a little?
+
+Maya:<br>
+Overreacting!? Nick! I can't believe you said that! I mean, it's like... like... I got it! It's like if I came in wearing polka dots on my acolyte costume every day and said... "Hi, Nick! I'm Ayam!" Well!? Do you still think it's no big deal?
+
+Phoenix:<br>
+...I guess... it would be... um... a real disaster...?
+
+Maya:<br>
+You see! You see! Well that's how I feel!
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Camera Data
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+According to this data, the thief showed up at the basement warehouse at...
+
+Maya:<br>
+Um, {{Color|#E16935|1 o'clock in the morning}}, right?
+
+Phoenix:<br>
+Yeah, but remember, this data came from Atmey... For all we know, he might have somehow tampered with it.
+
+Maya:<br>
+But... But then, what about this photo? It's got the time on it, too!
+
+Phoenix:<br>
+{{Color|#0070C0|(Yeah, and the security camera belonged to Lordly Tailor. Atmey couldn't have tampered with the photo's timestamp to show the wrong time...)}}
+
+Maya:<br>
+I guess that means this data is accurate after all.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Security Camera Photo
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+So the Mask☆DeMasque in this photo... ...is Detective Atmey in disguise, huh?
+
+Phoenix:<br>
+It looks that way. {{Color|#0070C0|(Atmey knew there was a security camera set up in the basement... So I'm guessing this photo was probably a part of his elaborate plan...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Shichishito
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+It's still bent, isn't it?
+
+Maya:<br>
+Detective Atmey said it got bent when the thief hit him on the head with it.
+
+Phoenix:<br>
+Well, it looks like he ended up the bent one after he turned out to be the thief. He must have damaged the sword himself to back up his phony story.
+
+Maya:<br>
+Yeah... I guess he really does have a brawny mind, huh?
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Blackmail Letter
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+So Mr. DeLite was being blackmailed, huh? By the CEO of the security company he used to work for.
+
+Phoenix:<br>
+Yeah, it looks like it. {{Color|#0070C0|(Sounds like we still need to do some more poking around...)}}
+
+Maya:<br>
+You'd better watch yourself and not do anything naughty either, Nick.
+
+Phoenix:<br>
+{{Color|#0070C0|(Was that a threat? Is she trying to blackmail ME now...?)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Ron's Wallet or CEO Office Key Card
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+This was found in the building where the crime took place on the very night of the murder. And according to the time record on the key card inside...
+
+Maya:<br>
+Yeah, it was used right around the time of the murder... Doesn't sound very good, huh?
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Publicity Photo, Ron DeLite profile, or Mask☆DeMasque profile
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+So Detective Atmey was Mask☆DeMasque after all, huh?
+
+Phoenix:<br>
+I guess so... After all, he did admit it.
+
+Maya:<br>
+Yes, but Mr. DeLite still hasn't changed his tune. He's still claiming that he's the real Mask☆DeMasque. You don't think he's just saying that to avoid the murder charge, do you?
+
+Phoenix:<br>
+{{Color|#0070C0|(I-I'm not sure...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = DeMasque's Broach
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+This was found on the floor of the basement warehouse. So does that mean... Detective Atmey put it there himself?
+
+Phoenix:<br>
+That's the only explanation I can think of. I guess he wanted to make sure it looked like he'd struggled with the thief that night.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Phoenix Wright profile
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+You're not very photogenic, are you?
+
+Phoenix:<br>
+...! {{Color|#0070C0|(Maybe I shouldn't show this picture to too many people... And yet... I've walked around my whole life, showing this face of mine to the world... I wonder if I've just been making a fool of myself with this silly face...)}}
+
+Maya:<br>
+Um, I was only joking, Nick... Don't make such a sad face. You're making me feel guilty.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Pearl Fey profile
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+Pearly sure is a good kid.
+
+Phoenix:<br>
+Yeah. But she tends to let her imagination get the best of her, though.
+
+Maya:<br>
+That's one of the things I like about her, silly! Slapping you the way she did! She's a tough one alright!
+
+Phoenix:<br>
+You're telling me! I think she knocked a few teeth loose. {{Color|#0070C0|(Pearls is only 9, but it's amazing how emotionally strong she is. After all... the only "family" she has left is her only cousin, Maya.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Luke Atmey profile
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+I can hardly believe that guy was really the thief in disguise! I never saw that coming! Then again, I stink at spotting those "plot twist" things.
+
+Phoenix:<br>
+Detective Atmey seemed to really enjoy himself today. Maybe a little too much.
+
+Maya:<br>
+Ha ha, yeah. Today was pretty wild. Like the plot of some crazy comic book!
+
+Phoenix:<br>
+Great, glad you had fun while I was getting abused by the prosecutor... as always.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Larry Butz profile
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+Oh, it's Larry. He's your childhood friend, right?
+
+Phoenix:<br>
+Yeah, I've known him since elementary school.
+
+Maya:<br>
+Wow...! That's even longer than I've known Pearly. You two must have lots of good memories together!
+
+Phoenix:<br>
+I guess so. But I can hardly remember them... They've been erased by all the traumatic ones.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Godot profile
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+Say, Nick... What do you think that thing attached to his face is anyway?
+
+Phoenix:<br>
+Don't ask me.
+
+Maya:<br>
+Why not? You know him, don't you?
+
+Phoenix:<br>
+I've never met that guy before in my life! And believe me, he's not exactly forgettable.
+
+Maya:<br>
+Yeah, but at the trial today, he said...
+
+-----
+
+Godot:<br>
+So we finally meet... Mr. Phoenix Trite!
+
+-----
+
+Godot:<br>
+I've returned from the depths of Hell... To do battle with you.
+
+-----
+
+Phoenix:<br>
+You're right about one thing. He sure acts like he knows me.
+
+Maya:<br>
+Hey, Nick? I was just thinking... Maybe you should try to stop making people you've never met before into your enemies.
+
+Phoenix:<br>
+Trust me, I'd like to stop doing that, too. My poor body can only take so much. {{Color|#0070C0|(Who is that guy anyway? And what's his story? I wonder if I'll ever find out...)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+<center>{{Color|green|October 13<br>Lordly Tailor<br>Main Exhibition Hall}}</center>
+
+
+Maya:<br>
+The Treasures of Kurain exhibit is all ruined now...
+
+Phoenix:<br>
+Maya...
+
+Maya:<br>
+I'm sorry, it's just so sad... This was our big chance for everyone to learn about spirit channeling...
+
+Phoenix:<br>
+{{Color|#0070C0|(Maybe I can cheer her up somehow...)}} Well, now that we've got the Sacred Urn back, maybe they can reopen it?
+
+Maya:<br>
+R-Really...?
+
+Phoenix:<br>
+Sure! Maybe we can label it, "The Urn of Mask☆DeMasque's Desires"! That would probably attract a lot of attention!
+
+Maya:<br>
+...Whoa. Whoa. Whoa!! That's brilliant, Nick! We could clean up! And be filthy rich! Woohoo!
+
+Phoenix:<br>
+{{Color|#0070C0|(Wow, that was surprisingly easy...)}}
+
+-----
+
+<center>{{Color|green|October 13<br>Lordly Tailor<br>Basement Warehouse}}</center>
+
+
+Andrews:<br>
+Oh...! It's you, Mr. Wright!
+
+Phoenix:<br>
+Ms. Andrews... {{Color|#0070C0|(What's she still hanging around down here for?)}}
+
+Andrews:<br>
+Um, so! How is it going!? What about the Sacred Urn...?
+
+Phoenix:<br>
+The urn...? Oh, that. It's been taken care of already.
+
+Maya:<br>
+What do you mean, "Oh, that"!?
+
+Andrews:<br>
+"Taken care of"...? Do you mean... It's been found!?
+
+Maya:<br>
+Yes! It was brought in during the trial today!
+
+Andrews:<br>
+Wow! Really!? You really are the greatest, Mr. Wright.
+
+Maya:<br>
+"Mr. Wright" had nothing to do with it. It was Mask☆DeMasque's wife that found it!
+
+Andrews:<br>
+Well, anyway, I'm... I'm so relieved!
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Security camera or computer
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+This is the camera and computer that Detective Atmey set up, huh?
+
+Phoenix:<br>
+That's what he said.
+
+Maya:<br>
+And yet he still let it take a picture of him. I guess he's not as smart as he pretends to be!
+
+Phoenix:<br>
+{{Color|#0070C0|(The camera belonged to Lordly Tailor, so he knew he couldn't tamper with it... So then why would Atmey, I mean, Mask☆DeMasque, allow that to happen...?)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Shichishito
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+Detective Atmey said he got hit on the back of the head with this by the thief. But that was obviously a lie.
+
+Andrews:<br>
+Because it turned out that Atmey was the real thief... It's still hard to believe...
+
+Phoenix:<br>
+{{Color|#0070C0|(It looks like Adrian feels really bad about it...)}}
+
+Andrews:<br>
+I'm going to take full responsibility and fix that sword myself! I know I don't look it, but I have complete confidence that I can fix it right up! I promise I'll fix it so you never knew it was bent in the first place!
+
+Maya:<br>
+P-Please be gentle with it...
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Door to the storeroom
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+It looks like the door to the actual storeroom. I can see lots of big boxes and stuff back there.
+
+Maya:<br>
+I guess that's where they were keeping the Sacred Urn.
+
+Phoenix:<br>
+Remember, Maya. Ms. Andrews said we're not allowed in there.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Ami Fey statue
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+The statue wasn't where it is now when we first came here, right?
+
+Maya:<br>
+Yeah, it was right next to the door, wasn't it?
+
+Phoenix:<br>
+Well, if someone moved it, it was probably Mask☆DeMasque.
+
+Maya:<br>
+Maybe he didn't like being watched by Mystic Ami while he stole the urn.
+
+Phoenix:<br>
+...Hey! Cut it out! You're giving me the creeps with that kind of talk!
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = "ORGANIZE" panels
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+It says "ORGANI".
+
+Maya:<br>
+No it doesn't, Nick! It says, "ORGANIZE"! You just can't see the last two letters.
+
+Phoenix:<br>
+Yeah, well I guess no one else could read it either, because this place is a mess.
+
+Maya:<br>
+Yeah. So you should feel right at home, right?
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = DeMasque's identity
+}}
+
+{{NavBox row
+|
+|
+Andrews:<br>
+I just heard all about it on the news... So that detective was actually the thief all along!
+
+Phoenix:<br>
+It looks that way right now.
+
+Andrews:<br>
+It-It's my fault. I'm the one who ended up hiring DeMasque to guard the treasures...
+
+Phoenix:<br>
+Don't blame yourself. You were just doing your job.
+
+Maya:<br>
+Hey, Nick, if she wants to apologize, you should let her. So... When was it that you hired Detective Atmey again...?
+
+Andrews:<br>
+{{Color|#E16935|About 20 days ago}}.
+
+Phoenix:<br>
+And when was it that Mask☆DeMasque's calling card arrived?
+
+Andrews:<br>
+That was {{Color|#E16935|about 10 days ago}}.
+
+Phoenix:<br>
+So he sent a calling card to the very place he was hired to guard...
+
+Maya:<br>
+I guess that's it then. Detective Atmey must have really wanted the Sacred Urn after all.
+
+Phoenix:<br>
+{{Color|#0070C0|(I guess so...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The night of the crime
+}}
+
+{{NavBox row
+|
+|
+Andrews:<br>
+What!? So Mask☆DeMasque m-{{Color|#E16935|murdered}} someone as well...?
+
+Phoenix:<br>
+Well, that's how things look right now.
+
+Andrews:<br>
+Yes, but... I thought that he was here stealing the urn at the time...?
+
+Phoenix:<br>
+Well... We're talking about a criminal mastermind, so anything is possible.
+
+Maya:<br>
+Nick, let's get down to business already. On the night of the theft, did you notice anything suspicious about Detective Atmey?
+
+Andrews:<br>
+No... I couldn't have. After all, he was hidden the entire time. I never even caught a glimpse of him.
+
+Phoenix:<br>
+He claims that's the way he always operates...
+
+Maya:<br>
+That's just what he says so he can have an alibi while he commits the thefts himself.
+
+Phoenix:<br>
+Yeah, he was caught on the crime scene photo dressed up as Mask☆DeMasque pretty well.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Sacred Urn
+}}
+
+{{NavBox row
+|
+|
+Andrews:<br>
+I'm so glad that you got your Sacred Urn back...
+
+Phoenix:<br>
+Yes... But there's still something that bothers me about it.
+
+Andrews:<br>
+Wh-What is it?
+
+Phoenix:<br>
+I'm not exactly sure... But somehow the urn that came back seems different...
+
+Andrews:<br>
+R-Really...?
+
+Maya:<br>
+You wouldn't know anything about that, would you Ms. Andrews?
+
+Andrews:<br>
+N-No, I don't know anything! Wh-Why would I?
+
+<center>'''2 PSYCHE-LOCKS'''</center>
+
+
+Phoenix:<br>
+{{tt|{{Color|#0070C0|(Psyche-Locks...!)}}|Changed from [A Psyche-Lock...!] in the original release}}
+
+Maya:<br>
+What do you think this means, Nick!?
+
+Phoenix:<br>
+It means the person that holds the secret to the mystery of the Sacred Urn... ...is our very own Ms. Andrews!
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Sacred Urn (subsequent times)
+}}
+{{NavBox row
+|
+|
+Phoenix:<br>
+So... Do you know anything about the Sacred Urn?
+
+Andrews:<br>
+Wh-Who? M-Me?
+
+Maya:<br>
+In court today, Ms. DeLite brought the urn back... But... It's a little different from the urn I remember.
+
+Andrews:<br>
+...!
+
+<center>'''2 PSYCHE-LOCKS'''</center>
+
+
+Phoenix:<br>
+{{Color|#0070C0|(So Adrian does know something that she's not telling us...)}}
+
+Maya:<br>
+Nick, I want to find out about the murder, but I also want to know about the urn.
+
+Phoenix:<br>
+{{Color|#0070C0|(I'd like to know myself. Another loose end to tie up, I guess.)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Treasure Exhibit Poster
+}}
+
+{{NavBox row
+|
+|
+Andrews:<br>
+The Treasures of Kurain exhibit is my first job after last year's ordeal. And I really wanted it to be a success!
+
+Phoenix:<br>
+I've got an idea! Why don't you redo the whole poster?
+
+Maya:<br>
+You could put something like, "Voted Best Treasure Exhibit by Mask☆DeMasque"!
+
+Andrews:<br>
+...Why Maya! That's a fantastic idea!
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = DeMasque's Calling Card
+}}
+
+{{NavBox row
+|
+|
+Andrews:<br>
+I heard Detective Atmey for security before we even received a calling card... I suppose that was a mistake...
+
+Phoenix:<br>
+Atmey... I mean, Mask☆DeMasque... He sent a calling card to the very exhibit he was hired to guard...
+
+Maya:<br>
+I wonder if it was because he knew it would be easy to steal.
+
+Andrews:<br>
+Yes, but he should have also known that he could easily become a suspect.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Ami Fey's Golden Statue
+}}
+
+{{NavBox row
+|
+|
+Andrews:<br>
+I thought the whole exhibit would be brightened up by something shiny and gold. That's why I went to the trouble of borrowing it from a branch family training hall.
+
+Maya:<br>
+A gold statue is totally cool in my book.
+
+Andrews:<br>
+It arrived rather late, so I thought I wouldn't be able to put it on display.
+
+Phoenix:<br>
+By the way, it looks like this statue was moved on the night of the theft... Do you know anything about that?
+
+Andrews:<br>
+Huh! N-No! It-It certainly wasn't me that moved it!
+
+Phoenix:<br>
+{{Color|#0070C0|(Why is she so flustered all of a sudden...?)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Camera Data or Security Camera Photo
+}}
+
+{{NavBox row
+|
+|
+Andrews:<br>
+The security camera was provided by Lordly Tailor Department Store. I took a close look at it on the day after the theft... The timestamp on the photo is definitely real.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Shichishito
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+Detective Atmey said he got hit on the back of the head with this by the thief. But that was obviously a lie.
+
+Andrews:<br>
+Because it turned out that Atmey was the real thief... It's still hard to believe...
+
+Phoenix:<br>
+{{Color|#0070C0|(It looks like Adrian feels really bad about it...)}}
+
+Andrews:<br>
+I'm going to take full responsibility and fix that sword myself! I know I don't look it, but I have complete confidence that I can fix it right up! I promise I'll fix it so you never knew it was bent in the first place!
+
+Maya:<br>
+P-Please be gentle with it...
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Maya Fey profile
+}}
+
+{{NavBox row
+|
+|
+Andrews:<br>
+Ms. Fey, I'd love to introduce you at the exhibit, if you don't mind.
+
+Maya:<br>
+Really? I'd really happy to do whatever I can to help! Oh, I have an idea! Maybe I could sing a song? "The Master of Kurain" or "The Spirit Song" or perhaps "Maya's Theme"?
+
+Andrews:<br>
+That sounds wonderful! I had no idea such songs actually existed.
+
+Maya:<br>
+Well they don't... yet. I was going to make Nick write them.
+
+Phoenix:<br>
+...Be serious.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Pearl Fey profile
+}}
+
+{{NavBox row
+|
+|
+Andrews:<br>
+She's such a cute little girl. I'm deeply in her debt for what she did 7 months ago.
+
+Maya:<br>
+Her name is Pearl. She's training to be a spirit medium!
+
+Andrews:<br>
+Training at such a young age... That's very impressive. Well, as a fellow career woman, I salute her!
+
+Maya:<br>
+Career woman, huh...?
+
+Phoenix:<br>
+{{Color|#0070C0|(I guess that's one way to look at spirit mediums... since they're all women...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Dick Gumshoe profile
+}}
+
+{{NavBox row
+|
+|
+Andrews:<br>
+Now I realize I should have called the police. As soon as I got that calling card from Mask☆DeMasque, I mean.
+
+Phoenix:<br>
+Yeah, I guess you should have.
+
+Maya:<br>
+Well, now Detective Gumshoe has one more failure to add to his list.
+
+Andrews:<br>
+Oh? You mean he's not a very good detective?
+
+Phoenix:<br>
+{{Color|#0070C0|(It's a good thing he's not here to hear us talking about him...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Luke Atmey profile
+}}
+
+{{NavBox row
+|
+|
+Andrews:<br>
+So Detective Atmey was actually Mask☆DeMasque... ...
+
+Maya:<br>
+She really seems depressed.
+
+Phoenix:<br>
+I can't say I blame her. She's the one who hired the fox to guard the henhouse.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Adrian Andrews profile
+}}
+
+{{NavBox row
+|
+|
+Andrews:<br>
+...I'm really terrible at judging people, I guess. I should have learned my lesson after what happened 7 months ago... But I didn't! I got taken in by this... this... flimflam detective!
+
+Maya:<br>
+Don't feel so sad. After we're here to help!
+
+Andrews:<br>
+Yes! Mr. Wright is a really wonderful man, isn't he?
+
+Phoenix:<br>
+That should've made me happy. but she just admitted she's terrible at judging people...
+
+Maya:<br>
+Oh, come on... I can tell you're happy anyway.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Anything else
+}}
+
+{{NavBox row
+|
+|
+Andrews:<br>
+I'm sorry I can't help more, but I'm so busy taking care of everything in front of me. I still haven't given up on the Treasures of Kurain exhibit.
+
+Maya:<br>
+Oh, Ms. Andrews! I'm so happy to hear you say that!
+
+Phoenix:<br>
+{{Color|#0070C0|(Looks like the Treasure Exhibit is the only thing she has on her mind...)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+<center>{{Color|green|October 13<br>Atmey Detective Agency}}</center>
+
+
+Phoenix:<br>
+Whoa, this place is literally crawling with cops!
+
+Maya:<br>
+What did you expect? Now that they know he was actually Mask☆DeMasque... This must be incredibly embarrassing for them, don't you think?
+
+Phoenix:<br>
+Yeah, I guess they're trying to make up for it by tearing the place apart. Hey, I just noticed... Gumshoe is nowhere to be seen.
+
+Maya:<br>
+Well, he is a homicide detective. He's probably working on the murder case.
+
+Phoenix:<br>
+But wasn't he in charge of the Mask☆DeMasque investigation all the way up to yesterday?
+
+Maya:<br>
+Well, a murder case is a lot more exciting, isn't it? He'd say something like: "There's nothin' like a good murder case, pal."
+
+Phoenix:<br>
+{{Color|#0070C0|(Points for the quality of the impression, but I'm not sure Gumshoe has bloodlust, Maya.)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Any point of interest
+}}
+
+{{NavBox row
+|
+|
+Officer:<br>
+Hey! You guys!
+
+Maya:<br>
+Eeek!
+
+Officer:<br>
+We're investigating this place! So keep your hands to yourselves!
+
+Maya:<br>
+Boy! These policemen sure are a bunch of sourpusses!
+
+Phoenix:<br>
+Well, Mr. Ace Detective did make complete and utter fools out of them...
+
+Officer:<br>
+What's all this now! Move it along! The show's over!
+
+Maya:<br>
+Aww... It doesn't look like they're going to let us investigate.
+
+Phoenix:<br>
+{{Color|#0070C0|(I guess we might as well call it a day for this place and go look somewhere else.)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+<center>{{Color|green|October 13<br>Detention Center<br>Visitor's Room}}</center>
+
+
+Ron:<br>
+I already told you! It's not {{Color|grey|meeeeeeeee}}
+
+Maya:<br>
+A sad, pitiful whine that tapers into silence...
+
+Phoenix:<br>
+Sounds like they're interrogating Mr. DeLite right now.
+
+Maya:<br>
+Man, and we don't have enough time as it is.
+
+Phoenix:<br>
+Yeah, well, I guess the police are going crazy just like we are. Yesterday they thought he was just a thief, but now they got a murder case on their hands.
+
+Maya:<br>
+I guess you're right... That guard over there looks a bit on edge, too.
+
+Phoenix:<br>
+Come on. We'll just have to come back later.
+
+Maya:<br>
+OK! Let's go check out some other place, Nick!
+
+-----
+
+<center>{{Color|green|October 13<br>Mask☆DeMasque's Hideout}}</center>
+
+
+Desirée:<br>
+Oh! Nicky boy! Maya!
+
+Phoenix:<br>
+Ms. DeLite...
+
+Desirée:<br>
+All I wanted to do was help my dear Ronnie...!
+
+Phoenix:<br>
+Yeah... but I guess it ended up hurting his case...
+
+Maya:<br>
+Don't say that, Nick! She don't need your help beating herself up.
+
+Desirée:<br>
+Hey, Nicky boy! Please! Please help Ronnie! He's not a killer, I swear! My Ronnie wouldn't hurt a fly!
+
+Phoenix:<br>
+...Alright. I'll poke around and see what I can find out.
+
+Desirée:<br>
+Really! Are you serious!? Oh, I'm so happy! I knew asking for your help was the right thing to do. I... I don't know what I can do to help anymore...
+
+Phoenix:<br>
+{{Color|#0070C0|(I had no idea Ms. DeLite had such a vulnerable side.)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Piled stuff on left
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+There's a whole bunch of stuff piled up over here.
+
+Maya:<br>
+What are these rolls of paper stuck in the trash can? "Theft of the Mazarin Stone: The Great Albatross Strategy" "Theft of the Immortal Goddess Statue: The Great Knucklebomber Strategy"
+
+Phoenix:<br>
+... {{Color|#0070C0|(Did the police even investigate this place...?)}}
+
+Desirée:<br>
+The police took a look at all of that, you know.
+
+Maya:<br>
+Really!? Did they say anything?
+
+Desirée:<br>
+They said it wasn't important.
+
+Phoenix:<br>
+Oh?
+
+Desirée:<br>
+Don't worry about it, Nicky boy. After all, my Ronnie is just an amateur.
+
+Maya:<br>
+Amateur or not, this is cool! "Knucklebomber"! How cool is that!?
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Masks and beard
+}}
+{{NavBox row
+|
+|
+Phoenix:<br>
+It's a bunch of cheap costume pieces arranged inside a nice frame.
+
+Maya:<br>
+L-Look, Nick! It's a fake beard!
+
+Phoenix:<br>
+There's also a mask made out of cardboard...
+
+Maya:<br>
+Hey, Nick! Try on this fake beard! Come on! Try it on!
+
+Phoenix:<br>
+H-Hey! Cut it out...
+
+Maya:<br>
+Now put on the mask! ... Aha ha ha ha ha ha! It's Phoenix☆DeMasque!
+
+Desirée:<br>
+If you like it, feel free to take it home with you.
+
+Phoenix:<br>
+Thanks, but no thanks!
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Helmet and transceiver
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+{{Color|#0070C0|(Hmmm... This thing looks vaguely familiar.)}}
+
+Maya:<br>
+Oh, I know! It's a fishbowl! Well, an upside-down one, anyway...
+
+Phoenix:<br>
+I think it's a helmet. ...An alien helmet.
+
+Maya:<br>
+And that looks like a tape recorder or something next to it.
+
+Phoenix:<br>
+I think it's a transceiver. ...An alien transceiver.
+
+Desirée:<br>
+Oh, that. Ronnie brought that home one day. He asked one of his friends from work if he could have it. It's a Space Ranger uniform. I've never seen Ronnie happier in his whole time.
+
+Maya:<br>
+Oh, man... Now I want one, too!
+
+Phoenix:<br>
+{{Color|#0070C0|(I wonder if KB Security was in charge of security at the event from that old case?)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = DeMasque model
+}}
+{{NavBox row
+|
+|
+Maya:<br>
+It's Mask☆DeMasque!
+
+Phoenix:<br>
+There's a tape recorder hanging from his neck.
+
+Maya:<br>
+Let me see that!
+
+<center>{{Color|#E16935|...click...}}</center>
+
+
+DeMasque:<br>
+{{color|green|Aha ha ha ha ha ha ha... I'll be taking this crown now! Better luck next time, gentlemen! Aha ha ha ha ha ha ha...}}
+
+Desirée:<br>
+Ronnie used to say that "a happy laugh is the lifeblood of a thief".
+
+Maya:<br>
+Well, that certainly is a happy-sounding laugh alright.
+
+Desirée:<br>
+Yes, and laughing isn't as easy as it sounds. The harder you try, the more fake it sounds.
+
+Maya:<br>
+Yeah. Mr. DeLite really works hard at his craft, huh?
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Books
+}}
+{{NavBox row
+|
+|
+Phoenix:<br>
+There are a bunch of books lying here. They're all romantic-sounding novels about famous heists and fantastic thieves.
+
+Maya:<br>
+Wow! Look at all the bookmarks and notes stuck into them!
+
+Phoenix:<br>
+Let's see here... "Note: Must remember this thief's way of laughing. Very useful." "Note: A calling card is an important part of any good thief's modus operandi!"
+
+Desirée:<br>
+It was always Ronnie's dream to become a thief.
+
+Phoenix:<br>
+{{Color|#0070C0|(Well, I guess you can chalk that one down as fulfilled...)}}
+
+Maya:<br>
+I wonder why Mr. DeLite never talked to his wife about it?
+
+Phoenix:<br>
+...Yeah, well I think she deserves some of the blame for not bringing it up either.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Ron DeLite
+}}
+
+{{NavBox row
+|
+|
+Desirée:<br>
+Listen carefully, Nicky boy! My Ronnie would never, ever kill anyone! It's just not in him!
+
+Maya:<br>
+...I don't think he would either, Nick.
+
+Phoenix:<br>
+Yeah, but you have to admit he's got a bit of a temper to him. It's not that hard to imagine him just snapping and screaming, "Please diiiiie!"
+
+Maya:<br>
+He would never say that! Anyway, Ms. DeLite, he might not be a killer... ...but he's still going around saying that he's a "thief"...
+
+Desirée:<br>
+I already told you, that's just a fantasy for him...
+
+Phoenix:<br>
+Ms. DeLite, I hate to say it, but you're the one living in a fantasy world.
+
+Desirée:<br>
+Wh-Wh-What!? How dare you say that to me, Nicky boy! I know everything about my Ronnie! We don't have any secrets between us! {{tt|Ronnie isn't the thieving type! He's so honest that he wouldn't even sneak a nap!|Changed from [Ronnie isn't the thief type! He's so honest that he wouldn't even sneak a nap!] in the original release}} {{tt|He-He's so honest that he wouldn't even steal a glance! A thief! Ha! The very idea...!|Changed from [He-He's so honest that he wouldn't even steal a glance! Thief! Ha! The very idea...!] in the original release}}
+
+Phoenix:<br>
+Hmm... I guess I just don't get it...
+
+Maya:<br>
+Huh? Get what?
+
+Phoenix:<br>
+I just can't understand how they can be so different, and yet, be such a happy couple!
+
+Maya:<br>
+Yeah, they sure are different.
+
+Desirée:<br>
+Come on now, Nicky boy! It's not that mysterious, is it? It was love at first sight! ...For me, anyway.
+
+Maya:<br>
+What!? F-For you?
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Detective Atmey
+}}
+{{NavBox row
+|
+|
+Desirée:<br>
+I hate these kinds of people more than anything!
+
+Maya:<br>
+Umm... You mean Ace Detectives?
+
+Desirée:<br>
+No, I'm fine with Ace Detectives.
+
+Maya:<br>
+Oh... So then you must mean thieves?
+
+Desirée:<br>
+No, they're alright, too. I just hate thieves that pretend to be Ace Detectives! There's nothing I hate more than {{Color|#E16935|cowardly men}}!
+
+Maya:<br>
+By the way, why did you go to Detective Atmey's office anyway?
+
+Desirée:<br>
+Well, as the trial went on, I started to get more and more nervous. I went there to try to find out more about the "real criminal".
+
+Maya:<br>
+The "real criminal"...?
+
+Desirée:<br>
+Yes! Obviously, the real Mask☆DeMasque is not my Ronnie, right?
+
+Maya:<br>
+Y-Yeah...?
+
+Desirée:<br>
+And Detective Atmey knew more about Mask☆DeMasque than anyone else... They mentioned him on the "Great People of the Town" segment on TV.
+
+Phoenix:<br>
+So then... you went there to ask him some questions?
+
+Desirée:<br>
+That's right. I'll do whatever it takes to save my man! His secretary said, "The Ace Detective isn't in right now!" But I forced my way past her and into his hideout.
+
+Phoenix:<br>
+{{Color|#0070C0|(I wouldn't exactly call that office of his a "hideout"...)}}
+
+Desirée:<br>
+That bag was sitting right there on top of the table.
+
+Maya:<br>
+Oh yeah, we saw that bag there yesterday, too.
+
+Desirée:<br>
+There's nothing lower than someone who would try to pin a crime on someone else.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = KB Security
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+Ms. DeLite, do you know about KB Security?
+
+Desirée:<br>
+Don't be silly, of course I do. That's where my Ronnie works.
+
+Phoenix:<br>
+{{Color|#0070C0|(So she thinks he {{Color|#E16935|still works there}}, huh... {{tt|And yet, according to what we heard today...|Changed from [Oh, that's right. According to what we heard today...] in the original release}})}}
+
+-----
+
+Godot:<br>
+{{tt|Come on! Don't tell me you didn't know!|Changed from [Come on! Don't tell me you didn't know it!] in the original release}} Ron DeLite {{Color|#E16935|was once}} an employee of KB Security... He {{Color|#E16935|was a professional security guard}}.
+
+-----
+
+Phoenix:<br>
+{{tt|{{Color|#0070C0|(...Ron {{Color|#E16935|quit}}. He doesn't work there anymore.)}}|Changed from [...But he quit. He doesn't work there anymore.] in the original release}}
+
+Maya:<br>
+It looks like Ms. DeLite doesn't know...
+
+Desirée:<br>
+KB Security is only about 20 minutes away. By motorcycle, that is.
+
+Phoenix:<br>
+Larry told me it takes 30 minutes by car...
+
+Desirée:<br>
+Well, I have to admit I tend to fly pretty fast on my bike.
+
+Phoenix:<br>
+{{Color|#0070C0|(To make it to KB Security that fast, are you sure you aren't literally flying...?)}}
+
+Desirée:<br>
+Why don't I give you a ride sometime? Or better yet, how about now?
+
+Phoenix:<br>
+Um, ahh... N-No...! I'll pass, th-thanks! Wh-Why don't you just tell us where it is and we'll go ourselves.
+
+Maya:<br>
+Ha ha, what a scaredy-cat you are, Nick!
+
+Phoenix:<br>
+{{Color|#0070C0|(Ms. DeLite told us the location of {{Color|#E16935|KB Security}}.)}}
+
+Maya:<br>
+OK. Let's head over there right away, Nick!
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Love at first sight? (appears after "Ron DeLite")
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+Umm... So was it really love at first sight when you first met Mr. DeLite?
+
+Desirée:<br>
+Well, maybe not at first sight, but Ronnie {{Color|#E16935|saved my life}}.
+
+Maya:<br>
+Saved your life...?
+
+Desirée:<br>
+I was at work one day when two robbers suddenly rushed in. Well, I'm not the kind to just curl into a little ball in a corner, so I {{Color|#E16935|fought back}}.
+
+Phoenix:<br>
+R-Robbers?
+
+Desirée:<br>
+Yes, they took me {{Color|#E16935|hostage}}. I was so frightened. They were both carrying these huge knives and... I-I broke down into tears.
+
+Phoenix:<br>
+{{Color|#0070C0|(Yeah... I would too, if I were in that situation.)}}
+
+Maya:<br>
+Oh! I think I get it! Did Mr. DeLite come running to save you?
+
+Desirée:<br>
+Yes! Exactly! I remember he looked so handsome in that guard uniform of his! He went right up to those two knife-wielding robbers... and screamed in their faces! "PLEASE, STOP IIIIIIIIIIT!" he screamed. I could see the robbers' faces turn pale...
+
+Phoenix:<br>
+{{Color|#0070C0|(That high-pitched shriek of his does have a surprisingly strong effect on people...)}}
+
+Desirée:<br>
+Then, crying and swinging his arms like crazy, he attacked the two robbers. All by himself... He came to save me, a total stranger, all by himself... He was so scared that he was crying and shaking, but he still risked his life for me.
+
+Maya:<br>
+...Wow. That's a great story...
+
+Desirée:<br>
+Yes. He may not look it, but in a tough situation, there's no one better... ...That's why I fell in love with him like I did.
+
+Phoenix:<br>
+<nowiki>*</nowiki>sniff sniff* Th-That's so romantic... I'd fall in love too, I guess.
+
+Maya:<br>
+Nick, I hope you'll do the same for me if I ever get taken hostage...
+
+Phoenix:<br>
+{{Color|#0070C0|(With Maya, that possibility always seems to loom in the not so distant future. *gulp*)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Treasure Exhibit Poster
+}}
+{{NavBox row
+|
+|
+Desirée:<br>
+I'm so happy that you got your Sacred Urn back.
+
+Maya:<br>
+Well, I have you to thank for that, Ms. DeLite! ...A-And I'm sorry.
+
+Desirée:<br>
+Huh...? What are you apologizing for?
+
+Maya:<br>
+Because I mistakenly blamed your husband for taking it...
+
+Desirée:<br>
+Ha! I told you, didn't I? My Ronnie could never do such a thing.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Blackmail Letter
+}}
+{{NavBox row
+|
+|
+Phoenix:<br>
+Umm... Do you know about this?
+
+Desirée:<br>
+Oh, is that a letter addressed to my Ronnie? Sorry, but I hate it when people poke their noses into other people's business.
+
+Maya:<br>
+It looks like Ms. DeLite doesn't know about it... Which means she has no idea that her husband was being blackmailed...
+
+Desirée:<br>
+Huh...? What are you apologizing for?
+
+Maya:<br>
+Because I mistakenly blamed your husband for taking it...
+
+Desirée:<br>
+Ha! I told you, didn't I? My Ronnie could never do such a thing.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Ron's Wallet
+}}
+{{NavBox row
+|
+|
+Desirée:<br>
+That's Ronnie's wallet.
+
+Maya:<br>
+It was found at KB Security on the night of the murder...
+
+Desirée:<br>
+Ronnie and I went out to dinner early that evening... I'm sure he had his wallet with him then.
+
+Phoenix:<br>
+{{Color|#0070C0|(So it's true then. He must have dropped it at the crime scene...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = CEO Office Key Card
+}}
+{{NavBox row
+|
+|
+Desirée:<br>
+Ah! I know what that is! That's one of those key cards from Ronnie's company. ...Come to think of it, it's been a long time since I've seen one.
+
+Phoenix:<br>
+{{Color|#0070C0|(That's probably because Ron doesn't work there anymore...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Publicity Photo or Mask☆DeMasque profile
+}}
+{{NavBox row
+|
+|
+Desirée:<br>
+So this is Mask☆DeMasque, huh? I wonder what kind of a house he lives in.
+
+Phoenix:<br>
+Who knows... Maybe it's exactly like this house.
+
+Desirée:<br>
+Ha ha ha, you're so funny sometimes, Nicky boy. But if I was a famous thief, I'd live in a great big, gorgeous mansion.
+
+Phoenix:<br>
+...I'll be sure to tell that to your husband.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Pearl Fey profile
+}}
+{{NavBox row
+|
+|
+Desirée:<br>
+Oh, this girl. I saw her slap Nicky boy right across the face.
+
+Phoenix:<br>
+Um, ah, yeah, she did... {{Color|#0070C0|(Of all the ways she could remember Pearls by... Why?)}}
+
+Desirée:<br>
+She's such a little cutie. If you could bring her by, I'd love to meet her.
+
+Maya:<br>
+Sure! Of course!
+
+Phoenix:<br>
+{{Color|#0070C0|(Great... I can tell I'm in for a reprise of the "Hundred Hand Slap"...)}}
+
+Maya:<br>
+...?
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Ron DeLite profile
+}}
+{{NavBox row
+|
+|
+Desirée:<br>
+I know he doesn't look it... But he can really get things done when he puts his mind to it.
+
+Maya:<br>
+Really? So when exactly does he put his mind to it?
+
+Desirée:<br>
+...Well. Not very often, I admit. ...But I'll never forget the first time we met as long as I live.
+
+Maya:<br>
+It must be nice to have such a fond memory like that...
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Luke Atmey profile
+}}
+{{NavBox row
+|
+|
+Desirée:<br>
+I'll never forgive this man. He tried to pin his own crimes on my Ronnie.
+
+Maya:<br>
+I don't blame you!
+
+Desirée:<br>
+All criminals are the same! They're nothing but filthy, sneaking liars! I hate their guts!
+
+Phoenix:<br>
+{{Color|#0070C0|(*gulp* OK, I think I get it... ...And I think I can see why Ron didn't tell her how he was earning that money.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Larry Butz profile
+}}
+{{NavBox row
+|
+|
+Desirée:<br>
+Oh, this is the guy who delivered Ronnie's wallet. He's got some "issues". doesn't he?
+
+Phoenix:<br>
+...Huh?
+
+Desirée:<br>
+Let's just say his flirting style is pretty obvious. ...Pretty stale too, actually. It's pretty sad when the only thing you remember about a man are his lame pick-up lines.
+
+Phoenix:<br>
+{{Color|#0070C0|(What's even more sad is said man probably believes in those like they're his life-lines.)}}
+
+Maya:<br>
+...Looks like he blew it again, huh?
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Godot profile
+}}
+{{NavBox row
+|
+|
+Desirée:<br>
+Grrr, I don't like this man one bit. He's had it in for my Ronnie from the very beginning. It's his fault that Ronnie is under suspicion of committing murder.
+
+Phoenix:<br>
+Plus, he lobbed a coffee grenade at me!
+
+Maya:<br>
+You looked pretty silly wearing that mug on your head like a birthday hat... Oh, I know! We can get him back tomorrow by returning fire with a milk grenade!
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+''After clearing "KB Security" Talk option in Mask☆DeMasque's Hideout:''
+
+<center>{{Color|green|October 13<br>KB Security<br>CEO's Office}}</center>
+
+
+Phoenix:<br>
+So I guess this is where it all went down, huh...?
+
+Maya:<br>
+The walls in here look thick... just you'd expect in a CEO's office.
+
+Phoenix:<br>
+{{Color|#0070C0|(What has that got to do with anything...?)}}
+
+Gumshoe:<br>
+Hey! It's you guys!
+
+Phoenix:<br>
+Oh, it's Detective Gumshoe.
+
+Gumshoe:<br>
+Today was a real train wreck for you guys, huh?
+
+Maya:<br>
+Sure was, pal! That prosecutor made real fools out of us...
+
+Gumshoe:<br>
+Yeah... I feel for you.
+
+Maya:<br>
+Wow, that's not like you at all... I thought you'd be more like... "Oh, that was great! You guys got what you deserved, pal! Ho ho ho ho!" Or something to that effect.
+
+Gumshoe:<br>
+D-Do I really sound like that to you, pal?
+
+Maya:<br>
+If the Gumshoe fits...
+
+Gumshoe:<br>
+Um... Well, anyway... The point is I can tell when someone puts their heart into their jobs. And I can sympathize when things don't go your way. ...Sometimes, I feel like "wrong" is the only way things go for us detectives.
+
+Maya:<br>
+Wow, I had no idea Detective Gumshoe was such a nice guy.
+
+Phoenix:<br>
+{{Color|#0070C0|(Now if this little love-fest is over, maybe we can start investigating...)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Safe
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+Wow! This safe is unbelievable...
+
+Phoenix:<br>
+I bet four Pearls would fit in there.
+
+Maya:<br>
+And it's got a bunch of doohickeys attached to it.
+
+Phoenix:<br>
+It's pretty amazing alright. Motion sensors, heat sensors, weight sensors...
+
+Maya:<br>
+Hey, Nick. Come on! Let's open it and take a look!
+
+Phoenix:<br>
+If I broke into one of these, wouldn't that set me down the path to hoodlumville?
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = White string
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+This rope... You think it fell out of the safe when it was opened?
+
+Phoenix:<br>
+...I don't think so.
+
+Maya:<br>
+So, you mean...?
+
+Phoenix:<br>
+Yeah, I think this string shows where and how the corpse was lying.
+
+Maya:<br>
+Y-Y-You mean... The victim... H-He was killed by being crushed by the safe door?
+
+Phoenix:<br>
+{{Color|#0070C0|(Sh-She can't be serious... Can she...?)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Photo
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+Wow! Look at that huge framed photo!
+
+Phoenix:<br>
+Tall mountains rising majestically against a dark and cloudy sky...
+
+Maya:<br>
+There's a title written at the bottom of the photo. "The Greatest Sunrise of My Life"... This is it? This was his best sunrise?
+
+Phoenix:<br>
+Either this guy didn't get out enough or he had really rotten luck with the weather.
+
+Maya:<br>
+Maybe if he had lived a little longer, he would have seen some better days.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Desk
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+This must be the CEO's desk. It's a lot simpler than I would have thought.
+
+Maya:<br>
+Hey, that looks like a super soft chair. Let me try it out, just for a second... Ooh. Nice... I feel just like a CEO. Hey, you! Whip me up a cup of some really expensive import tea and some scones! Move it! ...Ahhh, this is the life.
+
+Gumshoe:<br>
+Um, the victim sat in that chair just before he was brutally killed, you know.
+
+Maya:<br>
+EEEEEEEK!
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Binder
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Check out this big, thick binder here...
+
+Maya:<br>
+Leave the heavy lifting to me, Nick.
+
+Phoenix:<br>
+{{Color|#0070C0|(Reading a file isn't exactly back-breaking work, just a little hard on the eyes...)}} ...Ah!
+
+Maya:<br>
+Wh-What did you find out, Nick?
+
+Phoenix:<br>
+This file... It's not about any sort of security operations or anything! This huge file is all about {{Color|#E16935|Mask☆DeMasque}}! It's filled with info on him!
+
+Maya:<br>
+What!? What kind of info?
+
+Phoenix:<br>
+It's filled with incredibly detailed information about his methods and the crime scenes.
+
+Maya:<br>
+...? Hey, Nick. Look at the last page!
+
+Phoenix:<br>
+It's a {{Color|#E16935|list}}. Let's see... "Tear of Emanon... $100,000" ...This looks like a list of all the treasures that Mask☆DeMasque stole.
+
+Maya:<br>
+So then "$100,000" is the value of the stolen item?
+
+Phoenix:<br>
+...I don't know, that number sounds kind of low to me. {{Color|#0070C0|(I think I'd better secretly make a copy of this list.)}}
+
+{{Color|#0070C0|Kane's List added to the Court Record.}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Binder (subsequent times)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Check out this big, thick binder here...
+
+Maya:<br>
+Leave the heavy lifting to me, Nick.
+
+Phoenix:<br>
+{{Color|#0070C0|(Reading a file isn't exactly back-breaking work, just a little hard on the eyes...)}} ...Ah!
+
+Maya:<br>
+Wh-What did you find out, Nick?
+
+Phoenix:<br>
+This file... It's not about any sort of security operations or anything! This huge file is all about {{Color|#E16935|Mask☆DeMasque}}! It's filled with info on him!
+
+Maya:<br>
+What!? What kind of info?
+
+Phoenix:<br>
+It's filled with incredibly detailed information about his methods and the crime scenes.
+
+Maya:<br>
+...? Hey, Nick. Look at the last page!
+
+Phoenix:<br>
+It's a {{Color|#E16935|list}}. Let's see... "Tear of Emanon... $100,000" ...This looks like a list of all the treasures that Mask☆DeMasque stole.
+
+Maya:<br>
+So then "$100,000" is the value of the stolen item?
+
+Phoenix:<br>
+...I don't know, that number sounds kind of low to me.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Button
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+Oh, there's a button here. Let's see...
+
+Buzzer:<br>
+{{Color|#E16935|*BEEP BEEP BEEEEEEEEEP!!*}}
+
+Gumshoe:<br>
+Hey! Cut it out! Don't press that!
+
+Maya:<br>
+Ha ha ha! That was pretty funny. I never knew Detective Gumshoe could jump like that!
+
+Phoenix:<br>
+What is that button anyway?
+
+Gumshoe:<br>
+It's an {{Color|#E16935|emergency buzzer}}! It says it right there on the panel!
+
+Maya:<br>
+Oops, you're right! It's written right there! Nick, how many times have I told you to read the instructions first!?
+
+Gumshoe:<br>
+This alarm's connected to the basement guard room. It's used to summon security up here.
+
+Phoenix:<br>
+...Really? Then it's possible on the {{Color|#E16935|night of the crime}}...
+
+Maya:<br>
+Ooh! So when the CEO was attacked... ...do you think that maybe he pressed the buzzer...?
+
+Gumshoe:<br>
+Yeah, I thought about that, so I asked around down there... ...but they said that the buzzer never went off that night. Also, we {{Color|#E16935|couldn't find any fingerprints}} on the buzzer. Mr. Bullard, the victim, wasn't wearing any gloves, by the way. Just so you know.
+
+Phoenix:<br>
+{{Color|#0070C0|(Hmm... I think we'd better go and talk to that guard about this {{Color|#E16935|emergency buzzer}}.)}}
+
+{{Color|#0070C0|Emergency Buzzer added to the Court Record.}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Button (subsequent times)
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+Oh, there's a button here. Let's see...
+
+Buzzer:<br>
+{{Color|#E16935|*BEEP BEEP BEEEEEEEEEP!!*}}
+
+Gumshoe:<br>
+Hey! Cut it out! Don't press that!
+
+Maya:<br>
+Ha ha ha! That was pretty funny. I never knew Detective Gumshoe could jump like that!
+
+Phoenix:<br>
+What is that button anyway?
+
+Gumshoe:<br>
+It's an {{Color|#E16935|emergency buzzer}}! It says it right there on the panel!
+
+Maya:<br>
+Oops, you're right! It's written right there! Nick, how many times have I told you to read the instructions first!?
+
+Gumshoe:<br>
+This alarm's connected to the basement guard room. It's used to summon security up here.
+
+Phoenix:<br>
+...Really? Then it's possible on the {{Color|#E16935|night of the crime}}...
+
+Maya:<br>
+Ooh! So when the CEO was attacked... ...do you think that maybe he pressed the buzzer...?
+
+Gumshoe:<br>
+Yeah, I thought about that, so I asked around down there... ...but they said that the buzzer never went off that night. Also, we {{Color|#E16935|couldn't find any fingerprints}} on the buzzer. Mr. Bullard, the victim, wasn't wearing any gloves, by the way. Just so you know.
+
+Phoenix:<br>
+{{Color|#0070C0|(Hmm... I think we'd better go and talk to that guard about this {{Color|#E16935|emergency buzzer}}.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Bookshelf
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+These look like some kind of bookshelf/rolling cabinet hybrid.
+
+Maya:<br>
+...Nnnnnf! I can't get in between these two shelves!
+
+Phoenix:<br>
+Don't strain yourself trying. It looks like the shelves are controlled by a special panel.
+
+Maya:<br>
+So I guess it's one shelf at a time, huh? Looks like they're filled with bunches of files.
+
+Phoenix:<br>
+Yeah, files filled with data about security jobs they were hired to handle.
+
+Maya:<br>
+It'd be a good night's reading. ...If you've got insomnia. I was hoping for something a little bit more exciting... Like UFOs or something.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = What happened
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+Detective Gumshoe. Tell us what you know about the murder!
+
+Gumshoe:<br>
+Umm, OK. But the thing is, I'm really not supposed to...
+
+Maya:<br>
+Hey, come on! What about how we "put our hearts into our work"? Things are really "working against us" right now and we need help...!
+
+Gumshoe:<br>
+OK, OK! I tell you! Just don't start crying on me, OK pal?
+
+Maya:<br>
+OK. I won't cry on you, pal.
+
+Gumshoe:<br>
+The victim's name is Kane Bullard. He was the CEO of KB Security and a pretty big fella in his own right. His corpse was discovered at 9:00 this morning... His estimated time of death was {{Color|#E16935|1:00 in the morning on October 12th}}. Cause of death was blunt force trauma to the head. Probably an object in this room.
+
+Phoenix:<br>
+{{Color|#0070C0|(It happened at exactly the same time that Mask☆DeMasque was stealing the urn, huh...)}}
+
+{{Color|#0070C0|Autopsy Report added to the Court Record.}}
+
+Maya:<br>
+So why did it take almost an entire day to discover the body?
+
+Gumshoe:<br>
+There's a good explanation for that one. Bullard's body was stashed away {{Color|#E16935|inside that safe}}.
+
+Phoenix:<br>
+Safe...? {{Color|#0070C0|(Well, it is pretty big...)}}
+
+Gumshoe:<br>
+Nobody had heard from him, and when they opened the safe this morning, out he came...
+
+Phoenix:<br>
+Oh, so the body fell out... {{Color|#0070C0|(That white string must be the shape from when he fell out.)}}
+
+Maya:<br>
+I think we still need some more information about Mr. Billiard...
+
+Phoenix:<br>
+{{Color|#0070C0|(Maybe you could start by getting the man's name right.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = What happened (subsequent times)
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+Detective Gumshoe. Tell us what you know about the murder!
+
+Gumshoe:<br>
+Umm, OK. But the thing is, I'm really not supposed to...
+
+Maya:<br>
+Hey, come on! What about how we "put our hearts into our work"? Things are really "working against us" right now and we need help...!
+
+Gumshoe:<br>
+OK, OK! I tell you! Just don't start crying on me, OK pal?
+
+Maya:<br>
+OK. I won't cry on you, pal.
+
+Gumshoe:<br>
+The victim's name is Kane Bullard. He was the CEO of KB Security and a pretty big fella in his own right. His corpse was discovered at 9:00 this morning... His estimated time of death was {{Color|#E16935|1:00 in the morning on October 12th}}. Cause of death was blunt force trauma to the head. Probably an object in this room.
+
+Phoenix:<br>
+{{Color|#0070C0|(It happened at exactly the same time that Mask☆DeMasque was stealing the urn, huh...)}}
+
+Maya:<br>
+So why did it take almost an entire day to discover the body?
+
+Gumshoe:<br>
+There's a good explanation for that one. Bullard's body was stashed away {{Color|#E16935|inside that safe}}.
+
+Phoenix:<br>
+Safe...? {{Color|#0070C0|(Well, it is pretty big...)}}
+
+Gumshoe:<br>
+Nobody had heard from him, and when they opened the safe this morning, out he came...
+
+Phoenix:<br>
+Oh, so the body fell out... {{Color|#0070C0|(That white string must be the shape from when he fell out.)}}
+
+Maya:<br>
+I think we still need some more information about Mr. Billiard...
+
+Phoenix:<br>
+{{Color|#0070C0|(Maybe you could start by getting the man's name right.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Detective Atmey
+}}
+{{NavBox row
+|
+|
+Maya:<br>
+So, umm... What happened to Mask☆DeMasque?
+
+Gumshoe:<br>
+He's at the detention center screaming like a madman... "Investigate me agaaaaain!" he keeps yelling.
+
+Phoenix:<br>
+Ah, no no. I didn't mean him. He's not the real thief anyway, right?
+
+Gumshoe:<br>
+Oh, you mean that "Detective" Atmey? Ho ho ho ho ho... Oh, that was great! That guy got what he deserved! Ho ho ho ho!
+
+Maya:<br>
+Now that's the Detective I know and love.
+
+Gumshoe:<br>
+Think about it... Atmey was always around when a calling card showed up. But he always mysteriously disappeared when the heists took place! "I was hiding at the crime scene"... Heh! Yeah right! That's the lamest thing I've ever heard! That's how you just knew he was the thief!
+
+Phoenix:<br>
+That would explain how he was able to retrieve the stolen item he keeps bragging about.
+
+Gumshoe:<br>
+Yeah, he just did that to make himself look like a great detective. That's all. ...But there's this one thing I can't figure out about his {{Color|#E16935|first heist}}...
+
+Phoenix:<br>
+His first heist...?
+
+Gumshoe:<br>
+Yeah, the "Tear of Emanon" case. There was a {{Color|#E16935|witness}} on that one.
+
+Maya:<br>
+A witness...?
+
+Gumshoe:<br>
+Here, I saved the newspaper clipping... Since the thief is already under arrest, you guys can keep it.
+
+Maya:<br>
+Hey, this guard here... Haven't I seen him somewhere before?
+
+Phoenix:<br>
+{{Color|#0070C0|(It's pretty small so it's kind of hard to see, but now that she mentions it...)}}
+
+{{Color|#0070C0|Newspaper Clipping added to the Court Record.}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Detective Atmey (subsequent times)
+}}
+{{NavBox row
+|
+|
+Maya:<br>
+So, umm... What happened to Mask☆DeMasque?
+
+Gumshoe:<br>
+He's at the detention center screaming like a madman... "Investigate me agaaaaain!" he keeps yelling.
+
+Phoenix:<br>
+Ah, no no. I didn't mean him. He's not the real thief anyway, right?
+
+Gumshoe:<br>
+Oh, you mean that "Detective" Atmey? Ho ho ho ho ho... Oh, that was great! That guy got what he deserved! Ho ho ho ho!
+
+Maya:<br>
+Now that's the Detective I know and love.
+
+Gumshoe:<br>
+Think about it... Atmey was always around when a calling card showed up. But he always mysteriously disappeared when the heists took place! "I was hiding at the crime scene"... Heh! Yeah right! That's the lamest thing I've ever heard! That's how you just knew he was the thief!
+
+Phoenix:<br>
+That would explain how he was able to retrieve the stolen item he keeps bragging about.
+
+Gumshoe:<br>
+Yeah, he just did that to make himself look like a great detective. That's all. ...But there's this one thing I can't figure out about his {{Color|#E16935|first heist}}...
+
+Phoenix:<br>
+His first heist...?
+
+Gumshoe:<br>
+Yeah, the "Tear of Emanon" case. There was a {{Color|#E16935|witness}} on that one.
+
+Maya:<br>
+A witness...?
+
+Gumshoe:<br>
+Here, I saved the newspaper clipping... Since the thief is already under arrest, you guys can keep it.
+
+Maya:<br>
+Hey, this guard here... Haven't I seen him somewhere before?
+
+Phoenix:<br>
+{{Color|#0070C0|(It's pretty small so it's kind of hard to see, but now that she mentions it...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Prosecutor Godot
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+Ooh! That prosecutor! I really don't like that guy! The way he used our own evidence to do that to Mr. DeLite...
+
+Gumshoe:<br>
+Yeah, I think he did it that way just 'cause he knew it'd hurt more... That's what my gut tells me anyway.
+
+Phoenix:<br>
+So who is that java addicted, masked maniac anyway?
+
+Gumshoe:<br>
+Prosecutor Godot? He's quite the enigma, huh? The thing is, pal... I never even heard of the guy before. He just showed up one day at the prosecutor's office. ...Came outta nowhere.
+
+Phoenix:<br>
+That's right, he said this was his first case as a prosecutor!
+
+Gumshoe:<br>
+And it's true... According to the records, anyway. But! No way he's an amateur. He's an iceman in court, a maverick that give ''[sic]'' me goosebumps.
+
+Maya:<br>
+Goosebumps...? You?
+
+Gumshoe:<br>
+Yeah. I knew something was off about him, so I asked around... Nobody would talk to me... They all just turned the other way.
+
+Maya:<br>
+Poor Detective Gumshoe... I had no idea you were so unpopular...
+
+Gumshoe:<br>
+Ah, no. That's not what I meant...
+
+Phoenix:<br>
+{{Color|#0070C0|(That Godot guy acts like he knows me and has a grudge against me... I get the feeling he's hiding some kind of dark secret...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The victim (appears after presenting Kane Bullard profile)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Can you tell us some more about Mr. Bullard?
+
+Maya:<br>
+He was the CEO of KB Security, right? What kind of company is it anyway?
+
+Gumshoe:<br>
+Well, the company basically sends security teams out to buildings to guard them. Mr. Bullard must've had the chance to learn a lot of secrets doing this kinda work.
+
+Phoenix:<br>
+Oh? And?
+
+Gumshoe:<br>
+And... I don't know how to put this, but the guy was kind of a moneygrubber.
+
+Maya:<br>
+Really? Me too! I just love money! I can't ever get enough!
+
+Phoenix:<br>
+{{Color|#0070C0|(Please stop leaning in towards me like that... You aren't getting to my wallet.)}}
+
+Gumshoe:<br>
+Anyway, it looks like he did some pretty shifty stuff to earn his millions.
+
+Maya:<br>
+Oh! So that's my problem! I think I need to be shiftier!
+
+Phoenix:<br>
+{{Color|#0070C0|(Lemme go already...)}}
+
+Gumshoe:<br>
+Apparently he was involved in selling trade secrets between rival companies.
+
+Maya:<br>
+Ooh, that's pretty dirty and underhanded.
+
+Gumshoe:<br>
+Yeah. Oh! KB Security used to head security operations against Mask☆DeMasque.
+
+Maya:<br>
+What? Really?
+
+Gumshoe:<br>
+Yeah, and after screwing up so many times... ...the company's reputation really took a nosedive.
+
+Phoenix:<br>
+{{Color|#0070C0|(So it really was Bullard who sent Ron the blackmail letter, huh...?)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Magatama
+}}
+{{NavBox row
+|
+|
+Maya:<br>
+Umm, so about this...?
+
+Gumshoe:<br>
+Hey! Thanks, pal! How did you know I had a sore throat anyway? ...*chomp*
+
+Maya:<br>
+Hey! What are you doing!?
+
+Gumshoe:<br>
+Ack! Sorry, that thing's all smooth and shiny, so I thought it was a piece of candy or something.
+
+Phoenix:<br>
+I can't believe you ate the whole thing in one go...
+
+Gumshoe:<br>
+I almost swallowed it too, pal...
+
+Maya:<br>
+Ohh... My poor Magatama...
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Treasure Exhibit Poster
+}}
+{{NavBox row
+|
+|
+Gumshoe:<br>
+I still got no idea why Mask☆DeMasque would go after a broken old pot like...
+
+Maya:<br>
+<nowiki>*</nowiki>glare*
+
+Gumshoe:<br>
+Ah, I mean this tasteful, old family heirloom...
+
+Phoenix:<br>
+Good point. Why go after a worthless piece of junk like...
+
+Maya:<br>
+<nowiki>*</nowiki>glare*
+
+Phoenix:<br>
+I, um... I mean worthless in a good way I mean, this is a first for the guy... {{Color|#0070C0|(Adrian Andrews hired Atmey as security before the calling card even came... I wonder if that has anything to do with how things played out...?)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Camera Data or Security Camera Photo
+}}
+{{NavBox row
+|
+|
+Phoenix:<br>
+The thief in the photo taken by the security camera is missing his broach...
+
+Gumshoe:<br>
+Yup. The thing is, there's no evidence that the photo was tampered with. It was definitely taken at 12:58 AM.
+
+Phoenix:<br>
+{{Color|#0070C0|(I turned the tables at the trial today with {{Color|#E16935|the mystery of this missing broach}}. I wonder if there's something more to this missing piece of costume jewelry?)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Shichishito
+}}
+{{NavBox row
+|
+|
+Maya:<br>
+So Detective Atmey wasn't hit in the back of the head after all?
+
+Gumshoe:<br>
+That's right. Because he was the real thief! He wanted it to look like he was knocked out... So he bent it on purpose. I'd stake my reputation on it.
+
+Maya:<br>
+Grrr... What kind of a creep would ruin an antique for that...?
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Blackmail Letter
+}}
+{{NavBox row
+|
+|
+Phoenix:<br>
+About this blackmail letter...
+
+Gumshoe:<br>
+Yeah, I've been thinking a lot about it, too, pal. Why would Kane Bullard have been blackmailing Ron DeLite anyway...?
+
+Phoenix:<br>
+Well, Mr. DeLite used to work at KB Security, right? But what was it that made him quit?
+
+Maya:<br>
+Nick, that's it! Maybe that's the same reason he's being blackmailed!
+
+Gumshoe:<br>
+Well... I'm in the middle of investigating that right now.
+
+Maya:<br>
+Oh... Alright.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Ron's Wallet or CEO Office Key Card
+}}
+{{NavBox row
+|
+|
+Gumshoe:<br>
+This is proof that Ron DeLite was here at the crime scene when the murder happened.
+
+Phoenix:<br>
+{{Color|#0070C0|(His wallet... and this key card, huh...)}}
+
+Maya:<br>
+I think we need to ask Mr. DeLite some more about those two things.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Kane's List
+}}
+{{NavBox row
+|
+|
+Maya:<br>
+Umm, so about this...
+
+Gumshoe:<br>
+Huh? What's that?
+
+Phoenix:<br>
+Hey! Wait a minute, Maya!
+
+Maya:<br>
+What's wrong?
+
+Phoenix:<br>
+We copied that data without permission... Don't show it to him. He might get mad at us.
+
+Gumshoe:<br>
+So? What are you whispering about?
+
+Maya:<br>
+Err... Oh, it's nothing. It's just my billfold.
+
+Gumshoe:<br>
+That's a pretty thick billfold you got there, pal. ...Now I really want you to show it to me.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Newspaper Clipping
+}}
+{{NavBox row
+|
+|
+Gumshoe:<br>
+This was his first heist, and I guess I underestimated him. I was sure I was going to get him, so I was careless and lost the info on the witness.
+
+Phoenix:<br>
+By {{Color|#E16935|witness}}, do you mean the guard in this photo?
+
+Gumshoe:<br>
+Yeah, he and the detective worked together to try catching Mask☆DeMasque...
+
+Maya:<br>
+But, he got away anyway, huh?
+
+Gumshoe:<br>
+That guard... I got the weird feeling that I've seen him around lately.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Mia Fey profile
+}}
+
+{{NavBox row
+|
+|
+Gumshoe:<br>
+Oh! That's Ms. Mia Fey! She was a truly beautiful person, pal.
+
+Maya:<br>
+Huh? You knew her? You knew my sis?
+
+Gumshoe:<br>
+Sure. Everybody in the police force knew her. ...We all lost a great friend that day... I-I just got something in my eye...! ...I'm not crying!
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Maya Fey profile
+}}
+{{NavBox row
+|
+|
+Gumshoe:<br>
+You're such a familiar face to me now, you know? And now that I think about it, you're the real victim in this case, right? But for some strange reason, it's hard to think of you as a victim, pal.
+
+Maya:<br>
+You're darn right I'm the victim! That was our most precious treasure!
+
+Gumshoe:<br>
+Ha ha. You know, pal... I think I know why I can't think of you as a victim, ever.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Ron DeLite profile
+}}
+{{NavBox row
+|
+|
+Gumshoe:<br>
+I kind of feel sorry for him. He's kind of a sad young guy.
+
+Phoenix:<br>
+Yeah, and he seems to have a habit of always getting arrested prematurely.
+
+Gumshoe:<br>
+Well, it's just my personal opinion, but... I think the police should've investigated the whole thing more carefully.
+
+Maya:<br>
+But weren't YOU the one that arrested him with a giant goofy smile on your face...?
+
+Phoenix:<br>
+Come on, we don't have time to start with that. Let's just leave it alone.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Dick Gumshoe profile
+}}
+{{NavBox row
+|
+|
+Gumshoe:<br>
+I know I look a little rough around the edges. But the truth is, I'm a lot more "detective-like" than I used to be.
+
+Maya:<br>
+Really? Like what part?
+
+Gumshoe:<br>
+...Like the color of my coat.
+
+Maya:<br>
+Ah! You're right!
+
+Phoenix:<br>
+{{Color|#0070C0|(Yeah, but what about what's inside the coat...?)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Mask☆DeMasque or Luke Atmey profile
+}}
+{{NavBox row
+|
+|
+Gumshoe:<br>
+I always knew there was something suspicious about this guy! And I was right! It turned out that DeMasque was really that "Ace Detective" in disguise!
+
+Maya:<br>
+You really thought that?
+
+Gumshoe:<br>
+Huh? Of course! It's the stone-cold truth! Sooner or later, a guy like that always shows his true colors...
+
+Phoenix:<br>
+Yeah, well I think we saw a little too much of his colors today...
+
+Gumshoe:<br>
+Yeah... I gotta agree with you on that one.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Godot profile
+}}
+{{NavBox row
+|
+|
+Gumshoe:<br>
+The guy is a real puzzle, if you ask me. Then maybe I should be asking you! Do YOU know something about him?
+
+Phoenix:<br>
+Why would I know something?
+
+Gumshoe:<br>
+Well, it sure sounded like you two each other from the way you acted today.
+
+Maya:<br>
+It's Mr. Godot that acts like he knows Nick, not the other way around.
+
+Phoenix:<br>
+{{Color|#0070C0|(Exactly. You'd think I'd remember someone like him...)}}
+
+Gumshoe:<br>
+I still say the whole thing's a bit suspect.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Kane Bullard profile
+}}
+{{NavBox row
+|
+|
+Maya:<br>
+Detective Gumshoe! Tell us more about Mr. Shane Bluebard!
+
+Gumshoe:<br>
+That's "Kane Bullard", not "Shane Bluebard", pal.
+
+Maya:<br>
+Oh yeah... The victim in this case just doesn't make much of an impression on me.
+
+Phoenix:<br>
+Well, you were the victim up until Mr. Bullard was found dead.
+
+Gumshoe:<br>
+Yeah, and his body wasn't discovered until this morning.
+
+Phoenix:<br>
+Anyway, we don't have enough information yet. Can you help us out?
+
+Gumshoe:<br>
+Sorry... I'm actually a little confused myself. For some reason, I'm just blabbing like an idiot right now...
+
+Maya:<br>
+OK, Nick! Now is our chance to get more info about the victim, so hurry up and ask!
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Any other evidence
+}}
+{{NavBox row
+|
+|
+Maya:<br>
+Detective Gumshoe... About this right here...
+
+Gumshoe:<br>
+Sorry... It's hard to believe, but there's a limit to how much my brain can hold. I got two ears and two eyes, but I only got one brain.
+
+Phoenix:<br>
+{{Color|#0070C0|(I can see your eyes and the years... ...but the jury is still out on the brain thing...)}}
+
+Maya:<br>
+Hey, Nick, if you have something to say, just come out and say it.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Any other profile
+}}
+{{NavBox row
+|
+|
+Maya:<br>
+Detective Gumshoe. What about this person?
+
+Gumshoe:<br>
+Sorry, pal... To be honest, my head is so full right now it feels like it's gonna burst.
+
+Phoenix:<br>
+{{Color|#0070C0|(Note to self: Keep hair away from Gumshoe's head.)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+''Wright & Co. Law Offices''
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Kane Bullard profile
+}}
+{{NavBox row
+|
+|
+Maya:<br>
+He's the victim in this case. "Lame Blowhard"...
+
+Phoenix:<br>
+No, it's "Kane Bullard"!
+
+Maya:<br>
+I know, but he looks so ugly!
+
+Phoenix:<br>
+Well, why don't you remember at least the "Bull" part of his name and riff off of that?
+
+Maya:<br>
+...Now that you mention it, I guess he does kinda look like an ugly old bull.
+
+Phoenix:<br>
+{{Color|#0070C0|(Hmm... We still don't know very much about this victim.)}}
+
+Maya:<br>
+So, he's the one who sent the blackmail letter to Mr. DeLite, right?
+
+Phoenix:<br>
+It looks that way. {{Color|#0070C0|(But we still need to look into this guy some more.)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+''DeMasque's Hideout''
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Kane Bullard profile
+}}
+{{NavBox row
+|
+|
+Desirée:<br>
+Oh, I know him... This is Ronnie's boss, the CEO guy.
+
+Phoenix:<br>
+Well, now he's an ex-boss. Someone killed him last night.
+
+Desirée:<br>
+Naturally, I know that. He was a pretty sly man, let me tell you.
+
+Maya:<br>
+Oh really...?
+
+Desirée:<br>
+You bet he was. He made Ronnie "Chief" of one of the security teams. But that was just so he could work him like a slave.
+
+Maya:<br>
+Did Mr. DeLite ever have a problem with Mr. Bullard himself?
+
+Phoenix:<br>
+{{Color|#0070C0|(Even if he did, you think she'd ever tell you about it...?)}}
+
+Desirée:<br>
+Well Ronnie isn't the type to complain about that kind of thing. I tried to get him to talk to me about work, but he never would.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+<center>{{Color|green|October 13<br>KB Security<br>Security Guard Office}}</center>
+
+
+Phoenix:<br>
+Wow... This is really something else.
+
+Maya:<br>
+For a security guard office, it sure doesn't feel very secure.
+
+Phoenix:<br>
+{{Color|#0070C0|("KB Security Guard"...! Uh oh, I just remembered... Larry might be...)}}
+
+Butz:<br>
+Hey, Nick! Wassup!
+
+Phoenix:<br>
+{{Color|#0070C0|(Ugh! So he IS here...)}}
+
+Butz:<br>
+Yo! How's it hanging, dude? And you got my sweet little Maya with you, too!
+
+Maya:<br>
+Hi, Larry!
+
+Butz:<br>
+Here I was working my fingers to the bone... And in walks an angel! I've got no problems with a daytime date. It's all good!
+
+Phoenix:<br>
+No, that's not what we're here for. We're investigating the Bullard murder case.
+
+Butz:<br>
+...Huh? Oh yeah! That's right! You're a lawyer, aren't you?
+
+Phoenix:<br>
+{{Color|#0070C0|(He's so hopelessly clueless.)}}
+
+Butz:<br>
+Well, if it's about the murder case, boy have I got some {{Color|#E16935|good info}} for you!
+
+Maya:<br>
+Really!? What is it!?
+
+Butz:<br>
+Hmm... Well, I don't mind sharing with my sweet little Maya. But Nick here is a different story!
+
+Maya:<br>
+But Larry, I thought you two were old school buddies...
+
+Butz:<br>
+That was then and this is now.
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Desk on left
+}}
+
+{{NavBox row
+|
+|
+Butz:<br>
+That's my partner's seat.
+
+Phoenix:<br>
+Your... partner?
+
+Butz:<br>
+Well, that's what I call her. She's my superior, actually. ...Kind of a weird old lady.
+
+Maya:<br>
+Umm... There's tea spilled all over that machine, you know!
+
+Butz:<br>
+Oh, don't worry about it. Just the other day, I spilled some chocolate milk on mine. It still works fine, more or less. They really know how to build them, I guess.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Poster on wall
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Something is written on this poster in fine print.
+
+Maya:<br>
+"A Guard's 5 Commandments" ...Wow, this sounds serious. Let's see what it says... #1: Obey thy superior #2: Respect thy superior #3: Smile at thy superior #4: Salute thy superior #5: Buy donuts for thy superior upon command It's signed, "Wendy Oldbag, Head Supervisor".
+
+Butz:<br>
+She's one tough old bird, let me tell you. Cross her and you come face-to-face with her real, genuine ray gun!
+
+Phoenix:<br>
+...Yeah, sounds scary alright.
+
+Butz:<br>
+Well, fortunately she's on vacation. That's why I'm so relaxed right now.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Jacket
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+...Hey, Larry. That's your jacket, isn't it?
+
+Butz:<br>
+That's right.
+
+Maya:<br>
+Umm... Did you know you hung it right on top of some kind of lever?
+
+Butz:<br>
+Yeah, sure. I was told to never, ever, touch that lever. She scowled and huffed at me, "Something terrible will happen if you do! Got it, greenhorn?"
+
+Maya:<br>
+...So why hang your jacket on such an important lever?
+
+Butz:<br>
+Because it got me curious. If the jacket's weight pulls the lever down, that's what they call an "accident". Doesn't the suspense just kill you? Don't you want to know what'll happen? Huh?
+
+Maya:<br>
+It's true... It's killing me, too! What about you, Nick?
+
+Phoenix:<br>
+Yeah, but for a different reason...
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Wall next to screens
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+Wow! Take a look at these things here! Hey! Hey, Larry! What are they!?
+
+Butz:<br>
+Hmm...
+
+Phoenix:<br>
+Did you say, "Hmm"?
+
+Butz:<br>
+Hey, man. It's not like I have to know what they are to do my job. I... I always thought they were just some kind of decoration or something.
+
+Maya:<br>
+Oh boy...
+
+Phoenix:<br>
+{{Color|#0070C0|(How did this guy ever get a job here anyway...?)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Screens
+}}
+
+{{NavBox row
+|
+|
+Butz:<br>
+Those screens there show what's going on all over the building. Everywhere. And it's my job to keep a steady eye on them. All of them.
+
+Phoenix:<br>
+I wouldn't sound so smug if I were you.
+
+Maya:<br>
+Can you watch regular TV on these, too?
+
+Phoenix:<br>
+{{Color|#0070C0|(If anyone would sit here and watch TV instead of working, it's Larry.)}}
+
+Butz:<br>
+Hey, Maya, I'm a pro. OK? Besides, you can't get regular TV on it.
+
+Phoenix:<br>
+And how do you know that, Larry?
+
+Butz:<br>
+Because that was my first bit of investigation, if you know what I mean. ... I know what you're thinking! It was a professional investigation, alright!?
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Chair on right
+}}
+
+{{NavBox row
+|
+|
+Butz:<br>
+That's my workstation. Pretty cool, huh? I keep a steady eye on the monitors and use that mic for communicating.
+
+Maya:<br>
+Look at all this equipment. It must be hard to operate.
+
+Butz:<br>
+No biggie. I think there's an instruction manual somewhere in this room.
+
+Maya:<br>
+"Somewhere"...?
+
+Phoenix:<br>
+"Instruction manual"...? What are you going to do in an emergency?
+
+Butz:<br>
+Well, I guess I'd start by calmly looking for the instruction manual. During that time, my partner, the old lady, would calmly look for her reading glasses. That's what us security professionals call "teamwork".
+
+Phoenix:<br>
+{{Color|#0070C0|(Even Maya and Pearls could run this place better.)}}
+
+Maya:<br>
+Hey! What's that supposed to mean!
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Good info
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+So what's this "good info" you were talking about, Larry?
+
+Butz:<br>
+Hey! I'm a guard! A pro! I can't just give away information for free!
+
+Phoenix:<br>
+{{Color|#0070C0|(He wants a bribe? I thought professionals were more, I don't know... HONEST!?)}} ...Can you talk to him, Maya?
+
+Maya:<br>
+Larry! Tell us already! What's the "good info"!?
+
+Butz:<br>
+Hey, I like that! This kitten has got some claws! OK, you really want to know?
+
+Maya:<br>
+Yes, yes! So tell me!
+
+Butz:<br>
+OK. So the thing is... Ron DeLite was an employee here. And naturally since I'm a pro, I looked into his background. Follow me?
+
+Maya:<br>
+Yes, you're a pro! I follow you! Go on!
+
+Butz:<br>
+Well one year ago, Ron DeLite was fired! And there was no warning at all! It just happened all of a sudden! I know this is a small company, but I think that was pretty awful.
+
+Maya:<br>
+I guess he must have done something bad to have gotten fired like that.
+
+Butz:<br>
+Like maybe skipping out of work to go pick up hot chicks or something...
+
+Phoenix:<br>
+{{Color|#0070C0|(No, that's just you...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Security guard
+}}
+{{NavBox row
+|
+|
+Phoenix:<br>
+So what is it like to be a part-time security guard?
+
+Butz:<br>
+Lemme tell you, it's tough. Well, you know me... I get by alright, I guess. First, I have to keep my eye on those monitors. All the time.
+
+Maya:<br>
+Monitors?
+
+Butz:<br>
+There are {{Color|#E16935|security cameras}} set in each room around the building. It's really hard! Sometimes I feel like my eyes are gonna fell out!
+
+Maya:<br>
+Oh...
+
+Butz:<br>
+And if I see something suspicious, I have to contact one of the teams.
+
+Maya:<br>
+What "teams"?
+
+Butz:<br>
+The security teams for this company. They're supposedly the best in the business. But I'm no amateur either, so if it's something small, I don't bother calling them.
+
+Phoenix:<br>
+{{Color|#0070C0|(So in other words, you basically watch TV screens all day long...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The night of the crime
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+You were in this office when the murder took place, weren't you?
+
+Butz:<br>
+Wh-Why do you say that? This is just a part-time job for me! And I can't operate the equipment! And I'm dumb!
+
+Phoenix:<br>
+Even if it is part-time and you are dumb, you're still in charge of security here!
+
+Butz:<br>
+Hey gimme a break! Don't try to pin the whole thing on me! That's not fair, Nick!
+
+Phoenix:<br>
+...Huh?
+
+Maya:<br>
+I don't think you can expect someone like him to take any responsibility.
+
+Phoenix:<br>
+Anyway, the point is you were here that night, right?
+
+Butz:<br>
+...
+
+<center>'''2 PSYCHE-LOCKS'''</center>
+
+
+Phoenix:<br>
+{{Color|#0070C0|(Oh no, I knew something smelled bad, and it was the Butz after all...)}}
+
+Butz:<br>
+Well, it's like I always say. That was then and this is now. OK?
+
+Phoenix:<br>
+{{tt|{{Color|#0070C0|(It looks like I'm going to have to break his Psyche-Locks after all.)}}|Changed from [It looks like I'm going to have to break his Psyche-Lock after all.] in the original release}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The night of the crime (subsequent times, before breaking Psyche-Locks)
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+Larry, I want you to tell me about the night of the murder.
+
+Butz:<br>
+Aw, man. Why do we have to talk about that?
+
+<center>'''2 PSYCHE-LOCKS'''</center>
+
+
+Butz:<br>
+Wh-Why don't we talk about what we're gonna do tonight instead, Maya!?
+
+Phoenix:<br>
+{{Color|#0070C0|({{tt|Argh... I won't get anywhere if I can't break these Psyche-Locks...|Changed from [Argh... I won't get anywhere if I can't break this Psyche-Lock...] in the original release}} I think I have to present {{Color|#E16935|Maya's Magatama}} to get the ball rolling here...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The night of the crime (after breaking Psyche-Locks)
+}}
+
+{{NavBox row
+|
+|
+Butz:<br>
+Oooh... I knew it...! It's all my fault! It's my fault that the Boss was killed! My fault!!
+
+Maya:<br>
+Larry...
+
+Butz:<br>
+There was nothing I could do! I have important issues to deal with too, man!
+
+Phoenix:<br>
+What happened that night anyway?
+
+Butz:<br>
+Aaah... My Donna happened.
+
+Maya:<br>
+Huh? Your Donna?
+
+Phoenix:<br>
+{{Color|#0070C0|(I got a bad feeling about this...)}}
+
+Butz:<br>
+Yeah, my Donna called and said, "I have to talk to you right away..." So I went to see her and... he was standing right there next to her!
+
+Maya:<br>
+Um, who was?
+
+Butz:<br>
+Her new boyfriend! It was like some horrible joke! Before I knew what was going on, the guy socked me right in the kisser! Normally I'm the one that does the punching! Isn't that right, Maya!?
+
+Maya:<br>
+Y-Yeah...
+
+Phoenix:<br>
+S-So is that why you left the security guard office?
+
+Butz:<br>
+WAAAAAAH!! I'M SORRRRY! It-It-It's all my faaaaault! H-How can I ever make up for it, Nick!? What can I do!? Whaaat!? Wah haa waa...
+
+Maya:<br>
+He's curled up on the floor, crying like a baby.
+
+Phoenix:<br>
+Oh boy...
+
+Butz:<br>
+...Nick! Is there anything I can do!? Anything! Just name it! I'll do whatever I have to do to make up for it! I swear I will!
+
+Phoenix:<br>
+Larry...
+
+Maya:<br>
+Hey Nick, as long as he's offering, why don't you show him the {{Color|#E16935|evidence}} we've got?
+
+Phoenix:<br>
+{{Color|#0070C0|(She's right. Maybe we'll get at least one bit of useful information from him...)}}
+
+Butz:<br>
+Niiiiiick...
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Emergency buzzer (appears after breaking Psyche-Locks, clearing "The night of the crime" Talk option, and presenting CEO Office Buzzer)
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+Umm, I accidentally pressed the buzzer earlier...
+
+Butz:<br>
+Yeah, I heard it. So that was you, huh?
+
+Phoenix:<br>
+You're a security guard, aren't you? Why didn't you come to the CEO's office!?
+
+Butz:<br>
+Well, this is the 3rd floor of the basement. The CEO's office is on the 1st floor... I thought it would be a good idea to, um... adopt a wait and see approach. Plus, there's a police detective here, right!? I just didn't think it was necessary!
+
+Phoenix:<br>
+{{Color|#0070C0|(It's as if he's trying to win an award for the laziest person on the planet...)}}
+
+Maya:<br>
+Umm... Let's get back to talking about the night of the murder, OK? Is it true that the buzzer didn't go off that night?
+
+Phoenix:<br>
+There must be a record, right? You must have had a look at it, right?
+
+Butz:<br>
+Of course I did! And I couldn't possibly have made a mistake either!
+
+Maya:<br>
+Do you think you could take just one more look for me? Pretty please?
+
+Butz:<br>
+Oh, OK... I just can't say no to you, Maya.
+
+Maya:<br>
+What do you think, Nick?
+
+Phoenix:<br>
+He's probably right... I don't think even Larry could make a mistake like that...
+
+Butz:<br>
+WAAAAAAAAAAH!!
+
+Maya:<br>
+Wh-What is it? What's wrong?
+
+Butz:<br>
+I-I made a mistake!
+
+Maya:<br>
+Huh? B-But how...?
+
+Butz:<br>
+It can't be... It's impossible!
+
+Phoenix:<br>
+OK, enough already! What about the records?
+
+Butz:<br>
+That night... It went off just once... In the morning... At around {{Color|#E16935|1 AM}}...
+
+Maya:<br>
+1 AM...? Th-That's {{Color|#E16935|when the m-murder happened}}!
+
+Butz:<br>
+R-Really? Are you serious!? That's terrible! It can't be!
+
+{{Color|#0070C0|Buzzer Record added to the Court Record.}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Emergency buzzer (subsequent times)
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+Umm, I accidentally pressed the buzzer earlier...
+
+Butz:<br>
+Yeah, I heard it. So that was you, huh?
+
+Phoenix:<br>
+You're a security guard, aren't you? Why didn't you come to the CEO's office!?
+
+Butz:<br>
+Well, this is the 3rd floor of the basement. The CEO's office is on the 1st floor... I thought it would be a good idea to, um... adopt a wait and see approach. Plus, there's a police detective here, right!? I just didn't think it was necessary!
+
+Phoenix:<br>
+{{Color|#0070C0|(It's as if he's trying to win an award for the laziest person on the planet...)}}
+
+Maya:<br>
+Umm... Let's get back to talking about the night of the murder, OK? Is it true that the buzzer didn't go off that night?
+
+Phoenix:<br>
+There must be a record, right? You must have had a look at it, right?
+
+Butz:<br>
+Of course I did! And I couldn't possibly have made a mistake either!
+
+Maya:<br>
+Do you think you could take just one more look for me? Pretty please?
+
+Butz:<br>
+Oh, OK... I just can't say no to you, Maya.
+
+Maya:<br>
+What do you think, Nick?
+
+Phoenix:<br>
+He's probably right... I don't think even Larry could make a mistake like that...
+
+Butz:<br>
+WAAAAAAAAAAH!!
+
+Maya:<br>
+Wh-What is it? What's wrong?
+
+Butz:<br>
+I-I made a mistake!
+
+Maya:<br>
+Huh? B-But how...?
+
+Butz:<br>
+It can't be... It's impossible!
+
+Phoenix:<br>
+OK, enough already! What about the records?
+
+Butz:<br>
+That night... It went off just once... In the morning... At around {{Color|#E16935|1 AM}}...
+
+Maya:<br>
+1 AM...? Th-That's {{Color|#E16935|when the m-murder happened}}!
+
+Butz:<br>
+R-Really? Are you serious!? That's terrible! It can't be!
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Magatama (after clearing "The night of the crime" Talk option, before breaking Psyche-Locks)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+<center>'''2 PSYCHE-LOCKS'''</center>
+<center>{{Color|#E16935|-- The Night of the Crime --}}</center>
+
+Phoenix:<br>
+On the night of the crime, were you working hard like you were supposed to?
+
+Butz:<br>
+What? Huh? Of-Of-Of Of course I was! Why wouldn't I have been?
+
+Phoenix:<br>
+But didn't you sneak out of work just yesterday to go see Ms. DeLite?
+
+Butz:<br>
+Ah...! B-But that was that... and-and this is this!
+
+Phoenix:<br>
+Is there any chance that you snuck out of work last night, too...?
+
+Butz:<br>
+Never! I didn't sneak out! I tell you what! I'll even bet you a dollar!
+
+Phoenix:<br>
+{{Color|#0070C0|(A dollar, wow! Now that's confidence!)}}
+
+Butz:<br>
+What's with that drenched in the rain puppy look on your face!? Do you have evidence that I left my position or are you just pulling my chain!?
+
+Phoenix:<br>
+{{Color|#0070C0|(The evidence that Larry was not manning his station when the murder happened is...)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Ron's Wallet
+}}
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+''Leads to:''<br>
+"This wallet... You know about this, right?"
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present CEO Office Key Card
+}}
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+Phoenix:<br>
+This is the key card to the CEO's office, right?
+
+Butz:<br>
+Y-Yeah, that's right.
+
+Phoenix:<br>
+This key card was found inside a wallet.
+
+''Leads to:''<br>
+"This wallet... You know about this, right?"
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present anything else
+}}
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+Butz:<br>
+Whew... I was scared for a minute...
+
+Phoenix:<br>
+{{Color|#0070C0|(Hmmm... Larry seems pretty relieved...)}}
+
+Butz:<br>
+But I tell you I'm not relieved! I'll even bet you 70 cents!
+
+Phoenix:<br>
+{{Color|#0070C0|(I'm going to break this Psyche-Lock if it's the last thing I do!)}}
+
+Butz:<br>
+What's with that baby who had his favorite toy taken away from him look on your face?
+
+''Leads back to:''<br>
+"Do you have evidence that I left my position or are you just pulling my chain!?"
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+This wallet... You know about this, right?
+
+Butz:<br>
+I've never seen it before.
+
+Phoenix:<br>
+Liar! You hand delivered this wallet to Ms. DeLite just yesterday!
+
+Butz:<br>
+Gimme a break! You can't just expect me to remember every little thing that happens!
+
+Phoenix:<br>
+Well, I do expect you to remember something that happened just yesterday!
+
+-----
+
+Phoenix:<br>
+What time was it when you found this last night?
+
+Butz:<br>
+I guess it was around {{Color|#E16935|1:00 in the morning}} on the first floor of our company building.
+
+-----
+
+Butz:<br>
+{{tt|{{Color|#E16935|One o'clock}}... In the morning...?|Changed from [1 o'clock... In the morning...?] in the original release}}
+
+Phoenix:<br>
+That's right. In other words, Larry... At the time the of the murder, you were {{Color|#E16935|away from the security guard office}}!
+
+Butz:<br>
+AAAAAAAAH!!
+
+<center>'''1 LOCK BROKEN'''</center>
+
+
+Butz:<br>
+Y-Y-Yeah, b-b-but! th-there's ''[sic]'' something you didn't think about!
+
+Phoenix:<br>
+What's that?
+
+Butz:<br>
+My shift that day didn't start until 10:00 PM! The murderer might have snuck in {{Color|#E16935|before then}}!
+
+Phoenix:<br>
+...What do you mean by that?
+
+Butz:<br>
+If the murderer had snuck in before 10:00 PM... ...then it wasn't my fault! It was the fault of the guy whose shift was before mine!
+
+Phoenix:<br>
+{{Color|#0070C0|(Why do I have the feeling that he still doesn't get the seriousness of this...?)}} Listen up, Larry. We know beyond a shadow of a doubt that... {{color|green|the killer "snuck" into the CEO's office {{Color|#E16935|after}} 10:00 PM, during your shift!}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present CEO Office Key Card
+}}
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+''Leads to:''<br>
+"Larry... When you use this key card, does it leave a record?"
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present anything else
+}}
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+Butz:<br>
+Whew... Boy, you really had me scared!
+
+Phoenix:<br>
+{{Color|#0070C0|(I've never seen anyone look so relieved in my whole life...)}}
+
+Butz:<br>
+What's with that little lamb that can't get to sleep look on your face?
+
+Phoenix:<br>
+{{Color|#0070C0|(I guess I'm gonna have to rattle his cage a little bit more...)}}
+
+''Leads back to:''<br>
+"Listen up, Larry."
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+Larry... When you use this key card, does it leave a record?
+
+Butz:<br>
+Yeah, it does. But I can't show the record to just anyone you know...
+
+Phoenix:<br>
+That key card data was already made public in the trial today.
+
+Butz:<br>
+What!? I didn't know that! Any kind of request for info like that is supposed to go through me!
+
+Phoenix:<br>
+{{Color|#0070C0|(Boy does that sound a bit arrogant coming from a part time guard...)}} Anyway, according to the data, the door to the CEO's office was opened with this card... Furthermore, it was most definitely used at {{Color|#E16935|1 AM}}, the time of the murder!
+
+Butz:<br>
+No way!
+
+Phoenix:<br>
+Yes, someone used this to get into the CEO's office. That happened at {{Color|#E16935|1 AM on the night of the crime}}. Right in the middle of your shift!
+
+Butz:<br>
+Ooooh...
+
+Phoenix:<br>
+Larry, you can't duck your responsibility this time!
+
+Butz:<br>
+GYYYYYAAAAAAR! NOOO!
+
+<center>'''1 LOCK BROKEN'''</center>
+<center>{{Color|blue|Unlock Successful}}</center>
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Anything else (before breaking Psyche-Locks, then clearing "The night of the crime" Talk option)
+}}
+{{NavBox row
+|
+|
+Phoenix:<br>
+Hey, Larry, there's something I want you to look at...
+
+Butz:<br>
+Hey, Nick. I told you. I'm a pro. And you don't interrupt a pro when he's working. I don't have time to sit and chat with you, alright?
+
+Maya:<br>
+Oh, is that right...?
+
+Butz:<br>
+Oh! Heh heh, naturally I've got time for YOU though, Maya!
+
+Phoenix:<br>
+{{Color|#0070C0|(We're gonna have to squeeze this guy if we want to get more info out of him, huh?)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Attorney's Badge (after breaking Psyche-Locks, then clearing "The night of the crime" Talk option)
+}}
+{{NavBox row
+|
+|
+Butz:<br>
+That's not necessary, Nick. You don't have to threaten me. I'll tell you what I know. I know it's tough to tell, but I'm really sorry about what happened...
+
+Phoenix:<br>
+Wow, I've never seen Larry look so serious. I actually believe him...
+
+Maya:<br>
+Yeah... He's like a totally different person...
+
+Butz:<br>
+In that case, maybe you and I should get reacquainted.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Treasure Exhibit Poster, Ami Fey's Golden Statue or Shichishito (after breaking Psyche-Locks, then clearing "The night of the crime" Talk option)
+}}
+{{NavBox row
+|
+|
+Phoenix:<br>
+This is one of Kurain's greatest treasures.
+
+Butz:<br>
+I used to have zero interest in all of this old, junky stuff... But, now that I'm a new person, well... I can kinda see the appeal. Hey! I got it! Why don't we all go visit one of those musty old temples next time? 
+
+Maya:<br>
+...I think I could actually learn to like this new Larry.
+
+Phoenix:<br>
+Yeah, but he still hasn't told us anything useful.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = DeMasque's Calling Card, Security Camera Photo or Publicity Photo (after breaking Psyche-Locks, then clearing "The night of the crime" Talk option)
+}}
+{{NavBox row
+|
+|
+Butz:<br>
+Umm... Listen carefully, OK, Nick? I know you don't think much of me as a person... But I'm no thief. And I would never wear a goofy getup like that!
+
+Phoenix:<br>
+Umm... Nobody ever accused you of being a thief.
+
+Butz:<br>
+It's too much work for me. Making plans, writing calling cards, etc., etc... I'd rather just pull a dine and dash at a burger joint.
+
+Maya:<br>
+Burgers!? I love burgers, too!
+
+Butz:<br>
+Really? Well, how about it? Wanna go on a burger date tonight?
+
+Phoenix:<br>
+...At least pay for the food, because I'm not defending you again.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Blackmail Letter (after breaking Psyche-Locks, then clearing "The night of the crime" Talk option)
+}}
+{{NavBox row
+|
+|
+Maya:<br>
+Umm, so what about for this...?
+
+Butz:<br>
+Huh!? Maya, you shouldn't have! A love letter for me!?
+
+Maya:<br>
+Uh, no. Sorry. This is a blackmail letter.
+
+Butz:<br>
+Whaaaaat!? How do you know about that, Maya!?
+
+Maya:<br>
+Huh?
+
+Butz:<br>
+How much is Alexis demanding this time!?
+
+Phoenix:<br>
+Huh? Who is this "Alexis"?
+
+Maya:<br>
+Didn't we show him this letter yesterday, too? I'm pretty sure we did...
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Ron's Wallet (after breaking Psyche-Locks, then clearing "The night of the crime" Talk option)
+}}
+{{NavBox row
+|
+|
+Butz:<br>
+Ah! That's the wallet I found!
+
+Maya:<br>
+You found it when you snuck out of work to get socked in the kisser, right?
+
+Butz:<br>
+...I didn't "sneak out of work to get socked in the kisser". If only I had been more responsible at work... I might have spotted the murderer on the monitor like I was supposed to...
+
+Maya:<br>
+Larry... You really do feel bad, don't you?
+
+Butz:<br>
+Yeah, well... Maybe it's all for the best. ...I think it's brought Dessie and I closer together. Just like they say, "Every cloud has a silver lining". "You gotta see that old water glass as half-full", Am I right...?
+
+Phoenix:<br>
+... {{Color|#0070C0|(Now he's starting to sound like the Larry I know.)}}
+
+Maya:<br>
+Don't forget, Nick! Half-full!
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = CEO Office Key Card (after breaking Psyche-Locks, then clearing "The night of the crime" Talk option)
+}}
+{{NavBox row
+|
+|
+Phoenix:<br>
+So was this the card that was used by the culprit that night...?
+
+Butz:<br>
+Well, going off the serial number, then yeah. This card was used to open the CEO's office door at 1:00 in the morning. Your client had this card, right? Then it's a no-brainer. He's the killer, man.
+
+Maya:<br>
+Nnngh...
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = CEO Office Buzzer (after breaking Psyche-Locks, then clearing "The night of the crime" Talk option)
+}}
+{{NavBox row
+|
+|
+Maya:<br>
+Umm... The buzzer in the CEO's office is directly connected to this room, right?
+
+Butz:<br>
+That's right! Just like my heart is connected to yours, Maya!
+
+Maya:<br>
+...Huh?
+
+Butz:<br>
+Go ahead. Maya. Press the buzzer in your heart! I promise I'll come running to your rescue, like the professional guard I am!
+
+Maya:<br>
+Wow... That was pretty good.
+
+Butz:<br>
+Heh heh, thanks. I try!
+
+Phoenix:<br>
+Do you think you could tell us about the buzzer now?
+
+Maya:<br>
+Yes, please! Please tell us!
+
+Butz:<br>
+OK... I guess so. Prepare to be wowed!
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Buzzer Record
+}}
+{{NavBox row
+|
+|
+Butz:<br>
+You guys have really made me reflect on the way I've been living... But, the only problem is, with all this reflecting... Where is the time for love? Frankly, I think reflecting is a bit overrated, you know?
+
+Maya:<br>
+Wh-What are you going on about, Larry!?
+
+Phoenix:<br>
+Plus, do you honestly have any new info on the buzzer record?
+
+Butz:<br>
+Huh? The record? Ah, no... Nothing at all.
+
+Phoenix:<br>
+{{Color|#0070C0|(This guy reflects about as much as a piece of black carpeting...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Phoenix Wright profile (after breaking Psyche-Locks, then clearing "The night of the crime" Talk option)
+}}
+
+{{NavBox row
+|
+|
+Butz:<br>
+You're 26 years old, right? Don't you think it's about time you took a long, hard look at your life?
+
+Phoenix:<br>
+Uhh, sure.
+
+Butz:<br>
+The only time you can really screw up and hope to recover from it is when you're young!
+
+Maya:<br>
+Huh? Well, I guess so...
+
+Butz:<br>
+Naturally I'm not talking about you, Maya! You're already perfect!
+
+Phoenix:<br>
+{{Color|#0070C0|(It's hard to imagine Larry not screwing up at any age.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Pearl Fey profile (after breaking Psyche-Locks, then clearing "The night of the crime" Talk option)
+}}
+{{NavBox row
+|
+|
+Butz:<br>
+Seeing her makes me remember how important it is to stay young at heart! Even when you grow up, you gotta keep the part of your heart that's still pure...
+
+Maya:<br>
+You're so right about that!
+
+Phoenix:<br>
+I'm impressed that you can still think like that, Larry. After all, you went through some pretty tough times as a kid...
+
+Butz:<br>
+Huh? I did?
+
+Phoenix:<br>
+{{Color|#0070C0|(Something tells me it's more about self-induced amnesia than having a pure heart...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Dick Gumshoe profile (after breaking Psyche-Locks, then clearing "The night of the crime" Talk option)
+}}
+{{NavBox row
+|
+|
+Butz:<br>
+Oh, this guy? The detective? He was here before, drilling me with a ton of questions.
+
+Maya:<br>
+Really? Like, what did he ask?
+
+Butz:<br>
+Um, let's see... I can't remember.
+
+Maya:<br>
+Huh?
+
+Butz:<br>
+Well, you know... just a bunch of boring stuff.
+
+Phoenix:<br>
+{{Color|#0070C0|(Poor Detective Gumshoe...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Adrian Andrews profile (after breaking Psyche-Locks, then clearing "The night of the crime" Talk option)
+}}
+{{NavBox row
+|
+|
+Butz:<br>
+WHOA! WHO is this! Come on, man, don't hold out on me!
+
+Phoenix:<br>
+Forget about it. You don't need to know and I'm not telling you.
+
+Butz:<br>
+Hey now! I thought we were pals! I got a MAJOR thing for girls with black sleeveless shirts and glasses!
+
+Phoenix:<br>
+How do you know that!?
+
+Butz:<br>
+And if they have an orange-colored memo pad, I really lose my cool!
+
+Phoenix:<br>
+{{Color|#0070C0|(He has to be making that up... He can't really know Adrian... Can he...?)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Larry Butz profile (after breaking Psyche-Locks, then clearing "The night of the crime" Talk option)
+}}
+{{NavBox row
+|
+|
+Butz:<br>
+I'm 25 now. It's about time I started giving some serious thought to my life.
+
+Phoenix:<br>
+Good! That's the way you be! ...What exactly are you thinking about, though?
+
+Butz:<br>
+Well, you know... My future, my dreams...
+
+Maya:<br>
+Larry, when exactly does this "future" of yours start?
+
+Butz:<br>
+A man's life begins at 30! ...That's my theory anyway. I figure I got another 5 years of guilt-free screw-ups before I have to buckle down.
+
+Phoenix:<br>
+Larry, I think... Forget it. We're just gonna have to have a nice long talk next time...
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Kane Bullard profile (after breaking Psyche-Locks, then clearing "The night of the crime" Talk option)
+}}
+{{NavBox row
+|
+|
+Butz:<br>
+The CEO of our company. He was a pretty good guy.
+
+Maya:<br>
+Huh? Really?
+
+Butz:<br>
+Yeah, you bet! You know how I'm not very good about working hard, right?
+
+Phoenix:<br>
+Uh, yeah, I kinda noticed...
+
+Butz:<br>
+Well, guess what the boss said to me about that? "I don't expect much work from you, Larry. In return, just don't expect much pay."
+
+Maya:<br>
+I see...
+
+Butz:<br>
+I guess he had to follow some kind of dumb law about having security here in the building.
+
+Phoenix:<br>
+{{Color|#0070C0|(So, in order to pay the lowest wage possible, he went to the bottom of the barrel.)}}
+
+Butz:<br>
+To be honest, I really looked up to the boss. If I ever grow up to be a CEO, I wanna be just like him! And don't worry, Nick! I promise I'll hire you for security!
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Any other evidence (after breaking Psyche-Locks, then clearing "The night of the crime" Talk option)
+}}
+{{NavBox row
+|
+|
+Butz:<br>
+Umm... I think you know how much I want to help you guy, but... I really don't know what to say about it.
+
+Phoenix:<br>
+...
+
+Maya:<br>
+What is it, Nick?
+
+Phoenix:<br>
+It's just that he seems so... I don't know... "pleasant".
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Any other profile (after breaking Psyche-Locks, then clearing "The night of the crime" Talk option)
+}}
+{{NavBox row
+|
+|
+Butz:<br>
+I'm really sorry, Nick! I swear I want to change my ways. But the thing is... I just don't have any interest in men.
+
+Phoenix:<br>
+{{Color|#0070C0|(This guy really needs to get his mind out of the gutter...)}}
+
+Maya:<br>
+Larry's your stereotypical guy, alright.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+''After clearing "Kurain Village" Talk option in Wright & Co. Law Offices, clearing "Sacred Urn" Talk option in Lordly Tailor - Basement Warehouse, clearing "Love at first sight?" Talk option in Mask☆DeMasque's Hideout, clearing all Talk options and examining binder and button in KB Security - CEO's Office, and clearing "Emergency buzzer" Talk option in KB Security - Security Guard Office:''
+
+<center>{{Color|green|October 13<br>Detention Center<br>Visitor's Room}}</center>
+
+
+Ron:<br>
+Ah! M-Mr. Wright!
+
+Maya:<br>
+Mr. DeLite... Did they finish their interrogation?
+
+Ron:<br>
+Yes, but...! P-Please don't leave me alone anymoooooore!
+
+Phoenix:<br>
+...Mr. DeLite, you lied to us before, didn't you?
+
+Ron:<br>
+W-Well... Err, you see...
+
+Phoenix:<br>
+On the same night the Sacred Urn was stolen from Lordly Tailor Department Store... ...a blackmail letter you got summoned you to KB Security to hand over some money. And then, that's where the CEO, Kane Bullard, was murdered. But... there's only one Ron DeLite, am I right? So the only question is... Where were you that night? This time I want to hear the whole truth... Your life depends on it.
+
+Ron:<br>
+O-OK...
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Security guard
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+This guard monitors the visitor's room. He looks pretty nervous... ...standing near someone who went from thief to murderer overnight.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = {{tt|Mask☆DeMasque|Disappears after clearing "Blackmail letter" Talk option}}
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Mr. DeLite, do you still insist that you are Mask☆DeMasque...?
+
+Ron:<br>
+Isn't that what I've been saying since yesterday?
+
+Maya:<br>
+That was a quick response...
+
+Phoenix:<br>
+Tell me about it. To be honest, it's starting to get irritating.
+
+Maya:<br>
+B-But listen, Mr. DeLite! At the trial today, we learned the true identity of the thief, didn't we!?
+
+-----
+
+Atmey:<br>
+Hee hee hee ha ha ha Aha ha ha ha ha ha ha! Ho ho ho hee hee! Take a good look, everyone! Unable to find a rival worthy of my genius, I was forced to create one by myself! Here I am! The tragic clown...
+
+-----
+
+Ron:<br>
+I guess it's true... I wasn't the one who stole that urn...
+
+Maya:<br>
+Of course not. After all, you were at KB Security at the time.
+
+Phoenix:<br>
+So then the person dressed up as Mask☆DeMasque in this photo...
+
+Maya:<br>
+...It's gotta be Detective Atmey.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The night of the crime
+}}
+{{NavBox row
+|
+|
+Phoenix:<br>
+So that night, you didn't go to {{Color|#E16935|Lordly Tailor}}, you went to {{Color|#E16935|KB Security}}, right?
+
+Ron:<br>
+Yes... I went to KB Security at the time the blackmail note said I should.
+
+Maya:<br>
+Alright... What happened next?
+
+Ron:<br>
+Well, I used to work there, so I knew where the CEO's office was. I knocked... but there was no answer. So then I used the key card to unlock the door.
+
+Phoenix:<br>
+{{Color|#0070C0|(That's probably when he dropped his wallet...)}}
+
+Ron:<br>
+When I went into the CEO's office... someone was in there.
+
+Phoenix:<br>
+"Someone"...?
+
+Ron:<br>
+Then suddenly they bashed me over the head! Bam!
+
+Maya:<br>
+Was it Kane Bullard that hit you...?
+
+Ron:<br>
+I don't know. The person ran away while I was still stunned. When I came to my senses, the sight I saw left me speechless. The dead body of the CEO was right there in front of me! I thought I'd die myself! Anyway, I thought I should do something with the body...
+
+Phoenix:<br>
+So that's why you put it in the safe...?
+
+Ron:<br>
+...Yes, that's right. I used to be the chief of one of the security teams, so I knew how to open it.
+
+Maya:<br>
+OK... And what did you do after that?
+
+Ron:<br>
+Well, I got out of there, for starters! I was the one who set up the {{Color|#E16935|security cameras}} in that building... ...so I knew {{Color|#E16935|how to avoid being spotted}} by them!
+
+Maya:<br>
+Nick... All of a sudden, Mr. DeLite kinda sounds like the murderer to me...
+
+Phoenix:<br>
+{{Color|#0070C0|(Please don't say that...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Why you were fired
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+Mr. DeLite, is it true that one year ago... ...you were forced to quit KB Security?
+
+Ron:<br>
+Ah! H-How did you...!? I-I'm begging you! Please don't tell Dessie! Pleeeease!
+
+Maya:<br>
+D-Don't worry. We haven't told anyone yet...
+
+Ron:<br>
+Whew! Thank goodness... Err, no... I umm... But I suppose I'll have to tell her sometime... She'll f{{Color|grey|ind out eventually}}
+
+Maya:<br>
+Why have you been hiding it from her anyway?
+
+Ron:<br>
+Dessie would despise me if she ever found out I was living a {{Color|#E16935|life of crime}}. A criminal, a thief... She'd never forgive me! My marriage would be over!
+
+Maya:<br>
+Knowing that, why did you become a thief in the first place?
+
+Ron:<br>
+Because Dessie spends money like it's water. There's no job in the world that could bring in enough money... Except being a thief. At least, that's what I thought anyway.
+
+Phoenix:<br>
+{{Color|#0070C0|(So he became Mask☆DeMasque for Desirée, huh...?)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Blackmail letter (appears after presenting Newspaper Clipping)
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+This blackmail letter... Is this the first one you got?
+
+Ron:<br>
+No, of course not! But this is the first one that ever called me out to a specific location.
+
+Phoenix:<br>
+So, did you start receiving blackmail letters after this incident...?
+
+Ron:<br>
+Yes. Just a few days after the "Tear of Emanon" heist... That first letter... It said, "I know you did it".
+
+Maya:<br>
+So someone found out about your true identity? Just like that?
+
+Ron:<br>
+Ah, it's not easy being a master thief, you know! "I've got proof that it was you, so give up!" it went on to say. So in the end, I had to give up the treasure I went through all that trouble to steal...
+
+Phoenix:<br>
+Is that right... Hey! Hang on a second! What do you mean you had to "give it up"?
+
+Ron:<br>
+Oh, don't worry. After I put the jewel in the safe-deposit box the letter specified... ...someone sent me $10,000!
+
+Phoenix:<br>
+{{Color|#0070C0|(No one said anything about me being worried, you know...)}}
+
+Ron:<br>
+After that, I started getting {{Color|#E16935|the plans}} in the mail.
+
+Maya:<br>
+P-Plans...?
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Heist plans (appears after "Blackmail letter")
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+What are these "{{Color|#E16935|plans}}" you're talking about?
+
+Ron:<br>
+They were instructions on how to steal a crown or painting or some other rare treasure. They showed security blind spots, escape routes and even suggested training methods.
+
+Maya:<br>
+So you mean that the one who planned the heists wasn't you...?
+
+Ron:<br>
+No, it wasn't. I only planned the very first one. After that, I received plans from some very kind person! Incredibly detailed plans!
+
+Maya:<br>
+It sounds like Mr. DeLite is thankful to the person that was blackmailing him.
+
+Phoenix:<br>
+{{Color|#0070C0|(So Ron DeLite was Mask☆DeMasque after all...? But... Someone else is behind the thefts. Someone who planned it all out in detail!)}}
+
+Ron:<br>
+All I had to do was deposit the treasures I stole into the safe-deposit box. Then I just waited for the cash to come in the mail.
+
+Phoenix:<br>
+{{Color|#0070C0|(Could you try not to look so gleeful about it...?)}}
+
+Maya:<br>
+So you went after the Sacred Urn because of one of those plans, too?
+
+Ron:<br>
+Well, see... truth is, I've never seen the urn. All I did was follow the instructions and steal what I was told to steal.
+
+Phoenix:<br>
+Mr. DeLite... Is everything you've just told me the truth?
+
+Ron:<br>
+Yes... B-But please don't tell Dessie. OK?
+
+{{Color|#0070C0|Ron's Testimony added to the Court Record.}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Heist plans (subsequent times)
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+What are these "{{Color|#E16935|plans}}" you're talking about?
+
+Ron:<br>
+They were instructions on how to steal a crown or painting or some other rare treasure. They showed security blind spots, escape routes and even suggested training methods.
+
+Maya:<br>
+So you mean that the one who planned the heists wasn't you...?
+
+Ron:<br>
+No, it wasn't. I only planned the very first one. After that, I received plans from some very kind person! Incredibly detailed plans!
+
+Maya:<br>
+It sounds like Mr. DeLite is thankful to the person that was blackmailing him.
+
+Phoenix:<br>
+{{Color|#0070C0|(So Ron DeLite was Mask☆DeMasque after all...? But... Someone else is behind the thefts. Someone who planned it all out in detail!)}}
+
+Ron:<br>
+All I had to do was deposit the treasures I stole into the safe-deposit box. Then I just waited for the cash to come in the mail.
+
+Phoenix:<br>
+{{Color|#0070C0|(Could you try not to look so gleeful about it...?)}}
+
+Maya:<br>
+So you went after the Sacred Urn because of one of those plans, too?
+
+Ron:<br>
+Well, see... truth is, I've never seen the urn. All I did was follow the instructions and steal what I was told to steal.
+
+Phoenix:<br>
+Mr. DeLite... Is everything you've just told me the truth?
+
+Ron:<br>
+Yes... B-But please don't tell Dessie. OK?
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Treasure Exhibit Poster
+}}
+{{NavBox row
+|
+|
+Ron:<br>
+That's kind of strange...
+
+Maya:<br>
+What is?
+
+Ron:<br>
+Up until now, Mask☆DeMasque has gone after famous works of art or treasures. Why did he suddenly decide to steal this plain-looking urn that nobody would want?
+
+Phoenix:<br>
+You make it sound like you had nothing to do with the theft.
+
+Ron:<br>
+Well... It wasn't me that chose to steal this urn.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = DeMasque's Calling Card
+}}
+{{NavBox row
+|
+|
+Phoenix:<br>
+This calling card... Did you send this?
+
+Ron:<br>
+No...! Err, that is... I don't know anything about that. I mean, I had other plans for that night already...
+
+Phoenix:<br>
+{{Color|#0070C0|(That's true... He did get that blackmail letter, after all...)}}
+
+Maya:<br>
+What about Detective Atmey...? Could he be the one that sent it?
+
+Phoenix:<br>
+It looks that way. I can't think of anyone else.
+
+Ron:<br>
+Yeah... That night, because of the letter, I had no choice but to go to KB Security.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Ami Fey's Golden Statue or Shichishito
+}}
+{{NavBox row
+|
+|
+Ron:<br>
+Wow, this is cool! I'm really into this kind of stuff.
+
+Maya:<br>
+Oh yeah? It's one of our most valuable treasures!
+
+Ron:<br>
+If I ever get out of here, me and Dessie will go to Lordly Tailor... ...to check out the whole Treasures of Kurain Exhibit!
+
+Maya:<br>
+Um, OK, I guess... Just promise me you won't steal anything, OK?
+
+Ron:<br>
+Oh don't worry! We'd going when I'm not on the job as Mask☆DeMasque.
+
+Phoenix:<br>
+{{Color|#0070C0|(Well, that's reassuring...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Security Camera Photo
+}}
+{{NavBox row
+|
+|
+Maya:<br>
+This photo... This has got to be the real Mask☆DeMasque!
+
+Ron:<br>
+I'm sure it is. I know Mask☆DeMasque when I see him.
+
+Phoenix:<br>
+Yes, but... This isn't you, right Mr. DeLite?
+
+Ron:<br>
+Well, err... No... I was at KB Security then.
+
+Maya:<br>
+So then... I guess it really is Detective Atmey, after all.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Blackmail Letter
+}}
+{{NavBox row
+|
+|
+Maya:<br>
+So was this blackmail letter written by KB Security's CEO, Kane Bullard?
+
+Ron:<br>
+I-I think so... Probably. You can only get into the CEO's office if you have a key card.
+
+Phoenix:<br>
+{{tt|{{Color|#0070C0|(And the blackmail letter said to meet at KB Security...)}}|Changed from [The blackmail letter said to meet at KB Security...] in the original release}}
+
+Maya:<br>
+Then no one else other than Mr. Bullard could've have written the letter...
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Ron's Wallet
+}}
+{{NavBox row
+|
+|
+Ron:<br>
+I was at KB Security at around 1 o'clock that night... I took out my wallet to open the door with the key card...
+
+Phoenix:<br>
+So is that when you dropped it?
+
+Ron:<br>
+I-I'm so sorry... I should have told you the truth earlier.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = CEO Office Key Card
+}}
+{{NavBox row
+|
+|
+Phoenix:<br>
+What are you still doing with this key card anyway? Didn't you return it when you left your job at KB Security?
+
+Ron:<br>
+Of course I returned it! Don't be silly! Umm... But it got sent back to me along with the {{Color|#E16935|blackmail letter}}.
+
+Maya:<br>
+With the blackmail letter...?
+
+Ron:<br>
+Yes, it said... "Use this to enter the CEO's office".
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Publicity Photo
+}}
+{{NavBox row
+|
+|
+Ron:<br>
+Oh! I didn't know Mask☆DeMasque had become so famous!
+
+Maya:<br>
+Yeah, I actually bought this publicity photo!
+
+Ron:<br>
+Really? Well, I'd be happy to sign it if you like! I'll even add, "Behind Bars!"
+
+Maya:<br>
+Yes! Please! Please!
+
+Phoenix:<br>
+{{Color|#0070C0|(It looks like Ron had totally forgotten about what happened at the trial today... That he was declared "not guilty" of being Mask☆DeMasque...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Kane's List
+}}
+{{NavBox row
+|
+|
+Phoenix:<br>
+This list... We found it in the office of the CEO, Mr. Bullard.
+
+Ron:<br>
+Hey! This is a list of all the things Mask☆DeMasque stole!
+
+Phoenix:<br>
+And that's the value of each item listed next to them. "100,000 dollars"... "150,000 dollars"...
+
+Maya:<br>
+Are you sure that's the value of the stolen items?
+
+Ron:<br>
+Hmm... The numbers seem a little low to me. Even on the black market, the prices should be at least three times higher than that.
+
+Phoenix:<br>
+{{Color|#0070C0|(I guess he knows about that stuff because he used to be a security guard...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = CEO Office Buzzer
+}}
+{{NavBox row
+|
+|
+Ron:<br>
+That's the emergency buzzer from the CEO's office. Don't press it! It makes a terrible racket!
+
+Maya:<br>
+Hee hee. Sorry. I just love making a lot of noise.
+
+Ron:<br>
+Err, umm... Does this buzzer have something to do with this case?
+
+Phoenix:<br>
+Well, at this point, I don't really know yet. {{Color|#0070C0|(After all, there were no prints on it, or anything else for that matter.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Newspaper Clipping
+}}
+{{NavBox row
+|
+|
+Ron:<br>
+Hey! This is an article about my debut heist! Boy, that was a tough one. Before I knew it, they were hot on my trail.
+
+Maya:<br>
+But Mask☆DeMasque... He must have gotten away, right? It says in the article that he "{{Color|#E16935|disappeared}}"...
+
+Ron:<br>
+That's right! I got a sudden burst of inspiration! I hid my Mask☆DeMasque costume in a nearby plastic bucket... Then I quickly changed into my {{Color|#E16935|security guard uniform}}. ...Pretty clever, eh?
+
+Maya:<br>
+Wow... Awesome! ...Hey, hold the phone! The guard in this photo... Is that you, Mr. DeLite?
+
+Ron:<br>
+Hee hee. That's right. Nice trick if I do say so myself!
+
+Phoenix:<br>
+{{Color|#0070C0|(Nice and easy to figure out! Even Pearls could see through that in a heartbeat.)}}
+
+{{Color|#0070C0|Newspaper Clipping updated in the Court Record.}}
+
+Ron:<br>
+But as you might expect, Detective Atmey found the disguise... He truly deserves the title of "Ace Detective".
+
+Phoenix:<br>
+Detective Atmey found the Mask☆DeMasque disguise? {{Color|#0070C0|(Hmm, that's interesting...)}}
+
+Ron:<br>
+Yes, and I heard that he brought it home with him.
+
+Phoenix:<br>
+{{Color|#0070C0|(So that's it... That's when Atmey got his hands on this.)}}
+
+Ron:<br>
+Thanks to that, I got the chance to remake my costume.
+
+Maya:<br>
+That must have been really time-consuming, huh?
+
+Ron:<br>
+Yes, it took quite a while to complete. Anyway, a few days after that... I received the first of the {{Color|#E16935|blackmail letters}}...
+
+Maya:<br>
+B-{{Color|#E16935|Blackmail letters}}!?
+
+Phoenix:<br>
+{{tt|Y-You got them starting WHEN!? Tell me more! Now!|Changed from [Wh-What are you talking about? Hurry! Tell me what you mean!] in the original release}}
+
+Ron:<br>
+H-Hey, calm down...! Don't get so worked up...!
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Newspaper Clipping (subsequent times)
+}}
+{{NavBox row
+|
+|
+Ron:<br>
+Hey! This is an article about my debut heist! Boy, that was a tough one. Before I knew it, they were hot on my trail.
+
+Maya:<br>
+But Mask☆DeMasque... He must have gotten away, right? It says in the article that he "{{Color|#E16935|disappeared}}"...
+
+Ron:<br>
+That's right! I got a sudden burst of inspiration! I hid my Mask☆DeMasque costume in a nearby plastic bucket... Then I quickly changed into my {{Color|#E16935|security guard uniform}}. ...Pretty clever, eh?
+
+Maya:<br>
+Wow... Awesome! ...Hey, hold the phone! The guard in this photo... Is that you, Mr. DeLite?
+
+Ron:<br>
+Hee hee. That's right. Nice trick if I do say so myself!
+
+Phoenix:<br>
+{{Color|#0070C0|(Nice and easy to figure out! Even Pearls could see through that in a heartbeat.)}}
+
+Ron:<br>
+But as you might expect, Detective Atmey found the disguise... He truly deserves the title of "Ace Detective".
+
+Phoenix:<br>
+Detective Atmey found the Mask☆DeMasque disguise? {{Color|#0070C0|(Hmm, that's interesting...)}}
+
+Ron:<br>
+Yes, and I heard that he brought it home with him.
+
+Phoenix:<br>
+{{Color|#0070C0|(So that's it... That's when Atmey got his hands on this.)}}
+
+Ron:<br>
+Thanks to that, I got the chance to remake my costume.
+
+Maya:<br>
+That must have been really time-consuming, huh?
+
+Ron:<br>
+Yes, it took quite a while to complete. Anyway, a few days after that... I received the first of the {{Color|#E16935|blackmail letters}}...
+
+Maya:<br>
+B-{{Color|#E16935|Blackmail letters}}!?
+
+Phoenix:<br>
+{{tt|Y-You got them starting WHEN!? Tell me more! Now!|Changed from [Wh-What are you talking about? Hurry! Tell me what you mean!] in the original release}}
+
+Ron:<br>
+H-Hey, calm down...! Don't get so worked up...!
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Buzzer Record
+}}
+{{NavBox row
+|
+|
+Maya:<br>
+The buzzer went off just once around the time that Bullard was killed.
+
+Ron:<br>
+Oooh! Th-That's scary!
+
+Phoenix:<br>
+Do you know anything about that, Mr. DeLite?
+
+Ron:<br>
+...Sorry, I'm afraid I don't.
+
+Phoenix:<br>
+{{Color|#0070C0|(Why am I not surprised by how clueless he is anymore...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Ron's Testimony
+}}
+{{NavBox row
+|
+|
+Phoenix:<br>
+Mr. DeLite, are you absolutely sure about this testimony? That you stole the treasures as you were directed by a series of blackmail letters...
+
+Ron:<br>
+Yes, and I got money for them in return. It seemed like a good deal.
+
+Phoenix:<br>
+{{Color|#0070C0|(He doesn't look like he's lying...)}}
+
+Maya:<br>
+So then how do you explain Detective Atmey's crazy confession...?
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Phoenix Wright profile
+}}
+{{NavBox row
+|
+|
+Ron:<br>
+A great lawyer and so young! You really are an inspiration! I bet you make lots and lots of money, don't you?
+
+Maya:<br>
+That doesn't sound right coming from a thief, if you know what I mean...
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Maya Fey profile
+}}
+{{NavBox row
+|
+|
+Ron:<br>
+... I'm sorry... I suppose you could say I'm nothing {{Color|grey|but a terrible lowlife}}
+
+Maya:<br>
+Wh-Why do you say that?
+
+Ron:<br>
+...This is the first time I've ever had to actually face a victim of one of my crimes.
+
+Phoenix:<br>
+{{Color|#0070C0|(I guess he's talking about the Sacred Urn...)}}
+
+Maya:<br>
+Yeah, but I thought that you weren't the one who stole my urn...
+
+Ron:<br>
+Th-That's true about the urn, I guess... Maybe I should give up this life of crime and try becoming a profes{{Color|grey|sional cowbell player}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Ron DeLite profile
+}}
+{{NavBox row
+|
+|
+Ron:<br>
+I'm ashamed to admit it... ...but sometimes I wonder if I'm really cut out to be a thief.
+
+Phoenix:<br>
+Well, isn't that obvious?
+
+Maya:<br>
+It doesn't suit you at all!
+
+Ron:<br>
+Uuugh... I knew it... I guess I'm not the only one who came to that conclusion.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Dick Gumshoe profile
+}}
+{{NavBox row
+|
+|
+Ron:<br>
+This is the detective that was in charge of the Mask☆DeMasque investigations. He was so happy when I surrendered yesterday that he actually shed tears of joy.
+
+Maya:<br>
+What? Gumshoe cried!? Really!? Was it a single manly tear or did he let loose and sob?
+
+Ron:<br>
+Sobbed. I started weeping myself, too. It was truly infectious! A truly moving moment, if I do say so myself.
+
+Maya:<br>
+...That must've been one heck of a beautiful scene.
+
+Phoenix:<br>
+{{Color|#0070C0|(If beauty is in the eye of the beholder, I'm convinced that these two are blind.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Mask☆DeMasque profile
+}}
+{{NavBox row
+|
+|
+Ron:<br>
+Once I decided to become a thief, I started studying like crazy.
+
+Phoenix:<br>
+Studying!? Like what? Pretty Larceny 101? The History of Pilfering?
+
+Ron:<br>
+Ha. No, but I watched a lot of movies and read a lot of novels about great thieves.
+
+Maya:<br>
+Oh yeah? I admire you for doing your homework, if for nothing else.
+
+Ron:<br>
+All the great ones had their own trademarks. Flashy costumes, calling cards... ...unique laughs, and catchy slogans, like, "Farewell, my friends!" I figured I needed to do a good job with that if I was going to make a splash.
+
+Maya:<br>
+Yeah, I guess you really can't say goofy stuff like that unless you're a master thief. "Farewell" or "We shall meet again"... You know, hokey stuff like that.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Luke Atmey profile
+}}
+{{NavBox row
+|
+|
+Ron:<br>
+He's an Ace Detective, alright. He's been hot on my trail ever since the first heist.
+
+Maya:<br>
+Yes, but... He made a pretty stunning confession in court today. "It was me all along! I am Mask☆DeMasque!"...
+
+Ron:<br>
+I don't know what to say... I guess he's just delusional.
+
+Phoenix:<br>
+{{Color|#0070C0|(That's exactly what your wife said about you...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Desirée DeLite profile
+}}
+{{NavBox row
+|
+|
+Ron:<br>
+Dessie... She really has a thing against criminals.
+
+Maya:<br>
+Do you have any idea why that is, Mr. DeLite?
+
+Ron:<br>
+Well... if you want to know the details, you'll have to ask her. But the thing is, after I lost my job at KB Security... I needed to earn money to keep Dessie satisfied... Lots of money. But... I just couldn't seem to find a good job. That's why I wound up becoming the thing that Dessie hates most... A thief.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Godot profile
+}}
+{{NavBox row
+|
+|
+Ron:<br>
+Isn't he great! I wish I could be half as cool as him! Besides, he's the only one that really believed me when I said I was the thief!
+
+Phoenix:<br>
+Hey, hang on a second! This is the guy that had you arrested for murder!
+
+Ron:<br>
+Well, I still don't think that makes him a bad person...
+
+Phoenix:<br>
+{{Color|#0070C0|(What in the world do you see in that coffee-crazed prosecutor!?)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Kane Bullard profile
+}}
+{{NavBox row
+|
+|
+Ron:<br>
+Mr. Bullard... my old boss. It's so sad...
+
+Phoenix:<br>
+Do you have any idea what might have happened? Was there anyone that might have wanted him dead?
+
+Ron:<br>
+Oh yeah, sure... Mr. Bullard was the type of guy who made lots of enemies. He did lots of threatening things to people...
+
+Phoenix:<br>
+Wait, wait, do you mean he scared people, or that he threaten them with blackmail?
+
+Ron:<br>
+Well, I guess they're kind of the same, right?
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Anything else
+}}
+{{NavBox row
+|
+|
+Phoenix:<br>
+What do you think about this?
+
+Ron:<br>
+Hmm... I don't really think I can help you with that. Err, no, that's not it... It's just that the thing is I don't really know if I can say one {{Color|grey|way or the other}}
+
+Maya:<br>
+I didn't really catch that.
+
+Phoenix:<br>
+Don't worry, you didn't miss anything.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+''After clearing "The night of the crime", "Why you were fired", and "Heist plans" Talk options:''
+
+Phoenix:<br>
+Ron, before we go, there's one more thing I want to ask you.
+
+Ron:<br>
+Y-Yes...? B-But please don't hurt me...
+
+Phoenix:<br>
+Mr. Kane Bullard... Do you swear that it wasn't you who killed him?
+
+Ron:<br>
+Y-Yes, of course! I could never...! I-I'm not lying! All I did was hide his body in the safe! But then I was afraid they'd discover what I did. So I turned myself in yesterday!
+
+Maya:<br>
+Um, why?
+
+Ron:<br>
+Well, if the judge had ruled that I was guilty of robbery, then I'd have an {{Color|#E16935|alibi}}, right?
+
+Maya:<br>
+Hmm... I guess so. You're really clever, Mr. DeLite.
+
+Phoenix:<br>
+{{Color|#0070C0|(I guess I have no choice but to take Mr. DeLite at his word.)}}
+
+???:<br>
+Mystic Maya!
+
+Maya:<br>
+Hey...! Pearly!
+
+Pearl:<br>
+I'm back!
+
+Phoenix:<br>
+Hey Pearls. So what have you been up to this whole time...?
+
+Pearl:<br>
+The Sacred Urn, Mr. Nick! I took it back to Kurain Village to have it examined!
+
+Maya:<br>
+And? And? What did you find out?
+
+Pearl:<br>
+Well there's no need to worry! They said it's the {{Color|#E16935|real urn}}!
+
+Maya:<br>
+Whew! That's a relief! I was really worried!
+
+Pearl:<br>
+But there's one small problem.
+
+Maya:<br>
+Problem?
+
+Pearl:<br>
+Um, these cute little pink splotches... They said that it's paint... And that they were put on the urn {{Color|#E16935|recently}}!
+
+Phoenix:<br>
+Why are we talking about the pink splotches again? What's the big deal?
+
+Maya:<br>
+What's the big deal!? We've gotta find out how they got there! That's the big deal!
+
+Pearl:<br>
+Yes, Mr. Nick! We've gotta find out how they got there!
+
+Phoenix:<br>
+O-OK, OK! We'll go find out how they got there!
+
+Ron:<br>
+P-Please don't forget about me...
+
+{{Color|#0070C0|Sacred Urn refiled into the Court Record.}}
+
+-----
+
+<center>{{Color|green|October 13<br>Lordly Tailor<br>Basement Warehouse}}</center>
+
+
+Andrews:<br>
+Oh, Pearl. How nice to see you.
+
+Pearl:<br>
+H-Hello there!
+
+Andrews:<br>
+I haven't seen you around lately. What have you been up to?
+
+Pearl:<br>
+Well, actually... I was having this urn examined!
+
+Andrews:<br>
+! O-Oh... I see.
+
+Phoenix:<br>
+{{Color|#0070C0|(Maybe if we take another good look at this urn... ...we can {{Color|#E16935|figure out the mystery of what actually happened}} here...)}}
+
+Maya:<br>
+Nick! Let's look around {{Color|#E16935|one more time}}!
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Wooden box
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+This box, there's something about it that's bothering me.
+
+Maya:<br>
+That's the box that the Sacred Urn was in!
+
+Pearl:<br>
+It looks like there's some {{Color|#E16935|pink paint}} on it, too...
+
+Maya:<br>
+And it's definitely the same color as the stuff on the urn!
+
+Phoenix:<br>
+I think I know {{Color|#E16935|how}} the paint got on it now...
+
+Maya:<br>
+Alright! Let's investigate again, Nick!
+
+{{Color|#0070C0|Urn Box added to the Court Record.}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Wooden box (subsequent times)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+This box, there's something about it that's bothering me.
+
+Maya:<br>
+That's the box that the Sacred Urn was in!
+
+Pearl:<br>
+It looks like there's some {{Color|#E16935|pink paint}} on it, too...
+
+Maya:<br>
+And it's definitely the same color as the stuff on the urn!
+
+Phoenix:<br>
+I think I know {{Color|#E16935|how}} the paint got on it now...
+
+Maya:<br>
+Alright! Let's investigate again, Nick!
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Spilled paint
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+It looks to me like it's been dry for several days.
+
+Maya:<br>
+There's something suspicious about this paint mark. The bottom left part of it is shaped oddly and it's shocking pink.
+
+Pearl:<br>
+This is the same color as the paint splotches on the urn!
+
+Phoenix:<br>
+{{Color|#0070C0|(So then the question is... What's the {{Color|#E16935|cause}} of the odd shape...?)}}
+
+Pearl:<br>
+Let's look around here carefully, Mr. Nick!
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Spilled paint (after examining wooden box)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+It looks to me like it's been dry for several days.
+
+Maya:<br>
+There's something suspicious about this paint mark. The bottom left part of it is shaped oddly and it's shocking pink.
+
+Pearl:<br>
+Mr. Nick! Could it be that this odd shape is...!?
+ 
+Phoenix:<br>
+Yeah... I'm pretty sure this is it.
+
+Maya:<br>
+Ah! That's the box the Sacred Urn was in...!
+
+Phoenix:<br>
+If you look here, there's a little bit of paint on the box as well!
+
+Maya:<br>
+Wow, you're right! Look! It matches!
+
+Phoenix:<br>
+...
+
+Pearl:<br>
+What is it, Mr. Nick?
+
+Phoenix:<br>
+This is all turning out exactly as I thought it would...!
+
+{{Color|#0070C0|Paint Marks added to the Court Record.}}
+
+Phoenix:<br>
+{{Color|#0070C0|(I think it's all starting to become clear... We're that much closer to {{Color|#E16935|solving}} the mystery of what happened to the urn...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Spilled paint (subsequent times)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+It looks to me like it's been dry for several days.
+
+Maya:<br>
+There's something suspicious about this paint mark. The bottom left part of it is shaped oddly and it's shocking pink.
+
+Pearl:<br>
+Mr. Nick! Could it be that this odd shape is...!?
+ 
+Phoenix:<br>
+Yeah... I'm pretty sure this is it.
+
+Maya:<br>
+Ah! That's the box the Sacred Urn was in...!
+
+Phoenix:<br>
+If you look here, there's a little bit of paint on the box as well!
+
+Maya:<br>
+Wow, you're right! Look! It matches!
+
+Phoenix:<br>
+...
+
+Pearl:<br>
+What is it, Mr. Nick?
+
+Phoenix:<br>
+This is all turning out exactly as I thought it would...!
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Sacred Urn (after breaking Psyche-Locks)
+}}
+
+{{NavBox row
+|
+|
+Andrews:<br>
+I'm so sorry... I was the one... The one who broke the urn.
+
+Phoenix:<br>
+{{Color|#0070C0|(...Boy does this make me feel like some sort of evil school teacher.)}}
+
+Andrews:<br>
+I'm a terrible person! Not only did I break it, but I tried to hide what I did!
+
+Maya:<br>
+Well... That's not so hard to understand. Is it, Pearly?
+
+Pearl:<br>
+N-No, not at all! I... know just how she feels!
+
+Andrews:<br>
+It happened about 2 weeks ago. Just after the poster photo was taken, on the same day the urn arrived here... ...I thought I'd put it away down here for safe-keeping. I was carrying it in the box... ...when I tripped on a paint can and lost my balance! The box I was carrying crashed to the ground!
+
+-----
+
+<center>{{Color|#E16935|...*CRASH*...}}</center>
+
+-----
+
+Andrews:<br>
+I heard a terrible noise and I thought my heart was going to stop... Fearing the worst, I opened the lid of the box and that's when it happened! The broken pieces of the urn fell out of the box and landed right in the paint! I... I... I was in shock... And let out a huge scream!
+
+Maya:<br>
+...Hmm. I can totally see how that could've happened.
+
+Phoenix:<br>
+{{Color|#0070C0|(Yeah, as clumsy as she is, I'm sure Maya understands...)}}
+
+Andrews:<br>
+Well, I knew it was the most important treasure in all of Kurain Village... ...so I tried as hard as I could to fix it. Fortunately, the shards were pretty big.
+
+Maya:<br>
+And that's when the "{{Color|#E16935|I AM}}" got changed to "{{Color|#E16935|AMI}}"?
+
+Andrews:<br>
+I-I didn't know how it was originally written. But any sane person fixing it would have assumed it said, "{{Color|#E16935|AMI}}"...
+
+Pearl:<br>
+A-Any sane person...? Really?
+
+Phoenix:<br>
+{{Color|#0070C0|(Oh, Pearls... She said she wasn't very good at spelling...)}}
+
+Andrews:<br>
+Anyway, I put the urn into the storeroom and no one had seen it since then.
+
+{{Color|#0070C0|Sacred Urn updated in the Court Record.}}
+
+Maya:<br>
+But... There's something I don't get... When we first came here, I didn't see any paint stains.
+
+Andrews:<br>
+Well, that's because it was so ugly and embarrassing. I used the golden statue to cover it.
+
+Phoenix:<br>
+{{Color|#0070C0|(The Ami Fey statue... Aha!)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Sacred Urn (after breaking Psyche-Locks; subsequent times)
+}}
+
+{{NavBox row
+|
+|
+Andrews:<br>
+I'm so sorry... I was the one... The one who broke the urn.
+
+Phoenix:<br>
+{{Color|#0070C0|(...Boy does this make me feel like some sort of evil school teacher.)}}
+
+Andrews:<br>
+I'm a terrible person! Not only did I break it, but I tried to hide what I did!
+
+Maya:<br>
+Well... That's not so hard to understand. Is it, Pearly?
+
+Pearl:<br>
+N-No, not at all! I... know just how she feels!
+
+Andrews:<br>
+It happened about 2 weeks ago. Just after the poster photo was taken, on the same day the urn arrived here... ...I thought I'd put it away down here for safe-keeping. I was carrying it in the box... ...when I tripped on a paint can and lost my balance! The box I was carrying crashed to the ground!
+
+-----
+
+<center>{{Color|#E16935|...*CRASH*...}}</center>
+
+-----
+
+Andrews:<br>
+I heard a terrible noise and I thought my heart was going to stop... Fearing the worst, I opened the lid of the box and that's when it happened! The broken pieces of the urn fell out of the box and landed right in the paint! I... I... I was in shock... And let out a huge scream!
+
+Maya:<br>
+...Hmm. I can totally see how that could've happened.
+
+Phoenix:<br>
+{{Color|#0070C0|(Yeah, as clumsy as she is, I'm sure Maya understands...)}}
+
+Andrews:<br>
+Well, I knew it was the most important treasure in all of Kurain Village... ...so I tried as hard as I could to fix it. Fortunately, the shards were pretty big.
+
+Maya:<br>
+And that's when the "{{Color|#E16935|I AM}}" got changed to "{{Color|#E16935|AMI}}"?
+
+Andrews:<br>
+I-I didn't know how it was originally written. But any sane person fixing it would have assumed it said, "{{Color|#E16935|AMI}}"...
+
+Pearl:<br>
+A-Any sane person...? Really?
+
+Phoenix:<br>
+{{Color|#0070C0|(Oh, Pearls... She said she wasn't very good at spelling...)}}
+
+Andrews:<br>
+Anyway, I put the urn into the storeroom and no one had seen it since then.
+
+Maya:<br>
+But... There's something I don't get... When we first came here, I didn't see any paint stains.
+
+Andrews:<br>
+Well, that's because it was so ugly and embarrassing. I used the golden statue to cover it.
+
+Phoenix:<br>
+{{Color|#0070C0|(The Ami Fey statue... Aha!)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Ami Fey statue (appears after "Sacred Urn")
+}}
+
+{{NavBox row
+|
+|
+''Leads to:''<br>
+"The first time that we came down here..."
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Magatama
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+<center>'''2 PSYCHE-LOCKS'''</center>
+<center>{{Color|#E16935|-- The Sacred Urn --}}</center>
+
+Phoenix:<br>
+Ms. Andrews, do you know anything about the Sacred Urn?
+
+Andrews:<br>
+D-Do I know "anything"!? I'm in charge of the entire Treasure Exhibit!
+
+Phoenix:<br>
+The urn that was submitted before the court today... ...It's obviously not the same urn as before!
+
+Andrews:<br>
+W-Well, that's... That's um... ...True! Maybe it isn't the same! It could be... It could be a {{Color|#E16935|fake}}!
+
+Phoenix:<br>
+...A fake?
+
+Andrews:<br>
+You're the one who said it wasn't the same! So that's the most obvious explanation! {{color|green|Do you have any evidence the urn that was submitted at the trial was genuine?}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Sacred Urn
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+''Leads to:''<br>
+"Sorry to break it to you, but the urn is the genuine article."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present anything else
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+Phoenix:<br>
+Well, Ms. Andrews?
+
+Andrews:<br>
+See, look! It was a fake after all!
+
+Phoenix:<br>
+Huh?
+
+Andrews:<br>
+I mean, your evidence is fake too, as I expected!
+
+Phoenix:<br>
+{{Color|#0070C0|(Oops, I guess this isn't going to help me much...)}}
+
+Andrews:<br>
+So I have convinced you? Or...
+
+''Leads back to:''<br>
+"Do you have any evidence the urn that was submitted at the trial was genuine?"
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+Sorry to break it to you, but the urn is the genuine article. Pearls went back to Kurain Village and had it examined.
+
+Andrews:<br>
+Is-Is that right? That's nice, but I don't see how...
+
+Phoenix:<br>
+What she discovered was that the vase was broken... again.
+
+Andrews:<br>
+D-Did you say... "again"?
+
+Phoenix:<br>
+Yes. It was broken once a year ago. And now it looks like the same thing has happened. And quite recently, too...
+
+Andrews:<br>
+R-Recently!? Are you saying that this urn was broken recently!?
+
+Phoenix:<br>
+Yes. That's exactly what I'm saying.
+
+Andrews:<br>
+{{color|green|Why do you think it was broken recently? How do you know?}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Treasure Exhibit Poster
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+''Leads to:''<br>
+"This poster... It was made recently, right?"
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present anything else
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+Andrews:<br>
+... So, Mr. Wright?
+
+Phoenix:<br>
+Huh?
+
+Andrews:<br>
+Why do you think it was broken recently again?
+
+Phoenix:<br>
+Uh, well... B-Because... ...Umm, I just think so.
+
+Andrews:<br>
+Sorry, but that's not a valid explanation.
+
+Phoenix:<br>
+{{Color|#0070C0|(Grr... The hunter has become the hunted!)}} W-Well it was! It was broken recently! Come on! You know it! I'm not willing to yield to you on this point!
+
+Andrews:<br>
+G-Get a grip, please! ...Now. I'll ask you one more time, Mr. Wright.
+
+''Leads back to:''<br>
+"Why do you think it was broken recently? How do you know?"
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+This poster... It was made recently, right?
+
+Andrews:<br>
+Poster...? Ah! The poster for the exhibit!
+
+Phoenix:<br>
+At the time when this photo was taken, the urn said, "{{Color|#E16935|I AM}}" on it. But now, for some mysterious reason, it says, "{{Color|#E16935|AMI}}"! When the urn was fixed, the letters were transposed!
+
+Andrews:<br>
+AAAAAAH!
+
+<center>'''1 LOCK BROKEN'''</center>
+
+
+Andrews:<br>
+"{{Color|#E16935|I AM}}"...? What does that ever mean? I don't know anything about that! I wasn't even there when the photo for this poster was taken.
+
+Phoenix:<br>
+That was a mistake. Now... Tell the truth.
+
+Andrews:<br>
+Ah! W-Wait!
+
+Phoenix:<br>
+For?
+
+Andrews:<br>
+Ev-Even if the urn was broken, I had nothing to do with it!
+
+Phoenix:<br>
+...Huh?
+
+Andrews:<br>
+Y-Yes, that's it! It must have been one of the people at the photo shoot! They probably dropped it! I'm sure that's what happened!
+
+Phoenix:<br>
+{{tt|{{Color|#0070C0|(Hmm... It looks like she's not going to give up that last Psyche-Lock so easily...)}}|Changed from [Hmm... It looks like I still haven't broken the entire Psyche-Lock...] in the original release}}
+
+Andrews:<br>
+{{color|green|Do you have any proof the urn was broken here at Lordly Tailor?}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Urn Box
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+Phoenix:<br>
+Well, Ms. Andrews?
+
+Andrews:<br>
+Umm... What is this supposed to mean?
+
+Phoenix:<br>
+This urn has these pretty little pink paint splotches on it.
+
+Andrews:<br>
+Nngh...
+
+Phoenix:<br>
+And there's some on the box the urn was stored in, too! No matter how you look at it, {{Color|#E16935|the paint seems to be exactly the same}}, wouldn't you say?
+
+Andrews:<br>
+S-So? What does that prove?
+
+Phoenix:<br>
+That the urn was dropped {{Color|#E16935|along with the box}}! That's when they {{Color|#E16935|both}} got paint on them. ...Are you with me so far?
+
+Andrews:<br>
+Y-Yes...
+
+Phoenix:<br>
+The rest of story is obvious. "This box was dropped right here in {{Color|#E16935|Lordly Tailor's basement warehouse}}." ...If I can prove that, it means that the urn was broken here, too.
+
+Andrews:<br>
+So can you prove that? {{color|green|Can you prove that box was dropped here in the basement warehouse?}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Paint Marks
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+''Leads to:''<br>
+"Ah...!"
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present anything else
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+Phoenix:<br>
+Well, Ms. Andrews!?
+
+Andrews:<br>
+Um... Actually, I think I should be the one asking the questions.
+
+Phoenix:<br>
+Huh...?
+
+Andrews:<br>
+Are you feeling ill, Mr. Wright? Have you been getting enough sleep? Are you sure you haven't been working yourself too hard?
+
+Phoenix:<br>
+{{Color|#0070C0|(Uh oh, she's turning this thing around on me now...)}}
+
+Andrews:<br>
+You really should take some time off and try to relax.
+
+Phoenix:<br>
+I-I can relax later, after I've solved this mystery! {{Color|#0070C0|(Argh! The answer is right here! I know it! Maybe I need to investigate the warehouse some more...?)}}
+
+''Leads back to:''<br>
+"'This box was dropped right here in Lordly Tailor's basement warehouse.'"
+}}
+{{Boxes end}}
+
+Andrews:<br>
+Ah...!
+
+Phoenix:<br>
+I think you already know where I'm going to this, don't you?
+
+Andrews:<br>
+Y-Yes... More or less...
+
+Phoenix:<br>
+There's pink paint splattered on the floor and walls of this basement warehouse. But there's an odd shape imprinted into a part of the paint satin, am I right?
+
+''Leads to:''<br>
+"Y-Yes..."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Paint Marks
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+Phoenix:<br>
+Well, Ms. Andrews?
+
+Andrews:<br>
+Umm... What is this supposed to mean?
+
+Phoenix:<br>
+There is pink paint all over this urn.
+
+Andrews:<br>
+Nngh...
+
+Phoenix:<br>
+And there is pink paint all over the floor and walls of this basement warehouse. {{tt|In other words... This urn was broken here!|Changed from [In other words... This urn was broken there!] in the original release}}
+
+Andrews:<br>
+...
+
+Phoenix:<br>
+You can't weasel out of this one, Ms. Andrews.
+
+Andrews:<br>
+B-But...!
+
+Phoenix:<br>
+{{Color|#0070C0|(Uh-oh. She's trying to make her escape...!)}}
+
+Andrews:<br>
+B-But you can get pink paint anywhere!
+
+Phoenix:<br>
+Well there's none in my office, that's for sure!
+
+Andrews:<br>
+W-Well there is in my room!
+
+Phoenix:<br>
+{{Color|#0070C0|(Liar!)}}
+
+Andrews:<br>
+An-Anyway...! The paint on the urn and the paint on the floor... There's no proof that it's the {{Color|#E16935|same paint}}!
+
+Phoenix:<br>
+{{Color|#0070C0|(Come on! This is getting ridiculous!)}} {{color|green|The proof linking the paint on the urn to the paint on the floor is...}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Urn Box
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+''Leads to:''<br>
+"This box... The urn was stored in this, right?"
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present anything else
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+Phoenix:<br>
+Well, Ms. Andrews!?
+
+Andrews:<br>
+Um... Actually, I think I should be the one asking the questions.
+
+Phoenix:<br>
+Huh...?
+
+Andrews:<br>
+Are you feeling ill, Mr. Wright? Have you been getting enough sleep? Are you sure you haven't been working yourself too hard?
+
+Phoenix:<br>
+{{Color|#0070C0|(Uh oh, she's turning this thing around on me now...)}}
+
+Andrews:<br>
+You really should take some time off and try to relax.
+
+Phoenix:<br>
+I-I can relax later, after I've solved this mystery! {{Color|#0070C0|(Argh! The answer is right here! I know it! Maybe I need to investigate the warehouse some more...?)}}
+
+''Leads back to:''<br>
+"An-Anyway...!"
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+This box... The urn was stored in this, right?
+
+Andrews:<br>
+Y-Yes... That's right.
+
+Phoenix:<br>
+Well, there's pink paint on this box as well.
+
+Andrews:<br>
+Ah...!
+
+Phoenix:<br>
+I think you already know where I'm going with this, don't you?
+
+Andrews:<br>
+Y-Yes... More or less...
+
+Phoenix:<br>
+The paint on the floor has an odd shape imprinted in it, doesn't it?
+
+''Leads to:''<br>
+"Y-Yes..."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present anything else
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+Phoenix:<br>
+Well, Ms. Andrews?
+
+Andrews:<br>
+I knew I was right about you, Mr. Wright...
+
+Phoenix:<br>
+Excuse me?
+
+Andrews:<br>
+You're a softie at heart, aren't you...? I knew you'd never hurt me on purpose. What a relief...
+
+Phoenix:<br>
+{{Color|#0070C0|(Grrr, I guess that wasn't the right piece of evidence.)}} I-I think you're mixing up the me of a year ago and the me of today, Ms. Andrews!
+
+Andrews:<br>
+Well then... Prove me wrong by coming up with the right answer!
+
+''Leads back to:''<br>
+"Do you have any proof the urn was broken here at Lordly Tailor?"
+}}
+{{Boxes end}}
+
+Andrews:<br>
+Y-Yes...
+
+Phoenix:<br>
+If you put this box into the impression in the paint, you can see it fits perfectly.
+
+Andrews:<br>
+...
+
+Phoenix:<br>
+{{tt|Which means this box was dropped right over there!|Changed from [Which means this box was dropped right here!] in the original release}} And that... is when the urn was broken!
+
+Andrews:<br>
+Your name does justice, Mr. Wright...
+
+<center>'''1 LOCK BROKEN'''</center>
+<center>{{Color|blue|Unlock Successful}}</center>
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Sacred Urn (before breaking Psyche-Locks)
+}}
+{{NavBox row
+|
+|
+Maya:<br>
+See? We got our Sacred Urn back.
+
+Andrews:<br>
+That's really wonderful.
+
+Phoenix:<br>
+But... We're {{Color|#E16935|not entirely convinced}} it's the same urn. Ms. Andrews, we want you to cooperate with us.
+
+Andrews:<br>
+Nnngh...
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Urn Box (before breaking Psyche-Locks)
+}}
+{{NavBox row
+|
+|
+Andrews:<br>
+What a magnificent box!
+
+Phoenix:<br>
+You're not going to throw is off the trail with flattery. I want to know about the paint on this box...
+
+Andrews:<br>
+Well I... I'm sure I don't know anything about that!
+
+Phoenix:<br>
+{{Color|#0070C0|(Some people just have a natural gift for lying... Adrian's not one of them.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Paint Marks (before breaking Psyche-Locks)
+}}
+{{NavBox row
+|
+|
+Phoenix:<br>
+Ms. Andrews, about the paint that's all over the wall...
+
+Andrews:<br>
+Oh! Look at that! It looks like paint alright! Is-Isn't that funny!? I never noticed that before!
+
+Maya:<br>
+... That has to be the most pathetic acting I have ever seen in my life.
+
+Pearl:<br>
+I'm beginning to get very frustrated.
+
+Phoenix:<br>
+{{Color|#0070C0|(Uh oh. I'd better do something to calm them down, and fast!)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+The first time that we came down here... It was on the night that the Sacred Urn was stolen.
+
+Pearl:<br>
+But Mr. Nick... There were no paint marks on the walls or floor of the warehouse when we were here.
+
+Andrews:<br>
+Well, there's a good reason for that. On the day of the crime, around noon... ...that {{Color|#E16935|golden statue}} just happened to arrive from the mountain training hall.
+
+Maya:<br>
+A-And?
+
+Andrews:<br>
+I realized that the statue would be the perfect size for {{Color|#E16935|covering up the paint stains}}. That's why... I put it where you first saw it.
+
+Maya:<br>
+I see... Now it makes perfect sense.
+
+Pearl:<br>
+Um, but there's still one thing I find strange...
+
+Andrews:<br>
+What is it, Pearl?
+
+Pearl:<br>
+The day after the urn was stolen, we came here again... At that time, the statue had been moved and the paint was clearly visible.
+
+Phoenix:<br>
+{{Color|#0070C0|(She's right about that...)}} Well, Ms. Andrews?
+
+Andrews:<br>
+Huh! What? I, err... I don't know anything about that! I placed it there to cover the paint, so why would I move it again?
+
+Maya:<br>
+Well then who was it? Who would have done it and why...?
+
+Phoenix:<br>
+{{Color|#0070C0|(On the day before the theft, the statue was definitely {{Color|#E16935|closer to the door}}! Then the next day, {{Color|#E16935|it was moved}}. But why...?)}}
+
+{{Color|#0070C0|Ami Fey's Golden Statue updated in the Court Record.}}
+
+Phoenix:<br>
+It looks like... ...there's some connection between the Sacred Urn and the murder case.
+
+Maya:<br>
+Wh-Why? Why do you think so, Nick?
+
+Phoenix:<br>
+Because that night... the real thief, Ron DeLite, was at KB Security. ...So then why did another Mask☆DeMasque show up here? A lot of different things are pointing to one undeniable fact.
+
+Pearl:<br>
+One undeniable fact...?
+
+-----
+
+Phoenix:<br>
+{{Color|#0070C0|({{tt|The murder trial is starting tomorrow, but...|Changed from [The murder trial is starting tomorrow...] in the original release}} It looks like {{Color|#E16935|that thief}} is going to be making another appearance...)}}
+
+<div style="text-align: right;">To be continued.</div>
+
+-----
+-----
+-----
+
+{{NavBox
+|bgcolor = black
+|fgcolor = wheat
+|name    = Nothing to examine during investigation
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+No clues here.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = black
+|fgcolor = wheat 
+|name    = Exit Magatama session
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+{{Color|#0070C0|(I don't think I have enough evidence yet... I should investigate and gather some more clues before I try again...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = black
+|fgcolor = wheat
+|name    = Too many errors during Magatama session
+}}
+
+{{NavBox row
+|
+|
+<center>{{Color|#E16935|...Mr. Nick... ...If you push yourself any more, your soul will shatter... ...Please calm down, collect your thoughts, and try again...}}</center>
+
+
+Phoenix:<br>
+{{Color|#0070C0|(Nnrgh! I've made too many mistakes!)}}
+}}
+{{Boxes end}}
+
+[[Category:Transcripts]]
+[[Category:Phoenix Wright: Ace Attorney - Trials and Tribulations]]

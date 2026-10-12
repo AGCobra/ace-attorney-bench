@@ -1,0 +1,20 @@
+:''This article is about the piece of evidence in ''[[Farewell, My Turnabout]]''. For other pieces of evidence with the same name, see [[Magazine Clipping (disambiguation)]].''
+{{EvidenceInfo
+|name        = Magazine clipping
+|image       = Gossip Column.png
+|description = An "article" from the tabloid "Gossip Land". Click [[Magazine Clipping (Farewell, My Turnabout)#Contents|here]] for details.
+|type        = Other
+|obtained    = Received from [[Will Powers]].
+|episode     = ''[[Farewell, My Turnabout]]''
+}}
+A '''magazine clipping''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Farewell, My Turnabout|the murder]] of [[Juan Corrida]].
+
+Given to Wright by [[Will Powers]], the clipping is an article from a tabloid called "Gossip Land", and speculates about a romantic relationship between the [[Jammin' Ninja]] actor [[Juan Corrida]] and a manager who is only referred to by the initials [[Adrian Andrews|"A.A."]].
+
+==Contents==
+{{Quote||*Jammin' Midnight Rendezvous!?*<br><br>A super-star in an ultra-hot, mega-secret<br>love scandal!?<br><br>Reliable sources say that Juan Corrida<br>has been getting in close with the<br>mysterious, yet beautiful manager to the<br>stars, Ms. A.A.!}}
+
+{{Stub}}
+{{EvidenceNavBoxJFA}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Justice for All]]

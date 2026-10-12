@@ -1,0 +1,18 @@
+:''This article is about the piece of evidence in ''[[Turnabout Serenade]]''. For other pieces of evidence with the same name, see [[Burnt Fragments (disambiguation)]].''
+{{EvidenceInfo
+|name        = Burnt fragments
+|image       = Burnt fragments HD.png
+|description = Found at [[Lamiroir's dressing room|the crime scene]], bearing a gunpowder residue. Possibly a firecracker?
+|type        = Evidence
+|obtained    = Received from [[Phoenix Wright]].
+|episode     = ''[[Turnabout Serenade]]''
+}}
+[[File:Burnt fragments.png|thumb|left]]
+'''Burnt fragments''' were a piece of evidence in [[Apollo Justice|Apollo Justice's]] [[investigation]] into [[Turnabout Serenade|the murder]] of [[Romein LeTouse]].
+
+They actually pieces of a firecracker that was set off during the second act of the [[Gavinners]]' concert. During this, Justice and [[Ema Skye]] heard the firecracker explode and thought it was a gunshot. This threw off the time of LeTouse's actual death during the performance of "[[The Guitar's Serenade]]" earlier that day.
+
+{{Stub}}
+{{EvidenceNavBoxAJ}}
+[[Category:Evidence]]
+[[Category:Apollo Justice: Ace Attorney]]

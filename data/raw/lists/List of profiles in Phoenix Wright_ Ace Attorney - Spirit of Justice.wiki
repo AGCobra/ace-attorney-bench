@@ -1,0 +1,570 @@
+{{Expand}}
+This page contains a list of profiles in the [[court record]] for each case in ''[[Phoenix Wright: Ace Attorney - Spirit of Justice]]''.
+
+==''[[The Foreign Turnabout]]''==
+{{ProfileDD
+|image       = Bokuto Mugshot.png
+|name        = Ahlbi Ur'gaid
+|age         = 9
+|description = The defendant. This industrious young man is both a monk in training and a [[Khura'in]]ese tour guide.
+}}
+{{ProfileDD
+|image        = Paynenewshot.png
+|name         = Gaspen Payne
+|age          = 56
+|description  = A prosecutor from back home, though what he's doing here as Khura'in's chief prosecutor is beyond me.
+|description2 = It seems he was dismissed from his former position and somehow wound up as chief prosecutor in this country instead.
+}}
+{{ProfileDD
+|image        = Mima.png
+|name         = Paht Rohl
+|age          = 32
+|description  = The victim in this case. He guarded the treasure room treasure, and was killed by the thief who stole it.
+|description2 = The victim in this case. A guard of the [[Tehm'pul Temple|temple]] who tried to steal the treasure.
+}}
+{{ProfileDD
+|image        = Leifa mugshot.png
+|name         = Rayfa Padma Khura'in
+|age          = 14
+|description  = A Khura'inist priestess and crown princess of Khura'in. She has the powers of a spirit medium.
+|description2 = A Khura'inist priestess and crown princess of Khura'in. Her [[Divination Séance]]s show the last moments of the dead.
+}}
+{{ProfileDD
+|image       = Potdinoshot.png
+|name        = Pees'lubn Andistan'dhin
+|age         = 36
+|description = An eyewitness to this incident. Tehm'pul Temple's head monk and a musician for the Dance of Devotion.
+}}
+
+===[[The Foreign Turnabout (demo)|''The Foreign Turnabout'' (demo version)]]===
+{{ProfileDD
+|image       = Bokuto Mugshot.png
+|name        = Ahlbi Ur'gaid
+|age         = 9
+|description = The defendant. This young man is both a monk in training and a Khura'inese tour guide.
+}}
+{{ProfileDD
+|image       = Leifa mugshot.png
+|name        = Rayfa Padma Khura'in
+|age         = 14
+|description = The Royal Priestess of the Kingdom of Khura'in. Her Insights determine the fate of the accused.
+}}
+{{ProfileDD
+|image       = Paynenewshot.png
+|name        = Gaspen Payne
+|age         = 56
+|description = The prosecutor. I get the feeling that I've met him before, but I just can't remember.
+}}
+{{ProfileDD
+|image       = Mima.png
+|name        = Paht Rohl
+|age         = 32
+|description = The victim of this case. He guarded the treasure room treasure, and was killed by the thief who stole it.
+}}
+
+==''[[The Magical Turnabout]]''==
+{{ProfileDD
+|image       = Trucynewmugshot.png
+|name        = Trucy Wright
+|age         = 17
+|description = [[Turnabout Succession|A particular set of circumstances]] led to her being adopted by [[Phoenix Wright|Mr. Wright]]. A world-class magician on the rise.
+}}
+{{ProfileDD
+|image       = Athena Cykes AJ Trilogy SOJ Mugshot.png
+|name        = Athena Cykes
+|age         = 19
+|description = The youngest lawyer in our [[Wright Anything Agency|agency]]. She apparently studied psychology in Europe.
+}}
+{{ProfileDD
+|image       = Phoenix Wright AJ Trilogy SOJ Mugshot.png
+|name        = Phoenix Wright
+|age         = 35
+|description = [[Apollo Justice|My]] boss. He's taught me a lot about what it means to be a lawyer.
+}}
+{{ProfileDD
+|image        = Bonnymugshot.png
+|name         = Bonny
+|name2        = Bonny de Famme
+|age          = ?
+|age2         = 19
+|description  = A bunny-themed assistant who appeared onstage with Trucy.
+|description2 = A magician who performed teleportation magic during the show.
+}}
+{{ProfileDD
+|image        = Rogerretinz.png
+|name         = Mr. Retinz
+|name2        = Roger Retinz
+|age          = ?
+|age2         = 35
+|description  = A man somehow connected to the magic show. He showed up at the theater after the incident took place.
+|description2 = A producer at [[Take-2 TV]] known as the Ratings Rajah. He's famous, apparently.
+}}
+{{ProfileDD
+|image        = Fushigimugshot.png
+|name         = The Great Mr. Reus
+|age          = 30
+|description  = The victim in this case. A magician who took the stage with Trucy.
+|description2 = The victim in this case. His real name is [[Manov Mistree]].
+}}
+{{ProfileDD
+|image       = Ema.png
+|name        = Ema Skye
+|age         = 27
+|description = A detective. It looks like she finally became the forensic investigator she always wanted to be.
+}}
+{{ProfileDD
+|image       = NayutaMug.png
+|name        = Nahyuta Sahdmadhi
+|age         = 25
+|description = A prosecutor from [[Khura'in]]. He's also a monk, which explains why he's known as the "Last Rites Prosecutor."
+}}
+{{ProfileDD
+|image       = Kiki.png
+|name        = Betty de Famme
+|age         = 19
+|description = A magician who performed with Trucy. She is actually [[Bonny de Famme|Bonny]]'s twin sister.
+}}
+
+==''[[The Rite of Turnabout]]''==
+{{ProfileDD
+|image       = Bokuto Mugshot.png
+|name        = Ahlbi Ur'gaid
+|age         = 9
+|description = My guide. This industrious young man is both a monk in training and a [[Khura'in]]ese tour guide.
+}}
+{{ProfileDD
+|image       = Maya28.png
+|name        = Maya Fey
+|age         = 28
+|description = A practitioner of the [[Kurain Channeling Technique]]. We used to take on all sorts of cases together.
+}}
+{{ProfileDD
+|image       = Ema.png
+|name        = Ema Skye
+|age         = 27
+|description = A detective with a love of science. She's finally achieved her dream of becoming a forensic investigator.
+}}
+{{ProfileDD
+|image       = Malmelshot.PNG
+|name        = Tahrust Inmee
+|age         = 42
+|description = [[Khura'in]]ist high priest in charge of the rites of Lady Kee'ra. Killed during the Purification Rite. Has a clergyman's mark on his brow.
+}}
+{{ProfileDD
+|image       = NayutaMug.png
+|name        = Nahyuta Sahdmadhi
+|age         = 25
+|description = A Khura'inese prosecutor and monk. He's also known as the "Last Rites Prosecutor."
+}}
+{{ProfileDD
+|image       = Leifa mugshot.png
+|name        = Rayfa Padma Khura'in
+|age         = 14
+|description = A Khura'inist priestess and crown princess of Khura'in. Her [[Divination Séance]]s show the last moments of the dead.
+}}
+{{ProfileDD
+|image        = Myoumug.png
+|name         = Puhray Zeh'lot
+|age          = 21
+|description  = An apprentice priest living in the high priest's house. He's like part of the family.
+|description2 = Proven to be a fake name. His real name was [[Rheel Neh'mu]]. His real identity was that of a Khura'inist monk.
+}}
+{{ProfileDD
+|image        = Provisionalmugshot.png
+|image2       = Datsshot.png
+|name         = [[A'nohn Ihmus (TBD)|???]]
+|name2        = Datz Are'bal
+|age          = ?
+|age2         = 46
+|description  = A strange guy. You can't see his face on account of his beard. Pretty suspicious, if you ask me.
+|description2 = [[Wikipedia:Executive officer|XO]] of the [[Defiant Dragons]]. He escaped from prison. At one point he was a paratrooper in some country's airborne unit.
+}}
+{{ProfileDD
+|image       = Saaramug.png
+|name        = Beh'leeb Inmee
+|age         = 31
+|description = Widow of the victim. She usually plays the part of Lady Kee'ra in the Purification Rite.
+}}
+
+==''[[Turnabout Storyteller]]''==
+{{ProfileDD
+|image       = Simonnewhot.PNG
+|name        = Simon Blackquill
+|age         = 29
+|description = A prosecutor who excels at psychological manipulation. As far as psychology goes, he's kind of like [[Athena Cykes|my]] senior, I guess.
+}}
+{{ProfileDD
+|image       = Rakugomaster.png
+|name        = Taifu Toneido
+|age         = 70
+|description = A rakugo storyteller of fifty-five years who is famous for his soba-based routines. He has two disciples under him in his troupe.
+}}
+{{ProfileDD
+|image       = Susurumug.PNG
+|name        = Bucky Whet
+|age         = 20
+|description = My client for this case, and the fourth head of Whet Soba. He's still got a lot to learn about noodle making.
+}}
+{{ProfileDD
+|image       = NayutaMug.png
+|name        = Nahyuta Sahdmadhi
+|age         = 25
+|description = A prosecutor from the Kingdom of Khura'in. He's also known as the "Last Rites Prosecutor."
+}}
+{{ProfileDD
+|image       = Puukoshot.PNG
+|name        = Geiru Toneido
+|age         = 34
+|description = Balloon artist and her master's senior disciple. She has twelve years of performance under her belt.
+}}
+{{ProfileDD
+|image       = Bifuushot.PNG
+|name        = Uendo Toneido
+|age         = 28
+|description = A rakugo storyteller and junior disciple after Geiru. He has less experience than Geiru, yet he's become higher ranked than her.
+}}
+
+==''[[Turnabout Revolution]]''==
+===[[Apollo Justice]]===
+{{ProfileDD
+|image       = Trucynewmugshot.png
+|name        = Trucy Wright
+|age         = 17
+|description = A particular set of circumstances led to her being adopted by Mr. Wright. A world-class magician on the rise.
+}}
+{{ProfileDD
+|image       = Athena Cykes AJ Trilogy SOJ Mugshot.png
+|name        = Athena Cykes
+|age         = 19
+|description = The youngest lawyer in our agency. She apparently studied psychology in Europe.
+}}
+{{ProfileDD
+|image       = Phoenix Wright AJ Trilogy SOJ Mugshot.png
+|name        = Phoenix Wright
+|age         = 35
+|description = My boss. He taught me a lot about what it means to be a lawyer.
+}}
+{{ProfileDD
+|image       = NayutaMug.png
+|name        = Nahyuta Sahdmadhi
+|age         = 25
+|description = A prosecutor from Khura'in. He's also a monk, which explains why he's known as the "Last Rites Prosecutor."
+}}
+{{ProfileDD
+|image       = Drukshot.png
+|name        = Dhurke Sahdmadhi
+|age         = 45
+|description = Leader of the Defiant Dragons, and the man who raised me. He was a lawyer once.
+}}
+{{ProfileDD
+|image       = Fumi.PNG
+|name        = Archie Buff
+|age         = 64
+|description = An archeologist in Kurain Village. He was asked by someone to study the Founder's Orb.
+}}
+{{ProfileDD
+|image       = Datsshot.png
+|name        = Datz Are'bal
+|age         = 46
+|description = A member of the Defiant Dragons, and Dhurke's right-hand man. He's always been one to laugh at just about anything.
+}}
+{{ProfileDD
+|image       = Ema.png
+|name        = Ema Skye
+|age         = 27
+|description = A detective. It looks like she finally became the forensics investigator she always wanted to be.
+}}
+{{ProfileDD
+|image       = Kiyokimug.png
+|name        = Paul Atishon
+|age         = 25
+|description = He's looking to represent Kurain Village. His remarkable self-confidence is blinding.
+}}
+{{ProfileDD
+|image        = Sanagi.png
+|image2       = Hillmugshot.png
+|name         = Sergeant Buff
+|name2        = Armie Buff
+|age          = ?
+|age2         = 12
+|description  = The doctor's reclusive child. He lost his mother in a fire.
+|description2 = The doctor's child. A self-styled sergeant. Her mother was ex-Russian military.
+}}
+{{ProfileDD
+|image       = Pearlnewshot.png
+|name        = Pearl Fey
+|age         = 18
+|description = Ms. Maya Fey's cousin. She's also one of Kurain Village's spirit mediums. She's always really courteous.
+}}
+{{ProfileDD
+|image       = Edgeworthnewshot.png
+|name        = Miles Edgeworth
+|age         = 35
+|description = Mr. Wright's best friend and the district's chief prosecutor. His frilly cravat makes a strong fashion statement.
+}}
+{{ProfileDD
+|image       = Maya28.png
+|name        = Maya Fey
+|age         = 28
+|description = Mr. Wright's former assistant. She's currently training in Khura'in. I'm told she can channel the dead.
+}}
+{{ProfileDD
+|image        = Ingashot.png
+|name         = Inga Karkhuul Khura'in
+|age          = 46
+|description  = Khura'in's Minister of Justice and the kingdom's second-in-command.
+|description2 = Khura'in's Minister of Justice and the victim in this case.
+}}
+{{ProfileDD
+|image       = Leifa mugshot.png
+|name        = Rayfa Padma Khura'in
+|age         = 14
+|description = Daughter of Ga'ran and princess of Khura'in who is more than a little spoiled.
+}}
+{{ProfileDD
+|image       = Thegoodqueenshot.png
+|name        = Ga'ran Sigatar Khura'in
+|age         = 43
+|description = The grand priestess and queen of Khura'in. It's said that she can channel the dead.
+}}
+{{ProfileDD
+|image       = Nanyashoty.png
+|name        = Nayna
+|age         = ?
+|description = Rayfa's attendant. She disappeared all of a sudden after Minister Inga's death.
+}}
+{{ProfileDD
+|image       = Bokuto Mugshot.png
+|name        = Ahlbi Ur'gaid
+|age         = 9
+|description = When not undergoing monastic training, this plucky kid works as a tour guide.
+}}
+{{ProfileDD
+|image       = Amarashot.png
+|name        = Amara Sigatar Khura'in
+|age         = 44
+|description = The previous queen. She is a spirit medium known as the grand priestess and possesses incredible spiritual power.
+}}
+
+===[[Phoenix Wright]]===
+{{ProfileDD
+|image       = Trucynewmugshot.png
+|name        = Trucy Wright
+|age         = 17
+|description = An aspiring magician and my daughter. I adopted her nine years ago.
+}}
+{{ProfileDD
+|image       = Athena Cykes AJ Trilogy SOJ Mugshot.png
+|name        = Athena Cykes
+|age         = 19
+|description = The newest lawyer in my office with a background in psychology.
+}}
+{{ProfileDD
+|image       = Apollo Justice AJ Trilogy SOJ Mugshot.png
+|name        = Apollo Justice
+|age         = 24
+|description = A reliable subordinate at my office. Serious and hot-blooded with vocal chords made of steel.
+}}
+{{ProfileDD
+|image       = NayutaMug.png
+|name        = Nahyuta Sahdmadhi
+|age         = 25
+|description = A Khura'inese prosecutor and monk. He's also known as the "Last Rites Prosecutor."
+}}
+{{ProfileDD
+|image       = Drukshot.png
+|name        = Dhurke Sahdmadhi
+|age         = 45
+|description = Leader of the Defiant Dragons and Apollo's adoptive father.
+}}
+{{ProfileDD
+|image       = Datsshot.png
+|name        = Datz Are'bal
+|age         = 46
+|description = The Defiant Dragons' XO and Dhurke's right-hand man. He will laugh at just about anything.
+}}
+{{ProfileDD
+|image       = Ema.png
+|name        = Ema Skye
+|age         = 27
+|description = A detective with a love of science. She's finally achieved her dream of becoming a forensics investigator.
+}}
+{{ProfileDD
+|image       = Edgeworthnewshot.png
+|name        = Miles Edgeworth
+|age         = 35
+|description = The district's chief prosecutor and my childhood friend. We used to go head-to-head back in his courtroom days.
+}}
+{{ProfileDD
+|image       = Maya28.png
+|name        = Maya Fey
+|age         = 28
+|description = A practitioner of the Kurain Channeling Technique. We used to take on all sorts of cases together.
+}}
+{{ProfileDD
+|image       = Ingashot.png
+|name        = Inga Karkhuul Khura'in
+|age         = 46
+|description = Khura'in's Minister of Justice. He was killed during the hostage exchange.
+}}
+{{ProfileDD
+|image       = Leifa mugshot.png
+|name        = Rayfa Padma Khura'in
+|age         = 14
+|description = A Khura'inist priestess and crown princess of Khura'in. Her Divination Séances show the last memories of the dead.
+}}
+{{ProfileDD
+|image       = Thegoodqueenshot.png
+|name        = Ga'ran Sigatar Khura'in
+|age         = 43
+|description = The grand priestess and queen of Khura'in. It's said that she can channel the dead.
+}}
+{{ProfileDD
+|image       = Nanyashoty.png
+|name        = Nayna
+|age         = ?
+|description = Rayfa's attendant. She disappeared all of a sudden after Minister Inga's death.
+}}
+{{ProfileDD
+|image       = Bokuto Mugshot.png
+|name        = Ahlbi Ur'gaid
+|age         = 9
+|description = When not undergoing monastic training, this plucky kid works as a tour guide.
+}}
+
+==''[[Turnabout Time Traveler]]''==
+{{ProfileDD
+|image       = Trucynewmugshot.png
+|name        = Trucy Wright
+|age         = 17
+|description = [[Phoenix Wright|My]] adopted daughter. She's been skyrocketing her way toward being a top-class magician.
+}}
+{{ProfileDD
+|image       = Athena Cykes AJ Trilogy SOJ Mugshot.png
+|name        = Athena Cykes
+|age         = 19
+|description = The newest lawyer in my office with a background in psychology.
+}}
+{{ProfileDD
+|image       = Larrynewshot.PNG
+|name        = Larry Butz
+|age         = 34
+|description = An old friend of mine and an aspiring picture book author. As we used to say, when something smells, it's usually the Butz.
+}}
+{{ProfileDD
+|image       = Ellen Mugshot.png
+|name        = Ellen Wyatt
+|age         = 21
+|description = My client in this case. Larry brought her to me. She works as a maid for the Sprocket family.
+}}
+{{ProfileDD
+|image       = Ema.png
+|name        = Ema Skye
+|age         = 27
+|description = A detective friend of mine. She's finally achieved her dream of being a forensics investigator.
+}}
+{{ProfileDD
+|image       = Maya28.png
+|name        = Maya Fey
+|age         = 28
+|description = A practitioner of the Kurain Channeling Technique. We used to take on all sorts of cases together.
+}}
+{{ProfileDD
+|image       = Edgeworthnewshot.png
+|name        = Miles Edgeworth
+|age         = 35
+|description = The district's chief prosecutor and my childhood friend. We used to go head-to-head back in his courtroom days.
+}}
+{{ProfileDD
+|image       = Gloomsbury Mugshot.png
+|name        = Dumas Gloomsbury
+|age         = 25
+|description = The victim and lead servant of the Sprocket family household. The other servants called him "Mister-Doom-n'-Gloom."
+}}
+{{ProfileDD
+|image       = Raitoshot.png
+|name        = Sorin Sprocket
+|age         = 24
+|description = Ellen's fiancé and future president of Sprocket Aviation. He is meticulous about his note taking.
+}}
+{{ProfileDD
+|image       = Kazaharu.png
+|name        = Pierce Nichody
+|age         = 26
+|description = The Sprocket family butler. He seems unusually attached to the pocket watch he carries around.
+}}
+{{ProfileDD
+|image        = Hikari.png
+|name         = Selena Sprocket
+|age          = 25
+|description  = Sorin's older sister. She passed away due to her injuries from a car accident.
+|description2 = Sorin's older sister who died after a car accident. It seems she had a fiancé at the time.
+}}
+
+== ''[[Phoenix Wright: Asinine Attorney]]'' ==
+{{ProfileDD
+|image       = Maya28.png
+|name        = Maya Fey
+|age         = 28
+|description = A practitioner of the Kurain Channeling Technique. I'm supposed to go sightseeing with her and Pearls today.
+}}
+{{ProfileDD
+|image       = Pearlnewshot.png
+|name        = Pearl Fey
+|age         = 18
+|description = Maya's cousin and a spirit medium from Kurain Village. She came all the way to Khura'in to do some sightseeing.
+}}
+{{ProfileDD
+|image       = Bokuto Mugshot.png
+|name        = Ahlbi Ur'gaid
+|age         = 9
+|description = A young boy who works as a tour guide. He's supposed to be showing us around today.
+}}
+{{ProfileDD
+|image       = Leifa mugshot.png
+|name        = Rayfa Padma Khura'in
+|age         = 14
+|description = The crown princess of the Kingdom of Khura'in. She's still in training and can't channel spirits yet.
+}}
+{{ProfileDD
+|image       = Edgeworthnewshot.png
+|name        = Miles Edgeworth
+|age         = 35
+|description = The district's chief prosecutor and my childhood friend, though I'm not sure what he's doing here in Khura'in...
+}}
+
+== ''[[Apollo Justice: Asinine Attorney]]'' ==
+{{ProfileDD
+|image       = Athena Cykes AJ Trilogy SOJ Mugshot.png
+|name        = Athena Cykes
+|age         = 19
+|description = The youngest lawyer in our agency. She's off today, so she's out having fun somewhere.
+}}
+{{ProfileDD
+|image       = Trucynewmugshot.png
+|name        = Trucy Wright
+|age         = 17
+|description = A magician with real talent. She's too busy rehearsing for her magic show to come today.
+}}
+{{ProfileDD
+|image       = Leifa mugshot.png
+|name        = Rayfa Padma Khura'in
+|age         = 14
+|description = The crown princess of the Kingdom of Khura'in. Mr. Wright saddled me with the task of showing her around.
+}}
+{{ProfileDD
+|image       = Klavier Mugshot SOJ.png
+|name        = Klavier Gavin
+|age         = 26
+|description = Mr. Rockstar Prosecutor himself, he was once the frontman of a band called the Gavinners.
+}}
+{{ProfileDD
+|image       = Jinxie SOJ HD Mugshot.png
+|name        = Jinxie Tenma
+|age         = 16
+|description = A girl who was involved in a past case of mine. It seems she and Athena have become good friends.
+}}
+{{CharacterSoJ}}
+
+[[Category:Profiles|Phoenix Wright: Ace Attorney - Spirit of Justice, List of Profiles in]]
+[[Category:Phoenix Wright: Ace Attorney - Spirit of Justice]]

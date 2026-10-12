@@ -1,0 +1,13 @@
+:''This article is about the piece of evidence in ''[[Turnabout Reclaimed]]''. For other evidence with the same name, see [[Security Footage (disambiguation)]].''
+{{EvidenceInfo
+|name        = Security footage
+|image       = Security Footage.png
+|description = Video showing the [[orca pool]] from the visitor's corridor. The footage starts at [[Shipshape Aquarium|the aquarium]]'s 10 AM opening time. <br> ↳ Video showing the orca pool. The footage starts at the aquarium's 10 AM opening time. (2 pages.)
+|episode     = ''[[Turnabout Reclaimed]]''
+}}
+'''Security footage''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Turnabout Reclaimed|the murder]] of [[Jack Shipley]].
+
+{{Stub}}
+{{EvidenceNavBoxDD}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Dual Destinies]]

@@ -1,0 +1,2832 @@
+{
+ "game": "soj",
+ "game_title": "Phoenix Wright: Ace Attorney - Spirit of Justice",
+ "case_index": 8,
+ "case": "Apollo Justice: Asinine Attorney",
+ "transcript_pages": [
+  "Apollo Justice: Asinine Attorney - Transcript"
+ ],
+ "case_info": {
+  "defense": "Apollo Justice",
+  "assistants": "Athena Cykes , Trucy Wright",
+  "prosecutor": "Klavier Gavin",
+  "defendant": "Rayfa Padma Khura'in"
+ },
+ "court_record": [
+  {
+   "kind": "evidence",
+   "name": "Attorney's Badge",
+   "names": [
+    "Attorney's Badge"
+   ],
+   "descriptions": [
+    "My beloved attorney's badge. Wearing it gets me raring to go."
+   ],
+   "images": [
+    "Aa5badge.png"
+   ]
+  },
+  {
+   "kind": "evidence",
+   "name": "Nine-Tails Vale Guidebook",
+   "names": [
+    "Nine-Tails Vale Guidebook"
+   ],
+   "descriptions": [
+    "A guidebook for Nine-Tails Vale, a village known for its Japanese ambience and its legends of creatures like the Nine-Tailed Fox."
+   ],
+   "images": [
+    "Village Superstitions.png"
+   ]
+  },
+  {
+   "kind": "evidence",
+   "name": "Penrose Theater Flyer",
+   "names": [
+    "Penrose Theater Flyer"
+   ],
+   "descriptions": [
+    "Witness wicked magical acts performed by our flashy miracle-working magicians, this week at the Penrose Theater!"
+   ],
+   "images": [
+    "Autopsy Report DD.png"
+   ]
+  },
+  {
+   "kind": "evidence",
+   "name": "Space Center Pamphlet",
+   "names": [
+    "Space Center Pamphlet"
+   ],
+   "descriptions": [
+    "A pamphlet for the Cosmos Space Center, a place teeming with knowledge on the wonders of the universe."
+   ],
+   "images": [
+    "Space Center Pamphlet.png"
+   ]
+  },
+  {
+   "kind": "evidence",
+   "name": "Lotus Root",
+   "names": [
+    "Lotus Root"
+   ],
+   "descriptions": [
+    "A Nine-Tails Vale local specialty. A stunningly delicious vegetable used as a topping at the Cat's Tail Noodles stand."
+   ],
+   "images": [
+    "Lotus Root.png"
+   ]
+  },
+  {
+   "kind": "evidence",
+   "name": "Warding Charm",
+   "names": [
+    "Warding Charm"
+   ],
+   "descriptions": [
+    "A warding charm received from Jinxie. These charms are the village's best-selling souvenirs."
+   ],
+   "images": [
+    "Warding Charm.png"
+   ]
+  },
+  {
+   "kind": "evidence",
+   "name": "Legend of Kyubi Scroll",
+   "names": [
+    "Legend of Kyubi Scroll"
+   ],
+   "descriptions": [
+    "A scroll illustrating the Nine-Tailed Fox and a seemingly endless parade of horrifying creatures."
+   ],
+   "images": [
+    "Yokai Legend Scroll.png"
+   ]
+  },
+  {
+   "kind": "evidence",
+   "name": "Steel Samurai Poster",
+   "names": [
+    "Steel Samurai Poster"
+   ],
+   "descriptions": [
+    "A poster featuring the protector of Neo Olde Tokyo, the Steel Samurai. Mr. Edgeworth dropped it in front of the theater."
+   ],
+   "images": [
+    "Steel Samurai.png"
+   ]
+  },
+  {
+   "kind": "evidence",
+   "name": "Promo Video",
+   "names": [
+    "Promo Video"
+   ],
+   "descriptions": [
+    "A promotional video featuring Trucy's magic show that starts tomorrow. Trucy was nice enough to give us a copy."
+   ],
+   "images": [
+    "Security Camera Video.png"
+   ]
+  },
+  {
+   "kind": "evidence",
+   "name": "The Amazing Mr. Hat",
+   "names": [
+    "The Amazing Mr. Hat"
+   ],
+   "descriptions": [
+    "Trucy's signature trick. It seems he's going to play a big part in tomorrow's show, as well."
+   ],
+   "images": [
+    "Mr. Hat.png"
+   ]
+  },
+  {
+   "kind": "profile",
+   "name": "Athena Cykes",
+   "names": [
+    "Athena Cykes"
+   ],
+   "descriptions": [
+    "The youngest lawyer in our agency. She's off today, so she's out having fun somewhere."
+   ],
+   "age": "19",
+   "images": [
+    "Athena Cykes AJ Trilogy SOJ Mugshot.png"
+   ]
+  },
+  {
+   "kind": "profile",
+   "name": "Trucy Wright",
+   "names": [
+    "Trucy Wright"
+   ],
+   "descriptions": [
+    "A magician with real talent. She's too busy rehearsing for her magic show to come today."
+   ],
+   "age": "17",
+   "images": [
+    "Trucynewmugshot.png"
+   ]
+  },
+  {
+   "kind": "profile",
+   "name": "Rayfa Padma Khura'in",
+   "names": [
+    "Rayfa Padma Khura'in"
+   ],
+   "descriptions": [
+    "The crown princess of the Kingdom of Khura'in. Mr. Wright saddled me with the task of showing her around."
+   ],
+   "age": "14",
+   "images": [
+    "Leifa mugshot.png"
+   ]
+  },
+  {
+   "kind": "profile",
+   "name": "Klavier Gavin",
+   "names": [
+    "Klavier Gavin"
+   ],
+   "descriptions": [
+    "Mr. Rockstar Prosecutor himself, he was once the frontman of a band called the Gavinners."
+   ],
+   "age": "26",
+   "images": [
+    "Klavier Mugshot SOJ.png"
+   ]
+  },
+  {
+   "kind": "profile",
+   "name": "Jinxie Tenma",
+   "names": [
+    "Jinxie Tenma"
+   ],
+   "descriptions": [
+    "A girl who was involved in a past case of mine. It seems she and Athena have become good friends."
+   ],
+   "age": "16",
+   "images": [
+    "Jinxie SOJ HD Mugshot.png"
+   ]
+  }
+ ],
+ "generic_wrong_present": [],
+ "cross_exams": [
+  {
+   "id": "soj-08-01",
+   "number": 1,
+   "title": "My Dream Destination",
+   "witnesses": [
+    "Ahlbi",
+    "Rayfa"
+   ],
+   "in_benchmark": false,
+   "modes": [],
+   "gimmicks": [
+    "3d_object_answer",
+    "dialogue_choice",
+    "evidence_prompt",
+    "image_answer",
+    "multi_step_present"
+   ],
+   "solution_kinds": [
+    "present"
+   ],
+   "solutions": [
+    {
+     "action": "present",
+     "statement": 2,
+     "item": "Nine-Tails Vale Guidebook"
+    },
+    {
+     "action": "present",
+     "statement": 4,
+     "item": "Penrose Theater Flyer"
+    }
+   ],
+   "has_hidden_statements": true,
+   "attorney": "Apollo",
+   "court_record": [
+    {
+     "kind": "evidence",
+     "name": "Attorney's Badge",
+     "display_name": "Attorney's Badge",
+     "description": "My beloved attorney's badge. Wearing it gets me raring to go.",
+     "version": 0,
+     "images": [
+      {
+       "file": "Aa5badge.png",
+       "name": "Attorney's Badge",
+       "path": "data/images/Aa5badge-55659127.png",
+       "kind": "object",
+       "description": "A shiny gold round badge with petal-like ridges around the edge, shown at an angle. The raised center has the symbol of a set of balance scales engraved on it.",
+       "lyrics": false
+      }
+     ],
+     "icon": "data/images/Aa5badge-55659127.png",
+     "tags": [
+      "3d_object"
+     ]
+    },
+    {
+     "kind": "evidence",
+     "name": "Nine-Tails Vale Guidebook",
+     "display_name": "Nine-Tails Vale Guidebook",
+     "description": "A guidebook for Nine-Tails Vale, a village known for its Japanese ambience and its legends of creatures like the Nine-Tailed Fox.",
+     "version": 0,
+     "images": [
+      {
+       "file": "Village Superstitions.png",
+       "name": "Nine-Tails Vale Guidebook",
+       "path": "data/images/Village_Superstitions-0ac35b98.png",
+       "kind": "object",
+       "description": "Text: \"Village\\nSuperstitions\". A worn blue book with a string-bound spine and a cream paper title label on the cover; the cover and edges are stained and frayed.",
+       "lyrics": false
+      }
+     ],
+     "icon": "data/images/Village_Superstitions-0ac35b98.png",
+     "tags": [
+      "3d_object"
+     ]
+    },
+    {
+     "kind": "evidence",
+     "name": "Penrose Theater Flyer",
+     "display_name": "Penrose Theater Flyer",
+     "description": "Witness wicked magical acts performed by our flashy miracle-working magicians, this week at the Penrose Theater!",
+     "version": 0,
+     "images": [
+      {
+       "file": "Autopsy Report DD.png",
+       "name": "Penrose Theater Flyer",
+       "path": "data/images/Autopsy_Report_DD-c4ffc794.png",
+       "kind": "object",
+       "description": "A plain tan manila envelope with a flap at the top, fastened by a string wound around two round brown button clasps.",
+       "lyrics": false
+      }
+     ],
+     "icon": "data/images/Autopsy_Report_DD-c4ffc794.png",
+     "tags": [
+      "3d_object"
+     ]
+    },
+    {
+     "kind": "evidence",
+     "name": "Space Center Pamphlet",
+     "display_name": "Space Center Pamphlet",
+     "description": "A pamphlet for the Cosmos Space Center, a place teeming with knowledge on the wonders of the universe.",
+     "version": 0,
+     "images": [
+      {
+       "file": "Space Center Pamphlet.png",
+       "name": "Space Center Pamphlet",
+       "path": "data/images/Space_Center_Pamphlet-06d51f83.png",
+       "kind": "object",
+       "description": "A folded pamphlet with a purple header reading \"Space Center\", illustrated with a UFO with a green alien, a rocket, an astronaut, stars and a large red star logo reading \"GYAXA\"; the purple bottom band has small stylized text that is unreadable.",
+       "lyrics": false
+      }
+     ],
+     "icon": "data/images/Space_Center_Pamphlet-06d51f83.png",
+     "tags": [
+      "3d_object"
+     ]
+    },
+    {
+     "kind": "evidence",
+     "name": "Legend of Kyubi Scroll",
+     "display_name": "Legend of Kyubi Scroll",
+     "description": "A scroll illustrating the Nine-Tailed Fox and a seemingly endless parade of horrifying creatures.",
+     "version": 0,
+     "images": [
+      {
+       "file": "Yokai Legend Scroll.png",
+       "name": "Legend of Kyubi Scroll",
+       "path": "data/images/Yokai_Legend_Scroll-c23324fa.png",
+       "kind": "object",
+       "description": "A partially unrolled hanging scroll with a green patterned border and a purple cord, depicting a golden fox-like creature with many flowing tails confronting a dark gray horned creature amid gray smoke. There is no text.",
+       "lyrics": false
+      }
+     ],
+     "icon": "data/images/Yokai_Legend_Scroll-c23324fa.png",
+     "tags": [
+      "3d_object"
+     ],
+     "added_during_cross_exam": true
+    },
+    {
+     "kind": "evidence",
+     "name": "Promo Video",
+     "display_name": "Promo Video",
+     "description": "A promotional video featuring Trucy's magic show that starts tomorrow. Trucy was nice enough to give us a copy.",
+     "version": 0,
+     "images": [
+      {
+       "file": "Security Camera Video.png",
+       "name": "Promo Video",
+       "path": "data/images/Security_Camera_Video-f66900c7.png",
+       "kind": "object",
+       "description": "A silver optical disc (CD/DVD) with an iridescent sheen, a printed label reading \"0000-0\" with \"x-x\" and a barcode-like stripe.",
+       "lyrics": false
+      }
+     ],
+     "icon": "data/images/Security_Camera_Video-f66900c7.png",
+     "tags": [
+      "3d_object",
+      "image"
+     ],
+     "added_during_cross_exam": true
+    },
+    {
+     "kind": "profile",
+     "name": "Trucy Wright",
+     "display_name": "Trucy Wright",
+     "description": "A magician with real talent. She's too busy rehearsing for her magic show to come today.",
+     "age": "17",
+     "version": 0,
+     "images": [
+      {
+       "file": "Trucynewmugshot.png",
+       "name": "Trucy Wright",
+       "path": "data/images/Trucynewmugshot-dd827613.png",
+       "kind": "person",
+       "description": "Portrait of a young woman with short brown hair, blue eyes and a gentle smile. She wears a blue top hat with a white band, a red scarf tied at her neck, and a yellow diamond-shaped earring.",
+       "lyrics": false
+      }
+     ],
+     "icon": "data/images/Trucynewmugshot-dd827613.png"
+    },
+    {
+     "kind": "profile",
+     "name": "Rayfa Padma Khura'in",
+     "display_name": "Rayfa Padma Khura'in",
+     "description": "The crown princess of the Kingdom of Khura'in. Mr. Wright saddled me with the task of showing her around.",
+     "age": "14",
+     "version": 0,
+     "images": [
+      {
+       "file": "Leifa mugshot.png",
+       "name": "Rayfa Padma Khura'in",
+       "path": "data/images/Leifa_mugshot-8dc846c2.png",
+       "kind": "person",
+       "description": "A young woman with long black hair in looped side braids tied with white ribbons, green eyes, a small red mark on her forehead, red marks on her cheeks, and a gold tiara, wearing a white, green and gold high-collared robe; her expression is stern.",
+       "lyrics": false
+      }
+     ],
+     "icon": "data/images/Leifa_mugshot-8dc846c2.png"
+    },
+    {
+     "kind": "profile",
+     "name": "Klavier Gavin",
+     "display_name": "Klavier Gavin",
+     "description": "Mr. Rockstar Prosecutor himself, he was once the frontman of a band called the Gavinners.",
+     "age": "26",
+     "version": 0,
+     "images": [
+      {
+       "file": "Klavier Mugshot SOJ.png",
+       "name": "Klavier Gavin",
+       "path": "data/images/Klavier_Mugshot_SOJ-17d64505.png",
+       "kind": "person",
+       "description": "A tanned man with long pale blond hair falling over one side of his face, blue eyes, a slight smile and a silver hoop earring, wearing a dark high collar over a magenta garment.",
+       "lyrics": false
+      }
+     ],
+     "icon": "data/images/Klavier_Mugshot_SOJ-17d64505.png"
+    }
+   ],
+   "testimony": [
+    {
+     "speaker": "Rayfa",
+     "text": "I saw it on TV some time ago."
+    },
+    {
+     "speaker": "Rayfa",
+     "text": "It has a uniquely Japanese building with a many-tailed creature in front."
+    },
+    {
+     "speaker": "Rayfa",
+     "text": "And there is a flashy, yet cool individual who performs wicked feats of wonder."
+    },
+    {
+     "speaker": "Rayfa",
+     "text": "I find it terribly hard to explain, but suffice to say, it is an incredible place."
+    }
+   ],
+   "statements": [
+    {
+     "index": 1,
+     "speaker": "Ahlbi",
+     "text": "I saw it on TV some time ago.",
+     "press": [
+      {
+       "label": "Press",
+       "dialogue": [
+        {
+         "speaker": "Apollo",
+         "text": "Hold it!"
+        },
+        {
+         "speaker": "Apollo",
+         "text": "Do you enjoy watching TV?"
+        },
+        {
+         "speaker": "Rayfa",
+         "text": "I do. Dramas, action shows, prime time shows, documentaries -- I watch them all, and often."
+        },
+        {
+         "speaker": "Apollo",
+         "text": "As crown princess, you should probably watch the news, too."
+        },
+        {
+         "speaker": "Rayfa",
+         "text": "Why youuu...! That is something that Nayna would say! And that is a penalty-worthy offense!"
+        },
+        {
+         "speaker": "Apollo",
+         "text": "W-WAIT A SEC! Can we pretend I never said that?!"
+        },
+        {
+         "speaker": "Rayfa",
+         "text": "............ Very well. As long as you never do it again. Now, to continue my testimony..."
+        }
+       ],
+       "solves": false
+      }
+     ],
+     "present": [],
+     "other": []
+    },
+    {
+     "index": 2,
+     "speaker": "Rayfa",
+     "text": "It has a uniquely Japanese building with a many-tailed creature in front.",
+     "press": [
+      {
+       "label": "Press",
+       "dialogue": [
+        {
+         "speaker": "Apollo",
+         "text": "Hold it!"
+        },
+        {
+         "speaker": "Apollo",
+         "text": "There is a \"many-tailed creature\" there?"
+        },
+        {
+         "speaker": "Rayfa",
+         "text": "Yes. I distinctly recall that there was a creature with multiple tails. The tails were white and thin, and protruded from its posterior."
+        },
+        {
+         "speaker": "Apollo",
+         "text": "(A creature with multiple tails? I wonder... Could Rayfa's dream destination actually be...?)"
+        }
+       ],
+       "solves": false
+      }
+     ],
+     "present": [
+      {
+       "label": "Present Nine-Tails Vale Guidebook (if Penrose Theater Flyer was not presented to third statement)",
+       "dialogue": [
+        {
+         "speaker": "Apollo",
+         "text": "Objection!"
+        },
+        {
+         "speaker": "Apollo",
+         "text": "Take a look at this!"
+        },
+        {
+         "speaker": "Judge",
+         "text": "Is that... a guidebook?"
+        },
+        {
+         "speaker": "Apollo",
+         "text": "Yup. It's for Nine-Tails Vale -- and old village with a distinctly Japanese ambience."
+        },
+        {
+         "speaker": "Rayfa",
+         "text": "Oh... A Japanese style village? In America?"
+        },
+        {
+         "speaker": "Apollo",
+         "text": "We ARE a country of immigrants, after all! The village has a legend about a Nine-Tailed Fox.."
+        },
+        {
+         "speaker": "Rayfa",
+         "text": "A Nine-Tailed Fox? Does such a creature truly exist?"
+        },
+        {
+         "speaker": "Apollo",
+         "text": "Uh, that's a tale for another time, princess..."
+        },
+        {
+         "speaker": "Klavier",
+         "text": "Well, Herr Forehead? How do you intend to figure out if that village is her dream destination or not?"
+        },
+        {
+         "speaker": "Apollo",
+         "text": "Everyone has the day off today at our firm. (Well, everyone except ME.) And as it just so happens... Athena's spending her day at Nine-Tails Vale. She says something about going to meet a friend there. We can video chat with her by phone and have her take us around the village. Then maybe we'll find something that jogs Her Benevolence's memory!"
+        },
+        {
+         "speaker": "Rayfa",
+         "text": "Nice thinking, Horn Head! It seems you are not as big of a lamebrain as I thought. Now, let us waste no more time! For the very future of our two countries lies in the balance!"
+        },
+        {
+         "note": "*ring*"
+        },
+        {
+         "note": "*click*"
+        },
+        {
+         "speaker": "Apollo",
+         "text": "Athena? Sorry to bother you on your day off, but I've got a favor to ask of you."
+        },
+        {
+         "speaker": "Athena",
+         "text": "Hm... I see... Sounds like yet another classic Apollo jam... All right! You can count on me! Oh, and I wanted to say hello to everyone in court today! Athena Cykes here! I'm a lawyer at the Wright Anything Agency! Nice to meet you!"
+        },
+        {
+         "speaker": "???",
+         "text": "Umm, Athena...? Who are you talking to?"
+        },
+        {
+         "speaker": "Athena",
+         "text": "Oh, right, I haven't introduced you! This is my friend Jinxie Tenma. She lives in this village, and is an expert on yokai -- or \"Japanese spirits and demons.\" Say hi to everyone in this video chat, Jinxie."
+        },
+        {
+         "speaker": "Jinxie",
+         "text": "Video... chat?"
+        },
+        {
+         "speaker": "Athena",
+         "text": "Yeah, look. That's Apollo there. You remember him, right?"
+        },
+        {
+         "speaker": "Jinxie",
+         "text": "Ah! Th-Thank you for everything you did for me!"
+        },
+        {
+         "speaker": "Apollo",
+         "text": "No prob, Jinxie. I just remember you kept thinking I was a red demon the whole trial. Okay, I don't want to rush you, but... we need to start looking into whether Nine-Tails Vale is the princess's dream destination."
+        },
+        {
+         "speaker": "Athena",
+         "text": "You got it! The Cykes Division of Wright Anything Agency is on the case! And while we're at it, we can show everyone what a fun place this is to visit. Let's do this!"
+        },
+        {
+         "speaker": "Jinxie",
+         "text": "L-Let's... do this...!"
+        },
+        {
+         "choices": [
+          {
+           "label": "Examine",
+           "dialogue": [
+            {
+             "choices": [
+              {
+               "label": "Nine-Tailed Fox",
+               "dialogue": [
+                {
+                 "speaker": "Apollo",
+                 "text": "(I wonder if what Rayfa saw might have been the Nine-Tailed Fox.) Could you tell us all you know about the Nine-Tailed Fox, Jinxie?"
+                },
+                {
+                 "speaker": "Jinxie",
+                 "text": "He's the village's guardian yokai who protects us from countless other evil yokai, like... funayerei, a vengeful ghost that sinks ships; ushi-oni, a horrible man-eating monster... kamaitachi, a terrible creature that slices people up; shichinin misaki, ghosts that kill..."
+                },
+                {
+                 "speaker": "Athena",
+                 "text": "Umm, Jinxie? Let me stop you right there before you really freak me out..."
+                },
+                {
+                 "speaker": "Jinxie",
+                 "text": "Whoops! Sorry... The Nine-Tailed Fox defeated each and every one of those terrifying yokai... and then finally sealed away their boss Tenma Taro, thereby saving our village. This scroll includes illustrations of the battles, and describes the whole story in detail. It even includes stories on the dozens of even more terrifying yokai that were involved. If I told you about them, y-you'd be too scared to go to the bathroom at night!"
+                },
+                {
+                 "speaker": "Apollo",
+                 "text": "(Oh, come on, how scary could they really be?)"
+                },
+                {
+                 "note": "Legend of Kyubi Scroll added to the Court Record."
+                }
+               ],
+               "penalty": false
+              },
+              {
+               "label": "Noodle Cart",
+               "dialogue": [
+                {
+                 "speaker": "Jinxie",
+                 "text": "This shop serves Cat's Tail Noodles, a local specialty in Nine-Tails Vale."
+                },
+                {
+                 "speaker": "Apollo",
+                 "text": "(If it's a local favorite, it could've been on the show Rayfa saw.) Why's it called Cat's Tail Noodles, anyway?"
+                },
+                {
+                 "speaker": "Jinxie",
+                 "text": "It's simple... Because the noodles look like the tail of a cat. They come in a bowl of broth that includes scary-looking cat-shaped fish cakes!"
+                },
+                {
+                 "speaker": "Athena",
+                 "text": "Whoa... Now this, I have to try!"
+                },
+                {
+                 "note": "*sluuuuurp* *slurp* *slurp* *sluuurp*"
+                },
+                {
+                 "speaker": "Apollo",
+                 "text": "No fair! I wanna try some, too!"
+                },
+                {
+                 "speaker": "Athena",
+                 "text": "Sorry, maybe when you're done with work, Apollo. But I can tell you, it's REALLY good! And this tempura... It tastes like... lotus root?"
+                },
+                {
+                 "speaker": "Jinxie",
+                 "text": "That's right! Our locally-grown lotus roots are the best. You should introduce it too all your viewers!"
+                },
+                {
+                 "speaker": "Apollo",
+                 "text": "(Yeah... All four of us.)"
+                },
+                {
+                 "note": "Lotus Root added to the Court Record."
+                }
+               ],
+               "penalty": false
+              },
+              {
+               "label": "Spider",
+               "dialogue": [
+                {
+                 "speaker": "Jinxie",
+                 "text": "This is the village souvenir shop."
+                },
+                {
+                 "speaker": "Apollo",
+                 "text": "(Oh! Maybe this souvenir store is what Rayfa saw on TV!) What's the hottest-selling souvenir in your village, Jinxie?"
+                },
+                {
+                 "speaker": "Jinxie",
+                 "text": "Right now, these warding charms are flying off the shelves. It is said that a lawyer once stuck one of these on his forehead... which enabled him to snatch victory from the jaws of defeat."
+                },
+                {
+                 "speaker": "Apollo",
+                 "text": "(Wait, is she talking about me...?)"
+                },
+                {
+                 "speaker": "Jinxie",
+                 "text": "Here, this one's on the house!"
+                },
+                {
+                 "speaker": "Athena",
+                 "text": "Sacré bleu! Y-You didn't need to stick it to my phone..."
+                },
+                {
+                 "note": "Warding Charm added to the Court Record."
+                }
+               ],
+               "penalty": false
+              }
+             ]
+            }
+           ],
+           "penalty": false
+          }
+         ]
+        },
+        {
+         "note": "(Examining Nine-Tailed Fox, Noodle Cart and Spider leads to:)"
+        },
+        {
+         "speaker": "Athena",
+         "text": "...And that's the way it is. Nine-Tails Vale is a fabulous tourist destination, replete with monstrous yokai. This has been Athena Cykes, signing off!"
+        },
+        {
+         "speaker": "Judge",
+         "text": "Well, Mr. Justice? Are you ready to continue with this trial now?"
+        },
+        {
+         "speaker": "Apollo",
+         "text": "(Rayfa said she saw a creature with multiple tails on TV. If I show her the Nine-Tailed Fox and she recognizes it... then I should be able to prove that it's Nine-Tails Vale that she wants to visit!)"
+        },
+        {
+         "speaker": "Judge",
+         "text": "Please don't keep us waiting. Show us a piece of evidence proving where Her Benevolence wants to visit!"
+        },
+        {
+         "choices": [
+          {
+           "label": "Present Legend of Kyubi Scroll",
+           "dialogue": [
+            {
+             "speaker": "Apollo",
+             "text": "Take that!"
+            },
+            {
+             "note": "Leads to: \"This scroll of legends shows what the Nine-Tailed Fox looks like.\"",
+             "action": {
+              "type": "goto",
+              "target": "This scroll of legends shows what the Nine-Tailed Fox looks like."
+             }
+            }
+           ],
+           "penalty": false,
+           "items": [
+            "Legend of Kyubi Scroll"
+           ]
+          },
+          {
+           "label": "Present anything else",
+           "dialogue": [
+            {
+             "speaker": "Apollo",
+             "text": "Take that!"
+            },
+            {
+             "speaker": "Apollo",
+             "text": "Her dream destination is Nine-Tails Vale, and this piece of evidence will prove it!"
+            },
+            {
+             "speaker": "Klavier",
+             "text": "Wow, look at the genius over there, ladies and gentlemen!"
+            },
+            {
+             "speaker": "Apollo",
+             "text": "Huh...?"
+            },
+            {
+             "speaker": "Klavier",
+             "text": "Bravo! You must be the only person here... who sees how that could lead us to Her Benevolence's dream destination. Think you can explain your ingenious insight to everyone in this courtroom, Herr Forehead?!"
+            },
+            {
+             "speaker": "Apollo",
+             "text": "Uhh... To be perfectly honest, I don't have a clue."
+            },
+            {
+             "speaker": "Klavier",
+             "text": "Perhaps Prosecutor Gavin should start calling you \"Herr Blockhead\" from now on instead."
+            },
+            {
+             "speaker": "Apollo",
+             "text": "Please let me try that again!"
+            },
+            {
+             "speaker": "Judge",
+             "text": "Very well, Mr. Justice."
+            },
+            {
+             "note": "Leads back to: \"Show us a piece of evidence proving where Her Benevolence wants to visit!\"",
+             "action": {
+              "type": "goto",
+              "target": "Show us a piece of evidence proving where Her Benevolence wants to visit!"
+             }
+            }
+           ],
+           "penalty": false,
+           "fallback": true
+          }
+         ],
+         "present_prompt": true
+        },
+        {
+         "speaker": "Apollo",
+         "text": "This scroll of legends shows what the Nine-Tailed Fox looks like. Your Benevolence. Would you please take a good look at it? Isn't this the \"many-tailed creature\" you mentioned seeing at your dream destination?"
+        },
+        {
+         "speaker": "Rayfa",
+         "text": "..............."
+        },
+        {
+         "speaker": "Judge",
+         "text": "A-Are you all right, young lady? Are you not feeling well?"
+        },
+        {
+         "speaker": "Rayfa",
+         "text": "Th-They're all so hideous... And what is that caught in the fangs of this last one...? Eeeeeeeeeeeek!"
+        },
+        {
+         "speaker": "Klavier",
+         "text": "She's the crown princess of a kingdom, Herr Forehead, so show her a little more respect. Onlyr an über-creep like you would enjoy scaring her with such abominable creatures."
+        },
+        {
+         "speaker": "Judge",
+         "text": "Hmm... I can't say that I approve of what you just did, Mr. Justice."
+        },
+        {
+         "speaker": "Apollo",
+         "text": "(The thanks I get for just doing my job...)"
+        },
+        {
+         "speaker": "Judge",
+         "text": "Well, it seems the defense believes he has the answer. Does his choice of Nine-Tails Vale meet your approval, Your Benevolence?"
+        },
+        {
+         "speaker": "Rayfa",
+         "text": "Of course, it does not! I would never want to see such terrifying monsters! Now I will never be able to go to the royal restroom alone at night, ever again!"
+        },
+        {
+         "speaker": "Klavier",
+         "text": "Just call my name and I'll be there to escort you, milady."
+        },
+        {
+         "speaker": "Rayfa",
+         "text": "Quiet, Drill Head! The creature I saw was definitely not as terrifying as that!"
+        },
+        {
+         "speaker": "Judge",
+         "text": "This is a classic case of defeating one's own purpose. Mr. Justice is somewhat of an expert."
+        },
+        {
+         "speaker": "Apollo",
+         "text": "N-NOOOOOOOOOOOOO! (It was so hard just getting THIS far...)"
+        },
+        {
+         "speaker": "Judge",
+         "text": "Hmm... I'm afraid the princess will have to cancel her travel plans and return home."
+        },
+        {
+         "speaker": "Apollo",
+         "text": "Objection!"
+        },
+        {
+         "speaker": "Apollo",
+         "text": "N-Not so fast! We've still got a little time! Your Benevolence, you would still like to visit your dream destination if you can, correct?"
+        },
+        {
+         "speaker": "Rayfa",
+         "text": "Well, of course I would. Perhaps I should testify once more."
+        },
+        {
+         "speaker": "Apollo",
+         "text": "(Phew... We still have a shot at winning this thing.)"
+        },
+        {
+         "note": "Changes statement from \"It has a uniquely Japanese building with a many-tailed creature in front.\" to \"Perish the thought! It is not some village filled with strange creatures!\"",
+         "action": {
+          "replace": [
+           {
+            "from": 2,
+            "to": 3
+           }
+          ],
+          "type": "testimony_change"
+         }
+        }
+       ],
+       "correct": false,
+       "progress": true,
+       "items": [
+        "Nine-Tails Vale Guidebook"
+       ]
+      },
+      {
+       "label": "Present Nine-Tails Vale Guidebook (if Penrose Theater Flyer was presented to third statement)",
+       "dialogue": [
+        {
+         "speaker": "Apollo",
+         "text": "Objection!"
+        },
+        {
+         "speaker": "Apollo",
+         "text": "Take a look at this!"
+        },
+        {
+         "speaker": "Judge",
+         "text": "Is that... a guidebook?"
+        },
+        {
+         "speaker": "Apollo",
+         "text": "Yup. It's for Nine-Tails Vale -- and old village with a distinctly Japanese ambience."
+        },
+        {
+         "speaker": "Rayfa",
+         "text": "Oh... A Japanese style village? In America?"
+        },
+        {
+         "speaker": "Apollo",
+         "text": "We ARE a country of immigrants, after all! The village has a legend about a Nine-Tailed Fox.."
+        },
+        {
+         "speaker": "Rayfa",
+         "text": "A Nine-Tailed Fox? Does such a creature truly exist?"
+        },
+        {
+         "speaker": "Apollo",
+         "text": "Uh, that's a tale for another time, princess..."
+        },
+        {
+         "speaker": "Klavier",
+         "text": "Well, Herr Forehead? How do you intend to figure out if that village is her dream destination or not?"
+        },
+        {
+         "speaker": "Apollo",
+         "text": "Everyone has the day off today at our firm. (Well, everyone except ME.) And as it just so happens... Athena's spending her day at Nine-Tails Vale. She says something about going to meet a friend there. We can video chat with her by phone and have her take us around the village. Then maybe we'll find something that jogs Her Benevolence's memory!"
+        },
+        {
+         "speaker": "Rayfa",
+         "text": "Nice thinking, Horn Head! It seems you are not as big of a lamebrain as I thought. Now, let us waste no more time! For the very future of our two countries lies in the balance!"
+        },
+        {
+         "note": "*ring*"
+        },
+        {
+         "note": "*click*"
+        },
+        {
+         "speaker": "Apollo",
+         "text": "Athena? Sorry to bother you on your day off, but I've got a favor to ask of you."
+        },
+        {
+         "speaker": "Athena",
+         "text": "Hm... I see... Sounds like yet another classic Apollo jam... All right! You can count on me! Oh, and I wanted to say hello to everyone in court today! Athena Cykes here! I'm a lawyer at the Wright Anything Agency! Nice to meet you!"
+        },
+        {
+         "speaker": "???",
+         "text": "Umm, Athena...? Who are you talking to?"
+        },
+        {
+         "speaker": "Athena",
+         "text": "Oh, right, I haven't introduced you! This is my friend Jinxie Tenma. She lives in this village, and is an expert on yokai -- or \"Japanese spirits and demons.\" Say hi to everyone in this video chat, Jinxie."
+        },
+        {
+         "speaker": "Jinxie",
+         "text": "Video... chat?"
+        },
+        {
+         "speaker": "Athena",
+         "text": "Yeah, look. That's Apollo there. You remember him, right?"
+        },
+        {
+         "speaker": "Jinxie",
+         "text": "Ah! Th-Thank you for everything you did for me!"
+        },
+        {
+         "speaker": "Apollo",
+         "text": "No prob, Jinxie. I just remember you kept thinking I was a red demon the whole trial. Okay, I don't want to rush you, but... we need to start looking into whether Nine-Tails Vale is the princess's dream destination."
+        },
+        {
+         "speaker": "Athena",
+         "text": "You got it! The Cykes Division of Wright Anything Agency is on the case! And while we're at it, we can show everyone what a fun place this is to visit. Let's do this!"
+        },
+        {
+         "speaker": "Jinxie",
+         "text": "L-Let's... do this...!"
+        },
+        {
+         "choices": [
+          {
+           "label": "Examine",
+           "dialogue": [
+            {
+             "choices": [
+              {
+               "label": "Nine-Tailed Fox",
+               "dialogue": [
+                {
+                 "speaker": "Apollo",
+                 "text": "(I wonder if what Rayfa saw might have been the Nine-Tailed Fox.) Could you tell us all you know about the Nine-Tailed Fox, Jinxie?"
+                },
+                {
+                 "speaker": "Jinxie",
+                 "text": "He's the village's guardian yokai who protects us from countless other evil yokai, like... funayerei, a vengeful ghost that sinks ships; ushi-oni, a horrible man-eating monster... kamaitachi, a terrible creature that slices people up; shichinin misaki, ghosts that kill..."
+                },
+                {
+                 "speaker": "Athena",
+                 "text": "Umm, Jinxie? Let me stop you right there before you really freak me out..."
+                },
+                {
+                 "speaker": "Jinxie",
+                 "text": "Whoops! Sorry... The Nine-Tailed Fox defeated each and every one of those terrifying yokai... and then finally sealed away their boss Tenma Taro, thereby saving our village. This scroll includes illustrations of the battles, and describes the whole story in detail. It even includes stories on the dozens of even more terrifying yokai that were involved. If I told you about them, y-you'd be too scared to go to the bathroom at night!"
+                },
+                {
+                 "speaker": "Apollo",
+                 "text": "(Oh, come on, how scary could they really be?)"
+                },
+                {
+                 "note": "Legend of Kyubi Scroll added to the Court Record."
+                }
+               ],
+               "penalty": false
+              },
+              {
+               "label": "Noodle Cart",
+               "dialogue": [
+                {
+                 "speaker": "Jinxie",
+                 "text": "This shop serves Cat's Tail Noodles, a local specialty in Nine-Tails Vale."
+                },
+                {
+                 "speaker": "Apollo",
+                 "text": "(If it's a local favorite, it could've been on the show Rayfa saw.) Why's it called Cat's Tail Noodles, anyway?"
+                },
+                {
+                 "speaker": "Jinxie",
+                 "text": "It's simple... Because the noodles look like the tail of a cat. They come in a bowl of broth that includes scary-looking cat-shaped fish cakes!"
+                },
+                {
+                 "speaker": "Athena",
+                 "text": "Whoa... Now this, I have to try!"
+                },
+                {
+                 "note": "*sluuuuurp* *slurp* *slurp* *sluuurp*"
+                },
+                {
+                 "speaker": "Apollo",
+                 "text": "No fair! I wanna try some, too!"
+                },
+                {
+                 "speaker": "Athena",
+                 "text": "Sorry, maybe when you're done with work, Apollo. But I can tell you, it's REALLY good! And this tempura... It tastes like... lotus root?"
+                },
+                {
+                 "speaker": "Jinxie",
+                 "text": "That's right! Our locally-grown lotus roots are the best. You should introduce it too all your viewers!"
+                },
+                {
+                 "speaker": "Apollo",
+                 "text": "(Yeah... All four of us.)"
+                },
+                {
+                 "note": "Lotus Root added to the Court Record."
+                }
+               ],
+               "penalty": false
+              },
+              {
+               "label": "Spider",
+               "dialogue": [
+                {
+                 "speaker": "Jinxie",
+                 "text": "This is the village souvenir shop."
+                },
+                {
+                 "speaker": "Apollo",
+                 "text": "(Oh! Maybe this souvenir store is what Rayfa saw on TV!) What's the hottest-selling souvenir in your village, Jinxie?"
+                },
+                {
+                 "speaker": "Jinxie",
+                 "text": "Right now, these warding charms are flying off the shelves. It is said that a lawyer once stuck one of these on his forehead... which enabled him to snatch victory from the jaws of defeat."
+                },
+                {
+                 "speaker": "Apollo",
+                 "text": "(Wait, is she talking about me...?)"
+                },
+                {
+                 "speaker": "Jinxie",
+                 "text": "Here, this one's on the house!"
+                },
+                {
+                 "speaker": "Athena",
+                 "text": "Sacré bleu! Y-You didn't need to stick it to my phone..."
+                },
+                {
+                 "note": "Warding Charm added to the Court Record."
+                }
+               ],
+               "penalty": false
+              }
+             ]
+            }
+           ],
+           "penalty": false
+          }
+         ]
+        },
+        {
+         "note": "(Examining Nine-Tailed Fox, Noodle Cart and Spider leads to:)"
+        },
+        {
+         "speaker": "Athena",
+         "text": "...And that's the way it is. Nine-Tails Vale is a fabulous tourist destination, replete with monstrous yokai. This has been Athena Cykes, signing off!"
+        },
+        {
+         "speaker": "Judge",
+         "text": "Well, Mr. Justice? Are you ready to continue with this trial now?"
+        },
+        {
+         "speaker": "Apollo",
+         "text": "(Rayfa said she saw a creature with multiple tails on TV. If I show her the Nine-Tailed Fox and she recognizes it... then I should be able to prove that it's Nine-Tails Vale that she wants to visit!)"
+        },
+        {
+         "speaker": "Judge",
+         "text": "Please don't keep us waiting. Show us a piece of evidence proving where Her Benevolence wants to visit!"
+        },
+        {
+         "choices": [
+          {
+           "label": "Present Legend of Kyubi Scroll",
+           "dialogue": [
+            {
+             "speaker": "Apollo",
+             "text": "Take that!"
+            },
+            {
+             "note": "Leads to: \"This scroll of legends shows what the Nine-Tailed Fox looks like.\"",
+             "action": {
+              "type": "goto",
+              "target": "This scroll of legends shows what the Nine-Tailed Fox looks like."
+             }
+            }
+           ],
+           "penalty": false,
+           "items": [
+            "Legend of Kyubi Scroll"
+           ]
+          },
+          {
+           "label": "Present anything else",
+           "dialogue": [
+            {
+             "speaker": "Apollo",
+             "text": "Take that!"
+            },
+            {
+             "speaker": "Apollo",
+             "text": "Her dream destination is Nine-Tails Vale, and this piece of evidence will prove it!"
+            },
+            {
+             "speaker": "Klavier",
+             "text": "Wow, look at the genius over there, ladies and gentlemen!"
+            },
+            {
+             "speaker": "Apollo",
+             "text": "Huh...?"
+            },
+            {
+             "speaker": "Klavier",
+             "text": "Bravo! You must be the only person here... who sees how that could lead us to Her Benevolence's dream destination. Think you can explain your ingenious insight to everyone in this courtroom, Herr Forehead?!"
+            },
+            {
+             "speaker": "Apollo",
+             "text": "Uhh... To be perfectly honest, I don't have a clue."
+            },
+            {
+             "speaker": "Klavier",
+             "text": "Perhaps Prosecutor Gavin should start calling you \"Herr Blockhead\" from now on instead."
+            },
+            {
+             "speaker": "Apollo",
+             "text": "Please let me try that again!"
+            },
+            {
+             "speaker": "Judge",
+             "text": "Very well, Mr. Justice."
+            },
+            {
+             "note": "Leads back to: \"Show us a piece of evidence proving where Her Benevolence wants to visit!\"",
+             "action": {
+              "type": "goto",
+              "target": "Show us a piece of evidence proving where Her Benevolence wants to visit!"
+             }
+            }
+           ],
+           "penalty": false,
+           "fallback": true
+          }
+         ],
+         "present_prompt": true
+        },
+        {
+         "speaker": "Apollo",
+         "text": "This scroll of legends shows what the Nine-Tailed Fox looks like. Your Benevolence. Would you please take a good look at it? Isn't this the \"many-tailed creature\" you mentioned seeing at your dream destination?"
+        },
+        {
+         "speaker": "Rayfa",
+         "text": "..............."
+        },
+        {
+         "speaker": "Judge",
+         "text": "A-Are you all right, young lady? Are you not feeling well?"
+        },
+        {
+         "speaker": "Rayfa",
+         "text": "Th-They're all so hideous... And what is that caught in the fangs of this last one...? Eeeeeeeeeeeek!"
+        },
+        {
+         "speaker": "Klavier",
+         "text": "She's the crown princess of a kingdom, Herr Forehead, so show her a little more respect. Onlyr an über-creep like you would enjoy scaring her with such abominable creatures."
+        },
+        {
+         "speaker": "Judge",
+         "text": "Hmm... I can't say that I approve of what you just did, Mr. Justice."
+        },
+        {
+         "speaker": "Apollo",
+         "text": "(The thanks I get for just doing my job...)"
+        },
+        {
+         "speaker": "Judge",
+         "text": "Well, it seems the defense believes he has the answer. Does his choice of Nine-Tails Vale meet your approval, Your Benevolence?"
+        },
+        {
+         "speaker": "Rayfa",
+         "text": "Of course, it does not! I would never want to see such terrifying monsters! Now I will never be able to go to the royal restroom alone at night, ever again!"
+        },
+        {
+         "speaker": "Klavier",
+         "text": "Just call my name and I'll be there to escort you, milady."
+        },
+        {
+         "speaker": "Rayfa",
+         "text": "Quiet, Drill Head! The creature I saw was definitely not as terrifying as that!"
+        },
+        {
+         "speaker": "Judge",
+         "text": "This is a classic case of defeating one's own purpose. Mr. Justice is somewhat of an expert."
+        },
+        {
+         "speaker": "Apollo",
+         "text": "N-NOOOOOOOOOOOOO! (It was so hard just getting THIS far...)"
+        },
+        {
+         "note": "Leads to: \"........................\"",
+         "action": {
+          "type": "solve",
+          "target": "........................"
+         }
+        }
+       ],
+       "correct": true,
+       "progress": false,
+       "items": [
+        "Nine-Tails Vale Guidebook"
+       ]
+      }
+     ],
+     "other": []
+    },
+    {
+     "index": 3,
+     "speaker": "Rayfa",
+     "text": "Perish the thought! It is not some village filled with strange creatures!",
+     "press": [
+      {
+       "label": "Press",
+       "dialogue": [
+        {
+         "speaker": "Apollo",
+         "text": "Hold it!"
+        },
+        {
+         "speaker": "Apollo",
+         "text": "Please look again! Are you sure it wasn't a Nine-Tailed Fox?!"
+        },
+        {
+         "speaker": "Rayfa",
+         "text": "How dare you! If you keep sticking that frightening thing in my face... I will never be able to sleep alone at night again!"
+        },
+        {
+         "note": "......................."
+        },
+        {
+         "speaker": "Apollo",
+         "text": "(Oh, yeah... I keep forgetting that Rayfa is only fourteen years old...)"
+        },
+        {
+         "speaker": "Rayfa",
+         "text": "It was not a place as scary as that."
+        }
+       ],
+       "solves": false
+      }
+     ],
+     "present": [],
+     "other": [],
+     "hidden": true,
+     "replaces": 2
+    },
+    {
+     "index": 4,
+     "speaker": "Rayfa",
+     "text": "And there is a flashy, yet cool individual who performs wicked feats of wonder.",
+     "press": [
+      {
+       "label": "Press",
+       "dialogue": [
+        {
+         "speaker": "Apollo",
+         "text": "Hold it!"
+        },
+        {
+         "speaker": "Apollo",
+         "text": "A flashy, yet cool individual? Wicked feats of wonder? Could you please be more specific?"
+        },
+        {
+         "speaker": "Rayfa",
+         "text": "Hmm... Each feat was as amazing as the last, but I specifially recall... a feat of instantaneous transformation, and one of fire being produced out of thin air. Oh, and then there was the feat of levitation."
+        },
+        {
+         "speaker": "Apollo",
+         "text": "(I'm well acquainted with someone who's really good at stuff like that. Hmm... I wonder if Rayfa's dream destination is actually...)"
+        }
+       ],
+       "solves": false
+      }
+     ],
+     "present": [
+      {
+       "label": "Present Penrose Theater Flyer (if Nine-Tails Vale Guidebook was not presented to second statement)",
+       "dialogue": [
+        {
+         "speaker": "Apollo",
+         "text": "Objection!"
+        },
+        {
+         "speaker": "Apollo",
+         "text": "This is a flyer for the great Penrose Theater... a getaway to success for budding entertainers."
+        },
+        {
+         "speaker": "Judge",
+         "text": "Ah, yes, I've heard of it. It's been on TV quite a bit recently."
+        },
+        {
+         "speaker": "Apollo",
+         "text": "That's right. It HAS been on TV. ...And has a flashy, cool person performing wicked feats of wonder!"
+        },
+        {
+         "speaker": "Klavier",
+         "text": "I see. Well, that's all very fine and dandy... but how can this single flyer prove that this is the tourist spot we're looking for?"
+        },
+        {
+         "speaker": "Apollo",
+         "text": "Oh, that's easy. My boss's daughter is a professional magician, you see. In fact, she should be rehearsing over at the Penrose Theater as we speak. If we call her now, we just might see one of those \"feats of wonder\" for ourselves."
+        },
+        {
+         "speaker": "Rayfa",
+         "text": "Truly?! Then perhaps I might finally be able to visit my dream destination! Well, what are we waiting for?! Bailiff, bring the digital communication equipment at once!"
+        },
+        {
+         "speaker": "Judge",
+         "text": "B-But it's my job to order the bailiff around..."
+        },
+        {
+         "note": "*ring*"
+        },
+        {
+         "note": "*click*"
+        },
+        {
+         "speaker": "Apollo",
+         "text": "Hi, Trucy. I know you're busy rehearsing and all, but... if you could spare a minute, there's something I wanted to talk to you about..."
+        },
+        {
+         "speaker": "Trucy",
+         "text": "Hey, that sounds like fun. Besides, I'm already done with the first part of rehearsals. I'd love to help! Plus, it'll be some free publicity for the show. Don't touch that dial. The magic's about to begin!"
+        },
+        {
+         "speaker": "Apollo",
+         "text": "(It's just a video chat, not live TV...)"
+        },
+        {
+         "speaker": "Trucy",
+         "text": "Greetings to my viewers there in the courtroom! Can everybody hear me? It's me -- Magical Girl Trucy Wright, at your service! Welcome to my special backstage tour of the Penrose Theater! I'd like to thank you all for coming to see me today!"
+        },
+        {
+         "speaker": "Apollo",
+         "text": "(I sure hope she remembers to keep this \"special backstage tour\" short...)"
+        },
+        {
+         "speaker": "Trucy",
+         "text": "Unfortunately, the stage is currently being used for rehearsals! So let's head on outside to the front of the theater, where we won't get in the way. Three, two, one... Ta-dah! And there you have it! My magic has safely teleported us outside."
+        },
+        {
+         "speaker": "Apollo",
+         "text": "(Whoa...!)"
+        },
+        {
+         "speaker": "Trucy",
+         "text": "If you see anything that interests you, Apollo, just say the word and I'll check it out."
+        },
+        {
+         "speaker": "Apollo",
+         "text": "Okay, thanks Trucy! You're a lifesaver!"
+        },
+        {
+         "choices": [
+          {
+           "label": "Examine",
+           "dialogue": [
+            {
+             "choices": [
+              {
+               "label": "Poster",
+               "dialogue": [
+                {
+                 "speaker": "Apollo",
+                 "text": "(Now there's a flashy, cool-looking person in this poster.) That's our Trucy!"
+                },
+                {
+                 "speaker": "Trucy",
+                 "text": "Yep! Our show is back by popular demand! And opening day is tomorrow! But it won't just be the exact same show -- we'll be doing some new magic tricks, too. Here's a promo video to give you a little taste of what's in store! If you like it and want to see more, make sure to come on down to the show!"
+                },
+                {
+                 "note": "Promo Video added to the Court Record."
+                },
+                {
+                 "speaker": "Apollo",
+                 "text": "(She said she'd help, but she's doing a really good job of using me to plug her show...)"
+                }
+               ],
+               "penalty": false
+              },
+              {
+               "label": "Man with Dog",
+               "dialogue": [
+                {
+                 "speaker": "Apollo",
+                 "text": "(He's really transfixed by the poster. Maybe he's a theater regular.) If he's a regular theater-goer, it's possible he knows about the so-called \"feats of wonder\"!"
+                },
+                {
+                 "speaker": "Trucy",
+                 "text": "Okay, I'll ask. Excuse me. Sorry to bother, but... I was wondering, do you come to see shows at the Penrose Theater often?"
+                },
+                {
+                 "speaker": "Man",
+                 "text": "Sure, all the time. Ah! You're Trucy Wright! I'm a huge fan of yours!"
+                },
+                {
+                 "speaker": "Trucy",
+                 "text": "Wow, thanks! Would you mind telling me which trick you think is best so far?"
+                },
+                {
+                 "speaker": "Man",
+                 "text": "The best trick so far? Hmm... I'd say it would have to be your Amazing Mr. Hat trick. The way he moves around the stage as if he were alive... It never fails to amaze me."
+                },
+                {
+                 "speaker": "Trucy",
+                 "text": "Oh, stop, you're embarrassing me! But I'm happy to say, he will be a big part of my performance tomorrow! So to all of your Mr. Hat fans out there, this is one show you won't want to miss!"
+                },
+                {
+                 "speaker": "Apollo",
+                 "text": "(I really can't help but feel she's just using me to plug the show right now...)"
+                },
+                {
+                 "note": "Mr. Hat added to the Court Record."
+                }
+               ],
+               "penalty": false
+              },
+              {
+               "label": "Penrose Theater",
+               "dialogue": [
+                {
+                 "speaker": "Apollo",
+                 "text": "(Hey, that's Chief Prosecutor Edgeworth. And he just came out of the theater! Wait, he couldn't be the flashy, cool person Rayfa was talking about, could he?)"
+                },
+                {
+                 "speaker": "Trucy",
+                 "text": "Mr. Edgeworth!"
+                },
+                {
+                 "speaker": "Edgeworth",
+                 "text": "Hm?! ...Oh, it's you."
+                },
+                {
+                 "speaker": "Trucy",
+                 "text": "Yup! Trucy Wright -- in the flesh! So, what brings you here?"
+                },
+                {
+                 "speaker": "Edgeworth",
+                 "text": "Oh, um... Actually, I came to see the show."
+                },
+                {
+                 "speaker": "Apollo",
+                 "text": "...But there's no show today. Only rehearsals."
+                },
+                {
+                 "speaker": "Edgeworth",
+                 "text": "! ...Which is why I'm now leaving. .........Now, if you'll excuse me, I've got a pressing matter to which I must attend."
+                },
+                {
+                 "speaker": "Trucy",
+                 "text": "That's strange. He came to see the show, and now he's suddenly got pressing business? ...Oh, look. He dropped something. .........This is a poster for The Steel Samurai stage show that's playing here next month! The tickets went on sale today, and each one comes with one of these posters."
+                },
+                {
+                 "speaker": "Apollo",
+                 "text": "(Chief Prosecutor Edgeworth is a fan of the Steel Samurai...? ...Nah, he couldn't be...))"
+                },
+                {
+                 "note": "Steel Samurai Poster added to the Court Record."
+                }
+               ],
+               "penalty": false
+              }
+             ]
+            }
+           ],
+           "penalty": false
+          }
+         ]
+        },
+        {
+         "note": "(Examining Poster, Man with Dog and Penrose Theater leads to:)"
+        },
+        {
+         "speaker": "Apollo",
+         "text": "Thanks, Trucy. I think I've seen everything I needed to."
+        },
+        {
+         "speaker": "Trucy",
+         "text": "Great! Well, everyone, I hope to see you at one of my shows next time! Until then... Have a magical day!"
+        },
+        {
+         "speaker": "Judge",
+         "text": "Well, Mr Justice? Did you find any clues that might help your case?"
+        },
+        {
+         "speaker": "Apollo",
+         "text": "(Rayfa mentioned a \"flashy, cool person\" and \"feats of wonder\" in her testimony. These two phrases might be the key to figuring out her dream destination!)"
+        },
+        {
+         "speaker": "Judge",
+         "text": "What evidence do you have that could prove that this is the princess's dream destination?"
+        },
+        {
+         "choices": [
+          {
+           "label": "Present Promo Video",
+           "dialogue": [
+            {
+             "speaker": "Apollo",
+             "text": "Take that!"
+            },
+            {
+             "note": "Leads to: \"As you all already know, the answer is right here in this promo video.\"",
+             "action": {
+              "type": "goto",
+              "target": "As you all already know, the answer is right here in this promo video."
+             }
+            }
+           ],
+           "penalty": false,
+           "items": [
+            "Promo Video"
+           ]
+          },
+          {
+           "label": "Present anything else",
+           "dialogue": [
+            {
+             "speaker": "Apollo",
+             "text": "Take that!"
+            },
+            {
+             "speaker": "Apollo",
+             "text": "Well? What do you think of this, Your Benevolence?! Do you like it?!"
+            },
+            {
+             "speaker": "Rayfa",
+             "text": "...Horn Head. Do you believe that any interest I might have in that piece of evidence... would somehow prove my dream destination to be the Penrose Theater?"
+            },
+            {
+             "speaker": "Apollo",
+             "text": "I just thought it might make a nice souvenir if you liked it. And then, when you're back in Khura'in, you'd tell your people what a great country this is!"
+            },
+            {
+             "speaker": "Rayfa",
+             "text": "I do not care for that piece of evidence OR your clumsy speculation!"
+            },
+            {
+             "speaker": "Judge",
+             "text": "Hmm... And might I add, this court doesn't look kindly on bribery, Mr. Justice."
+            },
+            {
+             "speaker": "Apollo",
+             "text": "Understood, Your Honor... Please let me try that again."
+            },
+            {
+             "note": "Leads back to: \"What piece of evidence do you have that could prove that this is the princess's dream destination?\"",
+             "action": {
+              "type": "goto",
+              "target": "What piece of evidence do you have that could prove that this is the princess's dream destination?"
+             }
+            }
+           ],
+           "penalty": false,
+           "fallback": true
+          }
+         ],
+         "present_prompt": true
+        },
+        {
+         "speaker": "Apollo",
+         "text": "As you all already know, the answer is right here in this promo video."
+        },
+        {
+         "note": "Gallery:\n\nYes! I was hoping we'd get to watch that! All right, it's Trucy time! She may be small, but she's got a big heart!"
+        },
+        {
+         "speaker": "Judge",
+         "text": "So, is the princess's dream destination a magic show? Even if it's not the exact same show, that promo video just might jog her memory."
+        },
+        {
+         "speaker": "Klavier",
+         "text": "Ja, I'd say it's worth a try, Your Honor."
+        },
+        {
+         "speaker": "Judge",
+         "text": "Truth be told, I'm itching to see what the new show is all about!"
+        },
+        {
+         "speaker": "Rayfa",
+         "text": "Indeed. I, too, can hardly wait! To think I may finally be able to go there..."
+        },
+        {
+         "speaker": "Judge",
+         "text": "Very well. Bailiff, please start the video, if you would!"
+        },
+        {
+         "speaker": "Judge",
+         "text": "Oh, my! I thought that young lady was about to transform... but she was sawed in half, instead!"
+        },
+        {
+         "note": "*fwoomp*"
+        },
+        {
+         "speaker": "Klavier",
+         "text": "Look at those flames coming out of nowhere! This act rocks! ...Though I can't say I'm the biggest fan of watching stuff burn."
+        },
+        {
+         "speaker": "Apollo",
+         "text": "Now she's floating through the air-- No wait! It's a sword trick next!"
+        },
+        {
+         "note": "*stab* *stab* *stab*"
+        },
+        {
+         "speaker": "Apollo",
+         "text": "Whoa! Look how many swords they stabbed in there! That's unbelievable!"
+        },
+        {
+         "speaker": "Judge",
+         "text": "Well, that was certainly worth a watch."
+        },
+        {
+         "speaker": "Klavier",
+         "text": "Now I want to go see the fräulein's show, too!"
+        },
+        {
+         "speaker": "Apollo",
+         "text": "Well, Your Benevolence? Was this what you wanted to see?"
+        },
+        {
+         "speaker": "Rayfa",
+         "text": "H-How can you people think nothing of such barbarity?! A young lady being cut in two, scorched by roaring flames, and skewered like a kebab? That is far from entertainment! It is a public execution!"
+        },
+        {
+         "speaker": "Apollo",
+         "text": "Uh, you've got it all wrong. It's just a magic show, that's all. She's still very much alive. I mean, you just saw her in the video chat, right?"
+        },
+        {
+         "speaker": "Rayfa",
+         "text": "Y-You... nincompoop! What sort of a person could survive being split in twain, burned, and run through? And if there were someone who could, they would be more monster than man!"
+        },
+        {
+         "speaker": "Apollo",
+         "text": "(Seriously?!)"
+        },
+        {
+         "speaker": "Rayfa",
+         "text": "Ah, now I see. That place is, in fact, a haunted house! I would never, ever go to such a place!"
+        },
+        {
+         "speaker": "Apollo",
+         "text": "Ah... Umm... (You've got to be kidding me...)"
+        },
+        {
+         "speaker": "Klavier",
+         "text": "Apparently, the people of Khura'in have never heard of magic tricks. Only you could wind up with such a client, Herr Forehead. So, ready to concede yet?"
+        },
+        {
+         "speaker": "Judge",
+         "text": "Hmm... I'm afraid the princess will have to cancel her travel plans and return home."
+        },
+        {
+         "speaker": "Apollo",
+         "text": "Objection!"
+        },
+        {
+         "speaker": "Apollo",
+         "text": "N-Not so fast! We've still got a little time! Your Benevolence, you would still like to visit your dream destination if you can, correct?"
+        },
+        {
+         "speaker": "Rayfa",
+         "text": "Well, of course I would. Perhaps I should testify once more."
+        },
+        {
+         "speaker": "Apollo",
+         "text": "(Phew... We still have a shot at winning this thing.)"
+        },
+        {
+         "note": "Changes statement from \"And there is a flashy, yet cool individual who performs wicked feats of wonder.\" to \"It is no haunted house! I am sure of it!\"",
+         "action": {
+          "replace": [
+           {
+            "from": 4,
+            "to": 5
+           }
+          ],
+          "type": "testimony_change"
+         }
+        }
+       ],
+       "correct": false,
+       "progress": true,
+       "items": [
+        "Penrose Theater Flyer"
+       ]
+      },
+      {
+       "label": "Present Penrose Theater Flyer (if Nine-Tails Vale Guidebook was presented to second statement)",
+       "dialogue": [
+        {
+         "speaker": "Apollo",
+         "text": "Objection!"
+        },
+        {
+         "speaker": "Apollo",
+         "text": "This is a flyer for the great Penrose Theater... a getaway to success for budding entertainers."
+        },
+        {
+         "speaker": "Judge",
+         "text": "Ah, yes, I've heard of it. It's been on TV quite a bit recently."
+        },
+        {
+         "speaker": "Apollo",
+         "text": "That's right. It HAS been on TV. ...And has a flashy, cool person performing wicked feats of wonder!"
+        },
+        {
+         "speaker": "Klavier",
+         "text": "I see. Well, that's all very fine and dandy... but how can this single flyer prove that this is the tourist spot we're looking for?"
+        },
+        {
+         "speaker": "Apollo",
+         "text": "Oh, that's easy. My boss's daughter is a professional magician, you see. In fact, she should be rehearsing over at the Penrose Theater as we speak. If we call her now, we just might see one of those \"feats of wonder\" for ourselves."
+        },
+        {
+         "speaker": "Rayfa",
+         "text": "Truly?! Then perhaps I might finally be able to visit my dream destination! Well, what are we waiting for?! Bailiff, bring the digital communication equipment at once!"
+        },
+        {
+         "speaker": "Judge",
+         "text": "B-But it's my job to order the bailiff around..."
+        },
+        {
+         "note": "*ring*"
+        },
+        {
+         "note": "*click*"
+        },
+        {
+         "speaker": "Apollo",
+         "text": "Hi, Trucy. I know you're busy rehearsing and all, but... if you could spare a minute, there's something I wanted to talk to you about..."
+        },
+        {
+         "speaker": "Trucy",
+         "text": "Hey, that sounds like fun. Besides, I'm already done with the first part of rehearsals. I'd love to help! Plus, it'll be some free publicity for the show. Don't touch that dial. The magic's about to begin!"
+        },
+        {
+         "speaker": "Apollo",
+         "text": "(It's just a video chat, not live TV...)"
+        },
+        {
+         "speaker": "Trucy",
+         "text": "Greetings to my viewers there in the courtroom! Can everybody hear me? It's me -- Magical Girl Trucy Wright, at your service! Welcome to my special backstage tour of the Penrose Theater! I'd like to thank you all for coming to see me today!"
+        },
+        {
+         "speaker": "Apollo",
+         "text": "(I sure hope she remembers to keep this \"special backstage tour\" short...)"
+        },
+        {
+         "speaker": "Trucy",
+         "text": "Unfortunately, the stage is currently being used for rehearsals! So let's head on outside to the front of the theater, where we won't get in the way. Three, two, one... Ta-dah! And there you have it! My magic has safely teleported us outside."
+        },
+        {
+         "speaker": "Apollo",
+         "text": "(Whoa...!)"
+        },
+        {
+         "speaker": "Trucy",
+         "text": "If you see anything that interests you, Apollo, just say the word and I'll check it out."
+        },
+        {
+         "speaker": "Apollo",
+         "text": "Okay, thanks Trucy! You're a lifesaver!"
+        },
+        {
+         "choices": [
+          {
+           "label": "Examine",
+           "dialogue": [
+            {
+             "choices": [
+              {
+               "label": "Poster",
+               "dialogue": [
+                {
+                 "speaker": "Apollo",
+                 "text": "(Now there's a flashy, cool-looking person in this poster.) That's our Trucy!"
+                },
+                {
+                 "speaker": "Trucy",
+                 "text": "Yep! Our show is back by popular demand! And opening day is tomorrow! But it won't just be the exact same show -- we'll be doing some new magic tricks, too. Here's a promo video to give you a little taste of what's in store! If you like it and want to see more, make sure to come on down to the show!"
+                },
+                {
+                 "note": "Promo Video added to the Court Record."
+                },
+                {
+                 "speaker": "Apollo",
+                 "text": "(She said she'd help, but she's doing a really good job of using me to plug her show...)"
+                }
+               ],
+               "penalty": false
+              },
+              {
+               "label": "Man with Dog",
+               "dialogue": [
+                {
+                 "speaker": "Apollo",
+                 "text": "(He's really transfixed by the poster. Maybe he's a theater regular.) If he's a regular theater-goer, it's possible he knows about the so-called \"feats of wonder\"!"
+                },
+                {
+                 "speaker": "Trucy",
+                 "text": "Okay, I'll ask. Excuse me. Sorry to bother, but... I was wondering, do you come to see shows at the Penrose Theater often?"
+                },
+                {
+                 "speaker": "Man",
+                 "text": "Sure, all the time. Ah! You're Trucy Wright! I'm a huge fan of yours!"
+                },
+                {
+                 "speaker": "Trucy",
+                 "text": "Wow, thanks! Would you mind telling me which trick you think is best so far?"
+                },
+                {
+                 "speaker": "Man",
+                 "text": "The best trick so far? Hmm... I'd say it would have to be your Amazing Mr. Hat trick. The way he moves around the stage as if he were alive... It never fails to amaze me."
+                },
+                {
+                 "speaker": "Trucy",
+                 "text": "Oh, stop, you're embarrassing me! But I'm happy to say, he will be a big part of my performance tomorrow! So to all of your Mr. Hat fans out there, this is one show you won't want to miss!"
+                },
+                {
+                 "speaker": "Apollo",
+                 "text": "(I really can't help but feel she's just using me to plug the show right now...)"
+                },
+                {
+                 "note": "Mr. Hat added to the Court Record."
+                }
+               ],
+               "penalty": false
+              },
+              {
+               "label": "Penrose Theater",
+               "dialogue": [
+                {
+                 "speaker": "Apollo",
+                 "text": "(Hey, that's Chief Prosecutor Edgeworth. And he just came out of the theater! Wait, he couldn't be the flashy, cool person Rayfa was talking about, could he?)"
+                },
+                {
+                 "speaker": "Trucy",
+                 "text": "Mr. Edgeworth!"
+                },
+                {
+                 "speaker": "Edgeworth",
+                 "text": "Hm?! ...Oh, it's you."
+                },
+                {
+                 "speaker": "Trucy",
+                 "text": "Yup! Trucy Wright -- in the flesh! So, what brings you here?"
+                },
+                {
+                 "speaker": "Edgeworth",
+                 "text": "Oh, um... Actually, I came to see the show."
+                },
+                {
+                 "speaker": "Apollo",
+                 "text": "...But there's no show today. Only rehearsals."
+                },
+                {
+                 "speaker": "Edgeworth",
+                 "text": "! ...Which is why I'm now leaving. .........Now, if you'll excuse me, I've got a pressing matter to which I must attend."
+                },
+                {
+                 "speaker": "Trucy",
+                 "text": "That's strange. He came to see the show, and now he's suddenly got pressing business? ...Oh, look. He dropped something. .........This is a poster for The Steel Samurai stage show that's playing here next month! The tickets went on sale today, and each one comes with one of these posters."
+                },
+                {
+                 "speaker": "Apollo",
+                 "text": "(Chief Prosecutor Edgeworth is a fan of the Steel Samurai...? ...Nah, he couldn't be...))"
+                },
+                {
+                 "note": "Steel Samurai Poster added to the Court Record."
+                }
+               ],
+               "penalty": false
+              }
+             ]
+            }
+           ],
+           "penalty": false
+          }
+         ]
+        },
+        {
+         "note": "(Examining Poster, Man with Dog and Penrose Theater leads to:)"
+        },
+        {
+         "speaker": "Apollo",
+         "text": "Thanks, Trucy. I think I've seen everything I needed to."
+        },
+        {
+         "speaker": "Trucy",
+         "text": "Great! Well, everyone, I hope to see you at one of my shows next time! Until then... Have a magical day!"
+        },
+        {
+         "speaker": "Judge",
+         "text": "Well, Mr Justice? Did you find any clues that might help your case?"
+        },
+        {
+         "speaker": "Apollo",
+         "text": "(Rayfa mentioned a \"flashy, cool person\" and \"feats of wonder\" in her testimony. These two phrases might be the key to figuring out her dream destination!)"
+        },
+        {
+         "speaker": "Judge",
+         "text": "What evidence do you have that could prove that this is the princess's dream destination?"
+        },
+        {
+         "choices": [
+          {
+           "label": "Present Promo Video",
+           "dialogue": [
+            {
+             "speaker": "Apollo",
+             "text": "Take that!"
+            },
+            {
+             "note": "Leads to: \"As you all already know, the answer is right here in this promo video.\"",
+             "action": {
+              "type": "goto",
+              "target": "As you all already know, the answer is right here in this promo video."
+             }
+            }
+           ],
+           "penalty": false,
+           "items": [
+            "Promo Video"
+           ]
+          },
+          {
+           "label": "Present anything else",
+           "dialogue": [
+            {
+             "speaker": "Apollo",
+             "text": "Take that!"
+            },
+            {
+             "speaker": "Apollo",
+             "text": "Well? What do you think of this, Your Benevolence?! Do you like it?!"
+            },
+            {
+             "speaker": "Rayfa",
+             "text": "...Horn Head. Do you believe that any interest I might have in that piece of evidence... would somehow prove my dream destination to be the Penrose Theater?"
+            },
+            {
+             "speaker": "Apollo",
+             "text": "I just thought it might make a nice souvenir if you liked it. And then, when you're back in Khura'in, you'd tell your people what a great country this is!"
+            },
+            {
+             "speaker": "Rayfa",
+             "text": "I do not care for that piece of evidence OR your clumsy speculation!"
+            },
+            {
+             "speaker": "Judge",
+             "text": "Hmm... And might I add, this court doesn't look kindly on bribery, Mr. Justice."
+            },
+            {
+             "speaker": "Apollo",
+             "text": "Understood, Your Honor... Please let me try that again."
+            },
+            {
+             "note": "Leads back to: \"What piece of evidence do you have that could prove that this is the princess's dream destination?\"",
+             "action": {
+              "type": "goto",
+              "target": "What piece of evidence do you have that could prove that this is the princess's dream destination?"
+             }
+            }
+           ],
+           "penalty": false,
+           "fallback": true
+          }
+         ],
+         "present_prompt": true
+        },
+        {
+         "speaker": "Apollo",
+         "text": "As you all already know, the answer is right here in this promo video."
+        },
+        {
+         "note": "Gallery:\n\nYes! I was hoping we'd get to watch that! All right, it's Trucy time! She may be small, but she's got a big heart!"
+        },
+        {
+         "speaker": "Judge",
+         "text": "So, is the princess's dream destination a magic show? Even if it's not the exact same show, that promo video just might jog her memory."
+        },
+        {
+         "speaker": "Klavier",
+         "text": "Ja, I'd say it's worth a try, Your Honor."
+        },
+        {
+         "speaker": "Judge",
+         "text": "Truth be told, I'm itching to see what the new show is all about!"
+        },
+        {
+         "speaker": "Rayfa",
+         "text": "Indeed. I, too, can hardly wait! To think I may finally be able to go there..."
+        },
+        {
+         "speaker": "Judge",
+         "text": "Very well. Bailiff, please start the video, if you would!"
+        },
+        {
+         "speaker": "Judge",
+         "text": "Oh, my! I thought that young lady was about to transform... but she was sawed in half, instead!"
+        },
+        {
+         "note": "*fwoomp*"
+        },
+        {
+         "speaker": "Klavier",
+         "text": "Look at those flames coming out of nowhere! This act rocks! ...Though I can't say I'm the biggest fan of watching stuff burn."
+        },
+        {
+         "speaker": "Apollo",
+         "text": "Now she's floating through the air-- No wait! It's a sword trick next!"
+        },
+        {
+         "note": "*stab* *stab* *stab*"
+        },
+        {
+         "speaker": "Apollo",
+         "text": "Whoa! Look how many swords they stabbed in there! That's unbelievable!"
+        },
+        {
+         "speaker": "Judge",
+         "text": "Well, that was certainly worth a watch."
+        },
+        {
+         "speaker": "Klavier",
+         "text": "Now I want to go see the fräulein's show, too!"
+        },
+        {
+         "speaker": "Apollo",
+         "text": "Well, Your Benevolence? Was this what you wanted to see?"
+        },
+        {
+         "speaker": "Rayfa",
+         "text": "H-How can you people think nothing of such barbarity?! A young lady being cut in two, scorched by roaring flames, and skewered like a kebab? That is far from entertainment! It is a public execution!"
+        },
+        {
+         "speaker": "Apollo",
+         "text": "Uh, you've got it all wrong. It's just a magic show, that's all. She's still very much alive. I mean, you just saw her in the video chat, right?"
+        },
+        {
+         "speaker": "Rayfa",
+         "text": "Y-You... nincompoop! What sort of a person could survive being split in twain, burned, and run through? And if there were someone who could, they would be more monster than man!"
+        },
+        {
+         "speaker": "Apollo",
+         "text": "(Seriously?!)"
+        },
+        {
+         "speaker": "Rayfa",
+         "text": "Ah, now I see. That place is, in fact, a haunted house! I would never, ever go to such a place!"
+        },
+        {
+         "speaker": "Apollo",
+         "text": "Ah... Umm... (You've got to be kidding me...)"
+        },
+        {
+         "speaker": "Klavier",
+         "text": "Apparently, the people of Khura'in have never heard of magic tricks. Only you could wind up with such a client, Herr Forehead. So, ready to concede yet?"
+        },
+        {
+         "note": "Leads to: \"........................\"",
+         "action": {
+          "type": "solve",
+          "target": "........................"
+         }
+        }
+       ],
+       "correct": true,
+       "progress": false,
+       "items": [
+        "Penrose Theater Flyer"
+       ]
+      }
+     ],
+     "other": []
+    },
+    {
+     "index": 5,
+     "speaker": "Rayfa",
+     "text": "It is no haunted house! I am sure of it!",
+     "press": [
+      {
+       "label": "Press",
+       "dialogue": [
+        {
+         "speaker": "Apollo",
+         "text": "Hold it!"
+        },
+        {
+         "speaker": "Apollo",
+         "text": "Please look at this again! Are you sure you're not talking about a magic show?!"
+        },
+        {
+         "speaker": "Rayfa",
+         "text": "How dare you! If you keep sticking that frightening thing in my face... I will never be able to sleep alone at night again!"
+        },
+        {
+         "note": "......................."
+        },
+        {
+         "speaker": "Apollo",
+         "text": "(Oh, yeah... I keep forgetting that Rayfa is only fourteen years old...)"
+        },
+        {
+         "speaker": "Rayfa",
+         "text": "It was not a place as scary as that."
+        }
+       ],
+       "solves": false
+      }
+     ],
+     "present": [],
+     "other": [],
+     "hidden": true,
+     "replaces": 4
+    },
+    {
+     "index": 6,
+     "speaker": "Rayfa",
+     "text": "I find it terribly hard to explain, but suffice to say, it is an incredible place.",
+     "press": [
+      {
+       "label": "Press",
+       "dialogue": [
+        {
+         "speaker": "Apollo",
+         "text": "Hold it!"
+        },
+        {
+         "speaker": "Apollo",
+         "text": "Is there anything else you could tell me?"
+        },
+        {
+         "speaker": "Rayfa",
+         "text": "No, there is nothing else to be said."
+        },
+        {
+         "speaker": "Apollo",
+         "text": "What if you tried remembering really, reeeally hard?!"
+        },
+        {
+         "speaker": "Rayfa",
+         "text": "I already told you -- there is nothing else!"
+        },
+        {
+         "speaker": "Klavier",
+         "text": "The princess has already answered you, Herr Forehead, so try not to be so rude, ja?"
+        },
+        {
+         "speaker": "Apollo",
+         "text": "(Easy for you to say -- I've got next to nothing to go on.)"
+        }
+       ],
+       "solves": false
+      }
+     ],
+     "present": [],
+     "other": []
+    }
+   ],
+   "lead_in": [
+    {
+     "speaker": "Judge",
+     "text": "Hmm... Your interest in this place is clear, but as for where it is, well... Mr. Justice, did that testimony ring any bells with you?"
+    },
+    {
+     "speaker": "Apollo",
+     "text": "............ No, I can't say that it did. (Yeesh, that explanation was even farther out there than I thought it'd be.)"
+    },
+    {
+     "speaker": "Judge",
+     "text": "This trial started off with a bang, but it's fizzling out fast. You'd better do something NOW, Mr. Justice, before this festive atmosphere goes with it."
+    },
+    {
+     "speaker": "Apollo",
+     "text": "(I'm a lawyer, not a party planner, you know.)"
+    }
+   ],
+   "pre_testimony": [
+    {
+     "note": "Day 1\nCourt Is Now In Session\nAll Rise"
+    },
+    {
+     "speaker": "Rayfa",
+     "text": "Drill Head, you are on that side. And Horn Head, you are on the other. Now, let us begin!"
+    },
+    {
+     "speaker": "Apollo",
+     "text": "Um, we can't just use the courtroom willy-nilly, you know..."
+    },
+    {
+     "speaker": "Judge",
+     "text": "Umm, excuse me, but the trial reenactment event is over."
+    },
+    {
+     "speaker": "Rayfa",
+     "text": "That's enough!"
+    },
+    {
+     "speaker": "Rayfa",
+     "text": "Hear me, good people! I am Princess Rayfa Padma Khura'in, of the Kingdom of Khura'in! And I am here to tell you that it is far too early for me to return home!"
+    },
+    {
+     "note": "Gallery:\n\nA princess? A real live princess? The Kingdom of Khura'in? I think I learned about it in school way back when."
+    },
+    {
+     "speaker": "Rayfa",
+     "text": "I came to see the sights, so that I may spread the word about how wonderful this land is. But my kingdom's cruel justice minister seeks to make me a thrall to his every command."
+    },
+    {
+     "speaker": "Apollo",
+     "text": "(She's really spinning this in her favor.)"
+    },
+    {
+     "speaker": "Rayfa",
+     "text": "My proposal is this: Whether I see the sights here, or return to my duties back home... shall be decided here, in this very courtroom!"
+    },
+    {
+     "speaker": "Apollo",
+     "text": "What does she think she's doing?"
+    },
+    {
+     "speaker": "Rayfa",
+     "text": "We may yet defeat the minister if there were a tourist destination he would approve of. And upon my return home, I would promote it to build a better bridge between our lands. For as crown princess, my endorsements can create tremendous economic impact. As such, I would be doing praiseworthy work that the minister could not possibly refute!"
+    },
+    {
+     "speaker": "Klavier",
+     "text": "Interesting... Looks like the princess has a good head on her shoulders. I have my work cut out for me, but I'll make sure she returns home, just as she should. ...Even if that makes me the villain of this story!"
+    },
+    {
+     "note": "Gallery:\n\nKlaaaviiiiier! You're sooooo dreamy!"
+    },
+    {
+     "speaker": "Apollo",
+     "text": "(Why do people only ever go for the bad boys...?)"
+    },
+    {
+     "speaker": "Klavier",
+     "text": "Earlier, Justice Minister Inga told me, \"There's nothing worth seeing in a place like America. But, say if someone were to prove me wrong, then I'd let Rayfa stay. But I doubt some third-rate lawyer's up to the task.\""
+    },
+    {
+     "speaker": "Apollo",
+     "text": "Objection!"
+    },
+    {
+     "speaker": "Apollo",
+     "text": "I'm proud of my work as a lawyer, and of the great tourist attractions this country offers. No one's gonna bad-mouth either one and get away with it, because now, it's personal!"
+    },
+    {
+     "speaker": "Klavier",
+     "text": "That's the spirit! Let's rock this place to the ground, baby!"
+    },
+    {
+     "speaker": "Judge",
+     "text": "Oh, my. It seems you two are raring to go."
+    },
+    {
+     "speaker": "Apollo",
+     "text": "We are, but I was wondering... Is the courtroom really the right place for such a trivial dispute?"
+    },
+    {
+     "speaker": "Judge",
+     "text": "Hmm... You make a good point. But, today is a special day, where we learn about and celebrate the law with the public. So let's enjoy it while we can!"
+    },
+    {
+     "note": "Gallery:\n\nOh, yeaaaaah! You go, Your Honor! This is gonna be awesome! It's like a party in the courtroom! Awwww yeahhhhhhhhh!"
+    },
+    {
+     "speaker": "Judge",
+     "text": "Now then, to keep things as authentic as possible, let's start with opening statements."
+    },
+    {
+     "speaker": "Klavier",
+     "text": "You got it, Your Honor. Let's rock! Our defendant today is Princess Rayfa Padma Khura'in from the Kingdom of Khura'in. She has stated that she wants to extend her stay by one day to do some sightseeing. However, Khura'in's justice minister has the final say about her visit, and he says... nein! It seems the princess is needed back home ASAP to perform her courtroom duties."
+    },
+    {
+     "speaker": "Judge",
+     "text": "At first blush, this appears to be a case of a spoiled princess."
+    },
+    {
+     "speaker": "Apollo",
+     "text": "............"
+    },
+    {
+     "speaker": "Judge",
+     "text": "...Mr. Justice, you're uncharacteristically quiet today. Ordinarily, I'd expect you to say something along the lines of..."
+    },
+    {
+     "speaker": "Judge",
+     "text": "Objection!"
+    },
+    {
+     "speaker": "Judge",
+     "text": "And then insist that you had the right to cross-examine whoever was on the stand."
+    },
+    {
+     "speaker": "Apollo",
+     "text": "Oh, no... It's just, she IS a spoiled princess in every sense of the word, so what can I say...? (Still, I should probably try to get some sort of testimony out of Princess Rayfa. Wasn't there some touristy place she wanted to go see?)"
+    },
+    {
+     "speaker": "Rayfa",
+     "text": "...In that case, there is one place I simply must see. When I saw it on TV some time ago, I thought, \"What a wonderful place it would be to visit!\" Unfortunately, its name eludes me."
+    },
+    {
+     "speaker": "Apollo",
+     "text": "(If I could just figure out where that is, I might be able to win this one!) The defense requests that Her Benevolence, Princess Rayfa, testify. Please tell this court about your dream destination!"
+    }
+   ],
+   "resolution": [
+    {
+     "speaker": "Rayfa",
+     "text": "........................"
+    },
+    {
+     "speaker": "Apollo",
+     "text": "(This is a disaster! It doesn't look like Rayfa wants to visit either of the places I mentioned. But they're both really great tourist spots. Why is this happening?!)"
+    },
+    {
+     "speaker": "Judge",
+     "text": "Though this IS only a mock trial, Mr. Justice... as the presiding judge, it is my duty to render a verdict. And as it seems both of your suggestions failed to please the princess..."
+    },
+    {
+     "speaker": "Klavier",
+     "text": "The courtroom can be cruel place, ja? Now, if you please, Your Honor."
+    },
+    {
+     "speaker": "Rayfa",
+     "text": "You disappoint me, Horn Head. I no longer wish to see the sights of your country, and it is all your fault."
+    },
+    {
+     "speaker": "Judge",
+     "text": "Hmm... The princess has made her feelings on the matter quite clear. And, as it appears that Mr. Justice has nothing more to say... I'm afraid I must now render my verdict, despite this rather lackluster climax."
+    },
+    {
+     "speaker": "Apollo",
+     "text": "Hold it!"
+    },
+    {
+     "speaker": "Apollo",
+     "text": "Please, wait! There's still one more possibility!\n(At least, I hope there is! Think, Apollo, think!)"
+    },
+    {
+     "speaker": "Rayfa",
+     "text": "I saw it on TV some time ago. It has a uniquely Japanese building with a many-tailed creature in front. And there is a flashy, yet cool individual who performs wicked feats of wonder. I find it terribly hard to explain, but suffice to say, it is an incredible place."
+    },
+    {
+     "speaker": "Apollo",
+     "text": "(A uniquely Japanese building and someone flashy... Where could that be? Or... maybe she's just confused. Wait... That just might actually be it!)"
+    },
+    {
+     "speaker": "Klavier",
+     "text": "Come on, Herr Forehead. The princess has a flight to catch."
+    },
+    {
+     "speaker": "Apollo",
+     "text": "(She WAS watching TV, after all. Maybe she confused a fictional TV show for the real thing.)"
+    },
+    {
+     "speaker": "Judge",
+     "text": "Prosecutor Gavin is right. We should wrap this up if you have no further evidence to present. But if you do, Mr. Justice, then please be quick about it."
+    },
+    {
+     "speaker": "Apollo",
+     "text": "(Oh, I've got further evidence to present, all right. A uniquely Japanese building and a flashy individual... This is the only thing it can be...!)"
+    },
+    {
+     "choices": [
+      {
+       "label": "Present Steel Samurai Poster",
+       "dialogue": [
+        {
+         "speaker": "Apollo",
+         "text": "Take that!"
+        },
+        {
+         "note": "Leads to: \"...I believe I'm on to something here.\""
+        }
+       ]
+      },
+      {
+       "label": "Present anything else",
+       "dialogue": [
+        {
+         "speaker": "Apollo",
+         "text": "Take that!"
+        },
+        {
+         "speaker": "Apollo",
+         "text": "This is the only thing it could be!"
+        },
+        {
+         "speaker": "Klavier",
+         "text": "Don't tell me there's some hidden meaning in there that I'm not seeing, Herr Forehead. Because any way you slice it, it looks like you're way off."
+        },
+        {
+         "speaker": "Apollo",
+         "text": "D-Did I say \"only\"? Maybe if we sit here and think for a while, we might find another answer."
+        },
+        {
+         "speaker": "Judge",
+         "text": "...I think I've figured out that you make absolutely no sense."
+        },
+        {
+         "speaker": "Apollo",
+         "text": "(I think I've got to think faster on my feet to avoid these painful penalties...)"
+        },
+        {
+         "speaker": "Judge",
+         "text": "Now, let me ask you again. Do you have any further evidence you'd like to share with us?"
+        },
+        {
+         "note": "Leads back to: \"(Oh, I've got further evidence to present, all right.)\""
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "Apollo",
+     "text": "...I believe I'm on to something here. Recall, if you would, what Her Benevolence said she saw on TV."
+    },
+    {
+     "speaker": "Rayfa",
+     "text": "I saw it on TV some time ago. It has a uniquely Japanese building with a many-tailed creature in front. And there is a flashy, yet cool individual who performs wicked feats of wonder. I find it terribly hard to explain, but suffice to say, it is an incredible place."
+    },
+    {
+     "speaker": "Apollo",
+     "text": "Now that I think about it, it was rather odd from the start. A uniquely Japanese building and a flashy, cool person... Doesn't that seem like a complete mismatch?"
+    },
+    {
+     "speaker": "Judge",
+     "text": "I see what you mean. That would explain the trouble you've had thus far."
+    },
+    {
+     "speaker": "Apollo",
+     "text": "Right. In fact, I was beginning to wonder if such a place even existed."
+    },
+    {
+     "speaker": "Rayfa",
+     "text": "What's this? Are you attempting to find fault with my testimony?"
+    },
+    {
+     "speaker": "Apollo",
+     "text": "No, that wasn't my intent. What I'm trying to say is this: Since what you saw was on TV, it might not have been an actual tourist destination. Take a look at this please."
+    },
+    {
+     "speaker": "Judge",
+     "text": "Why, is that... a poster?"
+    },
+    {
+     "speaker": "Apollo",
+     "text": "Yes. It's for the action-hero show \"The Steel Samurai: Warrior of Neo Olde Tokyo.\""
+    },
+    {
+     "speaker": "Judge",
+     "text": "Hmm... If you're trying to spice up this mock trial with that poster, I'm afraid--"
+    },
+    {
+     "speaker": "Apollo",
+     "text": "No, Your Honor. This is a key piece of evidence. ...Your Benevolence, would you please take a good look at this? Do you recall ever seeing this character and this building?"
+    },
+    {
+     "speaker": "Rayfa",
+     "text": "............Ah! Th-That's...!"
+    },
+    {
+     "speaker": "Apollo",
+     "text": "I believe the uniquely Japanese building you mentioned is this castle. And the Steel Samurai is the flashy, cool individual who performs feats of wonder. He also has white ropes trailing behind him. I believe you might have mistaken them for tails. And the transformation, the fire out of thin air, and the levitation you saw? They were all special effects!"
+    },
+    {
+     "speaker": "Judge",
+     "text": "Why, I believe that makes perfect sense."
+    },
+    {
+     "speaker": "Rayfa",
+     "text": "That expressionless face and that head crowned with a topknot...! And that castle, made in an architectural style unique to Japan... There can be no doubt, Horn Head! This is what I saw on TV!"
+    },
+    {
+     "speaker": "Judge",
+     "text": "Wh-Whaaaaaat?!"
+    },
+    {
+     "speaker": "Judge",
+     "text": "Well, this certainly is a surprise! Are you sure about this, Your Benevolence?!"
+    },
+    {
+     "speaker": "Rayfa",
+     "text": "It had completely escaped my mind, but now, there can be no doubt! I saw a \"making-of\" documentary for The Steel Samurai."
+    },
+    {
+     "speaker": "Apollo",
+     "text": "You didn't see the actual show?"
+    },
+    {
+     "speaker": "Rayfa",
+     "text": "I did not. There was a lion-like man who kept apologizing and expressing his gratitude... while practicing his special moves. Is it not beautiful how hard he tries to bring smiles to the people?!"
+    },
+    {
+     "speaker": "Apollo",
+     "text": "(What a relief. I thought I was toast for a minute there.)"
+    },
+    {
+     "speaker": "Judge",
+     "text": "What an unexpected conclusion to this case. It appears the true nature of the princess's dream has come to light. Prosecutor Gavin! Would you care to respond?"
+    },
+    {
+     "speaker": "Klavier",
+     "text": "........."
+    },
+    {
+     "speaker": "Apollo",
+     "text": "Well, Prosecutor Gavin? Isn't it about time we end this?"
+    },
+    {
+     "speaker": "Klavier",
+     "text": "...End this? Whatever do you mean?"
+    },
+    {
+     "speaker": "Apollo",
+     "text": "Isn't it obvious? It's time to call the justice minister and let him know the defense won."
+    },
+    {
+     "speaker": "Rayfa",
+     "text": "Yes, that was the agreement, was it not?"
+    },
+    {
+     "speaker": "Klavier",
+     "text": "...All right, but allow me this one question."
+    },
+    {
+     "speaker": "Apollo",
+     "text": "Sure."
+    },
+    {
+     "speaker": "Klavier",
+     "text": "If the princess's stay is extended by a day... where exactly would you go to do your sightseeing tomorrow?"
+    },
+    {
+     "speaker": "Rayfa",
+     "text": "What nonsense! I will go visit my dream des... Ah."
+    },
+    {
+     "speaker": "Apollo",
+     "text": "Uh-oh..."
+    },
+    {
+     "speaker": "Klavier",
+     "text": "Her Benevolence's dream destination only exists in the world of fantasy. Of course, if you know how to travel into TV land, please do tell."
+    },
+    {
+     "speaker": "Apollo",
+     "text": ".........NOOOOOOOOOOOOOOOOO!"
+    },
+    {
+     "speaker": "Judge",
+     "text": "What will you do now, Mr. Justice?!"
+    },
+    {
+     "speaker": "Apollo",
+     "text": "That's a good question. (What AM I gonna do now?! We finally figured out what Rayfa's dream destination is... but it didn't help one bit!)"
+    },
+    {
+     "speaker": "Rayfa",
+     "text": "I see. ...Yes, it is true. My dream destination has turned out to be a fiction of sorts. I had wished to bring fond memories of your country back with me to Khura'in, to now..."
+    },
+    {
+     "speaker": "Judge",
+     "text": "Hmm... To have a dream destination one can never ever visit... What an unfortunate end to this story. There is no reason to force an extended stay now."
+    },
+    {
+     "speaker": "Klavier",
+     "text": "Exactly. ...Still, it wasn't all for nothing. This mock trial event really rocked -- even if the last number fell a bit flat."
+    },
+    {
+     "speaker": "Apollo",
+     "text": "(Is this it?! Is it really all over?) No. It's not over until the fat lady sings! (There must be some place that looks like Rayfa's dream destination!)"
+    },
+    {
+     "speaker": "Rayfa",
+     "text": "And that castle, made in an architectural style unique to Japan..."
+    },
+    {
+     "speaker": "Apollo",
+     "text": "This place looks just like Rayfa's dream destination!"
+    },
+    {
+     "choices": [
+      {
+       "label": "Present Nine-Tails Vale Guidebook",
+       "dialogue": [
+        {
+         "speaker": "Apollo",
+         "text": "Take that!"
+        },
+        {
+         "note": "Leads to: \"Please take a look at this, Your Benevolence!\""
+        }
+       ]
+      },
+      {
+       "label": "Present anything else",
+       "dialogue": [
+        {
+         "speaker": "Apollo",
+         "text": "Take that!"
+        },
+        {
+         "speaker": "Apollo",
+         "text": "Please take a look at this, Your Benevolence! Umm... don't you want to take a look?"
+        },
+        {
+         "speaker": "Judge",
+         "text": "It seems it's not even worth a passing glance."
+        },
+        {
+         "speaker": "Apollo",
+         "text": "Argh, crash and burn..."
+        },
+        {
+         "note": "Leads back to: \"This place looks just like Rayfa's dream destination!\""
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "Apollo",
+     "text": "Please take a look at this, Your Benevolence!"
+    },
+    {
+     "speaker": "Rayfa",
+     "text": "Hm? Is this not the guidebook for that village? That monster-filled nightmare is no-- Ah! Wait a moment...! Nine-Tails Castle! They have a Japanese-style castle attraction there!"
+    },
+    {
+     "speaker": "Apollo",
+     "text": ""
+    },
+    {
+     "speaker": "Apollo",
+     "text": "But that's not all."
+    },
+    {
+     "speaker": "Rayfa",
+     "text": "Is it not beautiful how hard he tries to bring smiles to the people?!"
+    },
+    {
+     "speaker": "Apollo",
+     "text": "(Rayfa was impressed not only by the Steel Samurai's feats of wonder... but also by the hard work of the people behind the show. I just know I have something that speaks to the dedication required for a show!)"
+    },
+    {
+     "choices": [
+      {
+       "label": "Present Penrose Theater Flyer",
+       "dialogue": [
+        {
+         "speaker": "Apollo",
+         "text": "Take that!"
+        },
+        {
+         "note": "Leads to: \"Please take a look at this, Your Benevolence.\""
+        }
+       ]
+      },
+      {
+       "label": "Present anything else",
+       "dialogue": [
+        {
+         "speaker": "Apollo",
+         "text": "Take that!"
+        },
+        {
+         "speaker": "Apollo",
+         "text": "What do you think of this, Your Benevolence?"
+        },
+        {
+         "speaker": "Rayfa",
+         "text": "...Absolutely nothing."
+        },
+        {
+         "speaker": "Apollo",
+         "text": "But this is a fabulous item that everyone in America is dying to have!"
+        },
+        {
+         "speaker": "Rayfa",
+         "text": "It is?"
+        },
+        {
+         "speaker": "Klavier",
+         "text": "...Nein, Herr Forehead."
+        },
+        {
+         "speaker": "Judge",
+         "text": "Not me, either."
+        },
+        {
+         "note": "Gallery:\n\nWhat's he talking about? Who'd want something like that?"
+        },
+        {
+         "speaker": "Judge",
+         "text": "You may be able to fool a princess from another country, but not your own countrymen!"
+        },
+        {
+         "speaker": "Apollo",
+         "text": "(What was I thinking?)"
+        },
+        {
+         "note": "Leads back to: \"(Rayfa was impressed not only by the Steel Samurai's feats of wonder...)\""
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "Apollo",
+     "text": "Please take a look at this, Your Benevolence."
+    },
+    {
+     "speaker": "Rayfa",
+     "text": "This is about that dreadful show we saw a promo video for, isn't it? \"They are putting their noses to the grindstone every day to prepare the best show on Earth.\" Come to think of it, the Dance of Devotion was a difficult feat to master. I had to practice hard, day after day -- ever since I was little!"
+    },
+    {
+     "speaker": "Judge",
+     "text": "Need I remind you, Mr. Justice... that the princess went so far as to say she'd never visit either of those places?"
+    },
+    {
+     "speaker": "Apollo",
+     "text": "I know. And I'm not trying to recommend them all over again. After all, they aren't the only places where you can see such things in action. There are lots of hard-working people all across this country. So there will always be fun sights to see and great hospitality, no matter where you go!"
+    }
+   ]
+  }
+ ]
+}

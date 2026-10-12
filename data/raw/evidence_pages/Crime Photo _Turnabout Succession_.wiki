@@ -1,0 +1,15 @@
+:''This article is about the piece of evidence in ''[[Turnabout Succession]]''. For other pieces of evidence with the same name, see [[Crime photo]].''
+{{EvidenceInfo
+|name        = Crime photo
+|image       = Magnifi crime photo.png
+|description = Body found in hospital room, shot in the forehead. Click [[Media:MagnifiDead.png|here]] for details.
+|type        = Photographs
+|obtained    = Received during the preliminary hearing.
+|episode     = ''[[Turnabout Succession]]''
+}}
+A '''photograph of the [[crime scene]]''' was a piece of evidence in [[Apollo Justice]] and [[Phoenix Wright]]'s [[investigation]] into [[Turnabout Succession|the murder]] of [[Drew Misham]].
+
+{{Stub}}
+{{EvidenceNavBoxAJ}}
+[[Category:Evidence]]
+[[Category:Apollo Justice: Ace Attorney]]

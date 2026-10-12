@@ -1,0 +1,17 @@
+{{EvidenceInfo
+|name        = Maya's memo
+|image       = Letter.png
+|description = "A conversation [[Maya Fey|I]] had with [[Mia Fey|my sister]] is recorded on [[Maya's Cell Phone|my cell phone]]."
+|type        = Documents
+|obtained    = Received from [[Maya Fey]].
+|episode     = ''[[Turnabout Sisters]]''
+}}
+'''Maya's Memo ''' was a minor piece of evidence in [[Phoenix Wright]]'s [[investigation]] into the [[Turnabout Sisters|murder]] of his mentor, [[Mia Fey]].
+
+==Role in the Mia Fey murder investigation==
+:''Main article: [[Turnabout Sisters]]''
+Upon Wright's first visit to the [[detention center]] to see the accused [[Maya Fey]], the latter passed the memo to him in order to get her [[Maya's Cell Phone|cell phone]] back from Detective [[Dick Gumshoe]], as the last conversation she had with her sister, Mia, was recorded on said phone, and could be vital evidence. Wright eventually got the phone back (after lying to the detective as to why exactly he wanted it), and disposed of the memo. The recorded phone conversation would latter prove vital in clearing Maya's name and apprehending [[Redd White|the true culprit]].
+
+{{EvidenceNavBoxPW}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney]]

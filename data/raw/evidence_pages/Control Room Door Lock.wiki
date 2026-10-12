@@ -1,0 +1,12 @@
+{{EvidenceInfo
+|name        = Control room door lock
+|image       = Control Room Door Lock.png
+|description = The door lock to the east. It can only be operated by [[Yuri Cosmos|the director]]. Backup power lets it function even when the power goes out.
+|episode     = ''[[The Cosmic Turnabout]]''
+}}
+A '''control room door lock''' at the [[Cosmos Space Center]] was a piece of evidence in [[Apollo Justice]] and [[Phoenix Wright]]'s [[investigation]] into [[The Cosmic Turnabout|the murder]] of [[Clay Terran]].
+
+{{Stub}}
+{{EvidenceNavBoxDD}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Dual Destinies]]

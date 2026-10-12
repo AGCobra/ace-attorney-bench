@@ -1,0 +1,15 @@
+{{EvidenceInfo
+|name        = Student's testimony
+|image       = GenericPaper (T&T).png
+|description = The old power cable broke due to some sort of impact on 4/9 at 2:55 PM.
+|type        = Documents
+|obtained    = Submitted as evidence by [[Winston Payne|Prosecutor Payne]].
+|episode     = ''[[Turnabout Memories]]''
+}}
+'''Testimony given by an [[Ivy University]] student''' was evidence in the [[trial]] of [[Phoenix Wright]] for [[Turnabout Memories|the murder]] of [[Doug Swallow]].
+
+{{Stub}}
+{{EvidenceNavBoxT&T}}
+[[Category:Evidence]]
+[[Category:Statements]]
+[[Category:Phoenix Wright: Ace Attorney - Trials and Tribulations]]

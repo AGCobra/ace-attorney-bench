@@ -1,0 +1,17 @@
+{{EvidenceInfo
+|name        = Switch <br> ↳ Remote trigger
+|image       = Remote switch HD.png
+|description = Found on [[Stage (Sunshine Coliseum)|the stage]]. It's a switch for something, and that's about all [[Apollo Justice|I]] know. <br> ↳ Found on the stage. Triggers an igniter. Use with caution. <br> ↳ Found on the stage. Triggers an igniter within 30 feet.
+|type        = Other
+|obtained    = Retrieved from [[Stage (Sunshine Coliseum)|the stage]].
+|episode     = ''[[Turnabout Serenade]]''
+}}
+[[File:Remote switch.png|thumb|left]]
+A '''remote trigger''' was a piece of evidence in [[Apollo Justice|Apollo Justice's]] [[investigation]] into [[Turnabout Serenade|the murder]] of [[Romein LeTouse]].
+
+This trigger was used as a failsafe to burn the smuggled [[Borginian cocoon]] inside the guitar of [[Klavier Gavin]]. [[Machi Tobaye]] activated it during the performance of "[[The Guitar's Serenade]]" under the orders of [[Daryan Crescend]]. As Crescend planned, everybody thought the guitar burning from the igniter was part of the show due to the song's lyrics.
+
+{{Stub}}
+{{EvidenceNavBoxAJ}}
+[[Category:Evidence]]
+[[Category:Apollo Justice: Ace Attorney]]

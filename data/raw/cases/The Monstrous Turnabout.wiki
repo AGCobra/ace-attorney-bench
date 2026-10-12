@@ -1,0 +1,150 @@
+{{CaseTabIT|The Monstrous Turnabout}}
+{{CaseData
+|theme      = dd
+|image      = Turnabout_Hyakkiyako.png{{!}}400px
+|release    = ''[[Phoenix Wright: Ace Attorney - Dual Destinies]]'' release
+|japanese   = ''逆転の百鬼夜行'' (''Gyakuten no Hyakkiyakō''; lit. "''Turnabout's [[wikipedia:Hyakki Yagyō|Hyakkiyakō]]''")
+|korean=''역전의 백귀야행'' (''yeogjeon-ui baeggwiyahaeng''; lit. "''Turnabout's Hyakkiyakō''")
+|type       = Violent death
+|date       = April 17-19, 2027
+|time       = April 17, 2027; 3:20 PM
+|victim     = [[Rex Kyubi]]
+|cause      = Stab wound from a spear
+|chars      =
+*[[Tenma Taro]]
+*[[Nine-Tailed Fox]]
+*[[Trucy Wright]]
+*[[Phoenix Wright]]
+*The [[Amazing Nine-Tails]]
+|locations  =
+{{Nine-Tails Vale}}<hr>
+[[Wright Anything Agency]]<br>[[Detention center]] [[visitor's room]]<br>[[Defendant lobby|Defendant Lobby No. 3]]
+|evidence   = {{EvidenceDD2}}
+|summaries  =
+*[[Investigation (April 17, 2027)]]
+*[[Trial (April 18, 2027)]]
+*[[Investigation (April 18, 2027)]]
+*[[Trial (April 19, 2027)]]
+|index=54
+|french=La volte-face monstrueuse (lit. "The monstruous turnabout")|german=Der dämonische Wandel (lit. "The demonic turnabout")}}
+{{quote|Simon Blackquill|[[Apollo Justice|Justice-dono]], long has it been since I've been forced to draw my blade. You had best say your prayers.}}
+
+'''''Episode 2: The Monstrous Turnabout''''' is the second episode of ''[[Phoenix Wright: Ace Attorney - Dual Destinies]]''. Although the second episode of the game, it is actually the first one chronologically, as the game's [[Turnabout Countdown|first episode]] takes place half a year after this episode.
+
+[[Jinxie Tenma]] has invited [[Trucy Wright]] and [[Apollo Justice]] for a celebration at [[Nine-Tails Vale]]. The festivities are abruptly interrupted, however, when the [[Rex Kyubi|alderman]] of Nine-Tails Vale is found dead with a spear through his chest, and Jinxie Tenma's father, [[Damian Tenma]], is arrested as the main suspect. To obtain the acquittal, Justice must uncover the mysteries behind the local legends, utilize the psychological abilities of his new aide [[Athena Cykes]], and battle the mysterious convict prosecutor known as [[Simon Blackquill]], who has mastered techniques of psychological manipulation.
+
+==Intro==
+{{Quote||Long, long ago, the [[Nine-Tailed Fox]] defeated the evil [[Tenma Taro]] and sealed the foreign demon away. To this day, it is said that he slumbers even still within the [[Forbidden Chamber]].}}
+
+==Acts and chapters==
+{| class="wikitable"
+!Screenshot
+!Act
+!Chapters
+!Event(s) covered
+|-
+|[[File:Apollo Justice - Feathers scene.png|180px]]
+|"Investigation - Day 1" 
+|
+*"Investigation - Day 1"
+*"A Mysterious Murder"
+*"The Legwork Begins"
+*"The Fox Chamber"
+*"Picking Fulbright's Brain"
+*"Questions for Filch"
+*"Questions for Jinxie"
+*"Who's That Masked Man?"
+|[[Investigation (April 17, 2027)]]
+|-
+|[[File:Fdsgghh.PNG|180px]]
+|"Trial - Day 1"
+|
+*"Trial - Day 1"
+*"Cross-Examining Fulbright"
+*"Cross-Examining Filch"
+*"Jinxie's Mood Matrix"
+*"The Great Escape Act" 
+|[[Trial (April 18, 2027)]]
+|-
+|[[File:Forbidden Chamber.png|180px]]
+|"Investigation - Day 2"
+|
+*"Investigation - Day 2"
+*"Interview with the Demon"
+*"Questions for L'Belle"
+*"Chamber Secrets"
+*"The Truth about Possession"
+*"A Startling Confession"
+|[[Investigation (April 18, 2027)]]
+|-
+|[[File:Ninetails 4.png|180px]]
+|"Trial - Day 2"
+|
+*"Trial - Day 2"
+* "Cross-Examining Filch"
+*"Cross-Examining L'Belle
+*"Tenma Taro's Mood Matrix"
+*"A Locked Room Laid Bare"
+*"The Final Cross-Examination"
+*"Conclusive Evidence"
+*"Post-Trial Wrap-Up"
+|[[Trial (April 19, 2027)]] 
+|}
+
+==Timeline==
+{{Sub-timeline}}
+
+==Continuity== 
+*The discussion of the monsters' battle (a dialogue that happens after presenting the [[Yokai Legend Scroll]] to Cykes) is highly reminiscent of [[Shi-Long Lang]] and [[Kay Faraday]]'s argument on "crow vs. wolf" in ''[[Turnabout for the Ages]]''. Both include a flying opponent descending from the sky to peck the ground predator, with the ground predator retaliating by pouncing on them.
+*Presenting the [[Special Edition Paper]] to Cykes will have her comment that the newspaper apparently managed to produce photos of various mythological creatures, including [[Gourdy]], a fictional monster who previously featured in ''[[Turnabout Goodbyes]]'' and ''[[Turnabout for the Ages]]''.
+*Examining the [[TV Listings]] reveals a show for which the title is only partially readable, but appears to be about an individual called "Herlock Bones". A few of the legible words of the listing appear to hint that it is some sort of mystery show, which is backed-up by "Herlock Bones" being a play on the name of the fictional detective [[Wikipedia:Sherlock Holmes|Sherlock Holmes]]; Holmes would later appear as a character in ''[[The Great Ace Attorney Chronicles]]'', although the English localization changed his name to [[Herlock Sholmes]].
+*Presenting the [[Crime Photo (The Monstrous Turnabout)|crime scene photo]] to Phoenix Wright causes him to muse that he also had to deal with a [[Reunion, and Turnabout|"locked room" style murder case]], although in his case, it was his [[Maya Fey|assistant at the time]] who was the main suspect. He also remarks that the prosecutor for the murder case loves to [[Franziska von Karma|swing her whip]] around in court, much to Justice's surprise.
+*After hearing Cykes' idea about becoming a masked wrestler, Justice states that no one would hire a masked lawyer. This could be a reference to [[Godot]], a masked prosecutor who appeared in ''[[Phoenix Wright: Ace Attorney: Trials and Tribulations]]''.
+*While examining the airduct at the crime scene, Cykes comments that there would be no way that anyone could escape though it. Justice then replies that they had gone to all the trouble of bringing a ladder with them, only for Cykes to correct him by pointing out that it's a stepladder. This is an [[Ladder vs. stepladder|in-joke]] in the series that began in ''[[Turnabout Samurai]]'' and has been in most ''[[Ace Attorney]]'' games to date.
+*While Jinxie Tenma tends to refer to the people she meets as some sort of yokai, upon meeting Bobby Fulbright for the first time she instead calls him a ghost. This is subtle foreshadowing of the reveal in ''[[Turnabout for Tomorrow]]'' that not only is the real Fulbright dead (a "ghost"), but also that he has been replaced by the international spy known only as "the [[phantom]]" who was responsible for the [[UR-1 Incident]].
+
+==Cultural references== 
+*When investigating the tracks and feathers, [[Athena Cykes]] says that the tracks are big and bird-like and that the feathers also point to a bird. Justice then states, "It must have been one big bird! And not the friendly yellow type either!" This is a reference to [[w:c:Muppet:Big Bird|Big Bird]], a prominent character on the children's educational television show ''[[w:c:Muppet:Sesame Street|Sesame Street]]''.
+*The wrestling match that [[Phineas Filch]] [[TV Listings|was watching]] during the crime is between [[Howlin' Wolf]] and [[Pretty Boy Vampire]], and is commentated by [[Timothy Twilight]]. These are likely all references to the [[Wikipedia:Twilight (novel series)|''Twilight'']] series of novels, which feature a [[Wikipedia:Edward Cullen|vampire]] and [[Wikipedia:Jacob Black|werewolf]] as love interests of [[Wikipedia:Bella Swan|the protagonist]]. The final [[Wikipedia:The Twilight Saga (film series)|film adaptation]] of the novels, ''[[Wikipedia:The Twilight Saga: Breaking Dawn – Part 2|The Twilight Saga: Breaking Dawn – Part 2]]'', was released in 2012, which was the year before ''[[Phoenix Wright: Ace Attorney - Dual Destinies]]'' came out.
+*During several parts of the trial, Cykes says that Blackquill is playing, and winning, "[[Wikipedia:Simon Says|Simon Says]]" with the [[judge]].
+*During [[Bobby Fulbright]]'s second cross-examination, pressing one of his statements causes Blackquill to refer to the villagers' fear of yokai as being as though Jack the Ripper were let loose in their village. [[Wikipedia:Jack the Ripper|Jack the Ripper]] was an infamous Victorian serial killer, who struck [[United Kingdom|London]] in 1888 with a string of brutal killings.
+*When Cykes suggests going back to the scene of the crime she says, "Vámonos Apollo, Vámonos!" This could be a reference to the educational animated children's television show ''[[Wikipedia:Dora the Explorer|Dora the Explorer]]'', as that is a paraphrase of one of her trademark lines.
+*After the true form of Tenma Taro is revealed, Athena Cykes says, "Well you know what they say, 'The love of money is the root of all evil.'" This is a common way to paraphrase the Bible verse [[Wikipedia:First Epistle to Timothy|1 Timothy 6:10]].
+*At one point, Athena Cykes suggests Apollo Justice should become a professional wrestler under the moniker of "The Amazing Firebrand". This references the character Firebrand, a Red Arremer from the ''[[Wikipedia:Ghosts 'n Goblins|Ghosts 'n Goblins]]'' series, which is also published by Capcom.
+*Presenting [[Azuki Kozo]]'s statue to Phineas Filch prompts the latter to say he was noble, "just like your Robin Hood". [[Wikipedia:Robin Hood|Robin Hood]] is a heroic outlaw from English folklore traditionally depicted to have robbed the rich, to give to the poor.
+*While pointing out an inconsistency in emotions for Jinxie Tenma using the Mood Matrix during the first trial, if the player chooses the wrong emotion, Athena Cykes says "Hello? Is there anybody in there? Just nod if you can hear me" to Apollo Justice. He then has an inner monologue- "Yes there is someone at home, and that someone is going to try that again". This is a reference to the lyrics of the song "[[Wikipedia:Comfortably Numb|Comfortably Numb]]" by [[Wikipedia:Pink Floyd|Pink Floyd]].
+*On the second trial day, Florent L'Belle's green hair, purple suit, and pale complexion is reminiscent of [[Wikipedia:Joker (comics)|the Joker]], the archenemy of [[Wikipedia:DC Comics|DC Comics]]' superhero [[Wikipedia:Batman|Batman]].
+
+==Notes==
+[[File:What the...whats Ted Tonate doing here!..PNG|thumb|right|Ted Tonate in the mayor's mansion during the demo.]] 
+*In the [[investigation]] demo trailers, a HH-3000 bomb, similar to the one in ''[[Turnabout Countdown]]'', is discovered under a table at the crime scene. [[Ted Tonate]] is also discovered by Phoenix Wright after he asks [[Athena Cykes]] to check what is behind a suspicious-looking door.
+*In the Japanese version of the full game, when the [[Mood Matrix]] overflows for the first time, "[[Mood Matrix - It's Analytical Psychology Time!]]" plays. In the English version, however, it is changed to "[[Uncontrollable Mood Matrix - Don't Lose Your Cool]]" which plays every other time the Mood Matrix overflows.
+*This case is one of only a few in the series in which the killer is clearly shown in the introductory cutscene actually committing the crime (with the others being ''[[The First Turnabout]]'', ''[[Turnabout Sisters]]'', ''[[Turnabout Visitor]]'', and ''[[The Foreign Turnabout]]'').
+*When Apollo Justice says that he has proof that the killer may have jumped out the window and flown away, the Judge responds by saying, "Oh, I can't wait to hear this." This is likely a joke about how the series has used the "alleged flying person" plot point a number of times before.
+*In the [https://www.youtube.com/watch?v=O8QohYyactE ''Dual Destinies'' Launch Trailer], the end of the Revisualization sequence, this case is depicted for a brief moment. However, the question that the player is answering is "why didn't the killer arrange the alderman so he was laying on his stomach", with the options being "They didn't know the lullaby" and "The alderman was too heavy." The correct statement is "They didn't know the lullaby". This was likely changed on purpose to avoid spoilers.
+
+===Typos & mistakes=== 
+*Before perceiving Mayor Tenma, Justice thinks that he needs to "'''pour''' over every word he says", when it should be "'''pore''' over every word he says".
+*After Blackquill tells the judge to give the opening statement, the latter says, "...but I suppose I could give it try" (instead of, "...but I suppose I could give it '''a''' try"). This is corrected in the iOS version.
+*When Cykes is about to claim there was a third party to the prosecution, Justice asks her "Are sure about this?", missing out the noun in the sentence.
+*As Apollo points out the objects Jinxie incorrectly sees as yokai, he tells her "And this '''racoon''' dog isn't a tanuki monster", a mispelling of "raccoon".
+*When Justice suggests that the killer, dressed as Tenma Taro, could have flown away from the crime scene, Blackquill says, "It is your brain that has '''flow''' the coop," instead of "flown".
+*When Cykes and Justice are thinking of possible escapes from the crime scene, Justice says, "Yeah, that why we gotta keep the solution simple.", whereas it should be "Yeah, that'''<nowiki/>'s''' why we gotta keep the solution simple."
+*At the beginning of the day 2 trial, Cykes says, "Je suis '''prêt'''!", which, in French, means "I am ready!" However, in French, the predicative adjective must agree in gender with the subject, and "Je suis prêt!" is the masculine version of the sentence. Therefore, Cykes should have said "Je suis '''prête'''!", which is the feminine, and therefore the grammatically correct version.
+*When asking L'Belle to add the statement about the fallen statue to his testimony, Justice says "I believe that to be extremely '''importantly'''!" This should have been "I believe that to be extremely '''important'''!"
+*When Justice uses [[revisualization]] in court, he says, "Also, we all '''though''' the alderman was killed because he was the Amazing Nine-Tails", when it should have been written as '''thought'''.
+*During the "Persuasion" topic in the first investigation day, Cykes comments how she and Justice got to Fulbright after playing along with him, to which Justice replies, "Yeah, he'''<nowiki/>'s''' seems pretty neurotic as far as champions of justice go.", when it shouldn't have the '''<nowiki/>'s.''' This typo is corrected in the iOS version.
+*During the first trial, before Cykes attempts to prove that the real killer was the one who struck Mayor Tenma with the Fox and Demon statue, Justice asks, "Athena, are sure about'''<nowiki/>''' this?", when it should have been written as "Athena, are '''you''' sure about this?". This is '''<nowiki/>'''corrected in the iOS version.
+*During the second investigation segment, Justice says "The alderman of Nine-Tails '''Vail''' sure loves his secrets.", when it should be written as "The alderman of Nine-Tails '''Vale''' sure'''<nowiki/>''' loves his secrets."
+
+==Development== 
+*''Dual Destinies'' director Takeshi Yamazaki came '''<nowiki/>'''up with several supposed-paranormal case ideas that were ultimately scrapped. Among these was an "ethereal murder" where the defendant remembers committing the murder but there is no body or proof of it even happening. This was scrapped as it would ultimately be an inconceivable premise, particularly due to the absurdity that someone would be tried over a non-existent murder. Other scrapped ideas that were also deemed as too ridiculous or "dumb" included the supposed murder of a doll, a murder where someone died but there was no "cause of death" (as if their body just instantaneously shut off), and a case in which an fictional heroine is charged with killing her own actress after the character supposedly stumbled into the real world.
+
+{{Episodes}}
+
+[[de:Der dämonische Wandel]]
+
+{{DEFAULTSORT:Monstrous Turnabout, The}}
+[[Category:Game episodes]]
+[[Category:Cases]]
+[[Category:Phoenix Wright: Ace Attorney - Dual Destinies]]

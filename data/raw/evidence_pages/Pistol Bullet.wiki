@@ -1,0 +1,20 @@
+:''This article is about the piece of evidence in ''[[Turnabout Goodbyes]]'' used to kill [[Robert Hammond]]. For similarly-named evidence, see [[Bullet (disambiguation)]].''
+{{EvidenceInfo
+|name        = Pistol bullet
+|image       = Pistolbullet.png
+|description = Found in [[Robert Hammond|the victim]]'s body. Fired from a 22-caliber pistol. <br> ↳ Found in the victim's body. The ballistic markings match the murder weapon's barrel.
+|type        = Weapons
+|obtained    = Submitted as evidence by [[Dick Gumshoe|Detective Gumshoe]].
+|episode     = ''[[Turnabout Goodbyes]]''
+}}
+A '''pistol bullet''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Turnabout Goodbyes|the murder]] of [[Robert Hammond]].
+
+== Hammond's murder ==
+:''Main article: [[Turnabout Goodbyes]]''
+The bullet was one of three, all fired from [[Yanni Yogi]]'s [[Pistol (Turnabout Goodbyes)|pistol]], given to him by [[Manfred von Karma]]. One bullet was found in the victim's body, and two others were fired to draw attention and make a witness, to frame [[Miles Edgeworth]] for the murder.
+
+During [[Dick Gumshoe]]'s initial testimony, Wright asked him more about the body. Gumshoe explained that the victim had been shot and submitted the bullet into the [[court record]]. He later added that the bullet and the pistol's ballistic markings matched.
+{{Stub}}
+{{EvidenceNavBoxPW}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney]]

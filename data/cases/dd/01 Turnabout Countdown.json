@@ -1,0 +1,4890 @@
+{
+ "game": "dd",
+ "game_title": "Phoenix Wright: Ace Attorney - Dual Destinies",
+ "case_index": 1,
+ "case": "Turnabout Countdown",
+ "transcript_pages": [
+  "Turnabout Countdown - Transcript"
+ ],
+ "case_info": {
+  "date": "December 17-18, 2027",
+  "defense": "*Apollo Justice\n*Athena Cykes\n*Phoenix Wright",
+  "prosecutor": "Gaspen Payne",
+  "defendant": "Juniper Woods",
+  "victim": "*Candice Arme\n*District Court\n*Apollo Justice",
+  "charge": "*Bombing\n*Murder\n*Assault"
+ },
+ "court_record": [
+  {
+   "kind": "evidence",
+   "name": "Attorney's Badge",
+   "names": [
+    "Attorney's Badge"
+   ],
+   "descriptions": [
+    "My brand-new, shiny badge. It shows that I'm a defense attorney.",
+    "It's my all-important badge. Proof of my profession."
+   ],
+   "images": [
+    "Aa5badge.png"
+   ]
+  },
+  {
+   "kind": "evidence",
+   "name": "Arme's Autopsy Report",
+   "names": [
+    "Arme's Autopsy Report"
+   ],
+   "descriptions": [
+    "Cause of death: Trauma to back of head caused by impact with a flat object. Time of death: Between 8 and 11 AM."
+   ],
+   "images": [
+    "Autopsy Report DD.png"
+   ]
+  },
+  {
+   "kind": "evidence",
+   "name": "Stuffed Animal Bomb",
+   "names": [
+    "Stuffed Animal Bomb",
+    "HH-3000 Bomb"
+   ],
+   "descriptions": [
+    "The time bomb that destroyed the courtroom. It was hidden inside a stuffed animal when it was detonated.",
+    "It was hidden inside a stuffed animal and can be detonated remotely."
+   ],
+   "images": [
+    "Phony Phanty.png",
+    "HH-3000 Bomb.png"
+   ]
+  },
+  {
+   "kind": "evidence",
+   "name": "Phony Phanty Tail",
+   "names": [
+    "Phony Phanty Tail"
+   ],
+   "descriptions": [
+    "A piece of the stuffed animal that the bomb was inserted into. The defendant's fingerprints were found on it."
+   ],
+   "images": [
+    "Enzai-kun plushie's tail.PNG"
+   ]
+  },
+  {
+   "kind": "evidence",
+   "name": "Bomb Transport Case",
+   "names": [
+    "Bomb Transport Case"
+   ],
+   "descriptions": [
+    "The case Tonate and Detective Arme transported the bomb in. Tonate has the key."
+   ],
+   "images": [
+    "Aa51box.png"
+   ]
+  },
+  {
+   "kind": "evidence",
+   "name": "Missing Remote Switch",
+   "names": [
+    "Missing Remote Switch"
+   ],
+   "descriptions": [
+    "A switch that starts the time bomb's countdown. It was stolen just before the blast and is now missing."
+   ],
+   "images": [
+    "Aa51remote.png"
+   ]
+  },
+  {
+   "kind": "evidence",
+   "name": "Courtroom No. 4 Diagram",
+   "names": [
+    "Courtroom No. 4 Diagram"
+   ],
+   "descriptions": [
+    "A diagram of the courtroom as it was when Apollo was discovered after the assault."
+   ],
+   "images": [
+    "Aa51map.png"
+   ]
+  },
+  {
+   "kind": "evidence",
+   "name": "Apollo's Assault Photo",
+   "names": [
+    "Apollo's Assault Photo"
+   ],
+   "descriptions": [
+    "Apollo is shown collapsed on the floor. The bloody writing is also visible."
+   ],
+   "images": [
+    "Apollo's Assault Photo 1.png",
+    "Apollo's Assault Photo 2.png"
+   ]
+  },
+  {
+   "kind": "evidence",
+   "name": "Courtroom Bombing Photo",
+   "names": [
+    "Courtroom Bombing Photo"
+   ],
+   "descriptions": [
+    "Crime scene photo of the aftermath of the Courtroom No. 4 bombing and the victim."
+   ],
+   "images": [
+    "Courtroom Bombing Photo.png"
+   ]
+  },
+  {
+   "kind": "evidence",
+   "name": "Bloody Writing Analysis",
+   "names": [
+    "Bloody Writing Analysis"
+   ],
+   "descriptions": [
+    "A report that proves that the writing was done in Detective Arme's blood."
+   ],
+   "images": [
+    "Bloody Writing Analysis.png"
+   ]
+  },
+  {
+   "kind": "profile",
+   "name": "Apollo Justice",
+   "names": [
+    "Apollo Justice"
+   ],
+   "descriptions": [
+    "Another lawyer at the office. He's passionate about the law, and hates anything that's not fair or just.",
+    "Assaulted during the trial yesterday. Thankfully, he's going to be okay, but he's still at the hospital undergoing treatment."
+   ],
+   "age": "23",
+   "images": [
+    "Apollo Justice AJ Trilogy DD Bandaged With Jacket Mugshot.png"
+   ]
+  },
+  {
+   "kind": "profile",
+   "name": "Juniper Woods",
+   "names": [
+    "Juniper Woods"
+   ],
+   "descriptions": [
+    "Our client in this case. We've been friends since childhood. A sweet girl who loves nature.",
+    "The defendant in this case. She's accused of the courtroom bombing and the assault on Apollo."
+   ],
+   "age": "18",
+   "images": [
+    "Juniper Woods mugshot.PNG"
+   ]
+  },
+  {
+   "kind": "profile",
+   "name": "Candice Arme",
+   "names": [
+    "Candice Arme"
+   ],
+   "descriptions": [
+    "The victim in this case. A detective who was heading up the investigation into a bombing incident."
+   ],
+   "age": "27",
+   "images": [
+    "Hozumi Kaku mugshot.png"
+   ]
+  },
+  {
+   "kind": "profile",
+   "name": "Athena Cykes",
+   "names": [
+    "Athena Cykes"
+   ],
+   "descriptions": [
+    "A young, rookie lawyer at our agency. She's also our client's friend."
+   ],
+   "age": "18",
+   "images": [
+    "Athena Cykes AJ Trilogy DD Mugshot.png"
+   ]
+  },
+  {
+   "kind": "profile",
+   "name": "Gaspen Payne",
+   "names": [
+    "Gaspen Payne"
+   ],
+   "descriptions": [
+    "The prosecuting attorney. He just seems to exude unpleasantness...",
+    "The prosecuting attorney. The younger brother of another prosecutor I know. This one lacks presence, too..."
+   ],
+   "age": "55",
+   "images": [
+    "GaspenMugshot.png"
+   ]
+  },
+  {
+   "kind": "profile",
+   "name": "Ted Tonate",
+   "names": [
+    "Ted Tonate"
+   ],
+   "descriptions": [
+    "A police bomb specialist. He was in charge of handling the bomb that exploded in the courtroom."
+   ],
+   "age": "42",
+   "images": [
+    "Ted Tonate mugshot.png"
+   ]
+  }
+ ],
+ "generic_wrong_present": [
+  {
+   "label": "Presenting wrong evidence at wrong statement (during cross-examination segment \"When the Bomb Went Off\")",
+   "dialogue": [
+    {
+     "speaker": "Phoenix",
+     "text": "Objection!"
+    },
+    {
+     "speaker": "Judge",
+     "text": "...... Do you have something you wish to say about this piece of evidence, Mr. Wright?"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "Well, it clearly contradicts the statement... er, doesn't it...?"
+    },
+    {
+     "speaker": "Judge",
+     "text": "I'm afraid I don't see anything particularly contradictory here."
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "(Whoops! Well, it can't hurt to try, right?)"
+    },
+    {
+     "speaker": "Judge",
+     "text": "That's a penalty for you!"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "(Ouchies... I guess it can...)"
+    },
+    {
+     "speaker": "Athena",
+     "text": "Maybe you should take a deep breath and re-think things, Mr. Wright. I'm sensing that you've got the wrong evidence AND the wrong statement."
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "Maybe you're right. I've got that nagging feeling about Mr. Tonate's last statement."
+    },
+    {
+     "speaker": "Athena",
+     "text": "You know what? That's how I feel about the stuffed animal bomb, Boss!"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "(Okay. The last statement and the stuffed animal bomb, huh?)"
+    }
+   ]
+  },
+  {
+   "label": "Presenting wrong evidence at correct statement (during cross-examination segment \"When the Bomb Went Off\")",
+   "dialogue": [
+    {
+     "speaker": "Phoenix",
+     "text": "Objection!"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "The witness's statement clearly contradicts this piece of evidence, Your Honor!"
+    },
+    {
+     "speaker": "Judge",
+     "text": "...... And what exactly about the testimony is inconsistent with that?"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "............ Must we be so cut and dry, Your Honor? They say it pays to keep an open mind about things."
+    },
+    {
+     "speaker": "Judge",
+     "text": "Yes, that's true. And lucky for you... ...I'm very open-minded about giving people the penalties they deserve!"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "You honor me with your open-mindedness... (Guess I should've seen that one coming.)"
+    },
+    {
+     "speaker": "Athena",
+     "text": "But I agree there's definitely something off about this statement."
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "Hmm... Wonder if I presented the wrong piece of evidence?"
+    },
+    {
+     "speaker": "Athena",
+     "text": "I bet that's it! Why don't you take another look through the Court Record? There must be something in there that contradicts the statement: \"I saw that the bomb's timer was counting down.\""
+    }
+   ]
+  },
+  {
+   "label": "Presenting wrong evidence during the Mood Matrix",
+   "dialogue": [
+    {
+     "speaker": "Phoenix",
+     "text": "Objection!"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "Ms. Woods, your statement contradicts this piece of evidence."
+    },
+    {
+     "speaker": "Woods",
+     "text": "It does?! I... I'm so sorry! I had no idea... *cough* *cough*...... *cough* *cough, cough*"
+    },
+    {
+     "speaker": "Athena",
+     "text": "Junie, are you all right?! Mr. Wright, why are you badgering Junie like that?!"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "H-Huh? (But I was trying so hard not to...)"
+    },
+    {
+     "speaker": "Judge",
+     "text": "Mr. Wright, if you could refrain from badgering your own client, please."
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "Urk!"
+    },
+    {
+     "speaker": "Athena",
+     "text": "But you know, with the new facts we learned from Junie's revised testimony... ...I'm sure we can find an inconsistency with a piece of evidence we already have."
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "(Hmm... I guess I'd better take another look at the evidence.)"
+    }
+   ]
+  },
+  {
+   "label": "Presenting wrong evidence during testimony (any other cross-examination segment)",
+   "dialogue": [
+    {
+     "speaker": "Phoenix",
+     "text": "Objection!"
+    },
+    {
+     "speaker": "Judge",
+     "text": "............ I don't see any particular problem with this evidence."
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "(Whoops! I got it wrong.)"
+    },
+    {
+     "speaker": "Judge",
+     "text": "I'm afraid I'm forced to give you a penalty."
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "...Urk!"
+    }
+   ]
+  },
+  {
+   "label": "Presenting wrong evidence during testimony (any other cross-examination segment)",
+   "dialogue": [
+    {
+     "speaker": "Phoenix",
+     "text": "Objection!"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "There's something odd about the witness's statement! And this is the evidence that will prove it!"
+    },
+    {
+     "speaker": "Judge",
+     "text": "...... I'm sorry, Mr. Wright... ...but the only thing \"odd\" I find here is your objection."
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "(That didn't go so well...)"
+    }
+   ]
+  },
+  {
+   "label": "Presenting wrong evidence during testimony (any other cross-examination segment)",
+   "dialogue": [
+    {
+     "speaker": "Phoenix",
+     "text": "Objection!"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "The witness's statement clearly contradicts this piece of evidence, Your Honor!"
+    },
+    {
+     "speaker": "Judge",
+     "text": "............ And what exactly about the testimony is inconsistent with that?"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "............ I apologize, Your Honor. I seem to have made a slight miscalculation."
+    },
+    {
+     "speaker": "Judge",
+     "text": "You never change, do you? Let this be a lesson to always take every factor into account, Mr. Wright!"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "Ouch. (Guess I should've seen that one coming.)"
+    }
+   ]
+  }
+ ],
+ "cross_exams": [
+  {
+   "id": "dd-01-01",
+   "number": 1,
+   "title": "When the Bomb Went Off",
+   "witnesses": [
+    "Tonate"
+   ],
+   "in_benchmark": false,
+   "modes": [],
+   "gimmicks": [
+    "3d_object_answer"
+   ],
+   "solution_kinds": [
+    "present"
+   ],
+   "solutions": [
+    {
+     "action": "present",
+     "statement": 4,
+     "item": "HH-3000 Bomb"
+    }
+   ],
+   "has_hidden_statements": false,
+   "attorney": "Phoenix",
+   "court_record": [
+    {
+     "kind": "evidence",
+     "name": "Arme's Autopsy Report",
+     "display_name": "Arme's Autopsy Report",
+     "description": "Cause of death: Trauma to back of head caused by impact with a flat object. Time of death: Between 8 and 11 AM.",
+     "version": 0,
+     "images": [
+      {
+       "file": "Dead Arme 2.png",
+       "name": "Arme's Autopsy Report",
+       "path": "data/images/Dead_Arme_2-91540dfe.png",
+       "kind": "photo",
+       "description": "A color photograph with a white border, on a black background, showing a woman with short dark bobbed hair and a ring-shaped earring, slumped sitting against broken rock and rubble on the left, with her eyes closed and head bowed toward the right. Blood runs from the back of her head through her hair and down her neck. She wears a dark gray suit jacket, a white collared button-up shirt with a red bloodstain on the left side of the chest, and a black belt. Her right arm stretches out to the right, resting on a pinkish-gray tiled floor, where her hand lies loosely curled beside a crack in the floor. Behind her, the floor has a cross of raised metal strips, with small rock fragments scattered on it, and large boulders at the upper right. No text.",
+       "lyrics": false
+      }
+     ],
+     "icon": "data/images/Autopsy_Report_DD-c4ffc794.png",
+     "tags": [
+      "3d_object",
+      "image"
+     ]
+    },
+    {
+     "kind": "evidence",
+     "name": "HH-3000 Bomb",
+     "display_name": "HH-3000 Bomb",
+     "description": "It was hidden inside a stuffed animal and can be detonated remotely.",
+     "version": 1,
+     "images": [
+      {
+       "file": "Phony Phanty.png",
+       "name": "Stuffed Animal Bomb",
+       "path": "data/images/Phony_Phanty-4279fc6d.png",
+       "kind": "object",
+       "description": "A red stitched plush toy shaped like an elephant with small gray horns, angry yellow eyes, a curled trunk wrapped around a large paintbrush with a black-and-white tip, and a black vest with a big zipper down its front. It holds a small white sign reading \"Guilty!\" and has a tufted tail at the lower left.",
+       "lyrics": false
+      }
+     ],
+     "icon": "data/images/Phony_Phanty-4279fc6d.png",
+     "tags": [
+      "3d_object"
+     ]
+    },
+    {
+     "kind": "evidence",
+     "name": "Phony Phanty Tail",
+     "display_name": "Phony Phanty Tail",
+     "description": "A piece of the stuffed animal that the bomb was inserted into. The defendant's fingerprints were found on it.",
+     "version": 0,
+     "images": [
+      {
+       "file": "Enzai-kun plushie's tail.PNG",
+       "name": "Phony Phanty Tail",
+       "path": "data/images/Enzai-kun_plushie_s_tail-95bece57.png",
+       "kind": "object",
+       "description": "A plush tail with a long curving black stem ending in a large teardrop-shaped tan/gold tuft. The other end is torn, with white stuffing poking out and a loose black thread dangling.",
+       "lyrics": false
+      }
+     ],
+     "icon": "data/images/Enzai-kun_plushie_s_tail-95bece57.png",
+     "tags": [
+      "3d_object"
+     ]
+    },
+    {
+     "kind": "profile",
+     "name": "Apollo Justice",
+     "display_name": "Apollo Justice",
+     "description": "Another lawyer at the office. He's passionate about the law, and hates anything that's not fair or just.",
+     "age": "23",
+     "later": [
+      {
+       "name": "Apollo Justice",
+       "description": "Assaulted during the trial yesterday. Thankfully, he's going to be okay, but he's still at the hospital undergoing treatment."
+      }
+     ],
+     "version": 0,
+     "images": [
+      {
+       "file": "Apollo Justice AJ Trilogy DD Bandaged With Jacket Mugshot.png",
+       "name": "Apollo Justice",
+       "path": "data/images/Apollo_Justice_AJ_Trilogy_DD_Bandaged_With_Jacket_Mugshot-1cac3755.png",
+       "kind": "person",
+       "description": "Portrait of a young man with brown hair swept up into two spiky points at the front, a white bandage wrapped diagonally across his forehead covering his right eye, brown left eye, and a slight smile. He wears a white collared shirt, a teal tie, a red vest and a blue-purple jacket with white trim; gray background.",
+       "lyrics": false
+      }
+     ],
+     "icon": "data/images/Apollo_Justice_AJ_Trilogy_DD_Bandaged_With_Jacket_Mugshot-1cac3755.png"
+    },
+    {
+     "kind": "profile",
+     "name": "Juniper Woods",
+     "display_name": "Juniper Woods",
+     "description": "Our client in this case. We've been friends since childhood. A sweet girl who loves nature.",
+     "age": "18",
+     "later": [
+      {
+       "name": "Juniper Woods",
+       "description": "The defendant in this case. She's accused of the courtroom bombing and the assault on Apollo."
+      }
+     ],
+     "version": 0,
+     "images": [
+      {
+       "file": "Juniper Woods mugshot.PNG",
+       "name": "Juniper Woods",
+       "path": "data/images/Juniper_Woods_mugshot-6a8332ae.png",
+       "kind": "person",
+       "description": "A young woman with black hair in two low pigtails, brown eyes, rosy cheeks and a nervous, slightly worried smile, wearing a cream-colored hood or collar, against a beige background.",
+       "lyrics": false
+      }
+     ],
+     "icon": "data/images/Juniper_Woods_mugshot-6a8332ae.png"
+    },
+    {
+     "kind": "profile",
+     "name": "Candice Arme",
+     "display_name": "Candice Arme",
+     "description": "The victim in this case. A detective who was heading up the investigation into a bombing incident.",
+     "age": "27",
+     "version": 0,
+     "images": [
+      {
+       "file": "Hozumi Kaku mugshot.png",
+       "name": "Candice Arme",
+       "path": "data/images/Hozumi_Kaku_mugshot-9a5ad699.png",
+       "kind": "person",
+       "description": "Portrait of a woman with a black bob haircut and straight bangs, a stern, neutral expression, and a small mole on her left cheek. She has silver hoop earrings and wears a white collar under a dark jacket.",
+       "lyrics": false
+      }
+     ],
+     "icon": "data/images/Hozumi_Kaku_mugshot-9a5ad699.png"
+    },
+    {
+     "kind": "profile",
+     "name": "Athena Cykes",
+     "display_name": "Athena Cykes",
+     "description": "A young, rookie lawyer at our agency. She's also our client's friend.",
+     "age": "18",
+     "version": 0,
+     "images": [
+      {
+       "file": "Athena Cykes AJ Trilogy DD Mugshot.png",
+       "name": "Athena Cykes",
+       "path": "data/images/Athena_Cykes_AJ_Trilogy_DD_Mugshot-fc61cf27.png",
+       "kind": "person",
+       "description": "A young woman with long orange hair tied in a high side ponytail with a large blue ribbon and a blue headband, a yellow zigzag highlight in her bangs, blue eyes, and a yellow round earring on her right ear. She smiles slightly and wears a yellow top with a thin necklace.",
+       "lyrics": false
+      }
+     ],
+     "icon": "data/images/Athena_Cykes_AJ_Trilogy_DD_Mugshot-fc61cf27.png"
+    },
+    {
+     "kind": "profile",
+     "name": "Gaspen Payne",
+     "display_name": "Gaspen Payne",
+     "description": "The prosecuting attorney. He just seems to exude unpleasantness...",
+     "age": "55",
+     "later": [
+      {
+       "name": "Gaspen Payne",
+       "description": "The prosecuting attorney. The younger brother of another prosecutor I know. This one lacks presence, too..."
+      }
+     ],
+     "version": 0,
+     "images": [
+      {
+       "file": "GaspenMugshot.png",
+       "name": "Gaspen Payne",
+       "path": "data/images/GaspenMugshot-11e82dd0.png",
+       "kind": "person",
+       "description": "A middle-aged man with black hair combed in a long sweep over one side, dark sunglasses with gold frames, a lined face and a smug closed-mouth smile, wearing a black suit jacket over a white shirt.",
+       "lyrics": false
+      }
+     ],
+     "icon": "data/images/GaspenMugshot-11e82dd0.png"
+    },
+    {
+     "kind": "profile",
+     "name": "Ted Tonate",
+     "display_name": "Ted Tonate",
+     "description": "A police bomb specialist. He was in charge of handling the bomb that exploded in the courtroom.",
+     "age": "42",
+     "version": 0,
+     "images": [
+      {
+       "file": "Ted Tonate mugshot.png",
+       "name": "Ted Tonate",
+       "path": "data/images/Ted_Tonate_mugshot-34c75f3a.png",
+       "kind": "person",
+       "description": "A man with a stern, flat expression wearing a dark navy helmet with a clear visor raised and goggles with one blue lens and one red lens, a chin strap, and a blue shirt.",
+       "lyrics": false
+      }
+     ],
+     "icon": "data/images/Ted_Tonate_mugshot-34c75f3a.png"
+    }
+   ],
+   "testimony": [
+    {
+     "speaker": "Tonate",
+     "text": "THE BOMB WAS ORIGINALLY DISARMED BY ME, THEN TRANSPORTED HERE AS EVIDENCE."
+    },
+    {
+     "speaker": "Tonate",
+     "text": "BOMB NAME: HH-3000 OPERATED BY TIMER OR WITH A REMOTE"
+    },
+    {
+     "speaker": "Tonate",
+     "text": "I WAS WATCHING FROM THE GALLERY WHEN I SUDDENLY BECAME ALARMED."
+    },
+    {
+     "speaker": "Tonate",
+     "text": "I SAW THAT THE BOMB'S TIMER WAS COUNTING DOWN."
+    }
+   ],
+   "statements": [
+    {
+     "index": 1,
+     "speaker": "Tonate",
+     "text": "THE BOMB WAS ORIGINALLY DISARMED BY ME, THEN TRANSPORTED HERE AS EVIDENCE.",
+     "press": [
+      {
+       "label": "Press",
+       "dialogue": [
+        {
+         "speaker": "Phoenix",
+         "text": "Hold it!"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "You say that you disarmed the bomb... but are you sure it was really disarmed?"
+        },
+        {
+         "speaker": "Tonate",
+         "text": "ABSOLUTELY. I CAN DISARM ANYTHING. IN A FLASH!"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "Uh, that looks more like \"dismantle\" than \"disarm\" to me..."
+        },
+        {
+         "speaker": "Tonate",
+         "text": "Oh. Pardon me."
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "Let's see. Is there any chance you could have forgotten to disarm the bomb?"
+        },
+        {
+         "speaker": "Tonate",
+         "text": "IMPOSSIBLE! I DO NOT MAKE RUDIMENTARY MISTAKES LIKE THAT."
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "They say \"to err is human.\" (Although the jury is still out on this guy...)"
+        },
+        {
+         "speaker": "Payne",
+         "text": "Heh heh heh. If you must know, Mr. Wright, according to the court's own records... ...the fact that the bomb had indeed been disarmed was officially confirmed."
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "(Hmm... I guess I can rule out the possibility that he forgot to disarm it...) Could you talk about the bomb in a little more detail for the court, Mr. Tonate?"
+        },
+        {
+         "speaker": "Tonate",
+         "text": "CERTAINLY."
+        }
+       ],
+       "solves": false
+      }
+     ],
+     "present": [],
+     "other": []
+    },
+    {
+     "index": 2,
+     "speaker": "Tonate",
+     "text": "BOMB NAME: HH-3000 OPERATED BY TIMER OR WITH A REMOTE",
+     "press": [
+      {
+       "label": "Press",
+       "dialogue": [
+        {
+         "speaker": "Phoenix",
+         "text": "Hold it!"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "What was the approximate size and weight of the bomb?"
+        },
+        {
+         "speaker": "Tonate",
+         "text": "DIMENSIONS: 10\" H x 10\" W x 10\" D WEIGHT: 12 LBS. THIS INFORMATION IS ALSO WRITTEN ON THE PHOTOGRAPH."
+        },
+        {
+         "speaker": "Judge",
+         "text": "Ah, yes. Here it is, on the back. According to this, the case is made out of alloy plating five-sixteenths of an inch thick. That certainly sounds like one thick and very heavy bit of metal."
+        },
+        {
+         "speaker": "Athena",
+         "text": "I bet if I dropped that thing on your foot, you'd be hoppin'!"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "If you dropped that thing anywhere, I'd be \"hopping\" for the nearest exit!"
+        },
+        {
+         "speaker": "Judge",
+         "text": "Very well. I believe the court has heard enough about the bomb itself. So, Mr. Tonate, you were keeping an eye on the bomb? Where were you watching from?"
+        }
+       ],
+       "solves": false
+      }
+     ],
+     "present": [],
+     "other": []
+    },
+    {
+     "index": 3,
+     "speaker": "Tonate",
+     "text": "I WAS WATCHING FROM THE GALLERY WHEN I SUDDENLY BECAME ALARMED.",
+     "press": [
+      {
+       "label": "Press",
+       "dialogue": [
+        {
+         "speaker": "Phoenix",
+         "text": "Hold it!"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "Why were you in the gallery?"
+        },
+        {
+         "speaker": "Tonate",
+         "text": "MY DUTIES MAY HAVE BEEN OVER FOR THE MOMENT, BUT I WANTED TO KEEP WATCH. EVEN THOUGH THE BOMB WAS DISARMED, YOU CAN NEVER BE TOO CAREFUL. EXPLOSIVE DEVICES ARE VERY DANGEROUS THINGS."
+        },
+        {
+         "speaker": "Judge",
+         "text": "Ah, how admirably responsible of you. A model to be emulated."
+        },
+        {
+         "speaker": "Tonate",
+         "text": "I PRACTICE DISARMING BOMBS EVERY DAY. I practice assembling them, too..."
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "(The disarming part, I get, but assembling them...?)"
+        },
+        {
+         "speaker": "Athena",
+         "text": "Well, I'll have you know that I practice presenting evidence every day myself!"
+        },
+        {
+         "speaker": "Tonate",
+         "text": "I SEE. BUT DO YOU EVER PRACTICE HAVING EVIDENCE PRESENTED TO YOU?"
+        },
+        {
+         "speaker": "Athena",
+         "text": "P-Presented to me? What...? No, I..."
+        },
+        {
+         "speaker": "Tonate",
+         "text": "THEN YOU CANNOT VERY WELL CALL YOURSELF A PROFESSIONAL YET, CAN YOU?"
+        },
+        {
+         "speaker": "Athena",
+         "text": "Grr! That does it! I'm gonna start practicing having evidence presented to me every day! And you'd better drink some coffee, Boss! We're gonna be pulling an all-nighter!"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "Uh, I don't think that will be necessary... (...Or worth either of our time.)"
+        },
+        {
+         "speaker": "Judge",
+         "text": "So, Mr. Tonate, what did you witness from the gallery?"
+        }
+       ],
+       "solves": false
+      }
+     ],
+     "present": [],
+     "other": []
+    },
+    {
+     "index": 4,
+     "speaker": "Tonate",
+     "text": "I SAW THAT THE BOMB'S TIMER WAS COUNTING DOWN.",
+     "press": [
+      {
+       "label": "Press",
+       "dialogue": [
+        {
+         "speaker": "Phoenix",
+         "text": "Hold it!"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "You saw it counting clearly, with your own eyes? I'd hardly think a timer as small as the one on this bomb could be seen from the gallery."
+        },
+        {
+         "speaker": "Tonate",
+         "text": "THESE GOGGLES HELP ME SEE VERY SMALL THINGS CLEARLY FROM VERY FAR AWAY. I CAN EVEN SEE WHAT YOU HAD FOR BREAKFAST BY LOOKING AT YOUR TIE."
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "(Why do I suddenly feel like a bug under a magnifying glass?)"
+        },
+        {
+         "speaker": "Athena",
+         "text": "Hmm... I guess it's possible he saw the timer if he was wearing those goggles."
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "I'm not so sure. There's something that just doesn't sit right with me..."
+        },
+        {
+         "speaker": "Athena",
+         "text": "Hm? I don't think I follow..."
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "(The bomb was completely hidden inside the stuffed animal. So well concealed, in fact, that it didn't even look like a bomb at all!)"
+        }
+       ],
+       "solves": false
+      }
+     ],
+     "present": [
+      {
+       "label": "Present HH-3000 Bomb",
+       "dialogue": [
+        {
+         "speaker": "Phoenix",
+         "text": "Objection!"
+        },
+        {
+         "note": "Leads to: \"So you say you saw the bomb's countdown, is that right?\"",
+         "action": {
+          "type": "solve",
+          "target": "So you say you saw the bomb's countdown, is that right?"
+         }
+        }
+       ],
+       "correct": true,
+       "progress": false,
+       "items": [
+        "HH-3000 Bomb"
+       ]
+      }
+     ],
+     "other": []
+    }
+   ],
+   "lead_in": [
+    {
+     "speaker": "Phoenix",
+     "text": "So even though the bomb was supposed to be disarmed, it somehow got switched on?"
+    },
+    {
+     "speaker": "Tonate",
+     "text": "PRECISELY. ACTIVATING THE TIMER IS VERY SIMPLE. 1. CONNECT WIRES 2. SWITCH ON TIMER A MONKEY COULD DO IT. I AM SURE EVEN YOU WOULD BE ABLE TO, MR. WRIGHT."
+    },
+    {
+     "speaker": "Athena",
+     "text": "Uh, I guess this makes you the Blue Monkey in this barrel of fun, Boss..."
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "*ahem* I'd now like to begin my cross-examination-- Huh?"
+    },
+    {
+     "speaker": "Judge",
+     "text": "Mr. Tonate...! What is that?"
+    },
+    {
+     "speaker": "Tonate",
+     "text": "HH-3000... AKA: A BOMB."
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "(A B-BOMB?!)"
+    },
+    {
+     "speaker": "Judge",
+     "text": "Great googly moogly!"
+    },
+    {
+     "speaker": "Payne",
+     "text": "Yeeeaaaargh!"
+    },
+    {
+     "speaker": "Judge",
+     "text": "Mr. Tonate! I-I demand that you disarm it this instant!"
+    },
+    {
+     "speaker": "Tonate",
+     "text": "Disassembly complete. HMPH. 5.3 SECONDS. 0.2 SECONDS SHORT OF MY PERSONAL BEST."
+    },
+    {
+     "speaker": "Judge",
+     "text": "Are you trying to give me a heart attack?! I'm not exactly a spring chicken, you know!"
+    },
+    {
+     "speaker": "Tonate",
+     "text": "THIS IS AN EXACT REPLICA OF THE HH-3000. IT IS USED TO PRACTICE DISARMING BOMBS. DISARM = SUCCESS. EXPLOSION = FAILURE."
+    },
+    {
+     "speaker": "Judge",
+     "text": "An exact replica of the bomb that exploded, is it? So that's what it looked like."
+    },
+    {
+     "speaker": "Tonate",
+     "text": "I SUBMITTED A PHOTOGRAPH OF THE REAL BOMB TAKEN JUST BEFORE THE TRIAL. DIMENSIONS: 10\" H x 10\" W x 10\" D WEIGHT: 12 LBS... A PERFECT REPLICATION."
+    },
+    {
+     "speaker": "Judge",
+     "text": "Your bomb does appear to be a very good copy, indeed."
+    },
+    {
+     "speaker": "Tonate",
+     "text": "YES, HOWEVER I COULD NOT REPLICATE THE DETONATION MECHANISM. IT HAS A VERY PUZZLING WIRING SETUP. IT IS REGRETTABLE I COULD NOT REPLICATE IT."
+    },
+    {
+     "speaker": "Judge",
+     "text": "Witness, that's enough! There's no need to replicate anything here!"
+    },
+    {
+     "note": "HH-3000 Bomb updated in the Court Record."
+    },
+    {
+     "speaker": "Judge",
+     "text": "And now if the defense would begin their cross-examination-- Hm? Where has Ms. Cykes gone to?"
+    },
+    {
+     "speaker": "Athena",
+     "text": "............"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "Athena, you can come out now."
+    },
+    {
+     "speaker": "Athena",
+     "text": "Okay, Mr. Wright! Let's get to work!"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "I guess you were pretty scared, huh?"
+    },
+    {
+     "speaker": "Athena",
+     "text": "Wh-What?! I don't know what you're talking about!"
+    },
+    {
+     "speaker": "Widget",
+     "text": "She was about to bolt!"
+    },
+    {
+     "speaker": "Athena",
+     "text": "Hey, put a sock in it, Widget!"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "(*sigh* As transparent as ever...)"
+    },
+    {
+     "speaker": "Athena",
+     "text": "Now, let's see... Where were we...?"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "We were at the \"cross-examination\"!"
+    },
+    {
+     "speaker": "Athena",
+     "text": "Oh! Cross-examination! Of course!"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "(She seems disoriented. I wonder if she's all right... Maybe I should ask Athena if she remembers how to cross-examine... to help her focus.)"
+    },
+    {
+     "choices": [
+      {
+       "label": "I'd better ask",
+       "dialogue": [
+        {
+         "speaker": "Phoenix",
+         "text": "Um, Athena, you remember how to conduct a cross-examination, right?"
+        },
+        {
+         "speaker": "Athena",
+         "text": "What?! Of course I do! What kind of lawyer would I be if I didn't?!"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "Now, now! Don't get upset! But what do you say to humoring me with a little review...?"
+        },
+        {
+         "speaker": "Athena",
+         "text": "You got it! Basically, we examine a witness's testimony... ...and compare it against the Court Record, searching carefully for any inconsistencies. This green text represents a witness's testimony. We can use [left analog stick right / D] to advance to the next statement of their testimony. And [left analog stick left / A] to go back to the previous statement. Paying close attention to the testimony, we should keep an ear out for anything strange... ...and be prepared to \"Present\" ([R / RB / E]) our case via the Court Record! The Court Record contains information on all the evidence we have at our disposal. We can use it to look for facts that conflict with what the witness has said... ...and \"Present\" ([X / Y / R]) any counter-evidence we find to refute their statement!"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "And what if nothing conflicts with the witness's testimony?"
+        },
+        {
+         "speaker": "Athena",
+         "text": "Well, that's when we \"Press\" ([L / LB / Q]) the witness for more information. Find any inconsistencies or lies in the testimony and reveal them to the court. That's what cross-examination is all about!"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "Looks like you remember it just as I taught it. (And it was a nice refresher course for me!)"
+        },
+        {
+         "note": "Leads to: \"If you can't find any contradictions...\""
+        }
+       ]
+      },
+      {
+       "label": "Nah, she'll be fine",
+       "dialogue": [
+        {
+         "speaker": "Phoenix",
+         "text": "(Nah, no need for that right now. She'll be fine.)"
+        },
+        {
+         "speaker": "Athena",
+         "text": "I'll do everything I can to help!"
+        },
+        {
+         "note": "Leads to: \"If you can't find any contradictions...\""
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "Athena",
+     "text": "If you can't find any contradictions... ...and you flub up too often, don't be afraid to ask me for help! Press [X / Y / R] when the option to Consult appears. I'll let you know where I think the suspicious statement is!"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "Sounds good. I'll be counting on you if I get in a bind. All right. It's cross-examination time!"
+    }
+   ],
+   "pre_testimony": [
+    {
+     "speaker": "???",
+     "text": "............"
+    },
+    {
+     "speaker": "Payne",
+     "text": "Witness, your name and occupation, please."
+    },
+    {
+     "speaker": "Judge",
+     "text": "W-Witness?"
+    },
+    {
+     "speaker": "Tonate",
+     "text": "NAME: TED TONATE\nOCCUPATION: BOMB DISPOSAL SPECIALIST"
+    },
+    {
+     "speaker": "Judge",
+     "text": "Oh, my! What a strange, robotic voice you have!"
+    },
+    {
+     "speaker": "Tonate",
+     "text": "SPEECH SYNTHESIS VIA TYPING. IT IS THE SAME AS ME TALKING."
+    },
+    {
+     "speaker": "Athena",
+     "text": "He sounds exactly like a robot..."
+    },
+    {
+     "speaker": "Judge",
+     "text": "Can't you speak in a normal manner?!"
+    },
+    {
+     "speaker": "Tonate",
+     "text": "I can."
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "(He can!)"
+    },
+    {
+     "speaker": "Tonate",
+     "text": "BUT I DO NOT LIKE TO SPEAK. SPEAKING IS INEFFICIENT. ENERGY EXPENDITURE: SPEAKING > TYPING UNDERSTAND?"
+    },
+    {
+     "speaker": "Judge",
+     "text": "Hmm.. What an odd witness."
+    },
+    {
+     "speaker": "Payne",
+     "text": "Mr. Tonate was in charge of the bomb for that trial and was there when it went off."
+    },
+    {
+     "speaker": "Judge",
+     "text": "Being a bomb squad specialist, do you have any relation to the victim?"
+    },
+    {
+     "speaker": "Tonate",
+     "text": "NEGATIVE. I FIRST MET THE GIRL WHILE ON THIS JOB. MANY PEOPLE ARE EMPLOYED BY THE POLICE. I KNOW ONLY A FRACTION OF THEM. HOWEVER, I WAS SHOCKED WHEN I FIRST DISCOVERED THE BODY OF THE VICTIM."
+    },
+    {
+     "speaker": "Judge",
+     "text": "Shocked?"
+    },
+    {
+     "speaker": "Tonate",
+     "text": "I WAS THE FIRST ONE ON THE SCENE AFTER THE EXPLOSION. I WENT THERE TO ENSURE SAFETY, BUT I ENDED UP DISCOVERING A DEAD BODY."
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "(Hmm... So he was the first to discover the body, was he?)"
+    },
+    {
+     "speaker": "Payne",
+     "text": "He is here to testify about the circumstances surrounding the moment of the explosion."
+    },
+    {
+     "speaker": "Judge",
+     "text": "Very well. The court will hear Mr. Tonate's testimony. But at the very least, show this court some respect and remove that faceguard, witness!"
+    }
+   ],
+   "resolution": [
+    {
+     "speaker": "Phoenix",
+     "text": "So you say you saw the bomb's countdown, is that right?"
+    },
+    {
+     "speaker": "Tonate",
+     "text": "OF COURSE. I CLEARLY SAW IT COUNTING DOWN TO ZERO."
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "And I say... that you are CLEARLY lying!"
+    },
+    {
+     "speaker": "Tonate",
+     "text": "WHAT ARE YOU TALKING ABOUT?"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "There is no way you could have seen the bomb's timer. After all, the bomb was concealed inside a stuffed animal."
+    },
+    {
+     "speaker": "Tonate",
+     "text": "!"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "Mr. Tonate! How can you claim to know the bomb was about to go off... ...when you couldn't even see the timer?!"
+    },
+    {
+     "speaker": "Tonate",
+     "text": "AAAAAAAGH! BUT THAT IJLS KDSOI EDJMB9I A LAJ72Z OIQE AKCXW!"
+    },
+    {
+     "speaker": "Payne",
+     "text": "Wh-What?! NOOOOOOOOO!"
+    },
+    {
+     "speaker": "Judge",
+     "text": "That does seem like a glaring inconsistency, indeed! Witness, how do you explain this?!"
+    },
+    {
+     "speaker": "Tonate",
+     "text": "WELL... I... I..."
+    },
+    {
+     "speaker": "Athena",
+     "text": "Ooh! That was great, Mr. Wright! You found a contradiction right off the bat!"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "Always remember, Athena. When you find an inconsistency in a witness's testimony, there's always a reason behind it. It could be a lie, a hidden meaning, a secret... Whatever it is, it's up to us to dig it out."
+    },
+    {
+     "speaker": "Athena",
+     "text": "And pointing out every contradiction we find is the best way to do it, right, Boss?!"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "(Now the question is, what can we dig out of Mr. Tonate?)"
+    },
+    {
+     "speaker": "Tonate",
+     "text": "WELL, LET ME SEE... I... UH... NO, NO, NO. THERE MUST BE SOME MISTAKE... OH, YES! YES, OF COURSE! I REMEMBER NOW! THE SOUND! I KNEW BECAUSE OF THE SOUND!"
+    },
+    {
+     "speaker": "Judge",
+     "text": "Sound? What sound?"
+    },
+    {
+     "speaker": "Tonate",
+     "text": "WHEN THE TIMER OF THIS TYPE OF BOMB IS SWITCHED ON, IT BEEPS SOFTLY. BEEP... BEEP... BEEP... IT IS THE SOUND OF THE BOMB COUNTING DOWN."
+    },
+    {
+     "speaker": "Judge",
+     "text": "A beeping noise, you say? I suppose it would be possible to notice that, even with the bomb inside the stuffed animal."
+    },
+    {
+     "speaker": "Tonate",
+     "text": "I SIMPLY MADE A MISTAKE. MY BAD."
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "Objection!"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "How in the world did you hear such a tiny little sound all the way from the gallery?!"
+    },
+    {
+     "speaker": "Tonate",
+     "text": "LISTENING FOR THE SOUND OF A BOMB'S TIMER IS AN INTEGRAL PART OF MY WORK. I CONSTANTLY UNDERGO TRAINING SO THAT I WILL NEVER MISS IT."
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "I hardly think \"training\" would help you hear something so soft from so far away... (What now?!)"
+    },
+    {
+     "speaker": "Tonate",
+     "text": "ARE YOU MAKING LIGHT OF THE FINE SCIENCE OF DISARMING BOMBS? IT IS A SOLEMN MISSION THAT I PUT MY LIFE ON THE LINE TO PERFORM. WHAT KIND OF SPECIALIST WOULD I BE IF I COULD NOT HEAR A BOMB TIMER? It's not like disassembling a toaster, you know!"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "(Now he's just showing off.)"
+    },
+    {
+     "speaker": "Payne",
+     "text": "You keep asserting that the sound was too tiny to hear, but the only tiny thing here... ...is your skill as a lawyer! Being suspicious is not an attractive quality you know."
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "(And you're just overflowing with attractive qualities, are you...?)"
+    },
+    {
+     "speaker": "Payne",
+     "text": "Or perhaps you have some proof that Mr. Tonate did not hear the sound?"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "Well... no, but... (...it still seems totally suspect... But it's going to be really hard to prove that he DIDN'T hear something...)"
+    },
+    {
+     "speaker": "Judge",
+     "text": "If I have this correct, the prosecution's argument is that... ...someone reactivated the bomb before it was brought into the courtroom. What I don't understand, Mr. Payne, is why you believe that person to be Ms. Woods."
+    },
+    {
+     "speaker": "Payne",
+     "text": "That's simple, Your Honor: Mr. Tonate happened to be there when it happened. He was there when the defendant rearmed the bomb."
+    },
+    {
+     "speaker": "Judge",
+     "text": "What's this, now?!"
+    },
+    {
+     "speaker": "Tonate",
+     "text": "IT HAPPENED BEFORE THE TRIAL STARTED. IT WAS WHEN DETECTIVE ARME AND I WERE TRANSPORTING THE BOMB. WE BROUGHT THE BOMB TO THE LOBBY FOR THE DEFENSE. BOMB = EVIDENCE. THE LAWYER WANTED TO SEE IT BEFORE THE START OF THE TRIAL."
+    },
+    {
+     "speaker": "Payne",
+     "text": "Looking for a chance to get at the bomb, Ms. Woods was already there in that lobby. Her goal was surely to rearm the bomb and steal the remote switch."
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "The remote switch?"
+    },
+    {
+     "speaker": "Tonate",
+     "text": "YES. THE SWITCH THAT CONTROLS THE BOMB REMOTELY. DUH. IT HAS BEEN MISSING EVER SINCE THE INCIDENT."
+    },
+    {
+     "note": "Missing Remote Switch added to the Court Record."
+    },
+    {
+     "speaker": "Tonate",
+     "text": "I AM PARTIALLY TO BLAME. I LEFT THE BOMB AND REMOTE ON TOP OF THE TRANSPORT CASE... ...AND THEY WERE REARMED AND STOLEN WHILE I WAS TALKING WITH THE LAWYER."
+    },
+    {
+     "speaker": "Payne",
+     "text": "The defendant then used the remote from inside the courtroom to start the timer."
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "Objection!"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "How can you assert so unequivocally that the bomb was rearmed in the lobby?!"
+    },
+    {
+     "speaker": "Payne",
+     "text": "Objection!"
+    },
+    {
+     "speaker": "Payne",
+     "text": "The bomb was safely secured in the transport case. The only time it was outside of the case was in that lobby. Therefore, that was the one and only opportunity anyone had to meddle with it."
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "Someone other than Mr. Tonate could have opened the case and taken the bomb out."
+    },
+    {
+     "speaker": "Tonate",
+     "text": "IMPOSSIBLE. THE TRANSPORT CASE IS ASSIGNED EXCLUSIVELY TO ME. DO YOU SEE THIS NUMBER HERE? THAT IS MY IDENTIFICATION NUMBER. AND I HAVE THE ONLY KEY THAT CAN OPEN THE CASE."
+    },
+    {
+     "note": "Bomb Transport Case added to the Court Record."
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "Nevertheless! Mr. Payne's assertion is nothing more than conjecture! You have no proof that it was Ms. Woods who stole the remote switch!"
+    },
+    {
+     "speaker": "Payne",
+     "text": "And by the same token, you have no proof that it wasn't her. But what I DO have is a piece of evidence that proves the defendant handled the bomb."
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "AH! That TAIL!"
+    },
+    {
+     "speaker": "Tonate",
+     "text": "FIVE MINUTES, TWENTY-FOUR SECONDS, TWO POINT THREE DECISECONDS. THE DEFENSE'S ADVANTAGE LASTED A MERE FIVE MINUTES."
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "(Urk. Talk about a rotten hand... As long as they have her fingerprints as their trump card, I'm at a big disadvantage.)"
+    },
+    {
+     "speaker": "Judge",
+     "text": "Hmm... It appears we will have to hear from the defendant herself once more."
+    },
+    {
+     "speaker": "Payne",
+     "text": "I wholeheartedly agree, Your Honor. I would like to recall Ms. Woods to the stand."
+    },
+    {
+     "speaker": "Judge",
+     "text": "I trust you have no objections, Mr. Wright?"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "(I'm worried about her condition, but we DO need her testimony. On the other hand... ...I'm not sure I want to make Athena mad...)"
+    },
+    {
+     "speaker": "Athena",
+     "text": "...I can read your feelings you know, Boss."
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "! (Guess there's no hiding from her, huh...)"
+    },
+    {
+     "speaker": "Athena",
+     "text": "Don't worry. I know we need her testimony. But if anybody picks on her again, they'll pay."
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "(Guess she's already at Anger Level 1...)"
+    },
+    {
+     "speaker": "Athena",
+     "text": "Don't worry. I'll stop the proceedings before I let anything bad happen to her."
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "The defense has no objections, Your Honor."
+    },
+    {
+     "speaker": "Tonate",
+     "text": "IN THAT CASE, I WILL TAKE MY LEAVE. BUT BEFORE I DO, THERE IS JUST ONE MORE THING. MR. WRIGHT... IS IT?"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "Me? Yes?"
+    },
+    {
+     "speaker": "Tonate",
+     "text": "DISMANTLING BOMBS IS MY JOB. DISMANTLING THE CASE IS YOURS. DO YOU THINK YOU CAN HANDLE IT? I LOOK FORWARD TO SEEING YOU TRY."
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "(Grrr! This guy is hiding something! I just know it!)"
+    },
+    {
+     "speaker": "Tonate",
+     "text": "NOW IF YOU WILL EXCUSE ME..."
+    },
+    {
+     "speaker": "Judge",
+     "text": "Bailiff! Please go out to the lobby and bring back the defendant!"
+    }
+   ]
+  },
+  {
+   "id": "dd-01-02",
+   "number": 2,
+   "title": "Alone with Apollo",
+   "witnesses": [
+    "Woods"
+   ],
+   "in_benchmark": true,
+   "modes": [
+    "multimodal"
+   ],
+   "gimmicks": [
+    "image_answer"
+   ],
+   "solution_kinds": [
+    "present"
+   ],
+   "solutions": [
+    {
+     "action": "present",
+     "statement": 3,
+     "item": "Courtroom No. 4 Diagram"
+    }
+   ],
+   "has_hidden_statements": true,
+   "attorney": "Phoenix",
+   "court_record": [
+    {
+     "kind": "evidence",
+     "name": "Arme's Autopsy Report",
+     "display_name": "Arme's Autopsy Report",
+     "description": "Cause of death: Trauma to back of head caused by impact with a flat object. Time of death: Between 8 and 11 AM.",
+     "version": 0,
+     "images": [
+      {
+       "file": "Dead Arme 2.png",
+       "name": "Arme's Autopsy Report",
+       "path": "data/images/Dead_Arme_2-91540dfe.png",
+       "kind": "photo",
+       "description": "A color photograph with a white border, on a black background, showing a woman with short dark bobbed hair and a ring-shaped earring, slumped sitting against broken rock and rubble on the left, with her eyes closed and head bowed toward the right. Blood runs from the back of her head through her hair and down her neck. She wears a dark gray suit jacket, a white collared button-up shirt with a red bloodstain on the left side of the chest, and a black belt. Her right arm stretches out to the right, resting on a pinkish-gray tiled floor, where her hand lies loosely curled beside a crack in the floor. Behind her, the floor has a cross of raised metal strips, with small rock fragments scattered on it, and large boulders at the upper right. No text.",
+       "lyrics": false
+      }
+     ],
+     "icon": "data/images/Autopsy_Report_DD-c4ffc794.png",
+     "tags": [
+      "3d_object",
+      "image"
+     ]
+    },
+    {
+     "kind": "evidence",
+     "name": "HH-3000 Bomb",
+     "display_name": "HH-3000 Bomb",
+     "description": "It was hidden inside a stuffed animal and can be detonated remotely.",
+     "version": 1,
+     "images": [
+      {
+       "file": "Phony Phanty.png",
+       "name": "Stuffed Animal Bomb",
+       "path": "data/images/Phony_Phanty-4279fc6d.png",
+       "kind": "object",
+       "description": "A red stitched plush toy shaped like an elephant with small gray horns, angry yellow eyes, a curled trunk wrapped around a large paintbrush with a black-and-white tip, and a black vest with a big zipper down its front. It holds a small white sign reading \"Guilty!\" and has a tufted tail at the lower left.",
+       "lyrics": false
+      }
+     ],
+     "icon": "data/images/Phony_Phanty-4279fc6d.png",
+     "tags": [
+      "3d_object"
+     ]
+    },
+    {
+     "kind": "evidence",
+     "name": "Phony Phanty Tail",
+     "display_name": "Phony Phanty Tail",
+     "description": "A piece of the stuffed animal that the bomb was inserted into. The defendant's fingerprints were found on it.",
+     "version": 0,
+     "images": [
+      {
+       "file": "Enzai-kun plushie's tail.PNG",
+       "name": "Phony Phanty Tail",
+       "path": "data/images/Enzai-kun_plushie_s_tail-95bece57.png",
+       "kind": "object",
+       "description": "A plush tail with a long curving black stem ending in a large teardrop-shaped tan/gold tuft. The other end is torn, with white stuffing poking out and a loose black thread dangling.",
+       "lyrics": false
+      }
+     ],
+     "icon": "data/images/Enzai-kun_plushie_s_tail-95bece57.png",
+     "tags": [
+      "3d_object"
+     ]
+    },
+    {
+     "kind": "evidence",
+     "name": "Bomb Transport Case",
+     "display_name": "Bomb Transport Case",
+     "description": "The case Tonate and Detective Arme transported the bomb in. Tonate has the key.",
+     "version": 0,
+     "images": [
+      {
+       "file": "Aa51box.png",
+       "name": "Bomb Transport Case",
+       "path": "data/images/Aa51box-7635c9fd.png",
+       "kind": "object",
+       "description": "A large metallic silver rectangular case on small wheels, with yellow-and-black hazard stripes across the lid, a handle and latch panel on the front end, and clasps on the sides. The side is stenciled \"L1001 5R\".",
+       "lyrics": false
+      }
+     ],
+     "icon": "data/images/Aa51box-7635c9fd.png",
+     "tags": [
+      "3d_object"
+     ]
+    },
+    {
+     "kind": "evidence",
+     "name": "Missing Remote Switch",
+     "display_name": "Missing Remote Switch",
+     "description": "A switch that starts the time bomb's countdown. It was stolen just before the blast and is now missing.",
+     "version": 0,
+     "images": [
+      {
+       "file": "Aa51remote.png",
+       "name": "Missing Remote Switch",
+       "path": "data/images/Aa51remote-61a779b7.png",
+       "kind": "object",
+       "description": "A silver metal remote control box with a long black antenna, black-and-yellow hazard stripes on its side, a large red button in the center, small red and green indicator lights, a small knob labeled with tiny unreadable text, two small square buttons and a speaker grille.",
+       "lyrics": false
+      }
+     ],
+     "icon": "data/images/Aa51remote-61a779b7.png",
+     "tags": [
+      "3d_object"
+     ]
+    },
+    {
+     "kind": "evidence",
+     "name": "Courtroom No. 4 Diagram",
+     "display_name": "Courtroom No. 4 Diagram",
+     "description": "A diagram of the courtroom as it was when Apollo was discovered after the assault.",
+     "version": 0,
+     "images": [
+      {
+       "file": "Aa51map.png",
+       "name": "Courtroom No. 4 Diagram",
+       "path": "data/images/Aa51map-cdcb6554.png",
+       "kind": "diagram",
+       "description": "A simple sketch on a curled white sheet: a wall with a large irregular hole broken through it, with jagged rubble chunks and cracks around the edges. At upper center a padlock icon labeled \"CASE\" hangs within the hole; a stick figure stands to its lower right with an arm raised, next to the handwritten word \"Woods\". Below, a floor line runs across, with a ladder or stairs descending from the floor at center into a lower brown area.",
+       "lyrics": false
+      }
+     ],
+     "icon": "data/images/Aa51map-cdcb6554.png",
+     "tags": [
+      "image"
+     ]
+    },
+    {
+     "kind": "evidence",
+     "name": "Apollo's Assault Photo",
+     "display_name": "Apollo's Assault Photo",
+     "description": "Apollo is shown collapsed on the floor. The bloody writing is also visible.",
+     "version": 0,
+     "images": [
+      {
+       "file": "Apollo's Assault Photo 1.png",
+       "name": "Apollo's Assault Photo",
+       "path": "data/images/Apollo_s_Assault_Photo_1-45ea46b2.png",
+       "kind": "photo",
+       "description": "A photograph of a young man with brown spiky hair, face down on a light floor, wearing a navy jacket with white chevrons and red-and-white patches over a white shirt, with a bandage around his head. His right arm, wrapped in a bandage with a red-stained fingertip, stretches toward the upper right where \"WooDS\" is written in red on the floor. A large rock with a red stain lies near his head at upper left, and diagonal dark lines run across the floor.",
+       "lyrics": false
+      }
+     ],
+     "icon": "data/images/Apollo_s_Assault_Photo_1-45ea46b2.png",
+     "tags": [
+      "image"
+     ]
+    },
+    {
+     "kind": "profile",
+     "name": "Apollo Justice",
+     "display_name": "Apollo Justice",
+     "description": "Another lawyer at the office. He's passionate about the law, and hates anything that's not fair or just.",
+     "age": "23",
+     "later": [
+      {
+       "name": "Apollo Justice",
+       "description": "Assaulted during the trial yesterday. Thankfully, he's going to be okay, but he's still at the hospital undergoing treatment."
+      }
+     ],
+     "version": 0,
+     "images": [
+      {
+       "file": "Apollo Justice AJ Trilogy DD Bandaged With Jacket Mugshot.png",
+       "name": "Apollo Justice",
+       "path": "data/images/Apollo_Justice_AJ_Trilogy_DD_Bandaged_With_Jacket_Mugshot-1cac3755.png",
+       "kind": "person",
+       "description": "Portrait of a young man with brown hair swept up into two spiky points at the front, a white bandage wrapped diagonally across his forehead covering his right eye, brown left eye, and a slight smile. He wears a white collared shirt, a teal tie, a red vest and a blue-purple jacket with white trim; gray background.",
+       "lyrics": false
+      }
+     ],
+     "icon": "data/images/Apollo_Justice_AJ_Trilogy_DD_Bandaged_With_Jacket_Mugshot-1cac3755.png"
+    },
+    {
+     "kind": "profile",
+     "name": "Juniper Woods",
+     "display_name": "Juniper Woods",
+     "description": "Our client in this case. We've been friends since childhood. A sweet girl who loves nature.",
+     "age": "18",
+     "later": [
+      {
+       "name": "Juniper Woods",
+       "description": "The defendant in this case. She's accused of the courtroom bombing and the assault on Apollo."
+      }
+     ],
+     "version": 0,
+     "images": [
+      {
+       "file": "Juniper Woods mugshot.PNG",
+       "name": "Juniper Woods",
+       "path": "data/images/Juniper_Woods_mugshot-6a8332ae.png",
+       "kind": "person",
+       "description": "A young woman with black hair in two low pigtails, brown eyes, rosy cheeks and a nervous, slightly worried smile, wearing a cream-colored hood or collar, against a beige background.",
+       "lyrics": false
+      }
+     ],
+     "icon": "data/images/Juniper_Woods_mugshot-6a8332ae.png"
+    },
+    {
+     "kind": "profile",
+     "name": "Candice Arme",
+     "display_name": "Candice Arme",
+     "description": "The victim in this case. A detective who was heading up the investigation into a bombing incident.",
+     "age": "27",
+     "version": 0,
+     "images": [
+      {
+       "file": "Hozumi Kaku mugshot.png",
+       "name": "Candice Arme",
+       "path": "data/images/Hozumi_Kaku_mugshot-9a5ad699.png",
+       "kind": "person",
+       "description": "Portrait of a woman with a black bob haircut and straight bangs, a stern, neutral expression, and a small mole on her left cheek. She has silver hoop earrings and wears a white collar under a dark jacket.",
+       "lyrics": false
+      }
+     ],
+     "icon": "data/images/Hozumi_Kaku_mugshot-9a5ad699.png"
+    },
+    {
+     "kind": "profile",
+     "name": "Athena Cykes",
+     "display_name": "Athena Cykes",
+     "description": "A young, rookie lawyer at our agency. She's also our client's friend.",
+     "age": "18",
+     "version": 0,
+     "images": [
+      {
+       "file": "Athena Cykes AJ Trilogy DD Mugshot.png",
+       "name": "Athena Cykes",
+       "path": "data/images/Athena_Cykes_AJ_Trilogy_DD_Mugshot-fc61cf27.png",
+       "kind": "person",
+       "description": "A young woman with long orange hair tied in a high side ponytail with a large blue ribbon and a blue headband, a yellow zigzag highlight in her bangs, blue eyes, and a yellow round earring on her right ear. She smiles slightly and wears a yellow top with a thin necklace.",
+       "lyrics": false
+      }
+     ],
+     "icon": "data/images/Athena_Cykes_AJ_Trilogy_DD_Mugshot-fc61cf27.png"
+    },
+    {
+     "kind": "profile",
+     "name": "Gaspen Payne",
+     "display_name": "Gaspen Payne",
+     "description": "The prosecuting attorney. He just seems to exude unpleasantness...",
+     "age": "55",
+     "later": [
+      {
+       "name": "Gaspen Payne",
+       "description": "The prosecuting attorney. The younger brother of another prosecutor I know. This one lacks presence, too..."
+      }
+     ],
+     "version": 0,
+     "images": [
+      {
+       "file": "GaspenMugshot.png",
+       "name": "Gaspen Payne",
+       "path": "data/images/GaspenMugshot-11e82dd0.png",
+       "kind": "person",
+       "description": "A middle-aged man with black hair combed in a long sweep over one side, dark sunglasses with gold frames, a lined face and a smug closed-mouth smile, wearing a black suit jacket over a white shirt.",
+       "lyrics": false
+      }
+     ],
+     "icon": "data/images/GaspenMugshot-11e82dd0.png"
+    },
+    {
+     "kind": "profile",
+     "name": "Ted Tonate",
+     "display_name": "Ted Tonate",
+     "description": "A police bomb specialist. He was in charge of handling the bomb that exploded in the courtroom.",
+     "age": "42",
+     "version": 0,
+     "images": [
+      {
+       "file": "Ted Tonate mugshot.png",
+       "name": "Ted Tonate",
+       "path": "data/images/Ted_Tonate_mugshot-34c75f3a.png",
+       "kind": "person",
+       "description": "A man with a stern, flat expression wearing a dark navy helmet with a clear visor raised and goggles with one blue lens and one red lens, a chin strap, and a blue shirt.",
+       "lyrics": false
+      }
+     ],
+     "icon": "data/images/Ted_Tonate_mugshot-34c75f3a.png"
+    }
+   ],
+   "testimony": [
+    {
+     "speaker": "Woods",
+     "text": "During the trial yesterday... I was overcome by a fit of coughing..."
+    },
+    {
+     "speaker": "Woods",
+     "text": "Apollo stayed with me and we went to the courtroom ruins together."
+    },
+    {
+     "speaker": "Woods",
+     "text": "But then I was called back to this courtroom to give testimony..."
+    },
+    {
+     "speaker": "Woods",
+     "text": "Apollo insisted on staying behind in Courtroom No. 4."
+    },
+    {
+     "speaker": "Woods",
+     "text": "I swear I didn't attack Apollo! Why would I ever hurt such a kind person?"
+    }
+   ],
+   "statements": [
+    {
+     "index": 1,
+     "speaker": "Woods",
+     "text": "During the trial yesterday... I was overcome by a fit of coughing...",
+     "press": [
+      {
+       "label": "Press",
+       "dialogue": [
+        {
+         "speaker": "Phoenix",
+         "text": "Hold it!"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "Do you always cough when you get nervous, Ms. Woods?"
+        },
+        {
+         "speaker": "Woods",
+         "text": "Y-Yes... *cough* *cough*"
+        },
+        {
+         "speaker": "Judge",
+         "text": "Mr. Wright, please do not make Ms. Woods nervous by pressing her so ruthlessly!"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "(But that barely even qualified as a quasi-question...)"
+        },
+        {
+         "speaker": "Athena",
+         "text": "Let's help her relax with a little small talk before we dive into the cross-examination! You know, ask her about her hobbies and her crushes and stuff!"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "(Her crushes?! Really?! I don't know about this...)"
+        }
+       ],
+       "solves": false
+      }
+     ],
+     "present": [],
+     "other": []
+    },
+    {
+     "index": 2,
+     "speaker": "Woods",
+     "text": "Apollo stayed with me and we went to the courtroom ruins together.",
+     "press": [
+      {
+       "label": "Press",
+       "dialogue": [
+        {
+         "speaker": "Phoenix",
+         "text": "Hold it!"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "Why exactly did you go to the courtroom ruins?"
+        },
+        {
+         "speaker": "Woods",
+         "text": "We went to look for my medicine... to stop my coughing..."
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "Your medicine? Why would your medicine be in Courtroom No. 4?"
+        },
+        {
+         "speaker": "Woods",
+         "text": "I dropped it in the heat of the moment. Bum Rap Rhiny... He was keeping my medicine safe for me... He has a little compartment that I can put things in, you see."
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "(And Phony Phanty has the same type of pocket. That's where the bomb was inserted.)"
+        },
+        {
+         "speaker": "Woods",
+         "text": "I had put my medicine for my coughing fits inside Bum Rap Rhiny. When I told Apollo about it, he said he'd help me go look for him. There was so much rubble in there! I was worried, but... ...there was no rubble or anything in front of the witness stand. So when we got inside, Apollo went straight there... ...and started looking for my Rhiny in that area. It was so nice of him to do that for me, in spite of all his injuries... Apollo is so strong and kind, just like the trees of the forest..."
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "(The way she makes him sound, you'd think Apollo was some kind of ancient god... Oh, wait...)"
+        },
+        {
+         "speaker": "Judge",
+         "text": "Hmm.. So that's why you went to the ruins. I see. That seems to be quite an important fact. Please add it to your testimony, Ms. Woods."
+        },
+        {
+         "note": "Adds statement \"Apollo started looking for Bum Rap Rhiny near the witness stand, where there was no rubble.\" if not already added",
+         "action": {
+          "reveal": [
+           3
+          ],
+          "type": "testimony_change"
+         }
+        }
+       ],
+       "solves": false
+      }
+     ],
+     "present": [],
+     "other": []
+    },
+    {
+     "index": 3,
+     "speaker": "Woods",
+     "text": "Apollo started looking for Bum Rap Rhiny near the witness stand, where there was no rubble.",
+     "press": [
+      {
+       "label": "Press",
+       "dialogue": [
+        {
+         "speaker": "Phoenix",
+         "text": "Hold it!"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "The area around the witness stand? Are you sure about that?!"
+        },
+        {
+         "speaker": "Woods",
+         "text": "I-I'm sorry. Did I say something wrong...?"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "No, no. Of course not. I was just... testing my hearing...! (Must not upset her... Must not upset her...)"
+        },
+        {
+         "speaker": "Woods",
+         "text": "Yes... I'm sure that's where we searched first."
+        }
+       ],
+       "solves": false
+      }
+     ],
+     "present": [
+      {
+       "label": "Present Courtroom No. 4 Diagram",
+       "dialogue": [
+        {
+         "speaker": "Phoenix",
+         "text": "Objection!"
+        },
+        {
+         "note": "Leads to: \"So he started his search with the witness stand, you say?\"",
+         "action": {
+          "type": "solve",
+          "target": "So he started his search with the witness stand, you say?"
+         }
+        }
+       ],
+       "correct": true,
+       "progress": false,
+       "items": [
+        "Courtroom No. 4 Diagram"
+       ]
+      }
+     ],
+     "other": [],
+     "hidden": true
+    },
+    {
+     "index": 4,
+     "speaker": "Woods",
+     "text": "But then I was called back to this courtroom to give testimony...",
+     "press": [
+      {
+       "label": "Press",
+       "dialogue": [
+        {
+         "speaker": "Phoenix",
+         "text": "Hold it!"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "That was when you were called to the stand after Mr. Tonate's testimony, right?"
+        },
+        {
+         "speaker": "Woods",
+         "text": "Yes. The bailiff came to Courtroom No. 4 and brought me back to this courtroom."
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "And what about Mr. Justice? Did he come with you, or did he stay behind?"
+        }
+       ],
+       "solves": false
+      }
+     ],
+     "present": [],
+     "other": []
+    },
+    {
+     "index": 5,
+     "speaker": "Woods",
+     "text": "Apollo insisted on staying behind in Courtroom No. 4.",
+     "press": [
+      {
+       "label": "Press",
+       "dialogue": [
+        {
+         "speaker": "Phoenix",
+         "text": "Hold it!"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "(I'd better not ask her about Apollo. I know! I'll use some small talk here to get her to relax a bit.) Do you have any hobbies, Ms. Woods?"
+        },
+        {
+         "speaker": "Woods",
+         "text": "Hobbies...? Oh, well, I love growing vegetables in my garden... And I love to knit. I like sewing, too. I made this outfit myself."
+        },
+        {
+         "speaker": "Athena",
+         "text": "Keep it up, Mr. Wright! It's working! Now ask her if she has a crush on anyone."
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "*ahem* So, um... is there anyone in particular you like right now?"
+        },
+        {
+         "speaker": "Payne",
+         "text": "Objection!"
+        },
+        {
+         "speaker": "Payne",
+         "text": "Mr. Wright, is that question even remotely related to this case?"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "To this case...? Uh... not really...?"
+        },
+        {
+         "speaker": "Judge",
+         "text": "Mr. Wright, you will refrain from asking questions unrelated to the case at hand."
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "S-Sorry, Your Honor... (Minus 1 to Brownie Points...)"
+        },
+        {
+         "speaker": "Payne",
+         "text": "Heh heh. Ms. Woods, please continue with your testimony. I believe you were telling the court about your attack on Mr. Justice...?"
+        }
+       ],
+       "solves": false
+      }
+     ],
+     "present": [],
+     "other": []
+    },
+    {
+     "index": 6,
+     "speaker": "Woods",
+     "text": "I swear I didn't attack Apollo! Why would I ever hurt such a kind person?",
+     "press": [
+      {
+       "label": "Press",
+       "dialogue": [
+        {
+         "speaker": "Phoenix",
+         "text": "Hold it!"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "So you think Mr. Justice is kind?"
+        },
+        {
+         "speaker": "Woods",
+         "text": "Yes, very kind! He rescued me. He's like the sun, strong and warm. He makes me feel strong, too."
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "(The only adjectives I associate with the sun are \"sweltering\" and \"oppressive.\")"
+        },
+        {
+         "speaker": "Woods",
+         "text": "But then Apollo got hurt, and... and... It's all my fault! *sob*"
+        },
+        {
+         "speaker": "Athena",
+         "text": "J-Junie, Apollo's going to be fine! He's just like the sun, right? Well, the sun doesn't just drop out of the sky!"
+        },
+        {
+         "speaker": "Woods",
+         "text": "You really think he'll be fine?"
+        },
+        {
+         "speaker": "Payne",
+         "text": "Heh heh. But the sun does go down at night..."
+        },
+        {
+         "speaker": "Woods",
+         "text": "Th-Then that means... Apollo could...! *sob*"
+        },
+        {
+         "speaker": "Judge",
+         "text": "Mr. Payne! I do not think much of men who make young ladies cry!"
+        },
+        {
+         "speaker": "Payne",
+         "text": "Gaaaaagh!"
+        }
+       ],
+       "solves": false
+      }
+     ],
+     "present": [],
+     "other": [
+      {
+       "label": "Before pressing second statement",
+       "dialogue": [
+        {
+         "speaker": "Athena",
+         "text": "Look, it's obvious Junie didn't attack Apollo! I mean, that's just ridiculous!"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "Right. I agree. (They must've gone to look for Bum Rap Rhiny together. But why did they need to find it so badly that they'd go to all that trouble? I'd better try to find out more.)"
+        }
+       ]
+      },
+      {
+       "label": "After pressing second statement",
+       "dialogue": [
+        {
+         "speaker": "Athena",
+         "text": "So Apollo was trying to help Juniper... Who knew that Apollo could be such a sweetheart?!"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "It must've been pretty hard on him, too, with all that rubble everywhere."
+        },
+        {
+         "speaker": "Athena",
+         "text": "Now that I think about it, there's something odd about what Apollo was able to do."
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "You know, considering what Ms. Woods said just now, I think you're right. That courtroom was in a very unusual state, after all. (Which leaves the million-dollar question: what would explain this contradiction? Anyway, let's see what happens when I present what I suspect is our answer...)"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "lead_in": [
+    {
+     "speaker": "Judge",
+     "text": "So Mr. Justice stayed by your side while you were feeling unwell...? What an admirable young man! I thought his loud voice was his only outstanding feature..."
+    },
+    {
+     "speaker": "Athena",
+     "text": "He may look like a little imp at times, but Apollo can be really nice, too!"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "(I hope she didn't hurt her wrist backhanding that one out...)"
+    },
+    {
+     "speaker": "Judge",
+     "text": "But one has to wonder... Why did Mr. Justice stay behind in the ruins?"
+    },
+    {
+     "speaker": "Woods",
+     "text": "I think Apollo might have figured something out..."
+    },
+    {
+     "speaker": "Judge",
+     "text": "Something? What kind of something?"
+    },
+    {
+     "speaker": "Woods",
+     "text": "Something to do with the courtroom bombing kind of something, I think..."
+    },
+    {
+     "speaker": "Judge",
+     "text": "Oh ho! New evidence for the case, was it?! That's a very big kind of something, indeed!"
+    },
+    {
+     "speaker": "Woods",
+     "text": "I believe so. He mentioned looking for some evidence when I was called away."
+    },
+    {
+     "speaker": "Payne",
+     "text": "Objection!"
+    },
+    {
+     "speaker": "Payne",
+     "text": "Just as I thought. There IS a connection between the two incidents. But the defendant has told a very big lie, Your Honor."
+    },
+    {
+     "speaker": "Judge",
+     "text": "What lie is that?"
+    },
+    {
+     "speaker": "Payne",
+     "text": "When she learned Mr. Justice would be looking for evidence, she attacked him. She attacked him to give herself the chance to destroy that evidence!"
+    },
+    {
+     "speaker": "Woods",
+     "text": "N-No...! I never...!"
+    },
+    {
+     "speaker": "Payne",
+     "text": "Objection!"
+    },
+    {
+     "speaker": "Payne",
+     "text": "Ms. Woods repaid Mr. Justice's kindness with violence. We found the proof of her foul deed there in the courtroom ruins."
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "(Wh-What on earth...?!)"
+    },
+    {
+     "speaker": "Payne",
+     "text": "Do you see it? There in front of Mr. Justice's right hand? Witness the message he left us!"
+    },
+    {
+     "speaker": "Judge",
+     "text": "It-It's written in blood! \"W, O, O, D, S\"...? Why, isn't that...?"
+    },
+    {
+     "speaker": "Payne",
+     "text": "That's right, Your Honor, it says \"WOODS\" in capital letters."
+    },
+    {
+     "speaker": "Woods",
+     "text": "What...?"
+    },
+    {
+     "speaker": "Payne",
+     "text": "I submit that Mr. Justice left us with the name of his attacker before he fainted!"
+    },
+    {
+     "note": "Apollo's Assault Photo added to the Court Record."
+    },
+    {
+     "speaker": "Woods",
+     "text": "N-No! That can't be true... Why would Apollo write my name...?"
+    },
+    {
+     "speaker": "Athena",
+     "text": "Mr. Wright! The NERVE of him leaving that message! Why would he do this?!"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "H-Hey, don't take it out on me! I don't understand it any more than you do. (When we discovered Apollo yesterday...)"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "(A-Apollo!)"
+    },
+    {
+     "speaker": "Woods",
+     "text": "......N-No...!"
+    },
+    {
+     "speaker": "Athena",
+     "text": "A-AAAAAAAAAAAAAAAH!"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "(We didn't even have a chance to rush over to him. As soon as security heard Athena's scream, they ran in and cordoned off the area. After that, they were in Courtroom No. 4 with Apollo the whole time. We couldn't investigate anything ourselves, and had to leave everything to the police. Still, I never thought they would find some bloody writing there...)"
+    },
+    {
+     "speaker": "Judge",
+     "text": "Now then, please begin your cross-examination, Mr. Wright."
+    }
+   ],
+   "pre_testimony": [
+    {
+     "speaker": "Woods",
+     "text": "............ *cough, cough* I-I'm sorry. *cough* I can't seem to stop... *cough*"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "(Ms. Woods... Guess she's still really upset about Apollo...)"
+    },
+    {
+     "speaker": "Payne",
+     "text": "Ms. Woods, you went to the ruins of Courtroom No. 4 with Mr. Justice, did you not?"
+    },
+    {
+     "speaker": "Woods",
+     "text": "Y-Yes... I did..."
+    },
+    {
+     "speaker": "Payne",
+     "text": "Good, good. If you would, then, please testify about what happened to the court."
+    }
+   ],
+   "resolution": [
+    {
+     "speaker": "Phoenix",
+     "text": "So he started his search with the witness stand, you say?"
+    },
+    {
+     "speaker": "Woods",
+     "text": "That's right. I guess maybe he wanted to start from the furthest point in the room. He was being so brave... *cough* and strong... *cough*"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "But that's odd... Under the circumstances, he shouldn't have been capable of that..."
+    },
+    {
+     "speaker": "Woods",
+     "text": "But he WAS! And he still IS! He might not look it, but he really IS brave! And kind, too!"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "No, that's not the part I was finding fault with. (SOMEONE has a crush on Apollo...) What you are claiming is something that no one should have been able to do."
+    },
+    {
+     "speaker": "Judge",
+     "text": "But I should think that anyone can be brave and kind if the wanted to be, Mr. Wright...!"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "True, anyone can be brave and kind, but if you would please take a look at this diagram. With the courtroom in this state, how was it possible to walk up to the witness stand?"
+    },
+    {
+     "speaker": "Woods",
+     "text": "Oh!"
+    },
+    {
+     "speaker": "Judge",
+     "text": "Hmm. I see your point. The rubble blocks off access to the area around the witness stand."
+    },
+    {
+     "speaker": "Payne",
+     "text": "Hmph. Does such a tiny inconsistency even matter? Perhaps the witness is simply misremembering it."
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "Urk. (Great, now I'M not so sure it matters...)"
+    },
+    {
+     "speaker": "Payne",
+     "text": "A real man doesn't make mountains out of mole hills, you know."
+    },
+    {
+     "speaker": "Judge",
+     "text": "But that's precisely what Mr. Wright does best."
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "(I call slander, Your Honor!)"
+    },
+    {
+     "speaker": "Judge",
+     "text": "So, was it really impossible to approach the witness stand? I have to say, it's a bit hard to tell with any accuracy from just this diagram. Mr. Payne, do you have any other photos of the crime scene?"
+    },
+    {
+     "speaker": "Payne",
+     "text": "Er, let me see, Your Honor... Ah, yes. I have one more. Here it is. It's a more pulled-back version of the photo I presented before."
+    },
+    {
+     "note": "Apollo's Assault Photo updated in the Court Record."
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "(Huh? What's that hunk of metal on wheels?) Mr. Payne, is the metallic object in that photo Mr. Tonate's bomb transport case?"
+    },
+    {
+     "speaker": "Payne",
+     "text": "That's right. Is there some problem?"
+    },
+    {
+     "speaker": "Judge",
+     "text": "Ah, yes. That transport case was there in Courtroom No. 4 when the bomb went off. It must have been there ever since."
+    },
+    {
+     "speaker": "Woods",
+     "text": "Oh! That's it!"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "Ms. Woods? Have you remembered something?"
+    },
+    {
+     "speaker": "Woods",
+     "text": "Y-Yes! I just realized... Its position... It's different from before..."
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "Its position? The position of what?"
+    },
+    {
+     "speaker": "Woods",
+     "text": "Um, the position of that big metal thing."
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "The bomb transport case?"
+    },
+    {
+     "speaker": "Woods",
+     "text": "Yes. When Apollo and I went there, it was in a different place. Where the case is in the photo was open space, so it was easy to search the stand."
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "I see. So where was the transport case when you and Mr. Justice saw it?"
+    },
+    {
+     "speaker": "Woods",
+     "text": "As I recall, I think it was more to the right..."
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "To the right...? (Then that means...! In that case, the case was over there at the time of Apollo's attack...? Hmm...)"
+    },
+    {
+     "speaker": "Payne",
+     "text": "Who cares where the transport case was when? What difference does it make? It has nothing at all to do with what we were talking ab--"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "Objection!"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "Where the transport case was has EVERYTHING to do with this discussion!! In fact, it's so important that it's enough to turn the prosecution's argument on its ear!"
+    },
+    {
+     "speaker": "Payne",
+     "text": "Wh-What...?!"
+    },
+    {
+     "speaker": "Judge",
+     "text": "Well! That certainly sounds very relevant indeed! And you sound as though you know where the case was at the time of the attack."
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "Yes, Your Honor. This diagram represents the crime scene as shown in the photo. And this is where the transport case was at the time of the assault on Mr. Justice. (All right, I have this! The bomb transport case was here at the time of Apollo's attack!)"
+    },
+    {
+     "choices": [
+      {
+       "label": "Present bloody writing",
+       "dialogue": [
+        {
+         "speaker": "Phoenix",
+         "text": "Take that!"
+        },
+        {
+         "note": "Leads to: \"Your Honor, I assert that this is where the transport case was at the time of the assault!\""
+        }
+       ]
+      },
+      {
+       "label": "Present anywhere else",
+       "dialogue": [
+        {
+         "speaker": "Phoenix",
+         "text": "Take that!"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "Your Honor, I assert that this is where the transport case was at the time of the assault!"
+        },
+        {
+         "speaker": "Judge",
+         "text": "There...? Hmm... I'm afraid I fail to follow your logic."
+        },
+        {
+         "speaker": "Athena",
+         "text": "Uh, Boss... I don't think anyone could follow that logic, even with a tracking device."
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "Yeah... I'm pretty sure my logic just made a clean getaway, even from me..."
+        },
+        {
+         "speaker": "Judge",
+         "text": "Perhaps a penalty will help you rethink your \"position.\""
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "...Ow. (I'd better take another good look at the evidence... I think there was a clue in there about where the transport case was...)"
+        },
+        {
+         "speaker": "Judge",
+         "text": "Now, then. Let's try that again, shall we?"
+        },
+        {
+         "note": "Leads back to: \"All right, I have this! The bomb transport case was here at the time of Apollo's attack!\""
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "Your Honor, I assert that this is where the transport case was at the time of the assault!"
+    },
+    {
+     "speaker": "Judge",
+     "text": "But that's...!"
+    },
+    {
+     "speaker": "Payne",
+     "text": "...I-Inconceivable!"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "Ms. Woods, was this where the transport case was when you saw it?"
+    },
+    {
+     "speaker": "Woods",
+     "text": "Yes... Yes, that's where it was!"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "Thank you, Ms. Woods. I'm sure the court has noted an interesting fact about this position."
+    },
+    {
+     "speaker": "Judge",
+     "text": "The transport case covers up the writing in blood!"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "Exactly! If the transport case was in that position at the time of the assault... ...then no message could have been written there, because the case was in the way! Which leads us to conclude that Mr. Justice couldn't have left that bloody writing!"
+    },
+    {
+     "speaker": "Payne",
+     "text": "Objection!"
+    },
+    {
+     "speaker": "Payne",
+     "text": "Why should we believe the defendant's claim that the case was in a different position?! She's obviously lying!"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "Objection!"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "The fact that the case was moved after the assault on Mr. Justice... ...is proved by more than Ms. Woods's testimony alone!"
+    },
+    {
+     "speaker": "Payne",
+     "text": "Wh-What?! And where is this \"proof\" you're talking about?!"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "It's right here in the crime photo."
+    },
+    {
+     "speaker": "Judge",
+     "text": "Hmm... I'm keen to see this proof, myself, Mr. Wright. What in this photo indicates that the transport case was moved after the assault?"
+    },
+    {
+     "choices": [
+      {
+       "label": "Present wheel tracks on bandages",
+       "dialogue": [
+        {
+         "speaker": "Phoenix",
+         "text": "Take that!"
+        },
+        {
+         "note": "Leads to: \"Please take a look at the mark that runs over Mr. Justice's bandages here!\""
+        }
+       ]
+      },
+      {
+       "label": "Present anywhere else",
+       "dialogue": [
+        {
+         "speaker": "Phoenix",
+         "text": "Take that!"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "All the proof you'll need, Your Honor, is right... here?"
+        },
+        {
+         "speaker": "Judge",
+         "text": "Hmm. I'm afraid I don't follow."
+        },
+        {
+         "speaker": "Athena",
+         "text": "Mr. Wright! I'm sensing feelings of doubt from you... Which means... you're just taking a wild stab in the dark, aren't you?"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "Ouch. You're good. I bet you can also tell how I'm about to feel in a few seconds, too."
+        },
+        {
+         "speaker": "Judge",
+         "text": "You just earned yourself a penalty."
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "(If the transport case was moved after the assault, there should be some evidence of it. I'd better take another good look at the photo.)"
+        },
+        {
+         "speaker": "Judge",
+         "text": "I suggest you give it another try, Mr. Wright."
+        },
+        {
+         "note": "Leads back to: \"What in this photo indicates that the transport case was moved after the assault?\""
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "Please take a look at the mark that runs over Mr. Justice's bandages here!"
+    },
+    {
+     "speaker": "Judge",
+     "text": "I see it, but what is it?"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "This mark was made by one of the casters from the transport case carrying the bomb. As the case was moved, it ran over his bandages! In other words, the transport case was originally to the right of Mr. Justice! Then, after Mr. Justice was assaulted... ...the transport case was moved!"
+    },
+    {
+     "speaker": "Payne",
+     "text": "WHAAAAAT?!"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "Just as Ms. Woods said, the case was covering the writing at the time of the assault! Therefore, it was impossible for Mr. Justice to have left that message in blood!"
+    },
+    {
+     "speaker": "Payne",
+     "text": "NOOOOOOOOOOOOOOOOOOOOOOOOO!"
+    },
+    {
+     "speaker": "Athena",
+     "text": "You did it, Boss! It was a real nail-biter, but you pulled it off!"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "Yup. That should bring down the prosecution's claim like a house of cards."
+    },
+    {
+     "speaker": "Judge",
+     "text": "Order! Order in the court! Mr. Wright, that was a very clever deduction."
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "Aww, it was nothing, Your Honor. (Nothing but pure genius! Take THAT!)"
+    },
+    {
+     "speaker": "Athena",
+     "text": "Boss! I'm sensing a definite \"smug and braggy\" vibe coming off of you..."
+    },
+    {
+     "speaker": "Payne",
+     "text": "Uuuuungh..."
+    },
+    {
+     "speaker": "Judge",
+     "text": "I have just one question, Mr. Wright."
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "Yes, Your Honor?"
+    },
+    {
+     "speaker": "Judge",
+     "text": "If Mr. Justice didn't leave this message in blood... ..then who did?"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "Huh?"
+    },
+    {
+     "speaker": "Athena",
+     "text": "What?"
+    },
+    {
+     "speaker": "Woods",
+     "text": "*cough*"
+    },
+    {
+     "speaker": "Payne",
+     "text": "............ Oh!"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "W-Well... ............ (Looks like I should've taken that train of thought through to the last station...)"
+    },
+    {
+     "speaker": "Payne",
+     "text": "Well, well. I've heard a lot about this. So this is Mr. Wright's famous bluffing technique, is it?"
+    },
+    {
+     "speaker": "Judge",
+     "text": "Ah, this feeling! It brings back memories of the old days! Back when you carved out a name for yourself by bluffing your way through thick and thin!"
+    },
+    {
+     "speaker": "Athena",
+     "text": "Gee, Mr. Wright. The judge kind of makes you sound no better than a two-bit con man..."
+    },
+    {
+     "speaker": "Payne",
+     "text": "You made your argument with such confidence, Mr. Wright. Now I'd like to hear your answer with just as much confidence!"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "(Hey, until the judge asked the question, you didn't catch on, either, buster!)"
+    },
+    {
+     "speaker": "Athena",
+     "text": "Wh-What now, Boss?!"
+    },
+    {
+     "speaker": "Payne",
+     "text": "Heh heh heh. I hope you didn't bluff your way into a corner."
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "(Think, Phoenix, think! There must be a way through this! I have to dig my way to the truth somehow! Who could have written that message in blood?)"
+    },
+    {
+     "choices": [
+      {
+       "label": "The culprit",
+       "dialogue": [
+        {
+         "speaker": "Phoenix",
+         "text": "(If Apollo didn't leave that bloody writing...)"
+        },
+        {
+         "speaker": "Athena",
+         "text": "Maybe it was Apollo's attacker who wrote it, and made it look like Apollo did it?"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "(That seems like the most reasonable explanation...)"
+        },
+        {
+         "speaker": "Athena",
+         "text": "But wait a minute! I just realized something, Boss."
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "What is it?"
+        },
+        {
+         "speaker": "Athena",
+         "text": "Look at the amount of blood in the photo. It doesn't look like Apollo bled very much... I wonder if it's possible to write out \"WOODS\" with just this much?"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "Hey, you're right! Good thing Apollo didn't lose that much blood. That might be a factor in why he survived the assault."
+        },
+        {
+         "speaker": "Athena",
+         "text": "And since there was so little blood, that pretty much rules out his attacker, huh?"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "I guess so. But if it wasn't his attacker, then who else could it have been?"
+        },
+        {
+         "note": "Leads back to: \"Who could have written that message in blood?\""
+        }
+       ]
+      },
+      {
+       "label": "Apollo",
+       "dialogue": [
+        {
+         "speaker": "Phoenix",
+         "text": "The person who wrote the bloody message... was none other than Mr. Justice!"
+        },
+        {
+         "speaker": "Judge",
+         "text": "Pardon me?"
+        },
+        {
+         "speaker": "Payne",
+         "text": "What?"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "...Huh?"
+        },
+        {
+         "speaker": "Athena",
+         "text": "M-Mr. Wright! Didn't you just finish saying that it COULDN'T have been Apollo?! And don't try to blame it on \"old age\"!"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "Oh, yeah... (I did just say that, didn't I?)"
+        },
+        {
+         "speaker": "Payne",
+         "text": "Not only does your head resemble a bird, but it seems that you have a bird brain as well."
+        },
+        {
+         "speaker": "Judge",
+         "text": "Mr. Wright, please try to think before you speak."
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "Ugh... (I'd better give that another try.)"
+        },
+        {
+         "note": "Leads back to: \"Who could have written that message in blood?\""
+        }
+       ]
+      },
+      {
+       "label": "Someone else",
+       "dialogue": [
+        {
+         "note": "Leads to: \"If it wasn't Apollo, who could have left the bloody message?\""
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "(If it wasn't Apollo, who could have left the bloody message?)"
+    },
+    {
+     "choices": [
+      {
+       "label": "Present Candice Arme profile",
+       "dialogue": [
+        {
+         "speaker": "Phoenix",
+         "text": "Take that!"
+        },
+        {
+         "note": "Leads to: \"To be honest, I don't have any real proof of this...\""
+        }
+       ]
+      },
+      {
+       "label": "Present anyone else",
+       "dialogue": [
+        {
+         "speaker": "Phoenix",
+         "text": "Take that!"
+        },
+        {
+         "speaker": "Judge",
+         "text": "This person left the bloody writing?! And what do you case this claim on?"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "Uh, do I reeeally need to base my claim on something?"
+        },
+        {
+         "speaker": "Athena",
+         "text": "Boss!"
+        },
+        {
+         "speaker": "Judge",
+         "text": "Of course you do. Don't tell me you don't have anything at all to back up your assertion?"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "Uh... Nothing in particular, really..."
+        },
+        {
+         "speaker": "Judge",
+         "text": "That won't do, Mr. Wright. But a penalty will make up for your deficiency very nicely."
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "Urk!"
+        },
+        {
+         "speaker": "Athena",
+         "text": "So it wasn't Apollo or his attacker... When you think about who was at the crime scene... ...there's only one other person who it could really be."
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "Oh yeah! Wasn't there another person who shed blood at the crime scene?"
+        },
+        {
+         "note": "Leads back to: \"If it wasn't Apollo, who could have left the bloody message?\""
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "(To be honest, I don't actually have any real proof of this... But I've come this far. There's no turning back now!) Besides Apollo, there was one more person who shed blood at this crime scene."
+    },
+    {
+     "speaker": "Judge",
+     "text": "A person who shed blood...? You don't mean...?!"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "Oh, but I do. I believe it was Candice Arme who left behind this message in blood."
+    },
+    {
+     "speaker": "Judge",
+     "text": "WHAAAT?!"
+    },
+    {
+     "speaker": "Athena",
+     "text": "What?! Detective Arme?! Are you sure you know what you're doing here?!"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "Um, not really?"
+    },
+    {
+     "speaker": "Payne",
+     "text": "Objection!"
+    },
+    {
+     "speaker": "Payne",
+     "text": "What kind of ridiculous assertion is that?! If you had said the attacker left the message to throw people off, it might've made sense."
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "At first glance, that would seem to be the most reasonable explanation. However... ...Apollo didn't shed enough blood to write such an extensive message."
+    },
+    {
+     "speaker": "Payne",
+     "text": "Uh-oh...!"
+    },
+    {
+     "speaker": "Judge",
+     "text": "Ah, I see. Even the photo makes it clear there wasn't enough blood to write all those letters. And Mr. Justice did survive. I suppose he didn't bleed very extensively, in that case."
+    },
+    {
+     "speaker": "Payne",
+     "text": "But why would Detective Arme write the defendant's name? There is no connection between the two whatsoever!"
+    }
+   ],
+   "oracle_actions": 2
+  },
+  {
+   "id": "dd-01-03",
+   "number": 3,
+   "title": "After the Explosion",
+   "witnesses": [
+    "Tonate"
+   ],
+   "in_benchmark": false,
+   "modes": [],
+   "gimmicks": [
+    "3d_object_answer",
+    "image_answer"
+   ],
+   "solution_kinds": [
+    "present"
+   ],
+   "solutions": [
+    {
+     "action": "present",
+     "statement": 4,
+     "item": "Arme's Autopsy Report"
+    }
+   ],
+   "has_hidden_statements": false,
+   "attorney": "Phoenix",
+   "court_record": [
+    {
+     "kind": "evidence",
+     "name": "Arme's Autopsy Report",
+     "display_name": "Arme's Autopsy Report",
+     "description": "Cause of death: Trauma to back of head caused by impact with a flat object. Time of death: Between 8 and 11 AM.",
+     "version": 0,
+     "images": [
+      {
+       "file": "Dead Arme 2.png",
+       "name": "Arme's Autopsy Report",
+       "path": "data/images/Dead_Arme_2-91540dfe.png",
+       "kind": "photo",
+       "description": "A color photograph with a white border, on a black background, showing a woman with short dark bobbed hair and a ring-shaped earring, slumped sitting against broken rock and rubble on the left, with her eyes closed and head bowed toward the right. Blood runs from the back of her head through her hair and down her neck. She wears a dark gray suit jacket, a white collared button-up shirt with a red bloodstain on the left side of the chest, and a black belt. Her right arm stretches out to the right, resting on a pinkish-gray tiled floor, where her hand lies loosely curled beside a crack in the floor. Behind her, the floor has a cross of raised metal strips, with small rock fragments scattered on it, and large boulders at the upper right. No text.",
+       "lyrics": false
+      }
+     ],
+     "icon": "data/images/Autopsy_Report_DD-c4ffc794.png",
+     "tags": [
+      "3d_object",
+      "image"
+     ]
+    },
+    {
+     "kind": "evidence",
+     "name": "HH-3000 Bomb",
+     "display_name": "HH-3000 Bomb",
+     "description": "It was hidden inside a stuffed animal and can be detonated remotely.",
+     "version": 1,
+     "images": [
+      {
+       "file": "Phony Phanty.png",
+       "name": "Stuffed Animal Bomb",
+       "path": "data/images/Phony_Phanty-4279fc6d.png",
+       "kind": "object",
+       "description": "A red stitched plush toy shaped like an elephant with small gray horns, angry yellow eyes, a curled trunk wrapped around a large paintbrush with a black-and-white tip, and a black vest with a big zipper down its front. It holds a small white sign reading \"Guilty!\" and has a tufted tail at the lower left.",
+       "lyrics": false
+      }
+     ],
+     "icon": "data/images/Phony_Phanty-4279fc6d.png",
+     "tags": [
+      "3d_object"
+     ]
+    },
+    {
+     "kind": "evidence",
+     "name": "Phony Phanty Tail",
+     "display_name": "Phony Phanty Tail",
+     "description": "A piece of the stuffed animal that the bomb was inserted into. The defendant's fingerprints were found on it.",
+     "version": 0,
+     "images": [
+      {
+       "file": "Enzai-kun plushie's tail.PNG",
+       "name": "Phony Phanty Tail",
+       "path": "data/images/Enzai-kun_plushie_s_tail-95bece57.png",
+       "kind": "object",
+       "description": "A plush tail with a long curving black stem ending in a large teardrop-shaped tan/gold tuft. The other end is torn, with white stuffing poking out and a loose black thread dangling.",
+       "lyrics": false
+      }
+     ],
+     "icon": "data/images/Enzai-kun_plushie_s_tail-95bece57.png",
+     "tags": [
+      "3d_object"
+     ]
+    },
+    {
+     "kind": "evidence",
+     "name": "Bomb Transport Case",
+     "display_name": "Bomb Transport Case",
+     "description": "The case Tonate and Detective Arme transported the bomb in. Tonate has the key.",
+     "version": 0,
+     "images": [
+      {
+       "file": "Aa51box.png",
+       "name": "Bomb Transport Case",
+       "path": "data/images/Aa51box-7635c9fd.png",
+       "kind": "object",
+       "description": "A large metallic silver rectangular case on small wheels, with yellow-and-black hazard stripes across the lid, a handle and latch panel on the front end, and clasps on the sides. The side is stenciled \"L1001 5R\".",
+       "lyrics": false
+      }
+     ],
+     "icon": "data/images/Aa51box-7635c9fd.png",
+     "tags": [
+      "3d_object"
+     ]
+    },
+    {
+     "kind": "evidence",
+     "name": "Missing Remote Switch",
+     "display_name": "Missing Remote Switch",
+     "description": "A switch that starts the time bomb's countdown. It was stolen just before the blast and is now missing.",
+     "version": 0,
+     "images": [
+      {
+       "file": "Aa51remote.png",
+       "name": "Missing Remote Switch",
+       "path": "data/images/Aa51remote-61a779b7.png",
+       "kind": "object",
+       "description": "A silver metal remote control box with a long black antenna, black-and-yellow hazard stripes on its side, a large red button in the center, small red and green indicator lights, a small knob labeled with tiny unreadable text, two small square buttons and a speaker grille.",
+       "lyrics": false
+      }
+     ],
+     "icon": "data/images/Aa51remote-61a779b7.png",
+     "tags": [
+      "3d_object"
+     ]
+    },
+    {
+     "kind": "evidence",
+     "name": "Courtroom No. 4 Diagram",
+     "display_name": "Courtroom No. 4 Diagram",
+     "description": "A diagram of the courtroom as it was when Apollo was discovered after the assault.",
+     "version": 0,
+     "images": [
+      {
+       "file": "Aa51map.png",
+       "name": "Courtroom No. 4 Diagram",
+       "path": "data/images/Aa51map-cdcb6554.png",
+       "kind": "diagram",
+       "description": "A simple sketch on a curled white sheet: a wall with a large irregular hole broken through it, with jagged rubble chunks and cracks around the edges. At upper center a padlock icon labeled \"CASE\" hangs within the hole; a stick figure stands to its lower right with an arm raised, next to the handwritten word \"Woods\". Below, a floor line runs across, with a ladder or stairs descending from the floor at center into a lower brown area.",
+       "lyrics": false
+      }
+     ],
+     "icon": "data/images/Aa51map-cdcb6554.png",
+     "tags": [
+      "image"
+     ]
+    },
+    {
+     "kind": "evidence",
+     "name": "Apollo's Assault Photo",
+     "display_name": "Apollo's Assault Photo",
+     "description": "Apollo is shown collapsed on the floor. The bloody writing is also visible.",
+     "version": 1,
+     "images": [
+      {
+       "file": "Apollo's Assault Photo 1.png",
+       "name": "Apollo's Assault Photo",
+       "path": "data/images/Apollo_s_Assault_Photo_1-45ea46b2.png",
+       "kind": "photo",
+       "description": "A photograph of a young man with brown spiky hair, face down on a light floor, wearing a navy jacket with white chevrons and red-and-white patches over a white shirt, with a bandage around his head. His right arm, wrapped in a bandage with a red-stained fingertip, stretches toward the upper right where \"WooDS\" is written in red on the floor. A large rock with a red stain lies near his head at upper left, and diagonal dark lines run across the floor.",
+       "lyrics": false
+      }
+     ],
+     "icon": "data/images/Apollo_s_Assault_Photo_1-45ea46b2.png",
+     "tags": [
+      "image"
+     ]
+    },
+    {
+     "kind": "evidence",
+     "name": "Courtroom Bombing Photo",
+     "display_name": "Courtroom Bombing Photo",
+     "description": "Crime scene photo of the aftermath of the Courtroom No. 4 bombing and the victim.",
+     "version": 0,
+     "images": [
+      {
+       "file": "Dead Arme.png",
+       "name": "Courtroom Bombing Photo",
+       "path": "data/images/Dead_Arme-89841309.png",
+       "kind": "photo",
+       "description": "A white-bordered photo, framed by black, of a woman with short black bobbed hair slumped sitting on a tiled floor amid broken concrete rubble in a dark, smoky space. She wears a black suit jacket, grey shirt, black belt and black trousers, legs extended to the right, head drooped forward with eyes closed. Bright red blood covers the back of her head and runs down the right side of her neck, with a small blood stain on the shirt front; she wears a ring-shaped earring. At upper left behind her, a large tilted concrete slab with protruding rebar has a red bloodstain on its upper corner. More concrete chunks lie at left, and broken blocks sit on the cracked floor at right.",
+       "lyrics": false
+      }
+     ],
+     "icon": "data/images/Courtroom_Bombing_Photo-40dcbd5e.png",
+     "tags": [
+      "image"
+     ]
+    },
+    {
+     "kind": "profile",
+     "name": "Apollo Justice",
+     "display_name": "Apollo Justice",
+     "description": "Another lawyer at the office. He's passionate about the law, and hates anything that's not fair or just.",
+     "age": "23",
+     "later": [
+      {
+       "name": "Apollo Justice",
+       "description": "Assaulted during the trial yesterday. Thankfully, he's going to be okay, but he's still at the hospital undergoing treatment."
+      }
+     ],
+     "version": 0,
+     "images": [
+      {
+       "file": "Apollo Justice AJ Trilogy DD Bandaged With Jacket Mugshot.png",
+       "name": "Apollo Justice",
+       "path": "data/images/Apollo_Justice_AJ_Trilogy_DD_Bandaged_With_Jacket_Mugshot-1cac3755.png",
+       "kind": "person",
+       "description": "Portrait of a young man with brown hair swept up into two spiky points at the front, a white bandage wrapped diagonally across his forehead covering his right eye, brown left eye, and a slight smile. He wears a white collared shirt, a teal tie, a red vest and a blue-purple jacket with white trim; gray background.",
+       "lyrics": false
+      }
+     ],
+     "icon": "data/images/Apollo_Justice_AJ_Trilogy_DD_Bandaged_With_Jacket_Mugshot-1cac3755.png"
+    },
+    {
+     "kind": "profile",
+     "name": "Juniper Woods",
+     "display_name": "Juniper Woods",
+     "description": "Our client in this case. We've been friends since childhood. A sweet girl who loves nature.",
+     "age": "18",
+     "later": [
+      {
+       "name": "Juniper Woods",
+       "description": "The defendant in this case. She's accused of the courtroom bombing and the assault on Apollo."
+      }
+     ],
+     "version": 0,
+     "images": [
+      {
+       "file": "Juniper Woods mugshot.PNG",
+       "name": "Juniper Woods",
+       "path": "data/images/Juniper_Woods_mugshot-6a8332ae.png",
+       "kind": "person",
+       "description": "A young woman with black hair in two low pigtails, brown eyes, rosy cheeks and a nervous, slightly worried smile, wearing a cream-colored hood or collar, against a beige background.",
+       "lyrics": false
+      }
+     ],
+     "icon": "data/images/Juniper_Woods_mugshot-6a8332ae.png"
+    },
+    {
+     "kind": "profile",
+     "name": "Candice Arme",
+     "display_name": "Candice Arme",
+     "description": "The victim in this case. A detective who was heading up the investigation into a bombing incident.",
+     "age": "27",
+     "version": 0,
+     "images": [
+      {
+       "file": "Hozumi Kaku mugshot.png",
+       "name": "Candice Arme",
+       "path": "data/images/Hozumi_Kaku_mugshot-9a5ad699.png",
+       "kind": "person",
+       "description": "Portrait of a woman with a black bob haircut and straight bangs, a stern, neutral expression, and a small mole on her left cheek. She has silver hoop earrings and wears a white collar under a dark jacket.",
+       "lyrics": false
+      }
+     ],
+     "icon": "data/images/Hozumi_Kaku_mugshot-9a5ad699.png"
+    },
+    {
+     "kind": "profile",
+     "name": "Athena Cykes",
+     "display_name": "Athena Cykes",
+     "description": "A young, rookie lawyer at our agency. She's also our client's friend.",
+     "age": "18",
+     "version": 0,
+     "images": [
+      {
+       "file": "Athena Cykes AJ Trilogy DD Mugshot.png",
+       "name": "Athena Cykes",
+       "path": "data/images/Athena_Cykes_AJ_Trilogy_DD_Mugshot-fc61cf27.png",
+       "kind": "person",
+       "description": "A young woman with long orange hair tied in a high side ponytail with a large blue ribbon and a blue headband, a yellow zigzag highlight in her bangs, blue eyes, and a yellow round earring on her right ear. She smiles slightly and wears a yellow top with a thin necklace.",
+       "lyrics": false
+      }
+     ],
+     "icon": "data/images/Athena_Cykes_AJ_Trilogy_DD_Mugshot-fc61cf27.png"
+    },
+    {
+     "kind": "profile",
+     "name": "Gaspen Payne",
+     "display_name": "Gaspen Payne",
+     "description": "The prosecuting attorney. He just seems to exude unpleasantness...",
+     "age": "55",
+     "later": [
+      {
+       "name": "Gaspen Payne",
+       "description": "The prosecuting attorney. The younger brother of another prosecutor I know. This one lacks presence, too..."
+      }
+     ],
+     "version": 0,
+     "images": [
+      {
+       "file": "GaspenMugshot.png",
+       "name": "Gaspen Payne",
+       "path": "data/images/GaspenMugshot-11e82dd0.png",
+       "kind": "person",
+       "description": "A middle-aged man with black hair combed in a long sweep over one side, dark sunglasses with gold frames, a lined face and a smug closed-mouth smile, wearing a black suit jacket over a white shirt.",
+       "lyrics": false
+      }
+     ],
+     "icon": "data/images/GaspenMugshot-11e82dd0.png"
+    },
+    {
+     "kind": "profile",
+     "name": "Ted Tonate",
+     "display_name": "Ted Tonate",
+     "description": "A police bomb specialist. He was in charge of handling the bomb that exploded in the courtroom.",
+     "age": "42",
+     "version": 0,
+     "images": [
+      {
+       "file": "Ted Tonate mugshot.png",
+       "name": "Ted Tonate",
+       "path": "data/images/Ted_Tonate_mugshot-34c75f3a.png",
+       "kind": "person",
+       "description": "A man with a stern, flat expression wearing a dark navy helmet with a clear visor raised and goggles with one blue lens and one red lens, a chin strap, and a blue shirt.",
+       "lyrics": false
+      }
+     ],
+     "icon": "data/images/Ted_Tonate_mugshot-34c75f3a.png"
+    }
+   ],
+   "testimony": [
+    {
+     "speaker": "Tonate",
+     "text": "I ADMIT I WAS THE FIRST ONE ON THE SCENE AFTER THE EXPLOSION."
+    },
+    {
+     "speaker": "Tonate",
+     "text": "BUT THERE WAS NO BLOODY WRITING THERE AT THE TIME."
+    },
+    {
+     "speaker": "Tonate",
+     "text": "ANYWAY, THERE IS NO WAY DETECTIVE ARME COULD HAVE WRITTEN IT."
+    },
+    {
+     "speaker": "Tonate",
+     "text": "SHE HAD STRUCK HER HEAD ON RUBBLE AND DIED NEAR THE COURTROOM ENTRANCE."
+    },
+    {
+     "speaker": "Tonate",
+     "text": "SHE WAS TOO FAR AWAY FROM WHERE THE BLOODY MESSAGE WAS FOUND."
+    }
+   ],
+   "statements": [
+    {
+     "index": 1,
+     "speaker": "Tonate",
+     "text": "I ADMIT I WAS THE FIRST ONE ON THE SCENE AFTER THE EXPLOSION.",
+     "press": [
+      {
+       "label": "Press",
+       "dialogue": [
+        {
+         "speaker": "Phoenix",
+         "text": "Hold it!"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "Why were you the first person on the scene?"
+        },
+        {
+         "speaker": "Tonate",
+         "text": "TO SECURE THE AREA. IT IS REGULATION FOR A BOMB DISPOSAL SPECIALIST TO ENTER FIRST."
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "In other words, you had the opportunity to alter the bloody writing then, didn't you?"
+        },
+        {
+         "speaker": "Tonate",
+         "text": "WELL..."
+        },
+        {
+         "speaker": "Payne",
+         "text": "Objection!"
+        },
+        {
+         "speaker": "Payne",
+         "text": "Mr. Wright, please don't interrupt. Mr. Tonate is about to give testimony that will show just how wrong your reasoning is."
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "(Darn. I think he was about to say something interesting, too.)"
+        },
+        {
+         "speaker": "Tonate",
+         "text": "WHEN I WENT IN AND SAW THE AFTERMATH... WELL, IT WAS QUITE THE DISASTER..."
+        }
+       ],
+       "solves": false
+      }
+     ],
+     "present": [],
+     "other": []
+    },
+    {
+     "index": 2,
+     "speaker": "Tonate",
+     "text": "BUT THERE WAS NO BLOODY WRITING THERE AT THAT TIME.",
+     "press": [
+      {
+       "label": "Press",
+       "dialogue": [
+        {
+         "speaker": "Phoenix",
+         "text": "Hold it!"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "You were able to tell this even with those goggles on?"
+        },
+        {
+         "speaker": "Tonate",
+         "text": "WITH THESE GOGGLES, THERE IS NO WAY I COULD HAVE MISSED SOMETHING LIKE THAT. I CAN SEE QUITE WELL WITH THEM. IN FACT, I CAN SEE EVERY HAIR ON YOUR SPIKY HEAD. OH, YOU HAVE A FEW GRAYS, MR. WRIGHT."
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "What?!"
+        },
+        {
+         "speaker": "Athena",
+         "text": "Poor Mr. Wright. You're always working so hard, keeping our office together..."
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "(Wait a minute! I don't have any gray hairs!)"
+        },
+        {
+         "speaker": "Tonate",
+         "text": "JUST KIDDING."
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "Objection!"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "I-I object to the witness's attempt to prematurely give me gray hair!"
+        },
+        {
+         "speaker": "Judge",
+         "text": "Mr. Tonate, this court frowns upon untoward comments on a person's hair, or lack thereof!"
+        },
+        {
+         "speaker": "Athena",
+         "text": "I'm sensing a great sorrow coming from the judge..."
+        },
+        {
+         "speaker": "Tonate",
+         "text": "MY APOLOGIES, YOUR HONOR. MAY I PLEASE CONTINUE MY TESTIMONY?"
+        }
+       ],
+       "solves": false
+      }
+     ],
+     "present": [],
+     "other": []
+    },
+    {
+     "index": 3,
+     "speaker": "Tonate",
+     "text": "ANYWAY, THERE IS NO WAY DETECTIVE ARME COULD HAVE WRITTEN IT.",
+     "press": [
+      {
+       "label": "Press",
+       "dialogue": [
+        {
+         "speaker": "Phoenix",
+         "text": "Hold it!"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "If she didn't write it, then who do you propose did?!"
+        },
+        {
+         "speaker": "Tonate",
+         "text": "MR. JUSTICE, OF COURSE. JUST BEFORE DYING, HE WROTE THE NAME OF HIS ATTACKER, JUNIPER WOODS."
+        },
+        {
+         "speaker": "Payne",
+         "text": "A final message from your poor subordinate."
+        },
+        {
+         "speaker": "Judge",
+         "text": "Poor Mr. Justice. I'm starting to get all misty-eyed..."
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "(Uh, Apollo is not dead, folks.)"
+        },
+        {
+         "speaker": "Athena",
+         "text": "So, how can you be so sure it WASN'T Detective Arme who wrote the message."
+        },
+        {
+         "speaker": "Tonate",
+         "text": "IT IS VERY SIMPLE."
+        }
+       ],
+       "solves": false
+      }
+     ],
+     "present": [],
+     "other": []
+    },
+    {
+     "index": 4,
+     "speaker": "Tonate",
+     "text": "SHE HAD STRUCK HER HEAD ON RUBBLE AND DIED NEAR THE COURTROOM ENTRANCE.",
+     "press": [
+      {
+       "label": "Press",
+       "dialogue": [
+        {
+         "speaker": "Phoenix",
+         "text": "Hold it!"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "Do you imagine she was thrown back by the force of the blast?"
+        },
+        {
+         "speaker": "Tonate",
+         "text": "A BOMB CAN INFLICT DAMAGE NOT ONLY FROM THE EXPLOSION ITSELF... BUT ALSO SUBSTANTIAL SECONDARY DAMAGE FROM THE BLAST WIND."
+        },
+        {
+         "speaker": "Payne",
+         "text": "Detective Arme unfortunately hit her head on some rubble. It's stated in her autopsy report as well. \"Cause of death: Trauma to back of head.\""
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "(Ah, the autopsy report. I'd better take another look at that.)"
+        },
+        {
+         "speaker": "Tonate",
+         "text": "NOW DO YOU SEE? DETECTIVE ARME COULD NOT HAVE WRITTEN THAT MESSAGE. THE REASON FOR THAT BEING..."
+        }
+       ],
+       "solves": false
+      }
+     ],
+     "present": [
+      {
+       "label": "Present Arme's Autopsy Report",
+       "dialogue": [
+        {
+         "speaker": "Phoenix",
+         "text": "Objection!"
+        },
+        {
+         "note": "Leads to: \"You are a terrible liar, Mr. Tonate.\"",
+         "action": {
+          "type": "solve",
+          "target": "You are a terrible liar, Mr. Tonate."
+         }
+        }
+       ],
+       "correct": true,
+       "progress": false,
+       "items": [
+        "Arme's Autopsy Report"
+       ]
+      }
+     ],
+     "other": []
+    },
+    {
+     "index": 5,
+     "speaker": "Tonate",
+     "text": "SHE WAS TOO FAR AWAY FROM WHERE THE BLOODY MESSAGE WAS FOUND.",
+     "press": [
+      {
+       "label": "Press",
+       "dialogue": [
+        {
+         "speaker": "Phoenix",
+         "text": "Hold it!"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "Isn't it possible she could have crawled to the area of the bloody message?"
+        },
+        {
+         "speaker": "Tonate",
+         "text": "IF THAT WERE TRUE, THEN HOW DID SHE RETURN TO THE SPOT NEAR THE ENTRANCE?"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "Maybe she crawled back after writing it...?"
+        },
+        {
+         "speaker": "Tonate",
+         "text": "HMPH."
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "(Hey, did this guy just \"Hmph\" me?!)"
+        },
+        {
+         "speaker": "Payne",
+         "text": "Would you like to get down on the floor and give us a demonstration of your theory?"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "Huh? N-No, thank you...!"
+        }
+       ],
+       "solves": false
+      }
+     ],
+     "present": [],
+     "other": []
+    }
+   ],
+   "lead_in": [
+    {
+     "speaker": "Phoenix",
+     "text": "So you're saying that the victim's body was nowhere near where the writing was?"
+    },
+    {
+     "speaker": "Tonate",
+     "text": "PRECISELY. IT IS AS PLAIN AS DAY THAT SHE COULD NOT HAVE WRITTEN IT."
+    },
+    {
+     "speaker": "Payne",
+     "text": "It's true that the body was discovered near the entrance to the courtroom. Please have a look at this crime scene photo. As you can see, there is blood on the rubble near the victim's body. She must've died after hitting her head there."
+    },
+    {
+     "note": "Courtroom Bombing Photo added to the Court Record."
+    },
+    {
+     "speaker": "Judge",
+     "text": "Hmm... I see. All right, then, Mr. Wright. You may cross-examine the witness."
+    },
+    {
+     "speaker": "Tonate",
+     "text": "DO YOU HAVE WHAT IT TAKES TO TAKE MY INFALLIABLE TESTIMONY APART?"
+    }
+   ],
+   "pre_testimony": [
+    {
+     "speaker": "Tonate",
+     "text": "............"
+    },
+    {
+     "speaker": "Judge",
+     "text": "Mr. Tonate, I'm afraid we have a few more questions for you."
+    },
+    {
+     "speaker": "Tonate",
+     "text": "I UNDERSTAND THE SITUATION, YOUR HONOR. I WAS KEEPING A CLOSE EYE ON THE PROCEEDINGS FROM THE GALLERY. THE ALLEGATIONS ARE ALL LAUGHABLE."
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "Objection!"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "I wouldn't be laughing if I were you, Mr. Tonate. The message in blood matches your ID number! The same ID number that is there on that bomb transport case!"
+    },
+    {
+     "speaker": "Tonate",
+     "text": "SUCH A FARFETCHED THEORY! NO BETTER THAN A TANGLED BALL OF WIRES. I'll have them untangled for you in no time at all!"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "You were the first person on the scene after Detective Arme left her message in blood. You were the only one who could've hidden the writing, and then used it again later!"
+    },
+    {
+     "speaker": "Tonate",
+     "text": "I SEE x2. BUT THEN, LET ME ASK YOU: DO YOU HAVE ANY PROOF THAT DETECTIVE ARME WROTE THAT MESSAGE?"
+    },
+    {
+     "speaker": "Judge",
+     "text": "That's a very good question. Well, do you, Mr. Wright?"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "(The best way to prove that Detective Arme wrote that message is to...)"
+    },
+    {
+     "choices": [
+      {
+       "label": "Analyze the handwriting",
+       "dialogue": [
+        {
+         "speaker": "Phoenix",
+         "text": "Your Honor, I request a handwriting analysis be performed on the bloody writing."
+        },
+        {
+         "speaker": "Judge",
+         "text": "A handwriting analysis...?"
+        },
+        {
+         "speaker": "Payne",
+         "text": "I'm sorry, but that's just not possible."
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "Huh?"
+        },
+        {
+         "speaker": "Payne",
+         "text": "Unlike writing done with a pen, for example, a message written with a finger... ...is difficult to properly analyze for unique characteristics. And with such a small sample, it would be even more difficult to analyze."
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "Argh... (There's gotta be another way.)"
+        },
+        {
+         "note": "Leads back to: \"The best way to prove that Detective Arme wrote that message is to...\""
+        }
+       ]
+      },
+      {
+       "label": "Analyze the DNA",
+       "dialogue": [
+        {
+         "note": "Leads to: \"Your Honor, I request that a DNA test be performed on the blood itself.\""
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "Your Honor, I request that a DNA test be performed on the blood itself. Once we know whose it is, it will be obvious as to who wrote the message!"
+    },
+    {
+     "speaker": "Tonate",
+     "text": "............"
+    },
+    {
+     "speaker": "Judge",
+     "text": "Very well. Bailiff! Please put in a request for a DNA test with the forensics team!"
+    },
+    {
+     "speaker": "Bailiff",
+     "text": "Yes, Your Honor!"
+    },
+    {
+     "speaker": "Judge",
+     "text": "It will be some time before we have the results of the analysis. Until then, let's hear more from the witness."
+    },
+    {
+     "speaker": "Tonate",
+     "text": "I WOULD LIKE NOTHING MORE, YOUR HONOR. I WANT THE COURT TO HEAR HOW RIDICULOUS THE DEFENSE'S THEORY IS."
+    }
+   ],
+   "resolution": [
+    {
+     "speaker": "Phoenix",
+     "text": "You are a terrible liar, Mr. Tonate."
+    },
+    {
+     "speaker": "Tonate",
+     "text": "............???"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "Take a look at this autopsy -- specifically, the part about Detective Arme's head injury. \"Cause of death: Trauma to back of head caused by impact with a flat object.\""
+    },
+    {
+     "speaker": "Tonate",
+     "text": "YES? WHAT ABOUT IT?"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "Now take a good look at the bloody piece of rubble. It's sharp and pointed!"
+    },
+    {
+     "speaker": "Tonate",
+     "text": "ND$OIJH AJ9LS WO&J09 BDSK ^(*&!"
+    },
+    {
+     "speaker": "Athena",
+     "text": "H-Hey, you're right, Boss! It IS pointy! Just like your hair!"
+    },
+    {
+     "speaker": "Judge",
+     "text": "Th-That is odd, isn't it? What could be the meaning of this contradiction?"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "I believe it means the victim did not hit her head on this piece of rubble. The bloodstain you see is just another fabrication. Its purpose is to mislead us into thinking the victim died near the courtroom entrance!"
+    },
+    {
+     "speaker": "Payne",
+     "text": "A-Are you claiming the culprit moved the victim's body?"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "That's exactly what I'm claiming. The victim hit her head at some location. Most likely on the floor, or some other flat surface. And this location was somewhere near where the bloody writing was found."
+    },
+    {
+     "speaker": "Athena",
+     "text": "In that case, she definitely could have written the message!"
+    },
+    {
+     "speaker": "Bailiff",
+     "text": "Your Honor! I have the results of the bloodstain analysis!"
+    },
+    {
+     "speaker": "Judge",
+     "text": "Ah, very good timing. Let's take a look. Hmm... According to this report, the message was written in Detective Arme's blood. And, as the defense claims, only the parts of the message that were added afterwards... ...were written in Mr. Justice's blood. It would appear that the defense's assertion is correct after all."
+    },
+    {
+     "note": "Bloody Writing Analysis added to the Court Record."
+    },
+    {
+     "speaker": "Athena",
+     "text": "Yes! You did it! You were right, Boss!"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "Now I have to drive it home. (I'll have to take a good look at the bloody writing analysis later.)"
+    },
+    {
+     "speaker": "Tonate",
+     "text": "NNNNNNGGGGgGHhHhhH!!11!1"
+    },
+    {
+     "speaker": "Judge",
+     "text": "Mr. Tonate, it is now apparent that you have told several lies to this court. I hope you have some sort of explanation for yourself."
+    },
+    {
+     "speaker": "Tonate",
+     "text": "............ FINE. I WILL CONFESS."
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "(You will? ... But then, why are you so calm?)"
+    },
+    {
+     "speaker": "Tonate",
+     "text": "THIS TIME, I WILL TELL THE TRUTH."
+    }
+   ]
+  },
+  {
+   "id": "dd-01-04",
+   "number": 4,
+   "title": "The Truth",
+   "witnesses": [
+    "Tonate"
+   ],
+   "in_benchmark": true,
+   "modes": [
+    "multimodal"
+   ],
+   "gimmicks": [
+    "image_answer"
+   ],
+   "solution_kinds": [
+    "present"
+   ],
+   "solutions": [
+    {
+     "action": "present",
+     "statement": 2,
+     "item": "Apollo's Assault Photo"
+    },
+    {
+     "action": "present",
+     "statement": 2,
+     "item": "Bloody Writing Analysis"
+    }
+   ],
+   "has_hidden_statements": false,
+   "attorney": "Phoenix",
+   "court_record": [
+    {
+     "kind": "evidence",
+     "name": "Arme's Autopsy Report",
+     "display_name": "Arme's Autopsy Report",
+     "description": "Cause of death: Trauma to back of head caused by impact with a flat object. Time of death: Between 8 and 11 AM.",
+     "version": 0,
+     "images": [
+      {
+       "file": "Dead Arme 2.png",
+       "name": "Arme's Autopsy Report",
+       "path": "data/images/Dead_Arme_2-91540dfe.png",
+       "kind": "photo",
+       "description": "A color photograph with a white border, on a black background, showing a woman with short dark bobbed hair and a ring-shaped earring, slumped sitting against broken rock and rubble on the left, with her eyes closed and head bowed toward the right. Blood runs from the back of her head through her hair and down her neck. She wears a dark gray suit jacket, a white collared button-up shirt with a red bloodstain on the left side of the chest, and a black belt. Her right arm stretches out to the right, resting on a pinkish-gray tiled floor, where her hand lies loosely curled beside a crack in the floor. Behind her, the floor has a cross of raised metal strips, with small rock fragments scattered on it, and large boulders at the upper right. No text.",
+       "lyrics": false
+      }
+     ],
+     "icon": "data/images/Autopsy_Report_DD-c4ffc794.png",
+     "tags": [
+      "3d_object",
+      "image"
+     ]
+    },
+    {
+     "kind": "evidence",
+     "name": "HH-3000 Bomb",
+     "display_name": "HH-3000 Bomb",
+     "description": "It was hidden inside a stuffed animal and can be detonated remotely.",
+     "version": 1,
+     "images": [
+      {
+       "file": "Phony Phanty.png",
+       "name": "Stuffed Animal Bomb",
+       "path": "data/images/Phony_Phanty-4279fc6d.png",
+       "kind": "object",
+       "description": "A red stitched plush toy shaped like an elephant with small gray horns, angry yellow eyes, a curled trunk wrapped around a large paintbrush with a black-and-white tip, and a black vest with a big zipper down its front. It holds a small white sign reading \"Guilty!\" and has a tufted tail at the lower left.",
+       "lyrics": false
+      }
+     ],
+     "icon": "data/images/Phony_Phanty-4279fc6d.png",
+     "tags": [
+      "3d_object"
+     ]
+    },
+    {
+     "kind": "evidence",
+     "name": "Phony Phanty Tail",
+     "display_name": "Phony Phanty Tail",
+     "description": "A piece of the stuffed animal that the bomb was inserted into. The defendant's fingerprints were found on it.",
+     "version": 0,
+     "images": [
+      {
+       "file": "Enzai-kun plushie's tail.PNG",
+       "name": "Phony Phanty Tail",
+       "path": "data/images/Enzai-kun_plushie_s_tail-95bece57.png",
+       "kind": "object",
+       "description": "A plush tail with a long curving black stem ending in a large teardrop-shaped tan/gold tuft. The other end is torn, with white stuffing poking out and a loose black thread dangling.",
+       "lyrics": false
+      }
+     ],
+     "icon": "data/images/Enzai-kun_plushie_s_tail-95bece57.png",
+     "tags": [
+      "3d_object"
+     ]
+    },
+    {
+     "kind": "evidence",
+     "name": "Bomb Transport Case",
+     "display_name": "Bomb Transport Case",
+     "description": "The case Tonate and Detective Arme transported the bomb in. Tonate has the key.",
+     "version": 0,
+     "images": [
+      {
+       "file": "Aa51box.png",
+       "name": "Bomb Transport Case",
+       "path": "data/images/Aa51box-7635c9fd.png",
+       "kind": "object",
+       "description": "A large metallic silver rectangular case on small wheels, with yellow-and-black hazard stripes across the lid, a handle and latch panel on the front end, and clasps on the sides. The side is stenciled \"L1001 5R\".",
+       "lyrics": false
+      }
+     ],
+     "icon": "data/images/Aa51box-7635c9fd.png",
+     "tags": [
+      "3d_object"
+     ]
+    },
+    {
+     "kind": "evidence",
+     "name": "Missing Remote Switch",
+     "display_name": "Missing Remote Switch",
+     "description": "A switch that starts the time bomb's countdown. It was stolen just before the blast and is now missing.",
+     "version": 0,
+     "images": [
+      {
+       "file": "Aa51remote.png",
+       "name": "Missing Remote Switch",
+       "path": "data/images/Aa51remote-61a779b7.png",
+       "kind": "object",
+       "description": "A silver metal remote control box with a long black antenna, black-and-yellow hazard stripes on its side, a large red button in the center, small red and green indicator lights, a small knob labeled with tiny unreadable text, two small square buttons and a speaker grille.",
+       "lyrics": false
+      }
+     ],
+     "icon": "data/images/Aa51remote-61a779b7.png",
+     "tags": [
+      "3d_object"
+     ]
+    },
+    {
+     "kind": "evidence",
+     "name": "Courtroom No. 4 Diagram",
+     "display_name": "Courtroom No. 4 Diagram",
+     "description": "A diagram of the courtroom as it was when Apollo was discovered after the assault.",
+     "version": 0,
+     "images": [
+      {
+       "file": "Aa51map.png",
+       "name": "Courtroom No. 4 Diagram",
+       "path": "data/images/Aa51map-cdcb6554.png",
+       "kind": "diagram",
+       "description": "A simple sketch on a curled white sheet: a wall with a large irregular hole broken through it, with jagged rubble chunks and cracks around the edges. At upper center a padlock icon labeled \"CASE\" hangs within the hole; a stick figure stands to its lower right with an arm raised, next to the handwritten word \"Woods\". Below, a floor line runs across, with a ladder or stairs descending from the floor at center into a lower brown area.",
+       "lyrics": false
+      }
+     ],
+     "icon": "data/images/Aa51map-cdcb6554.png",
+     "tags": [
+      "image"
+     ]
+    },
+    {
+     "kind": "evidence",
+     "name": "Apollo's Assault Photo",
+     "display_name": "Apollo's Assault Photo",
+     "description": "Apollo is shown collapsed on the floor. The bloody writing is also visible.",
+     "version": 1,
+     "images": [
+      {
+       "file": "Apollo's Assault Photo 1.png",
+       "name": "Apollo's Assault Photo",
+       "path": "data/images/Apollo_s_Assault_Photo_1-45ea46b2.png",
+       "kind": "photo",
+       "description": "A photograph of a young man with brown spiky hair, face down on a light floor, wearing a navy jacket with white chevrons and red-and-white patches over a white shirt, with a bandage around his head. His right arm, wrapped in a bandage with a red-stained fingertip, stretches toward the upper right where \"WooDS\" is written in red on the floor. A large rock with a red stain lies near his head at upper left, and diagonal dark lines run across the floor.",
+       "lyrics": false
+      }
+     ],
+     "icon": "data/images/Apollo_s_Assault_Photo_1-45ea46b2.png",
+     "tags": [
+      "image"
+     ]
+    },
+    {
+     "kind": "evidence",
+     "name": "Courtroom Bombing Photo",
+     "display_name": "Courtroom Bombing Photo",
+     "description": "Crime scene photo of the aftermath of the Courtroom No. 4 bombing and the victim.",
+     "version": 0,
+     "images": [
+      {
+       "file": "Dead Arme.png",
+       "name": "Courtroom Bombing Photo",
+       "path": "data/images/Dead_Arme-89841309.png",
+       "kind": "photo",
+       "description": "A white-bordered photo, framed by black, of a woman with short black bobbed hair slumped sitting on a tiled floor amid broken concrete rubble in a dark, smoky space. She wears a black suit jacket, grey shirt, black belt and black trousers, legs extended to the right, head drooped forward with eyes closed. Bright red blood covers the back of her head and runs down the right side of her neck, with a small blood stain on the shirt front; she wears a ring-shaped earring. At upper left behind her, a large tilted concrete slab with protruding rebar has a red bloodstain on its upper corner. More concrete chunks lie at left, and broken blocks sit on the cracked floor at right.",
+       "lyrics": false
+      }
+     ],
+     "icon": "data/images/Courtroom_Bombing_Photo-40dcbd5e.png",
+     "tags": [
+      "image"
+     ]
+    },
+    {
+     "kind": "evidence",
+     "name": "Bloody Writing Analysis",
+     "display_name": "Bloody Writing Analysis",
+     "description": "A report that proves that the writing was done in Detective Arme's blood.",
+     "version": 0,
+     "check": [
+      "DNA analysis definitively proves the blood of the writing to be that of the victim, Candice Arme, age 27.\n\nHowever, the lines that were added after were found to be written in the blood of Apollo Justice, age 23."
+     ],
+     "icon": "data/images/Bloody_Writing_Analysis-f8a20e6a.png"
+    },
+    {
+     "kind": "profile",
+     "name": "Apollo Justice",
+     "display_name": "Apollo Justice",
+     "description": "Another lawyer at the office. He's passionate about the law, and hates anything that's not fair or just.",
+     "age": "23",
+     "later": [
+      {
+       "name": "Apollo Justice",
+       "description": "Assaulted during the trial yesterday. Thankfully, he's going to be okay, but he's still at the hospital undergoing treatment."
+      }
+     ],
+     "version": 0,
+     "images": [
+      {
+       "file": "Apollo Justice AJ Trilogy DD Bandaged With Jacket Mugshot.png",
+       "name": "Apollo Justice",
+       "path": "data/images/Apollo_Justice_AJ_Trilogy_DD_Bandaged_With_Jacket_Mugshot-1cac3755.png",
+       "kind": "person",
+       "description": "Portrait of a young man with brown hair swept up into two spiky points at the front, a white bandage wrapped diagonally across his forehead covering his right eye, brown left eye, and a slight smile. He wears a white collared shirt, a teal tie, a red vest and a blue-purple jacket with white trim; gray background.",
+       "lyrics": false
+      }
+     ],
+     "icon": "data/images/Apollo_Justice_AJ_Trilogy_DD_Bandaged_With_Jacket_Mugshot-1cac3755.png"
+    },
+    {
+     "kind": "profile",
+     "name": "Juniper Woods",
+     "display_name": "Juniper Woods",
+     "description": "Our client in this case. We've been friends since childhood. A sweet girl who loves nature.",
+     "age": "18",
+     "later": [
+      {
+       "name": "Juniper Woods",
+       "description": "The defendant in this case. She's accused of the courtroom bombing and the assault on Apollo."
+      }
+     ],
+     "version": 0,
+     "images": [
+      {
+       "file": "Juniper Woods mugshot.PNG",
+       "name": "Juniper Woods",
+       "path": "data/images/Juniper_Woods_mugshot-6a8332ae.png",
+       "kind": "person",
+       "description": "A young woman with black hair in two low pigtails, brown eyes, rosy cheeks and a nervous, slightly worried smile, wearing a cream-colored hood or collar, against a beige background.",
+       "lyrics": false
+      }
+     ],
+     "icon": "data/images/Juniper_Woods_mugshot-6a8332ae.png"
+    },
+    {
+     "kind": "profile",
+     "name": "Candice Arme",
+     "display_name": "Candice Arme",
+     "description": "The victim in this case. A detective who was heading up the investigation into a bombing incident.",
+     "age": "27",
+     "version": 0,
+     "images": [
+      {
+       "file": "Hozumi Kaku mugshot.png",
+       "name": "Candice Arme",
+       "path": "data/images/Hozumi_Kaku_mugshot-9a5ad699.png",
+       "kind": "person",
+       "description": "Portrait of a woman with a black bob haircut and straight bangs, a stern, neutral expression, and a small mole on her left cheek. She has silver hoop earrings and wears a white collar under a dark jacket.",
+       "lyrics": false
+      }
+     ],
+     "icon": "data/images/Hozumi_Kaku_mugshot-9a5ad699.png"
+    },
+    {
+     "kind": "profile",
+     "name": "Athena Cykes",
+     "display_name": "Athena Cykes",
+     "description": "A young, rookie lawyer at our agency. She's also our client's friend.",
+     "age": "18",
+     "version": 0,
+     "images": [
+      {
+       "file": "Athena Cykes AJ Trilogy DD Mugshot.png",
+       "name": "Athena Cykes",
+       "path": "data/images/Athena_Cykes_AJ_Trilogy_DD_Mugshot-fc61cf27.png",
+       "kind": "person",
+       "description": "A young woman with long orange hair tied in a high side ponytail with a large blue ribbon and a blue headband, a yellow zigzag highlight in her bangs, blue eyes, and a yellow round earring on her right ear. She smiles slightly and wears a yellow top with a thin necklace.",
+       "lyrics": false
+      }
+     ],
+     "icon": "data/images/Athena_Cykes_AJ_Trilogy_DD_Mugshot-fc61cf27.png"
+    },
+    {
+     "kind": "profile",
+     "name": "Gaspen Payne",
+     "display_name": "Gaspen Payne",
+     "description": "The prosecuting attorney. He just seems to exude unpleasantness...",
+     "age": "55",
+     "later": [
+      {
+       "name": "Gaspen Payne",
+       "description": "The prosecuting attorney. The younger brother of another prosecutor I know. This one lacks presence, too..."
+      }
+     ],
+     "version": 0,
+     "images": [
+      {
+       "file": "GaspenMugshot.png",
+       "name": "Gaspen Payne",
+       "path": "data/images/GaspenMugshot-11e82dd0.png",
+       "kind": "person",
+       "description": "A middle-aged man with black hair combed in a long sweep over one side, dark sunglasses with gold frames, a lined face and a smug closed-mouth smile, wearing a black suit jacket over a white shirt.",
+       "lyrics": false
+      }
+     ],
+     "icon": "data/images/GaspenMugshot-11e82dd0.png"
+    },
+    {
+     "kind": "profile",
+     "name": "Ted Tonate",
+     "display_name": "Ted Tonate",
+     "description": "A police bomb specialist. He was in charge of handling the bomb that exploded in the courtroom.",
+     "age": "42",
+     "version": 0,
+     "images": [
+      {
+       "file": "Ted Tonate mugshot.png",
+       "name": "Ted Tonate",
+       "path": "data/images/Ted_Tonate_mugshot-34c75f3a.png",
+       "kind": "person",
+       "description": "A man with a stern, flat expression wearing a dark navy helmet with a clear visor raised and goggles with one blue lens and one red lens, a chin strap, and a blue shirt.",
+       "lyrics": false
+      }
+     ],
+     "icon": "data/images/Ted_Tonate_mugshot-34c75f3a.png"
+    }
+   ],
+   "testimony": [
+    {
+     "speaker": "Tonate",
+     "text": "IT IS TRUE THAT DETECTIVE ARME WROTE MY ID NUMBER."
+    },
+    {
+     "speaker": "Tonate",
+     "text": "SHE VERY PLAINLY WROTE \"L10015R.\" I WAS SHOCKED."
+    },
+    {
+     "speaker": "Tonate",
+     "text": "BUT I DID NOT DETONATE THE BOMB."
+    },
+    {
+     "speaker": "Tonate",
+     "text": "DETECTIVE ARME MUST HAVE MISTAKEN ME FOR THE REAL BOMBER."
+    },
+    {
+     "speaker": "Tonate",
+     "text": "NOT WANTING TO BE ACCUSED, I MOVED THE BODY AND COVERED THE WRITING. MY BAD."
+    }
+   ],
+   "statements": [
+    {
+     "index": 1,
+     "speaker": "Tonate",
+     "text": "IT IS TRUE THAT DETECTIVE ARME WROTE MY ID NUMBER.",
+     "press": [
+      {
+       "label": "Press",
+       "dialogue": [
+        {
+         "speaker": "Phoenix",
+         "text": "Hold it!"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "So you admit that you actually DID see the bloody writing that Detective Arme left?"
+        },
+        {
+         "speaker": "Tonate",
+         "text": "MY BAD. I SHOULD HAVE SAID SO FROM THE OUTSET."
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "And you are sure it was your ID number?"
+        },
+        {
+         "speaker": "Tonate",
+         "text": "I AM SURE. IT WAS DEFINITELY MY ID NUMBER. THAT NUMBER WAS ASSIGNED EXCLUSIVELY TO ME BY THE POLICE DEPARTMENT. THE NUMBER IS ASSIGNED TO MY GOGGLES AS WELL."
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "(So those funky things were assigned by the police department...?)"
+        },
+        {
+         "speaker": "Tonate",
+         "text": "ALTHOUGH THESE ARE SPECIAL GOGGLES CUSTOMIZED BY ME PERSONALLY."
+        },
+        {
+         "speaker": "Payne",
+         "text": "Speaking of personalized, these sunglasses of mine were custom-made as well. They were specially created to be particularly dark and shiny."
+        },
+        {
+         "speaker": "Judge",
+         "text": "Speaking of special, my gavel is made of mahogany and was custom-made as well. It was specially created to make a particularly loud and resounding sound!"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "(Wish I had something to brag about...) B-Be all of that as it may, I just want to reconfirm you saw the bloody writing clearly? And that it was your ID number?"
+        },
+        {
+         "speaker": "Tonate",
+         "text": "THAT IS CORRECT. MY ID NUMBER WAS WRITTEN IN BLOOD ON THE FLOOR."
+        }
+       ],
+       "solves": false
+      }
+     ],
+     "present": [],
+     "other": []
+    },
+    {
+     "index": 2,
+     "speaker": "Tonate",
+     "text": "SHE VERY PLAINLY WROTE \"L10015R.\" I WAS SHOCKED.",
+     "press": [
+      {
+       "label": "Press",
+       "dialogue": [
+        {
+         "speaker": "Phoenix",
+         "text": "Hold it!"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "\"L10015R\"?"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "And it was written after the bomb went off in the courtroom?"
+        },
+        {
+         "speaker": "Tonate",
+         "text": "CORRECT. I DIDN'T KNOW WHY SHE WOULD WRITE IT, SO THAT SENT ME INTO A PANIC."
+        },
+        {
+         "speaker": "Judge",
+         "text": "Hmm... Sounds like you were in quite a tizzy."
+        },
+        {
+         "speaker": "Athena",
+         "text": "If I were in his shoes, I guess it would've psyched me out, too. I can't imagine coming across the message \"CYKES!\" written in blood!"
+        },
+        {
+         "speaker": "Payne",
+         "text": "If I saw \"GASPEN PAYNE\" written in blood, it'd certainly make me gasp. Rest assured, Mr. Tonate, I understand how you must've felt."
+        },
+        {
+         "speaker": "Judge",
+         "text": "And so you discovered your ID number written in blood at the scene, and...?"
+        },
+        {
+         "speaker": "Tonate",
+         "text": "THAT IS RIGHT. I SAW IT WITH MY OWN EYES. IT VERY CLEARLY SAID \"L10015R.\""
+        }
+       ],
+       "solves": false
+      }
+     ],
+     "present": [
+      {
+       "label": "Present Apollo's Assault Photo or Bloody Writing Analysis",
+       "dialogue": [
+        {
+         "speaker": "Phoenix",
+         "text": "Objection!"
+        },
+        {
+         "note": "Leads to: \"I just want to make doubly sure that \"L10015R\" is really what you saw written in blood.\"",
+         "action": {
+          "type": "solve",
+          "target": "I just want to make doubly sure that \"L10015R\" is really what you saw written in blood."
+         }
+        }
+       ],
+       "correct": true,
+       "progress": false,
+       "items": [
+        "Apollo's Assault Photo",
+        "Bloody Writing Analysis"
+       ]
+      }
+     ],
+     "other": []
+    },
+    {
+     "index": 3,
+     "speaker": "Tonate",
+     "text": "BUT I DID NOT DETONATE THE BOMB.",
+     "press": [
+      {
+       "label": "Press",
+       "dialogue": [
+        {
+         "speaker": "Phoenix",
+         "text": "Hold it!"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "Didn't you? The victim may have had special knowledge of who the bomber was."
+        },
+        {
+         "speaker": "Tonate",
+         "text": "I HAVE NO IDEA WHAT THOUGHTS DETECTIVE ARME MAY HAVE HAD INSIDE HER HEAD. IT IS NOT LIKE I EVER DISMANTLED HER MIND TO CHECK."
+        },
+        {
+         "speaker": "Payne",
+         "text": "Mr. Wright, if you have suspicions about the witness, let's see your proof. Evidence is everything in a court of law. Even school children know that. How many years have you been a defense attorney now?!"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "Cut me some slack, will you...?"
+        },
+        {
+         "speaker": "Athena",
+         "text": "D-Don't feel bad, Boss! You just got your attorney's badge back, after all. In that sense, you're still more of a beginner than I am!"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "(.........I suppose I should be thankful you're not a licensed psychologist.)"
+        },
+        {
+         "speaker": "Judge",
+         "text": "Mr. Tonate, please continue with your testimony."
+        },
+        {
+         "speaker": "Tonate",
+         "text": "WITH PLEASURE. MY ID NUMBER WAS LEFT AT THE SCENE, BUT..."
+        }
+       ],
+       "solves": false
+      }
+     ],
+     "present": [],
+     "other": []
+    },
+    {
+     "index": 4,
+     "speaker": "Tonate",
+     "text": "DETECTIVE ARME MUST HAVE MISTAKEN ME FOR THE REAL BOMBER.",
+     "press": [
+      {
+       "label": "Press",
+       "dialogue": [
+        {
+         "speaker": "Phoenix",
+         "text": "Hold it!"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "By \"mistaken,\" do you mean you had nothing to do with the explosion?"
+        },
+        {
+         "speaker": "Tonate",
+         "text": "THAT IS CORRECT. THAT IS WHY I WAS SO SHOCKED WHEN I SAW MY ID NUMBER."
+        },
+        {
+         "speaker": "Payne",
+         "text": "The victim may have suspected Mr. Tonate for no reason other than the fact that... ...as the bomb specialist, he was in charge of the bomb. In other words, a false accusation! It's vocational discrimination, I say!"
+        },
+        {
+         "speaker": "Judge",
+         "text": "Hmm... I do not support discrimination of any kind."
+        },
+        {
+         "speaker": "Payne",
+         "text": "Well spoken, Your Honor! If the victim had been found to be killed with a gavel... ...Mr. Blue Suit over there would probably have pinned the crime on you!"
+        },
+        {
+         "speaker": "Judge",
+         "text": "H-He would?! Well! That just wouldn't do! Mr. Wright, if you DARE try to pin anything on me, I will find you in contempt of court!"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "(But I've never even TRIED to harm a hair on-- er, a strand of your beard, Your Honor!)"
+        },
+        {
+         "speaker": "Tonate",
+         "text": "WELL SAID, MR. PAYNE. BECAUSE I AM SO CLOSELY ASSOCIATED WITH BOMBS... ...I WAS AFRAID I WOULD BE PROSECUTED IF ANYONE SAW THE BLOODY WRITING."
+        }
+       ],
+       "solves": false
+      }
+     ],
+     "present": [],
+     "other": []
+    },
+    {
+     "index": 5,
+     "speaker": "Tonate",
+     "text": "NOT WANTING TO BE ACCUSED, I MOVED THE BODY AND COVERED THE WRITING. MY BAD.",
+     "press": [
+      {
+       "label": "Press",
+       "dialogue": [
+        {
+         "speaker": "Phoenix",
+         "text": "Hold it!"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "You didn't think to clean away the bloody writing?"
+        },
+        {
+         "speaker": "Tonate",
+         "text": "I DIDN'T HAVE TIME. BY THE TIME I FOUND THE MESSAGE, THE BLOOD WAS ALREADY DRY. THE POLICE WERE WAITING JUST OUTSIDE FOR ME TO SECURE THE ROOM. AND I STILL HAD TO MOVE THE BODY. I WAS IN A PANIC. WITH NO TIME TO SPARE, I TEMPORARILY COVERED THE WRITING WITH MY CASE."
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "Didn't you think the police would find it during their investigation?"
+        },
+        {
+         "speaker": "Tonate",
+         "text": "REGULATION STIPULATES ONLY SPECIALISTS MAY TOUCH TRANSPORT CASES. BECAUSE OF THE DANGER, YOU SEE. I THOUGHT I WOULD CLEAN UP THE WRITING ONCE THEY WERE FINISHED. MY BAD."
+        }
+       ],
+       "solves": false
+      }
+     ],
+     "present": [],
+     "other": []
+    }
+   ],
+   "lead_in": [
+    {
+     "speaker": "Judge",
+     "text": "I see. So it is your assertion that you merely moved the body, is that it?"
+    },
+    {
+     "speaker": "Tonate",
+     "text": "THAT IS CORRECT. I DID NOT KILL DETECTIVE ARME."
+    },
+    {
+     "speaker": "Judge",
+     "text": "Oh, well, if that's all you did, then... ............Wait a minute! That in and of itself is a criminal act!"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "(Glad to see you finally cross that finish line, Your Honor!)"
+    },
+    {
+     "speaker": "Judge",
+     "text": "Very well, then. Your cross-examination, please, Mr. Wright."
+    }
+   ],
+   "pre_testimony": [
+    {
+     "speaker": "Phoenix",
+     "text": "You are a terrible liar, Mr. Tonate."
+    },
+    {
+     "speaker": "Tonate",
+     "text": "............???"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "Take a look at this autopsy -- specifically, the part about Detective Arme's head injury. \"Cause of death: Trauma to back of head caused by impact with a flat object.\""
+    },
+    {
+     "speaker": "Tonate",
+     "text": "YES? WHAT ABOUT IT?"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "Now take a good look at the bloody piece of rubble. It's sharp and pointed!"
+    },
+    {
+     "speaker": "Tonate",
+     "text": "ND$OIJH AJ9LS WO&J09 BDSK ^(*&!"
+    },
+    {
+     "speaker": "Athena",
+     "text": "H-Hey, you're right, Boss! It IS pointy! Just like your hair!"
+    },
+    {
+     "speaker": "Judge",
+     "text": "Th-That is odd, isn't it? What could be the meaning of this contradiction?"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "I believe it means the victim did not hit her head on this piece of rubble. The bloodstain you see is just another fabrication. Its purpose is to mislead us into thinking the victim died near the courtroom entrance!"
+    },
+    {
+     "speaker": "Payne",
+     "text": "A-Are you claiming the culprit moved the victim's body?"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "That's exactly what I'm claiming. The victim hit her head at some location. Most likely on the floor, or some other flat surface. And this location was somewhere near where the bloody writing was found."
+    },
+    {
+     "speaker": "Athena",
+     "text": "In that case, she definitely could have written the message!"
+    },
+    {
+     "speaker": "Bailiff",
+     "text": "Your Honor! I have the results of the bloodstain analysis!"
+    },
+    {
+     "speaker": "Judge",
+     "text": "Ah, very good timing. Let's take a look. Hmm... According to this report, the message was written in Detective Arme's blood. And, as the defense claims, only the parts of the message that were added afterwards... ...were written in Mr. Justice's blood. It would appear that the defense's assertion is correct after all."
+    },
+    {
+     "note": "Bloody Writing Analysis added to the Court Record."
+    },
+    {
+     "speaker": "Athena",
+     "text": "Yes! You did it! You were right, Boss!"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "Now I have to drive it home. (I'll have to take a good look at the bloody writing analysis later.)"
+    },
+    {
+     "speaker": "Tonate",
+     "text": "NNNNNNGGGGgGHhHhhH!!11!1"
+    },
+    {
+     "speaker": "Judge",
+     "text": "Mr. Tonate, it is now apparent that you have told several lies to this court. I hope you have some sort of explanation for yourself."
+    },
+    {
+     "speaker": "Tonate",
+     "text": "............ FINE. I WILL CONFESS."
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "(You will? ... But then, why are you so calm?)"
+    },
+    {
+     "speaker": "Tonate",
+     "text": "THIS TIME, I WILL TELL THE TRUTH."
+    }
+   ],
+   "resolution": [
+    {
+     "speaker": "Phoenix",
+     "text": "I just want to make doubly sure that \"L10015R\" is really what you saw written in blood."
+    },
+    {
+     "speaker": "Tonate",
+     "text": "YES! IT VERY CLEARLY SAID \"L10015R.\""
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "But that's odd. Because that's not what I see."
+    },
+    {
+     "speaker": "Payne",
+     "text": "Objection!"
+    },
+    {
+     "speaker": "Payne",
+     "text": "What on earth are you babbling about now? Wasn't it you who claimed that the bloody writing was his ID number in the first place?!"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "Take a good look at the photo in the bloody writing analysis. Now tell me, does it really say \"L10015R\"?"
+    },
+    {
+     "speaker": "Tonate",
+     "text": "Oh!"
+    },
+    {
+     "speaker": "Payne",
+     "text": "Eep!"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "Something is missing, isn't it? And that \"something\" is the final \"R.\""
+    },
+    {
+     "speaker": "Judge",
+     "text": "What is the meaning of this, Mr. Tonate?!"
+    },
+    {
+     "speaker": "Tonate",
+     "text": "............ O-OH! OH, RIGHT! NOW I REMEMBER. THERE WAS NO \"R\" ON THE END. I-IT WAS JUST A SLIP OF THE FINGER. MY BAD."
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "(C-Come back, my beautiful contradiction...)"
+    },
+    {
+     "speaker": "Athena",
+     "text": "Mr. Wright, I'm not so sure it was just a simple slip of the finger..."
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "You have something for me, Athena?"
+    },
+    {
+     "speaker": "Athena",
+     "text": "I sense that he's extremely agitated, almost panicked..."
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "(Hmm... He does look pretty flustered...)"
+    },
+    {
+     "speaker": "Judge",
+     "text": "Well, Mr. Wright, it appears it was nothing more than a mere mistake."
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "(I don't know... Did he really just make a typo? What about that \"R\"? Did Mr. Tonate actually see it?)"
+    },
+    {
+     "choices": [
+      {
+       "label": "He thought he saw an \"R\"",
+       "dialogue": [
+        {
+         "speaker": "Phoenix",
+         "text": "Well, I guess everybody makes mistakes. Even I get Mr. Justice and Ms. Cykes mixed up sometimes..."
+        },
+        {
+         "speaker": "Athena",
+         "text": "I just don't believe it, Mr. Wright!"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "What, that I get you two confused?"
+        },
+        {
+         "speaker": "Athena",
+         "text": "No, not that! THAT I can believe... I don't believe that Mr. Tonate just \"made a mistake.\""
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "(Guess I'd better think about this a little more...)"
+        },
+        {
+         "speaker": "Judge",
+         "text": "Well, Mr. Wright, do you intend to continue?"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "Of course, Your Honor!"
+        },
+        {
+         "note": "Leads back to: \"What about that \"R\"? Did Mr. Tonate actually see it?\""
+        }
+       ]
+      },
+      {
+       "label": "He actually saw it",
+       "dialogue": [
+        {
+         "note": "Leads to: \"Maybe Mr. Tonate really did see the \"R\"...\""
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "(Maybe Mr. Tonate really did see the \"R\"... But there's no \"R\" anywhere in the bloody writing. What's going on here? Huh? Now that I take another good look at the photo, I think maybe...) THAT'S IT!!!"
+    },
+    {
+     "speaker": "Athena",
+     "text": "What is it now, Mr. Wright?! Are you trying to imitate Apollo and his \"Chords of Steel\"?"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "(I've got it! So that's what happened!) \"A slip of the finger.\" Is that really all it was? Because I don't think so. I propose that Mr. Tonate really DID see the letter \"R.\""
+    },
+    {
+     "speaker": "Tonate",
+     "text": "!"
+    },
+    {
+     "speaker": "Judge",
+     "text": "But... ...the photo clearly shows that there is no \"R\"..."
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "No, Your Honor. Actually, just the opposite is true. The photo shows that Mr. Tonate actually could have seen the \"R.\""
+    },
+    {
+     "speaker": "Judge",
+     "text": "If you're going to make that claim, then you'd better be able to point out what you mean! What part of the photo shows that Mr. Tonate could have seen the \"R\"?"
+    },
+    {
+     "choices": [
+      {
+       "label": "Present damaged area right of \"5\"",
+       "dialogue": [
+        {
+         "speaker": "Phoenix",
+         "text": "Take that!"
+        },
+        {
+         "note": "Leads to: \"Please look here, to the right of the \"5.\" Do you see a little bit of red?\""
+        }
+       ]
+      },
+      {
+       "label": "Present anywhere else",
+       "dialogue": [
+        {
+         "speaker": "Phoenix",
+         "text": "Take that!"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "This spot right here!"
+        },
+        {
+         "speaker": "Judge",
+         "text": "Wh-What exactly are you pointing at?!"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "Right, um, here, Your Honor... Or maybe it's this spot over here...?"
+        },
+        {
+         "speaker": "Judge",
+         "text": "Are you deciding what to point at by gauging my expression? Why must you always be so wishy-washy, Phoenix Wright?"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "My apologies. I'll try to be more resolute next time."
+        },
+        {
+         "note": "Leads back to: \"What part of the photo shows that Mr. Tonate could have seen the \"R\"?\""
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "Please look here, to the right of the \"5.\" Do you see a little bit of red?"
+    },
+    {
+     "speaker": "Judge",
+     "text": "Oh, I see it! Just on the edge of where the floor is broken up!"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "That's the \"R\" that Mr. Tonate saw."
+    },
+    {
+     "speaker": "Payne",
+     "text": "Objection!"
+    },
+    {
+     "speaker": "Payne",
+     "text": "It's true that the witness wears some very, very odd goggles. But that doesn't mean his eyesight is bad, nor his brain power. What part of that little smudge looks like an \"R\" to you?!"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "Objection!"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "But what Mr. Tonate saw wasn't that little smudge. There was a whole and complete \"R\" written there... ...before the floor was damaged by the explosion!"
+    },
+    {
+     "speaker": "Judge",
+     "text": "Oh, well, that explains it-- Huh?"
+    },
+    {
+     "speaker": "Athena",
+     "text": "Care to explain what you mean...? Because you just proposed that everything happened in the exact opposite order!"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "Yup, because that's the way it really went down. (The timing of when the \"R\" was written turns everything about this case around!) Now then, if the floor was damaged by the explosion, when was the message written?"
+    },
+    {
+     "choices": [
+      {
+       "label": "Before the explosion",
+       "dialogue": [
+        {
+         "note": "Leads to: \"With the bloody message running off the edge of the damaged floor like that...\""
+        }
+       ]
+      },
+      {
+       "label": "After the explosion",
+       "dialogue": [
+        {
+         "speaker": "Phoenix",
+         "text": "I propose that the bloody message was written after the explosion."
+        },
+        {
+         "speaker": "Judge",
+         "text": "Hmm... and so, where does that leave us? Does that change things in any way?"
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "............ (I guess that really wouldn't change anything.)"
+        },
+        {
+         "speaker": "Judge",
+         "text": "You just answered any old thing without thinking, didn't you? Well, here's MY answer!"
+        },
+        {
+         "speaker": "Athena",
+         "text": "If the message was written after the floor was damaged by the explosion... ...I don't think things would've ended up looking the way they do in the photo..."
+        },
+        {
+         "speaker": "Phoenix",
+         "text": "I-I guess you're right. Let me try that one more time, Your Honor."
+        },
+        {
+         "note": "Leads back to: \"Now then, if the floor was damaged by the explosion, when was the message written?\""
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "With the bloody message running off the edge of the damaged floor like that... ...we can only conclude that it was written BEFORE the explosion!"
+    },
+    {
+     "speaker": "Payne",
+     "text": "B-But that's ridiculous!"
+    },
+    {
+     "speaker": "Judge",
+     "text": "If that were true, it overturns your own premise!"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "That's right. It does. In fact, it turns everything upside-down! The victim was not killed by the explosion in the courtroom! She was killed before the explosion ever occurred!"
+    },
+    {
+     "speaker": "Judge",
+     "text": "Order! Order in the court!"
+    },
+    {
+     "speaker": "Payne",
+     "text": "What kind of preposterous claim is that?! Have you forgotten that the victim's body was found at the scene of the explosion?!"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "Objection!"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "True, but consider this scenario. She was hit on the head and killed before the explosion -- or even before the trial began. Her body was subsequently placed in the courtroom ruins after the bombing occurred. That way, it could be made to look like she was a victim of the blast!"
+    },
+    {
+     "speaker": "Payne",
+     "text": "WHAAAAAAAAAAAT?!"
+    },
+    {
+     "speaker": "Judge",
+     "text": "It sounds like we had better look into what the victim was doing before the trial. Mr. Payne, did anyone see Detective Arme before the trial?"
+    },
+    {
+     "speaker": "Payne",
+     "text": "Let's see... According to the police report... ...Ah, here it is! One person! One person saw the victim before the trial! And that person was... Ted Tonate... Wait, what?!"
+    },
+    {
+     "speaker": "Judge",
+     "text": "N-No one besides Mr. Tonate saw the victim?!"
+    },
+    {
+     "speaker": "Payne",
+     "text": "Th-That appears to be the case, Your Honor."
+    },
+    {
+     "speaker": "Tonate",
+     "text": "............"
+    },
+    {
+     "speaker": "Phoenix",
+     "text": "I would now ask the court to recall something... Specifically, Mr. Tonate's words from yesterday!"
+    }
+   ],
+   "oracle_actions": 1
+  }
+ ]
+}

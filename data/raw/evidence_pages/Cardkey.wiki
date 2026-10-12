@@ -1,0 +1,16 @@
+:''This article is about the piece of evidence in ''[[Turnabout Samurai]]''. For the similar evidence in ''[[Turnabout Reclaimed]]'', see [[Security Card]]. For the piece of evidence in ''[[A Turnabout Forsaken]]'', see [[Keycard]].''
+{{EvidenceInfo
+|image       = Cardkey.png
+|description = Cardkey for [[Global Studios|Studio]] Employees. Grants access into [[Studio One]].
+|type        = Other
+|obtained    = Retrieved from [[Employee Area|the Staff Room]].
+|episode     = ''[[Turnabout Samurai]]''
+}}
+A '''cardkey''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Turnabout Samurai|the murder]] of [[Jack Hammer]].
+
+== Hammer's murder ==
+:''Main article: [[Turnabout Samurai]]''
+Wright borrowed the cardkey from [[Will Powers]]'s [[Dressing room (Global Studios)|dressing room]] in order to enter [[Studio One]]. He later lent it to [[Wendy Oldbag|the security lady]] in exchange for her "[[Steel Samurai Card|hostage]]".{{Stub}}
+{{EvidenceNavBoxPW}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney]]

@@ -1,0 +1,33 @@
+{{EvidenceInfo
+|name        = Evidence list
+|image       = <gallery>
+               Evidence list full.png|Complete list
+               Evidencelist.png|Partial list
+               </gallery>
+|description = List of evidence in the [[SL-9 Incident]]. Ripped in half, so only part remains. <br> ↳ List of evidence in the SL-9 Incident. The remaining half was found in [[Damon Gant|Gant]]'s [[Chief's office|desk]]. Click [[Media:Emasdrawing.png|here]] for details.
+|type        = Documents
+|obtained    = Retrieved from the [[Chief's office|Chief's Office]].
+|episode     = ''[[Rise from the Ashes]]''
+}}A '''list of evidence''' from the [[SL-9 Incident]] was itself a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Rise from the Ashes|the murder]] of [[Bruce Goodman]].
+
+== Goodman's murder ==
+:''Main article: [[Rise from the Ashes]]''
+Wright found half of the list in [[Damon Gant]]'s desk, which showed part of a drawing at the back. During the third day of the [[trial]] of [[Lana Skye]], Wright argued that the back showed part of the picture that [[Ema Skye]] had drawn of the scene that she had seen during the altercation between [[Joe Darke]] and [[Neil Marshall]] [[SL-9 Incident|two years ago]], which had supposedly led to the latter's death. He later had his and [[Miles Edgeworth]]'s halves of the list joined together, allowing them to see the full picture. This eventually allowed them to piece together the truth behind the altercation.
+
+After the trial, Wright showed the list to Edgeworth as an example of evidence that neither of them could have found without helping each other.
+
+== Contents ==
+<gallery>
+Ema's drawing (half).png|Part of the evidence list (back).
+Evidence list back.png|Part of the evidence list (back).
+Emasdrawing.png|The entire back of the list.
+</gallery>
+
+== '''Locations''' ==
+* [https://aceattorney.fandom.com/wiki/Damon_Gant Damon Gant]'s desk.
+* [https://aceattorney.fandom.com/wiki/Miles_Edgeworth Miles Edgeworth]'s desk.
+
+{{Stub}}
+{{EvidenceNavBoxPW}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney]]

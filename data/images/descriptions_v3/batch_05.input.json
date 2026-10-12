@@ -1,0 +1,66 @@
+[
+ {
+  "file": "Yashichi.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Yashichi-0a7f943b.png",
+  "size": "4240x2560",
+  "tiles": [
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Yashichi-0a7f943b/r1c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Yashichi-0a7f943b/r1c2.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Yashichi-0a7f943b/r1c3.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Yashichi-0a7f943b/r1c4.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Yashichi-0a7f943b/r1c5.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Yashichi-0a7f943b/r2c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Yashichi-0a7f943b/r2c2.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Yashichi-0a7f943b/r2c3.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Yashichi-0a7f943b/r2c4.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Yashichi-0a7f943b/r2c5.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Yashichi-0a7f943b/r3c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Yashichi-0a7f943b/r3c2.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Yashichi-0a7f943b/r3c3.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Yashichi-0a7f943b/r3c4.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Yashichi-0a7f943b/r3c5.png"
+  ],
+  "role": [
+   "evidence detail (what the Check screen shows)"
+  ],
+  "court_record_item": [
+   "E-Mail"
+  ],
+  "game": [
+   "Spirit of Justice"
+  ],
+  "candidates": []
+ },
+ {
+  "file": "Fonsarramalmelmayaphoto.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Fonsarramalmelmayaphoto-8671253c.png",
+  "size": "4240x2560",
+  "tiles": [
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Fonsarramalmelmayaphoto-8671253c/r1c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Fonsarramalmelmayaphoto-8671253c/r1c2.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Fonsarramalmelmayaphoto-8671253c/r1c3.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Fonsarramalmelmayaphoto-8671253c/r1c4.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Fonsarramalmelmayaphoto-8671253c/r1c5.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Fonsarramalmelmayaphoto-8671253c/r2c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Fonsarramalmelmayaphoto-8671253c/r2c2.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Fonsarramalmelmayaphoto-8671253c/r2c3.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Fonsarramalmelmayaphoto-8671253c/r2c4.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Fonsarramalmelmayaphoto-8671253c/r2c5.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Fonsarramalmelmayaphoto-8671253c/r3c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Fonsarramalmelmayaphoto-8671253c/r3c2.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Fonsarramalmelmayaphoto-8671253c/r3c3.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Fonsarramalmelmayaphoto-8671253c/r3c4.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Fonsarramalmelmayaphoto-8671253c/r3c5.png"
+  ],
+  "role": [
+   "evidence detail (what the Check screen shows)"
+  ],
+  "court_record_item": [
+   "Family Photo"
+  ],
+  "game": [
+   "Spirit of Justice"
+  ],
+  "candidates": []
+ }
+]

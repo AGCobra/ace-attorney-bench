@@ -1,0 +1,21 @@
+:''This article is about the piece of evidence in ''[[Turnabout Beginnings]]''. For other pieces of evidence with the same name, see [[Scarf (disambiguation)]].''
+{{EvidenceInfo
+|name        = Scarf
+|image       = Scarf.png
+|description = Worn by [[Valerie Hawthorne|the victim]] at the time of the incident. Found on [[Dusky Bridge]].
+|type        = Evidence
+|obtained    = Submitted as evidence by [[Miles Edgeworth]].
+|episode     = ''[[Turnabout Beginnings]]''
+}}
+A '''scarf''' was a piece of evidence in the [[trial]] of [[Terry Fawles]] for [[Turnabout Beginnings|the murder]] of [[Valerie Hawthorne]].
+
+==Involvement in a murder==
+:''Main article: [[Turnabout Beginnings]]''
+Fawles and Valerie were supposed to meet at [[Dusky Bridge]], with the latter wearing a white scarf to help Fawles identify her as he forgot what she looked like. Valerie wrote a [[Victim's Note (Turnabout Beginnings)|memo]] detailing the planned meeting as well as her intention to inform her step-sister [[Dahlia Hawthorne|Dahlia]] about it. Valerie went to Dusky Bridge wearing a light blue scarf, thinking it was close enough to white. However, Dahlia murdered Valerie and wore the scarf herself in order to fool Fawles into thinking that she was Valerie. She did this to frame Fawles by establishing that he had supposedly met Valerie at the bridge shortly before police got there to arrest him and discover the real Valerie's body. The scarf was left on the bridge, staining it with mud, where it was found by [[Miles Edgeworth]] who submitted it as evidence against Fawles.
+
+During Fawles's trial, "Melissa Foster" was called to the stand, claiming to have witnessed Valerie's murder at Fawles's hand. During her testimony, she made a comment about not having worn a white scarf. Fawles's attorney, [[Mia Fey]], caught onto this and argued that the witness had known about Valerie's memo. This meant that the witness's real identity was that of the only other person who could have known about the memo: Dahlia.
+
+{{Stub}}
+{{EvidenceNavBoxT&T}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Trials and Tribulations]]

@@ -1,0 +1,28 @@
+{{EvidenceInfo
+|name        = Lotta's camera
+|image       = <gallery>
+               Lotta's Camera Case.png|In Mar. 2018
+               Lotta Camera.png|In Dec. 2016
+               </gallery>
+|description = Set to automatically take a picture when a loud noise is detected. Faces [[Gourd Lake|the lake]]. <br> (''[[Turnabout Goodbyes]]'') <hr/> A very expensive item valued at $1,600. It was stolen around the time of the murder. <br> ↳ Stolen on the night of the murder. Tabloid article about [[Juan Corrida|the victim]] was in the case. <br> (''[[Farewell, My Turnabout]]'')
+|type        = Other
+|obtained    = Retrieved from the [[Gourd Lake]] [[Gourd Lake Woods|Woods]]. <br> (''[[Turnabout Goodbyes]]'') <hr/> Received from [[Lotta Hart]]. <br> (''[[Farewell, My Turnabout]]'')
+|episode     = ''[[Turnabout Goodbyes]]'' <br> ''[[Farewell, My Turnabout]]''
+}}
+'''[[Lotta Hart]]'s camera''' was a piece of evidence in two of [[Phoenix Wright]]'s [[investigation]]s: [[Turnabout Goodbyes|the murder]] of [[Robert Hammond]] and [[Farewell, My Turnabout|the murder]] of [[Juan Corrida]]. It is apparently from [[wikipedia:Solingen|Solingen]], [[Germany]].
+
+==Hammond's murder==
+:''Main article: [[Turnabout Goodbyes]]''
+When Wright and [[Maya Fey]] first came across Hart's campsite in [[Gourd Lake Woods]], they saw the camera, apparently not in use and no one in sight of it. They discovered a microphone attached to it, leading them to conclude that it was triggered by noise. Fey tried to shout into it to set it off to no avail, so Wright deduced that it must be triggered by some other type of noise. Fey then deliberately set off a [[Popper|party-popper]] that the two had found earlier in the investigation. The camera activated, causing a furious Hart to rush out of a nearby tent and scold them for wasting an entire roll of film. Wright and Fey decided to pay her later. He later asked her to check for pictures taken on the night of the murder.
+
+Later, on the first day of the [[trial]] of [[Miles Edgeworth]] for the murder, Wright used the camera to prove that Hart wasn't really at the lake to photograph meteor showers as she had claimed, but was trying to photograph [[Gourdy]], as evidenced by the camera being pointed at the lake rather than toward the sky. The trial was eventually adjourned, and Wright and Fey returned to the campsite. There, they ended up setting the camera off again, this time by accident due to Fey sneezing. Hart again chastised them for wasting an entire roll of film and explained to them that it would trigger on noise a "little" softer than a bang, and would even trigger on one of [[Manfred von Karma]]'s finger snaps. Fey later told Wright to pay for the film, which caused him to sob in his thoughts.
+
+==Optional misfire==
+A third optional misfire occurs if Wright borrows the [[Fishing Pole]] from [[Dick Gumshoe]] and goes to the campsite. While attempting to cast the pole's line into the lake, the line apparently gets caught on Maya's leg, causing her to trip over. The impact of the fall triggers the camera. Once more, Lotta angrily comes out of her tent and accuses them of being on "some film company's payroll". Also like last time, Fey later tells Wright to pay for the film, causing him to say "Dear, dear..." in his thoughts.
+
+{{Stub}}
+{{EvidenceNavBoxPW}}
+{{EvidenceNavBoxJFA}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney]]
+[[Category:Phoenix Wright: Ace Attorney - Justice for All]]

@@ -1,0 +1,12 @@
+{{EvidenceInfo
+|name        = Tape recorder
+|image       = Tape Recorder.png
+|description = Used by [[Myriam Scuttlebutt|Myriam]] to secretly record the conversation in the [[art room]]. A woman can be heard shouting, "You're a goner!" <br> ↳ A woman can be heard shouting, "You're a goner!" Recorded in the art room at 7:10 PM on the 23rd. <br> ↳ The voice on the tape says "You're a goner!" just like in [[Juniper Woods|Junie]]'s [[Mock Trial Script|script]]. It may be a fake. <br> ↳ The voice on the tape says "You're a goner!" just like in Junie's script. It's been identified as a fake. <br> ↳ Identified as a fake. [[Aristotle Means|Prof. Means]] used [[Hugh O'Conner|Hugh]] to pass it on to the police.
+|episode     = ''[[Turnabout Academy]]''
+}}
+A '''tape recorder''' was a piece of evidence in [[Athena Cykes]]'s [[investigation]] into [[Turnabout Academy|the murder]] of [[Constance Courte]].
+
+{{Stub}}
+{{EvidenceNavBoxDD}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Dual Destinies]]

@@ -1,0 +1,14 @@
+{{EvidenceInfo
+|name        = Wooden box
+|image       = Box.png
+|description = [[Russell Berry|The victim]] was hunched over this 20 lb. box. It was locked by a small key.
+|type        = Evidence
+|obtained    = Submitted as evidence by [[Dick Gumshoe|Detective Gumshoe]].
+|episode     = ''[[Turnabout Big Top]]''
+}}
+A '''wooden box''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Turnabout Big Top|the murder]] of [[Russell Berry]].
+
+{{Stub}}
+{{EvidenceNavBoxJFA}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Justice for All]]

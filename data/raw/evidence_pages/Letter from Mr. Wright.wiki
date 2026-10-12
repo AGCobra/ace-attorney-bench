@@ -1,0 +1,13 @@
+{{EvidenceInfo
+|image       = Generic letter (AJ).png
+|description = Reproduction of information found by [[Phoenix Wright|Mr. Wright]] during his [[investigation]].
+|type        = Evidence
+|obtained    = Received from [[Phoenix Wright]].
+|episode     = ''[[Turnabout Succession]]''
+}}
+A '''letter from [[Phoenix Wright]]''' was a piece of evidence in [[Apollo Justice]]'s [[investigation]] into [[Turnabout Succession|the murder]] of [[Drew Misham]].
+
+{{Stub}}
+{{EvidenceNavBoxAJ}}
+[[Category:Evidence]]
+[[Category:Apollo Justice: Ace Attorney]]

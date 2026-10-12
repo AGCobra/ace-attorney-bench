@@ -1,0 +1,14 @@
+{{EvidenceInfo
+|name        = Camera data
+|image       = Computer printout.png
+|description = The [[Basement Warehouse|warehouse]] camera went off at around 1 AM on the night of the crime.
+|type        = Documents
+|obtained    = Obtained in [[Lordly Tailor]]'s [[Basement Warehouse]].
+|episode     = ''[[The Stolen Turnabout]]''
+}}
+'''Camera data''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[The Stolen Turnabout|the murder]] of [[Kane Bullard]].
+
+{{Stub}}
+{{EvidenceNavBoxT&T}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Trials and Tribulations]]

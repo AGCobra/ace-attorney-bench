@@ -1,0 +1,15 @@
+:''This article is about the piece of evidence in ''[[Turnabout Big Top]]''. For other pieces of evidence with the same name, see [[Stage Costume (disambiguation)]].''
+{{EvidenceInfo
+|name        = Stage costume
+|image       = Regina's vest.png
+|description = A shiny spangled vest. It's not [[Maya Fey|Maya]]'s size at all.
+|type        = Other
+|obtained    = Retrieved from [[Money|Money the Monkey]].
+|episode     = ''[[Turnabout Big Top]]''
+}}
+A '''stage costume''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Turnabout Big Top|the murder]] of [[Russell Berry]].
+
+{{Stub}}
+{{EvidenceNavBoxJFA}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Justice for All]]

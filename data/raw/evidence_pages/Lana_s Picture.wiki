@@ -1,0 +1,23 @@
+{{EvidenceInfo
+|name        = Lana's picture
+|image       = Neil photo.png
+|description = Crime scene photo from [[SL-9 Incident|the case two years ago]]. Click [[Media:Gantscenephoto.png|here]] for details.
+|type        = Photographs
+|obtained    = Received from [[Lana Skye]].
+|episode     = ''[[Rise from the Ashes]]''
+}}
+A '''photograph taken by [[Lana Skye]]''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Rise from the Ashes|the murder]] of [[Bruce Goodman]].
+
+== Goodman's murder ==
+:''Main article: [[Rise from the Ashes]]''
+During the final day of the [[trial]] of [[Lana Skye]], on the second recess, Lana passed the picture to Wright by hiding it in a copy of [[Evidence Law]]. He later found it after Lana mentioned that she had passed the picture to Wright. He used the picture to show that [[Ema Skye]] did not kill [[Neil Marshall]], as if she had, the strip of [[Strip of Cloth|cloth]] with her handprint on it would have been bloodied.
+
+==Contents==
+<gallery>
+Gantscenephoto.png
+</gallery>
+
+{{Stub}}
+{{EvidenceNavBoxPW}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney]]

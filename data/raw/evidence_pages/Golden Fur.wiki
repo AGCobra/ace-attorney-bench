@@ -1,0 +1,12 @@
+{{EvidenceInfo
+|name        = Golden fur
+|image       = Golden Fur.png
+|description = Some fur that was found at [[Fox Chamber|the scene of the crime]]. It's long and soft, and appears to be from some animal.
+|episode     = ''[[The Monstrous Turnabout]]''
+}}
+'''Golden fur''' was a piece of evidence in [[Apollo Justice]]'s [[investigation]] into [[The Monstrous Turnabout|the murder]] of [[Rex Kyubi]].
+
+{{Stub}}
+{{EvidenceNavBoxDD}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Dual Destinies]]

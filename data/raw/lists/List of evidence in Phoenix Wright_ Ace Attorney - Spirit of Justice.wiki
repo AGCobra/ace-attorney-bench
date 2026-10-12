@@ -1,0 +1,711 @@
+This page contains a list of evidence in the [[court record]] for each case in ''[[Phoenix Wright: Ace Attorney - Spirit of Justice]]''.
+
+==''[[The Foreign Turnabout]]''==
+{{EvidenceDD
+|image       = Aa5badge.png{{!}}100px
+|name        = Attorney's Badge
+|description = [[Phoenix Wright|My]] all-important badge. Proof of my profession.
+}}
+{{EvidenceDD
+|image       = Song of Ceremony.png{{!}}100px
+|name        = Song of Ceremony
+|description = The song about the [[Founder's Orb]] sung during the Dance of Devotion. Includes an English translation.
+}}
+{{EvidenceDD
+|image       = Autopsy Report DD.png{{!}}100px
+|name        = Rohl's Autopsy Report
+|description = Time of death is around noon. [[Paht Rohl|His]] head shows signs of being hit with a blunt object.
+}}
+{{EvidenceDD
+|image       = Crime Photo (TFT).png{{!}}100px
+|name        = [[Crime Photo (The Foreign Turnabout)|{{Color|#000|Crime Photo}}]]
+|description = [[Tehm'pul Temple|The temple]]'s treasure room. [[Paht Rohl|The body]] was discovered at the base of the stairs to the altar.
+}}
+{{EvidenceDD
+|image        = Treasure Box (1).png{{!}}100px
+|image2       = Treasure Box (2).png{{!}}100px
+|name         = Treasure Box
+|description  = Forced open and [[Founder's Orb|its contents]] stolen, the average person can only see it in this newspaper article.
+|description2 = The murder weapon. Off-limits to the public, the photo in the paper is the only one if it in existence. Its contents were stolen.
+|description3 = The murder weapon. Not even the [[Magatama Key]] can open it. Glows in the dark.
+}}
+{{EvidenceDD
+|image       = Notice.png{{!}}100px
+|name        = Notice
+|description = A notice from the day of the incident. [[Ahlbi Ur'gaid|The defendant]]'s fingerprints were found on it.
+}}
+{{EvidenceDD
+|image       = Temple Diagram.png{{!}}100px
+|name        = Temple Diagram
+|description = A diagram depicting [[Tehm'pul Temple|the temple]] treasure room area.
+}}
+{{EvidenceDD
+|image       = Magatama Key.png{{!}}100px
+|name        = Magatama Key
+|description = The sole key for opening the [[treasure box]]. [[Pees'lubn Andistan'dhin|Andistan'dhin]] keeps it on his person at all times.
+}}
+{{EvidenceDD
+|image       = Dance of Devotion Photo.png{{!}}100px
+|name        = Dance of Devotion Photo
+|description = A picture of the stage. Shows [[Paht Rohl|Rohl]] on guard duty in the audience.
+}}
+
+===[[The Foreign Turnabout (demo)|''The Foreign Turnabout'' (demo version)]]===
+{{EvidenceDD
+|image       = Aa5badge.png{{!}}100px
+|name        = Attorney's Badge
+|description = [[Phoenix Wright|My]] all-important badge. Proof of my profession.
+}}
+{{EvidenceDD
+|image       = Autopsy Report DD.png{{!}}100px
+|name        = Rohl's Autopsy Report
+|description = Time of death is around noon. [[Paht Rohl|His]] head shows signs of being hit with a blunt object.
+}}
+{{EvidenceDD
+|image       = Crime Photo (TFT).png{{!}}100px
+|name        = [[Crime Photo (The Foreign Turnabout)|{{Color|#000|Crime Photo}}]]
+|description = [[Tehm'pul Temple|The temple]]'s treasure room. [[Paht Rohl|The body]] was discovered at the base of the stairs to the altar.
+}}
+{{EvidenceDD
+|image       = Treasure Box (1).png{{!}}100px
+|name        = Treasure Box
+|description = Forced open and [[Founder's Orb|its contents]] stolen, the average person can only see it in this newspaper article.
+}}
+{{EvidenceDD
+|image       = Song of Ceremony.png{{!}}100px
+|name        = Song of Ceremony
+|description = The song performed during the Dance of Devotion. Includes an English translation.
+}}
+
+==''[[The Magical Turnabout]]''==
+{{EvidenceDD
+|image       = Aa5badge.png{{!}}100px
+|name        = Attorney's Badge
+|description = [[Apollo Justice|My]] beloved attorney's badge. Wearing it gets me raring to go.
+}}
+{{EvidenceDD
+|image       = Stage Diagram.png{{!}}100px
+|name        = Stage Diagram
+|description = A diagram depicting the [[Stage (Penrose Theater)|stage]] where [[Trucy in Gramarye-Land|the show]] was performed and the [[understage]] passage.
+}}
+{{EvidenceDD
+|image       = Crime Photo (TMagT).png{{!}}100px
+|name        = [[Crime Photo (The Magical Turnabout)|{{Color|#000|Crime Photo}}]]
+|description = There are traces of blood in one of the coffin's holes. It's possible the blood was placed there after the fact.
+}}
+{{EvidenceDD
+|image       = Fingerprintingresults.png{{!}}100px
+|name        = Fingerprinting Results
+|description = In addition to prints from [[Manov Mistree|the victim]] and [[Bonny de Famme|Bonny]], [[Betty de Famme]]'s fingerprints were found on the top.
+}}
+{{EvidenceDD
+|image       = Firebucket.png{{!}}100px
+|name        = Fire Bucket
+|description = A bucket to be used in case of fire. Not only was it empty, but dust lines the inside of the pail.
+}}
+{{EvidenceDD
+|image       = Gramarye Notebook.png{{!}}100px
+|name        = Gramarye Notebook
+|description = The [[Troupe Gramarye]] creed, "A true entertainer always keeps a smile on their face," is written inside.
+}}
+{{EvidenceDD
+|image       = Thirteen-Year-Old Poster.png{{!}}100px
+|image2      = 13poster.png{{!}}100px
+|name        = Thirteen-Year-Old Poster
+|description = [[Roger Retinz|Mr. Reus]] was apparently ousted from [[Troupe Gramarye]] thirteen years ago due to an injury he sustained.
+}}
+{{EvidenceDD
+|image       = Showscript.png{{!}}100px
+|name        = Show Script
+|description = [[Bonny de Famme|Bonny]]'s script. The fire trick was canceled due to the incident.
+}}
+{{EvidenceDD
+|image       = Contract.png{{!}}100px
+|name        = Contract
+|description = A contract signed by [[Trucy Wright|Trucy]] herself. It details liability for compensation.
+}}
+{{EvidenceDD
+|image       = DD Document.png{{!}}100px
+|name        = Trucy's Statement
+|description = [[Trucy Wright|Trucy]] moved the [[Stage Lift No. 2|stage lifts]] to cover for [[Bonny de Famme|Bonny]]'s mistake. She told no one about this.
+}}
+{{EvidenceDD
+|image       = Swordstand.png{{!}}100px
+|name        = Sword Stand
+|description = Contains the rubber sword [[Trucy Wright|Trucy]] says she swapped in for the trick.
+}}
+{{EvidenceDD
+|image       = Stage Lift 2.png{{!}}100px
+|name        = [[Stage Lift No. 2|{{Color|#000|Stage Lift #2}}]]
+|description = The stage lift [[Trucy Wright|Trucy]] had to move out of the way during [[Trucy in Gramarye-Land|the show]] since it was already all the way up.
+}}
+{{EvidenceDD
+|image       = Show Footage.png{{!}}100px
+|name        = Show Footage
+|description = A disc with a recording of [[Trucy Wright|Trucy]]'s escape trick on it.
+}}
+{{EvidenceDD
+|image       = Clipboard.png{{!}}100px
+|name        = Clipboard
+|description = The clipboard used by [[Trucy Wright|Trucy]] to sign her contract. It was also instrumental in the [[Roger Retinz|Ratings Rajah]]'s dishonest dealings.
+}}
+{{EvidenceDD
+|image       = Autopsy Report DD.png{{!}}100px
+|name        = [[Autopsy Report (The Magical Turnabout)|{{Color|#000|Autopsy Report}}]]
+|description = The victim's real name was [[Manov Mistree]]. His blood is on the murder weapon.
+}}
+{{EvidenceDD
+|image       = Prank Plan Script.png{{!}}100px
+|name        = Prank Plan Script
+|description = [[Manov Mistree|The corpse]] appearing and the set piece falling were staged by [[Roger Retinz]].
+}}
+{{EvidenceDD
+|image       = Trucy's Note.png{{!}}100px
+|name        = Trucy's Note
+|description = A note found in [[Dressing room (Penrose Theater)|the dressing room]] after the incident that bears [[Trucy Wright|Trucy]]'s signature.
+}}
+
+==''[[The Rite of Turnabout]]''==
+{{EvidenceDD
+|image       = Aa5badge.png{{!}}100px
+|name        = Attorney's Badge
+|description = [[Phoenix Wright|My]] all-important badge. Proof of my profession.
+}}
+{{EvidenceDD
+|image       = Rites Guide.png{{!}}100px
+|name        = Rites Guide
+|description = A guide to [[Khura'in]]ese rites written for tourists.
+}}
+{{EvidenceDD
+|image       = May 9th Newspaper.png{{!}}100px
+|name        = May 9th Newspaper
+|description = A newspaper from the morning of the Purification Rite. It reports on the weather and [[Puhray Zeh'lot|Lady Kee'ra]]'s activities, among other things.
+}}
+{{EvidenceDD
+|image       = Autopsy Report DD.png{{!}}100px
+|name        = Tahrust's Autopsy Report
+|description = Cause of death was blood loss from an abdominal wound delivered by a bladed weapon.
+}}
+{{EvidenceDD
+|image       = Ritual Curtain.png{{!}}100px
+|name        = Ritual Curtain
+|description = A curtain around the perimeter of [[Inner Sanctum|the sanctum]], isolating it from the outside world. The entrance was shut during the rite.
+}}
+{{EvidenceDD
+|image       = Bloodstained Letter.png{{!}}100px
+|name        = Bloodstained Letter
+|description = A letter we found at the [[Inner Sanctum]]. A giant bloodstain makes it impossible to read in full.
+}}
+{{EvidenceDD
+|image       = Sanctum Prayer Flags.png{{!}}100px
+|name        = Sanctum Prayer Flags
+|description = Prayer flags found outside of the ritual curtain. They have been sewn together into a long banner.
+}}
+{{EvidenceDD
+|image       = Inner Sanctum Photo.png{{!}}100px
+|name        = Inner Sanctum Photo
+|description = Shows [[Tahrust Inmee|the high priest]]'s body, a shoveled-out area of snow, and a lantern with a broken wind guard.
+}}
+{{EvidenceDD
+|image       = DD Document.png{{!}}100px
+|name        = Maya's Statement
+|description = On the day of the rite, the water in the spring was already stained red when [[Tahrust Inmee|Abbot Inmee]] and [[Maya Fey|Maya]] arrived at the [[Inner Sanctum]].
+}}
+{{EvidenceDD
+|image       = Lady Kee'ra's Warning.png{{!}}100px
+|name        = Lady Kee'ra's Warning
+|description = A warning from [[Puhray Zeh'lot|Lady Kee'ra]] to [[Tahrust Inmee|Abbot Inmee]]. Only someone capable of entering [[High priest's house|the priest's home]] could have delivered it.
+}}
+{{EvidenceDD
+|image       = Warbaa'd Arrow.png{{!}}100px
+|name        = Warbaa'd Arrow
+|description = Resembles the three-pronged arrows once used by [[Lady Kee'ra]]. Discovered near the [[Tahrust Inmee|high priest]]'s [[High priest's house|home]].
+}}
+{{EvidenceDD
+|image       = Mountain Range Poster.png{{!}}100px
+|name        = Mountain Range Poster
+|description = A poster and a photograph of the entire [[Inner Sanctum]] and [[Mt. Poniponi]] area.
+}}
+{{EvidenceDD
+|image       = Envelope (TRoT).png{{!}}100px
+|name        = Envelope
+|description = An envelope addressed to [[Tahrust Inmee|the high priest]]. There is no return address, and [[Warbaa'd Arrow|three unusual-looking holes]] are punched into it.
+}}
+{{EvidenceDD
+|image       = Wanted Poster.png{{!}}100px
+|name        = Wanted Poster
+|description = A wanted poster describing [[Datz Are'bal|the escaped prisoner]]. Mentions a sizeable reward.
+}}
+{{EvidenceDD
+|image       = Plumed Punisher Strap.png{{!}}100px
+|name        = Plumed Punisher Strap
+|description = This one-of-a-kind strap plays "[[The Plumed Punisher: Warrior of Neo Twilight Realm|The Plumed Punisher]]" [[The Plumed Punisher: Warrior of Neo Twilight Realm (music)|theme]] when the [[magatama]] on [[Plumed Punisher|her]] belt is pressed.
+}}
+{{EvidenceDD
+|image       = Inner Sanctum Diagram.png{{!}}100px
+|name        = Inner Sanctum Diagram
+|description = Shows where [[Maya Fey|Maya]] and [[Tahrust Inmee|the high priest]] were during the rite.
+}}
+{{EvidenceDD
+|image       = Crime Photo (Zeh'lot).png{{!}}100px
+|name        = Crime Photo (Zeh'lot)
+|description = Killed in the [[Plaza of Devotion]]. [[Puhray Zeh'lot|He]] has a peach-shaped tattoo on the nape of his neck.
+}}
+{{EvidenceDD
+|image       = Autopsy Report DD.png{{!}}100px
+|name        = Zeh'lot's Autopsy Report
+|description = Cause of death was a spinal cord injury from being stabbed in the upper back by a bladed weapon.
+}}
+{{EvidenceDD
+|image       = Warbaa'd Dagger.png{{!}}100px
+|name        = Warbaa'd Dagger
+|description = A dagger modeled after a [[warbaa'd]]. Said to have been used by [[Lady Kee'ra]].
+}}
+{{EvidenceDD
+|image       = Brand New Flag.png{{!}}100px
+|name        = Brand New Flag
+|description = A brand-new prayer flag found at the [[Plaza of Devotion]]. Has some writing on it.
+}}
+{{EvidenceDD
+|image       = Nahmanda Flower.png{{!}}100px
+|name        = Nahmanda Flower
+|description = A flower the [[Khura'in]]ese use to pay tribute to the departed. Expresses heartfelt sympathy.
+}}
+{{EvidenceDD
+|image       = DD Document.png{{!}}100px
+|name        = Beh'leeb's Statement
+|description = A statement about the Feast of Blessings that was held the day before the rite.
+}}
+{{EvidenceDD
+|image       = Family Photo.png{{!}}100px
+|name        = Family Photo
+|description = A picture of [[Maya Fey|Maya]] and [[Tahrust Inmee|the high priest]]'s [[Beh'leeb Inmee|family]] taken during the Feast of Blessings on the day before the rite.
+}}
+{{EvidenceDD
+|image       = Tome of Secrets.png{{!}}100px
+|name        = Tome of Secrets
+|description = A tome given only to the one who will play the role of [[Lady Kee'ra]] in the Purification Rite.
+}}
+{{EvidenceDD
+|image       = Dhurke's Law Book.png{{!}}100px
+|name        = Dhurke's Law Book
+|description = Branding it with the [[Defiant Dragons]] mark demonstrates the strength of [[Dhurke Sahdmadhi|Dhurke]]'s convictions.
+}}
+{{EvidenceDD
+|image       = Golden Orb.png{{!}}100px
+|name        = Golden Orb
+|description = An orb entrusted to [[Phoenix Wright|me]] by [[Datz Are'bal|Mr. Are'bal]]. It seems to be the key to [[Rebel hideout|the rebel hideout]].
+}}
+{{EvidenceDD
+|image        = Rebel Hideout Photo.png{{!}}100px
+|name         = Rebel Hideout Photo
+|description  = A photo of [[Rebel hideout|the secret rebel hideout]]. There was a [[luminol]] reaction near the entrance.
+|description2 = A photo of the secret rebel hideout. It is just as [[Tahrust Inmee|Abbot Inmee]] saw it after the incident.
+}}
+{{EvidenceDD
+|image       = Warbaa'd Statue.png{{!}}100px
+|name        = Warbaa'd Statue
+|description = Its sharp, protruding feathers took [[Puhray Zeh'lot]]'s life. It's also a revolving door.
+}}
+
+==''[[Turnabout Storyteller]]''==
+{{EvidenceDD
+|image       = Aa5badge.png{{!}}100px
+|name        = Attorney's Badge
+|description = [[Athena Cykes|My]] attorney's badge. It's lost that "brand-new" shine, but that just shows how far I've come.
+}}
+{{EvidenceDD
+|image       = Backstagedia.png{{!}}100px
+|name        = Backstage Diagram
+|description = Diagram of the backstage area showing the location of the stage, the dressing room, and the yard.
+}}
+{{EvidenceDD
+|image        = Crimescenereport1.png{{!}}100px
+|image2       = Crimescenereport2.png{{!}}100px
+|name         = Crime Scene Report
+|description  = The [[crime scene]] took place in [[Kurukuru Tei|the theater]] dressing room. [[Taifu Toneido|Master Toneido]] was found with his face thrust into a large soba bowl.
+|description2 = Contains photos of the crime scene. [[Karuta Cards|The victim's dying message]] is clearly visible in them. Includes additional info.
+}}
+{{EvidenceDD
+|image       = Autopsy Report DD.png{{!}}100px
+|name        = Taifu's Autopsy Report
+|description = The time of death is between 2 PM and 5 PM. The cause of death is suffocation.
+}}
+{{EvidenceDD
+|image       = Whetsobadeed.png{{!}}100px
+|name        = Whet Soba Deed
+|description = Found in [[Taifu Toneido|the victim]]'s possession. It's the deed to [[Whet Soba|the soba shop]]. The deed holder is [[Bucky Whet]].
+}}
+{{EvidenceDD
+|image       = Simonsinvitation.png{{!}}100px
+|name        = Invitation
+|description = The invitation [[Simon Blackquill|Simon]] received from [[Taifu Toneido|Master Toneido]] to the show commemorating [[Uendo Toneido|Uendo]]'s name succession and promotion.
+}}
+{{EvidenceDD
+|image        = DD Document.png{{!}}100px
+|name         = Simon's Statement
+|description  = [[Simon Blackquill|Simon]]'s eyewitness account of the time of the incident.
+|description2 = Simon's eyewitness account of the time of the incident. Includes additional info.
+}}
+{{EvidenceDD
+|image        = Karutacards1.png{{!}}100px
+|image2       = Karutacards2.png{{!}}100px
+|name         = Karuta Cards
+|description  = Karuta cards in [[Taifu Toneido|the victim]]'s dressing room. They spell out "[[Bucky Whet|WHET NO 4]]."
+|description2 = Karuta cards in the victim's dressing room. They originally spelt out "[[Uendo Toneido|OWEN 4TH]]" as shown.
+}}
+{{EvidenceDD
+|image       = Taifusnote.png{{!}}100px
+|name        = Taifu's Note
+|description = A note thought to have been written by [[Taifu Toneido|the victim]] before his death.
+}}
+
+==''[[Turnabout Revolution]]''==
+{{EvidenceDD
+|image       = Aa5badge.png{{!}}100px
+|name        = Attorney's Badge
+|description = [[Apollo Justice|My]] beloved attorney's badge. Wearing it gets me raring to go.
+}}
+{{EvidenceDD
+|image       = Mysteryorb.png{{!}}100px
+|image2      = Founder's Orb.png{{!}}100px
+|image3      = Founder's Orb (3).png{{!}}100px
+|name        = Founder's Orb
+|description = A national treasure of the Kingdom of [[Khura'in]]. None but those of in [[Khura'in (family)|the royal family]] have laid eyes on it.
+|description2 = Heating the Founder's Orb revealed the statue within.
+|description3 = [[Holy Mother|The founder]]'s form has appeared from within. It seems only the [[Ga'ran Sigatar Khura'in|queen]] knows the founder's real name.
+}}
+{{EvidenceDD
+|image       = Photo of My Father.png{{!}}100px
+|name        = Photo of My Father
+|description = A picture of [[Apollo Justice|my]] biological father, [[Jove Justice]], who died in [[Khura'in]].
+}}
+{{EvidenceDD
+|image       = Study Photo.png{{!}}100px
+|name        = Study Photo
+|description = [[Paul Atishon|Atishon]] saw [[Datz Are'bal|Datz]] fleeing [[Doctor's study|the scene]] the night of the murder. One of the books is stained with coffee.
+}}
+{{EvidenceDD
+|image       = Study Diagram.png{{!}}100px
+|name        = Study Diagram
+|description = A diagram of [[Archie Buff|the doctors]]'s [[Doctor's study|study]]. Note the bookcase, large window, and second-floor area.
+}}
+{{EvidenceDD
+|image       = Research Notes.png{{!}}100px
+|name        = Research Notes
+|description = Research notes on the [[Song of Ceremony]] and [[Treasure box|the box]] containing the [[Founder's Orb]].
+}}
+{{EvidenceDD
+|image       = Orb Transfer Agreement.png{{!}}100px
+|name        = Orb Transfer Agreement
+|description = States: "[[Archie Buff|I]] agree to hand over the [[Founder's Orb]] to the [[Defiant Dragons]] if I will come to no harm."
+}}
+{{EvidenceDD
+|image       = Sarge's Drone.png{{!}}100px
+|name        = Sarge's Drone
+|description = A helicopter drone operated by [[Archie Buff|the doctor]]'s [[Armie Buff|kid]]. Equipped with a camera and a microphone.
+}}
+{{EvidenceDD
+|image       = Glowing Moss.png{{!}}100px
+|name        = Glowing Moss
+|description = Stuck to the insole of [[Archie Buff|the doctor]]'s boot. It probably got there when he [[Caves|went to hide]] the [[Founder's Orb]].
+}}
+{{EvidenceDD
+|image       = E-Mail.png{{!}}100px
+|name        = E-Mail
+|description = Data obtained from [[Archie Buff|the doctor]]'s computer. Includes a report on his research into the [[Founder's Orb]].
+}}
+{{EvidenceDD
+|image       = Doctor's Reading Glasses.png{{!}}100px
+|name        = Doctor's Reading Glasses
+|description = [[Archie Buff|The doctor]]'s poor eyesight meant he couldn't read anything without these. They were found on [[Doctor's study|his desk]].
+}}
+{{EvidenceDD
+|image       = Raincoat.png{{!}}100px
+|name        = Raincoat
+|description = Seems [[Archie Buff|the doctor]] wore this last night. Bears a distinctive yellow and green two-tone design.
+}}
+{{EvidenceDD
+|image       = Voiceprint Analysis.png{{!}}100px
+|name        = Robbery Report
+|description = A report filed a year ago by one [[Paul Atishon|Mr. Paul Atishon-Wimperson]] for the theft of the Crystal of [[Ami Fey]].
+}}
+{{EvidenceDD
+|image       = Autopsy Report DD.png{{!}}100px
+|name        = Dr. Buff's Autopsy Report
+|description = [[Archie Buff|Dr. Buff]] was struck with the corner of some object. The time of death is between 10 and 11 PM.
+}}
+{{EvidenceDD
+|image       = DD Document.png{{!}}100px
+|name        = Armie's Statement
+|description = [[Armie Buff|She]]'d fled to her room when she realized [[Paul Atishon|someone]] had moved her while she'd been unconscious on [[Doctor's study|the second floor]].
+}}
+{{EvidenceDD
+|image       = Autopsy Report DD.png{{!}}100px
+|name        = Inga's Autopsy Report
+|description = Stabbed from behind. Cause of death is blood loss. Time of death is approximately 3 PM.
+}}
+{{EvidenceDD
+|image       = Tomb Diagram.png{{!}}100px
+|name        = Tomb Diagram
+|description = A diagram of [[Amara's Tomb|the crime scene]]. [[Amara Sigatar Khura'in|Amara]]'s sarcophagus is in the very center of the room.
+}}
+{{EvidenceDD
+|image       = Tomb Crime Photo.png{{!}}100px
+|name        = Tomb Crime Photo
+|description = A photo of [[Inga Karkhuul Khura'in|Inga]]'s body. He was stabbed in the back with a knife.
+}}
+{{EvidenceDD
+|image       = Gemstone.png{{!}}100px
+|name        = Gemstone
+|description = [[Inga Karkhuul Khura'in|Inga]]'s button, discovered in the ashes of [[Amara's Tomb|the tomb]]'s incense burners. Caked in soot.
+}}
+{{EvidenceDD
+|image        = Pink Butterfly Pendant.png{{!}}100px
+|name         = Pink Butterfly Pendant
+|description  = A pendant adorned with a pink butterfly. Seems it belongs to [[Dhurke Sahdmadhi|Dhurke]]. Stained with [[Inga Karkhuul Khura'in|the victim]]'s blood.
+|description2 = A locket found at [[Amara's Tomb|the crime scene]]. It actually belongs to [[Amara Sigatar Khura'in|Amara]].
+}}
+{{EvidenceDD
+|image       = Mysterious Bloodstain.png{{!}}100px
+|name        = Mysterious Bloodstain
+|description = A bloodstain from [[Amara Sigatar Khura'in|Amara]]'s [[Amara's Tomb|Tomb]]. Analysis reveals that it's [[Dhurke Sahdmadhi|Dhurke]]'s blood.
+}}
+{{EvidenceDD
+|image       = Painkiller Shots.png{{!}}100px
+|name        = Painkiller Shots
+|description  = The medication [[Inga Karkhuul Khura'in|Inga]] used for his back pain. Said to make the pain disappear.
+}}
+{{EvidenceDD
+|image       = Inga's Notepad.png{{!}}100px
+|name        = Inga's Notepad
+|description  = A notepad used by [[Inga Karkhuul Khura'in|Inga]]. People's characteristics are written inside.
+}}
+{{EvidenceDD
+|image       = Woman's Photo.png{{!}}100px
+|name        = Woman's Photo
+|description = A photo showing [[Dhurke Sahdmadhi|Dhurke]] and [[Amara Sigatar Khura'in|Amara]]'s life on the run about 23 years ago.
+}}
+{{EvidenceDD
+|image       = Channeling Photo.png{{!}}100px
+|name        = Channeling Photo
+|description  = A picture taken at around 2 PM of [[Kurain Channeling Technique|the channeling rite]].
+}}
+{{EvidenceDD
+|image       = DD Document.png{{!}}100px
+|name        = Ahlbi's Statement
+|description = At around 2 PM, [[Shah'do]] was surprised by a firecracker, ran into [[Royal residence|the courtyard]], and stole [[Amara Sigatar Khura'in|Nayna]]'s hat.
+}}
+{{EvidenceDD
+|image       = Amara's Assassination File.png{{!}}100px
+|name        = Amara's Assassination File
+|description = A file containing a ton of info on [[Khura'in royal residence fire|the assassination]] of [[Amara Sigatar Khura'in]].
+}}
+{{EvidenceDD
+|image       = Dhurke's Law Book.png{{!}}100px
+|name        = Dhurke's Law Book
+|description = A document establishing the [[Defense Culpability Act]] in the name of [[Ga'ran Sigatar Khura'in|the queen]].
+}}
+{{EvidenceDD
+|image       = Khuraindefencebadge.png{{!}}100px
+|name        = Dhurke's Badge
+|description = The symbol of [[Dhurke Sahdmadhi|Dhurke]]'s creed: "A dragon never yields." [[Nahyuta Sahdmadhi|Nahyuta]] never confiscated it.
+}}
+{{EvidenceDD
+|image       = Dhurke's Corpse Photo.png{{!}}100px
+|name        = Dhurke's Corpse Photo
+|description = More than three days have passed since [[Dhurke Sahdmadhi|his death]] death. He was shot three times in the chest.
+}}
+
+==''[[Turnabout Time Traveler]]''==
+{{EvidenceDD
+|image       = Aa5badge.png{{!}}100px
+|name        = Attorney's Badge
+|description = My all-important badge. Proof of my profession.
+}}
+{{EvidenceDD
+|image       = Ellen's Pendant.png{{!}}100px
+|name        = Ellen's Pendant
+|description = A pendant worn by [[Ellen Wyatt|Ellen]]. It seems she received it from her [[Sorin Sprocket|fiancé]].
+}}
+{{EvidenceDD
+|image       = DD Document.png{{!}}100px
+|name        = Ellen's Statement
+|description = [[Ellen Wyatt|Ellen]] saw a suspicious third party on the vista deck when she was being attacked by [[Dumas Gloomsbury|Gloomsbury]].
+}}
+{{EvidenceDD
+|image       = Flying Chapel Pamphlet.png{{!}}100px
+|name        = Flying Chapel Pamphlet
+|description = A pamphlet for the Flying Chapel. It includes a brief introduction and diagrams of its layout.
+}}
+{{EvidenceDD
+|image       = Time Keeper (1).png{{!}}100px
+|image2      = Time Keeper (2).png{{!}}100px
+|name        = Time Keeper
+|description = The murder weapon. Dubbed the "Time Keeper," it's a clock with a secret mechanism.
+|description2 = The activated Time Keeper. It's obvious that it was in this state when it was used on [[Dumas Gloomsbury|the victim]].
+}}
+{{EvidenceDD
+|image        = Broken Lantern (1).png{{!}}100px
+|image2       = Broken Lantern.png{{!}}100px
+|name         = Broken Lantern
+|description  = The Pegabull lantern in which [[Dumas Gloomsbury|the victim]]'s body was found.
+|description2 = The lantern in which the victim's body was found. [[Larry Butz|Larry]] wheeled it from the [[hold]] to the [[reception hall]] before the reception began.
+|description3 = The lantern in which the victim's body was found. [[Ema Skye|Ema]] restored it, but something about it still seems off.
+|description4 = The restored lantern. There's a bloodstain on the inside wheel handle, as if [[Dumas Gloomsbury|somebody]] gripped it with a bloody hand.
+}}
+{{EvidenceDD
+|image       = Photo of Victim.png{{!}}100px
+|name        = Photo of Victim
+|description = [[Dumas Gloomsbury|The victim]] was discovered inside of [[Broken Lantern|the lanterns]] in the [[reception hall]].
+}}
+{{EvidenceDD
+|image       = Gloomynote.png{{!}}100px
+|name        = Gloomsbury's Note
+|description = A note found near [[Dumas Gloomsbury|the victim]]'s body. The writing is smudged as through written by a right-handed person.
+}}
+{{EvidenceDD
+|image       = Fog Machine.png{{!}}100px
+|name        = Fog Machine
+|description = A device that utilizes dry ice to emit a large amount of thick, fog-like vapor.
+}}
+{{EvidenceDD
+|image       = Business Card Wallet.png{{!}}100px
+|name        = Business Card Wallet
+|description = A business card holder with a [[Larry Butz|peculiar yet suspiciously familiar]] imprint in the center.
+}}
+{{EvidenceDD
+|image       = Photo of Reception.png{{!}}100px
+|name        = Photo of Reception
+|description = A photo of the reception taken by a relative. Much of the [[reception hall]] is obscured by [[Fog Machine|thick fog]].
+}}
+{{EvidenceDD
+|image       = Selena Sprocket Photo.png{{!}}100px
+|name        = Selena Sprocket Photo
+|description = A photo of [[Sorin Sprocket|Sorin]]'s older sister, [[Selena Sprocket|Selena]]. It looks like it was taken in some kind of office.
+}}
+{{EvidenceDD
+|image       = Larry's Drawing.png{{!}}100px
+|name        = Larry's Drawing
+|description = A drawing [[Larry Butz|Larry]] made from inside a cabin. It shows a pterodactyl flying outside the window.
+|description2 = A drawing Larry made. He probably mistook something for what he claims is a pterodactyl in this picture.
+}}
+{{EvidenceDD
+|image       = Photo of Hold.png{{!}}100px
+|name        = Photo of Hold
+|description = A photo of the [[hold]], stealthily taken by [[Larry Butz|Larry]]. [[Ellen Wyatt|Ellen]] can be seen near the center.
+}}
+{{EvidenceDD
+|image       = Autopsy Report DD.png{{!}}100px
+|name        = [[Autopsy Report (Turnabout Time Traveler)|{{Color|#000|Autopsy Report}}]]
+|description = [[Dumas Gloomsbury|Gloomsbury]]'s head shows signs of being hit twice. The [[Time Keeper]] was used as the murder weapon.
+}}
+{{EvidenceDD
+|image       = Voiceprint Analysis.png{{!}}100px
+|name        = Hold Entry Record
+|description = A record of the key cards used to access [[Flying Chapel|the airship]] [[hold]].
+}}
+{{EvidenceDD
+|image       = Lift Bloodstain.png{{!}}100px
+|name        = Lift Bloodstain
+|description = A bloodstain that was found on the side of the lift in the [[hold]]. It's unknown whose blood it is.
+|description2 = A bloodstain that was found on the side of the lift. It matches the blood on the [[Candelabra (Turnabout Time Traveler)|candelabra]].
+}}
+{{EvidenceDD
+|image       = Candelabra (1).png{{!}}100px
+|image2      = Candelabra (2).png{{!}}100px
+|name        = [[Candelabra (Turnabout Time Traveler)|{{Color|#000|Candelabra}}]]
+|description = A candelabra from the [[hold]] bearing the fingerprints of [[Dumas Gloomsbury|Gloomsbury]]'s left hand, which is his dominant hand.
+|description2 = A candelabra from the hold bearing the fingerprints of Gloomsbury's dominant left hand. Traces of blood were found on it.
+|description3 = A candelabra from the hold bearing the fingerprints of Gloomsbury's dominant left hand. Stained with [[Lift Bloodstain|the same blood found on the lift]].
+}}
+{{EvidenceDD
+|image       = Sorin's Notebook.png{{!}}100px
+|name        = Sorin's Notebook
+|description = A database-like notebook that chronicles the events of each day in minute detail.
+|description2 = A notebook that records [[Sorin Sprocket|Sorin]]'s memories in minute detail. One of the pages has been torn out.
+}}
+{{EvidenceDD
+|image       = Newspaper Article (TTT).png{{!}}100px
+|name        = [[Newspaper Article (Turnabout Time Traveler)|{{Color|#000|Newspaper Article}}]]
+|description = A clipping of a newspaper article detailing the car accident that resulted in [[Selena Sprocket]]'s death.
+|description2 = A clipping of a newspaper article about Selena Sprocket's car accident. [[Sorin Sprocket|Sorin]] was the one driving.
+}}
+{{EvidenceDD
+|image       = Keyoflove.png{{!}}100px
+|name        = [[Key of Love|{{Color|#000|Key of Love}}]]
+|description = A heart-shaped key used to activate the [[Time Keeper]].
+}}
+
+==''[[Phoenix Wright: Asinine Attorney]]''==
+{{EvidenceDD
+|image       = Aa5badge.png{{!}}100px
+|name        = Attorney's Badge
+|description = [[Phoenix Wright|My]] all-important badge. Proof of my profession.
+}}
+{{EvidenceDD
+|image       = DD Document.png{{!}}100px
+|name        = Article on Channeling
+|description = A newspaper article about spirit channeling, It features an interview with a bona fide spirit medium, [[Pearl Fey|Pearls]].
+}}
+{{EvidenceDD
+|image       = Notice.png{{!}}100px
+|name        = Scroll
+|description = A tourism scroll for the Kingdom of [[Khura'in]]. It includes a special feature on the crown princess, [[Rayfa Padma Khura'in|Rayfa]].
+}}
+
+==''[[Apollo Justice: Asinine Attorney]]''==
+{{EvidenceDD
+|image       = Aa5badge.png{{!}}100px
+|name        = Attorney's Badge
+|description = [[Apollo Justice|My]] beloved attorney's badge. Wearing it gets me raring to go.
+}}
+{{EvidenceDD
+|image       = Village Superstitions.png{{!}}100px
+|name        = Nine-Tails Vale Guidebook
+|description = A guidebook for [[Nine-Tails Vale]], a village known for its [[Japan]]ese ambience and its legends of creatures like the [[Nine-Tailed Fox]].
+}}
+{{EvidenceDD
+|image       = Autopsy Report DD.png{{!}}100px
+|name        = Penrose Theater Flyer
+|description = Witness wicked magical acts performed by our flashy miracle-working magicians, this week at the [[Penrose Theater]]!
+}}
+{{EvidenceDD
+|image       = Space Center Pamphlet.png{{!}}100px
+|name        = Space Center Pamphlet
+|description = A pamphlet for the [[Cosmos Space Center]], a place teeming with knowledge on the wonders of the universe.
+}}
+{{EvidenceDD
+|image       = Lotus Root.png{{!}}100px
+|name        = Lotus Root
+|description = A Nine-Tails Vale local specialty. A stunningly delicious vegetable used as a topping at the Cat's Tail Noodles stand.
+}}
+{{EvidenceDD
+|image       = Warding Charm.png{{!}}100px
+|name        = Warding Charm
+|description = A warding charm received from [[Jinxie Tenma|Jinxie]]. These charms are the village's best-selling souvenirs.
+}}
+{{EvidenceDD
+|image       = Yokai Legend Scroll.png{{!}}100px
+|name        = Legend of Kyubi Scroll
+|description = A scroll illustrating the Nine-Tailed Fox and a seemingly endless parade of horrifying creatures.
+}}
+{{EvidenceDD
+|image       = Steel Samurai.png{{!}}100px
+|name        = Steel Samurai Poster
+|description = A poster featuring the protector of Neo Olde Tokyo, the [[Steel Samurai]]. [[Miles Edgeworth|Mr. Edgeworth]] dropped it in front of the theater.
+}}
+{{EvidenceDD
+|image       = Security Camera Video.png{{!}}100px
+|name        = Promo Video
+|description = A promotional video featuring [[Trucy Wright|Trucy]]'s magic show that starts tomorrow. Trucy was nice enough to give us a copy.
+}}
+{{EvidenceDD
+|image       = Mr. Hat.png{{!}}100px
+|name        = The Amazing Mr. Hat
+|description = Trucy's signature trick. It seems [[The Amazing Mr. Hat|he's]] going to play a big part in tomorrow's show, as well.
+}}
+{{EvidenceNavBoxSoJ}}
+
+[[Category:Evidence lists|Phoenix Wright: Ace Attorney - Spirit of Justice, List of Evidence in]]
+[[Category:Phoenix Wright: Ace Attorney - Spirit of Justice]]

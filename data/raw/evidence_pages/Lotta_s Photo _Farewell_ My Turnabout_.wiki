@@ -1,0 +1,15 @@
+:''This article is about the piece of evidence in ''[[Farewell, My Turnabout]]''. For other pieces of evidence with the same or similar names, see [[Lotta's Photo (disambiguation)]].''
+{{EvidenceInfo
+|name        = Lotta's photo
+|image       = Generic Photo.png
+|description = Picture taken in the [[Hallway (Gatewater Imperial Hotel)|Hallway]] right after the murder. Click [[Media:Hallway Samurai.png|here]] for details.
+|type        = Photographs
+|obtained    = Submitted as evidence by [[Miles Edgeworth]].
+|episode     = ''[[Farewell, My Turnabout]]''
+}}
+A '''photograph taken by [[Lotta Hart]]''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Farewell, My Turnabout|the murder]] of [[Juan Corrida]].
+
+{{Stub}}
+{{EvidenceNavBoxJFA}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Justice for All]]

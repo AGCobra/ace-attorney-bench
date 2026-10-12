@@ -1,0 +1,27 @@
+{{EvidenceInfo
+|name        = Sorin's notebook
+|image       = <gallery>
+               Sorin's Notebook.png|Normal
+               Sorin's Notebook 2 HD.png|Bloodstained
+               </gallery>
+|description = A database-like notebook that chronicles the events of each day in minute detail. <br> ↳ A notebook that records [[Sorin Sprocket|Sorin]]'s memories in minute detail. One of the pages has been torn out.
+|episode     = ''[[Turnabout Time Traveler]]''
+}}
+'''[[Sorin Sprocket]]'s notebook''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Turnabout Time Traveler|the murder]] of [[Dumas Gloomsbury]]. Sprocket used the notebook to record each day's memories in minute detail.
+
+==Summary==
+===Page 1===
+{{Quote||
+Sorin had been writing nothing but ideas for his inventions in this until March 8 of last year, when he abruptly began to chronicle the events of each day in excruciating detail. However, details of the day of the murder have been rendered illegible by a bloodstain.}}
+===Page 2===
+{{Quote||
+One of the pages in Sorin's notebook was torn out in an uncharacteristically rough way. On it was written the words "I struck and killed Dumas."}}
+
+==Gallery==
+<gallery widths="185">
+File:RAL Notebook.png|Front cover
+</gallery>
+{{Stub}}
+{{EvidenceNavBoxSoJ}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Spirit of Justice]]

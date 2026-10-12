@@ -1,0 +1,48 @@
+{{CharacterTab2|Léon}}
+{{Character
+|image      = Léon.png
+|occupation = [[Berry Big Circus|Circus]] lion
+|status     = Deceased (June 2017)
+|eyes       = Golden
+|hair       = Yellow-brown
+|friends    = '''[[Regina Berry]]''' (animal tamer)
+|affiliates = '''[[Bat]]''' (victim; comatose) <br> '''[[Acro]]''' (victim; arrested) <br> '''[[Russell Berry]]''' (ringmaster & killer; deceased)
+|alias      = Lyin' the Lion{{tt|*|by Moe}} <br> The king of the jungle{{tt|*|by Acro}}
+|japanese   = レオン<br>(''Reon'')
+|french     = Léon
+|german     = Léon
+|spanish    = Leo
+|italian    = Leon
+|debut      = ''[[Turnabout Big Top]]'' (allusions)
+|chinese=雷恩<br>(''Léiēn'')|latam=Leo|ptbr=Leon}}
+{{EvidenceInfo
+|image       = Léon.png
+|description = The animal [[Berry Big Circus|show]]'s lion. Shot by [[Russell Berry|the Ringmaster]] six months ago for biting [[Bat|a performer]].
+|type        = Other
+|obtained    = Received from [[Regina Berry|Regina]].
+|episode     = ''[[Turnabout Big Top]]''
+}}
+{{Quote|Phoenix Wright|(Léon the lion... [[Regent]] and [[Regina Berry|Regina]]... Interesting name choices...)|''[[Turnabout Big Top]]''}}
+
+'''Léon''' was a lion at the [[Berry Big Circus]]. Until his death, he performed with the lion tamer [[Regina Berry]], daughter of the circus's owner, [[Russell Berry]]. He was put down by the ringmaster after an accident that put [[Bat]], a performer at the circus, into a coma.
+
+==Death==
+One of Regina Berry's acts was to put her head inside Léon's mouth. One day, [[Bat]] made a bet with Regina; if he could put his head into Léon's mouth, she would have to go on a date with him. Bat duly put his head in the animal's mouth but events quickly spiralled out of control.
+
+Regina had earlier covered Bat's scarf in pepper as a practical joke. This caused the lion to sneeze and bite down on the young acrobat. His older brother [[Acro]] tried to save his sibling, but was severely injured in the process, losing the use of his legs. Bat himself was put into a coma.
+
+To Acro's annoyance, Regina believed Bat was only sleeping, failing to understand the seriousness of the situation. After the incident, the ringmaster of the circus, Russell Berry, shot Léon and covered up the entire accident for fear that the circus would be shut down. Unfortunately, it was far from over. Acro's feelings of resentment towards Regina culminated in an attempt on her life that ended with the [[Turnabout Big Top|accidental death]] of the ring master.
+
+==Name==
+* "'''Léon'''" is a French male given name that comes from the Latin word for lion (''leō''), which in turn, comes from the Ancient Greek word for lion (''λέων''; ''leōn'').
+* In-game, the lion was named by Russell Berry who felt that names should be "simple and easy to associate". [[Moe]], who named all the other circus animals, attempted to name him "Lyin' the Lion" but the ringmaster intervened and bluntly told the clown, "Don't lie to yourself. That name is awful."
+
+{{CharacterJFA|c}}
+{{EvidenceNavBoxJFA|c}}
+{{DEFAULTSORT:Leon}}
+[[Category:Evidence]]
+[[Category:Characters]]
+[[Category:Male characters]]
+[[Category:Animals]]
+[[Category:Deceased characters]]
+[[Category:Phoenix Wright: Ace Attorney - Justice for All]]

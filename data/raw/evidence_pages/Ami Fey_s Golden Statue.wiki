@@ -1,0 +1,15 @@
+{{EvidenceInfo
+|name        = Ami Fey's Golden Statue
+|image       = Ami Fey's statue.png
+|description = A statue of [[Ami Fey|the founder]] of the [[Kurain Channeling Technique]]. Is holding the [[Shichishito]]. <br> ↳ A statue of the founder of the Kurain Channeling Technique. Moved the night of the crime. <br> ↳ Carried into the [[Basement Warehouse|basement warehouse]] the day of the crime. Moved again that night.
+|type        = Other
+|obtained    = Obtained in [[Lordly Tailor]]'s [[Basement Warehouse]].
+|episode     = ''[[The Stolen Turnabout]]''
+}}
+A '''golden statue of [[Ami Fey]]''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[The Stolen Turnabout|the murder]] of [[Kane Bullard]].
+[[File:Ami Fey Golden Statue.png|thumb|The golden statue of Ami Fey holding the Shichishito in 2018.]]
+
+{{Stub}}
+{{EvidenceNavBoxT&T}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Trials and Tribulations]]

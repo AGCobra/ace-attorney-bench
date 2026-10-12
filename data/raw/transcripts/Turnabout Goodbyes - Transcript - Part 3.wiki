@@ -1,0 +1,5040 @@
+{{Case Tab|Turnabout Goodbyes}}
+[[File:Case4art.png|thumb|200px|center]]
+
+{{Transcript Tab6|Turnabout Goodbyes}}
+
+<center>{{Color|green|December 26<br>Detention Center<br>Visitor's Room}}</center>
+
+
+Phoenix:<br>
+Maya!
+
+Maya:<br>
+Hey! Nick, it's you! I'm glad Mr. Edgeworth made it through the day okay. It's a relief...
+
+Phoenix:<br>
+Hey. Why'd you do that, anyway?
+
+Maya:<br>
+... I don't know. I... just knew I had to do something. I know I'm not the lawyer my sister was... ... I'm sorry.
+
+Phoenix:<br>
+Well, you did save the trial... Just, behave from now on, okay?
+
+Maya:<br>
+O... Okay.
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Questioning
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Have you been questioned yet?
+
+Maya:<br>
+No... not yet. Detective Gumshoe was here just now. He said "seeing as this is your first offense, we'll let you go after questioning."
+
+Phoenix:<br>
+Whew...
+
+Maya:<br>
+Oh, and he wanted me to get bail money ready. You can pay for me, okay?
+
+Phoenix:<br>
+Huh? How much?
+
+Maya:<br>
+I don't know. I guess they'll send you a bill or something.
+
+Phoenix:<br>
+{{Color|#0070C0|(Why do I picture giant bales of money every time I hear the word "bail"?)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Mia
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Any luck with Mia...?
+
+Maya:<br>
+None... I can't get through to her at all. I tried... I really did! I don't know what to do... ... I think I probably shouldn't have stopped my training.
+
+Phoenix:<br>
+{{Color|#0070C0|(Hmm... she sounds like she really did do her best. I should check and see if there are any waterfalls in the local area...)}}
+
+Maya:<br>
+I wonder if I'll ever see my sister again...
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Attorney's Badge
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+It must be nice, Nick. You can just show that to anyone and say "I'm a lawyer!" But, spirit mediums, well...
+
+Phoenix:<br>
+I dunno, with your clothes, I bet at least some people would recognize you...
+
+Maya:<br>
+But these are medium-in-training clothes... I wonder if I'll ever be a proper medium...
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Lake Photo
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+Isn't that the enlarged photo Lotta was talking about?
+
+Phoenix:<br>
+Uh huh.
+
+Maya:<br>
+Huh... It's nice and big... but you can't really see the faces any clearer, can you?
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Misty Fey's Photo
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+My... mother. ...
+
+Phoenix:<br>
+{{Color|#0070C0|(Now that I've shown her the picture, I'm not so sure it was the right thing to do. No... I'm pretty sure it was the wrong thing to do.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Gourdy Article
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+I want to see Gourdy, too!
+
+Phoenix:<br>
+If he really exists.
+
+Maya:<br>
+Well, I'd say a photograph is pretty good proof! Once this trial is over, let's get some fishing poles and go down to the lake!
+
+Phoenix:<br>
+{{Color|#0070C0|(Even if there is a monster in that lake, {{Color|#E16935|fishing poles}} sound like a BAD idea...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Pistol Bullet
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+So the markings on this bullet and the barrel of the pistol matched?
+
+Phoenix:<br>
+Hey, I'm surprised you remembered that!
+
+Maya:<br>
+How could I forget after von Karma rubbed it in so much? So, which one of these are the ballistic markings?
+
+Phoenix:<br>
+I'm... not really sure.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Pistol
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+Mr. Edgeworth's prints are on this pistol, aren't they?
+
+Phoenix:<br>
+Yes... the prints from his right hand. But they must have gotten on there at some other time other than the shooting.
+
+Maya:<br>
+What? Really!?
+
+Phoenix:<br>
+{{Color|#0070C0|(The shooter used his {{Color|#E16935|left hand}}, after all...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Anything else
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+Sorry... I'm fresh out of ideas.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+<center>{{Color|green|December 26<br>Wright & Co. Law Offices}}</center>
+
+
+Phoenix:<br>
+... Sure is quiet here with nobody around. Right... I have to get Maya out of that detention cell soon!
+
+-----
+
+<center>{{Color|green|December 26<br>Police Department<br>Criminal Affairs}}</center>
+
+
+Phoenix:<br>
+{{Color|#0070C0|(Detective Gumshoe's not here...)}}
+
+Police:<br>
+Gumshoe's at the scene again today.
+
+Phoenix:<br>
+Huh? Oh, really?
+
+Police:<br>
+He's a live wire that one. Got into a fight with the chief for not following protocol...
+
+Phoenix:<br>
+{{Color|#0070C0|(Not following protocol...? I bet he wouldn't help them build the case against Edgeworth...)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Detective
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+That must be one of the detectives. He's mumbling something to himself.
+
+Police:<br>
+"Don't do anything rash! Why jump...? ...You have every reason to live!"
+
+Phoenix:<br>
+... He must be doing image training for talking down a potential suicide.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Chief
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+This must be the chief of the detectives here. He's glued to his computer screen.
+
+Chief:<br>
+Wha...!? Rook to Bishop 7... Checkmate!? I don't believe it!
+
+Phoenix:<br>
+{{Color|#0070C0|(He must be playing chess on the computer...)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+<center>{{Color|green|December 26<br>Grossberg Law Offices}}</center>
+
+
+Phoenix:<br>
+Apparently, Mr. Grossberg is on vacation today. Well, I guess I can come back tomorrow if I need anything.
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Bookshelf
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Expensive-looking mahogany bookshelves, filled with expensive-looking books. Hmm... funny... they don't look like they've ever been read.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Desk
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+A solid mahogany desk. The wood's been polished to a deep luster.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Vacant wall
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+I guess Mr. Grossberg isn't getting that painting back. I feel kind of bad for him...
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Potted plant
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+An expensive potted plant. No idea what kind of plant it is, but it's probably the most expensive one available.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Table
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+A table for clients. Hmm... an elegant ebony case, and if I'm not mistaken, that lighter's made of solid gold. Even I can tell someone here's got money to burn.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+<center>{{Color|green|December 26<br>Gourd Lake Park<br>Entrance}}</center>
+
+
+Phoenix:<br>
+There are fewer than there were yesterday, but the cops are still around in the park. I wonder if Detective Gumshoe is here today?
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Trees
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+I feel winter's chill from the bare leaf trees today... There's a lot of trees here. I guess that's why they call it a "nature park." It's quite pretty when the cherry trees along the lakeside blossom in spring. Today... it's just cold.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Sign
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+The sign says "Gourd Lake Nature Park." This place is full of families picnicking on the weekend. It's a little cold for picnicking these days, though.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+<center>{{Color|green|December 26<br>Gourd Lake<br>Public Beach}}</center>
+
+
+Phoenix:<br>
+Haven't seen Larry around at all. Probably off paying through the nose on a date with the lovely Kiyance...
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Lake
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+The famous Gourd Lake... Its green waters stretch out on both sides... It's a pretty big lake, really.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+<center>{{Color|green|December 26<br>Boat Rental Shop}}</center>
+
+
+Phoenix:<br>
+{{Color|#0070C0|(Looks like the boat rental shop is closed today, too.)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Shop
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+A small boat rental shop. Doesn't look like anyone is around. They're probably closed because of the murder.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Boats
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+There are some boats floating at the dock. The murder took place in a boat from this dock... Apparently, the police took away the actual boat that was used that night. Indeed, there's space for one more boat at the dock.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+<center>{{Color|green|December 26<br>Gourd Lake Woods}}</center>
+
+
+Phoenix:<br>
+Hey, Detective Gumshoe!
+
+Gumshoe:<br>
+Hey, pal! The trial today, it, er... ...
+
+Phoenix:<br>
+Yes? What about the trial?
+
+Gumshoe:<br>
+Well, I was going to say "good show," but it wasn't really all that... {{tt|Though you did save Mr. Edgeworth, I guess...|Changed from [Though you did save Edgeworth, I guess...] in the original release}} I just wasn't sure how to thank you... you know?
+
+Phoenix:<br>
+Er... thanks.
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Camera
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Lotta's camera is staring out at the lake, as usual. Even a novice like me can tell that camera must cost a pretty penny. I hope she doesn't leave it out here to get stolen.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Sign
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+The sign says "{{Color|#E16935|No Camping.}}" Funny place to pick to pitch your tent.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Campfire
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+I wonder why she brought a camping cooker with her? There's a convenience store right up the street... I guess she wanted to get into the outdoor spirit.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = SUV
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+I don't think Lotta takes very good care of her SUV. It's covered with dents. I can't believe anyone would drive their car down here.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Tomorrow's trial
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Detective Gumshoe? Any idea what strategy von Karma is planning for tomorrow?
+
+Gumshoe:<br>
+It sounds like he's bringing in another witness!
+
+Phoenix:<br>
+Another witness!? Oh, right, he said something about that in the trial today...
+
+-----
+
+Karma:<br>
+There were {{Color|#E16935|two witnesses}}!
+
+-----
+
+Phoenix:<br>
+I was wondering who that other witness was! Er... who was it?
+
+Gumshoe:<br>
+S... sorry, pal. As much as I'd like to, I'm not at liberty to divulge that information.
+
+Phoenix:<br>
+{{Color|#0070C0|(Right...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Prosecutor Edgeworth
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Oh, right... I wanted to ask you something about Edgeworth.
+
+Gumshoe:<br>
+What's up?
+
+Phoenix:<br>
+Is he afraid of earthquakes? I never heard anything about that before.
+
+Gumshoe:<br>
+... Mr. Edgeworth doesn't talk about himself too much, see. But there's one thing that's clear as day... Him hating crime the way he does... And him becoming a lawyer... And him being scared of earthquakes... It all started with that incident.
+
+Phoenix:<br>
+The {{Color|#E16935|DL-6 Incident}}?
+
+Gumshoe:<br>
+Yep, that's the one. Fifteen years ago... when he saw his father shot before his very eyes! He still feels the pain now, you can see it in his eyes.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Maya Fey
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+I wanted to talk to you about Maya Fey...
+
+Gumshoe:<br>
+Huh? She's not out on bail yet? That's strange. I told 'em to let her go as soon as they had their report written up. Man... I don't know what would have happened in that courtroom today if it weren't for her. Seeing her getting dragged out by the bailiff... I'll be honest with you, pal. I shed a tear or two. {{tt|Mr. Edgeworth, he was so moved I saw his lip trembling.|Changed from [Edgeworth, he was so moved I saw his lip trembling.] in the original release}}
+
+Phoenix:<br>
+Really!? {{Color|#0070C0|(Cold-as-ice Edgeworth!?)}}
+
+Gumshoe:<br>
+He was really grateful for what she did, you know.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Attorney's Badge
+}}
+
+{{NavBox row
+|
+|
+Gumshoe:<br>
+I think it's a little early for you to be proudly waving that thing around. You can be proud of yourself when you get Mr. Edgeworth declared innocent, pal!
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Lotta's Camera
+}}
+
+{{NavBox row
+|
+|
+Gumshoe:<br>
+That woman really took us for a ride, didn't she? Claiming she was a witness to a murder and all...
+
+Phoenix:<br>
+Still, if it weren't for her photograph, Mr. Edgeworth wouldn't have made it today.
+
+Gumshoe:<br>
+Oh, huh, really?
+
+Phoenix:<br>
+{{Color|#0070C0|(Umm... you were at the trial, weren't you, Detective?)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Robert's Autopsy Report
+}}
+
+{{NavBox row
+|
+|
+Gumshoe:<br>
+Robert Hammond... He was the defense attorney in the DL-6 Incident trial. He's the one who got the sole suspect off the hook. I wonder what Mr. Edgeworth thinks of him. Not much, I'd wager.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Lake Photo
+}}
+
+{{NavBox row
+|
+|
+Gumshoe:<br>
+I don't care who you are, no one can tell me that that's Mr. Edgeworth! I mean, come on, it doesn't look like him at all!
+
+Phoenix:<br>
+But Edgeworth has admitted he was on the boat.
+
+Gumshoe:<br>
+Then he's the one being shot, then!
+
+Phoenix:<br>
+He seemed fine in court today...
+
+Gumshoe:<br>
+... Details, pal, details! Whose side are you on, anyway?
+
+Phoenix:<br>
+{{Color|#0070C0|(All I'm saying is we have to respect the evidence...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Pistol Bullet
+}}
+
+{{NavBox row
+|
+|
+Gumshoe:<br>
+Yep, it was fired from the murder weapon, without a doubt.
+
+Phoenix:<br>
+From a meter away... so it would have to have been from someone else on the boat.
+
+Gumshoe:<br>
+Hmm...
+
+Phoenix:<br>
+What do you make of this, Detective Gumshoe?
+
+Gumshoe:<br>
+Hey, making something of things is your job!
+
+Phoenix:<br>
+Er... right. {{Color|#0070C0|(Since when do lawyers have to do detectives' work for them!?)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Pistol
+}}
+
+{{NavBox row
+|
+|
+Gumshoe:<br>
+Maybe you should tell me why Mr. Edgeworth's prints were on the weapon, pal.
+
+Phoenix:<br>
+Huh? How should I know!?
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Lotta's Deposition
+}}
+
+{{NavBox row
+|
+|
+Gumshoe:<br>
+Now, she heard two gunshots, right?
+
+Phoenix:<br>
+But wait... Look at the Court Record! According to this, the murder weapon was fired {{Color|#E16935|three times}}!
+
+Gumshoe:<br>
+What!? How's that possible!?
+
+Phoenix:<br>
+Where was the third shot fired?
+
+Gumshoe:<br>
+I wonder... Maybe it was a practice shot or something?
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Anything else
+}}
+
+{{NavBox row
+|
+|
+Gumshoe:<br>
+Sorry to disappoint you, pal. I'm drawing a blank.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+''After clearing all Talk options:''
+
+Gumshoe:<br>
+I'm going to head back to the station. I'll get the report on Maya and get her out of there as soon as I can.
+
+Phoenix:<br>
+Thank you. Oh, wait! Umm... I was wondering, how much is bail going to be?
+
+Gumshoe:<br>
+Don't worry about that. Mr. Edgeworth is posting the whole amount.
+
+Phoenix:<br>
+What? Edgeworth...?
+
+Gumshoe:<br>
+Didn't I tell you? He's grateful to her for what she did. Alright, pal. Well don't forget to go pick her up, okay?
+
+Phoenix:<br>
+{{Color|#0070C0|(Hmm... Maybe I can get Edgeworth to pay this month's rent, too...)}}
+
+-----
+
+''After clearing all Talk options in Gourd Lake Woods:''
+
+<center>{{Color|green|December 26<br>Detention Center<br>Visitor's Room}}</center>
+
+
+Maya:<br>
+Hey, Nick! You finally came! They just finished the paperwork, I'm free to go.
+
+Phoenix:<br>
+Free at last, eh?
+
+Maya:<br>
+Those interrogators were really mean! They were like "okay, what did you do THIS time?" Like I was some kind of criminal! Can you believe it?
+
+Phoenix:<br>
+Well, they let you out in the end, didn't they?
+
+Maya:<br>
+Mmm... Oh, that reminds me... Thanks for bail.
+
+Phoenix:<br>
+Thank Edgeworth.
+
+Maya:<br>
+Huh?
+
+Phoenix:<br>
+He posted bail for you. Said he was grateful for what you did.
+
+Maya:<br>
+Mr. Edgeworth did that...? ... I have to make it up to him! We've got to win this case, Nick!
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = What to do
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+What do you think we should do next?
+
+Maya:<br>
+We're kind of lacking in the clues department. We could go to the park and look for Gourdy.
+
+Phoenix:<br>
+...
+
+Maya:<br>
+I-I was kidding!
+
+Phoenix:<br>
+Still, if there are any clues out there, the park's as good a bet as any. What do you say? Shall we head down there?
+
+Maya:<br>
+Sure!
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Any ideas
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Have you noticed anything lately?
+
+Maya:<br>
+Hmm... You know, I did notice one thing while I was here in detention. It's really pretty comfortable here. It's warm, and they keep it very clean.
+
+Phoenix:<br>
+I meant have you noticed anything about the case...?
+
+Maya:<br>
+Well... Not much more than that, no.
+
+Phoenix:<br>
+{{Color|#0070C0|(She's probably still upset about Mia. I should leave her alone.)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+''Wright & Co. Law Offices''
+
+Maya:<br>
+Ahh! Fresh air! I gotta say, freedom feels great.
+
+Phoenix:<br>
+Behave yourself in the courtroom tomorrow, okay?
+
+Maya:<br>
+Heh heh heh. Misbehaving's much more fun.
+
+Phoenix:<br>
+It's not going to be so much fun when Edgeworth refuses to pay your bail again.
+
+Maya:<br>
+... Right. I'll behave.
+
+Phoenix:<br>
+{{Color|#0070C0|(Oh dear...)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = What to do
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Well, what should we do?
+
+Maya:<br>
+I don't know! I've been in detention this whole time. I think I'll let you decide what we should do. Deal?
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Any ideas
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Well? Any thoughts you want to share?
+
+Maya:<br>
+Well, I was detention all day. I think I'd like more time to think.
+
+Phoenix:<br>
+{{Color|#0070C0|(Poor Maya, she probably thought about Mia the whole time she was in there...)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Anything
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+Don't waste time showing me things! We have to get cracking on this case! You know the enemy has more tricks up his sleeve! He's bringing in another witness!
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+<center>{{Color|green|December 26<br>Detention Center<br>Visitor's Room}}</center>
+
+
+Phoenix:<br>
+Looks like Edgeworth is in questioning.
+ 
+Maya:<br>
+Let's come back later.
+ 
+Phoenix:<br>
+Guess so...
+
+-----
+
+<center>{{Color|green|December 26<br>Gourd Lake Park<br>Entrance}}</center>
+
+
+Maya:<br>
+There aren't many cops around today, are there?
+ 
+Phoenix:<br>
+They're probably back at the precinct, working up the case against Edgeworth.
+ 
+Maya:<br>
+Mmm...
+ 
+Lotta:<br>
+Hey y'all!
+ 
+Maya:<br>
+Hey, it's Lotta!
+ 
+Lotta:<br>
+Y'all really did it today...
+ 
+Phoenix:<br>
+Wh-what did we do now?
+ 
+Lotta:<br>
+Naw, I'm not complaining! See, I did a little thinking. A little... self-reflection, you might say. I realized that bein' a witness is a mighty big responsibility. But I just went up there and started blabbing any old thing that came to mind.
+ 
+Phoenix:<br>
+Lotta...
+ 
+Lotta:<br>
+So, you see, I want to make it up to y'all.
+ 
+Phoenix:<br>
+"Make it up"...?
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Today's trial
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+What did you think of the trial?
+
+Lotta:<br>
+To be honest, I was doin' it half just to say I'd been a witness... Even though I didn't really see anything. I kinda convinced myself I had though... I'm sorry, I know I caused y'all a lot of trouble.
+
+Maya:<br>
+Well, memory is a tricky, vague little thing.
+
+Lotta:<br>
+Yeah, I sure know that now. I'll be fine the next time I witness a murder!
+
+Maya:<br>
+Right!
+
+Phoenix:<br>
+{{Color|#0070C0|(You mean the FIRST time you witness a murder...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Gourdy
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+What about Gourdy?
+
+Lotta:<br>
+Right! Well, the way I figure, the trial's only stoking the flames of Gourdy fever! I'll get my exclusive photos and rocket to stardom!
+
+Maya:<br>
+All right, Lotta! You go, girl! I wish I could be an investigative photographer too!
+
+Phoenix:<br>
+{{Color|#0070C0|(Finish your spirit medium training first!)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Making it up
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Lotta, what do you mean by "making it up to us"?
+
+Lotta:<br>
+Well, ya see... Actually, I got a bit of information for you.
+
+Maya:<br>
+What!?
+
+Lotta:<br>
+That von Karma didn't want me to say nothin' about it.
+
+Maya:<br>
+Wh-what information!?
+
+Lotta:<br>
+Now we're getting to the heart of it! See, I reckoned we might be able to do ourselves a little "{{Color|#E16935|exchange}}."
+
+Phoenix:<br>
+E-"exchange"? Umm... I thought this was to "{{Color|#E16935|make it up to us}}"...?
+
+Lotta:<br>
+Right! I propose a little exchange, to make it up to you!
+
+Phoenix:<br>
+...
+
+Lotta:<br>
+What!? Information don't come cheap, my friend!
+ 
+Maya:<br>
+Uh...
+
+Lotta:<br>
+Hey! I see you thinking "my, how unsophisticated these southern folks are"!!! It's written all over yer face! Let me tell you, most southerners are WAY more sophisticated than you... I'm just the exception, okay? Well, what'll it be? We gonna deal, or not!?
+
+Maya:<br>
+Wh-what should we do, Nick?
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Deal
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+{{Color|#0070C0|(We don't have any other leads so I don't think we have a choice here...)}} Okay. How much?
+
+Lotta:<br>
+Huh? You completely off your rocker? I may not be sophisticated, but I'm not trying to rob the poor!
+
+''Leads to:''<br>
+"Huh?"
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = No deal
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+I'm sorry... But I've no intention of dealing with you!
+
+Maya:<br>
+Nor do we have any money, anyway!
+
+Lotta:<br>
+You guys make a fine team, you know that? And I can tell you don't have any money, just look at those clothes!
+
+''Leads to:''<br>
+"Huh?"
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Lotta's Camera
+}}
+
+{{NavBox row
+|
+|
+Lotta:<br>
+I'm thinking I should up the sensitivity of my camera mic. Y'all just be sure y'all don't sneeze or nothing when you're in my part of the woods!
+
+Phoenix:<br>
+Right...
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Lake Photo
+}}
+
+{{NavBox row
+|
+|
+Lotta:<br>
+I'm glad I did that enlargement.
+
+Phoenix:<br>
+No kidding. If we didn't have that, Edgeworth would be in prison now, or worse!
+
+Maya:<br>
+There's never a lack of drama when you're on a case, is there, Nick?
+
+Lotta:<br>
+What, are you always on the verge of horrible failure like this!?
+
+Phoenix:<br>
+Umm...
+
+Lotta:<br>
+Careful or the stress'll send you to an early grave.
+
+Phoenix:<br>
+{{Color|#0070C0|(Thanks for the cheerful message of support!)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Gourdy Article
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+Umm... uh... You know, I was wondering...
+
+Lotta:<br>
+Yeah?
+
+Maya:<br>
+What if you get a picture of Gourdy... and it turns out like this enlargement did?
+
+Lotta:<br>
+Y'all crazy!? A blurry picture like this doesn't make a hit story! I need a picture that screams "I am Gourdy! Hear me roar!" I can't turn something like this into the paper! What kind of fool do y'all think I am?
+
+Phoenix:<br>
+{{Color|#0070C0|(The kind of fool that would turn a blurry picture in as evidence in a murder trial? Not to mention claiming she saw something she didn't see!)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Anything else
+}}
+
+{{NavBox row
+|
+|
+Lotta:<br>
+Yep, I'd have to say I know exactly squat about that.
+
+Phoenix:<br>
+{{Color|#0070C0|(It's painfully easy to know when something doesn't catch Lotta's interest...)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+Huh?
+
+Lotta:<br>
+The only fair exchange for information is... information! Listen good-- What I need from you is information about {{Color|#E16935|Gourdy}}!
+
+Maya:<br>
+Whoa-whoa-whoa! {{Color|#E16935|G-Gourdy}}!?
+
+Phoenix:<br>
+B-but Gourdy doesn't... I mean, Gourdy might not exist!
+
+Lotta:<br>
+Then bring me proof that shows he don't!
+
+Phoenix:<br>
+Uh...
+
+Lotta:<br>
+I'll be keepin' watch from the car, okay? You see something, y'all come to me first, got it?
+
+Phoenix:<br>
+O-okay...
+
+Lotta:<br>
+Right! See y'all later!
+
+Phoenix:<br>
+...
+
+Maya:<br>
+Okay, Nick, let's get hunting!
+ 
+Phoenix:<br>
+H-hunting...? You don't seriously mean...
+ 
+Maya:<br>
+Gourdy? I sure do!
+ 
+Phoenix:<br>
+What about Edgeworth!?
+ 
+Maya:<br>
+We're searching for Gourdy for him, Nick! Don't you get it!?
+ 
+Phoenix:<br>
+{{Color|#0070C0|(Okay... and how exactly do we search for a make-believe monster...? Maybe we can find a monster myth specialist?)}}
+
+-----
+
+<center>{{Color|green|December 26<br>Gourd Lake<br>Public Beach}}</center>
+
+
+Phoenix:<br>
+Wh-what's that?
+
+Maya:<br>
+Th-the Steel Samurai, Nick.
+
+Butz:<br>
+Yo! Maya!
+
+Phoenix:<br>
+{{tt|Larry! What the heck is that!?|Changed from [Larry! What the heck is this!?] in the original release}}
+ 
+Butz:<br>
+Oh, it was my girl Kiyance's idea... She was all "if you like, put this here, it would be, like, really cool!" Dude, she gave it to me along with the banner!
+ 
+Maya:<br>
+Wow! That's really impressive she could find those for you!
+ 
+Butz:<br>
+Well, she knows a lot of people. And that show's finished now, so she got 'em for free.
+ 
+Phoenix:<br>
+Right...
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Flags
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Those flags look sadly out of place here. Flapping listlessly back and forth in a cold wind under a cold sky...
+
+Maya:<br>
+I dunno, I think it kind of gives the place a festival atmosphere. It reminds me of the "War of the Eyeglasses"!
+
+Phoenix:<br>
+...? The war of the what!?
+
+Maya:<br>
+Huh? What? You mean, you don't know the War of the Eyeglasses?
+
+Phoenix:<br>
+What the heck is it?
+
+Maya:<br>
+Our local fair used to do it ever summer... Huh, I guess we were the only ones.
+
+Phoenix:<br>
+{{Color|#0070C0|(I ask again, what the heck is it!?)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Steel Samurai inflatable
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Doesn't that Steel Samurai look a little out of place? I mean, it's so huge... I guess it's good advertising.
+
+Maya:<br>
+... Something about this Steel Samurai just doesn't work for me.
+
+Phoenix:<br>
+Huh? Really? It looks pretty well made to me.
+
+Maya:<br>
+Hmph. Still a novice, aren't you, Nick. Really... True connoisseurs like Cody and me don't fall for this kind of stuff.
+
+Phoenix:<br>
+{{Color|#0070C0|(These Steel Samurai fans are obviously in a league of their own...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Compressor
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+What's this machine?
+
+Butz:<br>
+That? That's a compressor. I use it to fill up that balloon there with air.
+
+Maya:<br>
+Huh, neat.
+
+Butz:<br>
+Just got it repaired yesterday! Man, what a drag that was.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Edgeworth
+}}
+
+{{NavBox row
+|
+|
+Butz:<br>
+Yo, Nick! What happened with Edgeworth?
+
+Phoenix:<br>
+Well, we made it through the first day in court all right... I don't know how good our prospects are from here on, though.
+
+Butz:<br>
+Huh.
+
+Maya:<br>
+Hey, Larry, did you know Edgeworth's secret weakness? He's terrified of earthquakes! He acts like a little boy!
+
+Butz:<br>
+Huh? That's weird. I don't think he was ever like that in school.
+
+Maya:<br>
+No? Really?
+
+Butz:<br>
+Well, we were only in the same class for a year. He transferred schools pretty quickly...
+
+Maya:<br>
+Transferred?
+
+Phoenix:<br>
+{{Color|#0070C0|(Right... when the DL-6 Incident happened. Doesn't look like Larry knows about it, though.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The big samurai
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Hey, Larry. What was that big... thing up there before?
+
+Butz:<br>
+Huh? Oh, the big guy? I've had that for about a month, yeah. It's a big hit with the kids!
+
+Phoenix:<br>
+Why wasn't it there yesterday?
+
+Butz:<br>
+Huh? Huh!? Oh... right. Th-the compressor was busted.
+
+Maya:<br>
+Compressor?
+
+Butz:<br>
+Yeah--it's that little unit by my hotdog stand. That what I use to put air in the Steel Samurai! It broke a little while ago so I sent it in for repairs.
+
+Maya:<br>
+Oh. And here I thought you'd inflated it by yourself.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Gourdy Article
+}}
+
+{{NavBox row
+|
+|
+Butz:<br>
+That's the guy that’s selling my dogs faster than I can cook 'em!
+
+Maya:<br>
+Do you think Gourdy really exists?
+
+Butz:<br>
+Nah, I think somebody probably saw something else that they just thought was Gourdy. But I'll keep selling Samurai Dogs until the truth's out!
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Anything else
+}}
+
+{{NavBox row
+|
+|
+Butz:<br>
+Sorry, Nick. I don't know much about that. I am a mere seller of hotdogs.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+<center>{{Color|green|December 26<br>Boat Rental Shop}}</center>
+
+
+Maya:<br>
+... It’s always so quiet, here. I wonder if the boat shop is closed for good?
+
+Phoenix:<br>
+Well, with the murder on the lake and all... They're probably just taking a vacation till it blows over.
+
+Maya:<br>
+I get it.
+
+-----
+
+''After clearing "Making it up" talk option in Gourd Lake Park - Entrance:''
+
+<center>{{Color|green|December 26<br>Gourd Lake Woods}}</center>
+
+
+Lotta:<br>
+Hey y'all! Well? Y'all find anything out about Gourdy?
+
+Maya:<br>
+Umm... no, nothing.
+
+Lotta:<br>
+Well, keep moving! It gets cold out here at nighttime.
+
+Maya:<br>
+It is a little chilly... I... I think I have to sneeze!
+
+Lotta:<br>
+Wh-whoa! No you don't! No sneezing!!!
+
+Maya:<br>
+Whaaa-cho!
+
+klik klik klik klik klik klik klik klik klik klik klik klik klik klik klik klik klik klik klik klik klik klik klik klik
+
+Maya:<br>
+...
+
+Lotta:<br>
+I told y'all NO SNEEZING! See, I set the camera to respond to things a little softer than a "bang." It'd trigger on one of von Karma's finger snaps now!
+
+Maya:<br>
+Oh... I'm sorry.
+
+Lotta:<br>
+Yeah, well, sorry's nice but what about my film!?
+
+Maya:<br>
+Nick... pay the lady.
+
+Phoenix:<br>
+{{Color|#0070C0|(*sob*)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = What happened
+}}
+
+{{NavBox row
+|
+|
+Lotta:<br>
+I learned something in today's trial, that's for sure. Testifyin' is serious business! That's why I decided not to talk about that case any more.
+
+Maya:<br>
+Huh?
+
+Phoenix:<br>
+Whoa--didn't you say you had information about the case!? Tell us that, at least!
+
+Lotta:<br>
+Like I said... I'll trade it for {{Color|#E16935|the dirt on Gourdy}}!
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Gourdy
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+What are you going to do if Gourdy doesn't exist?
+
+Lotta:<br>
+I'll quit being an investigative photographer.
+
+Maya:<br>
+What!?
+
+Lotta:<br>
+After all, I only have one photo to my name so far...
+
+Maya:<br>
+Was it a good one?
+
+Lotta:<br>
+You bet... a yoofoh!
+
+Maya:<br>
+A y-yoofoh...?
+
+Lotta:<br>
+Anyway, if I can't get a career-making photo this time around... Then that's it! I'll quit and go back to school.
+
+Maya:<br>
+Huh? So you really are a university student?
+
+Lotta:<br>
+Yeah, well, I'm takin' a break for a bit.
+
+Maya:<br>
+Right...
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Lotta's Camera
+}}
+
+{{NavBox row
+|
+|
+Lotta:<br>
+I gotta do what I gotta do to get me a picture of Gourdy! That's why I raised the sensitivity of my mic. Just... watch yourself from now on, okay?
+
+Maya:<br>
+Sorry, sorry!
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+<center>{{Color|green|December 26<br>Police Department<br>Criminal Affairs}}</center>
+
+
+Gumshoe:<br>
+Hey there, pal. What's up? You look out of sorts. Wait... you didn't go and do something that's going to hurt Mr. Edgeworth's case again!
+ 
+Phoenix:<br>
+What do you mean, "again"!?
+ 
+Gumshoe:<br>
+Whatever, have a seat, pal. I'm here for you if you need anything. Besides money, that is.
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Detective
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+That must be one of the detectives. He's mumbling something to himself.
+
+Police:<br>
+"You're under arrest! I have a warrant... You have the right to remain silent, you have the right to an attorney..."
+
+Phoenix:<br>
+... He must be doing image training for making arrests.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The investigation
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+How is the investigation proceeding?
+
+Gumshoe:<br>
+It's not, really. We have another meeting coming up... We're supposed to talk about Mr. Edgeworth's motive...
+
+Maya:<br>
+His motive?
+
+Gumshoe:<br>
+See, Mr. Edgeworth's father died in {{Color|#E16935|the DL-6 Incident}}... And the guy who got the lone suspect declared innocent was the victim in this case... {{Color|#E16935|Robert Hammond}}. They're saying that's why Mr. Edgeworth shot him.
+
+Phoenix:<br>
+{{Color|#0070C0|(And Edgeworth never talks about his past... I bet they'll drag that out and hit him with it in court tomorrow, too...)}}
+
+Maya:<br>
+Poor Edgeworth...
+
+Gumshoe:<br>
+I gotta admit, it doesn't look good, pal.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Gourdy
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+Say, Detective Gumshoe. Do you know "Gourdy"?
+
+Gumshoe:<br>
+The monster down in Gourd Lake? Not personally, no.
+
+Maya:<br>
+{{tt|Well... we're looking for it.|Changed from [Well... we're looking for him.] in the original release}}
+
+Gumshoe:<br>
+Huh!? Are you out of your minds!?
+
+Maya:<br>
+Eeek!
+
+Gumshoe:<br>
+You got time to go wild monster hunting!? How about doing a little questioning for me then!?
+
+Maya:<br>
+Oh... Detective Gumshoe is scaring me, Nick.
+
+-----
+
+Phoenix:<br>
+I told Detective Gumshoe about the deal with Lotta.
+
+Maya:<br>
+Nick! Try telling him sooner next time!
+
+Phoenix:<br>
+Er, sorry.
+
+-----
+
+Gumshoe:<br>
+... I see, pal. Sorry for shoutin' at you. ... Okay! I, Detective Gumshoe, will aid your search for Gourdy!
+
+Maya:<br>
+H-huh!?
+
+Gumshoe:<br>
+I'll loan you one of our newest {{Color|#E16935|secret weapons}} for finding evidence!
+
+Maya:<br>
+Really!?
+
+Gumshoe:<br>
+You can take whichever one you like!
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Secret weapons (appears after "Gourdy")
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+Okay, give us the goods!
+
+Gumshoe:<br>
+Hold on now, everything in due time. First, let me show 'em to you! These are our best and brightest! Introducing Secret Weapon No. 1: "{{Color|#E16935|Missile}}"!
+
+Maya:<br>
+M-M-Missile?
+
+Gumshoe:<br>
+He's a K-9 police dog, still in training! Missile! Missile! Here, boy...
+
+Missile:<br>
+Woof.
+
+Gumshoe:<br>
+Here he is.
+
+Maya:<br>
+Hey, he's cute! Look, Nick! Cute dog!
+
+Phoenix:<br>
+{{Color|#0070C0|(A cute dog... And this will help us... how?)}}
+
+Missile:<br>
+Woof.
+
+Gumshoe:<br>
+Next, Secret Weapon No. 2... {{Color|#E16935|A fishing pole}}! Here, this is my own personal pole.
+
+Phoenix:<br>
+Detective Gumshoe... we're looking for a monster...
+
+Gumshoe:<br>
+Yeah!
+
+Phoenix:<br>
+How are we supposed to catch a whole sea monster with a fishing pole!?
+
+Gumshoe:<br>
+Never know 'til you try, pal!
+
+Phoenix:<br>
+...!
+
+Gumshoe:<br>
+Okay, this next one is the last one.
+
+Phoenix:<br>
+{{Color|#0070C0|(No, please, I'm already overwhelmed by our choices.)}}
+
+Gumshoe:<br>
+Secret Weapon No. 3! {{Color|#E16935|A metal detector}}! Here.
+
+Phoenix:<br>
+Detective Gumshoe... we're looking for something alive.
+
+Gumshoe:<br>
+Right!
+
+Phoenix:<br>
+How are we supposed to find it with a metal detector!?
+
+Gumshoe:<br>
+Hey, you never know! It might have been eating soda cans! Well, which will it be!?
+
+Maya:<br>
+Umm... I can't make up my mind, Nick. They all seem so perfect!
+
+Phoenix:<br>
+I can't make up my mind, either... for the totally opposite reason. {{Color|#0070C0|(Oh well, I suppose it can't hurt to borrow one of them.)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Borrow Missile
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Can we borrow Missile?
+
+Gumshoe:<br>
+Sure thing, pal. Be good to 'im!
+
+Missile:<br>
+Woof.
+
+Maya:<br>
+He's sooooo cute!
+
+Phoenix:<br>
+{{Color|#0070C0|(Oh boy...)}}
+
+{{Color|#0070C0|Borrowed K-9 unit Missile from Detective Gumshoe.}}
+
+''Leads back to Talk options''
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Borrow the fishing pole
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Can we borrow that flimsy-looking fishing pole?
+
+Gumshoe:<br>
+Sure thing, pal. Oh, if it breaks, be sure to dispose of it properly, okay?
+
+Phoenix:<br>
+Er... right.
+
+{{Color|#0070C0|Borrowed Fishing Pole from Detective Gumshoe.}}
+
+''Leads back to Talk options''
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Borrow the metal detector
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Can we borrow that metal detector?
+
+Gumshoe:<br>
+Sure thing, pal.
+
+Phoenix:<br>
+I'm not sure what we're going to find with this...
+
+Gumshoe:<br>
+Remember: you're hunting for a monster. Anything is possible! Anything!
+
+{{Color|#0070C0|Borrowed Metal Detector from Detective Gumshoe.}}
+
+''Leads back to Talk options''
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Secret weapons (subsequent times)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Detective Gumshoe, can we borrow one of the other things?
+
+Gumshoe:<br>
+Hmm? Yeah, sure, pal! But I have to take back the last one I lent you, department policy. Well, take your pick. Which will it be?
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Borrow Missile
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Can we borrow Missile?
+
+Gumshoe:<br>
+Sure thing, pal. Be good to 'im!
+
+Missile:<br>
+Woof.
+
+Maya:<br>
+He's sooooo cute!
+
+Phoenix:<br>
+{{Color|#0070C0|(Oh boy...)}}
+
+{{Color|#0070C0|Borrowed K-9 unit Missile from Detective Gumshoe.}}
+
+''Leads back to Talk options''
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Borrow the fishing pole
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Can we borrow that flimsy-looking fishing pole?
+
+Gumshoe:<br>
+Sure thing, pal. Oh, if it breaks, be sure to dispose of it properly, okay?
+
+Phoenix:<br>
+Er... right.
+
+{{Color|#0070C0|Borrowed Fishing Pole from Detective Gumshoe.}}
+
+''Leads back to Talk options''
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Borrow the metal detector
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Can we borrow that metal detector?
+
+Gumshoe:<br>
+Sure thing, pal.
+
+Phoenix:<br>
+I'm not sure what we're going to find with this...
+
+Gumshoe:<br>
+Remember: you're hunting for a monster. Anything is possible! Anything!
+
+{{Color|#0070C0|Borrowed Metal Detector from Detective Gumshoe.}}
+
+''Leads back to Talk options''
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Missile
+}}
+
+{{NavBox row
+|
+|
+Gumshoe:<br>
+Missile is a big star in criminal affairs.
+
+Maya:<br>
+Why's he named "Missile"?
+
+Gumshoe:<br>
+Huh... now that you mention it, I'm not sure. But I hear he's aptly-named, for what it's worth.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Fishing Pole
+}}
+
+{{NavBox row
+|
+|
+Gumshoe:<br>
+It's funny, one day I woke up and I wanted a fishing pole.
+
+Maya:<br>
+Do you like fishing?
+
+Gumshoe:<br>
+I've never gone. I just wanted one so bad, I went out and bought it. I've never used it, actually.
+
+Phoenix:<br>
+{{Color|#0070C0|(Must have been one of those mid-life crisis things...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Metal Detector
+}}
+
+{{NavBox row
+|
+|
+Gumshoe:<br>
+As you can see, it's a metal detector. We use it to look for bullets in the ground. If you can find that monster with it, all the better!
+
+Phoenix:<br>
+{{Color|#0070C0|(I'm not so hopeful...)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+''Gourd Lake Public Beach''
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = If Missile is added to the Court Record
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+Hey, Nick...
+
+Phoenix:<br>
+Hmm?
+
+Maya:<br>
+Missile's been acting strangely...
+
+Phoenix:<br>
+"Missile"? Oh, oh right. That little... creature of yours.
+
+Butz:<br>
+Hey, I love lil' doggies! Good boy, good boy.
+
+Missile:<br>
+Grrraaaaaaarh!
+
+Maya:<br>
+Wh-what's wrong, Missile?
+
+Missile:<br>
+... Yip yip yip yip yip yip yip yip yip yip yip yip yip yip!
+
+Maya:<br>
+Eeeeek! Missile! Misssssssssssile!
+
+Missile:<br>
+Munch munch munch munch munch munch munch munch Munch munch munch munch munch munch munch munch
+
+Butz:<br>
+Wh-whoa! Stop that thing! Cannibal! It's eating my Samurai Dogs! ...! ... My Samurai Dogs... *sniff*
+
+Maya:<br>
+Wow. He ate every single one.
+
+Phoenix:<br>
+I'm sorry, Larry...
+
+Butz:<br>
+"Sorry"!? "Sorry" don't pay my bills, Nick!
+
+Phoenix:<br>
+Ah hah hah... {{Color|#0070C0|(It's going to have to this time...)}}
+}}
+{{Boxes end}}
+
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Missile
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+Hey Larry! Look, it's Missile! Isn't he cute?
+
+Butz:<br>
+K-keep that mutt away from me! What am I going to tell the big boss?
+
+Maya:<br>
+There's a "big boss" in charge of your hot dog stand? Nick! Maybe the stand is a front for a mafia money laundering scheme!!!
+
+Phoenix:<br>
+Maya... I think you should probably try to look a little sorry about what happened.
+
+Maya:<br>
+Oh, right!
+
+Butz:<br>
+Heh... My poor dogs...
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Fishing Pole
+}}
+
+{{NavBox row
+|
+|
+Butz:<br>
+You know, you can't catch many fish in this lake.
+
+Maya:<br>
+I'm not after small fry. I'm after the biggest fry of them all... Gourdy!
+
+Butz:<br>
+... You really going to try to fish out a monster?
+
+Maya:<br>
+To save Edgeworth, yes!
+
+Butz:<br>
+... Brings a tear to my eye, in more ways than one.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+''Gourd Lake Woods''
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = If Fishing Pole is added to the Court Record
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+Mmm. Okay, Nick, this looks like a good spot!
+
+Phoenix:<br>
+A good spot... for what?
+
+Maya:<br>
+Time to do some fishing!
+
+Phoenix:<br>
+{{Color|#0070C0|(She's serious...)}} Umm... What are you going to use for bait?
+
+Maya:<br>
+Oh...
+
+Phoenix:<br>
+Yeah. "Oh."
+
+Maya:<br>
+Mmm...
+
+Phoenix:<br>
+I figured something like this would happen. We should have brought Missile along with us, too. At least then we'd have bait.
+
+Maya:<br>
+...!!! N-Nick...! How could you!
+
+Phoenix:<br>
+I'm kidding! I'm kidding!
+
+Maya:<br>
+Hmph! Some jokes are better left untold.
+
+Phoenix:<br>
+{{Color|#0070C0|(Oof! She hit me!)}}
+
+Maya:<br>
+Okay... Watch this, Nick!
+
+Phoenix:<br>
+Just try not to reel in any empty cans or boots, okay?
+
+Maya:<br>
+Here we go! Ack! M-my leg!
+
+<nowiki>*whump*</nowiki>
+
+klik klik klik klik klik klik klik klik klik klik klik klik klik klik klik klik klik klik klik klik
+
+Lotta:<br>
+Hey! Wh-what are you doing!
+
+Maya:<br>
+Sorry, Lotta...
+
+Lotta:<br>
+Don't tell me y'all are on some film company's payroll!
+
+Maya:<br>
+Nick, pay her.
+
+Phoenix:<br>
+{{Color|#0070C0|(Dear, dear...)}}
+}}
+{{Boxes end}}
+
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Missile
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+Hey, Lotta!
+
+Lotta:<br>
+Oh, cute! He yours?
+
+Maya:<br>
+He's a K-9 police dog! His name's "Missile."
+
+Lotta:<br>
+Huh. K-9s are the ones they use to sniff for things, right? I wonder what Gourdy smells like...
+
+Maya:<br>
+Hmm... I hadn't thought about that.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Fishing Pole
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+Lotta, wait... For catching Gourdy...
+
+Lotta:<br>
+A fishing pole!? Are you out of your doggone mind!?
+
+Maya:<br>
+Yes! I mean... yes, it's a fishing pole!
+
+Lotta:<br>
+Huh. I never thought of that! Good luck!
+
+Maya:<br>
+Thanks!
+
+Phoenix:<br>
+{{Color|#0070C0|(I don't believe it...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Metal Detector
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+Hey, Lotta, look at this: It's a metal detector!
+
+Lotta:<br>
+I know what it is. Umm... I'm not sure that's going to pick up Gourdy, though. Unless he's been eating people's watches or spare change or something.
+
+Maya:<br>
+Oh... I hadn't thought about that.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+''Boat Rental Shop''
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = If Metal Detector is added to the Court Record
+}}
+
+{{NavBox row
+|
+|
+<center>{{Color|#E16935|*beep* *beep* *beep*}}</center>
+
+
+Maya:<br>
+N-Nick! It's beeping! The metal detector's found something!
+
+Phoenix:<br>
+Sure is loud enough about it. {{Color|#0070C0|(Whatever it is, it must be in those bushes...)}} Go check it out, Maya.
+
+Maya:<br>
+Why do I have to check it out? ... Nick. Look!
+
+Phoenix:<br>
+Huh...? An air tank? Huh. The valve looks broken.
+
+Maya:<br>
+I thought it was Gourdy...
+
+Phoenix:<br>
+Maya, first of all... Why would Gourdy be in the bushes!? And second of all, why would a metal detector react to a sea monster!?
+
+Maya:<br>
+Oh.
+
+Phoenix:<br>
+Huh? {{Color|#0070C0|(There's something wrapped around this air tank... It looks like... a string of flags...?)}}
+
+Maya:<br>
+Well, we might as well take it with us now that we've found it.
+
+Phoenix:<br>
+{{Color|#0070C0|(It's heavy...)}}
+
+{{tt|{{Color|#0070C0|Air Tank of dubious value retrieved.}}|Changed from [Picked up air tank of dubious value.] in the original release}}
+}}
+{{Boxes end}}
+
+-----
+
+''After Air Tank is added to the Court Record:''
+
+<center>{{Color|green|December 26<br>Police Department<br>Criminal Affairs}}</center>
+
+
+Phoenix:<br>
+Hmm... Detective Gumshoe isn't here...
+
+Maya:<br>
+Now that you mention it, didn't he say he had a meeting to go to?
+ 
+Phoenix:<br>
+Ah, that's right... Let's come back later.
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Detective
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+That must be one of the detectives. He's mumbling something to himself.
+
+Police:<br>
+"Resistance is futile! We have you surrounded! It's not too late... Release the hostages and come out with your hands up."
+
+Phoenix:<br>
+... He must be doing image training for negotiating a hostage situation.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+''Gourd Lake Public Beach''
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The flying air tank (appears after selecting "Is it yours?", then "To inflate something", then "Ask more about the tank" upon presenting Air Tank)
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+Umm... So, the tank and the Steel Samurai you were trying to fill up flew away... What happened next?
+
+Butz:<br>
+Well, all that happened on the 20th or so.
+
+Phoenix:<br>
+{{Color|#0070C0|(The 20th... a week ago.)}}
+
+Butz:<br>
+Now, as far as I could see, the tank went flying out into the lake. So I went out every night in a boat looking for it. I mean, Kiyance gave me that Steel Samurai after all!
+
+Maya:<br>
+And when did you find it?
+
+Butz:<br>
+Just the night before last! It flew way out there! Took me four whole days to find it.
+
+Phoenix:<br>
+{{Color|#0070C0|(The night before last... was {{Color|#E16935|the night of the murder}}!)}}
+
+Butz:<br>
+Sorry for not telling you, Nick. Actually, I was here on the night of the murder. But, you see, I went home before midnight.
+
+Maya:<br>
+So you didn't know about what happened?
+
+Butz:<br>
+No...
+
+Maya:<br>
+That's too bad...
+
+Phoenix:<br>
+It's not all bad. We've solved one mystery at least.
+
+Maya:<br>
+A mystery...?
+
+Phoenix:<br>
+{{Color|#0070C0|(Maybe we should go tell her...)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Air Tank
+}}
+
+{{NavBox row
+|
+|
+Butz:<br>
+What? An air tank? What about it?
+
+Phoenix:<br>
+Larry... I wanted to ask you about this tank...
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Have you seen it before?
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Have you seen this before?
+
+Butz:<br>
+Huh? Me? N-no. Never. Who the heck would go diving in the middle of the winter!
+
+Phoenix:<br>
+{{Color|#0070C0|(There's something about the way his eye twitched when I showed him the tank... I think I'd better pursue this line of questioning a little further...)}}
+
+''Leads back to Court Record''
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Is it yours?
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Say... is this air tank yours?
+
+Butz:<br>
+Wh-why would I have a thing like that?
+
+Phoenix:<br>
+Look--see how there's a string of flags around the tank valve? It's just like the string of flags around your Steel Samurai there.
+
+Butz:<br>
+...! M-must be a coincidence! There's strings of flags everywhere these days! L-like elementary schools! A-and used car dealerships! L-look, why would I need a tank anyway!?
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = To inflate something
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+You used this to inflate that, didn't you?
+
+Butz:<br>
+I-inflate what!?
+
+Phoenix:<br>
+What else? That big puffy {{Color|#E16935|Steel Samurai}}!
+
+Butz:<br>
+<nowiki>!!!</nowiki> ... N-now why would you go asking me a question like that.
+
+Phoenix:<br>
+{{Color|#0070C0|(Looks like I hit the nail on the head.)}}
+
+Butz:<br>
+... Right... right... Actually, umm... See, the compressor I always use was on the fritz. So I tried using the tank to inflate it, just once. And, er, it didn't go so well.
+
+Phoenix:<br>
+{{Color|#0070C0|(As I suspected!)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Put the tank away
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+{{Color|#0070C0|(I guess I've gotten to the bottom of that mystery!)}}
+
+Butz:<br>
+Heh. Sorry!
+
+''Leads back to Court Record''
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Ask more about the tank
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+It "didn't go so well"?
+
+Butz:<br>
+Er, yeah.
+
+Phoenix:<br>
+Do you think you could be a little more specific?
+
+Butz:<br>
+C-c'mon...  Look, it's embarrassing so I really don't want to talk about it...
+
+Maya:<br>
+Tell us! Tell us!
+
+Butz:<br>
+... Fine. Whatever. It's like what I said, the compressor was busted. So I took the tank and tried to fill the Samurai up with that. And then...
+
+-----
+
+<center>BLAAAAM!</center>
+
+-----
+
+Butz:<br>
+The valve busted open and made this incredible noise! And that tank there took off like a rocket. And it took my poor deflated Steel Samurai with it!
+
+Maya:<br>
+What!? Off into Gourd Lake?
+
+Butz:<br>
+It sure scared me out of my gourd, that's for sure.
+
+''Adds Talk option "The flying air tank"''
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = To go diving
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+You used this to go diving in the lake, didn't you?
+
+Butz:<br>
+Wh-wh-what!? Why the heck would I go diving in the lake!? Wait! You... you're not... You're not saying I had something to do with that murder!?
+
+Phoenix:<br>
+N-no, not at all, just...
+
+Butz:<br>
+Hey, you watch it buddy! I'm not saying anything until my lawyer gets here!
+
+Maya:<br>
+Larry... Nick is your lawyer.
+
+Phoenix:<br>
+Well, Larry? She's right.
+
+Butz:<br>
+Bah! A-anyway, I never seen that air tank! Okay?
+
+Phoenix:<br>
+{{Color|#0070C0|(Yeah, right... Larry is hiding something, I can tell...)}}
+
+''Leads back to Court Record''
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Air Tank (after selecting "Is it yours?", then "To inflate something", then "Ask more about the tank" upon presenting Air Tank)
+}}
+
+{{NavBox row
+|
+|
+Butz:<br>
+See, I tried to use this tank to fill up the Samurai. I was attaching the tank, when it happened!
+
+-----
+
+<center>BLAAAAM!</center>
+
+-----
+
+Butz:<br>
+The valve just busted open and the whole thing took off! The tank shot up in the air like a rocket... And it took my poor deflated Steel Samurai with it! Man, what a sight that was.
+
+Maya:<br>
+I wish I could have seen it!
+
+Phoenix:<br>
+Me too.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+-----
+
+''Gourd Lake Woods''
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Gourdy
+}}
+
+{{NavBox row
+|
+|
+Lotta:<br>
+Well, Mister Lawyer? I've got the info y'all need! Y'all got the scoop on Gourdy for me yet?
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Nothing yet
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+It's not going to be that easy to find him, you know.
+
+Lotta:<br>
+You'd better hurry or you won't have that info in time for the trial tomorrow!
+
+Phoenix:<br>
+{{Color|#0070C0|(Uh oh...)}}
+
+''Leads back to Talk options''
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = We found him
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Huh? Gourdy? Oh, we found him already.
+
+Maya:<br>
+What!? I haven't seen any monsters yet!
+
+Lotta:<br>
+Y-y'all for real!? Gourdy really exists!? Wait! I need proof! You get a photo!?
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = I have proof
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Of course I have proof.
+
+Maya:<br>
+No fair, Nick! It was when I went to the bathroom, wasn't it!? That's when you made contact with Gourdy!
+
+Lotta:<br>
+Enough jabbering already, let's see your proof!
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Air Tank (after clearing "The flying air tank" Talk option in Gourd Lake - Public Beach)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+Maya:<br>
+Larry's air tank...?
+
+Lotta:<br>
+What're y'all doing with an air tank?
+
+Phoenix:<br>
+This... is Gourdy.
+
+Lotta:<br>
+Umm... scuze me?
+
+Maya:<br>
+Wh-what exactly are you saying, Nick?
+
+Phoenix:<br>
+There's a stand near here... a hotdog stand. There's a giant inflatable samurai doll there. About a week ago, an idiot, who happens to be a friend of mine, tried to fill it. He used this air tank, and when the valve blew, the tank flew into the lake. Apparently, it made a pretty loud "bang" when it flew...
+
+Lotta:<br>
+A "{{Color|#E16935|bang}}"...?
+
+Phoenix:<br>
+The tank, along with the still deflated Samurai fell into the lake. At the same time... A couple was taking a photograph of the lake. This photo!
+
+Maya:<br>
+Wait... So... you're saying that Gourdy... Is really the Steel Samurai!?
+
+Lotta:<br>
+... ... Well, that's a fine way to ruin a gal's dreams.
+
+Phoenix:<br>
+I'm sorry, Lotta.
+
+Lotta:<br>
+Nah, it's okay, you win. I'll give you your info, like I promised.
+
+Maya:<br>
+Poor Lotta...
+
+''Adds "Case information" Talk option''
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present anything else
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+Lotta:<br>
+... Y'all trying to make a fool out of me? That don't prove diddly-squat!
+
+Maya:<br>
+Hmph. We almost had her duped, too.
+
+Phoenix:<br>
+{{Color|#0070C0|(We need to do something soon or I won't get that information off of her!)}}
+
+''Leads back to Talk options''
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = I have no proof
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+I don't have it yet, but my lawyer instincts tell me the proof is out there.
+
+Lotta:<br>
+Hah! Nice try, but y'all can't pull the wool over these eyes that easy!
+
+Maya:<br>
+That won't work in court either, Nick...
+
+Phoenix:<br>
+{{Color|#0070C0|(Great, now they're both mad at me.)}}
+
+''Leads back to Talk options''
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Gourdy doesn't exist
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Lotta... There is no such thing as Gourdy.
+
+Lotta:<br>
+Wh-what!? How can y'all be so sure!
+
+Maya:<br>
+R-really, Nick!?
+
+Lotta:<br>
+Y'all got some proof Gourdy don't exist!?
+
+Phoenix:<br>
+The proof that Gourdy doesn't exist...
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Is here
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Of course I have proof. No lawyer worth his badge would make a claim without proof to back it up. Here's the proof that Gourdy doesn't exist...
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Air Tank (after clearing "The flying air tank" Talk option in Gourd Lake - Public Beach)
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+Maya:<br>
+Larry's air tank...?
+
+Lotta:<br>
+What're y'all doing with an air tank?
+
+Phoenix:<br>
+This... is Gourdy.
+
+Lotta:<br>
+Umm... scuze me?
+
+Maya:<br>
+Wh-what exactly are you saying, Nick?
+
+Phoenix:<br>
+There's a stand near here... a hotdog stand. There's a giant inflatable samurai doll there. About a week ago, an idiot, who happens to be a friend of mine, tried to fill it. He used this air tank, and when the valve blew, the tank flew into the lake. Apparently, it made a pretty loud "bang" when it flew...
+
+Lotta:<br>
+A "{{Color|#E16935|bang}}"...?
+
+Phoenix:<br>
+The tank, along with the still deflated Samurai fell into the lake. At the same time... A couple was taking a photograph of the lake. This photo!
+
+Maya:<br>
+Wait... So... you're saying that Gourdy... Is really the Steel Samurai!?
+
+Lotta:<br>
+... ... Well, that's a fine way to ruin a gal's dreams.
+
+Phoenix:<br>
+I'm sorry, Lotta.
+
+Lotta:<br>
+Nah, it's okay, you win. I'll give you your info, like I promised.
+
+Maya:<br>
+Poor Lotta...
+
+''Adds "Case information" Talk option''
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present anything else
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+Lotta:<br>
+... Hah! All that fancy talk about lawyers and proof had me going for a second there! Y'all better take a good hard look at that badge of yours and consider a career change!
+
+Phoenix:<br>
+{{Color|#0070C0|(Great, the "investigative photographer" is giving me career advice...)}}
+
+''Leads back to Talk options''
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Is out there somewhere
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+I don't have it yet, but my lawyer instincts tell me the proof is out there.
+
+Lotta:<br>
+Hah! Nice try, but y'all can't pull the wool over these eyes that easy!
+
+Maya:<br>
+That won't work in court either, Nick...
+
+Phoenix:<br>
+{{Color|#0070C0|(Great, now they're both mad at me.)}}
+
+''Leads back to Talk options''
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Case information (appears after correctly presenting Air Tank upon selecting "Gourdy" Talk option)
+}}
+
+{{NavBox row
+|
+|
+''Leads to:''<br>
+"So, tell us this "information" you have."
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+So, tell us this "information" you have.
+
+Lotta:<br>
+A promise is a promise, I guess... I overheard the cops around here saying something about the witness tomorrow... They said he's {{Color|#E16935|the caretaker of the boat rental place}} up the path here.
+
+Maya:<br>
+Boat rental...? There's someone there? I mean, it looks so deserted.
+
+Lotta:<br>
+Just an old guy, living all by himself. Y'all should go check it out.
+
+Maya:<br>
+Thanks, Lotta! We will! Let's get cracking, Nick!
+
+Lotta:<br>
+Hold on.
+
+Phoenix:<br>
+Something else?
+
+Lotta:<br>
+Yeah... the night of the murder. My camera clicked {{Color|#E16935|twice}}, you know.
+
+Maya:<br>
+...! Wait... so you have another photo?
+
+Lotta:<br>
+Well... Yeah, but there's nothing in it at all. Just the lake. I figured it wouldn't be much use as evidence, so I kept it to myself. Well, it might not be helpful at all, but... Here, take it.
+
+{{Color|#0070C0|Second Lake Photo added to the Court Record.}}
+
+Lotta:<br>
+Bye now. Y'all take care. Time for me to pack up and leave.
+
+Maya:<br>
+... Poor Lotta...
+
+Phoenix:<br>
+It's all Larry's fault. The legend still lives on, I guess.
+
+Maya:<br>
+The "legend"...?
+
+Phoenix:<br>
+Yeah, the legend of Larry, familiar to all who know him for any length of time... "When something smells, it's usually the Butz."
+
+Maya:<br>
+Hmm. Someone should whip that Butz into shape.
+
+-----
+
+<center>{{Color|green|December 26<br>Boat Rental Shop}}</center>
+
+
+Maya:<br>
+Hey, Nick! This is the boat shop that Lotta was talking about!
+
+Phoenix:<br>
+You're right. Doesn't seem to be anyone around at all.
+
+Maya:<br>
+Well, let's go check it out anyway!
+
+-----
+
+<center>{{Color|green|December 26<br>Caretaker's Shack}}</center>
+
+
+Uncle:<br>
+Meg! That you!?
+
+Maya:<br>
+Eeeek!
+
+Uncle:<br>
+Hey, is that Keith with you!? Where have you two been! I've been worried sick.
+
+Maya:<br>
+... N-Nick... you handle this.
+
+Phoenix:<br>
+Uh, I think I'll leave this one up to you, Maya.
+
+Uncle:<br>
+Meg!
+
+Maya:<br>
+Y-yes!?
+
+Uncle:<br>
+Finally made up your mind, have you?
+
+Meg:<br>
+M-my mind?
+
+Uncle:<br>
+You'll run the pasta shop when I'm gone?
+
+Maya:<br>
+P-pasta?
+
+Uncle:<br>
+Glad to hear it, glad to hear it! You make your old man proud. When you kids left the house, I didn't know what to think. How'm I supposed to keep this place running, an old man like me? Polly! The kids are home!
+
+Parrot:<br>
+{{Color|green|"Hello! Hello!" *squawk*}}
+
+Maya:<br>
+N-Nick! What was that!?
+
+Phoenix:<br>
+A parrot... the one on the perch.
+
+Uncle:<br>
+Keith!
+
+Phoenix:<br>
+Y-yes!?
+
+Uncle:<br>
+I leave the "Wet Noodle" in your capable hands, sonny.
+
+Maya:<br>
+N-Nick? What's the "Wet Noodle"?
+
+Phoenix:<br>
+Um, based on the available evidence, I'd say it's the name of his pasta shop.
+
+Uncle:<br>
+That's a relief, isn't it, Polly?
+
+Parrot:<br>
+{{Color|green|"Hello! Hello!" *squawk*}}
+
+Uncle:<br>
+Ayup... ... *Zzzzz*
+
+Maya:<br>
+He fell asleep...
+
+Phoenix:<br>
+I guess he's relieved.
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Stove
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Looks like a kitchen unit. It's pretty clean. Funny, he doesn't look like the type who'd keep things tidy like that.
+
+Maya:<br>
+You're forgetting, Nick... He's running a pasta shop, here!
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Fish pictures
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Wow, there's lots of various fish in Gourd Lake, aren't there!
+
+Maya:<br>
+...? Something's funny, Nick. All these fish are saltwater fish.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Fishing pole
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+This fishing pole looks expensive.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Table
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+Look, Nick, he has an electric blanket on his table! Looks warm! That's a great idea, we should do that at the office. We can sit down with our clients, snug and warm, and drink hot cocoa!
+
+Phoenix:<br>
+And what, talk about murders?
+
+Maya:<br>
+Aw, you're a party pooper, Nick!
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Television
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+Wow, he has a television in here, too.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Safe
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+Look, a little safe! Hmm... ... It's locked.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Parrot
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+Wow... what an amazing parrot that is. Good morning!
+
+Parrot:<br>
+{{color|green|"..."}}
+
+Maya:<br>
+Hello!
+
+Parrot:<br>
+{{color|green|"..."}}
+
+Maya:<br>
+He ignored me!
+
+Uncle:<br>
+<nowiki>*</nowiki>Zzzzz* What, you forgot, Meg? You gotta call her name first!
+
+Maya:<br>
+Her name?
+
+Uncle:<br>
+Polly! How ya been!?
+
+Parrot:<br>
+{{color|green|"Hello! Hello!" *squawk*}}
+
+Uncle:<br>
+See?
+
+Maya:<br>
+Neat! So the parrot's name is "{{Color|#E16935|Polly}}"!
+
+{{Color|#0070C0|Parrot added to the Court Record.}}
+
+Maya:<br>
+Too bad all she can say is "hello"...
+
+Uncle:<br>
+Har har har! Old Polly can say lots of things! You just need to know {{Color|#E16935|the secret words}}!
+
+Maya:<br>
+The "secret words"...?
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Parrot (subsequent times)
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+Polly! Polly! What's your name?
+
+Parrot:<br>
+{{color|green|"Pol-ly!" *squawk*}}
+
+Maya:<br>
+Hee hee! Cute!
+
+Phoenix:<br>
+{{Color|#0070C0|(Maya's found a new friend.)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The pasta restaurant
+}}
+
+{{NavBox row
+|
+|
+Uncle:<br>
+<nowiki>*</nowiki>Zzzzz*
+
+Phoenix:<br>
+Umm... a pasta shop?
+
+Uncle:<br>
+Ayup! To think, the "Wet Noodle," will live on when I'm gone! My father started it you know. So that makes you two the third generation! Meg...
+
+Maya:<br>
+Y-yes!
+
+Uncle:<br>
+Tomorrow, we'll start with the secrets of dough tossin'!
+
+Maya:<br>
+D-dough tossing?
+
+Uncle:<br>
+You, too, Keith.
+
+Phoenix:<br>
+Y-yes?
+
+Uncle:<br>
+You'll be the best pasta wrangler the west has ever seen!
+
+Maya:<br>
+P-pasta wrangler? The west? I-isn't pasta from Italy?
+
+Uncle:<br>
+Meg!
+
+Maya:<br>
+Y-yes!
+
+Uncle:<br>
+You know the best pasta's always been made west of the Rockies, don't you?
+
+Phoenix:<br>
+R-right, of course. Everybody knows that.
+
+Maya:<br>
+Nick...?
+
+Phoenix:<br>
+Huh?
+
+Maya:<br>
+How long do we have to keep up this all-in-the-family charade?
+
+Phoenix:<br>
+{{Color|#0070C0|(This old man must know something about the murder...! We're not leaving until we find out what that is.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The boat rental shop
+}}
+
+{{NavBox row
+|
+|
+Uncle:<br>
+<nowiki>*</nowiki>Zzzzz*
+
+Phoenix:<br>
+Umm... this is a boat rental shop, right?
+
+Uncle:<br>
+What're you talking about!? This here's the palace of pasta, the "Wet Noodle"! Though, now that you mention it, we haven't gotten many orders for spaghetti lately. All the kids come up and say "Yo dude, we wanna ride in one of your boats!" That's why I keep them boats out there. Youngsters these days... Darned if I understand 'em!
+
+Phoenix:<br>
+I'm pretty confused myself.
+
+Maya:<br>
+Nick... This isn't going anywhere.
+
+Phoenix:<br>
+But this old man is the witness tomorrow, right? We've got to find some way of getting information out of him!
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Polly (appears after examining parrot)
+}}
+
+{{NavBox row
+|
+|
+Uncle:<br>
+<nowiki>*</nowiki>Zzzzz* Ack, my memory's gotten worse of late. That's why I just tell everything important to old Polly here.
+
+Maya:<br>
+Everything... important? Hmm, I wonder... Polly! What's the number to the safe!?
+
+Parrot:<br>
+{{color|green|"... 1228!" *squawk*}}
+
+Maya:<br>
+Alright!
+
+Uncle:<br>
+H-hey! Polly! Watch it, will ya!
+
+Maya:<br>
+Heh heh. See, Nick? All it takes is a little clever thinking!
+
+Phoenix:<br>
+{{Color|#0070C0|(And a criminal mind...)}}
+
+Maya:<br>
+Quick, Nick! Write that number down!
+
+Phoenix:<br>
+H-hey! Don't get me involved in your little heist schemes.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Attorney's Badge
+}}
+
+{{NavBox row
+|
+|
+''Leads to:''<br>
+"*Zzzzz*"
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Anything else
+}}
+
+{{NavBox row
+|
+|
+Uncle:<br>
+<nowiki>*</nowiki>Zzzzz* Now, listen here, Keith. Remember that tricolor pasta we were talking about? Our "Rainbolioli"! I figured out the last color we should use! Indigo Blue!
+
+Maya:<br>
+Indigo... Blue?
+
+Phoenix:<br>
+{{Color|#0070C0|(That didn't seem to work the way I thought it might.)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+Uncle:<br>
+<nowiki>*</nowiki>Zzzzz* ...! That a lawyer's badge?
+
+Phoenix:<br>
+Y-yes, it is! {{Color|#0070C0|(I don't believe it! This old guy is the first person to recognize my badge!)}}
+
+Uncle:<br>
+... I get it.
+
+Phoenix:<br>
+Huh?
+
+Uncle:<br>
+Ayup... I got you figured out now! You're not Keith!
+
+Phoenix:<br>
+...
+
+Maya:<br>
+N-Nick!  Now's our chance to clear things up!
+
+Phoenix:<br>
+Umm... sir. No, I'm not Keith.
+
+Maya:<br>
+And I'm not Meg, either!
+
+Uncle:<br>
+...
+
+Phoenix:<br>
+We're here investigating a murder that took place on this lake the other night.
+
+Maya:<br>
+Please, help us!
+
+Uncle:<br>
+... Hmm... a lawyer, huh?
+
+Maya:<br>
+Please, mister...
+
+Uncle:<br>
+Alright, I'll help. But, on one condition.
+
+Maya:<br>
+What's that?
+
+Uncle:<br>
+When this case is over and done... You'll run the "Wet Noodle"!
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Promise to run the Noodle
+}}
+
+{{NavBox row
+|
+|
+''Leads to:''<br>
+"Okay, we promise."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = We can't promise that
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+I can't make that promise.
+
+Uncle:<br>
+... I-is that any way to treat your old man!? Bah! You want me help? You've come to the wrong man!
+
+Maya:<br>
+Uh oh... now he's grumpy.
+
+Phoenix:<br>
+Not to mention he still thinks we're his kids. {{Color|#0070C0|(Maybe we should just lie and say we'll run his shop?)}}
+
+''Leads to:''<br>
+"Okay, we promise."
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+Okay, we promise.
+
+Maya:<br>
+N-Nick! Are you sure about this?
+
+Phoenix:<br>
+Hey, anything to get the case solved. Also... Who wouldn't want to eat "Phoenix Noodles"?
+
+Maya:<br>
+I... guess so.
+
+Uncle:<br>
+That's my boy! Good for you, Keith.
+
+Phoenix:<br>
+W-wait, didn't I just say...
+
+Uncle:<br>
+You, too, Meg!
+
+Maya:<br>
+Y-yes!?
+
+Uncle:<br>
+Heh heh heh... you bring a tear to your old man's eye, you know. Now, what was that you wanted to know? Speak up, Polly!
+
+Parrot:<br>
+{{color|green|"Hello! Hello!" *squawk*}}
+
+Maya:<br>
+Er...
+
+Phoenix:<br>
+{{Color|#0070C0|(Now he's talking to the bird again! How do we get him to talk to us!?)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Parrot (if not already examined)
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+Wow... what an amazing parrot that is. Good morning!
+
+Parrot:<br>
+{{color|green|"..."}}
+
+Maya:<br>
+Hello!
+
+Parrot:<br>
+{{color|green|"..."}}
+
+Maya:<br>
+He ignored me!
+
+Uncle:<br>
+What, you forgot, Meg? You gotta call her name first!
+
+Maya:<br>
+Her name?
+
+Uncle:<br>
+Polly! How ya been!?
+
+Parrot:<br>
+{{color|green|"Hello! Hello!" *squawk*}}
+
+Uncle:<br>
+See?
+
+Maya:<br>
+Neat! So the parrot's name is "{{Color|#E16935|Polly}}"!
+
+{{Color|#0070C0|Parrot added to the Court Record.}}
+
+Maya:<br>
+Too bad all she can say is "hello"...
+
+Uncle:<br>
+Har har har! Old Polly can say lots of things! You just need to know {{Color|#E16935|the secret words}}!
+
+Maya:<br>
+The "secret words"...?
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The pasta restaurant
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Umm... a pasta shop?
+
+Uncle:<br>
+Ayup! To think, the "Wet Noodle," will live on when I'm gone! My father started it you know. So that makes you two the third generation! Meg...
+
+Maya:<br>
+Y-yes!
+
+Uncle:<br>
+Tomorrow, we'll start with the secrets of dough tossin'!
+
+Maya:<br>
+D-dough tossing?
+
+Uncle:<br>
+You, too, Keith.
+
+Phoenix:<br>
+Y-yes?
+
+Uncle:<br>
+You'll be the best pasta wrangler the west has ever seen!
+
+Maya:<br>
+P-pasta wrangler? The west? I-isn't pasta from Italy?
+
+Uncle:<br>
+Meg!
+
+Maya:<br>
+Y-yes!
+
+Uncle:<br>
+You know the best pasta's always been made west of the Rockies, don't you?
+
+Phoenix:<br>
+R-right, of course. Everybody knows that.
+
+Maya:<br>
+Nick...?
+
+Phoenix:<br>
+Huh?
+
+Maya:<br>
+How long do we have to keep up this all-in-the-family charade?
+
+Phoenix:<br>
+{{Color|#0070C0|(This old man must know something about the murder...! We're not leaving until we find out what that is.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The boat rental shop
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Umm... this is a boat rental shop, right?
+
+Uncle:<br>
+What're you talking about!? This here's the palace of pasta, the "Wet Noodle"! Though, now that you mention it, we haven't gotten many orders for spaghetti lately. All the kids come up and say "Yo dude, we wanna ride in one of your boats!" That's why I keep them boats out there. Youngsters these days... Darned if I understand 'em!
+
+Phoenix:<br>
+I'm pretty confused myself.
+
+Maya:<br>
+Nick... This isn't going anywhere.
+
+Phoenix:<br>
+But this old man is the witness tomorrow, right? We've got to find some way of getting information out of him!
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Polly (appears after examining parrot)
+}}
+
+{{NavBox row
+|
+|
+Uncle:<br>
+Ack, my memory's gotten worse of late. That's why I just tell everything important to old Polly here.
+
+Maya:<br>
+Everything... important? Hmm, I wonder... Polly! What's the number to the safe!?
+
+Parrot:<br>
+{{color|green|"... 1228!" *squawk*}}
+
+Maya:<br>
+Alright!
+
+Uncle:<br>
+H-hey! Polly! Watch it, will ya!
+
+Maya:<br>
+Heh heh. See, Nick? All it takes is a little clever thinking!
+
+Phoenix:<br>
+{{Color|#0070C0|(And a criminal mind...)}}
+
+Maya:<br>
+Quick, Nick! Write that number down!
+
+Phoenix:<br>
+H-hey! Don't get me involved in your little heist schemes.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = What you saw (appears after presenting Lake Photo)
+}}
+
+{{NavBox row
+|
+|
+Uncle:<br>
+I forget the time, but it was pretty dark outside... probably night, ayup.
+
+Phoenix:<br>
+{{Color|#0070C0|(It was after midnight, but okay...)}}
+
+Uncle:<br>
+Then I heard this "bang!" So I looked outside. Then I heard another one. "Bang!" A little while later, this boat comes back. Then a young man {{Color|#E16935|walked by my window here}}. He was mutterin' something to himself, ayup.
+
+Maya:<br>
+What did he say?
+
+Uncle:<br>
+... Ayup... ... I forgot. I'll remember tomorrow by court time, promise.
+
+Maya:<br>
+We need to know earlier than that...!
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Attorney's Badge
+}}
+
+{{NavBox row
+|
+|
+Uncle:<br>
+You won't be needing that badge to run a pasta shop. Toss it.
+
+Phoenix:<br>
+Uh, um, I think I'll hold on to it if you don't mind.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Gourdy Article
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+You know about Gourdy?
+
+Uncle:<br>
+Nope.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Lake Photo
+}}
+
+{{NavBox row
+|
+|
+Uncle:<br>
+Ayup, I seen this.
+
+Phoenix:<br>
+Y-you know something about this, sir!?
+
+Uncle:<br>
+Keith.
+
+Phoenix:<br>
+Y-yes?
+
+Uncle:<br>
+It's okay. You can call me Dad.
+
+Phoenix:<br>
+... D-Dad! You know something about this!?
+
+Uncle:<br>
+Ayup. The other night... out on the lake...
+
+Maya:<br>
+Yes? Yes!?
+
+Uncle:<br>
+I know all about that! I seen it.
+
+Maya:<br>
+Whaaaat!? Tell us! Tell what you saw!
+
+Uncle:<br>
+Well, I suppose. Since you're taking over the shop and all...
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Parrot
+}}
+
+{{NavBox row
+|
+|
+Uncle:<br>
+Polly here's my only friend in the world. Isn't that right, Polly?
+
+Parrot:<br>
+"Hello! Hello!" *squawk*
+
+Uncle:<br>
+Ayup.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Anything else
+}}
+
+{{NavBox row
+|
+|
+Uncle:<br>
+... *Zzzzz*
+
+Phoenix:<br>
+{{Color|#0070C0|(He fell asleep...)}}
+
+Uncle:<br>
+<nowiki>*</nowiki>Zzzzz* *mmph*
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+''After clearing "Polly" and "What you saw" Talk options:''
+
+Uncle:<br>
+You know what? Eh? Little Terry was just here.
+
+Phoenix:<br>
+"Terry"...?
+
+Uncle:<br>
+Ayup, that kid next door. You always used to make him cry, remember? He was wearin' this tattered old coat. Got himself some whiskers growing out of his face.
+
+Phoenix:<br>
+{{Color|#0070C0|(He must be talking about Detective Gumshoe...)}}
+
+Uncle:<br>
+He comes up and tells me to come down to court tomorrow.
+
+Maya:<br>
+Really...?
+
+Phoenix:<br>
+{{Color|#0070C0|(Somehow I don't think we're going to get much useful information out of this guy.)}} Maya... maybe we should be leaving.
+
+Maya:<br>
+I think you're right. Oh, wait--I had one more question.
+
+Phoenix:<br>
+Huh?
+
+Maya:<br>
+Polly! Polly! Have we forgotten something?
+
+Parrot:<br>
+{{Color|green|*squawk* "Don't forget DL-6!" *squawk*}}
+
+Maya:<br>
+H-huh!? What did she just say, Nick?
+
+Phoenix:<br>
+One more time, Polly!
+
+Parrot:<br>
+{{Color|green|"Don't forget DL-6!" *squawk*}}
+
+Phoenix:<br>
+{{Color|#0070C0|(What!? The DL-6 Incident?)}} Hey, mister! I-I mean, Dad!
+
+Uncle:<br>
+<nowiki>*</nowiki>Zzzzz*
+
+Phoenix:<br>
+{{Color|#0070C0|(This is getting weird... Who IS this old guy!?)}}
+
+-----
+
+''Boat Rental Shop''
+
+Maya:<br>
+Why would that bird Polly know about DL-6...?
+
+Phoenix:<br>
+We have to figure out who that old man is.
+
+Maya:<br>
+Oh...
+ 
+Phoenix:<br>
+What?
+ 
+Maya:<br>
+He locked the door, from the other side.
+ 
+Phoenix:<br>
+{{Color|#0070C0|(... Who could that old man be...? I think I need to do a little more research on this {{Color|#E16935|DL-6 Incident}}... Maybe I should ask Detective Gumshoe.)}}
+
+-----
+
+''After clearing "Polly" and "What you saw" Talk options in Caretaker's Shack:''
+
+<center>{{Color|green|December 26<br>Police Department<br>Criminal Affairs}}</center>
+
+
+Gumshoe:<br>
+Hey, pal! Long time no see! ... You don't look so happy. What's wrong this time?
+
+Phoenix:<br>
+Actually, we wanted to ask you something...
+
+Gumshoe:<br>
+Yeah?
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Detective
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+That must be one of the detectives. He's mumbling something to himself.
+
+Police:<br>
+"I... I'm not gonna make it... Just... just arrest that guy for me... please... uggh!"
+
+Phoenix:<br>
+... He must be doing image training for dying in action.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The boat caretaker
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+You know the boat rental shop down at Gourd Lake?
+
+Gumshoe:<br>
+Oh, yeah...
+
+Phoenix:<br>
+The old man who runs it is appearing as a witness in court tomorrow, right?
+
+Gumshoe:<br>
+Huh...!? How'd you-- Hmm. That was supposed to be top secret.
+
+Maya:<br>
+Do you know who that old man is, Detective?
+
+Gumshoe:<br>
+... Actually... I don't. He's a bit of an odd bird... I haven't been able to get a straight answer out of him. I decided first that he wasn't persuasive enough to stand and testify as a witness. That's why we called Ms. Lotta Hart yesterday. As for who he is... We have absolutely no idea.
+
+Maya:<br>
+Hmm... sounds suspicious!
+
+Gumshoe:<br>
+Hmm...
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The DL-6 Incident
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Detective Gumshoe, please, help us...
+
+Gumshoe:<br>
+H-huh?
+
+Phoenix:<br>
+We need to know about the DL-6 Incident!
+
+Gumshoe:<br>
+...!
+
+Phoenix:<br>
+That was when Edgeworth's father died. I can't help but think that it has something to do with this current case.
+
+Gumshoe:<br>
+... To tell the truth, I don't know much about DL-6 either. Mr. Edgeworth forbade us from reading the file. So... I'm afraid I can't show them to you, either, pal.
+
+Maya:<br>
+What!?
+
+Gumshoe:<br>
+However... If you can convince me somehow that the DL-6 Incident is related to this case... Well, I guess I'd consider opening the file up.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Metal Detector
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Thanks, Detective Gumshoe. This was really helpful.
+
+Gumshoe:<br>
+R-really?
+
+Maya:<br>
+You seem surprised!
+
+Gumshoe:<br>
+Huh? N-no, not at all. Glad it worked out for you.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Parrot
+}}
+
+{{NavBox row
+|
+|
+Gumshoe:<br>
+What's that? A parrot?
+
+Phoenix:<br>
+The old man at the boat rental shop's parrot. The parrot knew about that "incident"...
+
+Gumshoe:<br>
+That incident?
+
+Phoenix:<br>
+DL-6.
+
+Gumshoe:<br>
+Wh-what!?
+
+-----
+
+Maya:<br>
+Polly! Polly! Have we forgotten something?
+
+Parrot:<br>
+{{color|green|*squawk* "Don't forget DL-6!" *squawk*}}
+
+Maya:<br>
+H-huh!?
+
+-----
+
+Phoenix:<br>
+I'm pretty sure that old man must have taught her that word...
+
+Gumshoe:<br>
+Yeah, but how would that old man know about the DL-6 Incident?
+
+Phoenix:<br>
+Wait! What if... What if that old man was connected to {{Color|#E16935|DL-6}}?
+
+Maya:<br>
+N-Nick! You think he might be!?
+
+Gumshoe:<br>
+...
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+''After clearing all Talk options and presenting Parrot:''
+
+Gumshoe:<br>
+... I get ya. Sounds like you need information on the DL-6 Incident. Through there is {{Color|#E16935|the Station's Records Room}}. I'll give you special permission to go in and find what you need.
+
+Maya:<br>
+All right! Way to go, Detective Gumshoe! Okay, Nick! To the Records Room!
+
+Phoenix:<br>
+{{Color|#0070C0|(I guess it's time we faced Edgeworth's past...)}}
+
+-----
+
+<center>{{Color|green|December 26<br>Police Department<br>Records Room}}</center>
+
+
+Maya:<br>
+Wow!!! It's amazing.........ly dusty.
+
+Phoenix:<br>
+Ten years of files and ten years of dust, I guess.
+
+Maya:<br>
+Let's find that DL-6 stuff quick!
+
+Phoenix:<br>
+{{Color|#0070C0|(Fifteen years ago... both me and Edgeworth were nine years old. We were almost through with fourth grade when he suddenly transferred. Because of DL-6...?)}}
+
+Maya:<br>
+Nick! I found out where the file is!
+
+Phoenix:<br>
+O-oh, thanks!
+
+Maya:<br>
+Just let me know what you want to know about the DL-6 Incident! I'll go get the right file!
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Examine
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Glass case
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+It looks like there are files inside that glass case. The case is so dusty I can't see what's inside.
+
+Maya:<br>
+Nick... it's locked.
+
+Phoenix:<br>
+They must keep important case files in there.
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Back wall
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+There are shelves stuffed with case files in the back of the room, too. Forgotten cases, rotting away for eternity...
+
+Maya:<br>
+Nick, let's get what we need and get out of here. All this dust is getting to me!
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Cabinet
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+This cabinet is where they keep evidence for current cases. Some of the things are obviously murder weapons. Others are... who knows what. Most of it just looks like random junk.
+
+Maya:<br>
+Nick... what do you think this clothespin is for?
+
+Phoenix:<br>
+Don't touch that! It's evidence...
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Shelves
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Here are files of collected case reports. There's quite a large volume of reports here.
+
+Maya:<br>
+Wow... these are all case reports!?
+
+Phoenix:<br>
+Yeah. It's like a graveyard of police cases.
+
+Maya:<br>
+I guess my sister's case report is in here too... quietly gathering dust.
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Talk
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The case summary
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Well, first I have to get a handle on the main facts... like a summary.
+
+Maya:<br>
+Right. Summary... summary... Found it! Here you go.
+
+Phoenix:<br>
+December 28... 2001.
+
+Maya:<br>
+That's exactly 15 years ago from the day after tomorrow!
+
+Phoenix:<br>
+{{Color|#0070C0|(So in two days, {{Color|#E16935|the case is closed...}})}} {{tt|The incident took place in the elevator of {{Color|#E16935|the district courthouse}}.|Changed from [The incident took place in the elevator of the district court.] in the original release}}
+
+Maya:<br>
+What!? {{tt|Is this the same district courthouse where we're holding the trial now!?|Changed from [Is this the same district court where we're holding the trial now!?] in the original release}}
+
+Phoenix:<br>
+Looks like it. There was a {{Color|#E16935|large earthquake}} at 2:00 PM on that day. Part of the court building collapsed, and all of the lights went out.
+
+Maya:<br>
+Wow... that was some earthquake!
+
+Phoenix:<br>
+At the time, {{Color|#E16935|three people}} were trapped in the elevator. It took five hours for them to be rescued... Five hours!
+
+Maya:<br>
+That would be scary like that, in the dark!
+
+Phoenix:<br>
+There was a lack of oxygen in the elevator, and the survivors were unconscious.
+
+Maya:<br>
+The survivors...?
+
+Phoenix:<br>
+One of the three in the elevator had been shot... in the heart.
+
+Maya:<br>
+That was {{Color|#E16935|Mr. Edgeworth's father}}... wasn't it.
+
+Phoenix:<br>
+{{Color|#0070C0|(He said that his father was shot before his very eyes... So Miles Edgeworth was one of the other passengers in that elevator.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Victim data
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Do you have data on the victim... Edgeworth's father?
+
+Maya:<br>
+Yeah, hold on... Victim... victim... Here! Found it!
+
+Phoenix:<br>
+Gregory Edgeworth, 35, defense attorney. If he were still alive, he'd be 50. He had lost that day's case in court, and got in the elevator with his son, {{Color|#E16935|Miles}}.
+
+Maya:<br>
+"{{Color|#E16935|Miles}}"...!
+
+Phoenix:<br>
+Miles Edgeworth, of course.
+
+Maya:<br>
+So he was on the elevator with his father!
+
+Phoenix:<br>
+From the angle of the bullet and the other evidence, it could not have been a suicide... The murder weapon, a pistol, was found in the elevator. The pistol had been fired two times. {{Color|#0070C0|(Where have I heard that before...? Huh...! It sounds just like this current case! What's going on here?)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Suspect data
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Got any data on the suspect in there?
+
+Maya:<br>
+Hmm... that would be the guy that my mom got arrested. Hold on... this is it.
+
+Phoenix:<br>
+The man arrested as a suspect in DL-6 was... {{Color|#E16935|Yanni Yogi}}? He was a {{Color|#E16935|clerk}} in the court, apparently.
+
+Maya:<br>
+So he must have been {{Color|#E16935|the third person}} in the elevator. Well, then he had to have done it!
+
+Phoenix:<br>
+But... he was found innocent. Thanks to his defense lawyer, {{Color|#E16935|Robert Hammond}}.
+
+Maya:<br>
+Hammond... {{Color|#E16935|the victim}} in our case!
+
+Phoenix:<br>
+Right. The suspect, Mr. Yogi was oxygen deprived... so much so he had brain damage. He lost all memory of being in the elevator. After he was declared innocent, he disappeared.
+
+Maya:<br>
+Hmm... where could Yogi have gone to, I wonder?
+
+Phoenix:<br>
+{{Color|#0070C0|(He may be closer than we think...)}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present
+}}
+
+{{NavBox row
+|
+|
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Anything
+}}
+
+{{NavBox row
+|
+|
+Maya:<br>
+Let's just hurry up and read these files! This place is so dusty, I want to finish up and get out of here...
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+''After clearing all Talk options:''
+ 
+Phoenix:<br>
+I guess I know generally what happened in DL-6 now. I still don't know what sort of impact the whole thing had on Edgeworth...
+
+Maya:<br>
+Nick. Are we going to take the whole file? There's too much! We'll never get it out.
+
+Phoenix:<br>
+Y-you're right. How about we just take what we think we'll need...
+
+{{Color|#0070C0|DL-6 Case File added to the Court Record.}}
+
+-----
+
+Phoenix:<br>
+Right. That's probably all we'll be able to find here. Now, all that's left is the trial tomorrow... I wonder how "Dad" will do testifying in court...
+ 
+<div style="text-align: right;">To be continued.</div>
+
+-----
+-----
+-----
+
+{{NavBox
+|bgcolor = black
+|fgcolor = wheat
+|name    = Nothing to examine during investigation
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+No clues here.
+}}
+{{Boxes end}}
+
+[[Category:Phoenix Wright: Ace Attorney]]
+[[Category:Transcripts]]

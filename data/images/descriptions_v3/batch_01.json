@@ -1,0 +1,39 @@
+{
+ "Newspaper about heist.png": {
+  "tiles_read": {
+   "r1c1.png": "Stolen!?\nThe Gem",
+   "r1c2.png": "em and the Thief",
+   "r2c1.png": "The precious gem, the Tear o",
+   "r2c2.png": "Tear of Emanon  Priceless"
+  },
+  "candidates_checked": {
+   "Turnabout Academy school newspaper.png": {
+    "same": false,
+    "reason": "different newspaper: 'Pending Declaration of Love Rocks Campus!'"
+   },
+   "Themis newspaper.png": {
+    "same": false,
+    "reason": "different newspaper: 'Mock Trial An Unceremonious Cancellation!'"
+   },
+   "Tenma Taro newspaper.png": {
+    "same": false,
+    "reason": "different newspaper about Tenma Taro"
+   },
+   "Lady Kee'ra newspaper.png": {
+    "same": false,
+    "reason": "different newspaper in fictional script"
+   },
+   "Treasure box newspaper.png": {
+    "same": false,
+    "reason": "different newspaper showing a treasure box"
+   }
+  },
+  "use": "Newspaper about heist.png",
+  "use_tiles_read": {},
+  "kind": "document",
+  "description": "Headline: \"The Gem and the Thief\" (\"The Gem\" in blue, \"and\" in red, \"the Thief\" in green, all outlined in red), with a yellow starburst at upper left reading \"Stolen!?\". Below the headline is a large illustration of a brick alley at night: a uniformed police officer with a cap holds a flashlight beside a metal trash can, with garbage bags in the lower left foreground, and on the right a man with spiky blond hair, a black suit, a magenta cravat and white gloves holds one finger up to his face and frowns. At left is a lavender column of blurred, unreadable body text and, below it, an oval inset showing a gold pendant set with a large blue teardrop gem, edged with pearls and hung with blue drop beads. The caption along the bottom is cut off at the lower edge of the image: \"The precious gem, the Tear of Emanon  Priceless\" (the lower parts of the letters are cropped). The page is a newspaper clipping in bright colors with a grainy texture.",
+  "legibility": "partial",
+  "unreadable": "The body text column at left is deliberately blurred; the bottom caption is cut off by the image edge.",
+  "lyrics": false
+ }
+}

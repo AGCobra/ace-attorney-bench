@@ -1,0 +1,331 @@
+{{Disambig}}
+{{Released}}
+{{Expand}}
+{{cleanup|Strangely organized. The lists of "nameless" and "specific" autopsy reports overlap greatly, rendering their meaning unclear.}}
+:''For the pieces of evidence known as "Post-Mortem Report" in the court record, see [[Post-Mortem Report (disambiguation)]].''
+An '''[[Wikipedia:Autopsy|autopsy report]]''' is a document created by a medical examiner or coroner to provide the results of their post-mortem examination of a cadaver. Such information normally includes possible cause(s) and estimated time of death.
+
+Autopsy reports feature prominently in the ''[[Ace Attorney]]'' games as evidence. The following are simply listed in-game as "'''Autopsy Report'''" in the [[court record]] and [[organizer]]:
+
+* [[Autopsy Report (The Magical Turnabout)]]: Evidence in ''[[The Magical Turnabout]]'' from ''[[Phoenix Wright: Ace Attorney - Spirit of Justice]]''. The autopsy report for [[Manov Mistree]].
+* [[Autopsy Report (Turnabout Time Traveler)]]: Evidence in ''[[Turnabout Time Traveler]]'' from ''Phoenix Wright: Ace Attorney - Spirit of Justice''. The autopsy report for [[Dumas Gloomsbury]].
+* [[Autopsy Report (Turnabout Airlines)]]: Evidence in ''[[Turnabout Airlines]]'' from ''[[Ace Attorney Investigations: Miles Edgeworth]]''. The autopsy report for [[Akbey Hicks]].
+* [[Autopsy Report (The Captive Turnabout)]]: Evidence in ''[[The Captive Turnabout]]'' from ''[[Ace Attorney Investigations 2: Prosecutor's Gambit]]''. The autopsy report for [[Bronco Knight]].
+* [[Coroner's Findings]]: Evidence in ''[[A Turnabout Forsaken]]'' from ''Ace Attorney Investigations 2: Prosecutor's Gambit''. The initial findings for [[Rosie Ringer]]'s corpse. Name changes later to "Autopsy Report".
+* [[Autopsy Report (The Adventure of the Runaway Room)]]: Evidence in ''[[The Adventure of the Runaway Room]]'' from ''[[The Great Ace Attorney: Adventures]]''. The autopsy report for [[Mason Milverton]].
+* [[Autopsy Report (The Adventure of the Unspeakable Story)]]: Evidence in ''[[The Adventure of the Unspeakable Story]]'' from ''The Great Ace Attorney: Adventures''. The autopsy report for [[Pop Windibank]].
+* [[Autopsy Report (The Return of the Great Departed Soul)]]: Evidence in ''[[The Return of the Great Departed Soul]]'' from ''[[The Great Ace Attorney 2: Resolve]]''. The autopsy report for [[Odie Asman]].
+* [[Autopsy Report (Twisted Karma and His Last Bow, The Resolve of Ryunosuke Naruhodo)]]: Evidence in ''[[Twisted Karma and His Last Bow]]'' and ''[[The Resolve of Ryunosuke Naruhodo]]'' from ''The Great Ace Attorney 2: Resolve''. The autopsy report for [[Tobias Gregson]].
+
+==List of nameless autopsy reports==
+===''[[Phoenix Wright: Ace Attorney]]''===
+{{Evidence
+|image       = Autopsy Report icon.png
+|name        = Cindy's Autopsy Report
+|type        = Reports
+|obtained    = Received from [[Mia Fey]].
+|description = Time of death: 7/31, 4PM-5PM. Cause of death: loss of blood due to blunt trauma.
+}}
+{{Evidence
+|image        = Autopsy Report icon.png
+|name         = Mia's Autopsy Report
+|type         = Reports
+|obtained     = Received from Detective [[Dick Gumshoe]].
+|description  = Time of death: 9/5 at 9:00PM. Cause: single blunt force trauma. Death was instantaneous.
+|description2 = Died from a blow by [[The Thinker|a blunt object]]. May have lived for a few minutes after being hit.
+}}
+{{Evidence
+|image       = Autopsy Report icon.png
+|name        = Jack's Autopsy Report
+|type        = Reports
+|obtained    = Received from Detective Dick Gumshoe.
+|description = Time of death: 10/15 at 2:30 PM. Cause: Pierced through the chest by [[Samurai Spear|a spear]].
+}}
+{{Evidence
+|image        = Autopsy Report icon.png
+|name         = Autopsy Report
+|name2        = Robert's Autopsy Report
+|type         = Reports
+|obtained     = Received from Detective Gumshoe.
+|description  = Time of death: sometime on the 24th or 25th. Cause: one bullet shot to the heart.
+|description2 = Time of death: sometime on the 24th or 25th. Shot from approximately one meter away.
+}}
+{{Evidence
+|image       = Autopsy Report icon.png
+|name        = DL-6 Case File
+|type        = Reports
+|obtained    = Retrieved from the [[Records Room]].
+|description = File on the [[DL-6 Incident]]. Click [[DL-6 Case File|here]] for details.
+}}
+{{Evidence
+|image       = Autopsy Report icon.png
+|name        = Goodman's Autopsy Report
+|type        = Reports
+|obtained    = Received from [[Jake Marshall]].
+|description = Death due to loss of blood. One knife wound. Died within an hour and a half of 4 PM.
+}}
+{{Evidence
+|image       = Autopsy Report icon.png
+|name        = Neil's Autopsy Report
+|type        = Reports
+|obtained    = Received from Detective Dick Gumshoe.
+|description = Stabbed in the back, died from punctured heart and lung. A knife tip was in the wound.
+}}
+
+===''[[Phoenix Wright: Ace Attorney - Justice for All]]''===
+{{Evidence
+|image       = Autopsy Report icon.png
+|name        = Dustin's Autopsy Report
+|type        = Reports
+|obtained    = Received during the preliminary hearing.
+|description = Time of death: 9/6 at 6:28 PM. Cause: Broken neck. Body was also covered in bruises.
+}}
+{{Evidence
+|image        = Autopsy Report icon.png
+|name         = Dr. Grey's Autopsy Report
+|type         = Reports
+|obtained     = Submitted as evidence by Detective Gumshoe.
+|description  = After being stabbed in the chest, he was shot in the forehead at point-blank.
+|description2 = Stabbed in chest then shot at point-blank. Gunpowder residue around bullet hole.
+}}
+{{Evidence
+|image       = Autopsy Report icon.png
+|name        = Russell's Autopsy Report
+|type        = Reports
+|obtained    = Submitted as evidence by Detective Gumshoe.
+|description = Time of death: 10:15 PM. Cause: Blunt force trauma to the back of the head.
+}}
+{{Evidence
+|image       = Autopsy Report icon.png
+|name        = Juan's Autopsy Report
+|type        = Reports
+|obtained    = Submitted as evidence by Detective Gumshoe.
+|description = Time of death: 8:15 PM. Cause: Strangled with a scarf, then stabbed with a knife.
+}}
+
+===''[[Phoenix Wright: Ace Attorney - Trials and Tribulations]]''===
+{{Evidence
+|image       = Autopsy Report icon.png
+|name        = Doug's Autopsy Report
+|type        = Reports
+|obtained    = Received during the preliminary hearing.
+|description = Date and time of death: 4/9 at 3 PM. Cause of death was a fatal electric shock.
+}}
+{{Evidence
+|image       = Autopsy Report icon.png
+|name        = Kane's Autopsy Report
+|type        = Reports
+|obtained    = Received from Detective Gumshoe.
+|description = Time of death: 10/12 at 1 AM. Cause: Cerebral hemorrhaging from blunt trauma to the head.
+}}
+{{Evidence
+|image       = Autopsy Report icon.png
+|name        = Glen's Autopsy Report
+|type        = Reports
+|obtained    = Submitted as evidence by Detective Gumshoe.
+|description = Died of potassium cyanide poisoning. Time of death was between 1:30 and 2:30 PM.
+}}
+{{Evidence
+|image       = Autopsy Report icon.png
+|name        = Valerie's Autopsy Report
+|type        = Reports
+|obtained    = Received during the preliminary hearing.
+|description = Stabbed with a knife in the back. Died from blood loss between 4 and 5 PM.
+}}
+{{Evidence
+|image       = Autopsy Report icon.png
+|name        = Elise's Autopsy Report
+|type        = Reports
+|obtained    = Received from Detective Gumshoe.
+|description = Time: 10 - 11 PM. Cause: loss of blood from stab in back. Body fell 10 ft. after death.
+}}
+
+===''[[Apollo Justice: Ace Attorney]]''===
+{{Evidence
+|image       = AJ Autopsy Report.png{{!}}70px
+|name        = Smith's Autopsy Report
+|type        = Reports
+|obtained    = Received during the preliminary hearing.
+|description = The time of death was around 2 AM, April 17. Death caused by a single blow to the forehead.
+}}
+{{Evidence
+|image       = AJ Autopsy Report.png{{!}}70px
+|name        = Meraktis's Autopsy Report
+|type        = Reports
+|obtained    = Received from [[Ema Skye]].
+|description = Time of death: June 14, after 10 PM. Cause of death: Single bullet to the right temple.
+}}
+{{Evidence
+|image       = AJ Autopsy Report.png{{!}}70px
+|name        = LeTouse's Autopsy Report
+|type        = Reports
+|obtained    = Submitted as evidence by [[Klavier Gavin|Prosecutor Gavin]].
+|description = Death due to loss of blood from a gunshot wound. Est. time of death: 9:00-9:30 PM.
+}}
+{{Evidence
+|image       = AJ Autopsy Report.png{{!}}70px
+|name        = Misham's Autopsy Report
+|type        = Reports
+|obtained    = Submitted as evidence by Prosecutor Gavin.
+|description = Death by [[atroquinine]] poisoning. Estimated time of death: 9:00-9:30 PM.
+}}
+{{Evidence
+|image       = AJ Autopsy Report.png{{!}}70px
+|name        = Magnifi's Autopsy Report
+|type        = Reports
+|obtained    = Received during the preliminary hearing.
+|description = Cause of death: single gunshot to the head. Estimated time of death: 11:00-11:30 PM.
+}}
+
+===''[[Phoenix Wright: Ace Attorney - Dual Destinies]]''===
+{{EvidenceDD
+|image       = Autopsy Report DD.png{{!}}70px
+|name        = Arme's Autopsy Report
+|description = Cause of death: Trauma to back of head caused by impact with a flat object. Time of death: Between 8 and 11 AM.
+}}
+{{EvidenceDD
+|image       = Autopsy Report DD.png{{!}}70px
+|name        = Kyubi's Autopsy Report
+|description = Cause of death: Stabbed with a spear. Est. time of death: Around 3:20 PM. The victim had been in a drug-induced slumber.
+}}
+{{EvidenceDD
+|image       = Autopsy Report DD.png{{!}}70px
+|name        = Courte's Autopsy Report
+|description = Est. time of death: Between 6 and 8 PM. Cause of death: Blood loss from a deep stab wound in the victim's side.
+}}
+{{EvidenceDD
+|image       = Autopsy Report DD.png{{!}}70px
+|name        = Terran's Autopsy Report
+|description = Cause of death: Stabbing. The victim was discovered in the third-floor boarding lounge in the main building.
+}}
+{{EvidenceDD
+|image       = Autopsy Report DD.png{{!}}70px
+|name        = Metis's Autopsy Report
+|description = The cause of death was a stab wound to the chest. The weapon pierced the heart and so death was instantaneous.
+}}
+{{EvidenceDD
+|image        = Autopsy Report DD.png{{!}}70px
+|name         = Shipley's Autopsy Report
+|description  = Instant death from a brain contusion. There are signs of blunt force trauma all over the body.
+|description2 = Instant death from a brain contusion. There are signs of blunt force trauma all over the body. Details updated.
+}}
+
+===''[[Phoenix Wright: Ace Attorney - Spirit of Justice]]''===
+{{EvidenceDD
+|image        = Autopsy Report DD.png{{!}}70px
+|name         = Rohl's Autopsy Report
+|description  = Time of death is around noon. His head shows signs of being hit with a blunt object.
+}}
+{{EvidenceDD
+|image        = Autopsy Report DD.png{{!}}70px
+|name         = Autopsy Report
+|description  = The victim's real name was Manov Mistree. His blood is on the murder weapon.
+}}
+{{EvidenceDD
+|image        = Autopsy Report DD.png{{!}}70px
+|name         = Tahrust's Autopsy Report
+|description  = Cause of death was blood loss from an abdominal wound delivered by a bladed weapon.
+}}
+{{EvidenceDD
+|image        = Autopsy Report DD.png{{!}}70px
+|name         = Zeh'lot's Autopsy Report
+|description  = Cause of death was a spinal cord injury from being stabbed in the upper back by a bladed weapon.
+}}
+{{EvidenceDD
+|image        = Autopsy Report DD.png{{!}}70px
+|name         = Taifu's Autopsy Report
+|description  = The time of death is between 2 PM and 5 PM. The cause of death is suffocation.
+}}
+{{EvidenceDD
+|image        = Autopsy Report DD.png{{!}}70px
+|name         = Dr. Buff's Autopsy Report
+|description  = Dr. Buff was struck with the corner of some object. The time of death is between 10 and 11 PM.
+}}
+{{EvidenceDD
+|image        = Autopsy Report DD.png{{!}}70px
+|name         = Inga's Autopsy Report
+|description  = Stabbed from behind. Cause of death is blood loss. Time of death is approximately 3 PM.
+}}
+{{EvidenceDD
+|image        = Autopsy Report DD.png{{!}}70px
+|name         = Autopsy Report
+|description  = Gloomsbury's head shows signs of being hit twice. The Time Keeper was used as the murder weapon.
+}}
+
+===''[[Ace Attorney Investigations: Miles Edgeworth]]''===
+{{EvidenceAAI
+|image       = Autopsyreportaai.png
+|name        = [[Autopsy Report (Turnabout Airlines)|Autopsy Report]]
+|type        = Documents
+|obtained    = Received from [[Dick Gumshoe|Detective Gumshoe]]. 
+|description = Instantaneous death resulting from blow to back of head. Bruising: head to mid back.
+}}
+
+===''[[Ace Attorney Investigations 2: Prosecutor's Gambit]]''===
+{{EvidenceAAI
+|image        = Autopsy report.png{{!}}70px
+|name         = [[Autopsy Report (The Captive Turnabout)|Autopsy Report]]
+|description  = Preliminary report suggests cause of death was a stab to the neck by a sharp metal object. [[Bronco Knight|Victim]] died instantly.
+|description2 = Time of Death: sometime from 3 AM to 6 AM on March 27. Died instantly from a stab to the neck.
+}}
+{{EvidenceAAI
+|image        = Autopsy Report (Forgotten).png
+|name         = [[Coroner's Findings]] <br> ↳ {{Color|#000|Autopsy Report}}
+|description  = Initial findings of Dr. [[Hilda Hertz]]. Cause of death: Stab wounds to left chest. Head injury sustained post mortem. 
+|description2 = Death occurred as a result of a heavy blow to the head with a circular object. Chest wounds inflicted post-mortem.
+}}
+
+==List of specific autopsy reports==
+These autopsy reports, unlike the above examples, include the name of the victim.
+*[[Cindy's Autopsy Report]] - From ''[[The First Turnabout]]''; the autopsy report for [[Cindy Stone]].
+*[[Mia's Autopsy Report]] - From ''[[Turnabout Sisters]]''; the autopsy report for [[Mia Fey]].
+*[[Jack's Autopsy Report]] - From ''[[Turnabout Samurai]]''; the autopsy report for [[Jack Hammer]].
+*[[Robert's Autopsy Report]] - From ''[[Turnabout Goodbyes]]''; the autopsy report for [[Robert Hammond]].
+*[[Goodman's Autopsy Report]] - From ''[[Rise from the Ashes]]''; the autopsy report for [[Bruce Goodman]].
+*[[Neil's Autopsy Report]] - From ''Rise from the Ashes''; the autopsy report for [[Neil Marshall]].
+*[[Dustin's Autopsy Report]] - From ''[[The Lost Turnabout]]''; the autopsy report for [[Dustin Prince]].
+*[[Dr. Grey's Autopsy Report]] - From ''[[Reunion, and Turnabout]]''; the autopsy report for [[Turner Grey]].
+*[[Russell's Autopsy Report]] - From ''[[Turnabout Big Top]]''; the autopsy report for [[Russell Berry]].
+*[[Juan's Autopsy Report]] - From ''[[Farewell, My Turnabout]]''; the autopsy report for [[Juan Corrida]].
+*[[Doug's Autopsy Report]] - From ''[[Turnabout Memories]]''; the autopsy report for [[Doug Swallow]].
+*[[Kane's Autopsy Report]] - From ''[[The Stolen Turnabout]]''; the autopsy report for [[Kane Bullard]].
+*[[Glen's Autopsy Report]] - From ''[[Recipe for Turnabout]]'' ; the autopsy report for [[Glen Elg]]
+*[[Valerie's Autopsy Report]] - From ''[[Turnabout Beginnings]]''; the autopsy report for [[Valerie Hawthorne]].
+*[[Elise's Autopsy Report]] - From ''[[Bridge to the Turnabout]]''; the autopsy report for [[Misty Fey|Elise Deauxnim]].
+*[[Smith's Autopsy Report]] - From ''[[Turnabout Trump]]'' ; the autopsy report for [[Zak Gramarye|Shadi Smith]].
+*[[Meraktis's Autopsy Report]] - From ''[[Turnabout Corner]]''; the autopsy report for [[Pal Meraktis]].
+*[[LeTouse's Autopsy Report]] - From ''[[Turnabout Serenade]]''; the autopsy report for [[Romein LeTouse]].
+*[[Misham's Autopsy Report]] - From ''[[Turnabout Succession]]''; the autopsy report for [[Drew Misham]].
+*[[Magnifi's Autopsy Report]] - From ''Turnabout Succession''; the autopsy report for [[Magnifi Gramarye]].
+*[[Arme's Autopsy Report]] - From ''[[Turnabout Countdown]]''; the autopsy report for [[Candice Arme]].
+*[[Kyubi's Autopsy Report]] - From ''[[The Monstrous Turnabout]]''; the autopsy report for [[Rex Kyubi]].
+*[[Courte's Autopsy Report]] - From ''[[Turnabout Academy]]''; the autopsy report for [[Constance Courte]].
+*[[Terran's Autopsy Report]] - From ''[[The Cosmic Turnabout]]'' and ''[[Turnabout for Tomorrow]]''; the autopsy report for [[Clay Terran]].
+*[[Metis's Autopsy Report]] - From ''Turnabout for Tomorrow''; the autopsy report for [[Metis Cykes]].
+*[[Shipley's Data]] - From ''[[Turnabout Reclaimed]]''; initially called "Shipley's autopsy report" its the autopsy report and additional data on [[Jack Shipley]].
+*[[Rohl's Autopsy Report]] - From ''[[The Foreign Turnabout]]''; the autopsy report for [[Paht Rohl]].
+*[[Tahrust's Autopsy Report]] - From ''[[The Rite of Turnabout]]''; the autopsy report for [[Tahrust Inmee]].
+*[[Zeh'lot's Autopsy Report]] - From ''The Rite of Turnabout''; the autopsy report for [[Puhray Zeh'lot]].
+*[[Taifu's Autopsy Report]] - From ''[[Turnabout Storyteller]]''; the autopsy report for [[Taifu Toneido]].
+*[[Dr. Buff's Autopsy Report]] - From ''[[Turnabout Revolution]]'' ; the autopsy report for [[Archie Buff]].
+*[[Inga's Autopsy Report]] - From ''Turnabout Revolution''; the autopsy report for [[Inga Karkhuul Khura'in]].
+*[[Crime Scene Notes (Turnabout for the Ages)]] -  From ''[[Turnabout for the Ages]]''. Details the murder scene of [[Di-Jun Wang]]'s [[Di-Jun Wang (body double)|body double]]. Later the name changes to "President Wang's Autopsy Report".
+*[[Mr. Aldown's Autopsy Report]] - From ''Turnabout for the Ages''; the autopsy report for [[Alf Aldown]]. 
+*[[Killer's Autopsy Report]] - From ''[[The Return of the Great Departed Soul]]''; its the false autopsy report of [[Genshin Asogi]].
+*[[Klint's Autopsy Report]] - From ''[[Twisted Karma and His Last Bow]]'' and ''[[The Resolve of Ryunosuke Naruhodo]]''; its the autopsy report on [[Klint van Zieks]].
+
+==See also==
+
+*[[Post-Mortem Report (disambiguation)]] -  A less invasive examination of the victim's body used before autopsies became common.
+*[[Crime Scene Notes (disambiguation)]] - The preliminary findings on a murder victim in the ''[[Ace Attorney Investigations Collection]]''.
+
+[[Category:Evidence|*Autopsy report]]
+[[Category:Autopsy reports|*Autopsy report]]
+[[Category:Phoenix Wright: Ace Attorney]]
+[[Category:Phoenix Wright: Ace Attorney - Justice for All]]
+[[Category:Phoenix Wright: Ace Attorney - Trials and Tribulations]]
+[[Category:Apollo Justice: Ace Attorney]]
+[[Category:Phoenix Wright: Ace Attorney - Dual Destinies]]
+[[Category:Phoenix Wright: Ace Attorney - Spirit of Justice]]
+[[Category:Ace Attorney Investigations: Miles Edgeworth]]
+[[Category:Ace Attorney Investigations 2: Prosecutor's Gambit]]

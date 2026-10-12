@@ -1,0 +1,292 @@
+{
+  "pw1": {
+    "title": "Phoenix Wright: Ace Attorney",
+    "cases": [
+      {
+        "title": "The First Turnabout",
+        "transcripts": [
+          "The First Turnabout - Transcript"
+        ]
+      },
+      {
+        "title": "Turnabout Sisters",
+        "transcripts": [
+          "Turnabout Sisters - Transcript - Part 1",
+          "Turnabout Sisters - Transcript - Part 2",
+          "Turnabout Sisters - Transcript - Part 3",
+          "Turnabout Sisters - Transcript - Part 4"
+        ]
+      },
+      {
+        "title": "Turnabout Samurai",
+        "transcripts": [
+          "Turnabout Samurai - Transcript - Part 1",
+          "Turnabout Samurai - Transcript - Part 2",
+          "Turnabout Samurai - Transcript - Part 3",
+          "Turnabout Samurai - Transcript - Part 4",
+          "Turnabout Samurai - Transcript - Part 5",
+          "Turnabout Samurai - Transcript - Part 6"
+        ]
+      },
+      {
+        "title": "Turnabout Goodbyes",
+        "transcripts": [
+          "Turnabout Goodbyes - Transcript - Part 1",
+          "Turnabout Goodbyes - Transcript - Part 2",
+          "Turnabout Goodbyes - Transcript - Part 3",
+          "Turnabout Goodbyes - Transcript - Part 4",
+          "Turnabout Goodbyes - Transcript - Part 5",
+          "Turnabout Goodbyes - Transcript - Part 6"
+        ]
+      },
+      {
+        "title": "Rise from the Ashes",
+        "transcripts": [
+          "Rise from the Ashes - Transcript - Part 1",
+          "Rise from the Ashes - Transcript - Part 2",
+          "Rise from the Ashes - Transcript - Part 3",
+          "Rise from the Ashes - Transcript - Part 4",
+          "Rise from the Ashes - Transcript - Part 5",
+          "Rise from the Ashes - Transcript - Part 6"
+        ]
+      }
+    ]
+  },
+  "jfa": {
+    "title": "Phoenix Wright: Ace Attorney - Justice for All",
+    "cases": [
+      {
+        "title": "The Lost Turnabout",
+        "transcripts": [
+          "The Lost Turnabout - Transcript"
+        ]
+      },
+      {
+        "title": "Reunion, and Turnabout",
+        "transcripts": [
+          "Reunion, and Turnabout - Transcript - Part 1",
+          "Reunion, and Turnabout - Transcript - Part 2",
+          "Reunion, and Turnabout - Transcript - Part 3",
+          "Reunion, and Turnabout - Transcript - Part 4"
+        ]
+      },
+      {
+        "title": "Turnabout Big Top",
+        "transcripts": [
+          "Turnabout Big Top - Transcript - Part 1",
+          "Turnabout Big Top - Transcript - Part 2",
+          "Turnabout Big Top - Transcript - Part 3",
+          "Turnabout Big Top - Transcript - Part 4"
+        ]
+      },
+      {
+        "title": "Farewell, My Turnabout",
+        "transcripts": [
+          "Farewell, My Turnabout - Transcript - Part 1",
+          "Farewell, My Turnabout - Transcript - Part 2",
+          "Farewell, My Turnabout - Transcript - Part 3",
+          "Farewell, My Turnabout - Transcript - Part 4"
+        ]
+      }
+    ]
+  },
+  "tt": {
+    "title": "Phoenix Wright: Ace Attorney - Trials and Tribulations",
+    "cases": [
+      {
+        "title": "Turnabout Memories",
+        "transcripts": [
+          "Turnabout Memories - Transcript"
+        ]
+      },
+      {
+        "title": "The Stolen Turnabout",
+        "transcripts": [
+          "The Stolen Turnabout - Transcript - Part 1",
+          "The Stolen Turnabout - Transcript - Part 2",
+          "The Stolen Turnabout - Transcript - Part 3",
+          "The Stolen Turnabout - Transcript - Part 4"
+        ]
+      },
+      {
+        "title": "Recipe for Turnabout",
+        "transcripts": [
+          "Recipe for Turnabout - Transcript - Part 1",
+          "Recipe for Turnabout - Transcript - Part 2",
+          "Recipe for Turnabout - Transcript - Part 3",
+          "Recipe for Turnabout - Transcript - Part 4"
+        ]
+      },
+      {
+        "title": "Turnabout Beginnings",
+        "transcripts": [
+          "Turnabout Beginnings - Transcript"
+        ]
+      },
+      {
+        "title": "Bridge to the Turnabout",
+        "transcripts": [
+          "Bridge to the Turnabout - Transcript - Part 1",
+          "Bridge to the Turnabout - Transcript - Part 2",
+          "Bridge to the Turnabout - Transcript - Part 3",
+          "Bridge to the Turnabout - Transcript - Part 4"
+        ]
+      }
+    ]
+  },
+  "aj": {
+    "title": "Apollo Justice: Ace Attorney",
+    "cases": [
+      {
+        "title": "Turnabout Trump",
+        "transcripts": [
+          "Turnabout Trump - Transcript"
+        ]
+      },
+      {
+        "title": "Turnabout Corner",
+        "transcripts": [
+          "Turnabout Corner - Transcript - Part 1",
+          "Turnabout Corner - Transcript - Part 2",
+          "Turnabout Corner - Transcript - Part 3",
+          "Turnabout Corner - Transcript - Part 4"
+        ]
+      },
+      {
+        "title": "Turnabout Serenade",
+        "transcripts": [
+          "Turnabout Serenade - Transcript - Part 1",
+          "Turnabout Serenade - Transcript - Part 2",
+          "Turnabout Serenade - Transcript - Part 3",
+          "Turnabout Serenade - Transcript - Part 4"
+        ]
+      },
+      {
+        "title": "Turnabout Succession",
+        "transcripts": [
+          "Turnabout Succession - Transcript - Part 1",
+          "Turnabout Succession - Transcript - Part 2",
+          "Turnabout Succession - Transcript - Part 3",
+          "Turnabout Succession - Transcript - Part 4",
+          "Turnabout Succession - Transcript - Part 5"
+        ]
+      }
+    ]
+  },
+  "dd": {
+    "title": "Phoenix Wright: Ace Attorney - Dual Destinies",
+    "cases": [
+      {
+        "title": "Turnabout Countdown",
+        "transcripts": [
+          "Turnabout Countdown - Transcript"
+        ]
+      },
+      {
+        "title": "The Monstrous Turnabout",
+        "transcripts": [
+          "The Monstrous Turnabout - Transcript - Part 1",
+          "The Monstrous Turnabout - Transcript - Part 2",
+          "The Monstrous Turnabout - Transcript - Part 3",
+          "The Monstrous Turnabout - Transcript - Part 4"
+        ]
+      },
+      {
+        "title": "Turnabout Academy",
+        "transcripts": [
+          "Turnabout Academy - Transcript - Part 1",
+          "Turnabout Academy - Transcript - Part 2",
+          "Turnabout Academy - Transcript - Part 3",
+          "Turnabout Academy - Transcript - Part 4"
+        ]
+      },
+      {
+        "title": "The Cosmic Turnabout",
+        "transcripts": [
+          "The Cosmic Turnabout - Transcript - Part 1",
+          "The Cosmic Turnabout - Transcript - Part 2",
+          "The Cosmic Turnabout - Transcript - Part 3"
+        ]
+      },
+      {
+        "title": "Turnabout for Tomorrow",
+        "transcripts": [
+          "Turnabout for Tomorrow - Transcript - Part 1",
+          "Turnabout for Tomorrow - Transcript - Part 2"
+        ]
+      },
+      {
+        "title": "Turnabout Reclaimed",
+        "transcripts": [
+          "Turnabout Reclaimed - Transcript - Part 1",
+          "Turnabout Reclaimed - Transcript - Part 2",
+          "Turnabout Reclaimed - Transcript - Part 3",
+          "Turnabout Reclaimed - Transcript - Part 4"
+        ]
+      }
+    ]
+  },
+  "soj": {
+    "title": "Phoenix Wright: Ace Attorney - Spirit of Justice",
+    "cases": [
+      {
+        "title": "The Foreign Turnabout",
+        "transcripts": [
+          "The Foreign Turnabout - Transcript"
+        ]
+      },
+      {
+        "title": "The Magical Turnabout",
+        "transcripts": [
+          "The Magical Turnabout - Transcript - Part 1",
+          "The Magical Turnabout - Transcript - Part 2"
+        ]
+      },
+      {
+        "title": "The Rite of Turnabout",
+        "transcripts": [
+          "The Rite of Turnabout - Transcript - Part 1",
+          "The Rite of Turnabout - Transcript - Part 2",
+          "The Rite of Turnabout - Transcript - Part 3",
+          "The Rite of Turnabout - Transcript - Part 4"
+        ]
+      },
+      {
+        "title": "Turnabout Storyteller",
+        "transcripts": [
+          "Turnabout Storyteller - Transcript"
+        ]
+      },
+      {
+        "title": "Turnabout Revolution",
+        "transcripts": [
+          "Turnabout Revolution - Transcript - Part 1",
+          "Turnabout Revolution - Transcript - Part 2",
+          "Turnabout Revolution - Transcript - Part 3",
+          "Turnabout Revolution - Transcript - Part 4"
+        ]
+      },
+      {
+        "title": "Turnabout Time Traveler",
+        "transcripts": [
+          "Turnabout Time Traveler - Transcript - Part 1",
+          "Turnabout Time Traveler - Transcript - Part 2",
+          "Turnabout Time Traveler - Transcript - Part 3",
+          "Turnabout Time Traveler - Transcript - Part 4"
+        ]
+      },
+      {
+        "title": "Phoenix Wright: Asinine Attorney",
+        "transcripts": [
+          "Phoenix Wright: Asinine Attorney - Transcript"
+        ]
+      },
+      {
+        "title": "Apollo Justice: Asinine Attorney",
+        "transcripts": [
+          "Apollo Justice: Asinine Attorney - Transcript"
+        ]
+      }
+    ]
+  }
+}

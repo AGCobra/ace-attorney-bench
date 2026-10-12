@@ -1,0 +1,14 @@
+{{EvidenceInfo
+|name        = Hotel guidemap
+|image       = Generic Photo.png
+|description = Map of the [[Gatewater Imperial Hotel|Gatewater Hotel]] around the [[crime scene]]. Click [[Media:Gatewaterimperial.png|here]] for details.
+|type        = Maps
+|obtained    = Received from [[Dick Gumshoe|Detective Gumshoe]].
+|episode     = ''[[Farewell, My Turnabout]]''
+}}
+A '''guidemap of the [[Gatewater Imperial Hotel]]''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Farewell, My Turnabout|the murder]] of [[Juan Corrida]].
+
+{{Stub}}
+{{EvidenceNavBoxJFA}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Justice for All]]

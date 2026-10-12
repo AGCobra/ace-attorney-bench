@@ -1,0 +1,25 @@
+{{EvidenceInfo
+|name        = ID card record
+|image       = Card list.png
+|description = IDs of all who entered the [[evidence room]] on 2/21.
+|type        = Documents
+|obtained    = Received from [[Jake Marshall]].
+|episode     = ''[[Rise from the Ashes]]''
+}}An '''identity card record''' for the [[police department]] [[evidence room]] was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Rise from the Ashes|the murder]] of [[Bruce Goodman]].
+
+== Goodman's murder ==
+:''Main article: [[Rise from the Ashes]]''
+[[Jake Marshall]] gave Wright the record in an attempt to show the IDs of the people who had entered the [[evidence room]] on the day of the incident with [[Mike Meekins]]. [[Dick Gumshoe]] identified one of the IDs as [[Miles Edgeworth]], who had been asked to pick up [[screwdriver|a piece of evidence from a past case]]. During the second day of the [[trial]] of [[Lana Skye]], Meekins revealed that he had entered it twice using his ID, which was number 4989596. Later, Wright established that Goodman had really been killed in the evidence room, and, by process of elimination, deduced that it had occurred at 4:20, at the hand of "7777777". This was then used to connect [[Damon Gant]] to the crime, as Gant's safe number was 7777777.
+
+== Contents ==
+<gallery>
+ID card record (none identified).png|The record with none of the IDs identified.
+ID card record (1 identified) copy.png|With one ID identified.
+ID cad record template - Copy.png|With two IDs identified.
+ID cad record template 3 identified.png|With three IDs identified.
+</gallery>
+
+{{Stub}}
+{{EvidenceNavBoxPW}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney]]

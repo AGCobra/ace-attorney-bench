@@ -1,0 +1,25 @@
+{{EvidenceInfo
+|name        = Neil's autopsy report
+|image       = Autopsy report.png
+|description = Stabbed in the back, died from punctured heart and lung. A knife tip was in the wound.
+|type        = Reports
+|obtained    = Received from Detective [[Dick Gumshoe]].
+|episode     = ''[[Rise from the Ashes]]''
+}}
+'''[[Neil Marshall]]'s [[autopsy report]]''' was a piece of evidence in the [[SL-9 Incident]] and in [[Phoenix Wright]]'s [[investigation]] into [[Bruce Goodman]]'s [[Rise from the Ashes|murder]].
+
+== SL-9 resolution ==
+:''Main article: [[Rise from the Ashes]]''
+Wright received it from [[Dick Gumshoe]] after asking him about the [[Switchblade Knife|switchblade knife]]. Wright later used it during the final day of the [[trial]] of [[Lana Skye]] to show that [[Ema Skye]]'s [[Evidence List|drawing]] didn't show the exact moment of the murder, as the tip of the knife the man in the drawing was using had been broken in the picture.
+
+==Contents==
+{{Quote||
+* Name of deceased: <br> Neil Marshall (27/Male)
+* Date and time of death: February 19 <br> Between 7:00 PM and 7:30 PM
+* Cause of death: <br> Single stab wound piercing heart/lung.
+* Assessment: Died from blood loss in under 10 min. Weapon found in wound was missing tip.}}
+
+{{Stub}}
+{{EvidenceNavBoxPW}}
+[[Category:Autopsy reports]]
+[[Category:Phoenix Wright: Ace Attorney]]

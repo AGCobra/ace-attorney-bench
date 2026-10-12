@@ -1,0 +1,17 @@
+{{EvidenceInfo
+|name        = Stone lantern
+|image       = Stone Lantern.png
+|description = A lantern from the [[Inner Temple]] [[garden]]. Was not lit the night of the crime.
+|type        = Evidence
+|obtained    = Submitted as evidence by [[Godot]].
+|episode     = ''[[Bridge to the Turnabout]]''
+}}
+A '''stone lantern''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Bridge to the Turnabout|the murder]] of [[Misty Fey]].
+
+== Death at the Inner Temple ==
+Just as [[Dahlia Hawthorne]], whom Misty was channeling, was about to stab [[Maya Fey]], [[Godot]] fatally stabbed her with [[Victim's Staff|Misty's sword cane]]. With the last of her strength, Hawthorne wrote "Maya" on the stone lantern in her blood. Due to his partial colorblindness, Godot failed to see the message as he was cleaning up the scene. He remained unaware of the writing until it was submitted in court. This would prove a valuable clue to establish Godot's actions after Misty's death, as the fact that he would clear the snow around the lantern to protect Maya, but not the writing on the lantern, proved that the culprit had to be someone who couldn't see the message.
+
+{{Stub}}
+{{EvidenceNavBoxT&T}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Trials and Tribulations]]

@@ -1,0 +1,15 @@
+:''This article is about the piece of evidence in ''[[The Lost Turnabout]]''. For other pieces of evidence with the same name, see [[Crime Photo 2 (disambiguation)]]. For similarly-named evidence, see [[Crime photo]].''
+{{EvidenceInfo
+|name        = Crime photo 2
+|image       = Generic Photo.png
+|description = A photo of the area around [[Dustin Prince|the victim]]'s hand. Click [[Media:Dead Dustin 2.png|here]] for details.
+|type        = Photographs
+|obtained    = Submitted as evidence by [[Winston Payne|Prosecutor Payne]].
+|episode     = ''[[The Lost Turnabout]]''
+}}
+The '''second of [[Crime Photo 1 (The Lost Turnabout)|two]] [[crime photo]]s''' that were evidence in the [[trial]] of [[Maggey Byrde]] for [[The Lost Turnabout|the murder]] of [[Dustin Prince]].
+
+{{Stub}}
+{{EvidenceNavBoxJFA}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Justice for All]]

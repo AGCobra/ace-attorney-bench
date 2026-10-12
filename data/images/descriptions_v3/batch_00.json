@@ -1,0 +1,17 @@
+{"Angel'spicture.png": {
+ "tiles_read": {"r1c1.png": "", "r1c2.png": "A", "r2c1.png": "", "r2c2.png": ""},
+ "candidates_checked": {
+  "Dead Rohl.png": {"same": false, "reason": "different scene: color image of a man lying on a blue floor beside a cart"},
+  "Dead Shadi.png": {"same": false, "reason": "different scene: grayscale bald bearded man slumped in a chair"},
+  "Dead Arme.png": {"same": false, "reason": "different scene: color image of a woman in a suit sitting among rubble"},
+  "UR-1 crime scene.png": {"same": false, "reason": "different scene: color lab with a person reclined in a pink chair"},
+  "Deadmagician.png": {"same": false, "reason": "different scene: color image of a caped figure face-down on tiles"}
+ },
+ "use": "Angel'spicture.png",
+ "use_tiles_read": {},
+ "kind": "photo",
+ "description": "A black-and-white photograph with a white border, taken from slightly above through a chain-link fence whose blurred diamond-shaped shadow pattern covers the whole frame. In the center a woman with long straight hair parted in the middle stands facing slightly right, looking down with a neutral expression. She wears a dark buttoned jacket with light-trimmed cuffs and a belt, a dark skirt and low-heeled shoes, with a long light-colored coat draped over her shoulders; the left side of the coat (viewer's left) has large dark stains running from the shoulder down the front. Her right hand rests at her waist and her outstretched left arm holds up the raised lid of a car's open trunk. The rear of the car, with its trunk, rear wheel, rear side window and a door handle, fills the lower right. Behind her stands a cylindrical drum or barrel against a plain wall. At the left is a pillar with diagonal stripes and a low curb, with painted diagonal lines on the textured floor in the lower left. In the upper right corner a large sign on the wall shows a big letter \"A\", partly cut off by the frame edge.",
+ "legibility": "full",
+ "unreadable": "",
+ "lyrics": false
+}}

@@ -1,0 +1,2614 @@
+{
+ "Receipt.png": [
+  {
+   "file": "Mia crime scene - note.png",
+   "path": "data/images/candidates/Mia_crime_scene_-_note-84cf16da.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/f/f7/Mia_crime_scene_-_note.png/revision/latest?cb=20240822233755",
+   "width": 3840,
+   "height": 1080
+  },
+  {
+   "file": "Apollo's letter.png",
+   "path": "data/images/candidates/Apollo_s_letter-50e1ec33.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/6/60/Apollo%27s_letter.png/revision/latest?cb=20171215215041",
+   "width": 2048,
+   "height": 1220
+  },
+  {
+   "file": "Bonk.png",
+   "path": "data/images/candidates/Bonk-4790385d.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/5/5c/Bonk.png/revision/latest?cb=20210308194548",
+   "width": 1920,
+   "height": 1080
+  },
+  {
+   "file": "Dropping.png",
+   "path": "data/images/candidates/Dropping-094d6ccf.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/3/39/Dropping.png/revision/latest?cb=20210308194657",
+   "width": 1920,
+   "height": 1080
+  },
+  {
+   "file": "Darke pile.png",
+   "path": "data/images/candidates/Darke_pile-fde78537.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/0/0a/Darke_pile.png/revision/latest?cb=20210308220407",
+   "width": 1920,
+   "height": 1080
+  },
+  {
+   "file": "Zak confession.png",
+   "path": "data/images/candidates/Zak_confession-27d9caf3.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/f/f1/Zak_confession.png/revision/latest?cb=20180316030709",
+   "width": 1000,
+   "height": 750
+  }
+ ],
+ "Letter.png": [
+  {
+   "file": "Lady Kee'ra letter.png",
+   "path": "data/images/candidates/Lady_Kee_ra_letter-55032469.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/5/53/Lady_Kee%27ra_letter.png/revision/latest?cb=20240809163827",
+   "width": 4240,
+   "height": 2560
+  },
+  {
+   "file": "Mia crime scene - note.png",
+   "path": "data/images/candidates/Mia_crime_scene_-_note-84cf16da.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/f/f7/Mia_crime_scene_-_note.png/revision/latest?cb=20240822233755",
+   "width": 3840,
+   "height": 1080
+  },
+  {
+   "file": "Yellow Letter.png",
+   "path": "data/images/candidates/Yellow_Letter-6ec8043a.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/d/d9/Yellow_Letter.png/revision/latest?cb=20251109235238",
+   "width": 2120,
+   "height": 1280
+  },
+  {
+   "file": "Apollo's letter.png",
+   "path": "data/images/candidates/Apollo_s_letter-50e1ec33.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/6/60/Apollo%27s_letter.png/revision/latest?cb=20171215215041",
+   "width": 2048,
+   "height": 1220
+  },
+  {
+   "file": "Letter to Zak.png",
+   "path": "data/images/candidates/Letter_to_Zak-e16d2b9a.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/8/86/Letter_to_Zak.png/revision/latest?cb=20180316030744",
+   "width": 1024,
+   "height": 768
+  },
+  {
+   "file": "Letter Contents from Red Envelope.png",
+   "path": "data/images/candidates/Letter_Contents_from_Red_Envelope-c665564a.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/6/6b/Letter_Contents_from_Red_Envelope.png/revision/latest?cb=20180316031601",
+   "width": 1024,
+   "height": 768
+  },
+  {
+   "file": "Letter Contents from Red Envelope (Page 2).png",
+   "path": "data/images/candidates/Letter_Contents_from_Red_Envelope_Page_2_-1c5837e4.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/9/90/Letter_Contents_from_Red_Envelope_%28Page_2%29.png/revision/latest?cb=20180316031544",
+   "width": 1024,
+   "height": 768
+  },
+  {
+   "file": "Forged letter.png",
+   "path": "data/images/candidates/Forged_letter-69e8dfc1.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/c/cc/Forged_letter.png/revision/latest?cb=20210313001528",
+   "width": 662,
+   "height": 396
+  }
+ ],
+ "NewspaperClipping.png": [
+  {
+   "file": "Turnabout Academy school newspaper.png",
+   "path": "data/images/candidates/Turnabout_Academy_school_newspaper-118ba5af.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/4/41/Turnabout_Academy_school_newspaper.png/revision/latest?cb=20240809015855",
+   "width": 2120,
+   "height": 1280
+  },
+  {
+   "file": "Themis newspaper.png",
+   "path": "data/images/candidates/Themis_newspaper-f8ac8a99.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/b/bd/Themis_newspaper.png/revision/latest?cb=20240809020207",
+   "width": 2120,
+   "height": 1280
+  },
+  {
+   "file": "Tenma Taro newspaper.png",
+   "path": "data/images/candidates/Tenma_Taro_newspaper-29151704.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/6/6e/Tenma_Taro_newspaper.png/revision/latest?cb=20240809035412",
+   "width": 2120,
+   "height": 1280
+  },
+  {
+   "file": "Lady Kee'ra newspaper.png",
+   "path": "data/images/candidates/Lady_Kee_ra_newspaper-8bcc061f.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/f/f8/Lady_Kee%27ra_newspaper.png/revision/latest?cb=20240809164001",
+   "width": 2120,
+   "height": 1280
+  },
+  {
+   "file": "Treasure box newspaper.png",
+   "path": "data/images/candidates/Treasure_box_newspaper-8db87143.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/2/25/Treasure_box_newspaper.png/revision/latest?cb=20240809055004",
+   "width": 2120,
+   "height": 1280
+  },
+  {
+   "file": "Incuritis article.png",
+   "path": "data/images/candidates/Incuritis_article-b194ef13.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/1/12/Incuritis_article.png/revision/latest?cb=20260524222510",
+   "width": 1998,
+   "height": 1218
+  },
+  {
+   "file": "Gourdy article.png",
+   "path": "data/images/candidates/Gourdy_article-c167f3dc.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/9/93/Gourdy_article.png/revision/latest?cb=20210308224008",
+   "width": 1920,
+   "height": 1080
+  },
+  {
+   "file": "Newspaper about heist.png",
+   "path": "data/images/candidates/Newspaper_about_heist-e1de592e.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/9/91/Newspaper_about_heist.png/revision/latest?cb=20210308173623",
+   "width": 1920,
+   "height": 1080
+  }
+ ],
+ "Sleeping Pill Bottle.png": [
+  {
+   "file": "MagnifiSleeping.png",
+   "path": "data/images/candidates/MagnifiSleeping-361da7e9.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/2/24/MagnifiSleeping.png/revision/latest?cb=20251101002143",
+   "width": 2120,
+   "height": 1280
+  },
+  {
+   "file": "Sleeping Medium.png",
+   "path": "data/images/candidates/Sleeping_Medium-4c5e9550.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/e/ec/Sleeping_Medium.png/revision/latest?cb=20210308174810",
+   "width": 1920,
+   "height": 1080
+  },
+  {
+   "file": "Jake-Bottle-1-HD.gif",
+   "path": "data/images/candidates/Jake-Bottle-1-HD-256b5b86.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/c/cb/Jake-Bottle-1-HD.gif/revision/latest?cb=20210418220922",
+   "width": 960,
+   "height": 640
+  }
+ ],
+ "Lotta Camera.png": [
+  {
+   "file": "Bigpic.png",
+   "path": "data/images/candidates/Bigpic-8e752af9.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/f/f2/Bigpic.png/revision/latest?cb=20210308223933",
+   "width": 1920,
+   "height": 1080
+  }
+ ],
+ "Lakephoto2.png": [
+  {
+   "file": "Gourd Lake Woods.PNG",
+   "path": "data/images/candidates/Gourd_Lake_Woods-c1255d5a.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/a/af/Gourd_Lake_Woods.PNG/revision/latest?cb=20240511211704",
+   "width": 3840,
+   "height": 1080
+  },
+  {
+   "file": "Gourd Lake Entrance.png",
+   "path": "data/images/candidates/Gourd_Lake_Entrance-812c842a.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/1/1a/Gourd_Lake_Entrance.png/revision/latest?cb=20240511222858",
+   "width": 1920,
+   "height": 1080
+  },
+  {
+   "file": "Samurai Splash.png",
+   "path": "data/images/candidates/Samurai_Splash-08aca7d3.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/6/64/Samurai_Splash.png/revision/latest?cb=20240524010629",
+   "width": 1920,
+   "height": 1080
+  },
+  {
+   "file": "Boat rental shop.png",
+   "path": "data/images/candidates/Boat_rental_shop-c2e9d671.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/b/b4/Boat_rental_shop.png/revision/latest?cb=20240511222524",
+   "width": 1920,
+   "height": 1080
+  },
+  {
+   "file": "Gourd beach.png",
+   "path": "data/images/candidates/Gourd_beach-34bb26b0.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/7/79/Gourd_beach.png/revision/latest?cb=20240415221020",
+   "width": 1920,
+   "height": 1080
+  },
+  {
+   "file": "Shack.png",
+   "path": "data/images/candidates/Shack-ab8c64e3.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/2/2e/Shack.png/revision/latest?cb=20240511222704",
+   "width": 1920,
+   "height": 1080
+  },
+  {
+   "file": "Lake Photo Contents.png",
+   "path": "data/images/candidates/Lake_Photo_Contents-c28339a0.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/8/87/Lake_Photo_Contents.png/revision/latest?cb=20210308221746",
+   "width": 1920,
+   "height": 1080
+  },
+  {
+   "file": "Gourd Lake Public Beach (Decorated).png",
+   "path": "data/images/candidates/Gourd_Lake_Public_Beach_Decorated_-0a22a49b.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/5/57/Gourd_Lake_Public_Beach_%28Decorated%29.png/revision/latest?cb=20240415065100",
+   "width": 1920,
+   "height": 1080
+  }
+ ],
+ "Bigpic.png": [
+  {
+   "file": "Gourd Lake Woods.PNG",
+   "path": "data/images/candidates/Gourd_Lake_Woods-c1255d5a.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/a/af/Gourd_Lake_Woods.PNG/revision/latest?cb=20240511211704",
+   "width": 3840,
+   "height": 1080
+  }
+ ],
+ "Gourdypaper.PNG": [
+  {
+   "file": "Gourdy article.png",
+   "path": "data/images/candidates/Gourdy_article-c167f3dc.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/9/93/Gourdy_article.png/revision/latest?cb=20210308224008",
+   "width": 1920,
+   "height": 1080
+  },
+  {
+   "file": "Gourdy.png",
+   "path": "data/images/candidates/Gourdy-11c70bb7.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/c/ce/Gourdy.png/revision/latest?cb=20240527210951",
+   "width": 1167,
+   "height": 685
+  }
+ ],
+ "Gourdy article.png": [],
+ "Id card.png": [],
+ "Ev letter.png": [],
+ "Victim's Note (right side up).png": [
+  {
+   "file": "Joypolis Court Record Turnabout Don (Crime Scene).png",
+   "path": "data/images/candidates/Joypolis_Court_Record_Turnabout_Don_Crime_Scene_-21ebc741.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/e/ee/Joypolis_Court_Record_Turnabout_Don_%28Crime_Scene%29.png/revision/latest?cb=20230402143200",
+   "width": 2703,
+   "height": 1854
+  },
+  {
+   "file": "Mia crime scene - note.png",
+   "path": "data/images/candidates/Mia_crime_scene_-_note-84cf16da.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/f/f7/Mia_crime_scene_-_note.png/revision/latest?cb=20240822233755",
+   "width": 3840,
+   "height": 1080
+  },
+  {
+   "file": "Cindydead.png",
+   "path": "data/images/candidates/Cindydead-d5aa0b20.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/3/3b/Cindydead.png/revision/latest?cb=20210308223133",
+   "width": 1920,
+   "height": 1080
+  },
+  {
+   "file": "Ema's note.png",
+   "path": "data/images/candidates/Ema_s_note-48079c88.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/f/fb/Ema%27s_note.png/revision/latest?cb=20240724203120",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "file": "Photo of the Crime.png",
+   "path": "data/images/candidates/Photo_of_the_Crime-507550ef.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/c/cb/Photo_of_the_Crime.png/revision/latest?cb=20240728213004",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "file": "Photo of Victim.png",
+   "path": "data/images/candidates/Photo_of_Victim-1b547469.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/3/33/Photo_of_Victim.png/revision/latest?cb=20240808221510",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "file": "Note 1.png",
+   "path": "data/images/candidates/Note_1-481a4a1c.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/2/2d/Note_1.png/revision/latest?cb=20240516191441",
+   "width": 312,
+   "height": 312
+  },
+  {
+   "file": "Note 2.png",
+   "path": "data/images/candidates/Note_2-5b40f3a3.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/0/06/Note_2.png/revision/latest?cb=20240516191527",
+   "width": 312,
+   "height": 312
+  }
+ ],
+ "Angel'spicture.png": [
+  {
+   "file": "Dead Rohl.png",
+   "path": "data/images/candidates/Dead_Rohl-0b9fca9d.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/6/64/Dead_Rohl.png/revision/latest?cb=20240809055313",
+   "width": 4240,
+   "height": 2560
+  },
+  {
+   "file": "Office Crime Scene.png",
+   "path": "data/images/candidates/Office_Crime_Scene-fad97cbc.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/4/45/Office_Crime_Scene.png/revision/latest?cb=20220320172232",
+   "width": 3840,
+   "height": 1080
+  },
+  {
+   "file": "Mia crime scene - note.png",
+   "path": "data/images/candidates/Mia_crime_scene_-_note-84cf16da.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/f/f7/Mia_crime_scene_-_note.png/revision/latest?cb=20240822233755",
+   "width": 3840,
+   "height": 1080
+  },
+  {
+   "file": "Angel OA.PNG",
+   "path": "data/images/candidates/Angel_OA-39ea72ed.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/6/66/Angel_OA.PNG/revision/latest?cb=20260117220909",
+   "width": 980,
+   "height": 2913
+  },
+  {
+   "file": "Dead Shadi.png",
+   "path": "data/images/candidates/Dead_Shadi-5d311572.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/b/b8/Dead_Shadi.png/revision/latest?cb=20240809043612",
+   "width": 2120,
+   "height": 1280
+  },
+  {
+   "file": "Dead Arme.png",
+   "path": "data/images/candidates/Dead_Arme-89841309.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/a/a7/Dead_Arme.png/revision/latest?cb=20240809001214",
+   "width": 2120,
+   "height": 1280
+  },
+  {
+   "file": "UR-1 crime scene.png",
+   "path": "data/images/candidates/UR-1_crime_scene-ebe386ed.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/1/1b/UR-1_crime_scene.png/revision/latest?cb=20240809031832",
+   "width": 2120,
+   "height": 1280
+  },
+  {
+   "file": "Deadmagician.png",
+   "path": "data/images/candidates/Deadmagician-68396f8c.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/1/14/Deadmagician.png/revision/latest?cb=20240809160934",
+   "width": 2120,
+   "height": 1280
+  }
+ ],
+ "Luminol.png": [
+  {
+   "file": "5-6 Orca Pool Photo.png",
+   "path": "data/images/candidates/5-6_Orca_Pool_Photo-68d18d77.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/7/7f/5-6_Orca_Pool_Photo.png/revision/latest?cb=20240809004012",
+   "width": 2120,
+   "height": 1280
+  },
+  {
+   "file": "Turnabout Return Aquarium.PNG",
+   "path": "data/images/candidates/Turnabout_Return_Aquarium-4fcc8b9d.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/1/12/Turnabout_Return_Aquarium.PNG/revision/latest?cb=20240821000110",
+   "width": 1920,
+   "height": 1080
+  }
+ ],
+ "Lostitem report.png": [
+  {
+   "file": "Rimes reaching.png",
+   "path": "data/images/candidates/Rimes_reaching-b0d8af17.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/5/50/Rimes_reaching.png/revision/latest?cb=20240809003709",
+   "width": 2120,
+   "height": 1280
+  },
+  {
+   "file": "Colin.png",
+   "path": "data/images/candidates/Colin-746273a0.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/d/d7/Colin.png/revision/latest?cb=20240918184350",
+   "width": 1920,
+   "height": 1080
+  },
+  {
+   "file": "Goodman body.png",
+   "path": "data/images/candidates/Goodman_body-ffde1cbb.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/1/11/Goodman_body.png/revision/latest?cb=20210308224732",
+   "width": 1920,
+   "height": 1080
+  },
+  {
+   "file": "Mask DeMasque.png",
+   "path": "data/images/candidates/Mask_DeMasque-e79d7640.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/b/b5/Mask_DeMasque.png/revision/latest?cb=20210308173329",
+   "width": 1920,
+   "height": 1080
+  },
+  {
+   "file": "Meekins vs Goodman.png",
+   "path": "data/images/candidates/Meekins_vs_Goodman-53a78b65.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/4/4a/Meekins_vs_Goodman.png/revision/latest?cb=20210308222041",
+   "width": 1920,
+   "height": 1080
+  },
+  {
+   "file": "Lost item report.png",
+   "path": "data/images/candidates/Lost_item_report-2c5198cb.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/6/6d/Lost_item_report.png/revision/latest?cb=20240525213707",
+   "width": 1920,
+   "height": 1080
+  },
+  {
+   "file": "A Turnabout Forsaken Thumbnail HD.png",
+   "path": "data/images/candidates/A_Turnabout_Forsaken_Thumbnail_HD-08a47bd6.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/4/4a/A_Turnabout_Forsaken_Thumbnail_HD.png/revision/latest?cb=20250411182050",
+   "width": 1696,
+   "height": 1112
+  }
+ ],
+ "Card list.png": [
+  {
+   "file": "Joypolis Court Record Turnabout Don (Back).png",
+   "path": "data/images/candidates/Joypolis_Court_Record_Turnabout_Don_Back_-a264584e.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/a/aa/Joypolis_Court_Record_Turnabout_Don_%28Back%29.png/revision/latest?cb=20230402150717",
+   "width": 1368,
+   "height": 1854
+  },
+  {
+   "file": "Joypolis Court Record Turnabout Don (Front).png",
+   "path": "data/images/candidates/Joypolis_Court_Record_Turnabout_Don_Front_-082d82d2.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/6/68/Joypolis_Court_Record_Turnabout_Don_%28Front%29.png/revision/latest?cb=20230402142200",
+   "width": 1365,
+   "height": 1853
+  },
+  {
+   "file": "Records Room.JPG",
+   "path": "data/images/candidates/Records_Room-92927561.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/5/56/Records_Room.JPG/revision/latest?cb=20240513221159",
+   "width": 1920,
+   "height": 1080
+  },
+  {
+   "file": "Bullet.png",
+   "path": "data/images/candidates/Bullet-70e16f62.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/7/7a/Bullet.png/revision/latest?cb=20240728211915",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "file": "Hugh Scrap.png",
+   "path": "data/images/candidates/Hugh_Scrap-da9eb90b.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/5/50/Hugh_Scrap.png/revision/latest?cb=20240728210251",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "file": "Oxygen Tank Data.png",
+   "path": "data/images/candidates/Oxygen_Tank_Data-10d2d979.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/f/ff/Oxygen_Tank_Data.png/revision/latest?cb=20240728211358",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "file": "School Camera Photo.png",
+   "path": "data/images/candidates/School_Camera_Photo-95936ab5.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/5/55/School_Camera_Photo.png/revision/latest?cb=20240728205511",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "file": "HAT-1 Exhibit.png",
+   "path": "data/images/candidates/HAT-1_Exhibit-543422f6.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/3/34/HAT-1_Exhibit.png/revision/latest?cb=20240728212503",
+   "width": 512,
+   "height": 512
+  }
+ ],
+ "Broken Piece.png": [
+  {
+   "file": "Unstable Jar (Japanese Trilogy) 1.png",
+   "path": "data/images/candidates/Unstable_Jar_Japanese_Trilogy_1-343ca4dd.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/6/6a/Unstable_Jar_%28Japanese_Trilogy%29_1.png/revision/latest?cb=20230218170557",
+   "width": 1920,
+   "height": 1080
+  },
+  {
+   "file": "Unstable Jar (Japanese Trilogy) 2.png",
+   "path": "data/images/candidates/Unstable_Jar_Japanese_Trilogy_2-b8dfe16a.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/f/fa/Unstable_Jar_%28Japanese_Trilogy%29_2.png/revision/latest?cb=20230218170625",
+   "width": 1920,
+   "height": 1080
+  },
+  {
+   "file": "Unstable Jar (Japanese Trilogy) 6.png",
+   "path": "data/images/candidates/Unstable_Jar_Japanese_Trilogy_6-4747778e.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/0/06/Unstable_Jar_%28Japanese_Trilogy%29_6.png/revision/latest?cb=20230218170948",
+   "width": 1920,
+   "height": 1080
+  },
+  {
+   "file": "Unstable Jar (English Trilogy) 1.png",
+   "path": "data/images/candidates/Unstable_Jar_English_Trilogy_1-8e36533c.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/d/df/Unstable_Jar_%28English_Trilogy%29_1.png/revision/latest?cb=20230218173209",
+   "width": 1920,
+   "height": 1080
+  },
+  {
+   "file": "Unstable Jar (English Trilogy) 2.png",
+   "path": "data/images/candidates/Unstable_Jar_English_Trilogy_2-21ddcfb2.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/d/d6/Unstable_Jar_%28English_Trilogy%29_2.png/revision/latest?cb=20230218173245",
+   "width": 1920,
+   "height": 1080
+  },
+  {
+   "file": "Unstable Jar (English Trilogy) 3.png",
+   "path": "data/images/candidates/Unstable_Jar_English_Trilogy_3-2114b5b3.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/9/99/Unstable_Jar_%28English_Trilogy%29_3.png/revision/latest?cb=20230218173310",
+   "width": 1920,
+   "height": 1080
+  },
+  {
+   "file": "Unstable Jar (English Trilogy) 6.png",
+   "path": "data/images/candidates/Unstable_Jar_English_Trilogy_6-4cb92a41.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/9/9b/Unstable_Jar_%28English_Trilogy%29_6.png/revision/latest?cb=20230218173442",
+   "width": 1920,
+   "height": 1080
+  },
+  {
+   "file": "Unstable Jar (Japanese Trilogy) 3.png",
+   "path": "data/images/candidates/Unstable_Jar_Japanese_Trilogy_3-7d77535e.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/3/3a/Unstable_Jar_%28Japanese_Trilogy%29_3.png/revision/latest?cb=20230218172122",
+   "width": 1832,
+   "height": 1029
+  }
+ ],
+ "Fingerprint powder.png": [
+  {
+   "file": "Fingerprint Powder (AJ).png",
+   "path": "data/images/candidates/Fingerprint_Powder_AJ_-39169052.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/f/fe/Fingerprint_Powder_%28AJ%29.png/revision/latest?cb=20240724052024",
+   "width": 512,
+   "height": 512
+  }
+ ],
+ "SL-9 Incident Files.png": [
+  {
+   "file": "Nine-Tails Vale.png",
+   "path": "data/images/candidates/Nine-Tails_Vale-77488892.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/f/f6/Nine-Tails_Vale.png/revision/latest?cb=20240820235120",
+   "width": 1920,
+   "height": 1080
+  },
+  {
+   "file": "Sahwit 1.png",
+   "path": "data/images/candidates/Sahwit_1-f90a7345.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/9/9f/Sahwit_1.png/revision/latest?cb=20210308223021",
+   "width": 1920,
+   "height": 1080
+  },
+  {
+   "file": "KG-8 Incident.png",
+   "path": "data/images/candidates/KG-8_Incident-e97ab834.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/f/f5/KG-8_Incident.png/revision/latest?cb=20260426230934",
+   "width": 1920,
+   "height": 1080
+  }
+ ],
+ "King Neil.png": [
+  {
+   "file": "Fuse-Group-Photo.jpg",
+   "path": "data/images/candidates/Fuse-Group-Photo-ec63063f.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/5/5a/Fuse-Group-Photo.jpg/revision/latest?cb=20240324111246",
+   "width": 3072,
+   "height": 1196
+  }
+ ],
+ "Resignation.png": [],
+ "Evidencelist.png": [],
+ "Evidence list full.png": [
+  {
+   "file": "Evidence Room.png",
+   "path": "data/images/candidates/Evidence_Room-a521823a.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/e/ee/Evidence_Room.png/revision/latest?cb=20240511161731",
+   "width": 3840,
+   "height": 1080
+  },
+  {
+   "file": "Photo of the Crime.png",
+   "path": "data/images/candidates/Photo_of_the_Crime-507550ef.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/c/cb/Photo_of_the_Crime.png/revision/latest?cb=20240728213004",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "file": "Seven-Year-Old Photos.png",
+   "path": "data/images/candidates/Seven-Year-Old_Photos-d67febbe.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/a/a6/Seven-Year-Old_Photos.png/revision/latest?cb=20240728213203",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "file": "Seven-Year-Old Video.png",
+   "path": "data/images/candidates/Seven-Year-Old_Video-df9a18f9.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/3/39/Seven-Year-Old_Video.png/revision/latest?cb=20240728212746",
+   "width": 512,
+   "height": 512
+  }
+ ],
+ "Business card.png": [
+  {
+   "file": "Phoenix-wright.png",
+   "path": "data/images/candidates/Phoenix-wright-a143cbe1.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/c/c0/Phoenix-wright.png/revision/latest?cb=20241228022131",
+   "width": 4134,
+   "height": 5315
+  },
+  {
+   "file": "Klavier Gavin (TF 071) - Illustration.jpg",
+   "path": "data/images/candidates/Klavier_Gavin_TF_071_-_Illustration-b257fb70.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/6/64/Klavier_Gavin_%28TF_071%29_-_Illustration.jpg/revision/latest?cb=20230827180847",
+   "width": 1450,
+   "height": 1450
+  },
+  {
+   "file": "Phoenix & Young Mia (Gyakuten Saiban fanbook).png",
+   "path": "data/images/candidates/Phoenix_Young_Mia_Gyakuten_Saiban_fanbook_-42468569.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/2/28/Phoenix_%26_Young_Mia_%28Gyakuten_Saiban_fanbook%29.png/revision/latest?cb=20260712010823",
+   "width": 1185,
+   "height": 1009
+  },
+  {
+   "file": "Judge-3D-Normal(a).gif",
+   "path": "data/images/candidates/Judge-3D-Normal_a_-97c62c03.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/9/98/Judge-3D-Normal%28a%29.gif/revision/latest?cb=20240720033731",
+   "width": 1152,
+   "height": 768
+  },
+  {
+   "file": "Judge-3D-Stern(a).gif",
+   "path": "data/images/candidates/Judge-3D-Stern_a_-0f252ff0.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/d/d5/Judge-3D-Stern%28a%29.gif/revision/latest?cb=20240720033733",
+   "width": 1152,
+   "height": 768
+  },
+  {
+   "file": "Judge-3D-Nod.gif",
+   "path": "data/images/candidates/Judge-3D-Nod-42c08dc9.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/8/85/Judge-3D-Nod.gif/revision/latest?cb=20240720033736",
+   "width": 1152,
+   "height": 768
+  },
+  {
+   "file": "Judge-3D-Normal(b).gif",
+   "path": "data/images/candidates/Judge-3D-Normal_b_-deab036e.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/1/1b/Judge-3D-Normal%28b%29.gif/revision/latest?cb=20240720033737",
+   "width": 1152,
+   "height": 768
+  },
+  {
+   "file": "Judge-3D-Stern(b).gif",
+   "path": "data/images/candidates/Judge-3D-Stern_b_-63c6109d.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/f/fa/Judge-3D-Stern%28b%29.gif/revision/latest?cb=20240720033737",
+   "width": 1152,
+   "height": 768
+  }
+ ],
+ "Newspaper Article.png": [
+  {
+   "file": "Turnabout Academy school newspaper.png",
+   "path": "data/images/candidates/Turnabout_Academy_school_newspaper-118ba5af.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/4/41/Turnabout_Academy_school_newspaper.png/revision/latest?cb=20240809015855",
+   "width": 2120,
+   "height": 1280
+  },
+  {
+   "file": "Themis newspaper.png",
+   "path": "data/images/candidates/Themis_newspaper-f8ac8a99.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/b/bd/Themis_newspaper.png/revision/latest?cb=20240809020207",
+   "width": 2120,
+   "height": 1280
+  },
+  {
+   "file": "Tenma Taro newspaper.png",
+   "path": "data/images/candidates/Tenma_Taro_newspaper-29151704.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/6/6e/Tenma_Taro_newspaper.png/revision/latest?cb=20240809035412",
+   "width": 2120,
+   "height": 1280
+  },
+  {
+   "file": "Lady Kee'ra newspaper.png",
+   "path": "data/images/candidates/Lady_Kee_ra_newspaper-8bcc061f.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/f/f8/Lady_Kee%27ra_newspaper.png/revision/latest?cb=20240809164001",
+   "width": 2120,
+   "height": 1280
+  },
+  {
+   "file": "Treasure box newspaper.png",
+   "path": "data/images/candidates/Treasure_box_newspaper-8db87143.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/2/25/Treasure_box_newspaper.png/revision/latest?cb=20240809055004",
+   "width": 2120,
+   "height": 1280
+  },
+  {
+   "file": "Incuritis article.png",
+   "path": "data/images/candidates/Incuritis_article-b194ef13.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/1/12/Incuritis_article.png/revision/latest?cb=20260524222510",
+   "width": 1998,
+   "height": 1218
+  },
+  {
+   "file": "Gregcrimescene.png",
+   "path": "data/images/candidates/Gregcrimescene-f6eeef5c.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/1/19/Gregcrimescene.png/revision/latest?cb=20210308224026",
+   "width": 1920,
+   "height": 1080
+  },
+  {
+   "file": "Gourdy article.png",
+   "path": "data/images/candidates/Gourdy_article-c167f3dc.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/9/93/Gourdy_article.png/revision/latest?cb=20210308224008",
+   "width": 1920,
+   "height": 1080
+  }
+ ],
+ "Folding Screen.png": [],
+ "Generic Newspaper Clipping.png": [
+  {
+   "file": "Turnabout Academy school newspaper.png",
+   "path": "data/images/candidates/Turnabout_Academy_school_newspaper-118ba5af.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/4/41/Turnabout_Academy_school_newspaper.png/revision/latest?cb=20240809015855",
+   "width": 2120,
+   "height": 1280
+  },
+  {
+   "file": "Themis newspaper.png",
+   "path": "data/images/candidates/Themis_newspaper-f8ac8a99.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/b/bd/Themis_newspaper.png/revision/latest?cb=20240809020207",
+   "width": 2120,
+   "height": 1280
+  },
+  {
+   "file": "Tenma Taro newspaper.png",
+   "path": "data/images/candidates/Tenma_Taro_newspaper-29151704.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/6/6e/Tenma_Taro_newspaper.png/revision/latest?cb=20240809035412",
+   "width": 2120,
+   "height": 1280
+  },
+  {
+   "file": "Lady Kee'ra newspaper.png",
+   "path": "data/images/candidates/Lady_Kee_ra_newspaper-8bcc061f.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/f/f8/Lady_Kee%27ra_newspaper.png/revision/latest?cb=20240809164001",
+   "width": 2120,
+   "height": 1280
+  },
+  {
+   "file": "Treasure box newspaper.png",
+   "path": "data/images/candidates/Treasure_box_newspaper-8db87143.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/2/25/Treasure_box_newspaper.png/revision/latest?cb=20240809055004",
+   "width": 2120,
+   "height": 1280
+  },
+  {
+   "file": "Incuritis article.png",
+   "path": "data/images/candidates/Incuritis_article-b194ef13.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/1/12/Incuritis_article.png/revision/latest?cb=20260524222510",
+   "width": 1998,
+   "height": 1218
+  },
+  {
+   "file": "Gourdy article.png",
+   "path": "data/images/candidates/Gourdy_article-c167f3dc.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/9/93/Gourdy_article.png/revision/latest?cb=20210308224008",
+   "width": 1920,
+   "height": 1080
+  },
+  {
+   "file": "Newspaper about heist.png",
+   "path": "data/images/candidates/Newspaper_about_heist-e1de592e.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/9/91/Newspaper_about_heist.png/revision/latest?cb=20210308173623",
+   "width": 1920,
+   "height": 1080
+  }
+ ],
+ "Max Poster.png": [
+  {
+   "file": "Max.PNG",
+   "path": "data/images/candidates/Max-b02a1f6b.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/8/8f/Max.PNG/revision/latest?cb=20260112045844",
+   "width": 2991,
+   "height": 2987
+  },
+  {
+   "file": "Capcom New Years 2025 Promo Art 2.jpg",
+   "path": "data/images/candidates/Capcom_New_Years_2025_Promo_Art_2-4aa5fdba.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/0/03/Capcom_New_Years_2025_Promo_Art_2.jpg/revision/latest?cb=20250626231228",
+   "width": 2560,
+   "height": 1440
+  },
+  {
+   "file": "Capcom New Years 2025 Promo Art 1.jpg",
+   "path": "data/images/candidates/Capcom_New_Years_2025_Promo_Art_1-9fb68c58.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/f/ff/Capcom_New_Years_2025_Promo_Art_1.jpg/revision/latest?cb=20250325025741",
+   "width": 1170,
+   "height": 2532
+  }
+ ],
+ "Broken bottle.png": [],
+ "Max Bust.png": [
+  {
+   "file": "Max.PNG",
+   "path": "data/images/candidates/Max-b02a1f6b.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/8/8f/Max.PNG/revision/latest?cb=20260112045844",
+   "width": 2991,
+   "height": 2987
+  }
+ ],
+ "Note 1.png": [
+  {
+   "file": "Mia crime scene - note.png",
+   "path": "data/images/candidates/Mia_crime_scene_-_note-84cf16da.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/f/f7/Mia_crime_scene_-_note.png/revision/latest?cb=20240822233755",
+   "width": 3840,
+   "height": 1080
+  },
+  {
+   "file": "Trucy's Note 1.png",
+   "path": "data/images/candidates/Trucy_s_Note_1-1f08dbef.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/f/f9/Trucy%27s_Note_1.png/revision/latest?cb=20240809162134",
+   "width": 2120,
+   "height": 1280
+  },
+  {
+   "file": "Gloomsbury Note.png",
+   "path": "data/images/candidates/Gloomsbury_Note-2dff24ff.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/e/eb/Gloomsbury_Note.png/revision/latest?cb=20171225162604",
+   "width": 2048,
+   "height": 1220
+  },
+  {
+   "file": "HD Ema taking notes 1.gif",
+   "path": "data/images/candidates/HD_Ema_taking_notes_1-10883514.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/d/db/HD_Ema_taking_notes_1.gif/revision/latest?cb=20210323172235",
+   "width": 699,
+   "height": 1200
+  },
+  {
+   "file": "Brushel-Notes-HD.gif",
+   "path": "data/images/candidates/Brushel-Notes-HD-80e32a1a.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/d/d3/Brushel-Notes-HD.gif/revision/latest?cb=20210530043252",
+   "width": 1024,
+   "height": 768
+  },
+  {
+   "file": "BarnhamEvidence 8177.jpg",
+   "path": "data/images/candidates/BarnhamEvidence_8177-0260bf00.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/1/16/BarnhamEvidence_8177.jpg/revision/latest?cb=20250728100334",
+   "width": 828,
+   "height": 491
+  },
+  {
+   "file": "Ema's note.png",
+   "path": "data/images/candidates/Ema_s_note-48079c88.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/f/fb/Ema%27s_note.png/revision/latest?cb=20240724203120",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "file": "Trucy's Note.png",
+   "path": "data/images/candidates/Trucy_s_Note-04b53a1d.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/e/ec/Trucy%27s_Note.png/revision/latest?cb=20240806002450",
+   "width": 512,
+   "height": 512
+  }
+ ],
+ "Note 2.png": [
+  {
+   "file": "Mia crime scene - note.png",
+   "path": "data/images/candidates/Mia_crime_scene_-_note-84cf16da.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/f/f7/Mia_crime_scene_-_note.png/revision/latest?cb=20240822233755",
+   "width": 3840,
+   "height": 1080
+  },
+  {
+   "file": "Iris-Think.gif",
+   "path": "data/images/candidates/Iris-Think-cdcb4cba.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/2/22/Iris-Think.gif/revision/latest?cb=20240512162813",
+   "width": 2560,
+   "height": 1536
+  },
+  {
+   "file": "Trucy's Note 1.png",
+   "path": "data/images/candidates/Trucy_s_Note_1-1f08dbef.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/f/f9/Trucy%27s_Note_1.png/revision/latest?cb=20240809162134",
+   "width": 2120,
+   "height": 1280
+  },
+  {
+   "file": "Gloomsbury Note.png",
+   "path": "data/images/candidates/Gloomsbury_Note-2dff24ff.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/e/eb/Gloomsbury_Note.png/revision/latest?cb=20171225162604",
+   "width": 2048,
+   "height": 1220
+  },
+  {
+   "file": "BarnhamEvidence 8831.png",
+   "path": "data/images/candidates/BarnhamEvidence_8831-468c7be6.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/2/20/BarnhamEvidence_8831.png/revision/latest?cb=20250730002220",
+   "width": 1450,
+   "height": 837
+  },
+  {
+   "file": "BarnhamEvidence 8172.jpg",
+   "path": "data/images/candidates/BarnhamEvidence_8172-43c1e714.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/2/24/BarnhamEvidence_8172.jpg/revision/latest?cb=20250728095912",
+   "width": 1351,
+   "height": 828
+  },
+  {
+   "file": "Iris-Happy.gif",
+   "path": "data/images/candidates/Iris-Happy-434d4182.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/2/22/Iris-Happy.gif/revision/latest?cb=20240512153302",
+   "width": 1200,
+   "height": 720
+  },
+  {
+   "file": "Iris-ShrugT.gif",
+   "path": "data/images/candidates/Iris-ShrugT-7eb71673.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/2/2b/Iris-ShrugT.gif/revision/latest?cb=20240512161401",
+   "width": 1200,
+   "height": 720
+  }
+ ],
+ "Nickel Samurai.png": [],
+ "PW AdmissionTicket.png": [],
+ "Gossip Column.png": [
+  {
+   "file": "FranziskaMilesKay.png",
+   "path": "data/images/candidates/FranziskaMilesKay-856770ca.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/5/5c/FranziskaMilesKay.png/revision/latest?cb=20240907182740",
+   "width": 1920,
+   "height": 2380
+  },
+  {
+   "file": "Nintendo Dream July 2016.png",
+   "path": "data/images/candidates/Nintendo_Dream_July_2016-87dba901.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/c/ca/Nintendo_Dream_July_2016.png/revision/latest?cb=20260627123123",
+   "width": 1317,
+   "height": 1620
+  },
+  {
+   "file": "Klavier Apollo and Kristoph Magazine Cover.png",
+   "path": "data/images/candidates/Klavier_Apollo_and_Kristoph_Magazine_Cover-56de78da.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/7/72/Klavier_Apollo_and_Kristoph_Magazine_Cover.png/revision/latest?cb=20260504101034",
+   "width": 1145,
+   "height": 1620
+  },
+  {
+   "file": "Klavier, Trucy, & Apollo.png",
+   "path": "data/images/candidates/Klavier_Trucy_Apollo-4ccac5a8.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/9/95/Klavier%2C_Trucy%2C_%26_Apollo.png/revision/latest?cb=20250512143301",
+   "width": 1134,
+   "height": 1205
+  },
+  {
+   "file": "100909famitsu01.jpg",
+   "path": "data/images/candidates/100909famitsu01-5b131ba7.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/d/d3/100909famitsu01.jpg/revision/latest?cb=20101102164718",
+   "width": 978,
+   "height": 1224
+  },
+  {
+   "file": "NGS! (Suekane) Zoo.png",
+   "path": "data/images/candidates/NGS_Suekane_Zoo-e024f9e3.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/4/47/NGS%21_%28Suekane%29_Zoo.png/revision/latest?cb=20210615123550",
+   "width": 802,
+   "height": 952
+  },
+  {
+   "file": "Objection!! magazine cover ft Apollo, Klavier, and Trucy.png",
+   "path": "data/images/candidates/Objection_magazine_cover_ft_Apollo_Klavier_and_Trucy-c1e5854c.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/4/4c/Objection%21%21_magazine_cover_ft_Apollo%2C_Klavier%2C_and_Trucy.png/revision/latest?cb=20151215094034",
+   "width": 751,
+   "height": 858
+  },
+  {
+   "file": "The Randst Magazine - Cover.png",
+   "path": "data/images/candidates/The_Randst_Magazine_-_Cover-942357cb.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/a/a5/The_Randst_Magazine_-_Cover.png/revision/latest?cb=20210816110915",
+   "width": 1024,
+   "height": 512
+  }
+ ],
+ "Hallway Samurai.png": [],
+ "Credit Card Receipt.png": [],
+ "Coldkiller X.png": [],
+ "Treasure Exhibit poster.png": [],
+ "Computer printout.png": [],
+ "KB card.png": [],
+ "Newspaper about heist.png": [
+  {
+   "file": "Turnabout Academy school newspaper.png",
+   "path": "data/images/candidates/Turnabout_Academy_school_newspaper-118ba5af.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/4/41/Turnabout_Academy_school_newspaper.png/revision/latest?cb=20240809015855",
+   "width": 2120,
+   "height": 1280
+  },
+  {
+   "file": "Themis newspaper.png",
+   "path": "data/images/candidates/Themis_newspaper-f8ac8a99.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/b/bd/Themis_newspaper.png/revision/latest?cb=20240809020207",
+   "width": 2120,
+   "height": 1280
+  },
+  {
+   "file": "Tenma Taro newspaper.png",
+   "path": "data/images/candidates/Tenma_Taro_newspaper-29151704.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/6/6e/Tenma_Taro_newspaper.png/revision/latest?cb=20240809035412",
+   "width": 2120,
+   "height": 1280
+  },
+  {
+   "file": "Lady Kee'ra newspaper.png",
+   "path": "data/images/candidates/Lady_Kee_ra_newspaper-8bcc061f.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/f/f8/Lady_Kee%27ra_newspaper.png/revision/latest?cb=20240809164001",
+   "width": 2120,
+   "height": 1280
+  },
+  {
+   "file": "Treasure box newspaper.png",
+   "path": "data/images/candidates/Treasure_box_newspaper-8db87143.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/2/25/Treasure_box_newspaper.png/revision/latest?cb=20240809055004",
+   "width": 2120,
+   "height": 1280
+  }
+ ],
+ "Newspaper.png": [
+  {
+   "file": "Turnabout Academy school newspaper.png",
+   "path": "data/images/candidates/Turnabout_Academy_school_newspaper-118ba5af.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/4/41/Turnabout_Academy_school_newspaper.png/revision/latest?cb=20240809015855",
+   "width": 2120,
+   "height": 1280
+  },
+  {
+   "file": "Themis newspaper.png",
+   "path": "data/images/candidates/Themis_newspaper-f8ac8a99.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/b/bd/Themis_newspaper.png/revision/latest?cb=20240809020207",
+   "width": 2120,
+   "height": 1280
+  },
+  {
+   "file": "Tenma Taro newspaper.png",
+   "path": "data/images/candidates/Tenma_Taro_newspaper-29151704.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/6/6e/Tenma_Taro_newspaper.png/revision/latest?cb=20240809035412",
+   "width": 2120,
+   "height": 1280
+  },
+  {
+   "file": "Lady Kee'ra newspaper.png",
+   "path": "data/images/candidates/Lady_Kee_ra_newspaper-8bcc061f.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/f/f8/Lady_Kee%27ra_newspaper.png/revision/latest?cb=20240809164001",
+   "width": 2120,
+   "height": 1280
+  },
+  {
+   "file": "Treasure box newspaper.png",
+   "path": "data/images/candidates/Treasure_box_newspaper-8db87143.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/2/25/Treasure_box_newspaper.png/revision/latest?cb=20240809055004",
+   "width": 2120,
+   "height": 1280
+  },
+  {
+   "file": "Newspaper about heist.png",
+   "path": "data/images/candidates/Newspaper_about_heist-e1de592e.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/9/91/Newspaper_about_heist.png/revision/latest?cb=20210308173623",
+   "width": 1920,
+   "height": 1080
+  },
+  {
+   "file": "Death Bringer Newspaper (Japanese).png",
+   "path": "data/images/candidates/Death_Bringer_Newspaper_Japanese_-7ab48a0c.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/f/f4/Death_Bringer_Newspaper_%28Japanese%29.png/revision/latest?cb=20260313205857",
+   "width": 1920,
+   "height": 1041
+  },
+  {
+   "file": "Yujin Natsume newspaper.png",
+   "path": "data/images/candidates/Yujin_Natsume_newspaper-694b7678.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/e/e1/Yujin_Natsume_newspaper.png/revision/latest?cb=20210816001202",
+   "width": 1792,
+   "height": 1024
+  }
+ ],
+ "AhaHaHaHa.png": [],
+ "Job Listing.png": [],
+ "Loan Contract.png": [
+  {
+   "file": "Jean Armstrong OA.png",
+   "path": "data/images/candidates/Jean_Armstrong_OA-74164bd5.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/c/ce/Jean_Armstrong_OA.png/revision/latest?cb=20220619153501",
+   "width": 1859,
+   "height": 3267
+  },
+  {
+   "file": "Merchant Community (TB8 069, Secret) - Illustration.jpg",
+   "path": "data/images/candidates/Merchant_Community_TB8_069_Secret_-_Illustration-4d3c9856.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/e/e5/Merchant_Community_%28TB8_069%2C_Secret%29_-_Illustration.jpg/revision/latest?cb=20251220150425",
+   "width": 1013,
+   "height": 1016
+  },
+  {
+   "file": "Jean-Normal-1-HD.gif",
+   "path": "data/images/candidates/Jean-Normal-1-HD-2db33173.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/b/b9/Jean-Normal-1-HD.gif/revision/latest?cb=20210516200346",
+   "width": 960,
+   "height": 640
+  },
+  {
+   "file": "Jean-Normal-2-HD.gif",
+   "path": "data/images/candidates/Jean-Normal-2-HD-30abff30.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/c/cd/Jean-Normal-2-HD.gif/revision/latest?cb=20210516200349",
+   "width": 960,
+   "height": 640
+  },
+  {
+   "file": "Jean-Playful-1-HD.gif",
+   "path": "data/images/candidates/Jean-Playful-1-HD-1d899b25.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/f/f3/Jean-Playful-1-HD.gif/revision/latest?cb=20210516200353",
+   "width": 960,
+   "height": 640
+  },
+  {
+   "file": "Jean-Playful-2-HD.gif",
+   "path": "data/images/candidates/Jean-Playful-2-HD-ec89d732.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/d/d2/Jean-Playful-2-HD.gif/revision/latest?cb=20210516200356",
+   "width": 960,
+   "height": 640
+  },
+  {
+   "file": "Jean-Dancing-HD.gif",
+   "path": "data/images/candidates/Jean-Dancing-HD-0b8e4ae8.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/c/cb/Jean-Dancing-HD.gif/revision/latest?cb=20210516200358",
+   "width": 960,
+   "height": 640
+  },
+  {
+   "file": "Jean-Thinking-1-HD.gif",
+   "path": "data/images/candidates/Jean-Thinking-1-HD-36244fc3.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/9/90/Jean-Thinking-1-HD.gif/revision/latest?cb=20210516200436",
+   "width": 960,
+   "height": 640
+  }
+ ],
+ "Kudo 01.png": [
+  {
+   "file": "Fanbook Kudo 1.jpg",
+   "path": "data/images/candidates/Fanbook_Kudo_1-4f9c4949.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/2/2f/Fanbook_Kudo_1.jpg/revision/latest?cb=20100425011241",
+   "width": 1642,
+   "height": 1230
+  },
+  {
+   "file": "Kudo-Normal-1-HD.gif",
+   "path": "data/images/candidates/Kudo-Normal-1-HD-909445e9.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/0/0e/Kudo-Normal-1-HD.gif/revision/latest?cb=20210516193618",
+   "width": 960,
+   "height": 640
+  },
+  {
+   "file": "Kudo-Side On-1-HD.gif",
+   "path": "data/images/candidates/Kudo-Side_On-1-HD-28c8c994.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/5/58/Kudo-Side_On-1-HD.gif/revision/latest?cb=20210516193623",
+   "width": 960,
+   "height": 640
+  },
+  {
+   "file": "Kudo-Angry-1-HD.gif",
+   "path": "data/images/candidates/Kudo-Angry-1-HD-ae6d6c91.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/f/f0/Kudo-Angry-1-HD.gif/revision/latest?cb=20210516193840",
+   "width": 960,
+   "height": 640
+  },
+  {
+   "file": "Kudo-Surprised-1-HD.gif",
+   "path": "data/images/candidates/Kudo-Surprised-1-HD-dae2ccda.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/f/ff/Kudo-Surprised-1-HD.gif/revision/latest?cb=20210516193923",
+   "width": 960,
+   "height": 640
+  },
+  {
+   "file": "Kudo-Embarrassed-1-HD.gif",
+   "path": "data/images/candidates/Kudo-Embarrassed-1-HD-244284b2.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/8/8f/Kudo-Embarrassed-1-HD.gif/revision/latest?cb=20210516193927",
+   "width": 960,
+   "height": 640
+  }
+ ],
+ "Prescription Bag.png": [
+  {
+   "file": "Cindydead.png",
+   "path": "data/images/candidates/Cindydead-d5aa0b20.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/3/3b/Cindydead.png/revision/latest?cb=20210308223133",
+   "width": 1920,
+   "height": 1080
+  },
+  {
+   "file": "It's a box.png",
+   "path": "data/images/candidates/It_s_a_box-183934d3.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/9/99/It%27s_a_box.png/revision/latest?cb=20210308175033",
+   "width": 1920,
+   "height": 1080
+  },
+  {
+   "file": "Sleeping Medium.png",
+   "path": "data/images/candidates/Sleeping_Medium-4c5e9550.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/e/ec/Sleeping_Medium.png/revision/latest?cb=20210308174810",
+   "width": 1920,
+   "height": 1080
+  },
+  {
+   "file": "DD Prescription Bag.png",
+   "path": "data/images/candidates/DD_Prescription_Bag-838a4f3d.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/5/5a/DD_Prescription_Bag.png/revision/latest?cb=20240728215902",
+   "width": 512,
+   "height": 512
+  }
+ ],
+ "Lottery Ad.png": [],
+ "MC Bomber.png": [],
+ "Oh!Cult! New Year's Issue.png": [
+  {
+   "file": "2024.jpg",
+   "path": "data/images/candidates/2024-c190b618.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/d/d0/2024.jpg/revision/latest?cb=20240622032620",
+   "width": 1668,
+   "height": 2226
+  },
+  {
+   "file": "Capcom New Years 2025 Promo Art 2.jpg",
+   "path": "data/images/candidates/Capcom_New_Years_2025_Promo_Art_2-4aa5fdba.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/0/03/Capcom_New_Years_2025_Promo_Art_2.jpg/revision/latest?cb=20250626231228",
+   "width": 2560,
+   "height": 1440
+  },
+  {
+   "file": "Capcom New Years 2025 Promo Art 1.jpg",
+   "path": "data/images/candidates/Capcom_New_Years_2025_Promo_Art_1-9fb68c58.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/f/ff/Capcom_New_Years_2025_Promo_Art_1.jpg/revision/latest?cb=20250325025741",
+   "width": 1170,
+   "height": 2532
+  },
+  {
+   "file": "Ohcult.png",
+   "path": "data/images/candidates/Ohcult-a58062af.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/1/12/Ohcult.png/revision/latest?cb=20210308172749",
+   "width": 1920,
+   "height": 1080
+  },
+  {
+   "file": "HappyNewYearnosuke.jpg",
+   "path": "data/images/candidates/HappyNewYearnosuke-aaa8dab5.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/a/aa/HappyNewYearnosuke.jpg/revision/latest?cb=20240409185448",
+   "width": 875,
+   "height": 900
+  },
+  {
+   "file": "AAW09.jpg",
+   "path": "data/images/candidates/AAW09-9c76ea57.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/b/b7/AAW09.jpg/revision/latest?cb=20090102045922",
+   "width": 1000,
+   "height": 138
+  }
+ ],
+ "Ohcult.png": [
+  {
+   "file": "2024.jpg",
+   "path": "data/images/candidates/2024-c190b618.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/d/d0/2024.jpg/revision/latest?cb=20240622032620",
+   "width": 1668,
+   "height": 2226
+  },
+  {
+   "file": "Capcom New Years 2025 Promo Art 2.jpg",
+   "path": "data/images/candidates/Capcom_New_Years_2025_Promo_Art_2-4aa5fdba.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/0/03/Capcom_New_Years_2025_Promo_Art_2.jpg/revision/latest?cb=20250626231228",
+   "width": 2560,
+   "height": 1440
+  },
+  {
+   "file": "Capcom New Years 2025 Promo Art 1.jpg",
+   "path": "data/images/candidates/Capcom_New_Years_2025_Promo_Art_1-9fb68c58.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/f/ff/Capcom_New_Years_2025_Promo_Art_1.jpg/revision/latest?cb=20250325025741",
+   "width": 1170,
+   "height": 2532
+  }
+ ],
+ "Misty Scroll.png": [],
+ "Elise the Storyteller.png": [],
+ "Stone Lantern.png": [],
+ "Grape Juice Bottle HD.png": [
+  {
+   "file": "Jake-Bottle-1-HD.gif",
+   "path": "data/images/candidates/Jake-Bottle-1-HD-256b5b86.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/c/cb/Jake-Bottle-1-HD.gif/revision/latest?cb=20210418220922",
+   "width": 960,
+   "height": 640
+  },
+  {
+   "file": "Objection! HD.png",
+   "path": "data/images/candidates/Objection_HD-f47530e4.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/3/39/Objection%21_HD.png/revision/latest?cb=20150927001156",
+   "width": 800,
+   "height": 608
+  },
+  {
+   "file": "TakeThat! HD.png",
+   "path": "data/images/candidates/TakeThat_HD-c6251135.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/b/be/TakeThat%21_HD.png/revision/latest?cb=20160415091349",
+   "width": 783,
+   "height": 584
+  },
+  {
+   "file": "Hold it! HD.png",
+   "path": "data/images/candidates/Hold_it_HD-f22fd2f2.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/4/46/Hold_it%21_HD.png/revision/latest?cb=20160415091313",
+   "width": 773,
+   "height": 574
+  }
+ ],
+ "Talking to Shadi.png": [],
+ "Dead Shadi Photo.png": [
+  {
+   "file": "Dead Rohl.png",
+   "path": "data/images/candidates/Dead_Rohl-0b9fca9d.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/6/64/Dead_Rohl.png/revision/latest?cb=20240809055313",
+   "width": 4240,
+   "height": 2560
+  },
+  {
+   "file": "Akbey Dead in Elevator.png",
+   "path": "data/images/candidates/Akbey_Dead_in_Elevator-fd6ea673.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/5/5b/Akbey_Dead_in_Elevator.png/revision/latest?cb=20240907190938",
+   "width": 1920,
+   "height": 2160
+  },
+  {
+   "file": "Dead Shadi.png",
+   "path": "data/images/candidates/Dead_Shadi-5d311572.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/b/b8/Dead_Shadi.png/revision/latest?cb=20240809043612",
+   "width": 2120,
+   "height": 1280
+  },
+  {
+   "file": "Talking to Shadi.png",
+   "path": "data/images/candidates/Talking_to_Shadi-b1e40ad5.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/9/92/Talking_to_Shadi.png/revision/latest?cb=20240809043228",
+   "width": 2120,
+   "height": 1280
+  },
+  {
+   "file": "Dead Arme.png",
+   "path": "data/images/candidates/Dead_Arme-89841309.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/a/a7/Dead_Arme.png/revision/latest?cb=20240809001214",
+   "width": 2120,
+   "height": 1280
+  },
+  {
+   "file": "UR-1 crime scene.png",
+   "path": "data/images/candidates/UR-1_crime_scene-ebe386ed.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/1/1b/UR-1_crime_scene.png/revision/latest?cb=20240809031832",
+   "width": 2120,
+   "height": 1280
+  },
+  {
+   "file": "Deadmagician.png",
+   "path": "data/images/candidates/Deadmagician-68396f8c.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/1/14/Deadmagician.png/revision/latest?cb=20240809160934",
+   "width": 2120,
+   "height": 1280
+  },
+  {
+   "file": "Taifu crime scene 2.png",
+   "path": "data/images/candidates/Taifu_crime_scene_2-503d3806.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/8/89/Taifu_crime_scene_2.png/revision/latest?cb=20240809170836",
+   "width": 2120,
+   "height": 1280
+  }
+ ],
+ "Dead Shadi.png": [
+  {
+   "file": "Dead Rohl.png",
+   "path": "data/images/candidates/Dead_Rohl-0b9fca9d.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/6/64/Dead_Rohl.png/revision/latest?cb=20240809055313",
+   "width": 4240,
+   "height": 2560
+  }
+ ],
+ "People Park Area.png": [
+  {
+   "file": "Kitaki and Park.png",
+   "path": "data/images/candidates/Kitaki_and_Park-d4fcc9ff.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/b/bf/Kitaki_and_Park.png/revision/latest?cb=20260525043631",
+   "width": 3992,
+   "height": 1280
+  },
+  {
+   "file": "Peoplepark.png",
+   "path": "data/images/candidates/Peoplepark-f4b4556f.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/f/f3/Peoplepark.png/revision/latest?cb=20260525044756",
+   "width": 2120,
+   "height": 1280
+  },
+  {
+   "file": "Cosmos Space Center Map 2.png",
+   "path": "data/images/candidates/Cosmos_Space_Center_Map_2-ce2ef55c.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/e/e0/Cosmos_Space_Center_Map_2.png/revision/latest?cb=20240809030247",
+   "width": 2120,
+   "height": 1280
+  },
+  {
+   "file": "Tehm'pul Temple map.png",
+   "path": "data/images/candidates/Tehm_pul_Temple_map-1ae5e884.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/5/57/Tehm%27pul_Temple_map.png/revision/latest?cb=20171201193147",
+   "width": 2048,
+   "height": 1220
+  },
+  {
+   "file": "Flying Chapel map.png",
+   "path": "data/images/candidates/Flying_Chapel_map-9ecc92c2.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/6/6c/Flying_Chapel_map.png/revision/latest?cb=20171225162316",
+   "width": 2048,
+   "height": 1220
+  },
+  {
+   "file": "Reception hall map.png",
+   "path": "data/images/candidates/Reception_hall_map-0f1c2463.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/b/b5/Reception_hall_map.png/revision/latest?cb=20171225164311",
+   "width": 2048,
+   "height": 1220
+  },
+  {
+   "file": "Buff residence full map.png",
+   "path": "data/images/candidates/Buff_residence_full_map-dceeb75b.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/4/40/Buff_residence_full_map.png/revision/latest?cb=20240810013533",
+   "width": 1855,
+   "height": 1304
+  },
+  {
+   "file": "Chamber Map.png",
+   "path": "data/images/candidates/Chamber_Map-6b347a18.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/2/2b/Chamber_Map.png/revision/latest?cb=20220328071141",
+   "width": 1920,
+   "height": 1080
+  }
+ ],
+ "Map - Initial Copy.png": [
+  {
+   "file": "Cosmos Space Center Map 2.png",
+   "path": "data/images/candidates/Cosmos_Space_Center_Map_2-ce2ef55c.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/e/e0/Cosmos_Space_Center_Map_2.png/revision/latest?cb=20240809030247",
+   "width": 2120,
+   "height": 1280
+  },
+  {
+   "file": "Tehm'pul Temple map.png",
+   "path": "data/images/candidates/Tehm_pul_Temple_map-1ae5e884.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/5/57/Tehm%27pul_Temple_map.png/revision/latest?cb=20171201193147",
+   "width": 2048,
+   "height": 1220
+  },
+  {
+   "file": "Flying Chapel map.png",
+   "path": "data/images/candidates/Flying_Chapel_map-9ecc92c2.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/6/6c/Flying_Chapel_map.png/revision/latest?cb=20171225162316",
+   "width": 2048,
+   "height": 1220
+  },
+  {
+   "file": "Reception hall map.png",
+   "path": "data/images/candidates/Reception_hall_map-0f1c2463.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/b/b5/Reception_hall_map.png/revision/latest?cb=20171225164311",
+   "width": 2048,
+   "height": 1220
+  },
+  {
+   "file": "Buff residence full map.png",
+   "path": "data/images/candidates/Buff_residence_full_map-dceeb75b.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/4/40/Buff_residence_full_map.png/revision/latest?cb=20240810013533",
+   "width": 1855,
+   "height": 1304
+  },
+  {
+   "file": "Chamber Map.png",
+   "path": "data/images/candidates/Chamber_Map-6b347a18.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/2/2b/Chamber_Map.png/revision/latest?cb=20220328071141",
+   "width": 1920,
+   "height": 1080
+  },
+  {
+   "file": "Tres Bien Map.png",
+   "path": "data/images/candidates/Tres_Bien_Map-6f137958.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/b/bc/Tres_Bien_Map.png/revision/latest?cb=20220328071645",
+   "width": 1920,
+   "height": 1080
+  },
+  {
+   "file": "Eagle River Map.png",
+   "path": "data/images/candidates/Eagle_River_Map-4b79273e.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/c/c6/Eagle_River_Map.png/revision/latest?cb=20220328070653",
+   "width": 1920,
+   "height": 1080
+  }
+ ],
+ "Map - Updated Copy 1.png": [
+  {
+   "file": "Cosmos Space Center Map 2.png",
+   "path": "data/images/candidates/Cosmos_Space_Center_Map_2-ce2ef55c.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/e/e0/Cosmos_Space_Center_Map_2.png/revision/latest?cb=20240809030247",
+   "width": 2120,
+   "height": 1280
+  },
+  {
+   "file": "Tehm'pul Temple map.png",
+   "path": "data/images/candidates/Tehm_pul_Temple_map-1ae5e884.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/5/57/Tehm%27pul_Temple_map.png/revision/latest?cb=20171201193147",
+   "width": 2048,
+   "height": 1220
+  },
+  {
+   "file": "Flying Chapel map.png",
+   "path": "data/images/candidates/Flying_Chapel_map-9ecc92c2.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/6/6c/Flying_Chapel_map.png/revision/latest?cb=20171225162316",
+   "width": 2048,
+   "height": 1220
+  },
+  {
+   "file": "Reception hall map.png",
+   "path": "data/images/candidates/Reception_hall_map-0f1c2463.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/b/b5/Reception_hall_map.png/revision/latest?cb=20171225164311",
+   "width": 2048,
+   "height": 1220
+  },
+  {
+   "file": "Buff residence full map.png",
+   "path": "data/images/candidates/Buff_residence_full_map-dceeb75b.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/4/40/Buff_residence_full_map.png/revision/latest?cb=20240810013533",
+   "width": 1855,
+   "height": 1304
+  },
+  {
+   "file": "Chamber Map.png",
+   "path": "data/images/candidates/Chamber_Map-6b347a18.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/2/2b/Chamber_Map.png/revision/latest?cb=20220328071141",
+   "width": 1920,
+   "height": 1080
+  },
+  {
+   "file": "Tres Bien Map.png",
+   "path": "data/images/candidates/Tres_Bien_Map-6f137958.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/b/bc/Tres_Bien_Map.png/revision/latest?cb=20220328071645",
+   "width": 1920,
+   "height": 1080
+  },
+  {
+   "file": "Gatewater.png",
+   "path": "data/images/candidates/Gatewater-5e775475.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/5/55/Gatewater.png/revision/latest?cb=20241014234632",
+   "width": 1920,
+   "height": 1080
+  }
+ ],
+ "Slippers.png": [],
+ "Noodle stand HD.png": [
+  {
+   "file": "Godot Stand HD.gif",
+   "path": "data/images/candidates/Godot_Stand_HD-18a06a2f.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/b/b3/Godot_Stand_HD.gif/revision/latest?cb=20210622140747",
+   "width": 1720,
+   "height": 1290
+  },
+  {
+   "file": "Klavier hd stand.gif",
+   "path": "data/images/candidates/Klavier_hd_stand-c8cba122.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/3/3b/Klavier_hd_stand.gif/revision/latest?cb=20210623205622",
+   "width": 1024,
+   "height": 768
+  },
+  {
+   "file": "Klavier hd stand talk.gif",
+   "path": "data/images/candidates/Klavier_hd_stand_talk-42d13e35.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/f/fe/Klavier_hd_stand_talk.gif/revision/latest?cb=20210623210415",
+   "width": 1024,
+   "height": 768
+  },
+  {
+   "file": "Shi-long lang hd stand.gif",
+   "path": "data/images/candidates/Shi-long_lang_hd_stand-1f7d6042.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/7/73/Shi-long_lang_hd_stand.gif/revision/latest?cb=20210623212812",
+   "width": 1024,
+   "height": 768
+  },
+  {
+   "file": "Shi-long lang hd stand talk.gif",
+   "path": "data/images/candidates/Shi-long_lang_hd_stand_talk-bd75fed4.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/1/1b/Shi-long_lang_hd_stand_talk.gif/revision/latest?cb=20210623213937",
+   "width": 1024,
+   "height": 768
+  },
+  {
+   "file": "Raymond Shields Stand Young HD.gif",
+   "path": "data/images/candidates/Raymond_Shields_Stand_Young_HD-9fd3e25c.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/1/1f/Raymond_Shields_Stand_Young_HD.gif/revision/latest?cb=20210623220507",
+   "width": 1024,
+   "height": 768
+  },
+  {
+   "file": "Raymond shields hd stand talk young.gif",
+   "path": "data/images/candidates/Raymond_shields_hd_stand_talk_young-29627de6.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/6/68/Raymond_shields_hd_stand_talk_young.gif/revision/latest?cb=20210623221446",
+   "width": 1024,
+   "height": 768
+  },
+  {
+   "file": "TakeThat! HD.png",
+   "path": "data/images/candidates/TakeThat_HD-c6251135.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/b/be/TakeThat%21_HD.png/revision/latest?cb=20160415091349",
+   "width": 783,
+   "height": 584
+  }
+ ],
+ "Wocky's medical records HD.png": [],
+ "Ema's note.png": [
+  {
+   "file": "Lana Skye OA.png",
+   "path": "data/images/candidates/Lana_Skye_OA-8d778b3d.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/8/84/Lana_Skye_OA.png/revision/latest?cb=20260117220012",
+   "width": 813,
+   "height": 2899
+  },
+  {
+   "file": "HD Ema taking notes 1.gif",
+   "path": "data/images/candidates/HD_Ema_taking_notes_1-10883514.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/d/db/HD_Ema_taking_notes_1.gif/revision/latest?cb=20210323172235",
+   "width": 699,
+   "height": 1200
+  },
+  {
+   "file": "HD Ema taking notes 2.gif",
+   "path": "data/images/candidates/HD_Ema_taking_notes_2-50c961ac.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/b/bb/HD_Ema_taking_notes_2.gif/revision/latest?cb=20210323172340",
+   "width": 699,
+   "height": 1200
+  },
+  {
+   "file": "HD Ema taking notes 3.gif",
+   "path": "data/images/candidates/HD_Ema_taking_notes_3-8ff8df96.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/5/5c/HD_Ema_taking_notes_3.gif/revision/latest?cb=20210323172430",
+   "width": 699,
+   "height": 1200
+  }
+ ],
+ "Wocky's charts HD.png": [],
+ "Generic letter (AJ).png": [
+  {
+   "file": "Yellow Letter.png",
+   "path": "data/images/candidates/Yellow_Letter-6ec8043a.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/d/d9/Yellow_Letter.png/revision/latest?cb=20251109235238",
+   "width": 2120,
+   "height": 1280
+  },
+  {
+   "file": "Alita the shooter.png",
+   "path": "data/images/candidates/Alita_the_shooter-4aea27bf.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/7/79/Alita_the_shooter.png/revision/latest?cb=20260522112434",
+   "width": 2120,
+   "height": 1280
+  },
+  {
+   "file": "Apollo's letter.png",
+   "path": "data/images/candidates/Apollo_s_letter-50e1ec33.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/6/60/Apollo%27s_letter.png/revision/latest?cb=20171215215041",
+   "width": 2048,
+   "height": 1220
+  },
+  {
+   "file": "Gotcha korean AJT AJ.png",
+   "path": "data/images/candidates/Gotcha_korean_AJT_AJ-34e1aa49.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/3/37/Gotcha_korean_AJT_AJ.png/revision/latest?cb=20260423032419",
+   "width": 1446,
+   "height": 1065
+  },
+  {
+   "file": "Gotcha Japanese AJT AJ.png",
+   "path": "data/images/candidates/Gotcha_Japanese_AJT_AJ-761721fa.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/4/4f/Gotcha_Japanese_AJT_AJ.png/revision/latest?cb=20260423032037",
+   "width": 1446,
+   "height": 1064
+  },
+  {
+   "file": "Gotcha Deutsch AJT AJ.png",
+   "path": "data/images/candidates/Gotcha_Deutsch_AJT_AJ-c12d262f.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/c/c3/Gotcha_Deutsch_AJT_AJ.png/revision/latest?cb=20260423032332",
+   "width": 1446,
+   "height": 1062
+  },
+  {
+   "file": "Gotcha French AJT AJ.png",
+   "path": "data/images/candidates/Gotcha_French_AJT_AJ-c087fcf8.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/c/c8/Gotcha_French_AJT_AJ.png/revision/latest?cb=20260423032243",
+   "width": 1428,
+   "height": 1047
+  },
+  {
+   "file": "Gotcha English AJT AJ.png",
+   "path": "data/images/candidates/Gotcha_English_AJT_AJ-2c0888a7.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/1/10/Gotcha_English_AJT_AJ.png/revision/latest?cb=20260423032155",
+   "width": 1404,
+   "height": 1000
+  }
+ ],
+ "Borginian newspaper HD.png": [
+  {
+   "file": "Incuritis article.png",
+   "path": "data/images/candidates/Incuritis_article-b194ef13.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/1/12/Incuritis_article.png/revision/latest?cb=20260524222510",
+   "width": 1998,
+   "height": 1218
+  }
+ ],
+ "Incuritis news.png": [
+  {
+   "file": "Turnabout Academy school newspaper.png",
+   "path": "data/images/candidates/Turnabout_Academy_school_newspaper-118ba5af.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/4/41/Turnabout_Academy_school_newspaper.png/revision/latest?cb=20240809015855",
+   "width": 2120,
+   "height": 1280
+  },
+  {
+   "file": "Themis newspaper.png",
+   "path": "data/images/candidates/Themis_newspaper-f8ac8a99.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/b/bd/Themis_newspaper.png/revision/latest?cb=20240809020207",
+   "width": 2120,
+   "height": 1280
+  },
+  {
+   "file": "Tenma Taro newspaper.png",
+   "path": "data/images/candidates/Tenma_Taro_newspaper-29151704.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/6/6e/Tenma_Taro_newspaper.png/revision/latest?cb=20240809035412",
+   "width": 2120,
+   "height": 1280
+  },
+  {
+   "file": "Lady Kee'ra newspaper.png",
+   "path": "data/images/candidates/Lady_Kee_ra_newspaper-8bcc061f.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/f/f8/Lady_Kee%27ra_newspaper.png/revision/latest?cb=20240809164001",
+   "width": 2120,
+   "height": 1280
+  },
+  {
+   "file": "Treasure box newspaper.png",
+   "path": "data/images/candidates/Treasure_box_newspaper-8db87143.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/2/25/Treasure_box_newspaper.png/revision/latest?cb=20240809055004",
+   "width": 2120,
+   "height": 1280
+  },
+  {
+   "file": "Incuritis article.png",
+   "path": "data/images/candidates/Incuritis_article-b194ef13.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/1/12/Incuritis_article.png/revision/latest?cb=20260524222510",
+   "width": 1998,
+   "height": 1218
+  },
+  {
+   "file": "Gourdy article.png",
+   "path": "data/images/candidates/Gourdy_article-c167f3dc.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/9/93/Gourdy_article.png/revision/latest?cb=20210308224008",
+   "width": 1920,
+   "height": 1080
+  },
+  {
+   "file": "Newspaper about heist.png",
+   "path": "data/images/candidates/Newspaper_about_heist-e1de592e.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/9/91/Newspaper_about_heist.png/revision/latest?cb=20210308173623",
+   "width": 1920,
+   "height": 1080
+  }
+ ],
+ "Incuritis article.png": [],
+ "Letter to Trucy HD.png": [
+  {
+   "file": "Trucy Happy Talk HD.gif",
+   "path": "data/images/candidates/Trucy_Happy_Talk_HD-4cc7d703.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/b/b0/Trucy_Happy_Talk_HD.gif/revision/latest?cb=20210314182035",
+   "width": 1024,
+   "height": 768
+  },
+  {
+   "file": "Trucy (self-deprecating) HD.gif",
+   "path": "data/images/candidates/Trucy_self-deprecating_HD-81e8dd29.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/2/23/Trucy_%28self-deprecating%29_HD.gif/revision/latest?cb=20210314182249",
+   "width": 1024,
+   "height": 768
+  },
+  {
+   "file": "Trucy Thinking 2 HD.gif",
+   "path": "data/images/candidates/Trucy_Thinking_2_HD-cf6b0ea6.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/f/f3/Trucy_Thinking_2_HD.gif/revision/latest?cb=20210314182510",
+   "width": 1024,
+   "height": 768
+  },
+  {
+   "file": "Trucy Sad 2 HD.gif",
+   "path": "data/images/candidates/Trucy_Sad_2_HD-32ca26a4.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/7/72/Trucy_Sad_2_HD.gif/revision/latest?cb=20210314183239",
+   "width": 1024,
+   "height": 768
+  },
+  {
+   "file": "Trucy Normal HD.gif",
+   "path": "data/images/candidates/Trucy_Normal_HD-0ed23c66.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/e/e7/Trucy_Normal_HD.gif/revision/latest?cb=20210314013135",
+   "width": 1024,
+   "height": 768
+  },
+  {
+   "file": "Trucy Happy HD.gif",
+   "path": "data/images/candidates/Trucy_Happy_HD-7a5dfdd1.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/7/72/Trucy_Happy_HD.gif/revision/latest?cb=20210314013226",
+   "width": 1024,
+   "height": 768
+  },
+  {
+   "file": "Trucy Confident HD.gif",
+   "path": "data/images/candidates/Trucy_Confident_HD-a30189bc.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/0/0e/Trucy_Confident_HD.gif/revision/latest?cb=20210314013449",
+   "width": 1024,
+   "height": 768
+  },
+  {
+   "file": "Trucy Shocked HD.gif",
+   "path": "data/images/candidates/Trucy_Shocked_HD-92ab6a8a.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/f/ff/Trucy_Shocked_HD.gif/revision/latest?cb=20210314013535",
+   "width": 1024,
+   "height": 768
+  }
+ ],
+ "Vera's card HD.png": [
+  {
+   "file": "Vera-Normal-1-HD.gif",
+   "path": "data/images/candidates/Vera-Normal-1-HD-616f6194.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/b/b8/Vera-Normal-1-HD.gif/revision/latest?cb=20210606211933",
+   "width": 1024,
+   "height": 768
+  },
+  {
+   "file": "Vera-Normal-2-HD.gif",
+   "path": "data/images/candidates/Vera-Normal-2-HD-c52b9bdd.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/d/d1/Vera-Normal-2-HD.gif/revision/latest?cb=20210606212429",
+   "width": 1024,
+   "height": 768
+  },
+  {
+   "file": "Vera-Staring-1-HD.gif",
+   "path": "data/images/candidates/Vera-Staring-1-HD-ea506acd.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/b/bc/Vera-Staring-1-HD.gif/revision/latest?cb=20210606212433",
+   "width": 1024,
+   "height": 768
+  },
+  {
+   "file": "Vera-Staring-2-HD.gif",
+   "path": "data/images/candidates/Vera-Staring-2-HD-f9e75de4.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/2/22/Vera-Staring-2-HD.gif/revision/latest?cb=20210606212434",
+   "width": 1024,
+   "height": 768
+  },
+  {
+   "file": "Vera-Drawing-00-HD.gif",
+   "path": "data/images/candidates/Vera-Drawing-00-HD-7a15d63f.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/a/a7/Vera-Drawing-00-HD.gif/revision/latest?cb=20210606212715",
+   "width": 1024,
+   "height": 768
+  },
+  {
+   "file": "Vera-Drawing-1-HD.gif",
+   "path": "data/images/candidates/Vera-Drawing-1-HD-33896740.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/a/ad/Vera-Drawing-1-HD.gif/revision/latest?cb=20210606212717",
+   "width": 1024,
+   "height": 768
+  },
+  {
+   "file": "Vera-Drawing-2-HD.gif",
+   "path": "data/images/candidates/Vera-Drawing-2-HD-dc2a1756.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/d/d0/Vera-Drawing-2-HD.gif/revision/latest?cb=20210606212719",
+   "width": 1024,
+   "height": 768
+  },
+  {
+   "file": "Vera-Drawing-3-HD.gif",
+   "path": "data/images/candidates/Vera-Drawing-3-HD-e577eab1.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/e/e4/Vera-Drawing-3-HD.gif/revision/latest?cb=20210606212720",
+   "width": 1024,
+   "height": 768
+  }
+ ],
+ "Red envelope.png": [
+  {
+   "file": "Letter Contents from Red Envelope.png",
+   "path": "data/images/candidates/Letter_Contents_from_Red_Envelope-c665564a.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/6/6b/Letter_Contents_from_Red_Envelope.png/revision/latest?cb=20180316031601",
+   "width": 1024,
+   "height": 768
+  },
+  {
+   "file": "Letter Contents from Red Envelope (Page 2).png",
+   "path": "data/images/candidates/Letter_Contents_from_Red_Envelope_Page_2_-1c5837e4.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/9/90/Letter_Contents_from_Red_Envelope_%28Page_2%29.png/revision/latest?cb=20180316031544",
+   "width": 1024,
+   "height": 768
+  }
+ ],
+ "Brushel's card.png": [],
+ "Yellow letter.png": [
+  {
+   "file": "Yellow Letter.png",
+   "path": "data/images/candidates/Yellow_Letter-6ec8043a.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/d/d9/Yellow_Letter.png/revision/latest?cb=20251109235238",
+   "width": 2120,
+   "height": 1280
+  }
+ ],
+ "Aa51remote.png": [
+  {
+   "file": "References - No-Rin (Episode 4).png",
+   "path": "data/images/candidates/References_-_No-Rin_Episode_4_-930ba497.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/f/f8/References_-_No-Rin_%28Episode_4%29.png/revision/latest?cb=20240612105619",
+   "width": 1920,
+   "height": 1080
+  },
+  {
+   "file": "Iris-No.gif",
+   "path": "data/images/candidates/Iris-No-8df0b302.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/9/90/Iris-No.gif/revision/latest?cb=20240512011834",
+   "width": 1200,
+   "height": 720
+  }
+ ],
+ "Bloody Writing Analysis.png": [
+  {
+   "file": "Bloody robe.png",
+   "path": "data/images/candidates/Bloody_robe-0be62d0e.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/2/25/Bloody_robe.png/revision/latest?cb=20240516035047",
+   "width": 1920,
+   "height": 1080
+  },
+  {
+   "file": "Faith's Fake Message Written In Blood.png",
+   "path": "data/images/candidates/Faith_s_Fake_Message_Written_In_Blood-43049724.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/c/ca/Faith%27s_Fake_Message_Written_In_Blood.png/revision/latest?cb=20240907004032",
+   "width": 1920,
+   "height": 1080
+  }
+ ],
+ "Yokai Legend Scroll.png": [
+  {
+   "file": "Judge.png",
+   "path": "data/images/candidates/Judge-1598139f.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/8/8a/Judge.png/revision/latest?cb=20260117232159",
+   "width": 1607,
+   "height": 2872
+  },
+  {
+   "file": "Yanni OA.png",
+   "path": "data/images/candidates/Yanni_OA-8dc7692e.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/6/65/Yanni_OA.png/revision/latest?cb=20251220151416",
+   "width": 1491,
+   "height": 2716
+  },
+  {
+   "file": "Mayoral Murder.png",
+   "path": "data/images/candidates/Mayoral_Murder-368ca87a.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/d/d1/Mayoral_Murder.png/revision/latest?cb=20240809035836",
+   "width": 2120,
+   "height": 1280
+  },
+  {
+   "file": "Kyubi Manor Foyer.png",
+   "path": "data/images/candidates/Kyubi_Manor_Foyer-ed5a3b50.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/8/85/Kyubi_Manor_Foyer.png/revision/latest?cb=20240809040257",
+   "width": 2120,
+   "height": 1280
+  },
+  {
+   "file": "Yokai scroll.png",
+   "path": "data/images/candidates/Yokai_scroll-33b50e2a.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/d/df/Yokai_scroll.png/revision/latest?cb=20240809035524",
+   "width": 2120,
+   "height": 1280
+  },
+  {
+   "file": "Phoenix 10th Anniversary Nuri.png",
+   "path": "data/images/candidates/Phoenix_10th_Anniversary_Nuri-b208c9be.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/9/96/Phoenix_10th_Anniversary_Nuri.png/revision/latest?cb=20251212044043",
+   "width": 944,
+   "height": 2473
+  },
+  {
+   "file": "AoGS Hotti.jpg",
+   "path": "data/images/candidates/AoGS_Hotti-b1fcb31e.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/9/91/AoGS_Hotti.jpg/revision/latest?cb=20100428160035",
+   "width": 1275,
+   "height": 1755
+  },
+  {
+   "file": "AoGS Alita 2.jpg",
+   "path": "data/images/candidates/AoGS_Alita_2-fadab0b2.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/d/df/AoGS_Alita_2.jpg/revision/latest?cb=20100428221750",
+   "width": 1275,
+   "height": 1755
+  }
+ ],
+ "Special Edition Paper.png": [],
+ "Tenma Taro newspaper.png": [
+  {
+   "file": "Turnabout Teleportation art.jpeg",
+   "path": "data/images/candidates/Turnabout_Teleportation_art-3b953fe2.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/7/71/Turnabout_Teleportation_art.jpeg/revision/latest?cb=20201214160008",
+   "width": 2200,
+   "height": 2953
+  },
+  {
+   "file": "Tenma Taro Scroll.png",
+   "path": "data/images/candidates/Tenma_Taro_Scroll-99c25267.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/5/55/Tenma_Taro_Scroll.png/revision/latest?cb=20260621064442",
+   "width": 3860,
+   "height": 1280
+  }
+ ],
+ "DD Document.png": [
+  {
+   "file": "Summoningchamber.png",
+   "path": "data/images/candidates/Summoningchamber-451b805a.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/6/68/Summoningchamber.png/revision/latest?cb=20240510235823",
+   "width": 3840,
+   "height": 1080
+  },
+  {
+   "file": "Ahlbi's photo.png",
+   "path": "data/images/candidates/Ahlbi_s_photo-f0899c07.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/2/20/Ahlbi%27s_photo.png/revision/latest?cb=20240810015447",
+   "width": 2120,
+   "height": 1280
+  },
+  {
+   "file": "Spiritual.png",
+   "path": "data/images/candidates/Spiritual-2711a321.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/f/f8/Spiritual.png/revision/latest?cb=20210308180915",
+   "width": 1920,
+   "height": 1080
+  },
+  {
+   "file": "Chamber Map.png",
+   "path": "data/images/candidates/Chamber_Map-6b347a18.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/2/2b/Chamber_Map.png/revision/latest?cb=20220328071141",
+   "width": 1920,
+   "height": 1080
+  },
+  {
+   "file": "Lotta Channeling Photo 1.png",
+   "path": "data/images/candidates/Lotta_Channeling_Photo_1-5f5f751e.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/6/6c/Lotta_Channeling_Photo_1.png/revision/latest?cb=20210308180756",
+   "width": 1920,
+   "height": 1080
+  },
+  {
+   "file": "Lotta Channeling Photo 2.png",
+   "path": "data/images/candidates/Lotta_Channeling_Photo_2-38e601c3.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/5/5c/Lotta_Channeling_Photo_2.png/revision/latest?cb=20210308180816",
+   "width": 1920,
+   "height": 1080
+  },
+  {
+   "file": "MiaMaya-Tres Bien Normal Talking.gif",
+   "path": "data/images/candidates/MiaMaya-Tres_Bien_Normal_Talking-f0d7afe4.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/2/29/MiaMaya-Tres_Bien_Normal_Talking.gif/revision/latest?cb=20250512051650",
+   "width": 960,
+   "height": 640
+  }
+ ],
+ "Themis Herald.png": [],
+ "Turnabout Academy school newspaper.png": [],
+ "Stage Costume.png": [
+  {
+   "file": "Cloaked Newman.png",
+   "path": "data/images/candidates/Cloaked_Newman-4d83229e.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/a/af/Cloaked_Newman.png/revision/latest?cb=20240809022557",
+   "width": 2120,
+   "height": 1280
+  },
+  {
+   "file": "Stage Costume (Details).png",
+   "path": "data/images/candidates/Stage_Costume_Details_-0e501cb0.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/e/ef/Stage_Costume_%28Details%29.png/revision/latest?cb=20260621071126",
+   "width": 2120,
+   "height": 1280
+  }
+ ],
+ "Mock Trial Script.png": [
+  {
+   "file": "Mock trial set-up.png",
+   "path": "data/images/candidates/Mock_trial_set-up-017c0f45.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/b/bf/Mock_trial_set-up.png/revision/latest?cb=20240809023011",
+   "width": 2120,
+   "height": 1280
+  },
+  {
+   "file": "Mock trial.png",
+   "path": "data/images/candidates/Mock_trial-5229b999.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/4/4f/Mock_trial.png/revision/latest?cb=20240809023100",
+   "width": 2120,
+   "height": 1280
+  },
+  {
+   "file": "Road to the court.png",
+   "path": "data/images/candidates/Road_to_the_court-73380f46.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/3/35/Road_to_the_court.png/revision/latest?cb=20250708023913",
+   "width": 1260,
+   "height": 760
+  },
+  {
+   "file": "Screenshot-court(THD).png",
+   "path": "data/images/candidates/Screenshot-court_THD_-94554b0b.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/5/59/Screenshot-court%28THD%29.png/revision/latest?cb=20250104104237",
+   "width": 960,
+   "height": 640
+  }
+ ],
+ "Themis Herald Extra.png": [
+  {
+   "file": "Themis Law School.png",
+   "path": "data/images/candidates/Themis_Law_School-ec91a660.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/a/a8/Themis_Law_School.png/revision/latest?cb=20240809020910",
+   "width": 2120,
+   "height": 1280
+  },
+  {
+   "file": "Tenma Taro newspaper.png",
+   "path": "data/images/candidates/Tenma_Taro_newspaper-29151704.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/6/6e/Tenma_Taro_newspaper.png/revision/latest?cb=20240809035412",
+   "width": 2120,
+   "height": 1280
+  },
+  {
+   "file": "Treasure box newspaper.png",
+   "path": "data/images/candidates/Treasure_box_newspaper-8db87143.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/2/25/Treasure_box_newspaper.png/revision/latest?cb=20240809055004",
+   "width": 2120,
+   "height": 1280
+  },
+  {
+   "file": "Dark Themis.png",
+   "path": "data/images/candidates/Dark_Themis-c6ff6879.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/b/b6/Dark_Themis.png/revision/latest?cb=20240809020904",
+   "width": 2120,
+   "height": 1280
+  },
+  {
+   "file": "Incuritis article.png",
+   "path": "data/images/candidates/Incuritis_article-b194ef13.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/1/12/Incuritis_article.png/revision/latest?cb=20260524222510",
+   "width": 1998,
+   "height": 1218
+  },
+  {
+   "file": "Franziska von Karma (EH 067) - Illustration.png",
+   "path": "data/images/candidates/Franziska_von_Karma_EH_067_-_Illustration-6ec5a4ac.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/e/ec/Franziska_von_Karma_%28EH_067%29_-_Illustration.png/revision/latest?cb=20251017141642",
+   "width": 1450,
+   "height": 1450
+  },
+  {
+   "file": "Turnabouttheatre.png",
+   "path": "data/images/candidates/Turnabouttheatre-7f44147d.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/5/58/Turnabouttheatre.png/revision/latest?cb=20240507201717",
+   "width": 1920,
+   "height": 1080
+  },
+  {
+   "file": "The Magical Turnabout.png",
+   "path": "data/images/candidates/The_Magical_Turnabout-2d954142.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/2/25/The_Magical_Turnabout.png/revision/latest?cb=20240507201325",
+   "width": 1920,
+   "height": 1080
+  }
+ ],
+ "Themis newspaper.png": [],
+ "Astronaut escape.png": [],
+ "Space Center Pamphlet.png": [
+  {
+   "file": "Space Center.png",
+   "path": "data/images/candidates/Space_Center-9d26ad5a.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/8/86/Space_Center.png/revision/latest?cb=20240809032208",
+   "width": 2120,
+   "height": 1280
+  },
+  {
+   "file": "Launch Pad 1 Corridor.png",
+   "path": "data/images/candidates/Launch_Pad_1_Corridor-1f0203c3.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/7/73/Launch_Pad_1_Corridor.png/revision/latest?cb=20240809034357",
+   "width": 2120,
+   "height": 1280
+  },
+  {
+   "file": "Space Museum.png",
+   "path": "data/images/candidates/Space_Museum-1ec9cc4f.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/d/da/Space_Museum.png/revision/latest?cb=20240809025235",
+   "width": 2120,
+   "height": 1280
+  },
+  {
+   "file": "Phantom escaping.png",
+   "path": "data/images/candidates/Phantom_escaping-ce6b3cf2.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/f/fd/Phantom_escaping.png/revision/latest?cb=20240809034248",
+   "width": 2120,
+   "height": 1280
+  },
+  {
+   "file": "Cosmos Space Center Map 2.png",
+   "path": "data/images/candidates/Cosmos_Space_Center_Map_2-ce2ef55c.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/e/e0/Cosmos_Space_Center_Map_2.png/revision/latest?cb=20240809030247",
+   "width": 2120,
+   "height": 1280
+  },
+  {
+   "file": "HAT-1 Article.png",
+   "path": "data/images/candidates/HAT-1_Article-de20073a.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/b/b6/HAT-1_Article.png/revision/latest?cb=20240809031957",
+   "width": 2120,
+   "height": 1280
+  },
+  {
+   "file": "Boarding Lounge.png",
+   "path": "data/images/candidates/Boarding_Lounge-46126534.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/4/48/Boarding_Lounge.png/revision/latest?cb=20240820235824",
+   "width": 1920,
+   "height": 1080
+  },
+  {
+   "file": "CSC Entrance.png",
+   "path": "data/images/candidates/CSC_Entrance-06c85c81.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/a/a4/CSC_Entrance.png/revision/latest?cb=20240820235930",
+   "width": 1920,
+   "height": 1080
+  }
+ ],
+ "Simon Case.png": [],
+ "Simon Blade.png": [
+  {
+   "file": "Dead Rohl.png",
+   "path": "data/images/candidates/Dead_Rohl-0b9fca9d.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/6/64/Dead_Rohl.png/revision/latest?cb=20240809055313",
+   "width": 4240,
+   "height": 2560
+  },
+  {
+   "file": "Office Crime Scene.png",
+   "path": "data/images/candidates/Office_Crime_Scene-fad97cbc.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/4/45/Office_Crime_Scene.png/revision/latest?cb=20220320172232",
+   "width": 3840,
+   "height": 1080
+  },
+  {
+   "file": "Mia crime scene - note.png",
+   "path": "data/images/candidates/Mia_crime_scene_-_note-84cf16da.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/f/f7/Mia_crime_scene_-_note.png/revision/latest?cb=20240822233755",
+   "width": 3840,
+   "height": 1080
+  }
+ ],
+ "Robots with a Heart.png": [],
+ "PenguinCalendar.png": [
+  {
+   "file": "Capcom Girls 2012.png",
+   "path": "data/images/candidates/Capcom_Girls_2012-96ddbbbe.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/a/a7/Capcom_Girls_2012.png/revision/latest?cb=20220227200413",
+   "width": 2262,
+   "height": 1600
+  },
+  {
+   "file": "Capcom Heroes Calendar 2012.png",
+   "path": "data/images/candidates/Capcom_Heroes_Calendar_2012-d3cb976e.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/c/cf/Capcom_Heroes_Calendar_2012.png/revision/latest?cb=20220227200244",
+   "width": 2262,
+   "height": 1600
+  },
+  {
+   "file": "Capcom Girls 2011 - cover.png",
+   "path": "data/images/candidates/Capcom_Girls_2011_-_cover-f242adfe.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/1/10/Capcom_Girls_2011_-_cover.png/revision/latest?cb=20170906214349",
+   "width": 1702,
+   "height": 1210
+  },
+  {
+   "file": "Capcom Girls 2011 - Ace Attorney.png",
+   "path": "data/images/candidates/Capcom_Girls_2011_-_Ace_Attorney-ce69ee0b.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/b/b5/Capcom_Girls_2011_-_Ace_Attorney.png/revision/latest?cb=20170906214348",
+   "width": 970,
+   "height": 690
+  }
+ ],
+ "TV Phone.png": [],
+ "Dead Summers.png": [],
+ "DD Prescription Bag.png": [
+  {
+   "file": "Mock trial picture.jpg",
+   "path": "data/images/candidates/Mock_trial_picture-e2cf1bd7.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/1/1e/Mock_trial_picture.jpg/revision/latest?cb=20240809020127",
+   "width": 2120,
+   "height": 1280
+  }
+ ],
+ "Mysterious Capsule.png": [],
+ "Charm.png": [],
+ "Song of Ceremony.png": [],
+ "Fingerprintingresults.png": [],
+ "Rites Guide.png": [],
+ "May 9th Newspaper.png": [],
+ "Mountain Range Poster.png": [
+  {
+   "file": "WP NDS PhoenixWright 1280 001.jpg",
+   "path": "data/images/candidates/WP_NDS_PhoenixWright_1280_001-5eac044c.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/7/7f/WP_NDS_PhoenixWright_1280_001.jpg/revision/latest?cb=20201229173934",
+   "width": 1280,
+   "height": 1024
+  },
+  {
+   "file": "WP NDS PhoenixWright 1280 002.png",
+   "path": "data/images/candidates/WP_NDS_PhoenixWright_1280_002-ab2d38b4.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/d/dd/WP_NDS_PhoenixWright_1280_002.png/revision/latest?cb=20201229181301",
+   "width": 1280,
+   "height": 1024
+  },
+  {
+   "file": "Hazakura area.png",
+   "path": "data/images/candidates/Hazakura_area-971a42c5.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/a/ac/Hazakura_area.png/revision/latest?cb=20200925005157",
+   "width": 1280,
+   "height": 717
+  }
+ ],
+ "Inner Sanctum & Mt. Poniponi.png": [
+  {
+   "file": "Inner Temple.PNG",
+   "path": "data/images/candidates/Inner_Temple-3665093a.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/5/59/Inner_Temple.PNG/revision/latest?cb=20240511232521",
+   "width": 3840,
+   "height": 1080
+  }
+ ],
+ "Envelope (TRoT).png": [
+  {
+   "file": "Letter Contents from Red Envelope.png",
+   "path": "data/images/candidates/Letter_Contents_from_Red_Envelope-c665564a.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/6/6b/Letter_Contents_from_Red_Envelope.png/revision/latest?cb=20180316031601",
+   "width": 1024,
+   "height": 768
+  },
+  {
+   "file": "Letter Contents from Red Envelope (Page 2).png",
+   "path": "data/images/candidates/Letter_Contents_from_Red_Envelope_Page_2_-1c5837e4.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/9/90/Letter_Contents_from_Red_Envelope_%28Page_2%29.png/revision/latest?cb=20180316031544",
+   "width": 1024,
+   "height": 768
+  }
+ ],
+ "Wanted Poster.png": [],
+ "Lady Kee'ra Tome of Secrets.png": [
+  {
+   "file": "Lady Kee'ra letter.png",
+   "path": "data/images/candidates/Lady_Kee_ra_letter-55032469.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/5/53/Lady_Kee%27ra_letter.png/revision/latest?cb=20240809163827",
+   "width": 4240,
+   "height": 2560
+  },
+  {
+   "file": "Leifa Padma Kurain.png",
+   "path": "data/images/candidates/Leifa_Padma_Kurain-24debc34.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/3/36/Leifa_Padma_Kurain.png/revision/latest?cb=20160511231932",
+   "width": 1986,
+   "height": 3397
+  }
+ ],
+ "Dhurke's Law Book.png": [
+  {
+   "file": "Faceless Dhurke.png",
+   "path": "data/images/candidates/Faceless_Dhurke-a9db14e8.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/4/4c/Faceless_Dhurke.png/revision/latest?cb=20180313215524",
+   "width": 1200,
+   "height": 720
+  }
+ ],
+ "Kurukuruteimap.jpg": [],
+ "Crimescenereport2.png": [
+  {
+   "file": "Dead Rohl.png",
+   "path": "data/images/candidates/Dead_Rohl-0b9fca9d.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/6/64/Dead_Rohl.png/revision/latest?cb=20240809055313",
+   "width": 4240,
+   "height": 2560
+  },
+  {
+   "file": "Joypolis Court Record Turnabout Don (Crime Scene).png",
+   "path": "data/images/candidates/Joypolis_Court_Record_Turnabout_Don_Crime_Scene_-21ebc741.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/e/ee/Joypolis_Court_Record_Turnabout_Don_%28Crime_Scene%29.png/revision/latest?cb=20230402143200",
+   "width": 2703,
+   "height": 1854
+  },
+  {
+   "file": "Mia crime scene - note.png",
+   "path": "data/images/candidates/Mia_crime_scene_-_note-84cf16da.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/f/f7/Mia_crime_scene_-_note.png/revision/latest?cb=20240822233755",
+   "width": 3840,
+   "height": 1080
+  },
+  {
+   "file": "Dead Shadi.png",
+   "path": "data/images/candidates/Dead_Shadi-5d311572.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/b/b8/Dead_Shadi.png/revision/latest?cb=20240809043612",
+   "width": 2120,
+   "height": 1280
+  },
+  {
+   "file": "Dead Arme.png",
+   "path": "data/images/candidates/Dead_Arme-89841309.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/a/a7/Dead_Arme.png/revision/latest?cb=20240809001214",
+   "width": 2120,
+   "height": 1280
+  },
+  {
+   "file": "UR-1 crime scene.png",
+   "path": "data/images/candidates/UR-1_crime_scene-ebe386ed.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/1/1b/UR-1_crime_scene.png/revision/latest?cb=20240809031832",
+   "width": 2120,
+   "height": 1280
+  },
+  {
+   "file": "Deadmagician.png",
+   "path": "data/images/candidates/Deadmagician-68396f8c.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/1/14/Deadmagician.png/revision/latest?cb=20240809160934",
+   "width": 2120,
+   "height": 1280
+  },
+  {
+   "file": "Gregcrimescene.png",
+   "path": "data/images/candidates/Gregcrimescene-f6eeef5c.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/1/19/Gregcrimescene.png/revision/latest?cb=20210308224026",
+   "width": 1920,
+   "height": 1080
+  }
+ ],
+ "Whetsobadeed.png": [
+  {
+   "file": "Gantscenephoto.png",
+   "path": "data/images/candidates/Gantscenephoto-883ee12f.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/a/ae/Gantscenephoto.png/revision/latest?cb=20210308220636",
+   "width": 1920,
+   "height": 1080
+  },
+  {
+   "file": "Gyakuten Saiban in Joypolis - Theme Park Attraction.png",
+   "path": "data/images/candidates/Gyakuten_Saiban_in_Joypolis_-_Theme_Park_Attraction-6e9e2abd.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/a/ae/Gyakuten_Saiban_in_Joypolis_-_Theme_Park_Attraction.png/revision/latest?cb=20230331052142",
+   "width": 1920,
+   "height": 1080
+  }
+ ],
+ "Simonsinvitation.png": [
+  {
+   "file": "Letter to Zak.png",
+   "path": "data/images/candidates/Letter_to_Zak-e16d2b9a.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/8/86/Letter_to_Zak.png/revision/latest?cb=20180316030744",
+   "width": 1024,
+   "height": 768
+  }
+ ],
+ "Photo of My Father.png": [],
+ "Apollosdad.png": [],
+ "Buff research notes.png": [],
+ "Pink Butterfly Pendant.png": [],
+ "Inga's Notepad.png": [],
+ "Ahlbi's photo.png": [
+  {
+   "file": "Summoningchamber.png",
+   "path": "data/images/candidates/Summoningchamber-451b805a.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/6/68/Summoningchamber.png/revision/latest?cb=20240510235823",
+   "width": 3840,
+   "height": 1080
+  }
+ ],
+ "Amaraisgaran.jpg": [],
+ "Reception hall map.png": [
+  {
+   "file": "Summoningchamber.png",
+   "path": "data/images/candidates/Summoningchamber-451b805a.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/6/68/Summoningchamber.png/revision/latest?cb=20240510235823",
+   "width": 3840,
+   "height": 1080
+  }
+ ],
+ "EllenSorinWeddin.jpg": [],
+ "Hikariatherdesk.png": [],
+ "Lift Bloodstain.png": [],
+ "Sorin's Notebook.png": [],
+ "Newspaper Article (TTT).png": [
+  {
+   "file": "SCAN0014.jpg",
+   "path": "data/images/candidates/SCAN0014-a01592ff.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/7/73/SCAN0014.jpg/revision/latest?cb=20110603103119",
+   "width": 4991,
+   "height": 3448
+  },
+  {
+   "file": "Turnabout Academy school newspaper.png",
+   "path": "data/images/candidates/Turnabout_Academy_school_newspaper-118ba5af.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/4/41/Turnabout_Academy_school_newspaper.png/revision/latest?cb=20240809015855",
+   "width": 2120,
+   "height": 1280
+  },
+  {
+   "file": "Themis newspaper.png",
+   "path": "data/images/candidates/Themis_newspaper-f8ac8a99.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/b/bd/Themis_newspaper.png/revision/latest?cb=20240809020207",
+   "width": 2120,
+   "height": 1280
+  },
+  {
+   "file": "Tenma Taro newspaper.png",
+   "path": "data/images/candidates/Tenma_Taro_newspaper-29151704.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/6/6e/Tenma_Taro_newspaper.png/revision/latest?cb=20240809035412",
+   "width": 2120,
+   "height": 1280
+  },
+  {
+   "file": "Lady Kee'ra newspaper.png",
+   "path": "data/images/candidates/Lady_Kee_ra_newspaper-8bcc061f.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/f/f8/Lady_Kee%27ra_newspaper.png/revision/latest?cb=20240809164001",
+   "width": 2120,
+   "height": 1280
+  },
+  {
+   "file": "Treasure box newspaper.png",
+   "path": "data/images/candidates/Treasure_box_newspaper-8db87143.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/2/25/Treasure_box_newspaper.png/revision/latest?cb=20240809055004",
+   "width": 2120,
+   "height": 1280
+  },
+  {
+   "file": "Incuritis article.png",
+   "path": "data/images/candidates/Incuritis_article-b194ef13.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/1/12/Incuritis_article.png/revision/latest?cb=20260524222510",
+   "width": 1998,
+   "height": 1218
+  },
+  {
+   "file": "Gourdy article.png",
+   "path": "data/images/candidates/Gourdy_article-c167f3dc.png",
+   "url": "https://static.wikia.nocookie.net/aceattorney/images/9/93/Gourdy_article.png/revision/latest?cb=20210308224008",
+   "width": 1920,
+   "height": 1080
+  }
+ ]
+}

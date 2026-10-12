@@ -1,0 +1,24 @@
+:''This article is about the piece of evidence in ''[[Farewell, My Turnabout]]''. For other pieces of evidence with the same name, see [[Letter of Introduction (disambiguation)]].''
+
+{{EvidenceInfo
+|name        = Letter of Introduction
+|image       = Envelope.png
+|description = Received from [[Miles Edgeworth|Edgeworth]]. Allows bearer to freely investigate [[Corrida's hotel room|the crime scene]].
+|type        = Other
+|obtained    = Received from [[Miles Edgeworth]].
+|episode     = ''[[Farewell, My Turnabout]]''
+}}
+A '''letter of introduction''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Farewell, My Turnabout|the murder]] of [[Juan Corrida]].
+
+Written by [[Miles Edgeworth]], Wright gives this to [[Wendy Oldbag]] to gain permission to investigate the crime scene after the first trial.
+
+==Contents==
+{{Quote||Would you please allow this unsophisticated young person to conduct his investigation?<br>
+<br>
+Yours truly,<br>
+Miles Edgeworth}}
+
+{{Stub}}
+{{EvidenceNavBoxJFA}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Justice for All]]

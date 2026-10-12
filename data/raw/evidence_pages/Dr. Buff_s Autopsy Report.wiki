@@ -1,0 +1,17 @@
+{{EvidenceInfo
+|name        = Dr. Buff's autopsy report
+|image       = Autopsy Report HD.png
+|description = [[Archie Buff|Dr. Buff]] was struck with the corner of some object. The time of death is between 10 and 11 PM.
+|obtained    = Submitted as evidence by [[Phoenix Wright]].
+|episode     = ''[[Turnabout Revolution]]''
+}}
+'''Dr. [[Archie Buff]]'s [[autopsy report]]''' was a piece of evidence in the [[Turnabout Revolution|civil trial]] to determine ownership of the [[Founder's Orb]].
+
+==Contents==
+{{Quote||Time of death: May 15, 10 PM - 11 PM <br><br> Cause of death: Cerebral hemorrhaging after being struck on the back of the head with the corner of an unidentified object.}}
+
+{{Stub}}
+{{EvidenceNavBoxSoJ}}
+[[Category:Evidence]]
+[[Category:Autopsy reports]]
+[[Category:Phoenix Wright: Ace Attorney - Spirit of Justice]]

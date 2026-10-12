@@ -1,0 +1,21 @@
+{{EvidenceInfo
+|name        = LeTouse's autopsy report
+|image       = AJ Autopsy Report.png
+|description = Death due to loss of blood from a gunshot wound. Est. time of death: 9:00-9:30 PM.
+|type        = Reports
+|obtained    = Submitted as evidence by [[Klavier Gavin|Prosecutor Gavin]].
+|episode     = ''[[Turnabout Serenade]]''
+}}
+'''[[Romein LeTouse]]'s [[autopsy report]]''' was a piece of evidence in [[Apollo Justice]]'s [[investigation]] into [[Turnabout Serenade|LeTouse's murder]].
+
+==Contents==
+{{Quote||
+* Victim's Name <br> Romein LeTouse (Age: 35), Male
+* Estimated Time of Death <br> July 7 <br> Between 9 PM and 9:30 PM.
+* Cause of Death <br> Blood loss due to 45-caliber bullet wound. Time elapsed between shooting and death currently under review.}}
+
+{{Stub}}
+{{EvidenceNavBoxAJ}}
+[[Category:Evidence]]
+[[Category:Autopsy reports]]
+[[Category:Apollo Justice: Ace Attorney]]

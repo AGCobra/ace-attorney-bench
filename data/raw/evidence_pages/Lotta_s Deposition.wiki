@@ -1,0 +1,20 @@
+{{EvidenceInfo
+|name        = Lotta's deposition
+|image       = Envelope.png
+|description = "[[Lotta Hart|I]] heard two sounds like gunshots just after midnight on 12/25."
+|type        = Documents
+|obtained    = Submitted as evidence during the trial.
+|episode     = ''[[Turnabout Goodbyes]]''
+}}
+A '''deposition given by [[Lotta Hart]]''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Turnabout Goodbyes|the murder]] of [[Robert Hammond]]. It is a summary of part of Hart's testimony on the first day of the [[trial]] of [[Miles Edgeworth]] for the crime, stored in his [[court record]] files after the trial.
+
+== Hammond's murder ==
+:''Main article: [[Turnabout Goodbyes]]''
+Wright received it after the first trial. During the second day of the trial, [[Larry Butz]] testified that he had heard a single gunshot on the night of the murder, even though both Hart and the [[boat rental shop]] [[Yanni Yogi|caretaker]] had both heard two gunshots. Wright eventually deduced that Butz was talking about a completely different incident involving a gunshot, namely the real moment of the murder. 
+Wright later removed it from the court record.
+
+{{Stub}}
+{{EvidenceNavBoxPW}}
+[[Category:Evidence]]
+[[Category:Statements]]
+[[Category:Phoenix Wright: Ace Attorney]]

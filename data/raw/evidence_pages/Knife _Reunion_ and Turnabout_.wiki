@@ -1,0 +1,17 @@
+:''This article is about the piece of evidence in ''[[Reunion, and Turnabout]]''. For other pieces of evidence with the same name, see [[Knife (disambiguation)]].''
+{{EvidenceInfo
+|name        = Knife
+|image       = Fruit Knife.png
+|description = Murder weapon. A small fruit knife. Belongs to the [[Fey clan|Fey's]]. Bears [[Maya Fey|Maya]]'s fingerprints.
+|type        = Weapons
+|obtained    = Submitted as evidence by [[Dick Gumshoe|Detective Gumshoe]].
+|episode     = ''[[Reunion, and Turnabout]]''
+}}
+A '''knife''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Reunion, and Turnabout|the murder]] of [[Turner Grey]]. It was used to stab Grey in the chest during the channeling of [[Mimi Miney|Mimi Miney's]] spirit; surviving the stab wound, Grey drew his [[Pistol (Reunion, and Turnabout)|pistol]] and attempted to shoot his assailent, but missed. The attacker then took Grey's gun and shot him in the forehead at point-blank range, killing him instantly.
+
+
+
+{{Stub}}
+{{EvidenceNavBoxJFA}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Justice for All]]

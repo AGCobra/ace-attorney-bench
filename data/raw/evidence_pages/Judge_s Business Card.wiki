@@ -1,0 +1,19 @@
+{{EvidenceInfo
+|name        = Judge's business card
+|image       = Business card.png
+|description = It's written in fancy script. The ink is strong and clear, but I still can't read it.
+|type        = Other
+|obtained    = Received from the [[Judge]].
+|episode     = ''[[The Lost Turnabout]]''
+}}
+The '''[[judge]]'s business card''' was a piece of evidence in the [[trial]] of [[Maggey Byrde]] for [[The Lost Turnabout|the murder]] of [[Dustin Prince]].
+
+This business card was given by the judge after [[Phoenix Wright]] submitted [[Phoenix's Business Card|one of his cards]] in order to prove that [[Richard Wellington]] stole his cellphone by mistake while trying to retrieve the [[Cell Phone (The Lost Turnabout)|cell phone]] that proved his involvement with con artists. Before making his case, Wright noted that the judge's calligraphy was illegible and the judge thought he was exchanging cards for getting in touch.
+
+==Note==
+* The judge's business card shares the same sprite as [[Phoenix Wright]]'s [[Phoenix's Business Card|own business card]].
+
+{{Stub}}
+{{EvidenceNavBoxJFA}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Justice for All]]

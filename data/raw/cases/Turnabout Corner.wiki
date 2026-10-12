@@ -1,0 +1,136 @@
+{{CaseTabIT|Turnabout Corner}}
+{{CaseData
+|theme      = aj
+|image      = Turnabout Corner.png
+|release=''[[Apollo Justice: Ace Attorney]]'' release
+|japanese=''逆転連鎖の街角'' (''Gyakuten Rensa no Machikado''; lit. "''The Street Corner of Linked Turnabouts''")
+|french=''Boulevard des Volte-face '' (lit. "''Boulevard of Turnabout''")
+|german=''Der Wandel mit der Ecke'' (lit. "''The Change with the Corner''")
+|spanish=''El caso de la esquina'' (lit. "''The Case of the Corner''")
+|italian=''Il caso in agguato'' (lit. "''The Case in Ambush''")
+|korean=''역전연쇄의 골목'' (''Yeogjeon-yeonswaeui Golmog''; lit. "''Turnabout Alley''")
+|type       = Hit-and-run <br> Theft of [[Trucy's Panties]] <br> Theft of [[Noodle Stand]] <br> Violent death
+|date       = June 15-17, 2026
+|time = June 14, 2026
+* Between 10:15 and 10:45 p.m. (violent death)
+|victim     = [[Phoenix Wright]]{{tt|*|hit with car}} <br> [[Trucy Wright]]{{tt|*|panties stolen}} <br> [[Guy Eldoon]]{{tt|*|noodle stand stolen}} <br> [[Pal Meraktis]]{{tt|*|murdered}}
+|cause      = Pistol shot to the right temple (Violent death)
+|chars      = [[Wocky Kitaki]] <br> [[Trucy Wright]] <br> [[Wesley Stickler]] <br> [[Alita Tiala]] <br> "[[Hickfield]]" <br> [[Phoenix Wright]] <br> [[Guy Eldoon]] <br> [[Plum Kitaki]] <br> [[Ema Skye]] <br> [[Winfred Kitaki]]
+|locations  = * '''[[People Park area]]'''
+* '''[[Meraktis Clinic]]'''
+* [[Hickfield Clinic]]
+* [[Visitor's room]]
+* [[Defendant Lobby No. 2]]
+|evidence={{EvidenceAJ2}}
+|summaries=[[Investigation (June 15, 2026)]] <br> [[Trial (June 16, 2026)]] <br> [[Investigation (June 16, 2026)]] <br> [[Trial (June 17, 2026)]]
+|index      = 16
+}}
+{{quote|Guy Eldoon|There's a darkness in this world, [[Trucy Wright|Trucy-doll]]. Waiting, hungry. Compared to it, these gangs' turf wars are like kid games. When you're up against real evil... Well, it don't matter if you're weak or strong. It'll take you all the same.}}
+
+'''''Episode 2: Turnabout Corner''''' is the second case in ''[[Apollo Justice: Ace Attorney]]''. Two months after losing his job at [[Gavin Law Offices]] as a result of his [[Turnabout Trump|first trial]], [[Apollo Justice]] visits [[Phoenix Wright]]'s [[Wright Anything Agency|old office]] and is immediately pulled into investigating three separate incidents that happened the previous night. With Phoenix's daughter [[Trucy Wright|Trucy]] helping him out, Justice learns that these seemingly unrelated events are actually connected to a fourth, more serious incident: a murder allegedly committed by the [[Wocky Kitaki|son]] of local crime lords [[Winfred Kitaki|Winfred]] and [[Plum Kitaki]]. In taking the case, Justice discovers more about the strange power of his [[bracelet]] and is introduced to his [[Kristoph Gavin|ex-mentor's]] brother, [[Klavier Gavin]], who goes up against him on the prosecutor's bench. This episode also reintroduces Detective [[Ema Skye]], whose [[Rise from the Ashes|once-cheerful demeanor]] has largely given way to cynicism and disappointment at failing to achieve her dreams.
+
+The case in ''Turnabout Corner'' plays out in a straightforward fashion compared to the other cases in ''Apollo Justice: Ace Attorney'', as it is the only one to conclude with the successful submission of genuine decisive evidence to solve the case. The other cases' resolutions play into the overall message of the game that evidence is not completely reliable for settling cases even when anybody can see what the solution is. Nonetheless, the idea of several seemingly simple and unrelated incidents being connected is a foreshadowing of future events, implied as Phoenix intentionally preparing Apollo Justice for ''[[Turnabout Succession]]''.
+
+==Intro==
+The camera slowly zooms away from a wheel that is turning.
+
+{{quote||As long as we draw breath, the Wheel of Fate turns...}}
+
+There are brief scenes of [[Phoenix Wright]] about to get hit by a car, [[Trucy Wright]] chasing [[Wesley Stickler|someone]], and [[Guy Eldoon|a man playing on his harmonica]]. Afterward, it is shown that the wheel is part of a [[Noodle Stand|stand]] being pulled by [[Pal Meraktis|a man]] late in the rainy evening. Everything except the wheels is silhouetted in darkness.
+
+{{quote||Spinning big crimes and little crimes together.}}
+
+The man suddenly stops.
+
+{{quote||And when the Wheel stops...}}
+
+The camera pans to [[Wocky Kitaki|another man]] blocking the stand-puller's way. As the camera begins to zoom away, there is a flash from a gunshot. The camera accelerates, showing part of a [[People Park|park]] before obscuring the scene behind some city towers.
+
+{{quote||You die.}}
+
+==Acts and chapters==
+{| class="wikitable"
+!Screenshot
+!Act
+!Chapters
+!Event(s) covered
+|-
+|[[File:2036 - Apollo Justice - Ace Attorney 23 778.png|180px]]
+|"Investigation - Day 1"
+|
+*"Investigation - Day 1"
+*"Three Whole Cases!"
+*"To the Streets!"
+*"A Defense Request"
+|[[Investigation (June 15, 2026)]]
+|-
+|[[File:Stickler intervention.png|180px]]
+| rowspan="2" |"Trial - Day 1"
+| rowspan="2" |
+* "Trial - Day 1"
+* "Cross-Examining Stickler"
+* "In the Defendant Lobby"
+* "Cornering Stickler"
+| rowspan="2" |
+[[Trial (June 16, 2026)]]
+|-
+|[[File:Trucy Held Captive During Wocky's Murder Trial.png|180px]]
+|-
+|[[File:Meraktis Office.png|180px]]
+|"Investigation - Day 2"
+|
+* "Investigation - Day 2"
+* "The Meraktis Clinic"
+|[[Investigation (June 16, 2026)]]
+|-
+|
+|"Trial - Day 2"
+|
+* "Trial - Day 2"
+* "The Final Cross-Examination"
+* "One Last Rebuttal"
+* "Post-Trial Wrap-Up"
+|[[Trial (June 17, 2026)]]
+|}
+
+==Vicinity of incident==
+{{People Park area}}
+
+==Timeline==
+{{sub-timeline}}
+
+==Series references==
+*If Justice inspects the stepladder in the garage, he will refer to it as a ladder. Trucy will then butt in and correct him. This is a reference to a [[Ladder vs. stepladder|running joke]] in the ''[[Ace Attorney]]'' series, during which whenever Wright's [[Maya Fey|assis]][[Ema Skye|tants]] called a stepladder a ladder, he would correct them, only to then be scolded for his pedantry.
+* While examining the car in the Meraktis Clinic's garage, Justice states that he once read a report about a case that Phoenix Wright worked on many years previously. In said case, there a piece of cloth shoved into the tailpipe of a car that turned out to be a vital clue in solving the case. Justice goes on to say that he is reminded of that case whenever he checks out a car, and hence always checks the tailpipe. This is a reference to ''[[Rise from the Ashes]]'' from ''[[Phoenix Wright: Ace Attorney]]'' in which [[Lana Skye]] shoved a scarf wrapped around a knife into the tailpipe of [[Miles Edgeworth]]'s car.
+*This case contains the only two allusions to Phoenix Wright's old assistant [[Maya Fey]] in ''[[Apollo Justice: Ace Attorney]]'', neither of which mention her by name. The first is in the Hickfield Clinic, where Phoenix is recovering from his hit-and-run and Justice notes the many children's action hero show DVDs beside his bed, including the ''[[The Steel Samurai: Warrior of Neo Olde Tokyo|Steel Samurai]]'', ''[[The Nickel Samurai]]'' and ''[[The Pink Princess: Warrior of Little Olde Tokyo|Pink Princess]]''. Phoenix then tells Justice that "This "kid" [he] know[s] keeps sending them to [him]". The second instance is when Justice first meets Guy Eldoon, who proceeds to mention that Phoenix often frequented his father's noodle stand with "his assistant" back during "his attorney days".
+*When talking about Phoenix Wright's last case, it is mentioned that Klavier took the bar exam in Europe and that "they're progressive over there". This could be a reference to two [[Miles Edgeworth|other]] [[Franziska von Karma|prosecutors]] in the series who took the bar exam at very young ages.
+
+==Cultural references==
+*Before the last trial, Trucy makes her puppet "Mr. Hat" say the line "Here's looking at you, kid". This is a well-known line spoken by the character Rick Blaine (played by [[wikipedia: Humphrey Bogart|Humphrey Bogart]]) in the iconic movie ''[[wikipedia:Casablanca (film)|Casablanca]]''.
+
+==Typos and errors== 
+*When Justice hesitates in asking Trucy about her stolen panties, she says, "'''Your''' going to have to press me for information" instead of "'''You're''' going to have to press me for information".
+*During the trial, Prosecutor Gavin tells Apollo, “Let us imagine you are walking '''though''' the park.“ instead of “Let us imagine you are walking '''through''' the park.”
+*When the judge asks Stickler for his second testimony, he says, “It sounds '''likes''' an addendum to the testimony is required.” instead of “It sounds '''like''' an addendum to the testimony is required.” This error was corrected for the ''Trilogy'' release.
+*When explaining the absence of fingerprints on the pistol, Stickler says "Criminals these days are '''loathe''' to leave fingerprints" instead of "Criminals these days are '''loath''' to leave fingerprints". This error was corrected for the ''Trilogy'' release.
+*When Trucy mentions that Wesley changed his testimony from seeing a pistol to a "murderous weapon" and noting it's not the same, her mouth animates during Apollo's line "You're right!" as though she were the one talking. This error was '''not''' corrected for the ''Trilogy'' release.
+*When Justice [[perceive]]s Tiala's nervous habit, he says, "you used your right thumb to '''fiddled''' with your ring" instead of "you used your right thumb to '''fiddle''' with your ring".
+*In the 3DS release Ema says, "scientific analysis says this was written by Tiala Alita", getting Alita Tiala's name back to front. This error is not present in the original DS or ''Trilogy'' release.
+
+== Other languages== 
+*Brazilian Portuguese ([https://jacutemsabao.bitbucket.io/ fan-translation]) - ''Esquina da Reviravolta'' (lit. "''Turnabout'' ''Corner''")
+
+==Gallery==
+<gallery>
+AJPoster3.png|Episode Poster<br>''[[Apollo Justice: Ace Attorney HD]]''
+</gallery>
+
+{{episodes}}
+
+[[de:Der Wandel mit der Ecke]]
+[[es:El caso de la esquina]]
+[[ru:Поворот за углом]]
+
+[[Category:Cases]]
+[[Category:Game episodes]]
+[[Category:Apollo Justice: Ace Attorney]]

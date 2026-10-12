@@ -1,0 +1,18 @@
+:''This article is about the piece of evidence in ''[[Turnabout Memories]]''. For other pieces of evidence with the same name, see [[Newspaper Clipping (disambiguation)]].''
+{{EvidenceInfo
+|name        = Newspaper clipping
+|image       = Generic Newspaper Clipping.png
+|description = An article from 8/28, almost 8 months ago. Click [[Newspaper Clipping (Turnabout Memories)#Contents|here]] for details.
+|type        = Other
+|obtained    = One of [[Mia Fey|my]] possessions.
+|episode     = ''[[Turnabout Memories]]''
+}}
+A '''newspaper clipping''' was evidence in the [[trial]] of [[Phoenix Wright]] for [[Turnabout Memories|the murder]] of [[Doug Swallow]]. The clipping was an article from a newspaper about an attempted murder that occurred at the [[District Court]] on August 27, 2013.
+
+==Content==
+{{Quote||*Murder in the Courthouse?<br><br>Very little is being disclosed at this time, since the [[Godot|victim]] of yesterday's incident in the District Courthouse cafeteria is said to have been a lawyer. However, police are questioning the [[Dahlia Hawthorne|19 year-old female college student]] who was sitting with the victim.}}
+
+{{Stub}}
+{{EvidenceNavBoxT&T}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Trials and Tribulations]]

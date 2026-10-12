@@ -1,0 +1,1032 @@
+{{Case Tab|Turnabout Countdown (demo)}}
+[[File:TurnaboutCountdown.png|center]]
+
+<div style="text-align: right;">Episode 1<br>Turnabout Countdown</div>
+
+???:<br>
+Heh heh heh! The best thing about bombs is how they erase and destroy... without discretion. Now all I have to do is pin everything on that little girl!
+
+-----
+
+<center><span style="color:green">December 18, 9:22 AM<br>District Court - Defendant Lobby No. 5</span></center>
+
+Phoenix:<br>
+<span style="color:#0070C0">(Ugh... These good ol' pre-trial jitters... It's all coming back to me. They never seem to go away no matter how many times I do this.)</span>
+
+???:<br>
+Mr. Wright! What's the matter? You've been pretty quiet there, Boss.
+
+Phoenix:<br>
+Huh? I-I have? I was... just thinking about t-today's trial. <span style="color:#0070C0">(And about how I could do with a glass of water right about now. I feel like a newbie again.)</span> My name is Phoenix Wright. I run what could be called a law office, I guess. Although, I was forced to take a break from practicing until only recently. <span style="color:#0070C0">(This is Athena Cykes. She's a rookie defense attorney that just joined our team.)</span>
+
+Athena:<br>
+What I lack in experience, I make up for with heart! I love orange juice after a workout, and I love to win!
+
+Phoenix:<br>
+<span style="color:#0070C0">(She's a force to be reckoned with, no doubt, and she's got the temperament to match...)</span>
+
+Athena:<br>
+Setting up a positive mental image before the trial, huh? That's my boss for you! That must be one of the secrets to your success, right?
+
+Phoenix:<br>
+Huh? Um... yeah. I guess? <span style="color:#0070C0">(Project confidence... like a boss...)</span>
+
+???:<br>
+Mr. Wright, Thena... Thank you again for agreeing to help me.
+
+Phoenix:<br>
+<span style="color:#0070C0">(This is Juniper Woods. She's our client for this case. She and Athena have been friends since childhood.)</span>
+
+Athena:<br>
+Don't you worry, Junie! Mr. Wright here will definitely get you acquitted!
+
+???:<br>
+Do it for me too, Mr. Wright!
+
+Phoenix:<br>
+A-Apollo! <span style="color:#0070C0">(Shouldn't you still be in the hospital?! This is Apollo Justice. He's another young defense attorney at my law office.)</span> How are your injuries? Are you all right?
+
+Apollo:<br>
+I-I'm fine! Ngaaah...
+
+Phoenix:<br>
+<span style="color:#0070C0">(That's... not the sound of someone who's feeling "fine." A dying cat, maybe...</span>
+
+Apollo:<br>
+I couldn't laze around in a hospital bed. Not when I'm <span style="color:#E16935">one of the victims</span> in this case!
+
+Phoenix:<br>
+<span style="color:#0070C0">(That's true... He was the one at the bench when the bomb went off that day.)</span>
+
+Apollo:<br>
+I actually wanted to serve on the defense myself today.
+
+Athena:<br>
+Rest assured, Apollo! Mr. Wright here will make short work of anyone who doubts Junie's innocence!
+
+Phoenix:<br>
+Huh? Oh, r-right. Yeah... Yes, of course! <span style="color:#0070C0">(Urk! She sure knows how to ramp up the pressure on a guy.)</span>
+
+Athena:<br>
+Well, it looks like it's just about that time.
+
+Phoenix:<br>
+Are you ready, Athena? <span style="color:#0070C0">(I sure hope so, because I don't think I am...)</span>
+
+Athena:<br>
+Of course! I'm always ready for a good fight!
+
+Apollo:<br>
+Well, I can't do much except cheer you on from the gallery... But you just have to win this one!
+
+Athena:<br>
+And we will! Los geht's!
+
+Phoenix:<br>
+Come what may, it's show time!
+
+-----
+
+<center><span style="color:green">December 18, 9:46 AM<br>District Court - Courtroom No. 5</center></span>
+
+<center><br>'''Day 1'''</center><center>'''Court Is Now In Session'''</center><center>'''All Rise'''</center>
+
+Judge:<br>
+Court is now in session for the trial of Juniper Woods.
+
+Phoenix:<br>
+The defense is ready, Your Honor.
+
+Payne:<br>
+The prosecution is also ready, Your Honor.
+
+Phoenix:<br>
+<span style="color:#0070C0">(Uh-oh. Now that I'm actually standing here, the butterflies in my stomach are going nuts!)</span>
+
+Judge:<br>
+Ah, Mr. Wright. It's been quite a while, but it's good to have you back.
+
+Phoenix:<br>
+Thanks. It's good to be back!
+
+Judge:<br>
+Quite frankly, I didn't think I'd ever see you at the defense's bench again. But now that you've been reborn, so to speak, let's see how you do here today.
+
+Phoenix:<br>
+Well, I-I think you'll see I've learned quite a bit during my time away, Your Honor! <span style="color:#0070C0">(Gulp... Throat drying... Voice... cracking...)</span>
+
+Athena:<br>
+Hope you're ready over there, because it's a whole new Phoenix Wright on our side!
+
+Payne:<br>
+You mean "Phoenix Van Winkle"? I doubt I have much to worry about then, in that case.
+
+Athena:<br>
+Wh--! Why you--! Whatever! Believe what you want! But mark my words: my boss will wipe that smug look off your face in ten minutes or less!
+
+Phoenix:<br>
+<span style="color:#0070C0">(Whoa there, Athena! Let's not make any wild claims, and especially not impossible ones!)</span>
+
+Judge:<br>
+Hmm. A quick verdict might not be such a bad thing. There isn't much time in a demo, after all! Now then, Mr. Payne. Please tell us about the incident, if you would.
+
+Payne:<br>
+The incident happened in this very courthouse, in Courtroom No. 4. A <span style="color:#E16935">time bomb</span> that was being presented as evidence suddenly went off during the trial. I have here the bomb's specifications and the police report on the incident for the court.
+
+<span style="color:#0070C0">Stuffed Animal Bomb added to the Court Record.</span>
+
+<span style="color:#0070C0">Bombing Incident Report added to the Court Record.</span>
+
+Phoenix:<br>
+<span style="color:#0070C0">(Hmm... If memory serves, I touch the <span style="color:#E16935">Court Record Button</span> (R) to check the evidence.)</span>
+
+Judge:<br>
+Wait, so this impish stuffed animal was the bomb?!
+
+Payne:<br>
+Well, yes and no. The actual bomb was stuffed inside that to hide its wires and timer.
+
+Judge:<br>
+And it's your claim that it was the defendant who activated this bomb?
+
+Payne:<br>
+Exactly. The defense may boast that they can finish faster than a bag of boil-in-bag rice... but the prosecution has <span style="color:#E16935">decisive evidence</span> of the defendant's crime.
+
+Judge:<br>
+And what, pray tell, is this? It appears to be a little singed.
+
+Payne:<br>
+This, Your Honor, is the tail of the stuffed animal the bomb was in. It's apparently called "Phony Phanty," or some such nonsense.
+
+Athena:<br>
+A-And what does that tail have to do with anything?!
+
+Payne:<br>
+This tail is made of vinyl cloth. And we found something very interesting on its surface... the <span style="color:#E16935">defendant's fingerprints</span>.
+
+Phoenix:<br>
+<span style="color:#0070C0">(WH-WHAAAAAT?!)</span>
+
+Payne:<br>
+Now do you see? This evidence clearly proves that the accused had handled the bomb.
+
+Judge:<br>
+Hmm. That does appear to be pretty irrefutable evidence... The court accepts this item into evidence.
+
+<span style="color:#0070C0">Phony Phanty Tail added to the Court Record.</span>
+
+Payne:<br>
+Heh heh heh. It looks like this trial may very well end in under ten minutes... But I'll be the one wiping the smug look off of YOUR face with a guilty verdict.
+
+Athena:<br>
+Wh-What are we going to do, Mr. Wright?!
+
+Phoenix:<br>
+I-I don't know...! This is all thanks to you making that "ten minutes" comment!
+
+Athena:<br>
+Huh? THAT'S what got us into this mess?!
+
+Judge:<br>
+Mr. Wright, I'll overlook your private quarrel, but just this once. Now then, let's move on. Mr. Payne, please call your first witness to the stand.
+
+-----
+
+???:<br>
+............
+
+Payne:<br>
+Witness, your name and occupation, please.
+
+Tonate:<br>
+<span style="color:olive">NAME: TED TONATE OCCUPATION: BOMB DISPOSAL SPECIALIST</span>
+
+Judge:<br>
+Oh, my! What a strange, robotic voice you have!
+
+Tonate:<br>
+<span style="color:olive">SPEECH SYNTHESIS VIA TYPING. IT IS THE SAME AS ME TALKING.</span>
+
+Judge:<br>
+Hmm. What an odd witnss.
+
+Payne:<br>
+Mr. Tonate was in charge of the bomb for that trial and was there when it went off. He is here to testify about the circumstances surrounding the moment of the explosion.
+
+-----
+
+<center><span style="color:blue">Witness Testimony</span></center>
+
+<center><span style="color:#E16935">-- When the Bomb Went Off --</span></center>
+
+Tonate:<br>
+<span style="color:olive">THE BOMB WAS ORIGINALLY DISARMED BY ME, THEN TRANSPORTED HERE AS EVIDENCE. BOMB NAME: HH-3000 OPERATED BY TIMER OR WITH A REMOTE. I WAS WATCHING FROM THE GALLERY WHEN I SUDDENLY BECAME ALARMED. I SAW THAT THE BOMB'S TIMER WAS COUNTING DOWN.</span>
+
+-----
+
+Judge:<br>
+Hmm. The HH-3000... So that's the name of the bomb in this thing, huh? I honestly wouldn't have known such a thing was hiding inside if you hadn't told me.
+
+Phoenix:<br>
+So even though the bomb was supposed to be disarmed, it somehow got switched on?
+
+Tonate:<br>
+<span style="color:olive">PRECISELY. ACTIVATING THE TIMER IS VERY SIMPLE. EVEN A MONKEY COULD DO IT. I AM SURE THE DEFENDANT WOULD BE ABLE TO.</span>
+
+Judge:<br>
+I see. Well, Mr. Wright, you may now begin your cross-examination.
+
+Phoenix:<br>
+<span style="color:#0070C0">(<span style="color:#E16935">Cross-examination</span> time! This is where the real battle begins!)</span>
+
+Athena:<br>
+Go get him, Boss! Give him that famous Phoenix Wright treatment! Unleash the wild accusations and unabashed bluffing we all know and love on him!
+
+Phoenix:<br>
+Just you watch! I'll get him! <span style="color:#0070C0">(Though it's been years since I've done this... Ugh, I hate to admit it, but maybe I should ask Athena for a refresher course...)</span>
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Refresher course, please!
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br/>
+Um, Athena, you remember how to conduct a cross-examination, right?
+
+Athena:<br/>
+What?! Of course I do! What kind of lawyer would I be if I didn't?!
+
+Phoenix:<br/>
+Now, now! Don't get upset! But why don't you humor me with a little review...?
+
+Athena:<br/>
+You got it! Basically, we examine a witness's {{Color|#E16935|testimony}}... and compare it against the {{Color|#E16935|Court Record}}, searching carefully for any {{Color|#E16935|inconsistencies}}. This {{Color|olive|green text}} represents a witness's testimony. Touch the right arrow to advance to the next statement of the testimony. Touch the left arrow to go back to the previous statement. Pay close attention to the testimony, and when you've found an inconsistency... touch "{{Color|#E16935|Present}}" (R) to open the Court Record! The Court Record contains information on all the evidence we have at our disposal. You can use it to look for facts that conflict with what the witness has said. When you find something, "{{Color|#E16935|Present}}" (X) that evidence to refute the witness's statement!
+
+Phoenix:<br/>
+What if nothing conflicts with the witness's testimony?
+
+Athena:<br/>
+Well, that's when you "{{Color|#E16935|Press}}" (L) the witness for more information. Find any {{Color|#E16935|inconsistencies}} or {{Color|#E16935|lies}} in the testimony and reveal them to the court. That's what {{Color|#E16935|cross-examination}} is all about!
+
+Phoenix:<br/>
+Looks like you remember it just as I taught it. {{Color|#0070C0|(And, thanks to you, I remember it now, too!)}}
+
+''Leads to:''<br/>
+"Your Honor, I'm ready to cross-examine the witness now!"
+}}
+{{Boxes end}}
+
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = No, thanks
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br/>
+(I can't ask my subordinate for help on how to cross-examine! I'll just have to wing it. I hope it's like riding a bicycle...)
+
+''Leads to:''<br/>
+"Your Honor, I'm ready to cross-examine the witness now!"
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+Your Honor, I'm ready to cross-examine the witness now!
+
+-----
+
+<center><span style="color:red">Cross-Examination</span></center>
+
+<center><span style="color:#E16935">-- When the Bomb Went Off --</span></center>
+
+Tonate:<br>
+<span style="color:green">THE BOMB WAS ORIGINALLY DISARMED BY ME, THEN TRANSPORTED HERE AS EVIDENCE.</span><br>
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br/>
+[[File:AA5 Holdit.png|260px]]
+
+Phoenix:<br/>
+You say that you disarmed the bomb... but are you sure it was really disarmed?
+
+Tonate:<br/>
+{{Color|olive|ABSOLUTELY. I CAN DISARM ANYTHING. IN A FLASH.}}
+
+Phoenix:<br/>
+That looks more like "dismantle" than "disarm" to me...
+
+Tonate:<br/>
+Oh. Pardon me.
+
+Payne:<br/>
+Heh heh heh. If you must know, Mr. Wright, according to the court's own records... the fact that the bomb had indeed been disarmed was officially confirmed.
+
+Phoenix:<br/>
+{{Color|#0070C0|(Hmm... I guess I can rule out the possibility that he forgot to disarm it...)}} Could you talk about the bomb in a little more detail for the court, Mr. Tonate?
+
+Tonate:<br/>
+{{Color|olive|CERTAINLY.}}
+}}
+{{Boxes end}}
+
+Tonate:<br>
+<span style="color:green">BOMB NAME: HH-3000 OPERATED BY TIMER OR WITH A REMOTE</span>
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br/>
+[[File:AA5 Holdit.png|260px]]
+
+Phoenix:<br/>
+What was the approximate size and weight of the bomb?
+
+Tonate:<br/>
+{{Color|olive|DIMENSIONS: 9.5" H x 9" W x 10" D WEIGHT: 12 LBS}}
+
+Athena:<br/>
+I bet if I dropped that thing on your foot, you'd be hoppin'!
+
+Phoenix:<br/>
+If you dropped that thing anywhere, I'd be "hopping" for the nearest exit!
+
+Judge:<br/>
+So, Mr. Tonate, you were keeping an eye on the bomb? Where were you watching from?
+}}
+{{Boxes end}}
+
+Tonate:<br>
+<span style="color:green">I WAS WATCHING FROM THE GALLERY WHEN I SUDDENLY BECAME ALARMED.</span><br>
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br/>
+[[File:AA5 Holdit.png|260px]]
+
+Phoenix:<br/>
+Why were you in the gallery?
+
+Tonate:<br/>
+{{Color|olive|I WAS ON STANDBY DURING THE TRIAL, BUT I WANTED TO KEEP WATCH JUST IN CASE. EVEN WHEN A BOMB HAS BEEN DISARMED, YOU CAN NEVER BE TOO CAREFUL. EXPLOSIVE DEVICES ARE VERY DANGEROUS THINGS.}}
+
+Judge:<br/>
+Ah, how admirably responsible of you. A model to be emulated. Now, then. What did you witness from the gallery?
+}}
+{{Boxes end}}
+
+Tonate:<br>
+<span style="color:green">I SAW THAT THE BOMB'S TIMER WAS COUNTING DOWN.</span><br>
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br/>
+[[File:AA5 Holdit.png|260px]]
+
+Phoenix:<br/>
+You saw it counting clearly, with your own eyes? I'd hardly think a timer as small as the one on this bomb could be seen from the gallery.
+
+Tonate:<br/>
+{{Color|olive|THESE GOGGLES HELP ME SEE VERY SMALL THINGS CLEARLY FROM VERY FAR AWAY. I CAN EVEN SEE WHAT YOU HAD FOR BREAKFAST BY LOOKING AT YOUR TIE.}}
+
+Phoenix:<br/>
+{{Color|#0070C0|(Why do I suddenly feel like a bug under a magnifying glass?)}}
+
+Athena:<br/>
+Hmm... I guess it's possible he saw the timer if he was wearing those goggles.
+
+Phoenix:<br/>
+I'm not so sure. There's something that just doesn't sit right with me...
+
+Athena:<br/>
+Hm? You mean there's something wrong with this part of the testimony?
+
+Phoenix:<br/>
+{{Color|#0070C0|(The bomb was completely hidden inside the stuffed animal. So well concealed, in fact, that it didn't even look like a bomb at all!)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present HH-3000 Bomb
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br/>
+[[File:PWAADD Objection!.png|260px]]
+
+''Leads to:''<br/>
+"So you could see the bomb's timer counting down, is that right?"
+}}
+{{Boxes end}}
+
+Athena:<br>
+So you're trying to find testimony that conflicts with the evidence, right?
+
+Phoenix:<br>
+That's right. So the first step is listening carefully to Mr. Tonate's testimony. Then, it's a matter of taking a look at any evidence that seems relevant.
+
+Athena:<br>
+Remember that you can touch "<span style="color:#E16935">Present</span>" (R) to check the evidence in the Court Record! If you find evidence that conflicts with the testimony, "<span style="color:#E16935">Present</span>" (X) it! Let's see... This testimony is about when the bomb went off... So the state of the bomb at that time must be pretty important!
+
+Phoenix:<br>
+<span style="color:#0070C0">(Hmm... A bomb that didn't look like a bomb because it was inside a stuffed animal...)</span>
+
+-----
+
+Phoenix:<br>
+So you could see the bomb's timer counting down, is that right?
+
+Tonate:<br>
+<span style="color:olive">OF COURSE. I CLEARLY SAW IT COUNTING DOWN TO ZERO.</span>
+
+Phoenix:<br>
+And I say... that you are CLEARLY lying!
+
+Tonate:<br>
+<span style="color:olive">WHAT ARE YOU TALKING ABOUT?</span>
+
+Phoenix:<br>
+There is no way you could have seen the bomb's timer. After all, the bomb was concealed inside a stuffed animal.
+
+Tonate:<br>
+!
+
+Phoenix:<br>
+Mr. Tonate! How can you claim to know the bomb was about to go off... when you couldn't even see the timer?!
+
+Tonate:<br>
+<span style="color:olive">WELL... I... I...</span>
+
+Athena:<br>
+Ooh! That was great, Mr. Wright! You found a contradiction right off the bat!
+
+Phoenix:<br>
+Aw, it was nothing. <span style="color:#0070C0">(Nothing short of amazing, that is! All right, I'm starting to feel like I'm in the zone here. I can do this!)</span>
+
+Judge:<br>
+Very impressive, Mr. Wright. I see the great "Turnabout Terror" is back! Ah, this brings back memories...! Now those days were the stuff of legends! Oh, how you would tear through trials with wild accusations and unabashed bluffing!
+
+Phoenix:<br>
+Uh... that actually doesn't sound like such a flattering legend, Your Honor...
+
+Judge:<br>
+Witness! How do you explain the contradiction in your testimony?
+
+Tonate:<br>
+<span style="color:olive">WELL, LET ME SEE... I... UH... OH, YES! YES, OF COURSE! I REMEMBER NOW! THE SOUND! I KNEW BECAUSE OF THE SOUND! WHEN THE TIMER OF THIS TYPE OF BOMB IS SWITCHED ON, IT MAKES A BEEPING SOUND. BEEP... BEEP... BEEP... IT IS THE SOUND OF THE COUNTDOWN.</span>
+
+Judge:<br>
+I suppose it would be possible to notice that, even with the bomb inside the stuffed animal.
+
+Tonate:<br>
+<span style="color:olive">I SIMPLY MADE A MISTAKE. MY BAD.</span>
+
+Phoenix:<br>
+What? No way! <span style="color:#0070C0">(Why am I not surprised...?)</span>
+
+Payne:<br>
+The prosecution believes it's time to hear from the defendant herself, Your Honor.
+
+Judge:<br>
+Very well. Please show the defendant to the witness stand.
+
+-----
+
+Woods:<br>
+............ I... I don't really remember much... about when the bomb went off... I... think it's probably... the shock of it all...
+
+Payne:<br>
+Hmph! What a convenient excuse!
+
+Athena:<br>
+Mr. Wright... Can I go and give that prosecutor a smack?!
+
+Phoenix:<br>
+Wh-What?! Of course not! Do we have to review Courtroom Manners 101 again?!
+
+Athena:<br>
+But this is so painful for Junie! She's so scared... so very scared!
+
+Phoenix:<br>
+<span style="color:#0070C0">(Looks like Athena's picking something up with her heightened sense of hearing... And it sounds like this time, it's the pain in Ms. Woods's voice.)</span>
+
+Payne:<br>
+If you would, Ms. Woods, please testify to this court about when the bomb went off.
+
+-----
+
+<center><span style="color:blue">Witness Testimony</span></center>
+
+<center><span style="color:#E16935">-- When the Bomb Went Off --</span></center>
+
+Woods:<br>
+Well, that day... *cough* I was watching from the gallery... *cough, cough* The bomb went off... *cough* *cough* And rubble started falling... It fell on top of me... *cough, cough*
+
+Athena:<br>
+Junie looks like she's in pain, being forced to recall the bombing like this... Why can't the prosecution see that she can't even get her words out?!
+
+Phoenix:<br>
+<span style="color:#0070C0">(This isn't working... Hey, wait a minute! If she can't tell us what she wants to say, there's only one thing to do! Yes, now's the perfect time to use Athena's power! Athena has a unique ability, you see. With her special sense of hearing, she can discover a witness's true feelings. In essence, she can discern <span style="color:#E16935">emotions</span> from the tone of a person's voice. At a time like this, all I can do is leave it to Athena and her special ability.)</span> Athena, I need you to do something for me. I want you to use the analytical psychology you studied... and listen to Ms. Woods's <span style="color:#E16935">TRUE testimony</span>.
+
+Athena:<br>
+...Okay, Mr. Wright! I'll give it a try!
+
+Phoenix:<br>
+So your holographic thingamabob can show us <span style="color:#E16935">how Ms. Woods is feeling</span>, right?
+
+-----
+
+Athena:<br>
+In a nutshell, yes. The <span style="color:#E16935">emotions</span> and <span style="color:#E16935">images</span> that I picked up on just now while listening to her testimony... I can enter them into my computer and use its Mood Matrix program to analyze them. These <span style="color:#E16935">mood markers</span> here reflect fluctuations in Junie's emotions. When she feels happy or is enjoying the memory, the "<span style="color:green">Happy</span>" marker will light up. When she feels angry or frustrated, the "<span style="color:red">Angry</span>" marker will react. When she feels sadness or is frightened by a memory, the "<span style="color:#0070C0">Sad</span>" marker will blink. And when she feels surprised or confused, the "<span style="color:olive">Surprised</span>" marker will let us know.
+
+Phoenix:<br>
+So, basically, with your special ability and that computer's Mood Matrix program... you can let me know the emotions Ms. Woods is feeling during her testimony. Is that how it works?
+
+Athena:<br>
+You've got it!
+
+Phoenix:<br>
+<span style="color:#0070C0">Okay! It's time to listen to Ms. Woods's <span style="color:#E16935">true testimony</span>!)</span>
+
+<center>'''NOISE LEVEL'''<br>'''100%'''</center>
+
+-----
+
+Woods:<br>
+<span style="color:green">Well, that day... *cough*</span>
+
+Woods:<br>
+<span style="color:green">I was watching from the gallery... *cough, cough*</span>
+
+Woods:<br>
+<span style="color:green">The bomb went off... *cough*</span>
+
+Woods:<br>
+<span style="color:green">*cough* And rubble started falling...</span>
+
+Woods:<br>
+<span style="color:green">It fell on top of me... *cough, cough*</span>
+
+Athena:<br>
+I think I have a good grasp on Junie's emotional state now.
+
+Phoenix:<br>
+<span style="color:#0070C0">(This power of Athena's is incredible...)</span>
+
+Athena:<br>
+And I'm seeing an <span style="color:#E16935">unexpected emotion</span> that's inconsistent with her testimony!
+
+Phoenix:<br>
+What?! Already?!
+
+Athena:<br>
+Look at this! When she says, "It fell on top of me," the "<span style="color:#E16935">Happy</span>" marker is reacting!
+
+Phoenix:<br>
+Well, look at that. That IS odd!
+
+Athena:<br>
+There must be a reason for this contradictory emotion! We just need to do some digging! When you find an unexpected emotion... touch "<span style="color:#E16935">Pinpoint</span>" (L)... and then select the unexpected emotion or reaction from the four mood markers.
+
+Woods:<br>
+<span style="color:green">It fell on top of me... *cough, cough*</span>
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Pinpoint Happiness
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br/>
+[[File:PWAADD Got it!.png|260px]]
+
+''Leads to:''<br/>
+"Ms. Woods!"
+}}
+{{Boxes end}}
+
+-----
+
+Phoenix:<br>
+Ms. Woods! As the rubble was falling, was there something that made you feel happy?
+
+Woods:<br>
+What?! *cough*
+
+Phoenix:<br>
+Take your time and see if you can remember what happened.
+
+Woods:<br>
+Um... Let's see... Just as I was about to escape the courtroom... rubble started falling! I thought I was done for...! And then... Oh, I remember! Just then... Apollo came and rescued me!
+
+Phoenix:<br>
+<span style="color:#0070C0">(So that's when Apollo got hurt...)</span> It looks like we were able to make Ms. Woods recall something after all.
+
+Athena:<br>
+I'll just input this new information and make an update. Now, let's continue with Junie's true testimony!
+
+Phoenix:<br>
+So when I find an unexpected emotion, I should touch "<span style="color:#E16935">Pinpoint</span>" (L), right?
+
+Athena:<br>
+That's right! And then you select the unexpected emotion from the mood markers. If we can find the reason for the discord in her voice... Then we should be able to draw new testimony out!
+
+-----
+
+Woods:<br>
+<span style="color:green">I tried to run, but I was too slow.</span>
+
+Woods:<br>
+<span style="color:green">Before I could get away, the bomb went off.</span>
+
+Woods:<br>
+<span style="color:green">I was so startled I tripped! Then rubble started falling on me.</span>
+
+Woods:<br>
+<span style="color:green">I thought I was done for...</span>
+
+Woods:<br>
+<span style="color:green">But then Apollo came and rescued me!</span>
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Pinpoint Sadness
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br/>
+[[File:PWAADD Got it!.png|260px]]
+
+''Leads to:''<br/>
+"You were happy when Mr. Justice rescued you, weren't you?"
+}}
+{{Boxes end}}
+
+Athena:<br>
+I can sense some discord in Junie's voice when I listen to her testimony. There must be an unexpected emotion here somewhere! When you find an unexpected emotion... touch "<span style="color:#E16935">Pinpoint</span>" (L)... and then select the unexpected emotion from the four mood markers.
+
+-----
+
+Phoenix:<br>
+You were happy when Mr. Justice rescued you, weren't you?
+
+Woods:<br>
+Yes... I was happy and relieved.
+
+Phoenix:<br>
+But was there also something you felt sad about at the same time?
+
+Woods:<br>
+Sad?
+
+Phoenix:<br>
+The reason I ask is... when you were describing how you were rescued, we sense a little sadness, too.
+
+Woods:<br>
+......Oh! I think it was probably because of Bum Rap Rhiny.
+
+Phoenix:<br>
+Bum Rap Rhiny? <span style="color:#0070C0">(Well, what do you know? Something new!)</span>
+
+Woods:<br>
+That's right. I... I brought my stuffed animal, Bum Rap Rhiny, to watch the trial with me. Bum Rap Rhiny and Phony Phanty are brothers.
+
+Phoenix:<br>
+<span style="color:#0070C0">(Don't tell me those things are part of some kind of "collectible" craze...)</span>
+
+Woods:<br>
+I had Bum Rap Rhiny with me while I was watching the trial... But it wasn't until Apollo saved me that I realized I'd lost him as I was running away... My poor Rhiny! A victim of that terrible bomb!
+
+Athena:<br>
+Mr. Wright! I don't sense any discord in Junie's voice anymore! I think we managed to draw out all of her testimony!
+
+Woods:<br>
+Oh, I know! You can see what he looks like in this poster! This little guy is Bum Rap Rhiny.
+
+Phoenix:<br>
+<span style="color:#0070C0">(Say, that tail looks mighty familiar... Aha! It's all starting to make sense now!)</span> Your Honor! The defendant has just made a very important new statement! I assert that the existence of this "Bump Rap Rhiny" negates the prosecution's evidence!
+
+Judge:<br>
+Wh-What's this?!
+
+Phoenix:<br>
+<span style="color:#0070C0">(Well, it might've taken a little longer than ten minutes... but it looks like I'm taking you out after all, Payne.)</span>
+
+Judge:<br>
+I'm afraid I don't follow, Mr. Wright. Perhaps you could clarify your assertion for us. <span style="color:green">Which of the prosecution's pieces of evidence does the existence of Bum Rap Rhiny negate?</span>
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Phony Phanty Tail
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br/>
+[[File:PWAADD Take that!.png|260px]]
+
+''Leads to:''<br/>
+"Ms. Woods, I know this trial has been very hard for you."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present anywhere else
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br/>
+[[File:PWAADD Take that!.png|260px]]
+
+Phoenix:<br>
+Your Honor! Please have a look at this evidence!
+
+Judge:<br/>
+I'm having a look, but I fail to understand what I'm supposed to be seeing.
+
+Payne:<br/>
+The defendant's testimony negates the prosecution's claims about this evidence! ...Um, doesn't it?
+
+Judge:<br/>
+What are you asking me for?! If your next question is "Am I going to get a penalty?" the answer is "Yes."
+
+Phoenix:<br/>
+{{Color|#0070C0|(Urk... But I actually wasn't going to ask that question... Guess I'd better rethink this.)}}
+
+''Leads back to:''<br/>
+"I'm afraid I don't follow, Mr. Wright. Perhaps you could clarify your assertion for us."
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+Ms. Woods, I know this trial has been very hard for you. But you can relax now. You are, without a doubt, innocent.
+
+Judge:<br>
+Mr. Wright! What wild assertion are you making now?!
+
+Phoenix:<br>
+My "wild assertion" is simply this: the two stuffed animals were mixed up. The tail the defendant's fingerprints were found on wasn't that of Phony Phanty. It was the tail of her gallery companion, Bum Rap Rhiny!
+
+Payne:<br>
+WHAAAAAAAAAAAT?!
+
+Athena:<br>
+You did it! You did it, Mr. Wright! You turned it right around!
+
+Phoenix:<br>
+It's too early to celebrate, Athena. We still have a long road of refuting ahead of us!
+
+Athena:<br>
+Oh. *ahem* Right, Mr. Wright. But I just know we'll win this thing for Junie! We'll crush anyone who even doubts her innocence!
+
+Phoenix:<br>
+Let's get Ms. Woods that not guilty verdict together, you and me! <span style="color:#0070C0">(And reclaim the legendary title of "Ace Attorney"!)</span>
+
+-----
+
+-----
+
+-----
+
+{{NavBox
+|bgcolor = black
+|fgcolor = wheat
+|name    = Presenting wrong evidence during testimony
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br/>
+[[File:PWAADD Objection!.png|260px]]
+
+Judge:<br/>
+...... Do you have something you wish to say about this piece of evidence, Mr. Wright?
+
+Phoenix:<br/>
+Well, it clearly contradicts the statement... er, doesn't it?
+
+Judge:<br/>
+I'm afraid I don't see any particular contradictions.
+
+Phoenix:<br/>
+{{Color|#0070C0|(Whoops! I got it wrong.)}}
+
+Judge:<br>
+That's a penalty for you!
+
+Phoenix:<br/>
+...Urk!
+
+Athena:<br/>
+I think you'd better start over from scratch, Mr. Wright. I just get the feeling that's the wrong evidence AND the wrong statement.
+
+Phoenix:<br/>
+Maybe you're right. I think the {{Color|#E16935|last statement}} is the one we'd better concentrate on.
+
+Athena:<br/>
+And I think the {{Color|#E16935|Stuffed Animal Bomb}} is the evidence we need to look at!
+
+Phoenix:<br/>
+{{Color|#0070C0|(Okay. The last statement and the Stuffed Animal Bomb, huh?)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = black
+|fgcolor = wheat
+|name    = Presenting wrong evidence in correct statement during testimony
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br/>
+[[File:PWAADD Objection!.png|260px]]
+
+Phoenix:<br/>
+The witness's statement clearly contradicts this piece of evidence, Your Honor!
+
+Judge:<br/>
+...... And what exactly about the testimony is inconsistent with that?
+
+Phoenix:<br/>
+............ I apologize, Your Honor. May I please try again?
+
+Judge:<br>
+Oh, by all means! But I'm afraid I will have to penalize you first, Mr. Wright.
+
+Phoenix:<br/>
+Ouch. {{Color|#0070C0|(Guess I should've seen that one coming.)}}
+
+Athena:<br/>
+But I agree there's definitely something off about this statement.
+
+Phoenix:<br/>
+Hmm. Wonder if I presented the wrong {{Color|#E16935|piece of evidence}}?
+
+Athena:<br/>
+I bet that's it! Why don't you take another look through the Court Record? There must be something in there that contradicts the statement: "I saw that the bomb's timer was counting down."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = black
+|fgcolor = wheat
+|name    = Presenting correct evidence in wrong statement during testimony
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br/>
+[[File:PWAADD Objection!.png|260px]]
+
+Phoenix:<br/>
+There's something odd about the witness's statement! And this is the evidence that proves it!
+
+Judge:<br/>
+...... I'm sorry, Mr. Wright... but the only thing I find "odd" here is your objection.
+
+Phoenix:<br/>
+{{Color|#0070C0|(That didn't go so well...)}}
+
+Athena:<br/>
+I just don't understand it. I was sure that the correct evidence to present was this Stuffed Animal Bomb.
+
+Phoenix:<br/>
+Hmm. I guess I presented it at the wrong {{Color|#E16935|statement}}.
+
+Athena:<br/>
+I bet that's it! Why don't we take a good look at the other statements? There must be a statement in the testimony that contradicts the Stuffed Animal Bomb!
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = black
+|fgcolor = wheat
+|name    = Pinpointing wrong emotion during mood matrix
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br/>
+[[File:PWAADD Got it!.png|260px]]
+
+Phoenix:<br/>
+Ms. Woods, you probably aren't aware of this yourself... but there is a contradiction between your testimony and your emotions.
+
+Woods:<br/>
+Huh? What do you mean by that?
+
+Phoenix:<br/>
+When we view your emotions alongside your testimony, we find the unexpected emotion-- {{Color|#0070C0|(Wait a minute... there really isn't anything strange here.)}}
+
+Athena:<br/>
+I don't know, but I think maybe we made a mistake, Mr. Wright...
+
+Phoenix:<br/>
+......I think maybe you're right.
+
+Athena:<br/>
+Let's take another look! There must be an unexpected emotion here somewhere!
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = black
+|fgcolor = wheat
+|name    = Too many penalties (Ted Tonate)
+}}
+
+{{NavBox row
+|
+|
+Judge:<br/>
+That's enough! I see no need to further prolong this cross-examination.
+
+Phoenix:<br/>
+{{Color|#0070C0|(But I still have so much more to get out of him!)}}
+
+Judge:<br/>
+I declare this cross-examination over!
+
+<center>'''GAME OVER'''<br>'''Try again from where the trial ended?'''</center>
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = black
+|fgcolor = wheat
+|name    = Too many penalties (Juniper Woods)
+}}
+
+{{NavBox row
+|
+|
+Judge:<br/>
+That's enough! I see no need to hear further argument in this case.
+
+Phoenix:<br/>
+{{Color|#0070C0|(B-But... Your Honor...!)}}
+
+Judge:<br/>
+This concludes the trial of Ms. Juniper Woods!
+
+<center>'''GAME OVER'''<br>'''Try again from where the trial ended?'''</center>
+}}
+{{Boxes end}}
+[[Category:Transcripts]]
+[[Category:Phoenix Wright: Ace Attorney - Dual Destinies]]

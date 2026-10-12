@@ -1,0 +1,17 @@
+{{EvidenceInfo
+|name        = Candelabra
+|image       = <gallery>
+                Candelabra (1).png|Normal
+                Candelabra 2 HD.png|No candles
+                Candelabra (2).png|Luminol
+                </gallery>
+|description = A candelabra from the [[hold]] bearing the fingerprints of [[Dumas Gloomsbury|Gloomsbury]]'s left hand, which is his dominant hand. <br> ↳ A candelabra from the hold bearing the fingerprints of Gloomsbury's dominant left hand. Traces of blood were found on it. <br> ↳ A candelabra from the hold bearing the fingerprints of Gloomsbury's dominant left hand. Stained with [[Lift Bloodstain|the same blood found on the lift]].
+|obtained    = Retrieved from the [[hold]].
+|episode     = ''[[Turnabout Time Traveler]]''
+}}
+A '''candelabra''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Turnabout Time Traveler|the murder]] of [[Dumas Gloomsbury]]. It was used by [[Dumas Gloomsbury]] to stab [[Sorin Sprocket]] after the wedding reception of Sprocket and [[Ellen Wyatt]] in the [[Flying Chapel]]. It was later found in the Chapel's [[hold]], where the use of [[luminol]] detected traces of Sprocket's blood on it.
+
+{{Stub}}
+{{EvidenceNavBoxSoJ}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Spirit of Justice]]

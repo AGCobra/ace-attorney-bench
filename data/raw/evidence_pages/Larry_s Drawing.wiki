@@ -1,0 +1,21 @@
+:''This article is about a piece of evidence in ''[[Turnabout Time Traveler]]''. For the similarly-named evidence in ''[[Bridge to the Turnabout]]'', see [[Larry's Sketch]]. For the similarly-named evidence in ''[[Turnabout Legacy]]'', see [[Larry's Sketches]].''
+''
+{{EvidenceInfo
+|name        = Larry's drawing
+|image       = Larry's Drawing.png
+|description = A drawing [[Larry Butz|Larry]] made from inside a cabin. It shows a pterodactyl flying outside the window. <br> ↳ A drawing Larry made. He probably mistook something for what he claims is a pterodactyl in this picture.
+|episode     = ''[[Turnabout Time Traveler]]''
+}}
+A '''drawing by [[Larry Butz]]''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Turnabout Time Traveler|the murder]] of [[Dumas Gloomsbury]]. It depicts something he believed was a pterodactyl flying outside the [[Flying Chapel]].
+
+In reality, it was a piece of a broken map sign which was hurled around during the raging storm outside. The shape of the piece and the map portion printed on it bore some resemblance to a pterodactyl. Since the piece was recovered and taped onto the map sign the following morning, Phoenix was able to prove that the Flying Chapel was docked during the night of the murder which would explain how [[Sorin Sprocket]] was able to shimmy across the exterior to get to the balcony without getting killed by the turbines along the path, since they're off when stationary.
+
+==Contents==
+<gallery>
+Pterodactyl.png
+</gallery>
+
+{{Stub}}
+{{EvidenceNavBoxSoJ}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Spirit of Justice]]

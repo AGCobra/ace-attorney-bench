@@ -1,0 +1,23 @@
+:''This article is about the piece of evidence in ''[[Turnabout Sisters]]''. For other evidence with the same name, see [[Floor Plans (disambiguation)]].''
+{{EvidenceInfo
+|name        = Floor plans
+|image       = Generic Photo.png
+|description = The murder scene, the [[Fey & Co. Law Offices]]. Click [[Media:Floormapmiaofficelightenedup.png|here]] for details.
+|type        = Maps
+|obtained    = Submitted as evidence during the trial.
+|episode     = ''[[Turnabout Sisters]]''
+}}
+'''Floor plans''' for [[Mia Fey]]'s [[Fey & Co. Law Offices|office]] were used as evidence in court when [[Phoenix Wright]] was put on trial for [[Turnabout Sisters|her murder]].
+
+==Role in Mia Fey murder trial==
+:''Main article: [[Turnabout Sisters]]''
+During the first trial, [[Dick Gumshoe]] presented the floor plans to explain the state of the crime scene at the time of the murder. Wright then added it to the [[court record]]. Later, Wright was able to use the floor plans during his trial to prove that [[Redd White]] would have been unable to identify the [[Glass Shards|broken remains]] of a glass light stand without being present at the [[crime scene]].
+
+==Contents==
+<gallery>
+Floormapmiaofficelightenedup.png
+</gallery>
+
+{{EvidenceNavBoxPW}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney]]

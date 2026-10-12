@@ -1,0 +1,66 @@
+[
+ {
+  "file": "Deadprofessor.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Deadprofessor-633da69d.png",
+  "size": "4240x2560",
+  "tiles": [
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Deadprofessor-633da69d/r1c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Deadprofessor-633da69d/r1c2.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Deadprofessor-633da69d/r1c3.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Deadprofessor-633da69d/r1c4.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Deadprofessor-633da69d/r1c5.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Deadprofessor-633da69d/r2c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Deadprofessor-633da69d/r2c2.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Deadprofessor-633da69d/r2c3.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Deadprofessor-633da69d/r2c4.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Deadprofessor-633da69d/r2c5.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Deadprofessor-633da69d/r3c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Deadprofessor-633da69d/r3c2.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Deadprofessor-633da69d/r3c3.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Deadprofessor-633da69d/r3c4.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Deadprofessor-633da69d/r3c5.png"
+  ],
+  "role": [
+   "evidence detail (what the Check screen shows)"
+  ],
+  "court_record_item": [
+   "Study Photo"
+  ],
+  "game": [
+   "Spirit of Justice"
+  ],
+  "candidates": []
+ },
+ {
+  "file": "Canceled.png",
+  "path": "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/Canceled-8e1345b3.png",
+  "size": "4240x2560",
+  "tiles": [
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Canceled-8e1345b3/r1c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Canceled-8e1345b3/r1c2.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Canceled-8e1345b3/r1c3.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Canceled-8e1345b3/r1c4.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Canceled-8e1345b3/r1c5.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Canceled-8e1345b3/r2c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Canceled-8e1345b3/r2c2.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Canceled-8e1345b3/r2c3.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Canceled-8e1345b3/r2c4.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Canceled-8e1345b3/r2c5.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Canceled-8e1345b3/r3c1.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Canceled-8e1345b3/r3c2.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Canceled-8e1345b3/r3c3.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Canceled-8e1345b3/r3c4.png",
+   "/Users/agcobra/Documents/Code/Ace Attorney Bench/data/images/tiles/Canceled-8e1345b3/r3c5.png"
+  ],
+  "role": [
+   "evidence detail (what the Check screen shows)"
+  ],
+  "court_record_item": [
+   "Thirteen-Year-Old Poster"
+  ],
+  "game": [
+   "Spirit of Justice"
+  ],
+  "candidates": []
+ }
+]

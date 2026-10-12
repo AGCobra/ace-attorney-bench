@@ -1,0 +1,27 @@
+{{EvidenceInfo
+|name        = Meraktis's autopsy report
+|image       = AJ Autopsy Report.png
+|description = Time of death: June 14, after 10 PM. Cause of death: Single bullet to the right temple.
+|type        = Reports
+|obtained    = Received from [[Ema Skye]].
+|episode     = ''[[Turnabout Corner]]''
+}}
+'''[[Pal Meraktis]]'s [[autopsy report]]''' was a piece of evidence in [[Apollo Justice]]'s [[investigation]] into [[Turnabout Corner|Meraktis' murder]].
+
+== Pal Meraktis's murder ==
+''Main article: [[Turnabout Corner]]''
+
+The autopsy report was given to Apollo Justice by [[Ema Skye]]. It would later be used to discredit the initial testimony of Wesley Stickler, as Stickler claimed that Meraktis had been shot square in the forehead while the autopsy report showed that the victim died of a gunshot wound to the right temple.
+
+==Contents==
+{{Quote||
+* Victim's Name <br> Pal Meraktis (Age: 46), Male
+* Estimated Time of Death <br> June 14 <br> Between 10:15 PM and 10:45 PM.
+* Cause of Death <br> Damage to brain resulting from bullet wound.
+* Points of Interest <br> Entry point: right temple.}}
+
+{{Stub}}
+{{EvidenceNavBoxAJ}}
+[[Category:Evidence]]
+[[Category:Autopsy reports]]
+[[Category:Apollo Justice: Ace Attorney]]

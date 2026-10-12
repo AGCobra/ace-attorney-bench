@@ -1,0 +1,23 @@
+:''This article is about the piece of evidence in ''[[Turnabout for Tomorrow]]''. For similarly-named evidence, see [[Video Tape (disambiguation)]].''
+{{EvidenceInfo
+|name        = Seven-year-old video
+|image       = Seven-Year-Old Video.png
+|description = Video showing the corridor to [[Robotics lab|the crime scene]]. [[Simon Blackquill|Blackquill]] was the only one to pass through [[UR-1 Incident|at the time of the crime]].
+|episode     = ''[[Turnabout for Tomorrow]]''
+}}
+A '''seven-year-old video''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Turnabout for Tomorrow|the murders]] of [[Clay Terran]] and [[Metis Cykes]].
+
+== Role in UR-1 Retrial ==
+{{Main article|Turnabout for Tomorrow|UR-1 Incident}}
+During UR-1, this was one of the decisive evidence against the defendant, [[Simon Blackquill]]. Later, the prosecutor for the retrial, [[Miles Edgeworth]], gave this to Wright during the investigation. Later, the court rewind it to 2pm to prove that there was a 3rd person at the crime scene photo
+
+==Contents==
+<gallery widths="185">
+Simon Case.png
+Phantom escaping.png
+</gallery>
+
+{{Stub}}
+{{EvidenceNavBoxDD}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Dual Destinies]]

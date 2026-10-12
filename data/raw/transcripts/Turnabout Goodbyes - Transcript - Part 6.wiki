@@ -1,0 +1,4181 @@
+{{Case Tab|Turnabout Goodbyes}}
+[[File:Case4art.png|thumb|200px|center]]
+
+{{Transcript Tab6|Turnabout Goodbyes}}
+
+<center>{{Color|green|December 28, 9:51 AM<br>District Court<br>Defendant Lobby No. 2}}</center>
+
+
+Phoenix:<br>
+{{Color|#0070C0|(This is it... judgment day. Today, things are gong to get settled at last... a lot of things.)}} Waaaaaaaargh! Wh-what's the big idea!?
+
+Maya:<br>
+S-s-sorry, Nick! I only touched your shoulder! I guess the "shock" hasn't worn off from my run-in with the stun gun yesterday. Anyhow, today's the last day of the trial! Good luck, Nick!
+
+Phoenix:<br>
+Yeah... thanks, Maya.
+
+Edgeworth:<br>
+...
+
+Phoenix:<br>
+{{Color|#0070C0|(Edgeworth is looking glum as always. I hope von Karma doesn't push him too hard.)}}
+
+Edgeworth:<br>
+... Whooooooooaa! Wh-wh-what are you doing!?
+
+Maya:<br>
+Sorry! I'm sorry! I just thought I'd ch-cheer you up with a pat on the back...
+
+Phoenix:<br>
+Maya... Maybe you should go outside and discharge?
+
+Maya:<br>
+Right. Good idea.
+
+Phoenix:<br>
+{{Color|#0070C0|(Try not to electrocute anyone on your way out...)}}
+
+Woooooooooyaaah, pal!
+
+Gumshoe:<br>
+What's gotten into that girl?
+
+Phoenix:<br>
+Detective Gumshoe!
+
+Gumshoe:<br>
+Morning! Mr. Edgeworth?
+
+Edgeworth:<br>
+Uh... good morning.
+
+Phoenix:<br>
+How did it go, Detective?
+
+Gumshoe:<br>
+Have no fear! As promised, I've captured our runaway caretaker! I just brought him in. Took all night, pal.
+
+Phoenix:<br>
+Thanks, Detective Gumshoe. You must be tired.
+
+Gumshoe:<br>
+Actually, after that shock I got on the way in, I feel pretty good.
+
+Phoenix:<br>
+{{Color|#0070C0|(Yogi says he's forgotten his own name... But that has to be a lie! Why would he want revenge on Edgeworth if he couldn't remember his past!? He does remember... and I'm going to prove it!)}}
+
+-----
+
+<center>{{Color|green|December 28, 10:00 AM<br>District Court<br>Courtroom No. 3}}</center>
+
+
+Judge:<br>
+Court is now in session for the trial of Mr. Miles Edgeworth.
+
+Phoenix:<br>
+The defense is ready, Your Honor.
+
+Karma:<br>
+... The prosecution... is ready.
+
+Judge:<br>
+... U-uh... right, very well. We have reached the final day of our proceedings in this trial. I ask that the prosecution submit decisive evidence.
+
+Karma:<br>
+Understood.
+
+Judge:<br>
+...
+
+Phoenix:<br>
+{{Color|#0070C0|(C'mon! Don't be awed into silence by every little thing he says!)}}
+
+Judge:<br>
+Very well, Mr. von Karma, your opening statement.
+
+Karma:<br>
+Right. Thanks to Detective Gumshoe's efforts, the boat rental shop caretaker has been arrested. In yesterday's trial, the defense asserted that the caretaker was the murderer. However, the caretaker has yet to confirm this. I would like to ask the defense to cross-examine him as much as necessary.
+
+Judge:<br>
+Very well! Please bring the witness into the courtroom.
+
+-----
+
+Karma:<br>
+Ladies and gentlemen of the court... I believe you all remember our witness. He lives in the boat rental shop on the lake, from where he witnessed the incident. In addition, he has currently lost memory of his name and identity.
+
+Judge:<br>
+Witness! Why did you run away yesterday?
+
+Karma:<br>
+[[File:Objection.gif]]
+
+Karma:<br>
+The witness was not running away, as he will now testify.
+
+Judge:<br>
+I-I see. Very well, please begin your testimony.
+
+Uncle:<br>
+Zzz... mmph?
+
+-----
+
+<center>{{Color|blue|Witness Testimony}}</center>
+<center>{{Color|#E16935|-- Why I Left Court --}}</center>
+
+Uncle:<br>
+Er, I'm really sorry about just leaving yesterday like I did.<br>
+But, I wasn't running away or nothing.<br>
+I, uh, went to buy some food for Polly, see...<br>
+I figured I got nothing to do with this incident anyhow.<br>
+Er... I mean, I'd need one of those "motive" things, right? And I don't got one.<br>
+So, my testimony yesterday stands as is.
+
+-----
+
+Judge:<br>
+Hmm... Very well. Let's begin the cross-examination, shall we?
+
+Phoenix:<br>
+{{Color|#0070C0|(He has to know his name! Yanni Yogi! You're Yanni Yogi and I'm going to prove it!)}}
+
+-----
+
+<center>{{Color|red|Cross Examination}}</center>
+<center>{{Color|#E16935|-- Why I Left Court --}}</center>
+
+Uncle:<br>
+{{Color|green|Er, I'm really sorry about just leaving yesterday like I did.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Holdit.gif]]
+
+Phoenix:<br>
+I'd call what you did "running away," and not "just leaving." You heard Larry's testimony, and realized you were in danger!
+
+Karma:<br>
+[[File:Objection.gif]]
+
+Karma:<br>
+Now, Mr. Wright, there's no need to rush to conclusions. As I said, the witness was not "running away." Listen to the testimony.
+
+Phoenix:<br>
+{{Color|#0070C0|(He sure seems relaxed! In fact, they both do--von Karma and Yanni Yogi!)}}
+}}
+{{Boxes end}}
+
+Uncle:<br>
+{{Color|green|But, I wasn't running away or nothing.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Holdit.gif]]
+
+Phoenix:<br>
+Then why did you leave!?
+
+Karma:<br>
+[[File:Objection.gif]]
+
+Karma:<br>
+He's just about to say why! Is it so hard for you just quietly listen when someone is talking!?
+
+Phoenix:<br>
+{{Color|#0070C0|(If I sat quietly, Edgeworth would be guilty in three minutes!)}}
+}}
+{{Boxes end}}
+
+Uncle:<br>
+{{Color|green|I, uh, went to buy some food for Polly, see...}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Holdit.gif]]
+
+Phoenix:<br>
+Food...?
+
+Uncle:<br>
+Well, Polly is a bit of a gourmand, you see. She only eats these high-quality bird pellets from France. They only have them in the big pet shop downtown.
+
+Phoenix:<br>
+But you weren't arrested until this morning! Why didn't you go back to the caretaker's shack?
+
+Uncle:<br>
+Er... well... I kind of got lost, you see.
+
+Karma:<br>
+[[File:Objection.gif]]
+
+Karma:<br>
+The witness has trouble remembering things sometimes. When the police apprehended him, he was on his way back to the shack!
+
+Phoenix:<br>
+{{Color|#0070C0|(Yeah, right! Nice try von Karma! No one's going to believe that!)}}
+
+Judge:<br>
+Hmm... I see! So he was lost!
+
+Phoenix:<br>
+{{Color|#0070C0|(Please! Your Honor, come to your senses!)}}
+}}
+{{Boxes end}}
+
+Uncle:<br>
+{{Color|green|I figured I got nothing to do with this incident anyhow.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Holdit.gif]]
+
+Phoenix:<br>
+You've lost much of your memory, is that correct?
+
+Uncle:<br>
+Er... ayup, seems like it.
+
+Phoenix:<br>
+Then how could you know that you didn't have anything to do with this incident!
+
+Uncle:<br>
+Uh...
+
+Phoenix:<br>
+Or... Or maybe you're lying about not having your memory, hmm? You know exactly who you are!
+
+Karma:<br>
+[[File:Objection.gif]]
+
+Karma:<br>
+The witness has testified quite clearly that he has no memory of who he is. If you claim he's lying, then show the court {{Color|#E16935|proof}}!
+
+Phoenix:<br>
+{{Color|#0070C0|(Grr... How am I supposed to prove what's going on in that old codger's head? That's impossible!)}}
+
+Karma:<br>
+Hmph! I'm glad you've come to your senses, Mr. Wright. Very well, witness. Please continue.
+}}
+{{Boxes end}}
+
+Uncle:<br>
+{{Color|green|Er... I mean, I'd need one of those "motive" things, right? And I don't got one.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Holdit.gif]]
+
+Phoenix:<br>
+How can you say you had no motive? I say you do! You had a grudge against Edgeworth and the victim, Robert Hammond! That's why you took {{Color|#E16935|revenge}} on them! Right?
+
+Karma:<br>
+[[File:Objection.gif]]
+
+Karma:<br>
+Please don't make me repeat myself, Mr. Wright! This witness has no memory of anything beyond several years ago! He can't hold a grudge! It's impossible!
+
+Phoenix:<br>
+{{Color|#0070C0|(I have to prove he's lying about his memory... Otherwise, it's going to be the same thing over and over until the trial ends!)}}
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+{{Color|#0070C0|(First things first, I have to prove this man is who he is! Do that and the motive will prove itself!)}}
+
+-----
+
+''After pressing fourth and fifth statements:''
+ 
+Judge:<br>
+Might I say something, Mr. Wright?
+
+Phoenix:<br>
+Yes... Yes, Your Honor?
+
+Judge:<br>
+You've been saying the same thing now over and over. You've been calling the witness's memory of the past or lack thereof into question. But, does this really have anything to do with the current case?
+
+Phoenix:<br>
+Of course, Your Honor. The witness has said he has "nothing to do with this case" and "no motive"... Both of these statements are {{Color|#E16935|lies}}!
+ 
+Judge:<br>
+Order! Order! Mr. Wright! There is a serious problem with your claim! Or... are you saying... Are you saying you know who this witness is!?
+
+Phoenix:<br>
+Of course, Your Honor!
+
+Karma:<br>
+Ho hoh! Now, this is interesting. I would like to know myself! So, who is he?
+
+Phoenix:<br>
+{{Color|#0070C0|(Don't play dumb von Karma!)}}
+
+Judge:<br>
+Mr. Wright, please tell us this witness's name.
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Gregory Edgeworth
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+His name... is "Gregory Edgeworth"! ...
+
+Judge:<br>
+Er... Mr. Wright? All of us here remember what Gregory Edgeworth looked like. And he looked nothing like this, believe me.
+
+Phoenix:<br>
+{{Color|#0070C0|(Wow... that's pretty harsh, Your Honor...)}}
+
+Judge:<br>
+I'm going to have to penalize you for your wild claim! Now... let me ask you again.
+
+''Leads back to:''<br>
+"Mr. Wright, please tell us this witness's name."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Yanni Yogi
+}}
+
+{{NavBox row
+|
+|
+''Leads to:''<br>
+"His name is Yanni Yogi, a former court bailiff!"
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Robert Hammond
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+His name... is "Robert Hammond"!
+
+Judge:<br>
+... Mr. Wright. Robert Hammond is the name of {{Color|#E16935|the victim}} in this case.
+
+Phoenix:<br>
+Uh...
+
+Judge:<br>
+Generally, the victim in a murder case is no longer living.
+
+Phoenix:<br>
+That's true...
+
+Judge:<br>
+Please, try again.
+
+''Leads back to:''<br>
+"Mr. Wright, please tell us this witness's name."
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+His name is Yanni Yogi, a former court bailiff!
+ 
+Judge:<br>
+... Yogi...? That name seems familiar. ... Oh! Yanni Yogi! From the DL-6 Incident!
+
+Phoenix:<br>
+{{Color|#0070C0|(I thought the judge would have heard of it... it was such a famous case.)}}
+
+Judge:<br>
+But, what does this mean?
+
+Phoenix:<br>
+Your Honor! If this man is Mr. Yogi, then he has a clear motive!
+
+Karma:<br>
+[[File:Objection.gif]]
+
+Karma:<br>
+Tsk tsk tsk... Jumping to conclusions again, Mr. Wright! This man, this witness, is Yanni Yogi? Fascinating! However... How do you propose to prove this to the court?
+
+Phoenix:<br>
+...
+
+Karma:<br>
+This is a court of law, as you may recall. You need proof! And, allow me to repeat, once more, that the witness has lost his memory!
+
+Phoenix:<br>
+{{Color|#0070C0|(This is it... I have to do this now! If I can't prove he's {{Color|#E16935|Yogi}} right here, right now... Then I've got nowhere else to go!)}}
+
+Maya:<br>
+Nick! How are you going to prove it!? How can you prove that he's Yanni Yogi?
+
+Phoenix:<br>
+It's okay. It's actually quite simple. Your Honor! Please take this man's {{Color|#E16935|fingerprints}}! Then, we'll compare them to the fingerprints on file for Yanni Yogi 15 years ago...
+
+Judge:<br>
+I see... that makes sense.
+
+Karma:<br>
+Tsk tsk tsk!
+
+Phoenix:<br>
+Huh?
+
+Karma:<br>
+I'm so very, very sorry, Mr. Wright.
+
+Phoenix:<br>
+Wh-why?
+
+Karma:<br>
+The witness... has {{Color|#E16935|no fingerprints}}!
+
+Phoenix:<br>
+What? What!? No fingerprints!?
+
+Uncle:<br>
+Er... you see, before I worked as a caretaker, I worked at a chemical plant. I burned my fingers working with the stuff. Ayup.
+
+Phoenix:<br>
+Wh-what!? {{Color|#0070C0|(Yogi, you sneak! You burned your fingerprints off to hide your past!)}}
+
+Judge:<br>
+Hmm... Well, if the witness has no fingerprints... I guess we will not be able to prove his identity.
+
+Phoenix:<br>
+{{Color|#0070C0|(No...!)}}
+
+Karma:<br>
+Tsk tsk tsk... Well, what will you do, Mr. Wright?
+
+Phoenix:<br>
+Uh...
+
+Karma:<br>
+Hmm? It seems that the case has been decided, no?
+ 
+Phoenix:<br>
+{{Color|#0070C0|(No!!! I know what happened! I know everything! I... I just can't prove it! But no... I can't let it end like this. I can't lose! There has to be another way!)}}
+
+Karma:<br>
+There is no one who can testify as to who this witness is! No one!
+
+Maya:<br>
+Nick! What are we going to do!?
+
+Phoenix:<br>
+I didn't even consider that he might have erased his fingerprints... {{Color|#0070C0|(What do I do!?)}}
+
+Karma:<br>
+Tsk tsk tsk... Well, Mr. Wright? {{tt|Perhaps you'd like to cross-examine his parrot for a little comic relief, hmm?|Changed from [Perhaps you'd like to cross-examine the parrot for a little comic relief, hmm?] in the original release}}
+
+Phoenix:<br>
+{{Color|#0070C0|(Yeah, yeah, very funny. You're a sore winner, von Karma. ... Wait a second... {{tt|"Cross-examine {{Color|#E16935|his parrot}}"?|Changed from ['Cross-examine the parrot'?] in the original release}})}}
+
+Maya:<br>
+Wh-what is it, Nick? No... you're not going to...!?
+
+Phoenix:<br>
+Your Honor! The defense would like to take Mr. von Karma up on his proposal!
+
+Judge:<br>
+Take Mr. von Karma up?
+
+Karma:<br>
+{{tt|On my... proposal?|Changed from [On his... proposal?] in the original release}}
+
+Phoenix:<br>
+Exactly, Your Honor! I would like to cross-examine the witness's pet parrot!
+
+Judge:<br>
+O-order! Order! Uh... well, what do you think, Mr. von Karma?
+
+Karma:<br>
+Need you even ask!? This is a farce! I object!
+
+Phoenix:<br>
+[[File:Objection.gif]]
+
+Phoenix:<br>
+Wait a second! You were the one who suggested I cross-examine the parrot, von Karma! I have a right to do as you suggested!
+
+Karma:<br>
+Mmph... ... Well, if you're so desperate, then please, be my guest.
+
+Phoenix:<br>
+!
+
+Karma:<br>
+Of course, should you go through with this... And nothing comes of it, then I hope you're ready for the consequences.
+
+Maya:<br>
+Nick... this is crazy!
+
+Karma:<br>
+Well? Still want to go through with your little game!?
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Yes, I'm doing it.
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Let the parrot take the stand. I will cross-examine her, Your Honor.
+
+Judge:<br>
+<nowiki>!</nowiki>
+
+Karma:<br>
+This is the most ridiculous thing I have ever heard!
+
+Phoenix:<br>
+{{Color|#0070C0|(von Karma's rigged every person's testimony, every piece of evidence... Except the parrot! She's my last chance! At least... I think so.)}}
+
+''Leads to:''<br>
+"Bailiff! Bring in the parrot."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = No, maybe not.
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+{{Color|#0070C0|(You know, come to think of it... This is a really stupid idea.)}}
+
+Karma:<br>
+Tsk tsk tsk... I've heard of desperate men grasping at straws... But this is the first time I've heard of men grasping at macaws! Hah!
+
+Phoenix:<br>
+{{Color|#0070C0|(Think! von Karma is a perfectionist in all things. He's probably rigged every piece of evidence and all the testimonies... If I can't do the unexpected I've no chance of winning!)}} Your Honor. I've thought about this proposal... And I'm going to do it. I'm going to cross-examine the parrot!
+
+Judge:<br>
+<nowiki>!</nowiki>
+
+Karma:<br>
+Ridiculous!
+
+''Leads to:''<br>
+"Bailiff! Bring in the parrot."
+}}
+{{Boxes end}}
+ 
+Judge:<br>
+Bailiff! Bring in the parrot.
+
+-----
+
+Judge:<br>
+That's... quite a bird. Please tell us your name?
+
+Parrot:<br>
+{{Color|green|"..."}}
+
+Judge:<br>
+Name!
+
+Parrot:<br>
+{{Color|green|"..."}}
+
+Judge:<br>
+The witness is ignoring me.
+
+Phoenix:<br>
+{{Color|#0070C0|(It must be hurt... to be ignored by a bird.)}}
+
+Judge:<br>
+Ahem. Very well, witness... Who is your owner? Please, er... testify for us.
+
+-----
+
+<center>{{Color|blue|Witness Testimony}}</center>
+<center>{{Color|#E16935|-- Who Is Your Owner? --}}</center>
+ 
+Parrot:<br>
+{{Color|green|"..."}}<br>
+{{Color|green|"Hello! Hello!" *squawk*}}<br>
+{{Color|green|"..."}}
+
+-----
+
+Judge:<br>
+Hmm... Certainly the most concise testimony we've had so far. Very well, begin your cross-examination.
+
+Phoenix:<br>
+Right...
+
+Maya:<br>
+What are you going to do, Nick?
+
+Phoenix:<br>
+... I... I don't know! What do we do, Maya?
+
+Maya:<br>
+Hmm...
+
+-----
+
+<center>{{Color|red|Cross Examination}}</center>
+<center>{{Color|#E16935|-- Who Is Your Owner? --}}</center>
+
+Parrot:<br>
+{{Color|green|"Hello! Hello!" *squawk*}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Holdit.gif]]
+
+Phoenix:<br>
+Witness! You can't just say "hello" and expect us to get anywhere! I want you to testify! Maya, you talk to her.
+
+Maya:<br>
+R-right! Uh... What do I say?
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = "Have we forgotten something?"
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+{{tt|{{Color|#0070C0|(As I recall... two days ago...)}}|Changed from [Remember... two days ago...] in the original release}}
+
+-----
+
+Maya:<br>
+Pol-ly, Pol-ly. Have we forgotten something?
+
+Parrot:<br>
+{{color|green|*squawk* "Don't forget DL-6!" *squawk*}}
+
+-----
+
+Phoenix:<br>
+{{Color|#0070C0|(If I can get Polly to say that here...! That will prove that the caretaker had something to do with {{Color|#E16935|DL-6}}!)}}
+
+Maya:<br>
+Um, Polly? Have we forgotten something?
+
+Parrot:<br>
+{{color|green|"... ... Hello! Hello!" *squawk*}}
+
+Maya:<br>
+...! Th-that's not what you're supposed to say! Forgot! Something we forgot!
+
+Parrot:<br>
+{{color|green|"Hello! Hello!" *squawk*}}
+
+Maya:<br>
+Uh oh. It's not working, Nick! She won't say it!
+
+Phoenix:<br>
+{{Color|#0070C0|(This is ridiculous! Why won't she say it!?)}}
+
+Karma:<br>
+Tsk tsk tsk... Something the matter, Mr. Wright?
+
+Phoenix:<br>
+{{Color|#0070C0|(Wait... Don't tell me von Karma expected this! He couldn't have retrained the parrot... could he!? Did he train her not to respond when we asked if we'd forgotten anything!?)}}
+
+''Leads back to cross-examination''
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = "What's your name?"
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+{{Color|#0070C0|(Maybe I should get her to say her name?)}}
+
+Maya:<br>
+Polly! Polly! What's your name?
+
+Parrot:<br>
+{{color|green|"Pol-ly! Pol-ly!" *squawk*}}
+
+Judge:<br>
+Mr. Wright... I think we've established that this parrot is named "{{Color|#E16935|Polly}}." Does this have anything to do with her owner's identity?
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Of course
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Yes it does!
+
+Judge:<br>
+<nowiki>!!!</nowiki>
+
+Karma:<br>
+Hah! Fascinating! You claim that the parrot's name will prove her owner's identity? Then show us this proof!
+
+Maya:<br>
+Nick! Don't you think you're taking the bluffing a little too far?
+
+Phoenix:<br>
+Listen. We've not here to answer the question of "{{Color|#E16935|who is the caretaker}}." We're here to prove that {{Color|#E16935|he is Yanni Yogi}}! All we have to do is tie the name "{{Color|#E16935|Polly}}" to {{Color|#E16935|Yogi}}! Your Honor. The proof that the parrot's name reveals the caretaker's identity is...
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present DL-6 Case File
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+Judge:<br>
+{{Color|#E16935|The DL-6}} Case File?
+
+Karma:<br>
+[[File:Objection.gif]]
+
+Karma:<br>
+That's quite a large file you have there! Which page is this "proof" on, then? Show us, or stop wasting our time!
+
+Judge:<br>
+Hmm... Very well. Mr. Wright, please show us the page. Where in this file is the information connected to this parrot's name?
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = "Case Summary"
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+It's on the "Case Summary" page!
+
+Judge:<br>
+... I'm sorry... But I don't see anything here that relates to the name "Polly." At least, not on this page.
+
+Karma:<br>
+Hmph! A bluff! As I expected!
+
+Judge:<br>
+I'm afraid I have to deny your claim, Mr. Wright. The witness may continue.
+
+''Leads back to cross-examination''
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = "Victim Data"
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+It's on the "Victim Data" page!
+
+Judge:<br>
+... I'm sorry... But I don't see anything here that relates to the name "Polly." At least, not on this page.
+
+Karma:<br>
+Hmph! A bluff! As I expected!
+
+Judge:<br>
+I'm afraid I have to deny your claim, Mr. Wright. The witness may continue.
+
+''Leads back to cross-examination''
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = "Suspect Data" (before correctly selecting "Case Summary" upon presenting DL-6 Case File after selecting "What's the safe number?")
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+It's on the "Suspect Data" page!
+
+Judge:<br>
+...?
+
+Phoenix:<br>
+This page has all the information about Yanni Yogi! {{tt|Right after he was arrested, his fiancée committed suicide, see?|[fiancée] not accented in the original release}}
+
+Judge:<br>
+Hmm... Indeed, it does say that, yes.
+
+Phoenix:<br>
+{{tt|What was his fiancée's name?|[fiancée] not accented in the original release}}
+
+Judge:<br>
+"Polly Jenkins"... "{{Color|#E16935|Polly}}"!
+ 
+Phoenix:<br>
+Exactly, Your Honor! {{tt|He wanted to remember the name of his fiancée who had committed suicide.|Changed from [He remembered the name of his fiancee who committed suicide.] in the original release}} That's why he named his parrot after her!
+
+Judge:<br>
+I see! I guess that is possible.
+
+Karma:<br>
+[[File:Objection.gif]]
+
+Karma:<br>
+Bah! A mere coincidence, that's all! My granddaughter has a dog she calls "{{Color|#E16935|Phoenix}}." {{tt|Well, Mr. Phoenix Wright? Does this make you my granddaughter's fiancée!?|[fiancée] not accented in the original release}} She's only seven years old!!!
+
+Judge:<br>
+Hmm... Indeed. Alone, it is a little weak for evidence in a murder trial. We would need some other corroborating evidence...
+
+Phoenix:<br>
+{{Color|#0070C0|(Where am I going to find that!?)}}
+
+Maya:<br>
+Nick! We're getting closer! One more! If we can just get one more piece of evidence...!
+
+Phoenix:<br>
+{{Color|#0070C0|(Right... but what?)}}
+
+Karma:<br>
+Hmph!
+
+Judge:<br>
+Very well, witness. You may continue.
+
+''Leads back to cross-examination''
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = "Suspect Data" (after correctly selecting "Case Summary" upon presenting DL-6 Case File after selecting "What's the safe number?")
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+It's on the "Suspect Data" page!
+
+Judge:<br>
+...?
+
+Phoenix:<br>
+This page has all the information about Yanni Yogi! {{tt|Right after he was arrested, his fiancée committed suicide, see?|[fiancée] not accented in the original release}}
+
+Judge:<br>
+Hmm... Indeed, it does say that, yes.
+
+Phoenix:<br>
+What was his fiancee's name?
+
+Judge:<br>
+"Polly Jenkins"... "{{Color|#E16935|Polly}}"!
+ 
+Phoenix:<br>
+Exactly, Your Honor! {{tt|He wanted to remember the name of his fiancée who had committed suicide.|Changed from [He remembered the name of his fiancee who committed suicide.] in the original release}} That's why he named his parrot after her!
+
+Judge:<br>
+I see! I guess that is possible.
+
+Karma:<br>
+[[File:Objection.gif]]
+
+Karma:<br>
+Bah! A mere coincidence, that's all! My granddaughter has a dog she calls "{{Color|#E16935|Phoenix}}." Well, Mr. Phoenix Wright? Does this make you my granddaughter's fiancee!? She's only seven years old!!!
+
+''Leads to:''<br>
+"That's enough!"
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present anything else
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+Judge:<br>
+Mr. Wright. I had hoped you would have learned this by now... Making random guesses here is a waste of court time!
+
+Phoenix:<br>
+{{Color|#0070C0|(Uh oh... wrong again.)}}
+
+Judge:<br>
+That is all! Witness, continue your testimony.
+
+''Leads back to cross-examination''
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = No, it doesn't
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Uh, well, I guess it doesn't really have anything to do with that, no.
+
+Judge:<br>
+Hmm... Please only ask questions pertaining to the matter at hand. Very well, witness. Continue your testimony.
+
+''Leads back to cross-examination''
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = "What's the safe number?"
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+{{Color|#0070C0|(Maybe I'll get her to say the number of that safe...)}}
+
+Maya:<br>
+Huh? The safe? Why?
+
+Phoenix:<br>
+Let's just try to get her to say anything, okay?
+
+Maya:<br>
+Polly! What was the number of the safe in the shack?
+
+Parrot:<br>
+{{color|green|"1228... 1228..."}}
+
+Judge:<br>
+... My, what a reckless parrot. Well, Mr. Wright? You aren't claiming that this number has something to do with the caretaker?
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Actually it does
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Actually it does! That's why I had her say it!
+
+Karma:<br>
+Hah! Ridiculous! How can the number to a safe tell us who the caretaker is? Show us your proof! What could possibly link this number to the caretaker's true identity!?
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present DL-6 Case File
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+Karma:<br>
+{{Color|#E16935|The DL-6 Case}} File? What is this obsession you have with that case?
+
+Judge:<br>
+Mr. Wright. Where in this file is something relating to the safe number?
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = "Case Summary" (before correctly selecting "Suspect Data" upon presenting DL-6 Case File after selecting "What's your name?")
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+It's on the "Case Summary" page!
+
+Judge:<br>
+The Case... Summary?
+
+Phoenix:<br>
+Specifically, {{Color|#E16935|the date}} on which the DL-6 Incident occurred!
+
+Judge:<br>
+The date of the incident? {{Color|#E16935|December 28}}...? Why, that's {{Color|#E16935|today's date}}. Fifteen years ago!
+
+Phoenix:<br>
+And the number on that safe is {{Color|#E16935|1228}}!
+
+Judge:<br>
+Ah!
+
+Phoenix:<br>
+He used the date of {{Color|#E16935|the DL-6 Incident}} as the number for his safe, Your Honor! That's how important that date was to him!
+
+Judge:<br>
+I see... it certainly is an interesting coincidence. People often do set their secret numbers to dates.
+
+Karma:<br>
+[[File:Objection.gif]]
+
+Karma:<br>
+Bah! This is not tangible proof! I set my ATM card's number to "{{Color|#E16935|0001}}" because I'm number one! This has nothing to do with a date! Nothing!
+
+Judge:<br>
+Hmm... Indeed. Alone, it is a little weak for evidence in a murder trial. We would need some other corroborating evidence...
+
+Phoenix:<br>
+{{Color|#0070C0|(Where am I going to find that!?)}}
+
+Maya:<br>
+Nick! We're getting closer! One more! If we can just get one more piece of evidence...!
+
+Phoenix:<br>
+{{Color|#0070C0|(Right... but what?)}}
+
+Karma:<br>
+Hmph!
+
+Judge:<br>
+Very well, witness. You may continue.
+
+''Leads back to cross-examination''
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = "Case Summary" (after correctly selecting "Suspect Data" upon presenting DL-6 Case File after selecting "What's your name?")
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+It's on the "Case Summary" page!
+
+Judge:<br>
+The Case... Summary?
+
+Phoenix:<br>
+Specifically, {{Color|#E16935|the date}} on which the DL-6 Incident occurred!
+
+Judge:<br>
+The date of the incident? {{Color|#E16935|December 28}}...? Why, that's {{Color|#E16935|today's date}}. Fifteen years ago!
+
+Phoenix:<br>
+And the number on that safe is {{Color|#E16935|1228}}!
+
+Judge:<br>
+Ah!
+
+Phoenix:<br>
+He used the date of {{Color|#E16935|the DL-6 Incident}} as the number for his safe, Your Honor! That's how important that date was to him!
+
+Judge:<br>
+I see... it certainly is an interesting coincidence. People often do set their secret numbers to dates.
+
+Karma:<br>
+[[File:Objection.gif]]
+
+Karma:<br>
+Bah! This is not tangible proof! I set my ATM card's number to "{{Color|#E16935|0001}}" because I'm number one! This has nothing to do with a date! Nothing!
+
+''Leads to:''<br>
+"That's enough!"
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = "Victim Data"
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+It's on the "Victim Data" page!
+
+Judge:<br>
+Mr. Wright. This file is from a case {{Color|#E16935|15 years ago}}. I don't see anything about a safe in here at all!
+
+Karma:<br>
+I believe this is another one of Mr. Wright's bluffs.
+
+Judge:<br>
+Hmph. Very well, witness, continue your testimony.
+
+''Leads back to cross-examination''
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = "Suspect Data"
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+It's on the "Suspect Data" page!
+
+Judge:<br>
+Mr. Wright. This file is from a case {{Color|#E16935|15 years ago}}. I don't see anything about a safe in here at all!
+
+Karma:<br>
+I believe this is another one of Mr. Wright's bluffs.
+
+Judge:<br>
+Hmph. Very well, witness, continue your testimony.
+
+''Leads back to cross-examination''
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present anything else
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+Judge:<br>
+Admittedly, I didn't think you had anything to show us. And now I see I'm right. How could a safe number reveal someone's identity?
+
+Phoenix:<br>
+{{Color|#0070C0|(Uh oh... I think that was the wrong thing to show them.)}}
+
+Karma:<br>
+Hmph. I hope you're happy now, Mr. Wright.
+
+Judge:<br>
+The witness may continue her testimony...
+
+''Leads back to cross-examination''
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = No, it doesn't
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Uh, well, I guess it doesn't really have anything to do with that, no.
+
+Judge:<br>
+Hmm... Please only ask questions pertaining to the matter at hand. Very well, witness. Continue your testimony.
+
+''Leads back to cross-examination''
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+Parrot:<br>
+{{Color|green|"..."}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Holdit.gif]]
+
+Phoenix:<br>
+Witness, you're here to speak! You must speak to me!
+
+Parrot:<br>
+{{color|green|"..."}}
+
+Karma:<br>
+Frankly, I can't believe that you're speaking to the parrot.
+}}
+{{Boxes end}}
+
+Maya:<br>
+W-well... I guess we should try to get some information out of her! We need to show the judge that her owner is {{Color|#E16935|Mr. Yogi}}!
+
+-----
+
+Judge:<br>
+That's enough! I think we've reached a conclusion here.
+
+Karma:<br>
+This is a mere coincidence, that's all!
+
+Judge:<br>
+True, that is a possibility. However, two coincidences at the same time seems more like a "{{Color|#E16935|pattern}}" to me.
+
+Karma:<br>
+Wh... what are you saying!?
+
+Judge:<br>
+Summon the caretaker of the boat shop. Immediately!
+
+-----
+
+Judge:<br>
+Witness... Tell us your name.
+
+Karma:<br>
+[[File:Objection.gif]]
+
+Karma:<br>
+Wait! This witness, he doesn't remember...
+
+Uncle:<br>
+No... it's okay.
+
+Phoenix:<br>
+...!
+
+Uncle:<br>
+I've accomplished what I wanted to do. I'm done.
+
+Maya:<br>
+Nick! He looks totally different!
+
+Phoenix:<br>
+This is the real Yogi, I think. Finally. He's been acting feeble to hide his true identity. Acting... for 15 years!
+
+Judge:<br>
+W-well...! Let me ask you again. Please state your name for the court!
+
+Yogi:<br>
+My name... is Yanni Yogi. 15 years ago, I served as a bailiff in this very court.
+ 
+Judge:<br>
+Order! Order! Yanni Yogi! So was it you who killed Robert Hammond...? And tried to frame Miles Edgeworth for his death?
+
+Yogi:<br>
+... Yes.  It was me. I did it. ... They put me on the witness stand 15 years ago... Robert Hammond... he said I was mentally unsound. He told me it would make me innocent. Get me off the hook. So... I pretended to have brain damage... I was {{Color|#E16935|innocent}}, really! But he didn't believe me! We won the trial... But I lost everything. {{tt|I lost my job, my fiancée, my social standing...|[fiancée] not accented in the original release}} ... Then, this year, 15 years later... A package arrived. It was a letter... and a pistol. The plan was written out in careful detail. It was a plan for me to take my {{Color|#E16935|revenge}} on the people who ruined my life. I didn't care who had sent it. I thought this was my chance, after 15 years, this was it! Finally, a chance to have my revenge on Robert Hammond and Miles Edgeworth... I have no regrets.
+
+Judge:<br>
+W-wait a moment! {{Color|#E16935|Revenge}}... against Miles Edgeworth? What do you mean?
+
+Yogi:<br>
+I'm not at liberty to speak on that matter. Why don't you ask Mr. Edgeworth yourself? Anyway, I admit it, I was the one who killed Robert Hammond.
+
+-----
+
+Judge:<br>
+von Karma... Where is Mr. Yogi?
+ 
+Karma:<br>
+Under arrest, Your Honor. I saw no room for error in his confession.
+
+Judge:<br>
+Then... the defendant, Miles Edgeworth is...
+
+Karma:<br>
+{{Color|#E16935|Innocent}}. In this case, at least.
+
+Judge:<br>
+Hmm. Very well. Will the defendant please take the stand?
+
+-----
+
+Judge:<br>
+There are a few mysteries left unsolved. Still, you are cleared of suspicion for this particular case. So I would like to pass judgment on the murder of Mr. Robert Hammond. Any objections?
+
+Phoenix:<br>
+...
+
+Edgeworth:<br>
+...
+
+Karma:<br>
+...
+
+Phoenix:<br>
+{{Color|#0070C0|(I don't believe it! Why isn't von Karma saying anything?)}}
+
+Judge:<br>
+Very well. This court finds the defendant, Mr. Miles Edgeworth...
+
+<center>'''Not Guilty'''</center>
+
+
+Judge:<br>
+That is all. The court is adjourned!
+
+-----
+
+Edgeworth:<br>
+[[File:Objection.gif]]
+
+Judge:<br>
+D-did someone just say "objection"?
+
+Phoenix:<br>
+{{Color|#0070C0|(It wasn't von Karma...! Wait, but that means...)}} No... Edgeworth!?
+
+Edgeworth:<br>
+Your Honor. I object to your judgment.
+
+Judge:<br>
+Wh-what do you mean?
+
+Edgeworth:<br>
+I'm not innocent at all! As we have heard, Yanni Yogi killed Robert Hammond in revenge. But, revenge for what?
+
+Maya:<br>
+Nick! Edgeworth is trying to confess! He's going to say he's {{Color|#E16935|guilty}}! He's going to tell them he was the murderer in the DL-6 Incident! He's going to tell them he killed his own dad!
+ 
+Phoenix:<br>
+{{Color|#0070C0|(Uh oh! What do I do?)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Raise an objection
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Objection.gif]]
+
+Phoenix:<br>
+The judgment has already been passed! I object to Edgeworth's outburst...
+
+Karma:<br>
+[[File:Objection.gif]]
+
+Karma:<br>
+Didn't something like this happen yesterday, too? I believe a certain witness raised an objection after a guilty verdict was passed.
+
+Phoenix:<br>
+{{Color|#0070C0|(That would be Larry...)}}
+
+Karma:<br>
+We must hear this new statement! We must hear Miles Edgeworth!
+
+Judge:<br>
+He's right. We have a duty to hear Mr. Edgeworth out.
+
+''Leads to:''<br>
+"For fifteen years... I have had a recurring dream."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Leave it to Edgeworth
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+{{Color|#0070C0|(No... I'm sure Edgeworth thought about this one long and hard. This isn't my place to interfere!)}}
+
+Maya:<br>
+Nick, are you sure!?
+
+Phoenix:<br>
+There's nothing we can do about it. This is his problem, now.
+
+''Leads to:''<br>
+"For fifteen years... I have had a recurring dream."
+}}
+{{Boxes end}}
+
+-----
+
+Edgeworth:<br>
+For fifteen years... I have had a recurring dream. A nightmare... it's only a nightmare. That's what I told myself. But now I know, it wasn't a dream. Yanni Yogi wasn't the killer.
+
+Judge:<br>
+You mean... in the incident where your father died?
+
+Edgeworth:<br>
+From the distance of the shot, it wasn't suicide, either. Everything was as clear as day. The murderer... The criminal in the DL-6 Incident... It was me! Your Honor! I confess my guilt! I am guilty for {{Color|#E16935|DL-6}}, the statute of limitations of which ends today! The culprit... is me!
+
+Judge:<br>
+Order! Order! This is certainly unexpected! The defendant, declared innocent, is confessing to a different crime! A crime for which the statute of limitations runs out today! I'm not really sure how I should deal with this...
+
+Karma:<br>
+Bah! It's obvious. We hold a trial. Right here. Right now. We try this man for his crime of fifteen years ago!
+ 
+Judge:<br>
+I think... I think I would like to take a five-minute recess. During this time, I will consider the appropriate course of action to take. Court is adjourned!
+
+-----
+
+<center>{{Color|green|December 28, 2:24 PM<br>District Court<br>Defendant Lobby No. 2}}</center>
+
+
+Edgeworth:<br>
+I'm sorry, Wright. I've just wasted all of your effort.
+ 
+Gumshoe:<br>
+... {{tt|Mr. Edgeworth... I just don't believe it, sir!|Changed from [Mr. Edgeworth... I just don't believe it, pal!] in the original release}} I mean, you... kill your dad?
+
+Edgeworth:<br>
+I didn't want to believe it myself, Detective! But... it's the truth. I deserve to be punished. Murder is murder, no matter what the circumstances.
+
+Gumshoe:<br>
+This is crazy! Just crazy!
+
+Maya:<br>
+... ...? Nick? What are you doing?
+
+Phoenix:<br>
+Huh? Oh... I was just reading through the Court Record once more. I'm getting my case ready.
+
+Maya:<br>
+Your case... for what?
+
+Phoenix:<br>
+Huh? Isn't it obvious? I'm going to prove that Miles Edgeworth is {{Color|#E16935|innocent}}.
+
+Gumshoe:<br>
+...! Wh-what are you talking about, pal! He just admitted to it! He confessed that he did it! In court!
+
+Phoenix:<br>
+I'm sorry, Edgeworth. But I don't believe in your "{{Color|#E16935|nightmare}}."
+
+Edgeworth:<br>
+Wh-what!?
+
+Phoenix:<br>
+It's just a dream. It's not real. The truth is right here in this {{Color|#E16935|Court Record}}. In any case, tighten your belts. The real fight is just beginning. I'll prove you're innocent. Trust me.
+
+Edgeworth:<br>
+W-Wright...
+
+-----
+
+<center>{{Color|green|December 28, 2:30 PM<br>District Court<br>Courtroom No. 3}}</center>
+
+
+Judge:<br>
+{{tt|Now then, I would like to resume our trial.|Changed from [Then, I would like to resume our trial.] in the original release}}
+
+Karma:<br>
+Judge! Miles Edgeworth has admitted his own guilt. He has confessed his crime. Let us begin by hearing his testimony. Then, though pointless, let the defense do their cross-examining. The statute of limitations on the DL-6 Incident runs out today. Though it's unconventional for me, I'd like to run this one by the book.
+
+Judge:<br>
+I see. Does the defense have any objections?
+
+Phoenix:<br>
+No, Your Honor. {{Color|#0070C0|(von Karma... you knew this was going to happen from the very beginning, didn't you!)}}
+
+Judge:<br>
+Very well. Will Miles Edgeworth take the stand?
+
+-----
+
+Karma:<br>
+Will the witness state his name and profession.
+
+Edgeworth:<br>
+Miles Edgeworth... I am a prosecuting attorney.
+
+Karma:<br>
+Mr. Edgeworth. Fifteen years ago, you mistakenly killed your father, Gregory Edgeworth. Is this correct?
+
+Edgeworth:<br>
+... It is correct.
+
+Karma:<br>
+Then testify about this matter to the court.
+
+Phoenix:<br>
+{{Color|#0070C0|(When Edgeworth was telling me about his dream yesterday I noticed something... One detail didn't quite fit. That will be the key... but only if I can get it to work!)}}
+
+Maya:<br>
+Please... Please...
+
+-----
+
+<center>{{Color|blue|Witness Testimony}}</center>
+<center>{{Color|#E16935|-- The DL-6 Incident --}}</center>
+
+Edgeworth:<br>
+That day, I had gone to the courtroom to observe one of my father's trials.<br>
+As we went to leave, an earthquake struck, trapping us in the elevator.<br>
+My father and Mr. Yogi lost their composure, and began to argue.<br>
+Just then, something heavy fell at my feet.<br>
+I picked it up, and threw it at Mr. Yogi. I wanted them to stop fighting.<br>
+A moment later, there was a single gunshot, then a scream.<br>
+It was a terrible scream. I remember it to this day.<br>
+That's all.
+
+-----
+
+Judge:<br>
+Hmm... And, until now, you thought this memory was a "{{Color|#E16935|dream}}"?
+
+Edgeworth:<br>
+We were stuck in that elevator for five hours. The oxygen in the elevator ran out, and I lost my memory of the events.
+
+Karma:<br>
+Bah! The same claim Mr. Yogi has made!
+
+Judge:<br>
+Very well. Mr. Wright? Your cross-examination, please.
+
+Phoenix:<br>
+Yes, Your Honor.
+
+-----
+
+<center>{{Color|red|Cross Examination}}</center>
+<center>{{Color|#E16935|-- The DL-6 Incident --}}</center>
+
+Edgeworth:<br>
+{{Color|green|That day, I had gone to the courtroom to observe one of my father's trials.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Holdit.gif]]
+
+Phoenix:<br>
+What was the trial your father was involved in on that day?
+
+Edgeworth:<br>
+I don't remember things very clearly. Only two things... I know my father lost, and Mr. von Karma was the prosecuting attorney.
+
+Judge:<br>
+Mr. von Karma? You were handling that case?
+
+Karma:<br>
+It was fifteen years ago. I don't remember the details.
+
+Phoenix:<br>
+{{Color|#0070C0|(That was when Edgeworth pointed out the problem in von Karma's evidence...)}}
+}}
+{{Boxes end}}
+
+Edgeworth:<br>
+{{Color|green|As we went to leave, an earthquake struck, trapping us in the elevator.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Holdit.gif]]
+
+Phoenix:<br>
+So, there were three people including yourself trapped in that elevator?
+
+Edgeworth:<br>
+Yes. Myself, my father, and Yanni Yogi. We were fine at first... But then as time passed, and no one came to help...
+}}
+{{Boxes end}}
+
+Edgeworth:<br>
+{{Color|green|My father and Mr. Yogi lost their composure, and began to argue.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Holdit.gif]]
+
+Phoenix:<br>
+What did you do then?
+
+Edgeworth:<br>
+I was a nine-year-old boy at the time. What could I do? I was scared... Trembling, in the corner. But then...
+}}
+{{Boxes end}}
+
+Edgeworth:<br>
+{{Color|green|Just then, something heavy fell at my feet.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Holdit.gif]]
+
+Phoenix:<br>
+What was it?
+
+Edgeworth:<br>
+A pistol. I assume it was the bailiff, Yanni Yogi's. The safety must have come off when it fell from his holster.
+
+Karma:<br>
+And you picked it up. What happened next?
+}}
+{{Boxes end}}
+
+Edgeworth:<br>
+{{Color|green|I picked it up, and threw it at Mr. Yogi. I wanted them to stop fighting.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Holdit.gif]]
+
+Phoenix:<br>
+Did you know it was a pistol when you threw it?
+
+Edgeworth:<br>
+I think I knew. I knew it was dangerous. But... the air was getting so thick. I panicked.
+
+Karma:<br>
+So, you're saying that you threw the pistol at Mr. Yogi.
+
+Edgeworth:<br>
+I was... in a daze.
+}}
+{{Boxes end}}
+
+Edgeworth:<br>
+{{Color|green|A moment later, there was a single gunshot, then a scream.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Holdit.gif]]
+
+Phoenix:<br>
+The gun fired once?
+
+Edgeworth:<br>
+Yes... I think... after I threw it, I lost consciousness. Since then... They've echoed in my head, every day. That gunshot, and that horrible {{Color|#E16935|scream}}.
+
+Phoenix:<br>
+The scream...
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present DL-6 Case File
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Objection.gif]]
+
+Phoenix:<br>
+Are you sure you only heard {{Color|#E16935|one gunshot}}?
+ 
+Edgeworth:<br>
+Yes. I'm sure of that. I heard the shot, and the scream... Then everything faded. I was unconscious until the rescuers came.
+
+Judge:<br>
+I see...
+
+Phoenix:<br>
+{{tt|No, Your Honor, unfortunately, you don't.|Changed from [But that doesn't make sense!] in the original release}} Look at this file one more time. This plainly contradicts the witness's testimony.
+ 
+Karma:<br>
+[[File:Objection.gif]]
+
+Karma:<br>
+You do enjoy dragging out that file, don't you? I don't accept this evidence! Unless... you can tell us what page it's on! Which page contradicts Miles Edgeworth's testimony?
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = "Case Summary"
+}}
+
+{{NavBox row
+|
+|
+Karma:<br>
+Tsk tsk tsk... Looks like your luck has run out.
+
+Judge:<br>
+Mr. Wright... This page has no contradictions that I can see!
+
+Phoenix:<br>
+W-wait! There is a contradiction in the file!
+
+Karma:<br>
+Then show us the right page! Even my grandchild could do better than you!
+
+''Leads back to:''<br>
+"Which page contradicts Miles Edgeworth's testimony?"
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = "Victim Data"
+}}
+
+{{NavBox row
+|
+|
+''Leads to:''<br>
+"Look at the "Victim Data" in this file!"
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = "Suspect Data"
+}}
+
+{{NavBox row
+|
+|
+Karma:<br>
+Tsk tsk tsk... Looks like your luck has run out.
+
+Judge:<br>
+Mr. Wright... This page has no contradictions that I can see!
+
+Phoenix:<br>
+W-wait! There is a contradiction in the file!
+
+Karma:<br>
+Then show us the right page! Even my grandchild could do better than you!
+
+''Leads back to:''<br>
+"Which page contradicts Miles Edgeworth's testimony?"
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+Look at the "Victim Data" in this file! It says quite plainly: "{{Color|#E16935|the murder weapon was fired twice}}"! Miles Edgeworth only heard one gunshot! Yet, the murder weapon was {{Color|#E16935|fired twice}}! The first shot was the accidental firing when the pistol was thrown. So... who fired the remaining shot!?
+
+Judge:<br>
+Hmm... Was there, perhaps, another shooter who fired that {{Color|#E16935|second shot}}?
+
+Karma:<br>
+[[File:Objection.gif]]
+
+Karma:<br>
+Your Honor. As I'm sure you're aware... This incident occurred fifteen years ago. The evidence is dated... The pistol did {{Color|#E16935|fire twice}}. However, we do not know WHEN that second shot was fired. It might have been fired the day before the incident! There is no proof that the second shot had anything to do with this incident!
+ 
+Phoenix:<br>
+{{Color|#0070C0|(What...!)}}
+
+Judge:<br>
+Hmm... I see, I see. You do have a point. Mr. Wright? The murder weapon was {{Color|#E16935|fired twice}}, as we have heard. One of those shots was fired by the defendant, a boy at the time. Do you have any proof that the other shot fired had something to do with the case?
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Yes
+}}
+
+{{NavBox row
+|
+|
+''Leads to:''<br>
+"Your Honor. I think I will be able to show you proof."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = No
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+{{Color|#0070C0|(Grr... I didn't think of that.)}} I, uh, don't have proof.
+
+Karma:<br>
+Hah! As I suspected!
+
+Judge:<br>
+Hmm... Given that all this happened fifteen years ago, it's doubtful any proof remains.
+
+Maya:<br>
+Nick! Take a look at this!
+
+Phoenix:<br>
+The Court Record...?
+
+Maya:<br>
+Look... doesn't this make you think...
+
+Phoenix:<br>
+Wh-whoa! {{Color|#0070C0|(She's right! That is strange!)}}
+
+''Leads to:''<br>
+"Your Honor. I think I will be able to show you proof."
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+Your Honor. I think I will be able to show you proof.
+
+Karma:<br>
+Wh-what!? Impossible!
+
+Judge:<br>
+Now, now, Mr. von Karma. Save your surprise for after you've seen the evidence. Very well, Mr. Wright. Show us your proof. Do you have evidence that the second firing of the pistol is related to this incident?
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present DL-6 Incident Photo
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+''Leads to:''<br>
+"Look at this photograph."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present anything else
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+Judge:<br>
+Mr. Wright... Please, think how we feel having to look at this evidence time and time again. Every time you show us ridiculous evidence, I feel, well, mocked.
+
+Phoenix:<br>
+Hah hah... Uh, I mean, I really don't mean any harm by it, Your Honor.
+
+Judge:<br>
+"Not meaning any harm"... and "not doing any harm" are two different things, Mr. Wright. Try again, Mr. Wright.
+
+''Leads back to:''<br>
+"Do you have evidence that the second firing of the pistol is related to this incident?"
+}}
+{{Boxes end}}
+ 
+Phoenix:<br>
+Look at this photograph.
+
+Judge:<br>
+This is a photograph of the scene of the crime, fifteen years ago. I can see that the victim lying there is Gregory Edgeworth...
+
+Phoenix:<br>
+This proves the murder weapon was fired twice, at the time of the incident! This photo proves it!
+
+Karma:<br>
+...
+
+Judge:<br>
+... So, let me get this straight. This photo proves two shots were fired? Where?
+
+Phoenix:<br>
+{{Color|#0070c0"|(Y-Your Honor, please... Please get a clue! Show the judge the contradiction in the photo!)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present bullet hole
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+''Leads to:''<br>
+"As should be obvious, the contradiction is here."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Gregory Edgeworth's body
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+Phoenix:<br>
+It's here... I think.
+
+Judge:<br>
+You mean the victim... Gregory Edgeworth? Gregory Edgeworth was shot once... and he died, as we can see here. What's strange about that?
+
+Phoenix:<br>
+{{Color|#0070C0|(Er... Maybe I need to be more specific here.)}}
+
+Judge:<br>
+Once more, please!
+
+''Leads back to:''<br>
+"Show the judge the contradiction in the photo!"
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present anywhere else
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+Phoenix:<br>
+Well, I think... it's here!
+
+Judge:<br>
+... Mr. Wright.
+
+Phoenix:<br>
+Yes?
+
+Judge:<br>
+Your eyes have a habit of shifting back and forth when you're uncertain. Try taking a deep breath, and think this over once more.
+
+Phoenix:<br>
+R-right, Your Honor.
+
+''Leads back to:''<br>
+"Show the judge the contradiction in the photo!"
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+As should be obvious, the contradiction is here.
+
+Judge:<br>
+I see... a {{Color|#E16935|bullet hole}} in the door...
+
+Phoenix:<br>
+Your Honor! Gregory Edgeworth was killed by a shot from the pistol! Yet, there is also a bullet hole in the elevator door! We also know that the murder weapon was {{Color|#E16935|fired twice}}! Thus... Someone other than Edgeworth fired that second shot!
+
+''Leads to:''<br>
+"O-order! Order!"
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present DL-6 Incident Photo
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Objection.gif]]
+
+Phoenix:<br>
+So, there was only {{Color|#E16935|one gunshot}}?
+ 
+Edgeworth:<br>
+Yes. I'm sure of that. I heard the shot, and the scream... Then everything faded. I was unconscious until the rescuers came.
+
+Judge:<br>
+I see.
+
+Phoenix:<br>
+{{tt|No, Your Honor, unfortunately, you don't.|Changed from [It must have been scary.] in the original release}}
+
+Karma:<br>
+...
+
+Phoenix:<br>
+Take a look at this. This is a photograph of the scene of the crime, fifteen years ago. And in it, lies a clear {{Color|#E16935|contradiction}} to Mr. Edgeworth's testimony.
+
+Judge:<br>
+Well, I can see the victim, Gregory Edgeworth, lying there... But what do you mean, a "contradiction"?
+
+Phoenix:<br>
+{{Color|#0070C0|(Just as I thought, the judge is clueless... as always. Show the judge the contradiction in the photo!)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present bullet hole
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+''Leads to:''<br>
+"As should be obvious, the contradiction is here."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Gregory Edgeworth's body
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+Phoenix:<br>
+It's here... I think.
+
+Judge:<br>
+You mean the victim... Gregory Edgeworth? Gregory Edgeworth was shot once... and he died, as we can see here. What's strange about that?
+
+Phoenix:<br>
+{{Color|#0070C0|(Er... Maybe I need to be more specific here.)}}
+
+Judge:<br>
+Once more, please!
+
+''Leads back to:''<br>
+"Show the judge the contradiction in the photo!"
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present anywhere else
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+Phoenix:<br>
+Well, I think... it's here!
+
+Judge:<br>
+... Mr. Wright.
+
+Phoenix:<br>
+Yes?
+
+Judge:<br>
+Your eyes have a habit of shifting back and forth when you're uncertain. Try taking a deep breath, and think this over once more.
+
+Phoenix:<br>
+R-right, Your Honor.
+
+''Leads back to:''<br>
+"Show the judge the contradiction in the photo!"
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+As should be obvious, the contradiction is here.
+
+Judge:<br>
+I see... a {{Color|#E16935|bullet hole}} in the door...
+
+Phoenix:<br>
+Your Honor! Miles Edgeworth testifies that there was only {{Color|#E16935|one gunshot}}! However, according to this photograph, not one, but two shots were fired! One shot hit the victim, the other hit the elevator door. I ask you, then! Why did Miles Edgeworth only hear {{Color|#E16935|one gunshot}}?
+
+Karma:<br>
+[[File:Objection.gif]]
+
+Karma:<br>
+This photograph does seem to confirm a second shot. However, when was the hole in the elevator made? It might have been there before the incident occurred! If it was there before, it has {{Color|#E16935|nothing}} to do with this incident!
+
+Phoenix:<br>
+Urk...
+
+Karma:<br>
+Mr. Wright! Do you have any proof that this bullet hole was caused at the time of the incident!?
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Yes
+}}
+
+{{NavBox row
+|
+|
+''Leads to:''<br>
+"Your Honor. I think I will be able to show you proof."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = No
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+{{Color|#0070C0|(Grr... I didn't think of that.)}} I, uh, don't have proof.
+
+Karma:<br>
+Hah! As I suspected!
+
+Judge:<br>
+Hmm... Given that all this happened fifteen years ago, it's doubtful any proof remains.
+
+Maya:<br>
+Nick! Take a look at this!
+
+Phoenix:<br>
+The Court Record...?
+
+Maya:<br>
+Look... doesn't this make you think...
+
+Phoenix:<br>
+Wh-whoa! {{Color|#0070C0|(She's right! That is strange!)}}
+
+''Leads to:''<br>
+"Your Honor. I think I will be able to show you proof."
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+Your Honor. I think I will be able to show you proof.
+
+Karma:<br>
+Wh-what!? Impossible!
+
+Judge:<br>
+Now, now, Mr. von Karma. Save your surprise for after you've seen the evidence. Very well, Mr. Wright. Show us your proof. What do you have that proves the bullet hole in the door was related to the incident?
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present DL-6 Case File
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+Phoenix:<br>
+Your Honor... The answer is in this file.
+
+Karma:<br>
+[[File:Objection.gif]]
+
+Karma:<br>
+You do enjoy dragging out that file, don't you? I don't accept this evidence! Unless... you can tell us what page it's on! Which page shows the link between this bullet hole and the DL-6 incident!?
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = "Case Summary"
+}}
+
+{{NavBox row
+|
+|
+Judge:<br>
+Mr. Wright... Please, think how we feel having to look at this evidence time and time again. Every time you show us ridiculous evidence, I feel, well, mocked.
+
+Phoenix:<br>
+Hah hah... Uh, I mean, I really don't mean any harm by it, Your Honor.
+
+Judge:<br>
+"Not meaning any harm"... and "not doing any harm" are two different things, Mr. Wright. Try again, Mr. Wright.
+
+''Leads back to:''<br>
+"What do you have that proves the bullet hole in the door was related to the incident?"
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = "Victim Data"
+}}
+
+{{NavBox row
+|
+|
+''Leads to:''<br>
+"Look at the "Victim Data" in this file!"
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = "Suspect Data"
+}}
+
+{{NavBox row
+|
+|
+Judge:<br>
+Mr. Wright... Please, think how we feel having to look at this evidence time and time again. Every time you show us ridiculous evidence, I feel, well, mocked.
+
+Phoenix:<br>
+Hah hah... Uh, I mean, I really don't mean any harm by it, Your Honor.
+
+Judge:<br>
+"Not meaning any harm"... and "not doing any harm" are two different things, Mr. Wright. Try again, Mr. Wright.
+
+''Leads back to:''<br>
+"What do you have that proves the bullet hole in the door was related to the incident?"
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present anything else
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+Judge:<br>
+Mr. Wright... Please, think how we feel having to look at this evidence time and time again. Every time you show us ridiculous evidence, I feel, well, mocked.
+
+Phoenix:<br>
+Hah hah... Uh, I mean, I really don't mean any harm by it, Your Honor.
+
+Judge:<br>
+"Not meaning any harm"... and "not doing any harm" are two different things, Mr. Wright. Try again, Mr. Wright.
+
+''Leads back to:''<br>
+"What do you have that proves the bullet hole in the door was related to the incident?"
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+Look at the "Victim Data" in this file! It says it quite plainly: "{{Color|#E16935|the murder weapon was fired twice}}"! Miles Edgeworth only heard one gunshot! Yet, the murder weapon was {{Color|#E16935|fired twice}}!
+
+''Leads to:''<br>
+"O-order! Order!"
+}}
+{{Boxes end}}
+
+Edgeworth:<br>
+{{Color|green|It was a terrible scream. I remember it to this day.}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Press
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Holdit.gif]]
+
+Phoenix:<br>
+"To this day"...?
+
+Edgeworth:<br>
+Yes. I can practically hear it now. I doubt I will ever forget that scream as long as I live.
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+{{Color|#0070C0|(There it is! One part of the testimony that clearly {{Color|#E16935|contradicts}} the evidence... But I don't know what it means...! I'd better find out, and quick...)}}
+
+-----
+ 
+Judge:<br>
+O-order! Order! Mr. Wright! What are you driving at?
+
+Phoenix:<br>
+It's simple, Your Honor. At the time of the incident, {{Color|#E16935|two shots}} were fired. One went into Gregory Edgeworth's heart. The other hit the elevator door. Remember that the defendant lost consciousness after the shot he fired rang out. In conclusion... We must agree that the second shot was fired by {{Color|#E16935|someone else}}!
+
+Judge:<br>
+M-Mr. Wright! But who could that someone else be!?
+
+Phoenix:<br>
+{{Color|#E16935|The murderer}}, of course!
+
+Karma:<br>
+[[File:Objection.gif]]
+
+Karma:<br>
+... I knew I should have stepped in before your wild fantasies got out of hand. Mr. Wright... Look once more at the DL-6 Incident case file. Look closely. Try the "Case Summary" page.
+
+Phoenix:<br>
+{{Color|#0070C0|(The "Case Summary"... that's on page 1.)}}
+
+Karma:<br>
+Look what is written there! "Not a single clue was found on the scene."
+
+Phoenix:<br>
+...!
+
+Karma:<br>
+If the pistol had indeed been fired two times... Then {{Color|#E16935|the other bullet}} would have been discovered on the scene!
+
+Judge:<br>
+He does have a point.
+
+Karma:<br>
+That second bullet has never been found! Why? Because {{Color|#E16935|the second bullet}} does not exist! The bullet that claimed Gregory Edgeworth's life was the one fired by his own son! That is the truth of this matter. The whole truth. It was undoubtedly something else that made that bullet hole in the door.
+
+Judge:<br>
+Order! I will have order! ... Mr. Wright has proven one thing to us quite clearly... That the murder weapon was fired twice at the time of the incident. However! As Mr. von Karma says, the second bullet was not found. It is highly unlikely that the police merely overlooked this second bullet. So, all we have is {{Color|#E16935|the single bullet}} fired. I'm afraid I have to discount the defense's claim.
+
+Karma:<br>
+Tsk tsk tsk... I praise the judge for his wisdom in his matter.
+
+Phoenix:<br>
+{{Color|#0070C0|(Gah! How did this happen!? I don't believe that the second bullet didn't exist! Was I wrong? Have I been wrong about this whole incident?)}}
+
+Maya:<br>
+What are you doing, Nick!? Why aren't you raising an objection!?
+
+Phoenix:<br>
+... I'm sorry, Maya.
+
+Maya:<br>
+What?
+
+Phoenix:<br>
+I... It looks like I was wrong.
+
+Maya:<br>
+Nick...?
+
+Phoenix:<br>
+If the second bullet wasn't there, then all my conjectures are for nothing!
+
+Maya:<br>
+N-no... But you said you'd do it, Nick! You said you'd get Edgeworth declared innocent!
+
+Phoenix:<br>
+... I'm sorry... It's just, when I saw the photograph, I thought that two shots had been fired. I was so certain of it. I thought I'd won! I thought there was another person, someone else who fired the killing shot. But now... I was wrong to think it could be that simple. This case has stood unsolved for fifteen years!
+
+Maya:<br>
+Nick...
+
+Judge:<br>
+Well, it seems that we have finally cleared up this incident. Only one bullet was found at the scene of the crime. That shot was fired by Miles Edgeworth.
+
+Karma:<br>
+Precisely.
+
+Judge:<br>
+I would like to ask one thing of Miles Edgeworth before passing my verdict. Have you been paying attention to the trial so far?
+
+Edgeworth:<br>
+Yes, Your Honor.
+
+Judge:<br>
+Do you have any objections?
+
+Edgeworth:<br>
+No... No, I do not.
+
+Judge:<br>
+So you killed your father, though that was not your intention?
+
+Edgeworth:<br>
+... Yes, I did.
+
+Maya:<br>
+... Oh no... {{tt|He's accepted the guilt...|Changed from [He's confessing...] in the original release}} ...
+
+Judge:<br>
+Very well. The statute of limitations on the murder of Gregory Edgeworth runs out today. Therefore, I must pronounce a verdict on the defendant, right here...
+
+Karma:<br>
+Right now!
+
+Judge:<br>
+Indeed. Does anyone have any objections?
+
+Phoenix:<br>
+{{Color|#0070C0|(I've been here before... It's just like my first day in court... There are so many things I know I should be saying... But my mind's gone blank, I can't find the words...)}}
+
+Judge:<br>
+Mr. Wright?
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = No objections
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+{{Color|#0070C0|(Every lead I thought I had has been squashed. This is really the end. Edgeworth... I'm sorry.)}}
+
+-----
+
+I closed my eyes. What was it that I had been doing all this time? Wasn't my whole life leading up to today? But now that I'm here... I know I've failed. Mia... I'm sorry.
+
+-----
+
+<center>...no... ...not yet...</center>
+
+
+Phoenix:
+<center>!!!</center>
+H-huh...? Maya...?
+
+Maya:<br>
+What?
+
+<center>...Object!... ...Your only weapon...</center>
+
+
+Maya:<br>
+A-are you okay? Nick?
+
+Phoenix:<br>
+{{Color|#0070C0|(What's happening to me...? I have to think...! Wait... Don't think... Act!)}}
+
+Phoenix:<br>
+[[File:Objection.gif]]
+
+''Leads to:''<br>
+"Your Honor! I... I object!"
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = I have an objection 
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Objection.gif]]
+
+''Leads to:''<br>
+"Your Honor! I... I object!"
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+Your Honor! I... I object!
+
+Karma:<br>
+Tsk tsk tsk. Mr. Wright, on what grounds do you object, hmm?
+
+Phoenix:<br>
+Oof!
+
+Maya:<br>
+Nick...?
+
+Phoenix:<br>
+{{Color|#0070C0|(I... I don't know! His case is perfect!)}}
+
+Maya:<br>
+Oh no...
+
+Phoenix:<br>
+Grah!
+
+<center>...it must exist... ...the second bullet...</center>
+
+
+Phoenix:
+<center>!!!</center>
+Wh-what? What did you just say?
+
+Maya:<br>
+N-nothing!
+
+Phoenix:<br>
+{{Color|#0070C0|(The second bullet must exist? But where!?)}}
+
+<center>{{tt|...someone took it...|[someone] capitalized in the original release}}</center>
+
+
+Judge:<br>
+... It seems waiting is not going to produce us any answers from Mr. Wright.
+
+Phoenix:<br>
+Wait, Your Honor!
+
+Judge:<br>
+Hmm?
+
+Phoenix:<br>
+I, uh... {{tt|Th-the second bullet! It, uh, it existed!|Changed from [Th-the second bullet! It, uh, it exists!] in the original release}}
+
+Judge:<br>
+What!? But we've just heard proof that it did not exist!
+
+Phoenix:<br>
+I-I realize that, Your Honor. {{Color|#0070C0|(I'm really grasping here!)}} I-it's just, someone took it from the scene of the crime! That's what happened!
+
+Judge:<br>
+But... Who!?
+
+Phoenix:<br>
+Th-th-the murderer!
+
+Karma:<br>
+[[File:Objection.gif]]
+
+Karma:<br>
+The murderer? Then tell us, just who is this "murderer"?
+
+Phoenix:<br>
+I'm... still thinking about that one.
+
+Judge:<br>
+Hmm... {{tt|So the criminal took the second bullet? But why?|Changed from [So the criminal took the second bullet? Why would he?] in the original release}}
+
+Phoenix:<br>
+Huh?
+
+Judge:<br>
+{{tt|First of all, how would he have found it?|Changed from [First of all, how would they have found it?] in the original release}} It's not easy to find a stray bullet, Mr. Wright! Was there some pressing {{Color|#E16935|need}} for the murderer to search for that bullet?
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The murderer had to find it
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+{{tt|O-of course there was a need. That's why they took it!|Changed from [O-of course there was a need. That's why he took it!] in the original release}}
+
+Karma:<br>
+{{tt|Bah! What possible reason could they have had!?|Changed from [Bah! What possible reason could he have had!?] in the original release}}
+
+Phoenix:<br>
+W-well... {{tt|The reason the murderer took the bullet away from the scene with them is...!|Changed from [The reason the murderer took the bullet away from the scene with him is...!] in the original release}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The bullet would be proof
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+{{tt|Er... Maybe they thought that the bullet would be used as proof?|Changed from [Er... Maybe he thought that the bullet would be used as proof?] in the original release}}
+
+Judge:<br>
+Proof...?
+
+Phoenix:<br>
+{{tt|It was a special bullet, so they took it with them...|Changed from [It was a special bullet, so he took it with him...] in the original release}}
+
+Karma:<br>
+[[File:Objection.gif]]
+
+Karma:<br>
+{{tt|If that was the case, then they should've taken the bullet from inside Gregory as well!|Changed from [If that was the case, then he would have taken the bullet from inside Gregory as well!] in the original release}}
+
+Phoenix:<br>
+Huh?
+
+Karma:<br>
+{{tt|Why would they only take one of the two shots fired!?|Changed from [Why would he only take one of the two shots fired!?] in the original release}}
+
+Phoenix:<br>
+Oh, right.
+
+Judge:<br>
+Mr. Wright? Have you really thought this through? I'm going to have to penalize you!
+
+Phoenix:<br>
+{{Color|#0070C0|(Argh... This isn't going so well.)}}
+
+''Leads back to:''<br>
+"Was there some pressing need for the murderer to search for that bullet?"
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The murderer was cautious
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+Uh... Well, the murderer was a very cautious sort, you see. That's why the murderer had to search for that bullet...
+
+Karma:<br>
+[[File:Objection.gif]]
+
+Karma:<br>
+{{tt|If that was the case, then they should've taken the bullet from inside Gregory as well!|Changed from [If that was the case, then he would have taken the bullet from inside Gregory as well!] in the original release}}
+
+Phoenix:<br>
+Huh?
+
+Karma:<br>
+{{tt|Why would they only take one of the two shots fired!?|Changed from [Why would he only take one of the two shots fired!?] in the original release}}
+
+Phoenix:<br>
+Oh, right.
+
+Judge:<br>
+Mr. Wright? Have you really thought this through? I'm going to have to penalize you!
+
+Phoenix:<br>
+{{Color|#0070C0|(Argh... This isn't going so well.)}}
+
+''Leads back to:''<br>
+"Was there some pressing need for the murderer to search for that bullet?"
+}}
+{{Boxes end}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = The murderer didn't need it
+}}
+
+{{NavBox row
+|
+|
+''Leads to:''<br>
+"Why would the murderer have spent the time to look for that stray bullet...?"
+}}
+{{Boxes end}}
+ 
+Phoenix:<br>
+{{Color|#0070C0|(Why would the murderer have spent the time to look for that stray bullet...? I haven't got a clue!)}}
+
+Judge:<br>
+What's wrong, Mr. Wright?
+
+Phoenix:<br>
+Uh... Um...
+
+Karma:<br>
+Bah! The murderer had no reason to take that bullet! You don't want to admit it, but it's true!
+
+Phoenix:<br>
+Urk...
+
+<center>...had to take it...</center>
+
+
+Phoenix:<br>
+{{Color|#0070C0|(Had to take it...? The murderer? What does that mean?)}}
+
+<center>...you're thinking too normal... think crazy... ...don't think why the bullet was taken... ...think why the bullet HAD to be taken...</center>
+
+
+Judge:<br>
+Mr. Wright?
+
+Phoenix:<br>
+Y-yes, Your Honor! {{Color|#0070C0|(I have no idea what I'm doing...)}} U-uh, well, the murderer had no intention of taking the bullet from the scene. But... uh, the murderer HAD to take that bullet.
+
+Judge:<br>
+"Had to," Mr. Wright? What do you mean?
+
+Phoenix:<br>
+Well, for instance... {{Color|#0070C0|(For instance WHAT!?)}} Uh, maybe the bullet, uh... {{Color|#E16935|hit the murderer}}?
+
+Judge:<br>
+The bullet... hit the murderer?
+ 
+Phoenix:<br>
+J-just saying, for instance. I mean, if it hit you, you would have to take it with you, wouldn't you? It's not like you could perform surgery right there. Y-y'know?
+
+Judge:<br>
+...
+
+Karma:<br>
+...
+
+...
+
+Phoenix:<br>
+{{Color|#0070C0|(Wait a second... I was just talking off the top of my head, but what if that's really what happened?)}}
+
+Judge:<br>
+Let me get this straight. {{tt|So at the time of the murder, the murderer themself was shot?|Changed from [So at the time of the murder, the murderer himself was shot?] in the original release}} {{tt|And they left with the second bullet still inside of them!?|Changed from [And he left with the second bullet still inside!? in the original release}} Thus leaving only one bullet at the scene of the crime?
+
+Phoenix:<br>
+Uh, yes... I guess that's how it would work, yes.
+
+Judge:<br>
+But there's a problem with that! The other two people rescued from that elevator... Miles Edgeworth and Yanni Yogi were both unharmed! So that would mean...
+
+Phoenix:<br>
+The murderer came {{Color|#E16935|from outside}}, yes.
+
+The two men fight inside the elevator. Trying to stop them, the boy picks up the pistol at his feet and throws it. The pistol discharges, and the bullet... The bullet goes through the elevator door and hits the murderer outside! The boy loses consciousness... Then the murderer opens the elevator door and sees the men inside...
+
+Judge:<br>
+Hmm. Mr. Wright. You are truly the most unpredictable defense attorney I've ever known. I can tell you're grasping, yet I cannot deny the possibility of what you say.
+
+Karma:<br>
+[[File:Objection.gif]]
+
+Karma:<br>
+What are you saying! Deny it! Deny it! No one involved with the incident was wounded! There was no "murderer"!
+
+Judge:<br>
+Hmm...
+
+Phoenix:<br>
+{{Color|#0070C0|(No one was wounded at the time of the incident... He's right. I can't think of anyone...)}}
+
+Maya:<br>
+Hey, Nick.
+
+Phoenix:<br>
+Huh?
+
+Maya:<br>
+I just thought of something really crazy.
+
+Phoenix:<br>
+Crazy?
+
+Maya:<br>
+Remember what Mr. Grossberg said yesterday?
+
+-----
+
+Grossberg:<br>
+Gregory Edgeworth dealt a blow to his perfect trial record.
+ 
+Maya:<br>
+Wow.
+
+Grossberg:<br>
+It must have been quite a shock for von Karma. He took a vacation for several months after that, you see. Yes, an unusual event for the man. That was the first, and the last {{Color|#E16935|vacation}} he's taken in his many years of prosecuting.
+
+-----
+
+Maya:<br>
+What if von Karma didn't take that vacation because of shock...
+
+Phoenix:<br>
+But took it because he was {{Color|#E16935|injured}}!
+
+Maya:<br>
+Which would mean...
+
+Phoenix:<br>
+It could only mean one thing!
+
+Maya:<br>
+He was the murderer in the DL-6 Incident!
+
+Phoenix:<br>
+He was the man who shot Gregory Edgeworth!
+
+Maya:<br>
+It was... von Karma!
+
+Phoenix:<br>
+{{Color|#0070C0|(Oh man!)}}
+
+Judge:<br>
+Something wrong, Mr. Wright? You seem... dazed.
+
+Phoenix:<br>
+Uh, n-no, Your Honor.
+
+Judge:<br>
+Well? You have indicated the possibility that the murderer came from outside. Can you give us the name of your suspect?
+
+Phoenix:<br>
+{{Color|#0070C0|(Uh oh. Should I come out and say it now!?)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Say it now
+}}
+
+{{NavBox row
+|
+|
+''Leads to:''<br>
+"Your Honor!"
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Save it for a better time
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+{{Color|#0070C0|(Wait... I don't have enough proof yet. This is my trump card, I'd better save it for the right time.)}}
+
+Judge:<br>
+Mr. Wright? Something the matter?
+
+Phoenix:<br>
+I-I'm fine, Your Honor.
+
+Karma:<br>
+Tsk tsk tsk... Shall we carry on with the trial then, hmm? That said, we have no farther to go. All that is left... is the finish. In other words... the verdict!
+
+Phoenix:<br>
+Wh-what! Not yet!
+
+Karma:<br>
+Think, Mr. Wright. You have said that someone from the "outside" was the murderer. Yet you cannot suggest anyone as a possible suspect! Which means your conjecture... is worthless. And will be rejected. Of course.
+
+Maya:<br>
+Nick! Now's no time to be holding on to that trump card! The trial's almost over!
+
+Phoenix:<br>
+A-alright! I may not know what I'm doing... but here goes!
+
+''Leads to:''<br>
+"Your Honor!"
+}}
+{{Boxes end}}
+ 
+Phoenix:<br>
+Your Honor! There is a suspect... one lone suspect!
+
+Karma:<br>
+...
+
+Judge:<br>
+Well, this is certainly interesting news. Very well, Mr. Wright. Who is your suspect?
+
+Phoenix:<br>
+V-V-V... {{Color|#0070C0|(Urk! My h-hands are shaking!)}}
+
+Judge:<br>
+V-what?
+
+Phoenix:<br>
+von Karma!
+
+Edgeworth:<br>
+von Karma!?
+
+Karma:<br>
+...
+
+Judge:<br>
+...
+
+...
+
+-----
+
+Judge:<br>
+{{tt|You mean, THE von Karma? The prosecutor? The one standing right over there?|Changed from [You mean, THE von Karma? The prosecutor? Sitting right there?] in the original release}}
+
+Karma:<br>
+Bah.
+
+Judge:<br>
+You... don't object?
+
+Karma:<br>
+Hmph. I see no need. Why honor this ridiculous outburst with my objection?
+
+Phoenix:<br>
+Because you took a vacation for several months starting the day after the incident! Yet you pride yourself on a {{Color|#E16935|perfect record}}! Why would you take such a long vacation without any reason!?
+ 
+Karma:<br>
+So you're claiming that I took a vacation to heal my "{{Color|#E16935|injury}}" from the incident? Fascinating! Prove it. I would have needed surgery, no? Where did I go under the knife at, Mr. Wright!? Bring the doctor that operated on me! Have him testify!
+
+Phoenix:<br>
+Urk...
+
+Maya:<br>
+Nick! Let's find out who his doctor is!
+
+Edgeworth:<br>
+It's no use.
+
+Phoenix:<br>
+E-Edgeworth!?
+
+Edgeworth:<br>
+I know von Karma. Perhaps too well. He's perfect. He wouldn't leave clues. He probably didn't undergo surgery. That would leave a doctor as a witness.
+
+Phoenix:<br>
+{{Color|#0070C0|(Grr... Nobody's that perfect!)}}
+
+Maya:<br>
+So... so what, Nick? Did von Karma pull the bullet out by himself!? That's insane!
+
+Phoenix:<br>
+No... he couldn't have. You can't just pull bullets out of yourself! ... {{Color|#0070C0|(Wait... What does that mean...? That bullet has to be somewhere! But... where?)}}
+ 
+Karma:<br>
+Tsk tsk tsk... Well, Mr. Wright! Can you produce evidence to prove that I was shot?
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = It's impossible to prove
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+{{Color|#0070C0|(It would be impossible to find the doctor who operated on von Karma now... Even if von Karma did undergo surgery!)}}
+
+Karma:<br>
+Hmph! It seems you have finally come to your senses. You've realized the truth: You can't prove something that didn't happen!
+
+Phoenix:<br>
+{{Color|#0070C0|(Urk!)}}
+
+Maya:<br>
+Nick...
+
+...the Court Record... ...there must be something...
+
+Phoenix:<br>
+{{Color|#0070C0|(The Court Record...? What could be in there!? Gah! There's no time! I'd better think on it as I go...)}}
+
+''Leads to:''<br>
+"Alright, von Karma."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Show evidence
+}}
+
+{{NavBox row
+|
+|
+''Leads to:''<br>
+"Alright, von Karma."
+}}
+{{Boxes end}}
+ 
+Phoenix:<br>
+Alright, von Karma, I'll prove it. And I'll even use evidence... I know how you like it so much.
+
+Karma:<br>
+Wh-what!?
+
+Phoenix:<br>
+The evidence that proves von Karma was shot is...!
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present Metal Detector
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+''Leads to:''<br>
+"von Karma is perfect... He wouldn't risk surgery, leaving an evidence trail."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present anything else
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+Karma:<br>
+What exactly is that?
+
+Phoenix:<br>
+Er... Sorry.
+
+Karma:<br>
+Judge, if you would?
+
+Judge:<br>
+Right. Penalty!
+
+Phoenix:<br>
+{{Color|#0070C0|(I'm really not sure how I've managed to make it this far...)}}
+
+Judge:<br>
+Mr. Wright, please reconsider your evidence.
+
+Phoenix:<br>
+Y-yes, Your Honor.
+
+''Leads back to:''<br>
+"The evidence that proves von Karma was shot is...!"
+}}
+{{Boxes end}}
+
+Phoenix:<br>
+von Karma is perfect... He wouldn't risk surgery, leaving an evidence trail. So then, I ask, where is that bullet now? I think it unlikely that von Karma performed surgery on himself!
+
+Judge:<br>
+...! You... you don't mean!
+
+Phoenix:<br>
+I do. There is the possibility that the bullet is still inside von Karma!
+
+Judge:<br>
+I-is that even possible? For all these years!?
+
+Phoenix:<br>
+Well, there's one way to find out. We could use this metal detector! Well, von Karma? I'm going to run this over you, and see what we find.
+ 
+Karma:<br>
+[[File:Objection.gif]]
+
+Karma:<br>
+... I... refuse!
+
+Judge:<br>
+Y-you refuse...!? But, refusing this means... You acknowledge that the bullet is still inside you? Order! Order! Order!
+ 
+Phoenix:<br>
+Your Honor! The defense requests that we be allowed to use the metal detector!
+
+Karma:<br>
+[[File:Objection.gif]]
+
+Karma:<br>
+Judge! I call for a suspension of this trial! This is an invasion of privacy!
+
+Phoenix:<br>
+[[File:Objection.gif]]
+
+Phoenix:<br>
+The statute of limitations runs out on this case today! It was you who said we had to end it right here, right now!
+
+Karma:<br>
+Mm... mmmph!
+
+Judge:<br>
+Enough! I permit the use of the metal detector. Mr. von Karma, you will submit yourself for testing!
+
+Maya:<br>
+Nick! What does this mean...?
+
+Phoenix:<br>
+I don't know... but we have to give it a shot!
+
+-----
+
+<center>...<br>{{Color|#E16935|*beep* *beep* *beeeeeep*}}</center>
+
+
+Phoenix:<br>
+{{Color|#0070C0|(It reacted! Something's inside his right shoulder! The bullet!)}}
+
+-----
+
+Phoenix:<br>
+... Mr. von Karma...?
+
+Edgeworth:<br>
+... You! It was you!
+
+Karma:<br>
+... I was afraid this would happen. And so, I remained silent.
+
+Phoenix:<br>
+...?
+
+Karma:<br>
+Indeed, there is a bullet in my shoulder. However... it has nothing to do with this incident!
+
+Phoenix:<br>
+What!?
+
+Karma:<br>
+I was shot in the shoulder long before the DL-6 Incident! I claim that the bullet in my shoulder has no relation to DL-6!
+
+Judge:<br>
+B-but, Mr. von Karma! Can you prove that?
+
+Karma:<br>
+"Prove"? I have no obligation to prove anything! {{tt|It is Mr. Wright who must prove something here!|Changed from [It is you who must prove something here, Mr. Wright!] in the original release}} Not I.
+
+Judge:<br>
+M-Mr. Wright? Well? Can you prove it? Can you prove that the bullet in von Karma's shoulder was from DL-6?
+
+Karma:<br>
+Of course he can't! You don't have any of the DL-6 evidence!
+
+Phoenix:<br>
+{{Color|#0070C0|(That's because you took it out of the Records Room yesterday!)}}
+
+Karma:<br>
+With no proof, you cannot convict me of any crime! So sorry, Mr. Wright.
+
+Phoenix:<br>
+No... I'm the one who's sorry, Mr. von Karma.
+
+Karma:<br>
+Wh-what!?
+
+Phoenix:<br>
+You were close... one day away from freedom. {{tt|But, you see... I have proof!|Changed from [You see... I have proof!] in the original release}}
+
+Karma:<br>
+Wh-what!?
+
+Phoenix:<br>
+Who would have thought you would have dug your own grave trying to convict Edgeworth! I can link that bullet in your shoulder to the DL-6 Incident... And here's my final proof!
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present DL-6 Bullet
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+''Leads to:''<br>
+"Th-that's..."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present anything else
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+Maya:<br>
+N-Nick...? Umm... If this if your final proof, don't you think you should choose a little better?
+
+Phoenix:<br>
+Huh? You mean, that was the wrong evidence? Everyone looks kinda puzzled...
+
+Judge:<br>
+Mr. Wright. ...
+
+Phoenix:<br>
+{{Color|#0070C0|(Uh oh, he's really mad.)}}
+
+Maya:<br>
+I think you'd better dig out the right evidence, and quick!
+
+Phoenix:<br>
+R-right! You got lucky, von Karma, but this next one is the real evidence, okay!?
+
+''Leads back to:''<br>
+"I can link that bullet in your shoulder to the DL-6 Incident..."
+}}
+{{Boxes end}}
+
+Judge:<br>
+Th-that's... A bullet?
+
+Karma:<br>
+Where did you get that!?
+
+Phoenix:<br>
+This is the bullet used in the DL-6 Incident. This was taken from the heart of the victim, Mr. Gregory Edgeworth. The bullet is preserved quite nicely, with all {{Color|#E16935|the ballistic markings intact}}.
+
+Edgeworth:<br>
+Ballistic markings...
+
+Phoenix:<br>
+You may recall the term. It came up in the first trial, two days ago.
+
+-----
+
+Judge:<br>
+Ballistic markings are {{Color|#E16935|the fingerprints of a weapon}}. All bullets fired from a gun are marked with that weapon's unique pattern. By examining the markings, you can tell which weapon fired the bullet. It's quite accurate.
+
+-----
+
+Phoenix:<br>
+We have two bullets in our possession. One, the bullet removed from Gregory Edgeworth's heart. The other, Mr. von Karma, is the bullet buried in your shoulder. We could analyze both bullets... Then, if the markings matched... We would know that both bullets had been fired from {{Color|#E16935|the same gun}}! The very same pistol... in other words, {{Color|#E16935|the murder weapon}} that killed Gregory Edgeworth!
+
+Karma:<br>
+Mmmph... mmmph!
+
+Phoenix:<br>
+Mr. von Karma? You will let us remove the bullet from your shoulder. Then we'll compare the ballistic markings to those on this bullet... And solve this case once and for all! Well, Mr. von Karma!?
+ 
+Karma:<br>
+Mmmrrrrrrgggh! Uuaaaaaaaaaaaaaaaaaaaaaaaaaargh!
+
+Uaaaaarrrr... aaa...oooh. Worrrrrrrggg... aaa...oooooh...
+ 
+Edgeworth:<br>
+That scream... I've heard that scream before... Wait... I know!
+
+-----
+
+"H-help! I can't breathe!"
+
+"Quiet! I said quiet! You're not making this any easier!"
+ 
+"Stop breathing my air! I'll... I'll stop you! Stop breathing my aaaaair!"
+ 
+{{Color|#0070C0|(Get away...! Get away from my father!)}}
+ 
+<center>{{Color|#E16935|*BANG*}}</center>
+
+
+Uuaaaaaaaaaaaaaaaaaaaaaaaaaargh!
+
+-----
+ 
+Edgeworth:<br>
+It's that scream I heard in the elevator! Fifteen years ago... von Karma! It was {{Color|#E16935|you who screamed}}!
+
+Judge:<br>
+Mr. von Karma?
+
+Karma:<br>
+Wooorrrrrrroooorrgggh Eh...Edgewoooooorrth......... ...Ehh...Edgewoooooorrth...... Only...you would... dare...defy me...!
+ 
+Edgeworth:<br>
+So... it was you!
+ 
+Karma:<br>
+You and your father are my curse! Your father shamed me with a penalty on my record! And you... you left a scar on my shoulder that would never fade! I... I'll bury you! I'll bury you with my bare hands! Death! Death!
+
+-----
+
+<center>{{Color|green|Fifteen years earlier...}}</center>
+
+
+Karma:<br>
+{{tt|Chief Prosecutor... I am sorry.|Changed from [Mr. Chief Prosecutor... I am sorry.] in the original release}}
+
+von Karma! It's not like you to make this kind of error... I never would have thought that Edgeworth would be the one to catch you.
+
+Karma:<br>
+I... was careless.
+
+I'm sorry, but you will have to be penalized. I've covered for you in the past, but not this time.
+
+Karma:<br>
+...! Edgeworth!!!
+
+-----
+
+It was a shock like none I had ever known. Me? Penalized!? It took hours for me to regain my composure. Suddenly, I found myself in the darkness... I was in the court records room. I must have wandered in there without thinking where I was going. The room was pitch black. The lights must have gone out. I went out in the hall and felt my way to the elevator. {{tt|I pressed the button, but nothing happened.|Changed from [I pressed the button, and nothing happened.] in the original release}} Then... there was a noise! I was in pain! A horrible, burning pain in my shoulder! Just then, the lights came back on. The elevator door opened before my eyes. I saw three people inside, all lying unconscious from oxygen deprivation. Much to my surprise, a pistol lay at my feet. I knew then... it was destiny. In his last moments, Gregory Edgeworth was still unconscious. He died, never knowing who had shot him. Later, he spoke through a medium, blaming Mr. Yogi. He was fooled! It was the perfect crime!
+ 
+Karma:<br>
+Tsk tsk tsk... Who would have thought another man would have come to open that elevator door? Judge!
+
+Judge:<br>
+Wh-what?
+
+Karma:<br>
+What are you doing!? Do your job! Bring an end to this miserable charade! Now! End it!
+
+Judge:<br>
+V-very well.
+
+-----
+
+Judge:<br>
+It appears that we have come a very long way to the end of this maze. Fifteen years later... Mr. Miles Edgeworth?
+
+Edgeworth:<br>
+Yes, Your Honor.
+
+Judge:<br>
+You were innocent. You are innocent.
+
+Edgeworth:<br>
+...
+
+Judge:<br>
+As you said, it was all a "nightmare."
+
+Edgeworth:<br>
+Yes, Your Honor.
+
+Judge:<br>
+This court finds the defendant, Mr. Miles Edgeworth...
+
+<center>'''Not Guilty'''</center>
+
+
+Judge:<br>
+{{tt|That is all. This court is adjourned!|Changed from [That is all. The court is adjourned!] in the original release}}
+
+-----
+
+<center>{{Color|green|December 28, 5:38 PM<br>District Court<br>Defendant Lobby No. 2}}</center>
+
+
+Maya:<br>
+Nick! Nick! We did it! Did you see his face!? von Karma looked even paler than usual! He's pretending to be all cool, but inside you crushed him, Nick! Crushed! I gotta say, I'm impressed.
+
+Phoenix:<br>
+Heh... It was pretty close, though. I was sure we'd had it.
+
+Maya:<br>
+I know, I was on the verge of tears the whole time, myself. But now it's all just a good memory!
+
+Edgeworth:<br>
+...
+
+Phoenix:<br>
+So, it's finally over, Edgeworth.
+
+Edgeworth:<br>
+... Wright.
+
+Phoenix:<br>
+Yeah?
+
+Edgeworth:<br>
+... I... I'm not sure how to say this.
+
+Maya:<br>
+I know! I know! Try "thank you."
+
+Edgeworth:<br>
+I... I see. ... Th-thank you, Wright.
+
+Phoenix:<br>
+Y-you're welcome.
+
+Maya:<br>
+I think you could have done better than that!
+
+Edgeworth:<br>
+{{tt|Nngh... S-sorry... I'm not good at this sort of thing.|Changed from [Oof! S-sorry... I'm not good at this sort of thing.] in the original release}}
+
+Maya:<br>
+You got a lot to learn, Edgeworth!
+
+Phoenix:<br>
+{{tt|{{Color|#0070C0|(She's got you there...)}}|Changed from [Dear, dear...] in the original release}}
+
+Gumshoe:<br>
+Whoooooooooooooop! Amazing, pal! You pulled through just like I thought you would! I'll never forget this! I owe you one, pal. And tonight, let's party! Dinner's on me! Yeah, my salary went down again a bit this month... But who cares!
+
+Maya:<br>
+See, Mr. Edgeworth? You should take a lesson from Detective Gumshoe! That's how you say "thank you"!
+
+Edgeworth:<br>
+Mmm. I... I see. *ahem* Whooooooooooooop! ... I... I feel foolish.
+
+Maya:<br>
+Don't worry. Take it a little at a time. You'll get used to it.
+ 
+Phoenix:<br>
+{{Color|#0070C0|(It's been fifteen years since I've seen Edgeworth this... unguarded.)}}
+
+Lotta:<br>
+Hey, y'all!
+
+Maya:<br>
+Lotta!
+
+Lotta:<br>
+Y'all were great in there!
+
+Phoenix:<br>
+Thank you!
+
+Lotta:<br>
+Yo, Edgeworth! Congrats!
+
+Edgeworth:<br>
+Er... thank y'all very much.
+
+Lotta:<br>
+I knew you were innocent from the start, of course. Just look at you! You wouldn't stick your hand in the cookie jar even if no one was there!
+
+Edgeworth:<br>
+You... were the witness on the first day of the trial, weren't you.
+
+Lotta:<br>
+Yeah, well, let bygones be bygones, eh?
+
+Phoenix:<br>
+Speaking of which, what are you doing now, Lotta?
+
+Lotta:<br>
+Who, me? Aww, I went back to college. I gave up trying to be an investigative photographer pretty quick.
+
+Phoenix:<br>
+Really? That's too bad.
+
+Lotta:<br>
+Huh?
+
+Phoenix:<br>
+?
+
+Lotta:<br>
+Isn't that the hotdog guy from the park?
+
+Phoenix:<br>
+Huh?
+
+Butz:<br>
+It's over, Nick! My life is over!
+
+Phoenix:<br>
+Wh-why the sad face, Larry!? What happened now!?
+
+Butz:<br>
+Oh, Nick... I'm not long for this world.
+
+Phoenix:<br>
+Uh... you don't look sick...
+
+Butz:<br>
+It's Kiyance! Sh-she's goin' to live in Paris! Paris, Nick! She's leaving me behind!!!
+
+Phoenix:<br>
+{{tt|{{Color|#0070C0|(Should've seen that coming...)}}|Changed from [Larry, Larry...] in the original release}}
+
+Butz:<br>
+Yo, Edgey! There you are!
+
+Edgeworth:<br>
+Um, yes, here I am.
+
+Butz:<br>
+Congrats, Edgey! Here... a little gift from me in celebration!
+
+Edgeworth:<br>
+Celebration? That's unusual for you.
+
+Gumshoe:<br>
+Harry Butz! You come along tonight too! My treat, pal!
+
+Butz:<br>
+Huh? Uh... thanks! Looking forward to it! (Yo, yo, Nick! That's the suit that questioned me! When he says treat... that's not police-talk for prison food, right? Right?)
+
+Phoenix:<br>
+Uh, I think you'll be fine, Larry.
+
+Edgeworth:<br>
+Wright...
+
+Phoenix:<br>
+Yeah? What's up?
+
+Edgeworth:<br>
+That envelope that Larry gave me. It's got money in it.
+
+Phoenix:<br>
+Well, yeah. That's not that strange. People give money away to celebrate sometimes.
+
+Edgeworth:<br>
+It's $38.00, Wright.
+
+Phoenix:<br>
+Huh. What a weird amount. I mean, it's not a little, but it's not a lot either. ... $38.00 exactly?
+
+Maya:<br>
+N-N-Nick! Wasn't that exactly the amount of lunch money that was stolen from Mr. Edgeworth in school!?
+
+Phoenix:<br>
+$38...! No... No!!! Larry, it was you!!!
+
+Edgeworth:<br>
+What are you so surprised about, Wright?
+
+Phoenix:<br>
+Huh?
+
+Edgeworth:<br>
+Larry was absent that day from school, right? But that doesn't automatically rule him out as a suspect.
+
+Phoenix:<br>
+What?
+
+Edgeworth:<br>
+Think back to that day, fifteen years ago. Larry took the day off, but he was bored, he came in to school anyway. Then he saw the money lying there... and the rest is history.
+
+Butz:<br>
+I never was good at History! Heh...
+ 
+Phoenix:<br>
+... Edgeworth... you didn't know, did you?
+ 
+Edgeworth:<br>
+I suspected. I just couldn't picture Larry protecting you like he did that day. Everyone else was saying you did it. The whole class was against you, remember?
+
+Phoenix:<br>
+Yeah... too well.
+
+Edgeworth:<br>
+Wright, you may not know this, but we used to have a saying back in school. "When something smells, it's usually the Butz."
+
+Phoenix:<br>
+I know, I know.
+
+Edgeworth:<br>
+Really, Wright. I'm surprised you didn't figure it out!
+
+Butz:<br>
+Well, this is sure an unexpected turn of events, eh?
+
+Phoenix:<br>
+Edgeworth...
+
+Edgeworth:<br>
+Hmm?
+
+Phoenix:<br>
+You should have told me!
+
+Maya:<br>
+Now, now, Nick. It was fifteen years ago! Don't you think the "statute of limitations" has run out, Mr. Edgeworth?
+
+Edgeworth:<br>
+I'd say so, yes.
+
+Butz:<br>
+There you have it!
+
+Phoenix:<br>
+Grr... Where does that leave me!? I became a defense attorney because of what you two did!
+
+Edgeworth:<br>
+{{tt|Well, you have always been something of an insufferable emotionalist.|Changed from [Well, I'd call you a goody-two-shoes to the extreme.] in the original release}}
+
+Butz:<br>
+Yeah! And you get worked up too easily, too!
+
+Phoenix:<br>
+D-death! The death sentence for both of you! Man, if only I had known, I'd have become a prosecutor!
+
+Edgeworth:<br>
+The same goes for me, only the other way around... For the longest time, I thought that I might have killed my own father. I thought I might be a criminal. I became a prosecutor in part to punish myself. If I had known the truth, I might have become a defense attorney after all.
+
+Phoenix:<br>
+Edgeworth...
+ 
+Edgeworth:<br>
+Want to switch, Wright?
+
+Lotta:<br>
+Hey, y'all! Line up, I'll take a photo!
+
+Maya:<br>
+Hey, photo time! Let's go!
+
+Gumshoe:<br>
+And after that, dinner on me!
+
+-----
+ 
+Phoenix:<br>
+Detective Gumshoe took us out on the town that night. We celebrated Edgeworth's new found freedom. {{tt|Even though Edgeworth himself was still in detention.|Changed from [Although, Edgeworth was still in detention.] in the original release}}
+
+-----
+
+<center>{{Color|green|December 29, 5:02 AM<br>Wright & Co. Law Offices}}</center>
+
+
+Phoenix:<br>
+Whoa... I went a little overboard yesterday. My head hurts... Huh? It's still only 5:00. Maybe I should go back to sleep... Hmm? {{Color|#0070C0|(What's this? A letter?)}}
+
+-----
+
+Maya:<br>
+Good morning, Nick. You were really impressive yesterday. Seeing you... It made me think about what I'm doing here. I'm a spirit medium... in training, of course. I wanted to help Mr. Edgeworth too. I wanted to help you. But I couldn't. I was useless. So, I've decided to go back to my training. I'll become a full-fledged spirit medium, for starters. I couldn't say it to your face, so I left this letter. Goodbye, Nick.
+
+-----
+ 
+Phoenix:<br>
+{{Color|#0070C0|(G-goodbye!?)}} What time is it? Gah! The first trains for the mountains have already left! To the station!
+
+-----
+ 
+Phoenix:<br>
+... I guess I'm too late... ...
+
+Maya:<br>
+Hey! N-Nick!
+
+Phoenix:<br>
+Maya!
+
+Maya:<br>
+...
+
+Phoenix:<br>
+...
+
+Maya:<br>
+...
+
+Phoenix:<br>
+So... you're leaving?
+
+Maya:<br>
+Yeah. It's hard being a spirit medium who can't talk to spirits. And... I think you'll do fine without me, Nick. Be good... okay!
+
+Phoenix:<br>
+[[File:Holdit.gif]]
+
+Phoenix:<br>
+W-wait!
+
+Maya:<br>
+What?
+
+Phoenix:<br>
+... I never could have saved Edgeworth without your help.
+
+Maya:<br>
+Huh?
+
+Phoenix:<br>
+On the last day of the trial... I heard her. I heard Mia's voice!
+
+Maya:<br>
+You heard my sister...?
+
+Phoenix:<br>
+Yes... only her voice, but still... It was at the very end when I thought we'd lost everything.
+
+Maya:<br>
+Well, that's my sister for you. Detective Gumshoe helped, and Mr. Grossberg, and even Larry... I'm the only one who couldn't help. I was useless, Nick.
+
+Phoenix:<br>
+But you were the one who stopped von Karma, Maya!
+
+Maya:<br>
+Huh? I-I didn't do anything! All I did was wander around in a daze...
+
+Phoenix:<br>
+Sorry, but I have evidence that you helped!
+
+Maya:<br>
+E-evidence?
+
+Phoenix:<br>
+{{Color|#0070C0|(Show Maya some evidence to cheer her up!)}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present DL-6 Bullet
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+Maya:<br>
+A bullet...?
+
+Phoenix:<br>
+von Karma was convinced he had taken all of the evidence pertaining to DL-6! But you were the one who rescued the last piece of evidence we needed! This was the bullet that put an end to von Karma! And you were the one who gave it to me!
+
+Maya:<br>
+Nick...
+
+Phoenix:<br>
+Thanks, Maya. I couldn't have done it without you.
+
+Maya:<br>
+... ... I'll be back soon.
+
+Phoenix:<br>
+Huh?
+
+Maya:<br>
+I'm going to complete my training, and come back!
+
+Phoenix:<br>
+... Okay. I'll be waiting. ...
+
+Maya:<br>
+Of course you will. You can't run that office by yourself! You're hopeless!
+
+Phoenix:<br>
+Uh, I don't know about that...
+
+''Leads to:''<br>
+"So... this is it."
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = wheat
+|fgcolor = black
+|name    = Present anything else
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Takethat.gif]]
+
+Maya:<br>
+... Huh? S-sorry, Nick. I guess I don't understand.
+
+Phoenix:<br>
+{{Color|#0070C0|(Uh oh! Now that I think about it I don't understand this evidence either!)}}
+
+Maya:<br>
+It's okay. You don't have to try and cheer me up. But... One day, I'll come back and be useful, I promise!
+
+''Leads to:''<br>
+"So... this is it."
+}}
+{{Boxes end}}
+
+Maya:<br>
+{{tt|So... this is it.|Changed from [So... bye.] in the original release}}
+ 
+Phoenix:<br>
+{{tt|See you soon, Maya.|Changed from [Bye.] in the original release}}
+ 
+<center>Thanks... Nick.</center>
+
+-----
+
+And so my story ends. Time to turn a new page... and say goodbye to the novice defense attorney that I once was... Now a new story begins... With the same old crazy cast of characters...
+
+-----
+ 
+Edgeworth:<br>
+Hah! Don't think you've graduated yet, amateur!
+
+Judge:<br>
+Mr. Wright. Perhaps you'd like to rethink that claim?
+
+Phoenix:<br>
+Er... yes, Your Honor. {{Color|#0070C0|(Uh oh... I got a bad feeling about this...)}}
+
+Phoenix:<br>
+[[File:Objection.gif]]
+
+-----
+ 
+Gumshoe:<br>
+Hey, pal! Mr. Edgeworth came down to the precinct to wish me a happy new year! Talk about a pleasant surprise!
+ 
+Edgeworth:<br>
+Whoooooooooooooop! Detective Gumshooooooooooe!
+
+Gumshoe:<br>
+Then he hung his head low and went right back outside. Kind of like he was embarrassed or something. Strange, huh?
+
+-----
+ 
+Butz:<br>
+Huh? Nick? Nah, haven't seen him lately. Who, me? I've been working at a cheese shop! That's Missy's a nice lady, but she's not exactly what you'd call a "cheap date". Huh? Oh, she's in Hawaii right now, yeah...
+
+-----
+ 
+Payne:<br>
+Who? Wright? Yeah, I remember him. I hear he's busy lately. You know, not to ring my own bell, but I sort of taught him everything he knows. I'm sure he's grateful.
+ 
+-----
+ 
+Bellboy:<br>
+Phoenix Wright...? Hmm... Ah! The defense attorney for whom I wrote that affidavit for, yes! Oh, you should know, I've taken over management for the Gatewater Hotel recently. Should you be in the area, please, stop by...
+
+-----
+
+Grossberg:<br>
+<nowiki>*</nowiki>Ah-HHHHEM!* Hmm? Oh, it's you. Phoenix Wright? Ah yes, Mia's understudy, was he not? I wonder how he's doing. Haven't seen him of late... "Ahh... the days of my youth... like the scent of fresh lemon..." you see.
+
+-----
+ 
+Oldbag:<br>
+{{tt|Phoenix Wright...? Is he an actor?|Changed from [Phoenix Wright...? He an actor?] in the original release}} Well, I'm not buying it! You can't be a star with a name like "Phoenix"! Did you finally know they're putting out some of Hammer's old movies out on DVD in one of them box set thingies that you can buy now-a-days and all not that I know what a "DVD" is or why they use three-letter words for just about everything these days how am I supposed to keep it all straight anyhow, hmm?
+
+-----
+ 
+Will:<br>
+I'm pleased to announce the Pink Princess is a hit! I sure owe that Mr. Wright a great deal. *sniff* Oh, and I'm keeping my face out of the public eye until the show's over. I wouldn't want to ruin any kids' dreams, you know.
+
+-----
+ 
+Penny:<br>
+Oh, I got a letter from Maya the other day. It sounds like she caught a cold standing under a waterfall. I wanted to visit, but didn't have time, so I sent her some Pink Princess trading cards. She says she can't buy them where she is. What kind of place is she living at anyway?
+
+-----
+ 
+Cody:<br>
+Wright? Who's that? You wanna talk? Let's talk Pink Princess! Alright! But... you know. I snuck into the studio the other day. And I saw her... the one inside the Pink Princess suit! Ugh! What a dog! It was kind of a shock for a boy of my tender age.
+
+-----
+ 
+Lotta:<br>
+Yeah, I remember Wright! That lawyer guy! Huh, me? I'm in training to become a paranormal photographer! You know that picture I took of everyone? Well, just behind them there's a ghost! For real! Now that's talent! I'm gonna be famous!
+
+-----
+-----
+-----
+
+{{NavBox
+|bgcolor = black
+|fgcolor = wheat
+|name    = Presenting wrong evidence during testimony
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Objection.gif]]
+
+Phoenix:<br>
+Your Honor! That statement contradicts this evidence!
+
+Judge:<br>
+...? It does? I don't see anything contradictory...
+
+Phoenix:<br>
+Huh? Really?
+
+Judge:<br>
+Objection overruled. Try to think before you make accusations, Mr. Wright!
+
+Phoenix:<br>
+{{Color|#0070C0|(Whoops! That didn't go so well.)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = black
+|fgcolor = wheat
+|name    = Presenting wrong evidence during testimony
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Objection.gif]]
+
+Phoenix:<br>
+Your Honor! What do you think about the witness's statement?
+
+Judge:<br>
+Uh... I'm not sure I follow?
+
+Phoenix:<br>
+It clearly, er, contradicts the... um... I thought...
+
+Judge:<br>
+You don't sound very convinced, Mr. Wright. Objection overruled.
+
+Phoenix:<br>
+{{Color|#0070C0|(I don't think that won me any points with the judge...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = black
+|fgcolor = wheat
+|name    = Presenting wrong evidence during testimony
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Objection.gif]]
+
+Phoenix:<br>
+This evidence clearly reveals the contradiction in that statement, Your Honor!
+
+Judge:<br>
+How exactly are that evidence and the statement just now related...?
+
+Phoenix:<br>
+They aren't, are they...
+
+Judge:<br>
+Not at all. Mr. Wright, please think the facts over before making accusations.
+
+Phoenix:<br>
+{{Color|#0070C0|(I don't think that won me any points with the judge...)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = black
+|fgcolor = wheat
+|name    = Presenting wrong evidence during testimony
+}}
+
+{{NavBox row
+|
+|
+Phoenix:<br>
+[[File:Objection.gif]]
+
+Phoenix:<br>
+The witness's statement is clearly faulty, Your Honor!
+
+Judge:<br>
+... I'm sorry, but I can see nothing faulty. Unfortunately, I will have to penalize you, Mr. Wright.
+
+Phoenix:<br>
+{{Color|#0070C0|(Ugh. I must be on the wrong track?)}}
+}}
+{{Boxes end}}
+
+{{NavBox
+|bgcolor = black
+|fgcolor = wheat
+|name    = Too many penalties
+}}
+
+{{NavBox row
+|
+|
+Judge:<br>
+This court sees no reason to further prolong the trial. Nor is there any need for more time to decide the case against the defendant. This case is extremely clear. I see no room for misinterpretation of the facts. This court find the defendant, Mr. Miles Edgeworth...
+
+<center>'''Guilty'''</center>
+
+
+Judge:<br>
+The accused will surrender to the court immediately, to be held pending trial at a higher court within a month from today's date. That is all. The court is adjourned!
+}}
+{{Boxes end}}
+
+[[Category:Transcripts]]
+[[Category:Phoenix Wright: Ace Attorney]]

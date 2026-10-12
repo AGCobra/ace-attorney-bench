@@ -1,0 +1,37 @@
+{{EvidenceInfo
+|name        = Metal detector
+|image       = Metal detector.png
+|description = Makes a noise when metallic objects are near. A useful detection device.
+|type        = Other
+|obtained    = Borrowed from Detective [[Dick Gumshoe]].
+|episode     = ''[[Turnabout Goodbyes]]''
+}}
+A '''metal detector''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Turnabout Goodbyes|the murder]] of [[Robert Hammond]]. It has also appeared as [[List of episode-specific game mechanics|an investigation tool]] on [[Bridge to the Turnabout|two]] [[The Captive Turnabout|other]] occasions.
+
+Made by his own design, Detective [[Dick Gumshoe]] refers to the metal detector as the second of his so-called [[Dick Gumshoe#Seven Secret Weapons|Seven Secret Weapons]].
+
+==Finding "Gourdy"==
+{{Main article|Turnabout Goodbyes}}
+During their investigation into Robert Hammond's murder, with [[Miles Edgeworth]] as their client, Phoenix Wright and [[Maya Fey]] were forced to help [[Lotta Hart]] acquire evidence of "[[Gourdy]]", a monster believed to live in [[Gourd Lake]], in order to get information about the case out of her. After going to Detective Gumshoe for his help, they were offered his [[Fishing Pole|fishing pole]], a metal detector, or a police dog named [[Missile]].
+
+With the metal detector, they soon found an [[Air Tank|air tank]] near the [[boat rental shop]], which they eventually learned belonged to [[Larry Butz]]. On the day of the only sighting of "Gourdy", Butz had been trying to fill up an inflatable [[Steel Samurai]] given to him by his then-girlfriend, Kiyance. While trying to fill it up, he let go of the air canister, and the inflatable flew up into the air, giving off a noise like an explosion. It then crashed into the water just as a couple were having their photo taken. Owing to the shape of the crashing inflatable's silhouette resembling the neck and head of a lake monster akin to the famous [[Wikipedia:Loch Ness Monster|Loch Ness Monster]], the legend of Gourdy was born. Returning to Hart with the truth behind Gourdy, the disappointed photographer revealed that Prosecutor [[Manfred von Karma]]'s witness in the trial the following day would be the boat rental shop caretaker.
+
+In court, Wright proved that said caretaker was actually [[Yanni Yogi]], the suspect in the [[DL-6 Incident]] fifteen years prior that had resulted in the death of [[Gregory Edgeworth|Edgeworth's father]], and the true culprit behind Hammond's murder. However, after the not guilty verdict was read, Edgeworth immediately confessed to killing his own father in the DL-6 Incident. Wright soon proved him wrong, as he suspected von Karma had been the real killer. Using the metal detector, Wright revealed that the missing bullet from the incident had been lodged in von Karma's shoulder all that time, thereby proving that he had been at the scene of the crime and that he was the true culprit.
+
+[[Rise from the Ashes|Two months later]], the metal detector was seen in the [[Los Angeles]] [[police department]]'s [[evidence room]].
+
+==Searching for a hidden blade==
+{{Main article|Bridge to the Turnabout}}
+On Feb. 9, 2019, Gumshoe once again lent Wright the metal detector to search for clues, this time in the [[Courtyard (Hazakura Temple)|courtyard]] of [[Hazakura Temple]], where the corpse of [[Elise Deauxnim]] had been found. With the metal detector, Wright soon discovered that the [[Victim's Staff|victim's staff]] had a blade concealed inside, which had been used as the murder weapon.
+
+==Searching for a hidden blade==
+{{Main article|The Captive Turnabout}}{{Released}}
+
+Gumshoe's metal detector was once again called into action during Miles Edgeworth's investigation into the murder of [[Bronco Knight]], where it was used in the [[Prison (Los Angeles)|prison]] [[yard]] to detect a weight missing from [[Mr. Saint's Trick|a nearby contraption]] used during the recent animal show of the [[Berry Big Circus]]. This proved to be important, as it revealed how Knightley's body had been moved. It was also used in the same yard to find the murder weapon, a knife, which had been hidden in the mouth of [[Fifi Laguarde|the prison warden's]] [[Ally|pet alligator]].
+
+{{EvidenceNavBoxPW}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney]]
+[[Category:Phoenix Wright: Ace Attorney - Trials and Tribulations]]
+[[Category:Ace Attorney Investigations 2: Prosecutor's Gambit]]
+[[Category:Featured articles|2022 05 01]]

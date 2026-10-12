@@ -1,0 +1,20 @@
+:''This article is about the piece of evidence in ''[[Turnabout Sisters]]''. For other pieces of evidence with the same name, see [[Newspaper Clipping (disambiguation)]].''
+{{EvidenceInfo
+|name        = Newspaper clipping
+|image       = NewspaperClipping.png
+|description = {{tt|Article about a politician's suicide. The word "[[Redd White|White]]" is written in pencil at the top.|Changed from [Article about a politician's suicide. The word ''White'' is written in pen at the top.] in the original release}}
+|type        = Other
+|obtained    = Retrieved at [[Fey & Co. Law Offices|Fey Law Office]].
+|episode     = ''[[Turnabout Sisters]]''
+}}
+A '''newspaper clipping''' about the suicide of an unnamed politician was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Turnabout Sisters|the murder]] of [[Mia Fey]].
+
+== Mia Fey's murder ==
+:''Main article: [[Turnabout Sisters]]''
+
+Prior to the murder, this newspaper clipping was one of many Mia collected to use as evidence against Redd White.
+
+Wright found the clipping at [[Wright Anything Agency|Fey & Co. Law Offices]] after Marvin Grossberg told him that Fey had lots of information about White. He kept it to use as a weapon against White, and later showed it to him to give proof to his accusation that he had built [[Bluecorp]] on blackmail.
+{{EvidenceNavBoxPW}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney]]

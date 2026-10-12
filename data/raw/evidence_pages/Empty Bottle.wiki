@@ -1,0 +1,16 @@
+{{EvidenceInfo
+|name        = Empty bottle <br> ↳ Sleeping pill bottle
+|image       = Sleeping Pill Bottle.png
+|description = Found on a table in the [[Employee Area|employee area]]. The label reads "Sleeping Pills." <br> ↳ Found on a table in the employee area. Bears [[Jack Hammer]]'s fingerprints.
+|type        = Evidence
+|obtained    = Retrieved from the [[Employee Area]].
+|episode     = ''[[Turnabout Samurai]]''
+}}
+A '''bottle of sleeping pills''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Turnabout Samurai|the murder]] of [[Jack Hammer]].
+
+== Hammer's murder ==
+:''Main article: [[Turnabout Samurai]]''
+Wright added the bottle to the [[court record]] after [[Cody Hackins]] accidentally bumped into the table it was on. He later used it to prove that Hammer had stolen the [[Steel Samurai]] costume from [[Will Powers]]. He then had it given to the police to be checked for Hammer's fingerprints. Later that day, [[Dick Gumshoe]] returned it after confirming that it bore Hammer's fingerprints. He then used it to prove to [[Wendy Oldbag|the security lady]] that Hammer had stolen Powers's costume. {{Stub}}
+{{EvidenceNavBoxPW}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney]]

@@ -1,0 +1,24 @@
+{{EvidenceInfo
+|name        = Hidden painting
+|image       = Hidden painting HD.png
+|description = Found at [[Drew Studio]]. Notable for the large peach in the foreground. 
+(''[[Apollo Justice: Ace Attorney]]'')
+<hr/>
+Found at [[Drew Studio]]. Notable for the large plum in the foreground. 
+(''[[Apollo Justice: Ace Attorney Trilogy]]'')
+|type        = Other
+|obtained    = Retrieved from [[Drew Studio]].
+|episode     = ''[[Turnabout Succession]]''
+|description2=}}
+
+A '''hidden painting''' was a piece of evidence in [[Apollo Justice]] and [[Phoenix Wright]]'s [[investigation]] into [[Turnabout Succession|the murder]] of [[Drew Misham]].
+
+==Notes==
+* ''[[Apollo Justice: Ace Attorney Trilogy]]'' calls the peach a plum in the evidence description, despite calling it a peach everywhere else.
+
+==Gallery==
+[[File:Painting 4.png|thumb|left|[[Nintendo DS]] version.]]
+{{Stub}}
+{{EvidenceNavBoxAJ}}
+[[Category:Evidence]]
+[[Category:Apollo Justice: Ace Attorney]]

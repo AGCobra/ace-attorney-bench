@@ -1,0 +1,20 @@
+{{Expand}}
+{{EvidenceInfo
+|name        = Fog machine
+|image       = Fog Machine.png
+|description = A device that utilizes dry ice to emit a large amount of thick, fog-like vapor.
+|obtained    = Retrieved from the [[reception hall]].
+|episode     = ''[[Turnabout Time Traveler]]''
+}}
+A '''fog machine''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Turnabout Time Traveler|the murder]] of [[Dumas Gloomsbury]]. It generates ambient fog-like vapor using dry ice for wedding receptions at the [[Flying Chapel]]'s [[reception hall]].
+
+==Murder in the fog==
+:''Main article: [[Turnabout Time Traveler]]''
+When Gloomsbury was murdered on the Flying Chapel, Wright suggested that the fog machines might have been used to cool his body and thus obfuscate the time of death. While this theory turned out to be incorrect, the machines were later revealed to have played a crucial role in the murder, as [[Pierce Nichody|the killer]] had taken advantage of the fog to murder Gloomsbury unseen during the wedding reception of [[Ellen Wyatt]] and [[Sorin Sprocket]].
+
+==Contents==
+{{Quote||Large amounts of dry ice were placed in the fog machine to produce a thick fog during the reception.}}
+
+{{EvidenceNavBoxSoJ}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Spirit of Justice]]

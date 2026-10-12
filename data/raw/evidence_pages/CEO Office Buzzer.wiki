@@ -1,0 +1,14 @@
+{{EvidenceInfo
+|name        = CEO office buzzer
+|image       = Alarm.png
+|description = Connected to [[Security Room|the basement Security Guard Office]]. There are no fingerprints on it.
+|type        = Other
+|obtained    = Found in the [[KB Security]] [[CEO's office|CEO's Office]].
+|episode     = ''[[The Stolen Turnabout]]''
+}}
+A '''buzzer in the [[CEO's office]]''' at [[KB Security]] was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[The Stolen Turnabout|the murder]] of [[Kane Bullard]].
+
+{{Stub}}
+{{EvidenceNavBoxT&T}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Trials and Tribulations]]

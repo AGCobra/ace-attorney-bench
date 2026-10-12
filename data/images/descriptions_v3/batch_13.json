@@ -1,0 +1,57 @@
+{
+"Landscape Painter in Sound.png": {
+ "tiles_read": {"r1c1.png": "", "r1c2.png": "", "r1c3.png": "", "r2c1.png": "[mirrored decorative script, start of bottom line]", "r2c2.png": "Lami\n\"Sight-Seeing\"\n[mirrored decorative script, middle of bottom line]", "r2c3.png": "miroir\ning\" Musique\n[mirrored decorative script, end of bottom line]..."},
+ "candidates_checked": {},
+ "use": "Landscape Painter in Sound.png",
+ "use_tiles_read": {},
+ "kind": "drawing",
+ "description": "A painted postcard-style picture with a thin brown border on a cream background. In the center of a forest clearing, a figure in a dark blue hooded robe patterned with gold constellation-like lines, wearing a dark face covering, sits on an ornate white wrought-iron chair facing left, reaching out with a paintbrush toward a blank white canvas on a wooden easel. A white ruffled cloth drapes over the figure's lap and down to the ground. Behind them stands a tall orange cliff with a single white waterfall in its center, and above the cliff a large glowing yellow sun with radiating rainbow-colored light streaks. Dark green and violet-blue trees frame both sides; the foreground is purple ground dotted with small multicolored flowers and floating glowing orbs. A bright green patch of grass surrounds the easel and chair. In the lower right, in white stylized lettering: \"Lamiroir\" in large letters, below it \"\"Sight-Seeing\" Musique\", and below that a single line of smaller ornate text that is rendered mirrored/reversed and is not legible as written; it ends with \"...\".",
+ "legibility": "partial",
+ "unreadable": "The bottom line of small text is written in mirrored, heavily stylized decorative script and cannot be transcribed reliably even at full resolution.",
+ "lyrics": false
+},
+"TurnaboutAcademyPicture1.png": {
+ "tiles_read": {"r1c1.png": "", "r1c2.png": "", "r1c3.png": "", "r2c1.png": "", "r2c2.png": "", "r2c3.png": ""},
+ "candidates_checked": {},
+ "use": "TurnaboutAcademyPicture1.png",
+ "use_tiles_read": {},
+ "kind": "photo",
+ "description": "A white-bordered photo of two people in a room at night. In the center front, a young woman with shoulder-length brown hair and a sunflower hair ornament smiles, wearing a dark gray sailor-style school uniform with a gold shield emblem on the chest and a yellow neckerchief. Behind her stands a taller person with long wavy brown hair held by gold clasps, smiling broadly, wearing a green track jacket with white stripes over a white button-up shirt with pens in the breast pocket; their hands rest on the young woman's shoulders. Behind them is a large window showing a dark starry sky and a crescent moon, framed by lavender curtains on both sides. On the upper left wall hangs a round silver analog clock with hands near 6:05. At lower left, a painting on a wooden easel shows a girl in profile with a long braid, a white wide-brimmed hat with a sunflower, a white blouse with a yellow bow, and a pink skirt. On the right, on a wooden table, stands a large white angular sculpture of a figure with raised arms, one hand holding a torch-like spike, hook shapes with rings, two spheres, and dark chains wrapped around its base, with some white dust on the table around it. Behind the sculpture's base on the table sits a spool of gray rope with gold ends.",
+ "legibility": "no text",
+ "unreadable": "",
+ "lyrics": false
+},
+"Poker table.png": {
+ "tiles_read": {"r1c1.png": "7", "r1c2.png": "", "r1c3.png": "K\nA\nA\nA", "r2c1.png": "7\n7\n7\nA", "r2c2.png": "A\nVol-8\nA\nA", "r2c3.png": ""},
+ "candidates_checked": {},
+ "use": "Poker table.png",
+ "use_tiles_read": {},
+ "kind": "photo",
+ "description": "A white-bordered photo looking down at an angle onto a wooden table with red armchairs behind it on the upper left and upper right and a green floor visible around it. Upper left on the table lies a face-down deck of cards with a blue patterned back. Top center, a green glass bottle lies on its side with its neck pointing toward the viewer and left. Upper right: a king of hearts, then a king of spades and a king of diamonds overlapping, then an ace of clubs, and below them an ace of hearts set apart. Many gray-and-white poker chips (some stacked) and several red-and-white chips are scattered on the right side. On the lower left, a row of overlapping face-up cards: seven of hearts, seven of diamonds, seven of clubs, an ace of spades with an ornate spade and small print and the handwritten-style text \"Vol-8\" near its corner, and an ace of diamonds on top. Four red-and-white chips sit near those cards, and one large gray-and-white chip lies in the lower center. A card lies on the floor at the far lower left and another at the far top center beyond the table.",
+ "legibility": "partial",
+ "unreadable": "The small print in the center of the ace of spades is too small to read even at full resolution.",
+ "lyrics": false
+},
+"MagnifiDead.png": {
+ "tiles_read": {"r1c1.png": "", "r1c2.png": "", "r1c3.png": "[illegible label on IV bag]", "r2c1.png": "", "r2c2.png": "", "r2c3.png": ""},
+ "candidates_checked": {},
+ "use": "MagnifiDead.png",
+ "use_tiles_read": {},
+ "kind": "photo",
+ "description": "A white-bordered photo of a hospital room in teal tones. An elderly man with white hair, bushy white eyebrows and a long white mustache lies propped up in a bed against a peach pillow, eyes shut and grimacing, wearing a purple nightcap with pink spade patterns and a white pom-pom and an open green robe with dark lapels. Two electrode pads on his bare chest connect by wires running to the right toward a monitor behind the bed. His right arm (viewer's right) lies extended, with an IV needle taped to the bed sheet beside it and a tube running up to a hanging IV bag of green liquid with a blue top and an illegible dark label, on a pole at the upper right next to medical machines with small displays and red lights. On the upper left, on a bedside cabinet, sits a clown doll with red hair, a purple star-patterned cone hat, a red nose, a teal ruff collar and a green outfit; one of its eyes is a dark hole. On the green blanket over his lap lies an open book with handwritten lines and a black-and-gold pen on it. In the foreground, on a tan overbed table and the blanket edge, lie an ornate gold flintlock-style pistol with a brown checkered grip, a syringe with green liquid, and an open brown quilted case containing gray items and green objects.",
+ "legibility": "none",
+ "unreadable": "The label on the IV bag and the writing in the open book are drawn as indistinct marks and cannot be read.",
+ "lyrics": false
+},
+"Dead Clay.png": {
+ "tiles_read": {"r1c1.png": "", "r1c2.png": "", "r1c3.png": "", "r2c1.png": "", "r2c2.png": "", "r2c3.png": ""},
+ "candidates_checked": {},
+ "use": "Dead Clay.png",
+ "use_tiles_read": {},
+ "kind": "photo",
+ "description": "A white-bordered photo of a young man with spiky black hair lying on his back on a gray floor, diagonally from upper left to lower right, eyes closed and teeth slightly bared, with a small bandage on his nose and a black headband with a small orange dot. He wears an orange spacesuit with a silver neck ring, a gray hose loop on his shoulder, a white diagonal stripe, and a black glove on his left hand; his right hand is bare and raised palm-up near his head. A dark knife handle protrudes from the upper left chest, piercing a round dark-blue badge with a red and white burst design, and a red bloodstain spreads around it over the suit's buttons and stripe. At the upper right lies a separate round white-and-gold canister or helmet piece with a blue emblem and a red-ringed opening. A yellow curved shape is painted on the floor at the far left edge.",
+ "legibility": "no text",
+ "unreadable": "",
+ "lyrics": false
+}
+}

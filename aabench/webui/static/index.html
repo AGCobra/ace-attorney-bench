@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ace Attorney Bench</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="scales">⚖</span> Ace Attorney Bench</div>
+  <nav class="tabs" role="tablist">
+    <button class="tab active" data-tab="live" role="tab">Live run</button>
+    <button class="tab" data-tab="past" role="tab">Past runs</button>
+  </nav>
+  <div class="conn" id="conn" title="Connection to the local server">●</div>
+</header>
+
+<main class="layout">
+  <!-- Left: run controls / past runs -->
+  <aside class="side">
+    <section id="pane-live" class="pane">
+      <form id="runForm" class="card form" autocomplete="off">
+        <h2>New run</h2>
+        <label>Models <small class="hint">add one or more; they run at the same time</small>
+          <div id="chips" class="chips"></div>
+          <div class="addrow">
+            <input id="model" list="modelList" spellcheck="false" placeholder="model id, e.g. google/gemma-4-31b-it:free">
+            <button type="button" id="addModel" class="small">+ Add</button>
+          </div>
+          <datalist id="modelList"></datalist>
+          <small id="modelHint" class="hint"></small>
+        </label>
+        <label>Mode
+          <select id="mode">
+            <option value="auto">Auto (each model by whether it takes images)</option>
+            <option value="text">Text (images described)</option>
+            <option value="multimodal">Multimodal (images shown)</option>
+          </select>
+        </label>
+        <div class="row">
+          <label>Game
+            <select id="game"><option value="">All games</option></select>
+          </label>
+          <label>Case
+            <select id="case"><option value="">All cases</option></select>
+          </label>
+        </div>
+        <label>Task IDs <small class="hint">optional, e.g. pw1-01-01 tt-05</small>
+          <input id="ids" spellcheck="false" placeholder="all matching tasks">
+        </label>
+        <div class="row">
+          <label>Random sample <input id="sample" type="number" min="1" placeholder="—"></label>
+          <label>Parallel per model <input id="concurrency" type="number" min="1" max="8" value="1"></label>
+        </div>
+        <div class="row">
+          <label>Max penalties <input id="max_penalties" type="number" min="1" value="5"></label>
+          <label>Max actions <input id="max_actions" type="number" min="1" value="40"></label>
+        </div>
+        <label>Reasoning effort
+          <select id="reasoning_effort">
+            <option value="">Model default</option><option>low</option><option>medium</option><option>high</option>
+          </select>
+        </label>
+        <label class="check"><input type="checkbox" id="sequential"> One model at a time, in the order added (instead of all at once)</label>
+        <label class="check"><input type="checkbox" id="wait_for_quota"> When the daily free-request limit runs out, wait for it to reset and carry on</label>
+        <div class="count" id="taskCount"></div>
+        <div class="buttons">
+          <button type="submit" id="startBtn" class="primary">▶ Start</button>
+        </div>
+        <div id="formMsg" class="msg"></div>
+      </form>
+
+      <section class="card">
+        <div class="cardhead">
+          <h2>Runs</h2>
+          <button id="stopAll" class="small danger" title="Stop every running model">■ Stop all</button>
+        </div>
+        <ol id="liveRuns" class="runs live"></ol>
+        <div id="batchInfo" class="runinfo muted"></div>
+      </section>
+
+      <section class="card">
+        <div class="cardhead">
+          <h2>Watching</h2>
+          <label class="follow"><input type="checkbox" id="follow" checked> follow live</label>
+        </div>
+        <div id="runInfo" class="runinfo muted">Pick a run above.</div>
+        <div class="buttons" id="runBtns">
+          <button type="button" id="stopBtn" class="danger small hidden">■ Stop this run</button>
+          <button type="button" id="resumeBtn" class="small hidden">▶ Resume</button>
+        </div>
+        <ol id="queue" class="queue"></ol>
+        <div id="tally" class="tally"></div>
+      </section>
+    </section>
+
+    <section id="pane-past" class="pane hidden">
+      <section class="card">
+        <div class="cardhead"><h2>Past runs</h2><button id="refreshRuns" class="small">↻</button></div>
+        <ol id="runs" class="runs"></ol>
+      </section>
+      <section class="card">
+        <h2 id="epHead">Episodes</h2>
+        <ol id="episodes" class="queue"></ol>
+      </section>
+      <section class="card replay hidden" id="replayCtl">
+        <h2>Replay</h2>
+        <div class="buttons">
+          <button id="rpPlay" class="primary">▶ Play</button>
+          <button id="rpStep">Step</button>
+          <button id="rpAll">Show all</button>
+        </div>
+        <label>Speed
+          <select id="rpSpeed"><option value="2500">Slow</option><option value="1200" selected>Normal</option><option value="400">Fast</option></select>
+        </label>
+        <div id="rpPos" class="muted"></div>
+      </section>
+    </section>
+  </aside>
+
+  <!-- Center: the courtroom -->
+  <section class="court card">
+    <div class="casebar">
+      <div>
+        <div class="game" id="cGame">—</div>
+        <div class="case" id="cCase">Pick a run to watch</div>
+        <div class="ce" id="cCE"></div>
+      </div>
+      <div class="status">
+        <div class="badges" id="cBadges"></div>
+        <div class="penalties" id="cPen" title="Penalties"></div>
+      </div>
+    </div>
+    <div class="testimony" id="testimony"><div class="empty">The testimony will appear here.</div></div>
+    <div class="pending hidden" id="pending"></div>
+    <div class="feed" id="feed"></div>
+  </section>
+
+  <!-- Right: Court Record -->
+  <aside class="record card">
+    <div class="cardhead">
+      <h2>Court Record</h2>
+      <div class="seg" id="recTabs">
+        <button class="on" data-kind="evidence">Evidence</button><button data-kind="profile">Profiles</button>
+      </div>
+    </div>
+    <div id="record" class="items"><div class="empty">—</div></div>
+  </aside>
+</main>
+
+<div id="shout" class="shout" aria-hidden="true"></div>
+<div id="banner" class="banner" aria-hidden="true"></div>
+<div id="modal" class="modal hidden" role="dialog" aria-modal="true">
+  <div class="modalbox">
+    <button class="close" id="modalClose" aria-label="Close">✕</button>
+    <div id="modalBody"></div>
+  </div>
+</div>
+<script src="/static/app.js"></script>
+</body>
+</html>

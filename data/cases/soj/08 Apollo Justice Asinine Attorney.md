@@ -1,0 +1,475 @@
+# Apollo Justice: Asinine Attorney
+*Phoenix Wright: Ace Attorney - Spirit of Justice*
+
+- **Defense:** Apollo Justice
+- **Assistants:** Athena Cykes , Trucy Wright
+- **Prosecutor:** Klavier Gavin
+- **Defendant:** Rayfa Padma Khura'in
+
+## Court Record (all items in the case)
+
+- **Attorney's Badge** (evidence)
+  - My beloved attorney's badge. Wearing it gets me raring to go.
+- **Nine-Tails Vale Guidebook** (evidence)
+  - A guidebook for Nine-Tails Vale, a village known for its Japanese ambience and its legends of creatures like the Nine-Tailed Fox.
+- **Penrose Theater Flyer** (evidence)
+  - Witness wicked magical acts performed by our flashy miracle-working magicians, this week at the Penrose Theater!
+- **Space Center Pamphlet** (evidence)
+  - A pamphlet for the Cosmos Space Center, a place teeming with knowledge on the wonders of the universe.
+- **Lotus Root** (evidence)
+  - A Nine-Tails Vale local specialty. A stunningly delicious vegetable used as a topping at the Cat's Tail Noodles stand.
+- **Warding Charm** (evidence)
+  - A warding charm received from Jinxie. These charms are the village's best-selling souvenirs.
+- **Legend of Kyubi Scroll** (evidence)
+  - A scroll illustrating the Nine-Tailed Fox and a seemingly endless parade of horrifying creatures.
+- **Steel Samurai Poster** (evidence)
+  - A poster featuring the protector of Neo Olde Tokyo, the Steel Samurai. Mr. Edgeworth dropped it in front of the theater.
+- **Promo Video** (evidence)
+  - A promotional video featuring Trucy's magic show that starts tomorrow. Trucy was nice enough to give us a copy.
+- **The Amazing Mr. Hat** (evidence)
+  - Trucy's signature trick. It seems he's going to play a big part in tomorrow's show, as well.
+- **Athena Cykes** (profile, age 19)
+  - The youngest lawyer in our agency. She's off today, so she's out having fun somewhere.
+- **Trucy Wright** (profile, age 17)
+  - A magician with real talent. She's too busy rehearsing for her magic show to come today.
+- **Rayfa Padma Khura'in** (profile, age 14)
+  - The crown princess of the Kingdom of Khura'in. Mr. Wright saddled me with the task of showing her around.
+- **Klavier Gavin** (profile, age 26)
+  - Mr. Rockstar Prosecutor himself, he was once the frontman of a band called the Gavinners.
+- **Jinxie Tenma** (profile, age 16)
+  - A girl who was involved in a past case of mine. It seems she and Athena have become good friends.
+
+## Cross-examination 1: My Dream Destination  `soj-08-01`
+Witness: Ahlbi, Rayfa  
+Not in the benchmark · gimmicks: 3d_object_answer, dialogue_choice, evidence_prompt, image_answer, multi_step_present
+
+### Testimony
+
+> **Rayfa:** I saw it on TV some time ago.
+> **Rayfa:** It has a uniquely Japanese building with a many-tailed creature in front.
+> **Rayfa:** And there is a flashy, yet cool individual who performs wicked feats of wonder.
+> **Rayfa:** I find it terribly hard to explain, but suffice to say, it is an incredible place.
+
+### Statement 1
+> **Ahlbi:** I saw it on TV some time ago.
+
+- **[Press]**
+  - **Apollo:** Hold it!
+  - **Apollo:** Do you enjoy watching TV?
+  - **Rayfa:** I do. Dramas, action shows, prime time shows, documentaries -- I watch them all, and often.
+  - **Apollo:** As crown princess, you should probably watch the news, too.
+  - **Rayfa:** Why youuu...! That is something that Nayna would say! And that is a penalty-worthy offense!
+  - **Apollo:** W-WAIT A SEC! Can we pretend I never said that?!
+  - **Rayfa:** ............ Very well. As long as you never do it again. Now, to continue my testimony...
+
+### Statement 2
+> **Rayfa:** It has a uniquely Japanese building with a many-tailed creature in front.
+
+- **[Press]**
+  - **Apollo:** Hold it!
+  - **Apollo:** There is a "many-tailed creature" there?
+  - **Rayfa:** Yes. I distinctly recall that there was a creature with multiple tails. The tails were white and thin, and protruded from its posterior.
+  - **Apollo:** (A creature with multiple tails? I wonder... Could Rayfa's dream destination actually be...?)
+- **[Present Nine-Tails Vale Guidebook (if Penrose Theater Flyer was not presented to third statement)]**
+  - **Apollo:** Objection!
+  - **Apollo:** Take a look at this!
+  - **Judge:** Is that... a guidebook?
+  - **Apollo:** Yup. It's for Nine-Tails Vale -- and old village with a distinctly Japanese ambience.
+  - **Rayfa:** Oh... A Japanese style village? In America?
+  - **Apollo:** We ARE a country of immigrants, after all! The village has a legend about a Nine-Tailed Fox..
+  - **Rayfa:** A Nine-Tailed Fox? Does such a creature truly exist?
+  - **Apollo:** Uh, that's a tale for another time, princess...
+  - **Klavier:** Well, Herr Forehead? How do you intend to figure out if that village is her dream destination or not?
+  - **Apollo:** Everyone has the day off today at our firm. (Well, everyone except ME.) And as it just so happens... Athena's spending her day at Nine-Tails Vale. She says something about going to meet a friend there. We can video chat with her by phone and have her take us around the village. Then maybe we'll find something that jogs Her Benevolence's memory!
+  - **Rayfa:** Nice thinking, Horn Head! It seems you are not as big of a lamebrain as I thought. Now, let us waste no more time! For the very future of our two countries lies in the balance!
+  - **ring**
+  - **click**
+  - **Apollo:** Athena? Sorry to bother you on your day off, but I've got a favor to ask of you.
+  - **Athena:** Hm... I see... Sounds like yet another classic Apollo jam... All right! You can count on me! Oh, and I wanted to say hello to everyone in court today! Athena Cykes here! I'm a lawyer at the Wright Anything Agency! Nice to meet you!
+  - **???:** Umm, Athena...? Who are you talking to?
+  - **Athena:** Oh, right, I haven't introduced you! This is my friend Jinxie Tenma. She lives in this village, and is an expert on yokai -- or "Japanese spirits and demons." Say hi to everyone in this video chat, Jinxie.
+  - **Jinxie:** Video... chat?
+  - **Athena:** Yeah, look. That's Apollo there. You remember him, right?
+  - **Jinxie:** Ah! Th-Thank you for everything you did for me!
+  - **Apollo:** No prob, Jinxie. I just remember you kept thinking I was a red demon the whole trial. Okay, I don't want to rush you, but... we need to start looking into whether Nine-Tails Vale is the princess's dream destination.
+  - **Athena:** You got it! The Cykes Division of Wright Anything Agency is on the case! And while we're at it, we can show everyone what a fun place this is to visit. Let's do this!
+  - **Jinxie:** L-Let's... do this...!
+  - ▸ **[Examine]**
+    - ▸ **[Nine-Tailed Fox]**
+      - **Apollo:** (I wonder if what Rayfa saw might have been the Nine-Tailed Fox.) Could you tell us all you know about the Nine-Tailed Fox, Jinxie?
+      - **Jinxie:** He's the village's guardian yokai who protects us from countless other evil yokai, like... funayerei, a vengeful ghost that sinks ships; ushi-oni, a horrible man-eating monster... kamaitachi, a terrible creature that slices people up; shichinin misaki, ghosts that kill...
+      - **Athena:** Umm, Jinxie? Let me stop you right there before you really freak me out...
+      - **Jinxie:** Whoops! Sorry... The Nine-Tailed Fox defeated each and every one of those terrifying yokai... and then finally sealed away their boss Tenma Taro, thereby saving our village. This scroll includes illustrations of the battles, and describes the whole story in detail. It even includes stories on the dozens of even more terrifying yokai that were involved. If I told you about them, y-you'd be too scared to go to the bathroom at night!
+      - **Apollo:** (Oh, come on, how scary could they really be?)
+      - *Legend of Kyubi Scroll added to the Court Record.*
+    - ▸ **[Noodle Cart]**
+      - **Jinxie:** This shop serves Cat's Tail Noodles, a local specialty in Nine-Tails Vale.
+      - **Apollo:** (If it's a local favorite, it could've been on the show Rayfa saw.) Why's it called Cat's Tail Noodles, anyway?
+      - **Jinxie:** It's simple... Because the noodles look like the tail of a cat. They come in a bowl of broth that includes scary-looking cat-shaped fish cakes!
+      - **Athena:** Whoa... Now this, I have to try!
+      - **sluuuuurp* *slurp* *slurp* *sluuurp**
+      - **Apollo:** No fair! I wanna try some, too!
+      - **Athena:** Sorry, maybe when you're done with work, Apollo. But I can tell you, it's REALLY good! And this tempura... It tastes like... lotus root?
+      - **Jinxie:** That's right! Our locally-grown lotus roots are the best. You should introduce it too all your viewers!
+      - **Apollo:** (Yeah... All four of us.)
+      - *Lotus Root added to the Court Record.*
+    - ▸ **[Spider]**
+      - **Jinxie:** This is the village souvenir shop.
+      - **Apollo:** (Oh! Maybe this souvenir store is what Rayfa saw on TV!) What's the hottest-selling souvenir in your village, Jinxie?
+      - **Jinxie:** Right now, these warding charms are flying off the shelves. It is said that a lawyer once stuck one of these on his forehead... which enabled him to snatch victory from the jaws of defeat.
+      - **Apollo:** (Wait, is she talking about me...?)
+      - **Jinxie:** Here, this one's on the house!
+      - **Athena:** Sacré bleu! Y-You didn't need to stick it to my phone...
+      - *Warding Charm added to the Court Record.*
+  - *(Examining Nine-Tailed Fox, Noodle Cart and Spider leads to:)*
+  - **Athena:** ...And that's the way it is. Nine-Tails Vale is a fabulous tourist destination, replete with monstrous yokai. This has been Athena Cykes, signing off!
+  - **Judge:** Well, Mr. Justice? Are you ready to continue with this trial now?
+  - **Apollo:** (Rayfa said she saw a creature with multiple tails on TV. If I show her the Nine-Tailed Fox and she recognizes it... then I should be able to prove that it's Nine-Tails Vale that she wants to visit!)
+  - **Judge:** Please don't keep us waiting. Show us a piece of evidence proving where Her Benevolence wants to visit!
+  - ▸ **[Present Legend of Kyubi Scroll]**
+    - **Apollo:** Take that!
+    - *Leads to: "This scroll of legends shows what the Nine-Tailed Fox looks like."*
+  - ▸ **[Present anything else]**
+    - **Apollo:** Take that!
+    - **Apollo:** Her dream destination is Nine-Tails Vale, and this piece of evidence will prove it!
+    - **Klavier:** Wow, look at the genius over there, ladies and gentlemen!
+    - **Apollo:** Huh...?
+    - **Klavier:** Bravo! You must be the only person here... who sees how that could lead us to Her Benevolence's dream destination. Think you can explain your ingenious insight to everyone in this courtroom, Herr Forehead?!
+    - **Apollo:** Uhh... To be perfectly honest, I don't have a clue.
+    - **Klavier:** Perhaps Prosecutor Gavin should start calling you "Herr Blockhead" from now on instead.
+    - **Apollo:** Please let me try that again!
+    - **Judge:** Very well, Mr. Justice.
+    - *Leads back to: "Show us a piece of evidence proving where Her Benevolence wants to visit!"*
+  - **Apollo:** This scroll of legends shows what the Nine-Tailed Fox looks like. Your Benevolence. Would you please take a good look at it? Isn't this the "many-tailed creature" you mentioned seeing at your dream destination?
+  - **Rayfa:** ...............
+  - **Judge:** A-Are you all right, young lady? Are you not feeling well?
+  - **Rayfa:** Th-They're all so hideous... And what is that caught in the fangs of this last one...? Eeeeeeeeeeeek!
+  - **Klavier:** She's the crown princess of a kingdom, Herr Forehead, so show her a little more respect. Onlyr an über-creep like you would enjoy scaring her with such abominable creatures.
+  - **Judge:** Hmm... I can't say that I approve of what you just did, Mr. Justice.
+  - **Apollo:** (The thanks I get for just doing my job...)
+  - **Judge:** Well, it seems the defense believes he has the answer. Does his choice of Nine-Tails Vale meet your approval, Your Benevolence?
+  - **Rayfa:** Of course, it does not! I would never want to see such terrifying monsters! Now I will never be able to go to the royal restroom alone at night, ever again!
+  - **Klavier:** Just call my name and I'll be there to escort you, milady.
+  - **Rayfa:** Quiet, Drill Head! The creature I saw was definitely not as terrifying as that!
+  - **Judge:** This is a classic case of defeating one's own purpose. Mr. Justice is somewhat of an expert.
+  - **Apollo:** N-NOOOOOOOOOOOOO! (It was so hard just getting THIS far...)
+  - **Judge:** Hmm... I'm afraid the princess will have to cancel her travel plans and return home.
+  - **Apollo:** Objection!
+  - **Apollo:** N-Not so fast! We've still got a little time! Your Benevolence, you would still like to visit your dream destination if you can, correct?
+  - **Rayfa:** Well, of course I would. Perhaps I should testify once more.
+  - **Apollo:** (Phew... We still have a shot at winning this thing.)
+  - *Changes statement from "It has a uniquely Japanese building with a many-tailed creature in front." to "Perish the thought! It is not some village filled with strange creatures!"*
+- **[Present Nine-Tails Vale Guidebook (if Penrose Theater Flyer was presented to third statement)]** ✅
+  - **Apollo:** Objection!
+  - **Apollo:** Take a look at this!
+  - **Judge:** Is that... a guidebook?
+  - **Apollo:** Yup. It's for Nine-Tails Vale -- and old village with a distinctly Japanese ambience.
+  - **Rayfa:** Oh... A Japanese style village? In America?
+  - **Apollo:** We ARE a country of immigrants, after all! The village has a legend about a Nine-Tailed Fox..
+  - **Rayfa:** A Nine-Tailed Fox? Does such a creature truly exist?
+  - **Apollo:** Uh, that's a tale for another time, princess...
+  - **Klavier:** Well, Herr Forehead? How do you intend to figure out if that village is her dream destination or not?
+  - **Apollo:** Everyone has the day off today at our firm. (Well, everyone except ME.) And as it just so happens... Athena's spending her day at Nine-Tails Vale. She says something about going to meet a friend there. We can video chat with her by phone and have her take us around the village. Then maybe we'll find something that jogs Her Benevolence's memory!
+  - **Rayfa:** Nice thinking, Horn Head! It seems you are not as big of a lamebrain as I thought. Now, let us waste no more time! For the very future of our two countries lies in the balance!
+  - **ring**
+  - **click**
+  - **Apollo:** Athena? Sorry to bother you on your day off, but I've got a favor to ask of you.
+  - **Athena:** Hm... I see... Sounds like yet another classic Apollo jam... All right! You can count on me! Oh, and I wanted to say hello to everyone in court today! Athena Cykes here! I'm a lawyer at the Wright Anything Agency! Nice to meet you!
+  - **???:** Umm, Athena...? Who are you talking to?
+  - **Athena:** Oh, right, I haven't introduced you! This is my friend Jinxie Tenma. She lives in this village, and is an expert on yokai -- or "Japanese spirits and demons." Say hi to everyone in this video chat, Jinxie.
+  - **Jinxie:** Video... chat?
+  - **Athena:** Yeah, look. That's Apollo there. You remember him, right?
+  - **Jinxie:** Ah! Th-Thank you for everything you did for me!
+  - **Apollo:** No prob, Jinxie. I just remember you kept thinking I was a red demon the whole trial. Okay, I don't want to rush you, but... we need to start looking into whether Nine-Tails Vale is the princess's dream destination.
+  - **Athena:** You got it! The Cykes Division of Wright Anything Agency is on the case! And while we're at it, we can show everyone what a fun place this is to visit. Let's do this!
+  - **Jinxie:** L-Let's... do this...!
+  - ▸ **[Examine]**
+    - ▸ **[Nine-Tailed Fox]**
+      - **Apollo:** (I wonder if what Rayfa saw might have been the Nine-Tailed Fox.) Could you tell us all you know about the Nine-Tailed Fox, Jinxie?
+      - **Jinxie:** He's the village's guardian yokai who protects us from countless other evil yokai, like... funayerei, a vengeful ghost that sinks ships; ushi-oni, a horrible man-eating monster... kamaitachi, a terrible creature that slices people up; shichinin misaki, ghosts that kill...
+      - **Athena:** Umm, Jinxie? Let me stop you right there before you really freak me out...
+      - **Jinxie:** Whoops! Sorry... The Nine-Tailed Fox defeated each and every one of those terrifying yokai... and then finally sealed away their boss Tenma Taro, thereby saving our village. This scroll includes illustrations of the battles, and describes the whole story in detail. It even includes stories on the dozens of even more terrifying yokai that were involved. If I told you about them, y-you'd be too scared to go to the bathroom at night!
+      - **Apollo:** (Oh, come on, how scary could they really be?)
+      - *Legend of Kyubi Scroll added to the Court Record.*
+    - ▸ **[Noodle Cart]**
+      - **Jinxie:** This shop serves Cat's Tail Noodles, a local specialty in Nine-Tails Vale.
+      - **Apollo:** (If it's a local favorite, it could've been on the show Rayfa saw.) Why's it called Cat's Tail Noodles, anyway?
+      - **Jinxie:** It's simple... Because the noodles look like the tail of a cat. They come in a bowl of broth that includes scary-looking cat-shaped fish cakes!
+      - **Athena:** Whoa... Now this, I have to try!
+      - **sluuuuurp* *slurp* *slurp* *sluuurp**
+      - **Apollo:** No fair! I wanna try some, too!
+      - **Athena:** Sorry, maybe when you're done with work, Apollo. But I can tell you, it's REALLY good! And this tempura... It tastes like... lotus root?
+      - **Jinxie:** That's right! Our locally-grown lotus roots are the best. You should introduce it too all your viewers!
+      - **Apollo:** (Yeah... All four of us.)
+      - *Lotus Root added to the Court Record.*
+    - ▸ **[Spider]**
+      - **Jinxie:** This is the village souvenir shop.
+      - **Apollo:** (Oh! Maybe this souvenir store is what Rayfa saw on TV!) What's the hottest-selling souvenir in your village, Jinxie?
+      - **Jinxie:** Right now, these warding charms are flying off the shelves. It is said that a lawyer once stuck one of these on his forehead... which enabled him to snatch victory from the jaws of defeat.
+      - **Apollo:** (Wait, is she talking about me...?)
+      - **Jinxie:** Here, this one's on the house!
+      - **Athena:** Sacré bleu! Y-You didn't need to stick it to my phone...
+      - *Warding Charm added to the Court Record.*
+  - *(Examining Nine-Tailed Fox, Noodle Cart and Spider leads to:)*
+  - **Athena:** ...And that's the way it is. Nine-Tails Vale is a fabulous tourist destination, replete with monstrous yokai. This has been Athena Cykes, signing off!
+  - **Judge:** Well, Mr. Justice? Are you ready to continue with this trial now?
+  - **Apollo:** (Rayfa said she saw a creature with multiple tails on TV. If I show her the Nine-Tailed Fox and she recognizes it... then I should be able to prove that it's Nine-Tails Vale that she wants to visit!)
+  - **Judge:** Please don't keep us waiting. Show us a piece of evidence proving where Her Benevolence wants to visit!
+  - ▸ **[Present Legend of Kyubi Scroll]**
+    - **Apollo:** Take that!
+    - *Leads to: "This scroll of legends shows what the Nine-Tailed Fox looks like."*
+  - ▸ **[Present anything else]**
+    - **Apollo:** Take that!
+    - **Apollo:** Her dream destination is Nine-Tails Vale, and this piece of evidence will prove it!
+    - **Klavier:** Wow, look at the genius over there, ladies and gentlemen!
+    - **Apollo:** Huh...?
+    - **Klavier:** Bravo! You must be the only person here... who sees how that could lead us to Her Benevolence's dream destination. Think you can explain your ingenious insight to everyone in this courtroom, Herr Forehead?!
+    - **Apollo:** Uhh... To be perfectly honest, I don't have a clue.
+    - **Klavier:** Perhaps Prosecutor Gavin should start calling you "Herr Blockhead" from now on instead.
+    - **Apollo:** Please let me try that again!
+    - **Judge:** Very well, Mr. Justice.
+    - *Leads back to: "Show us a piece of evidence proving where Her Benevolence wants to visit!"*
+  - **Apollo:** This scroll of legends shows what the Nine-Tailed Fox looks like. Your Benevolence. Would you please take a good look at it? Isn't this the "many-tailed creature" you mentioned seeing at your dream destination?
+  - **Rayfa:** ...............
+  - **Judge:** A-Are you all right, young lady? Are you not feeling well?
+  - **Rayfa:** Th-They're all so hideous... And what is that caught in the fangs of this last one...? Eeeeeeeeeeeek!
+  - **Klavier:** She's the crown princess of a kingdom, Herr Forehead, so show her a little more respect. Onlyr an über-creep like you would enjoy scaring her with such abominable creatures.
+  - **Judge:** Hmm... I can't say that I approve of what you just did, Mr. Justice.
+  - **Apollo:** (The thanks I get for just doing my job...)
+  - **Judge:** Well, it seems the defense believes he has the answer. Does his choice of Nine-Tails Vale meet your approval, Your Benevolence?
+  - **Rayfa:** Of course, it does not! I would never want to see such terrifying monsters! Now I will never be able to go to the royal restroom alone at night, ever again!
+  - **Klavier:** Just call my name and I'll be there to escort you, milady.
+  - **Rayfa:** Quiet, Drill Head! The creature I saw was definitely not as terrifying as that!
+  - **Judge:** This is a classic case of defeating one's own purpose. Mr. Justice is somewhat of an expert.
+  - **Apollo:** N-NOOOOOOOOOOOOO! (It was so hard just getting THIS far...)
+  - *Leads to: "........................"*
+
+### Statement 3 *(hidden until pressed)*
+> **Rayfa:** Perish the thought! It is not some village filled with strange creatures!
+
+- **[Press]**
+  - **Apollo:** Hold it!
+  - **Apollo:** Please look again! Are you sure it wasn't a Nine-Tailed Fox?!
+  - **Rayfa:** How dare you! If you keep sticking that frightening thing in my face... I will never be able to sleep alone at night again!
+  - *.......................*
+  - **Apollo:** (Oh, yeah... I keep forgetting that Rayfa is only fourteen years old...)
+  - **Rayfa:** It was not a place as scary as that.
+
+### Statement 4
+> **Rayfa:** And there is a flashy, yet cool individual who performs wicked feats of wonder.
+
+- **[Press]**
+  - **Apollo:** Hold it!
+  - **Apollo:** A flashy, yet cool individual? Wicked feats of wonder? Could you please be more specific?
+  - **Rayfa:** Hmm... Each feat was as amazing as the last, but I specifially recall... a feat of instantaneous transformation, and one of fire being produced out of thin air. Oh, and then there was the feat of levitation.
+  - **Apollo:** (I'm well acquainted with someone who's really good at stuff like that. Hmm... I wonder if Rayfa's dream destination is actually...)
+- **[Present Penrose Theater Flyer (if Nine-Tails Vale Guidebook was not presented to second statement)]**
+  - **Apollo:** Objection!
+  - **Apollo:** This is a flyer for the great Penrose Theater... a getaway to success for budding entertainers.
+  - **Judge:** Ah, yes, I've heard of it. It's been on TV quite a bit recently.
+  - **Apollo:** That's right. It HAS been on TV. ...And has a flashy, cool person performing wicked feats of wonder!
+  - **Klavier:** I see. Well, that's all very fine and dandy... but how can this single flyer prove that this is the tourist spot we're looking for?
+  - **Apollo:** Oh, that's easy. My boss's daughter is a professional magician, you see. In fact, she should be rehearsing over at the Penrose Theater as we speak. If we call her now, we just might see one of those "feats of wonder" for ourselves.
+  - **Rayfa:** Truly?! Then perhaps I might finally be able to visit my dream destination! Well, what are we waiting for?! Bailiff, bring the digital communication equipment at once!
+  - **Judge:** B-But it's my job to order the bailiff around...
+  - **ring**
+  - **click**
+  - **Apollo:** Hi, Trucy. I know you're busy rehearsing and all, but... if you could spare a minute, there's something I wanted to talk to you about...
+  - **Trucy:** Hey, that sounds like fun. Besides, I'm already done with the first part of rehearsals. I'd love to help! Plus, it'll be some free publicity for the show. Don't touch that dial. The magic's about to begin!
+  - **Apollo:** (It's just a video chat, not live TV...)
+  - **Trucy:** Greetings to my viewers there in the courtroom! Can everybody hear me? It's me -- Magical Girl Trucy Wright, at your service! Welcome to my special backstage tour of the Penrose Theater! I'd like to thank you all for coming to see me today!
+  - **Apollo:** (I sure hope she remembers to keep this "special backstage tour" short...)
+  - **Trucy:** Unfortunately, the stage is currently being used for rehearsals! So let's head on outside to the front of the theater, where we won't get in the way. Three, two, one... Ta-dah! And there you have it! My magic has safely teleported us outside.
+  - **Apollo:** (Whoa...!)
+  - **Trucy:** If you see anything that interests you, Apollo, just say the word and I'll check it out.
+  - **Apollo:** Okay, thanks Trucy! You're a lifesaver!
+  - ▸ **[Examine]**
+    - ▸ **[Poster]**
+      - **Apollo:** (Now there's a flashy, cool-looking person in this poster.) That's our Trucy!
+      - **Trucy:** Yep! Our show is back by popular demand! And opening day is tomorrow! But it won't just be the exact same show -- we'll be doing some new magic tricks, too. Here's a promo video to give you a little taste of what's in store! If you like it and want to see more, make sure to come on down to the show!
+      - *Promo Video added to the Court Record.*
+      - **Apollo:** (She said she'd help, but she's doing a really good job of using me to plug her show...)
+    - ▸ **[Man with Dog]**
+      - **Apollo:** (He's really transfixed by the poster. Maybe he's a theater regular.) If he's a regular theater-goer, it's possible he knows about the so-called "feats of wonder"!
+      - **Trucy:** Okay, I'll ask. Excuse me. Sorry to bother, but... I was wondering, do you come to see shows at the Penrose Theater often?
+      - **Man:** Sure, all the time. Ah! You're Trucy Wright! I'm a huge fan of yours!
+      - **Trucy:** Wow, thanks! Would you mind telling me which trick you think is best so far?
+      - **Man:** The best trick so far? Hmm... I'd say it would have to be your Amazing Mr. Hat trick. The way he moves around the stage as if he were alive... It never fails to amaze me.
+      - **Trucy:** Oh, stop, you're embarrassing me! But I'm happy to say, he will be a big part of my performance tomorrow! So to all of your Mr. Hat fans out there, this is one show you won't want to miss!
+      - **Apollo:** (I really can't help but feel she's just using me to plug the show right now...)
+      - *Mr. Hat added to the Court Record.*
+    - ▸ **[Penrose Theater]**
+      - **Apollo:** (Hey, that's Chief Prosecutor Edgeworth. And he just came out of the theater! Wait, he couldn't be the flashy, cool person Rayfa was talking about, could he?)
+      - **Trucy:** Mr. Edgeworth!
+      - **Edgeworth:** Hm?! ...Oh, it's you.
+      - **Trucy:** Yup! Trucy Wright -- in the flesh! So, what brings you here?
+      - **Edgeworth:** Oh, um... Actually, I came to see the show.
+      - **Apollo:** ...But there's no show today. Only rehearsals.
+      - **Edgeworth:** ! ...Which is why I'm now leaving. .........Now, if you'll excuse me, I've got a pressing matter to which I must attend.
+      - **Trucy:** That's strange. He came to see the show, and now he's suddenly got pressing business? ...Oh, look. He dropped something. .........This is a poster for The Steel Samurai stage show that's playing here next month! The tickets went on sale today, and each one comes with one of these posters.
+      - **Apollo:** (Chief Prosecutor Edgeworth is a fan of the Steel Samurai...? ...Nah, he couldn't be...))
+      - *Steel Samurai Poster added to the Court Record.*
+  - *(Examining Poster, Man with Dog and Penrose Theater leads to:)*
+  - **Apollo:** Thanks, Trucy. I think I've seen everything I needed to.
+  - **Trucy:** Great! Well, everyone, I hope to see you at one of my shows next time! Until then... Have a magical day!
+  - **Judge:** Well, Mr Justice? Did you find any clues that might help your case?
+  - **Apollo:** (Rayfa mentioned a "flashy, cool person" and "feats of wonder" in her testimony. These two phrases might be the key to figuring out her dream destination!)
+  - **Judge:** What evidence do you have that could prove that this is the princess's dream destination?
+  - ▸ **[Present Promo Video]**
+    - **Apollo:** Take that!
+    - *Leads to: "As you all already know, the answer is right here in this promo video."*
+  - ▸ **[Present anything else]**
+    - **Apollo:** Take that!
+    - **Apollo:** Well? What do you think of this, Your Benevolence?! Do you like it?!
+    - **Rayfa:** ...Horn Head. Do you believe that any interest I might have in that piece of evidence... would somehow prove my dream destination to be the Penrose Theater?
+    - **Apollo:** I just thought it might make a nice souvenir if you liked it. And then, when you're back in Khura'in, you'd tell your people what a great country this is!
+    - **Rayfa:** I do not care for that piece of evidence OR your clumsy speculation!
+    - **Judge:** Hmm... And might I add, this court doesn't look kindly on bribery, Mr. Justice.
+    - **Apollo:** Understood, Your Honor... Please let me try that again.
+    - *Leads back to: "What piece of evidence do you have that could prove that this is the princess's dream destination?"*
+  - **Apollo:** As you all already know, the answer is right here in this promo video.
+  - *Gallery:
+
+Yes! I was hoping we'd get to watch that! All right, it's Trucy time! She may be small, but she's got a big heart!*
+  - **Judge:** So, is the princess's dream destination a magic show? Even if it's not the exact same show, that promo video just might jog her memory.
+  - **Klavier:** Ja, I'd say it's worth a try, Your Honor.
+  - **Judge:** Truth be told, I'm itching to see what the new show is all about!
+  - **Rayfa:** Indeed. I, too, can hardly wait! To think I may finally be able to go there...
+  - **Judge:** Very well. Bailiff, please start the video, if you would!
+  - **Judge:** Oh, my! I thought that young lady was about to transform... but she was sawed in half, instead!
+  - **fwoomp**
+  - **Klavier:** Look at those flames coming out of nowhere! This act rocks! ...Though I can't say I'm the biggest fan of watching stuff burn.
+  - **Apollo:** Now she's floating through the air-- No wait! It's a sword trick next!
+  - **stab* *stab* *stab**
+  - **Apollo:** Whoa! Look how many swords they stabbed in there! That's unbelievable!
+  - **Judge:** Well, that was certainly worth a watch.
+  - **Klavier:** Now I want to go see the fräulein's show, too!
+  - **Apollo:** Well, Your Benevolence? Was this what you wanted to see?
+  - **Rayfa:** H-How can you people think nothing of such barbarity?! A young lady being cut in two, scorched by roaring flames, and skewered like a kebab? That is far from entertainment! It is a public execution!
+  - **Apollo:** Uh, you've got it all wrong. It's just a magic show, that's all. She's still very much alive. I mean, you just saw her in the video chat, right?
+  - **Rayfa:** Y-You... nincompoop! What sort of a person could survive being split in twain, burned, and run through? And if there were someone who could, they would be more monster than man!
+  - **Apollo:** (Seriously?!)
+  - **Rayfa:** Ah, now I see. That place is, in fact, a haunted house! I would never, ever go to such a place!
+  - **Apollo:** Ah... Umm... (You've got to be kidding me...)
+  - **Klavier:** Apparently, the people of Khura'in have never heard of magic tricks. Only you could wind up with such a client, Herr Forehead. So, ready to concede yet?
+  - **Judge:** Hmm... I'm afraid the princess will have to cancel her travel plans and return home.
+  - **Apollo:** Objection!
+  - **Apollo:** N-Not so fast! We've still got a little time! Your Benevolence, you would still like to visit your dream destination if you can, correct?
+  - **Rayfa:** Well, of course I would. Perhaps I should testify once more.
+  - **Apollo:** (Phew... We still have a shot at winning this thing.)
+  - *Changes statement from "And there is a flashy, yet cool individual who performs wicked feats of wonder." to "It is no haunted house! I am sure of it!"*
+- **[Present Penrose Theater Flyer (if Nine-Tails Vale Guidebook was presented to second statement)]** ✅
+  - **Apollo:** Objection!
+  - **Apollo:** This is a flyer for the great Penrose Theater... a getaway to success for budding entertainers.
+  - **Judge:** Ah, yes, I've heard of it. It's been on TV quite a bit recently.
+  - **Apollo:** That's right. It HAS been on TV. ...And has a flashy, cool person performing wicked feats of wonder!
+  - **Klavier:** I see. Well, that's all very fine and dandy... but how can this single flyer prove that this is the tourist spot we're looking for?
+  - **Apollo:** Oh, that's easy. My boss's daughter is a professional magician, you see. In fact, she should be rehearsing over at the Penrose Theater as we speak. If we call her now, we just might see one of those "feats of wonder" for ourselves.
+  - **Rayfa:** Truly?! Then perhaps I might finally be able to visit my dream destination! Well, what are we waiting for?! Bailiff, bring the digital communication equipment at once!
+  - **Judge:** B-But it's my job to order the bailiff around...
+  - **ring**
+  - **click**
+  - **Apollo:** Hi, Trucy. I know you're busy rehearsing and all, but... if you could spare a minute, there's something I wanted to talk to you about...
+  - **Trucy:** Hey, that sounds like fun. Besides, I'm already done with the first part of rehearsals. I'd love to help! Plus, it'll be some free publicity for the show. Don't touch that dial. The magic's about to begin!
+  - **Apollo:** (It's just a video chat, not live TV...)
+  - **Trucy:** Greetings to my viewers there in the courtroom! Can everybody hear me? It's me -- Magical Girl Trucy Wright, at your service! Welcome to my special backstage tour of the Penrose Theater! I'd like to thank you all for coming to see me today!
+  - **Apollo:** (I sure hope she remembers to keep this "special backstage tour" short...)
+  - **Trucy:** Unfortunately, the stage is currently being used for rehearsals! So let's head on outside to the front of the theater, where we won't get in the way. Three, two, one... Ta-dah! And there you have it! My magic has safely teleported us outside.
+  - **Apollo:** (Whoa...!)
+  - **Trucy:** If you see anything that interests you, Apollo, just say the word and I'll check it out.
+  - **Apollo:** Okay, thanks Trucy! You're a lifesaver!
+  - ▸ **[Examine]**
+    - ▸ **[Poster]**
+      - **Apollo:** (Now there's a flashy, cool-looking person in this poster.) That's our Trucy!
+      - **Trucy:** Yep! Our show is back by popular demand! And opening day is tomorrow! But it won't just be the exact same show -- we'll be doing some new magic tricks, too. Here's a promo video to give you a little taste of what's in store! If you like it and want to see more, make sure to come on down to the show!
+      - *Promo Video added to the Court Record.*
+      - **Apollo:** (She said she'd help, but she's doing a really good job of using me to plug her show...)
+    - ▸ **[Man with Dog]**
+      - **Apollo:** (He's really transfixed by the poster. Maybe he's a theater regular.) If he's a regular theater-goer, it's possible he knows about the so-called "feats of wonder"!
+      - **Trucy:** Okay, I'll ask. Excuse me. Sorry to bother, but... I was wondering, do you come to see shows at the Penrose Theater often?
+      - **Man:** Sure, all the time. Ah! You're Trucy Wright! I'm a huge fan of yours!
+      - **Trucy:** Wow, thanks! Would you mind telling me which trick you think is best so far?
+      - **Man:** The best trick so far? Hmm... I'd say it would have to be your Amazing Mr. Hat trick. The way he moves around the stage as if he were alive... It never fails to amaze me.
+      - **Trucy:** Oh, stop, you're embarrassing me! But I'm happy to say, he will be a big part of my performance tomorrow! So to all of your Mr. Hat fans out there, this is one show you won't want to miss!
+      - **Apollo:** (I really can't help but feel she's just using me to plug the show right now...)
+      - *Mr. Hat added to the Court Record.*
+    - ▸ **[Penrose Theater]**
+      - **Apollo:** (Hey, that's Chief Prosecutor Edgeworth. And he just came out of the theater! Wait, he couldn't be the flashy, cool person Rayfa was talking about, could he?)
+      - **Trucy:** Mr. Edgeworth!
+      - **Edgeworth:** Hm?! ...Oh, it's you.
+      - **Trucy:** Yup! Trucy Wright -- in the flesh! So, what brings you here?
+      - **Edgeworth:** Oh, um... Actually, I came to see the show.
+      - **Apollo:** ...But there's no show today. Only rehearsals.
+      - **Edgeworth:** ! ...Which is why I'm now leaving. .........Now, if you'll excuse me, I've got a pressing matter to which I must attend.
+      - **Trucy:** That's strange. He came to see the show, and now he's suddenly got pressing business? ...Oh, look. He dropped something. .........This is a poster for The Steel Samurai stage show that's playing here next month! The tickets went on sale today, and each one comes with one of these posters.
+      - **Apollo:** (Chief Prosecutor Edgeworth is a fan of the Steel Samurai...? ...Nah, he couldn't be...))
+      - *Steel Samurai Poster added to the Court Record.*
+  - *(Examining Poster, Man with Dog and Penrose Theater leads to:)*
+  - **Apollo:** Thanks, Trucy. I think I've seen everything I needed to.
+  - **Trucy:** Great! Well, everyone, I hope to see you at one of my shows next time! Until then... Have a magical day!
+  - **Judge:** Well, Mr Justice? Did you find any clues that might help your case?
+  - **Apollo:** (Rayfa mentioned a "flashy, cool person" and "feats of wonder" in her testimony. These two phrases might be the key to figuring out her dream destination!)
+  - **Judge:** What evidence do you have that could prove that this is the princess's dream destination?
+  - ▸ **[Present Promo Video]**
+    - **Apollo:** Take that!
+    - *Leads to: "As you all already know, the answer is right here in this promo video."*
+  - ▸ **[Present anything else]**
+    - **Apollo:** Take that!
+    - **Apollo:** Well? What do you think of this, Your Benevolence?! Do you like it?!
+    - **Rayfa:** ...Horn Head. Do you believe that any interest I might have in that piece of evidence... would somehow prove my dream destination to be the Penrose Theater?
+    - **Apollo:** I just thought it might make a nice souvenir if you liked it. And then, when you're back in Khura'in, you'd tell your people what a great country this is!
+    - **Rayfa:** I do not care for that piece of evidence OR your clumsy speculation!
+    - **Judge:** Hmm... And might I add, this court doesn't look kindly on bribery, Mr. Justice.
+    - **Apollo:** Understood, Your Honor... Please let me try that again.
+    - *Leads back to: "What piece of evidence do you have that could prove that this is the princess's dream destination?"*
+  - **Apollo:** As you all already know, the answer is right here in this promo video.
+  - *Gallery:
+
+Yes! I was hoping we'd get to watch that! All right, it's Trucy time! She may be small, but she's got a big heart!*
+  - **Judge:** So, is the princess's dream destination a magic show? Even if it's not the exact same show, that promo video just might jog her memory.
+  - **Klavier:** Ja, I'd say it's worth a try, Your Honor.
+  - **Judge:** Truth be told, I'm itching to see what the new show is all about!
+  - **Rayfa:** Indeed. I, too, can hardly wait! To think I may finally be able to go there...
+  - **Judge:** Very well. Bailiff, please start the video, if you would!
+  - **Judge:** Oh, my! I thought that young lady was about to transform... but she was sawed in half, instead!
+  - **fwoomp**
+  - **Klavier:** Look at those flames coming out of nowhere! This act rocks! ...Though I can't say I'm the biggest fan of watching stuff burn.
+  - **Apollo:** Now she's floating through the air-- No wait! It's a sword trick next!
+  - **stab* *stab* *stab**
+  - **Apollo:** Whoa! Look how many swords they stabbed in there! That's unbelievable!
+  - **Judge:** Well, that was certainly worth a watch.
+  - **Klavier:** Now I want to go see the fräulein's show, too!
+  - **Apollo:** Well, Your Benevolence? Was this what you wanted to see?
+  - **Rayfa:** H-How can you people think nothing of such barbarity?! A young lady being cut in two, scorched by roaring flames, and skewered like a kebab? That is far from entertainment! It is a public execution!
+  - **Apollo:** Uh, you've got it all wrong. It's just a magic show, that's all. She's still very much alive. I mean, you just saw her in the video chat, right?
+  - **Rayfa:** Y-You... nincompoop! What sort of a person could survive being split in twain, burned, and run through? And if there were someone who could, they would be more monster than man!
+  - **Apollo:** (Seriously?!)
+  - **Rayfa:** Ah, now I see. That place is, in fact, a haunted house! I would never, ever go to such a place!
+  - **Apollo:** Ah... Umm... (You've got to be kidding me...)
+  - **Klavier:** Apparently, the people of Khura'in have never heard of magic tricks. Only you could wind up with such a client, Herr Forehead. So, ready to concede yet?
+  - *Leads to: "........................"*
+
+### Statement 5 *(hidden until pressed)*
+> **Rayfa:** It is no haunted house! I am sure of it!
+
+- **[Press]**
+  - **Apollo:** Hold it!
+  - **Apollo:** Please look at this again! Are you sure you're not talking about a magic show?!
+  - **Rayfa:** How dare you! If you keep sticking that frightening thing in my face... I will never be able to sleep alone at night again!
+  - *.......................*
+  - **Apollo:** (Oh, yeah... I keep forgetting that Rayfa is only fourteen years old...)
+  - **Rayfa:** It was not a place as scary as that.
+
+### Statement 6
+> **Rayfa:** I find it terribly hard to explain, but suffice to say, it is an incredible place.
+
+- **[Press]**
+  - **Apollo:** Hold it!
+  - **Apollo:** Is there anything else you could tell me?
+  - **Rayfa:** No, there is nothing else to be said.
+  - **Apollo:** What if you tried remembering really, reeeally hard?!
+  - **Rayfa:** I already told you -- there is nothing else!
+  - **Klavier:** The princess has already answered you, Herr Forehead, so try not to be so rude, ja?
+  - **Apollo:** (Easy for you to say -- I've got next to nothing to go on.)
+
+**Solutions:** present Nine-Tails Vale Guidebook at statement 2; present Penrose Theater Flyer at statement 4

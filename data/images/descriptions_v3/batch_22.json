@@ -1,0 +1,90 @@
+{
+"Incuritis article.png": {
+ "tiles_read": {"r1c1.png": "Incuritis S\nFirst Case I\nDisease strikes closer to\nhome than ever before", "r1c2.png": "s Syndrome\ne In Country", "r2c1.png": "home than ever before\nHo", "r2c2.png": "Hospital"},
+ "candidates_checked": {},
+ "use": "Incuritis article.png",
+ "use_tiles_read": {},
+ "kind": "document",
+ "description": "Incuritis Syndrome\nFirst Case In Country\n\nDisease strikes closer to\nhome than ever before\n\n[Photo caption sign:] Hospital\n\nA newspaper page on mottled beige paper with a bordered frame. Below the headline, the left column has blurred body text and a small line chart with dotted horizontal gridlines showing a blue line and a red line both rising toward the right, with unlabeled axis markers; a narrow blurred text column sits in the middle; the right side holds a color picture of a multi-storey grey concrete building with trees in front, a blue sky, and a low sign at lower left reading \"Hospital\". A small plaque on the building is illegible.",
+ "legibility": "partial",
+ "unreadable": "All body text in the article columns is deliberately blurred; the chart axis markers and the small plaque on the building are unreadable.",
+ "lyrics": false
+},
+"Gourdy article.png": {
+ "tiles_read": {"r1c1.png": "HOT NEWS!\nGIANT\nAPPEARS IN G\nA", "r1c2.png": "ANT LIFEFORM\nIN GOURD LAKE!", "r2c1.png": "", "r2c2.png": ""},
+ "candidates_checked": {},
+ "use": "Gourdy article.png",
+ "use_tiles_read": {},
+ "kind": "document",
+ "description": "HOT NEWS!\nGIANT LIFEFORM\nAPPEARS IN GOURD LAKE!\n\nA [rest of article text illegible]\n\n[caption under photo illegible]\n\nA tabloid newspaper page with a red headline banner and a yellow starburst reading \"HOT NEWS!\" at its upper left. The left column is blurred body text beginning with a large blue drop-cap \"A\". The right shows a photo of a man in a grey jacket and scarf and a woman in a tan double-breasted coat standing in front of a railing by a lake, with a tree trunk at left; in the lake behind them, a long-necked dark creature emerges from the water, highlighted by a bright white circle.",
+ "legibility": "partial",
+ "unreadable": "The article body text and the caption beneath the photo are blurred and cannot be read.",
+ "lyrics": false
+},
+"Unstable Jar (Japanese Trilogy) 3.png": {
+ "tiles_read": {"r1c1.png": "", "r1c2.png": "", "r2c1.png": "", "r2c2.png": ""},
+ "candidates_checked": {},
+ "use": "Unstable Jar (Japanese Trilogy) 3.png",
+ "use_tiles_read": {},
+ "kind": "object",
+ "description": "A close-up of a cracked grey ceramic surface bearing a large red brush-painted Japanese character resembling 芭; a darker grey chunk at the center-right is missing or recessed, interrupting part of the character's lower-right strokes, and thin cracks run through the surface on the left and bottom.",
+ "legibility": "partial",
+ "unreadable": "The red character is partly obscured by the missing/recessed piece, so its full form is uncertain.",
+ "lyrics": false
+},
+"Treasure Exhibit poster.png": {
+ "tiles_read": {"r1c1.png": "", "r1c2.png": "Treasure Exhibition\nThe Sacred Urn\nKurain Village", "r2c1.png": "", "r2c2.png": "LT\nLordly\nTailor"},
+ "candidates_checked": {},
+ "use": "Treasure Exhibit poster.png",
+ "use_tiles_read": {},
+ "kind": "document",
+ "description": "Treasure Exhibition\nThe Sacred Urn\nKurain Village\n\nLT Lordly\nTailor\n\nA black-and-white poster dominated by a large lidded urn assembled from many cracked pieces, with the letters \"I AM\" visible across its fragments. The title sits in a grey box at the top right; a diamond-shaped \"LT\" logo with \"Lordly Tailor\" is at the right above a blurred text block. On the blurred left side are a bulleted text list at the top and an oval portrait of a smiling long-haired woman with a hair bun and bead necklace, with blurred text beneath it.",
+ "legibility": "partial",
+ "unreadable": "The bulleted list at upper left, the text under the oval portrait, and the paragraph under the Lordly Tailor logo are blurred and unreadable.",
+ "lyrics": false
+},
+"Electrocutionphoto.png": {
+ "tiles_read": {"r1c1.png": "", "r1c2.png": "", "r2c1.png": "", "r2c2.png": ""},
+ "candidates_checked": {},
+ "use": "Electrocutionphoto.png",
+ "use_tiles_read": {},
+ "kind": "photo",
+ "description": "A black-and-white photo with a white border. A man in a suit lies face down on a paved street in the center, his head turned to the right, eyes closed, left arm bent with a loosely closed hand near the foreground. Above him, left of center, a black cable hangs down from the top of the frame and its cut end gives off sparks. To the right, other overhead wires run toward a utility pole, with one wire looped and dangling. A white umbrella lies open and upturned on the ground to the right of the man's head. A thick vertical pole stands at the far left, in front of a small building with a glass-fronted window and papers posted on it. A large multi-storey building with long horizontal windows forms the background, bushes line the base of the walls, a tall fence or scaffold-like structure is at the far right, and further poles and trees recede down the street under a cloudy sky.",
+ "legibility": "no text",
+ "unreadable": "",
+ "lyrics": false
+},
+"Unstable Jar (English Trilogy) 6.png": {
+ "tiles_read": {"r1c1.png": "", "r1c2.png": "", "r2c1.png": "", "r2c2.png": ""},
+ "candidates_checked": {},
+ "use": "Unstable Jar (English Trilogy) 6.png",
+ "use_tiles_read": {},
+ "kind": "object",
+ "description": "A grey ceramic urn with a wide shoulder tapering to a narrow pale stem and round foot, a short neck at the top, and two curving tan handles ending in round knobs on either side, shown on a plain grey background. Scattered red marks cover the upper body, including a horizontal stroke with a downward hook at its right end surrounded by many smaller red spots.",
+ "legibility": "no text",
+ "unreadable": "",
+ "lyrics": false
+},
+"Meeting on the Bridge.png": {
+ "tiles_read": {"r1c1.png": "", "r1c2.png": "", "r2c1.png": "", "r2c2.png": ""},
+ "candidates_checked": {},
+ "use": "Meeting on the Bridge.png",
+ "use_tiles_read": {},
+ "kind": "photo",
+ "description": "A black-and-white photo with a white border showing a suspension bridge with wooden planks and metal-cable railings in the rain, white streaks of rain across the scene. Left of center, a large man in a horizontally striped outfit and striped cap stands with his back to the camera, holding a chain in his hands that hangs down to his ankle. On the right side of the bridge, facing him, stands a woman in a brimmed hat, scarf, and belted double-breasted coat with a skirt, looking down with her hands at her sides. A dark, wet tree trunk fills the far left edge of the frame. Mist and cliffs are visible below and behind the bridge, with railings curving in the background. A faint mark in the bottom right corner looks like a signature.",
+ "legibility": "partial",
+ "unreadable": "A faint mark in the bottom-right corner, possibly a signature, is too small and faint to read.",
+ "lyrics": false
+},
+"Dead Russell.png": {
+ "tiles_read": {"r1c1.png": "", "r1c2.png": "", "r2c1.png": "", "r2c2.png": ""},
+ "candidates_checked": {},
+ "use": "Dead Russell.png",
+ "use_tiles_read": {},
+ "kind": "photo",
+ "description": "A black-and-white photo with a white border. A man in a dark suit lies collapsed face down in deep snow, seen from behind and above, with his upper body and head buried so his back and rear are raised; two round buttons are on the back of his jacket. One hand is stretched out on the snow at the left, and his legs extend toward the bottom right with shoe soles visible. A metal case or briefcase with a latch is partly beneath him. A row of dark footprints in the snow runs from the bottom right toward him. A dark rail or ledge runs diagonally across the upper left corner.",
+ "legibility": "no text",
+ "unreadable": "",
+ "lyrics": false
+}
+}

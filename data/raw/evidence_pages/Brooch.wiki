@@ -1,0 +1,14 @@
+{{EvidenceInfo
+|image       = Lamiroir's brooch HD.png
+|description = Found at [[Lamiroir's dressing room|the crime scene]]. Seems strangely familiar... <br> ↳ Found at the [[crime scene]]. Turns out it belongs to [[Lamiroir]].
+|type        = Other
+|obtained    = Retrieved from [[Lamiroir]]'s [[Lamiroir's dressing room|Dressing Room]].
+|episode     = ''[[Turnabout Serenade]]''
+}}
+[[File:Lamiroir's brooch.png|thumb|left]]
+A '''brooch''' was a piece of evidence in [[Apollo Justice]]'s [[investigation]] into [[Turnabout Serenade|the murder]] of [[Romein LeTouse]].
+
+{{Stub}}
+{{EvidenceNavBoxAJ}}
+[[Category:Evidence]]
+[[Category:Apollo Justice: Ace Attorney]]

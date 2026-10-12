@@ -1,0 +1,17 @@
+{{EvidenceInfo
+|name        = Kane's list
+|image       = Log book.png
+|description = Found on a table at the crime scene. Click [[Kane's list#Contents|here]] for details.
+|type        = Documents
+|obtained    = Found in the [[KB Security]] [[CEO's office|CEO's Office]].
+|episode     = ''[[The Stolen Turnabout]]''
+}}
+A '''list written by [[Kane Bullard]]''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[The Stolen Turnabout|Bullard's murder]]. The list contained all the items stolen by the infamous thief [[Mask☆DeMasque]], with the exception of the object of the thief's final heist: [[Kurain Village]]'s [[Sacred Urn]].
+
+==Contents==
+{{Quote||*Tear of Emanon (Jewel)<br>- $100,000<br>*Crown of Bongora (Artifact)<br>- $150,000<br>*Left Hand of Hades (Sculpture)<br>- $240,000<br>*Portrait of Mejeena (Painting)<br>- $500,000}}
+
+{{Stub}}
+{{EvidenceNavBoxT&T}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Trials and Tribulations]]

@@ -1,0 +1,13 @@
+{{EvidenceInfo
+|image       = Painting 1.png
+|description = Obtained at [[Drew Studio]]. That bit in the middle is supposed to be a person.
+|type        = Other
+|obtained    = Retrieved from [[Drew Studio]].
+|episode     = ''[[Turnabout Succession]]''
+}}
+A '''portrait''' was a piece of evidence in [[Apollo Justice]] and [[Phoenix Wright]]'s [[investigation]] into [[Turnabout Succession|the murder]] of [[Drew Misham]].
+
+{{Stub}}
+{{EvidenceNavBoxAJ}}
+[[Category:Evidence]]
+[[Category:Apollo Justice: Ace Attorney]]

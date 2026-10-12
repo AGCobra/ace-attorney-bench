@@ -1,0 +1,14 @@
+{{EvidenceInfo
+|name        = Broken bottle
+|image       = Broken bottle.png
+|description = An orange juice bottle that was found broken on the [[cafeteria]] floor.
+|type        = Evidence
+|obtained    = Retrieved from the [[Big Top]] - [[Cafeteria]].
+|episode     = ''[[Turnabout Big Top]]''
+}}
+A '''broken bottle''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Turnabout Big Top|the murder]] of [[Russell Berry]].
+
+{{Stub}}
+{{EvidenceNavBoxJFA}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Justice for All]]

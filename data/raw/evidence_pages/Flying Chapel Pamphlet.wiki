@@ -1,0 +1,26 @@
+{{EvidenceInfo
+|name        = Flying Chapel pamphlet
+|image       = Flying Chapel Pamphlet.png
+|description = A pamphlet for the [[Flying Chapel]]. It includes a brief introduction and diagrams of its layout.  
+|obtained    = Received from [[Larry Butz]] at the [[mooring dock]].
+|episode     = ''[[Turnabout Time Traveler]]''
+}}
+A '''[[Flying Chapel]] pamphlet''' was a piece of evidence in [[Phoenix Wright]]'s [[investigation]] into [[Turnabout Time Traveler|the murder]] of [[Dumas Gloomsbury]]. [[Larry Butz]] gave a copy of this pamphlet to Wright.
+
+==Contents==
+===Page 1===
+<gallery>
+Flying Chapel map.png
+</gallery>
+===Page 2===
+<gallery>
+Reception hall map.png
+</gallery>
+===Page 3===
+{{Quote||
+Love is always in the air on the Flying Chapel, the only wedding venue sure to make your dreams take flight! After the ceremony out on the vista deck, Sprocket Aviation's majestic Pegamoo mascots will light up the happy couple from both sides of the sweetheart table.}}
+
+{{Stub}}
+{{EvidenceNavBoxSoJ}}
+[[Category:Evidence]]
+[[Category:Phoenix Wright: Ace Attorney - Spirit of Justice]]
