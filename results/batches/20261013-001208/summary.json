@@ -1,0 +1,231 @@
+{
+ "batch_id": "20261013-001208",
+ "runs": [
+  {
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "name": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "mode": "text",
+   "dir": "results/nvidia_nemotron-3-ultra-550b-a55b_free/20261013-001208",
+   "state": "stopped",
+   "note": null,
+   "progress": {
+    "tasks": 120,
+    "finished": 87,
+    "cut_off": 1,
+    "not_started": 32
+   },
+   "overall": {
+    "episodes": 87,
+    "solved": 58,
+    "solve_rate": 0.6667,
+    "clean_solve_rate": 0.4598,
+    "avg_penalties": 2.069,
+    "avg_actions": 11.41,
+    "first_present_accuracy": 0.2969,
+    "statuses": {
+     "solved": 58,
+     "lost": 29
+    }
+   },
+   "by_game": {
+    "jfa": {
+     "episodes": 20,
+     "solved": 13,
+     "solve_rate": 0.65,
+     "clean_solve_rate": 0.5,
+     "avg_penalties": 2.0,
+     "avg_actions": 11.85,
+     "first_present_accuracy": 0.2857,
+     "statuses": {
+      "solved": 13,
+      "lost": 7
+     }
+    },
+    "dd": {
+     "episodes": 7,
+     "solved": 4,
+     "solve_rate": 0.5714,
+     "clean_solve_rate": 0.2857,
+     "avg_penalties": 2.857,
+     "avg_actions": 13.71,
+     "first_present_accuracy": 0.1667,
+     "statuses": {
+      "solved": 4,
+      "lost": 3
+     }
+    },
+    "aj": {
+     "episodes": 2,
+     "solved": 2,
+     "solve_rate": 1.0,
+     "clean_solve_rate": 1.0,
+     "avg_penalties": 0.0,
+     "avg_actions": 6.0,
+     "first_present_accuracy": null,
+     "statuses": {
+      "solved": 2
+     }
+    },
+    "pw1": {
+     "episodes": 26,
+     "solved": 19,
+     "solve_rate": 0.7308,
+     "clean_solve_rate": 0.6154,
+     "avg_penalties": 1.577,
+     "avg_actions": 8.42,
+     "first_present_accuracy": 0.4118,
+     "statuses": {
+      "solved": 19,
+      "lost": 7
+     }
+    },
+    "soj": {
+     "episodes": 7,
+     "solved": 6,
+     "solve_rate": 0.8571,
+     "clean_solve_rate": 0.7143,
+     "avg_penalties": 1.143,
+     "avg_actions": 9.14,
+     "first_present_accuracy": 0.3333,
+     "statuses": {
+      "solved": 6,
+      "lost": 1
+     }
+    },
+    "tt": {
+     "episodes": 25,
+     "solved": 14,
+     "solve_rate": 0.56,
+     "clean_solve_rate": 0.2,
+     "avg_penalties": 2.84,
+     "avg_actions": 14.6,
+     "first_present_accuracy": 0.25,
+     "statuses": {
+      "solved": 14,
+      "lost": 11
+     }
+    }
+   }
+  },
+  {
+   "model": "google/gemma-4-26b-a4b-it:free",
+   "name": "google/gemma-4-26b-a4b-it:free",
+   "mode": "text",
+   "dir": "results/google_gemma-4-26b-a4b-it_free/20261013-001208",
+   "state": null,
+   "note": null,
+   "progress": {
+    "tasks": 120,
+    "finished": 0,
+    "cut_off": 0,
+    "not_started": 120
+   },
+   "overall": {},
+   "by_game": {}
+  }
+ ],
+ "common_tasks": [
+  "jfa-04-14",
+  "dd-02-06",
+  "aj-02-05",
+  "pw1-02-01",
+  "soj-02-02",
+  "jfa-04-16",
+  "tt-03-01",
+  "pw1-03-11",
+  "pw1-05-06",
+  "pw1-04-02",
+  "jfa-03-07",
+  "tt-02-05",
+  "pw1-03-12",
+  "tt-02-03",
+  "tt-03-03",
+  "pw1-03-05",
+  "tt-05-02",
+  "pw1-04-10",
+  "pw1-01-03",
+  "tt-03-04",
+  "pw1-02-06",
+  "dd-05-01",
+  "jfa-03-01",
+  "tt-04-05",
+  "aj-02-04",
+  "jfa-03-03",
+  "jfa-03-05",
+  "soj-04-01",
+  "tt-03-10",
+  "jfa-02-01",
+  "pw1-02-09",
+  "pw1-04-01",
+  "jfa-04-01",
+  "jfa-04-03",
+  "dd-03-01",
+  "tt-05-13",
+  "pw1-03-02",
+  "jfa-04-07",
+  "pw1-03-10",
+  "soj-02-06",
+  "tt-02-10",
+  "tt-05-10",
+  "jfa-01-04",
+  "pw1-03-08",
+  "pw1-02-04",
+  "dd-02-03",
+  "tt-05-15",
+  "pw1-03-09",
+  "soj-05-07",
+  "soj-03-06",
+  "pw1-04-09",
+  "jfa-01-03",
+  "jfa-04-10",
+  "tt-05-06",
+  "tt-05-14",
+  "pw1-03-04",
+  "pw1-03-03",
+  "dd-05-04",
+  "jfa-04-15",
+  "tt-04-01",
+  "pw1-02-02",
+  "tt-03-11",
+  "tt-03-12",
+  "jfa-02-08",
+  "pw1-05-16",
+  "tt-05-03",
+  "tt-01-06",
+  "pw1-01-01",
+  "dd-06-03",
+  "pw1-02-10",
+  "pw1-01-02",
+  "tt-05-11",
+  "pw1-02-05",
+  "soj-04-04",
+  "tt-02-02",
+  "jfa-04-13",
+  "soj-05-08",
+  "tt-02-06",
+  "pw1-04-06",
+  "tt-03-07",
+  "jfa-02-06",
+  "jfa-04-11",
+  "dd-03-06",
+  "tt-05-07",
+  "tt-02-08",
+  "jfa-04-17",
+  "jfa-02-10"
+ ],
+ "head_to_head": {
+  "nvidia/nemotron-3-ultra-550b-a55b:free": {
+   "episodes": 87,
+   "solved": 58,
+   "solve_rate": 0.6667,
+   "clean_solve_rate": 0.4598,
+   "avg_penalties": 2.069,
+   "avg_actions": 11.41,
+   "first_present_accuracy": 0.2969,
+   "statuses": {
+    "solved": 58,
+    "lost": 29
+   }
+  }
+ }
+}
