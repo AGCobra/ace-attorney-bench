@@ -1,14 +1,72 @@
 {
- "overall": {},
- "by_game": {},
- "by_solution_kind": {},
- "by_task_type": {},
- "usage": {},
+ "overall": {
+  "episodes": 1,
+  "solved": 1,
+  "solve_rate": 1.0,
+  "clean_solve_rate": 0.0,
+  "avg_penalties": 1.0,
+  "avg_actions": 7.0,
+  "first_present_accuracy": 0.0,
+  "statuses": {
+   "solved": 1
+  }
+ },
+ "by_game": {
+  "jfa": {
+   "episodes": 1,
+   "solved": 1,
+   "solve_rate": 1.0,
+   "clean_solve_rate": 0.0,
+   "avg_penalties": 1.0,
+   "avg_actions": 7.0,
+   "first_present_accuracy": 0.0,
+   "statuses": {
+    "solved": 1
+   }
+  }
+ },
+ "by_solution_kind": {
+  "press_until": {
+   "episodes": 1,
+   "solved": 1,
+   "solve_rate": 1.0,
+   "clean_solve_rate": 0.0,
+   "avg_penalties": 1.0,
+   "avg_actions": 7.0,
+   "first_present_accuracy": 0.0,
+   "statuses": {
+    "solved": 1
+   }
+  }
+ },
+ "by_task_type": {
+  "text-mode task": {
+   "episodes": 1,
+   "solved": 1,
+   "solve_rate": 1.0,
+   "clean_solve_rate": 0.0,
+   "avg_penalties": 1.0,
+   "avg_actions": 7.0,
+   "first_present_accuracy": 0.0,
+   "statuses": {
+    "solved": 1
+   }
+  }
+ },
+ "usage": {
+  "prompt_tokens": 17000,
+  "completion_tokens": 104,
+  "total_tokens": 17104,
+  "cost": 0,
+  "is_byok": 0
+ },
  "progress": {
   "tasks": 120,
-  "finished": 0,
-  "cut_off": 0,
-  "not_started": 120
+  "finished": 1,
+  "cut_off": 1,
+  "not_started": 118
  },
- "env_versions": {}
+ "env_versions": {
+  "2": 1
+ }
 }
