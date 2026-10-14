@@ -2,18 +2,16 @@
 
 Run `20261013-001208` · **text mode** (images described in text) · max penalties 5 · max actions 40 · environment v2
 
-**Partial run: 87 of 120 tasks finished.** 1 cut off and 32 not started yet; resume the run to continue (cut-off cross-examinations continue from where they stopped). Only finished tasks are scored.
-
 | Split | Episodes | Solved | Solve rate | Clean solve rate | Avg penalties | First-present acc. |
 |---|---|---|---|---|---|---|
-| **Overall** | 87 | 58 | 66.7% | 46.0% | 2.069 | 29.7% |
-| jfa | 20 | 13 | 65.0% | 50.0% | 2.0 | 28.6% |
-| dd | 7 | 4 | 57.1% | 28.6% | 2.857 | 16.7% |
-| aj | 2 | 2 | 100.0% | 100.0% | 0.0 | — |
-| pw1 | 26 | 19 | 73.1% | 61.5% | 1.577 | 41.2% |
-| soj | 7 | 6 | 85.7% | 71.4% | 1.143 | 33.3% |
-| tt | 25 | 14 | 56.0% | 20.0% | 2.84 | 25.0% |
-| solution: press_until | 18 | 17 | 94.4% | 77.8% | 0.611 | 0.0% |
-| solution: present | 49 | 31 | 63.3% | 34.7% | 2.469 | 36.7% |
-| solution: press | 18 | 9 | 50.0% | 44.4% | 2.389 | 10.0% |
-| solution: present+press | 2 | 1 | 50.0% | 50.0% | 2.5 | 0.0% |
+| **Overall** | 120 | 79 | 65.8% | 44.2% | 2.133 | 27.0% |
+| jfa | 29 | 21 | 72.4% | 55.2% | 1.759 | 35.0% |
+| dd | 9 | 6 | 66.7% | 33.3% | 2.333 | 14.3% |
+| aj | 5 | 4 | 80.0% | 80.0% | 1.0 | 0.0% |
+| pw1 | 32 | 22 | 68.8% | 56.2% | 1.875 | 33.3% |
+| soj | 9 | 7 | 77.8% | 55.6% | 1.556 | 20.0% |
+| tt | 36 | 19 | 52.8% | 19.4% | 2.917 | 22.9% |
+| solution: press_until | 24 | 22 | 91.7% | 70.8% | 0.75 | 0.0% |
+| solution: present | 67 | 40 | 59.7% | 31.3% | 2.672 | 32.8% |
+| solution: press | 26 | 15 | 57.7% | 53.8% | 2.038 | 15.4% |
+| solution: present+press | 3 | 2 | 66.7% | 33.3% | 2.0 | 0.0% |
