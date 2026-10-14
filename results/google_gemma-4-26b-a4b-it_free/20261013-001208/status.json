@@ -1,0 +1,23 @@
+{
+ "model": "google/gemma-4-26b-a4b-it:free",
+ "mode": "text",
+ "batch": "20261013-001208",
+ "dir": "results/google_gemma-4-26b-a4b-it_free/20261013-001208",
+ "pid": 288,
+ "host": "vm:4d59dd48-ecb5-4aed-bf80-68ebac36783c",
+ "session": "20261014-015903-247d",
+ "state": "running",
+ "note": null,
+ "quota_reset": null,
+ "started": "2026-10-14T01:59:03",
+ "updated": "2026-10-14T01:59:03",
+ "tasks": 120,
+ "finished": 0,
+ "solved": 0,
+ "clean": 0,
+ "penalties": 0,
+ "cut_off": 0,
+ "in_progress": [
+  "jfa-04-14"
+ ]
+}
