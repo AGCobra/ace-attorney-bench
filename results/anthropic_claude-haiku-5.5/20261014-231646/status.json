@@ -1,0 +1,23 @@
+{
+ "model": "anthropic/claude-haiku-5.5",
+ "mode": "text",
+ "batch": "20261014-231646",
+ "dir": "results/anthropic_claude-haiku-5.5/20261014-231646",
+ "pid": 315,
+ "host": "vm:dd3e02c2-7f1f-403a-80c3-1a1ed8ee2511",
+ "session": "20261014-231647-9763",
+ "state": "running",
+ "note": null,
+ "quota_reset": null,
+ "started": "2026-10-14T23:16:47",
+ "updated": "2026-10-14T23:17:34",
+ "tasks": 120,
+ "finished": 5,
+ "solved": 5,
+ "clean": 5,
+ "penalties": 0,
+ "cut_off": 0,
+ "in_progress": [
+  "jfa-04-16"
+ ]
+}
