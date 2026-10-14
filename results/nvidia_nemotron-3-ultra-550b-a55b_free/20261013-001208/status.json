@@ -3,19 +3,21 @@
  "mode": "text",
  "batch": "20261013-001208",
  "dir": "results/nvidia_nemotron-3-ultra-550b-a55b_free/20261013-001208",
- "pid": 339,
- "host": "vm:8cf4dd43-9c98-4467-b85f-2c14f2702be9",
- "session": "20261013-001635-9866",
- "state": "stopped",
+ "pid": 315,
+ "host": "vm:73f3436a-5a66-49b9-a0c4-6e0978f641b2",
+ "session": "20261014-001305-3f75",
+ "state": "running",
  "note": null,
  "quota_reset": null,
- "started": "2026-10-13T00:16:35",
- "updated": "2026-10-13T04:49:38",
+ "started": "2026-10-14T00:13:05",
+ "updated": "2026-10-14T00:13:05",
  "tasks": 120,
  "finished": 87,
  "solved": 58,
  "clean": 40,
  "penalties": 180,
- "cut_off": 1,
- "in_progress": []
+ "cut_off": 0,
+ "in_progress": [
+  "tt-05-05"
+ ]
 }
