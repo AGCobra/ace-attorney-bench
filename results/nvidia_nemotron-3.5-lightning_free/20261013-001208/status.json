@@ -7,17 +7,17 @@
  "host": "vm:5f8a5a25-30b1-4df9-be77-6c9d0b31bf31",
  "session": "20261014-173622-2935",
  "state": "running",
- "note": null,
+ "note": "Daily free-model request limit used up; waiting until it resets (2026-10-15 00:00)",
  "quota_reset": null,
  "started": "2026-10-14T17:36:22",
- "updated": "2026-10-14T17:37:22",
+ "updated": "2026-10-14T18:06:08",
  "tasks": 120,
- "finished": 4,
- "solved": 4,
- "clean": 2,
- "penalties": 3,
+ "finished": 48,
+ "solved": 27,
+ "clean": 10,
+ "penalties": 129,
  "cut_off": 0,
  "in_progress": [
-  "soj-02-02"
+  "soj-05-07"
  ]
 }
