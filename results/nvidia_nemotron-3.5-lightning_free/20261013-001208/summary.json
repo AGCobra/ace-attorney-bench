@@ -1,0 +1,14 @@
+{
+ "overall": {},
+ "by_game": {},
+ "by_solution_kind": {},
+ "by_task_type": {},
+ "usage": {},
+ "progress": {
+  "tasks": 120,
+  "finished": 0,
+  "cut_off": 0,
+  "not_started": 120
+ },
+ "env_versions": {}
+}
