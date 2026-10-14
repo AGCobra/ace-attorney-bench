@@ -10,12 +10,14 @@
  "note": "OpenRouter kept failing; trying again at 2026-10-14 07:32",
  "quota_reset": null,
  "started": "2026-10-14T01:59:03",
- "updated": "2026-10-14T07:17:11",
+ "updated": "2026-10-14T07:32:12",
  "tasks": 120,
  "finished": 0,
  "solved": 0,
  "clean": 0,
  "penalties": 0,
- "cut_off": 1,
- "in_progress": []
+ "cut_off": 0,
+ "in_progress": [
+  "jfa-04-14"
+ ]
 }
