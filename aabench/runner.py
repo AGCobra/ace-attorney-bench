@@ -1117,7 +1117,7 @@ def run_batch(models: list[str] | None = None, tasks: list[dict] | None = None, 
               reasoning_effort: str | None = None, probe: bool = True, wait_for_quota: bool | None = None,
               sequential: bool | None = None, order: str = "shuffled", seed: int = 0, quiet: bool = False,
               resume: str | Path | None = None, only: list[str] | None = None, cancelled=None,
-              on_created=None) -> Path:
+              on_created=None, create_only: bool = False) -> Path:
     """Run several models, each in its own mode (from the model check), on the same tasks in the
     same order: all at the same time, or with `sequential` one after another in the order given.
     With `resume`, continue a batch directory; `wait_for_quota` and `sequential` left as None keep
@@ -1158,6 +1158,9 @@ def run_batch(models: list[str] | None = None, tasks: list[dict] | None = None, 
                  "models": models, "settings": settings, "order": order, "seed": seed,
                  "task_ids": [t["id"] for t in ordered], "checks": rows, "runs": runs, "sessions": []}
         (batch_dir / "checks.md").write_text(table + "\n")
+        if create_only:  # set up the batch and its runs; start them later with --resume
+            (batch_dir / "batch.json").write_text(json.dumps(batch, indent=1))
+            return batch_dir
     settings = batch["settings"]
     if sequential is not None:
         settings["sequential"] = sequential
