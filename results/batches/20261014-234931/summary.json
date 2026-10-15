@@ -112,51 +112,52 @@
    "name": "anthropic/claude-opus-5.5",
    "mode": "text",
    "dir": "results/anthropic_claude-opus-5.5/20261014-234931",
-   "state": "running",
+   "state": "finished",
    "note": null,
    "progress": {
     "tasks": 120,
-    "finished": 111,
+    "finished": 120,
     "cut_off": 0,
-    "not_started": 9
+    "not_started": 0
    },
    "overall": {
-    "episodes": 111,
-    "solved": 96,
-    "solve_rate": 0.8649,
-    "clean_solve_rate": 0.3604,
-    "avg_penalties": 1.667,
-    "avg_actions": 7.41,
-    "first_present_accuracy": 0.2784,
+    "episodes": 120,
+    "solved": 101,
+    "solve_rate": 0.8417,
+    "clean_solve_rate": 0.3333,
+    "avg_penalties": 1.833,
+    "avg_actions": 8.18,
+    "first_present_accuracy": 0.2547,
     "statuses": {
-     "solved": 96,
-     "lost": 15
+     "solved": 101,
+     "lost": 19
     }
    },
    "by_game": {
     "jfa": {
-     "episodes": 26,
-     "solved": 23,
-     "solve_rate": 0.8846,
-     "clean_solve_rate": 0.3846,
-     "avg_penalties": 1.654,
-     "avg_actions": 7.27,
-     "first_present_accuracy": 0.36,
+     "episodes": 29,
+     "solved": 24,
+     "solve_rate": 0.8276,
+     "clean_solve_rate": 0.3448,
+     "avg_penalties": 1.897,
+     "avg_actions": 8.31,
+     "first_present_accuracy": 0.3214,
      "statuses": {
-      "solved": 23,
-      "lost": 3
+      "solved": 24,
+      "lost": 5
      }
     },
     "dd": {
-     "episodes": 7,
-     "solved": 7,
-     "solve_rate": 1.0,
-     "clean_solve_rate": 0.2857,
-     "avg_penalties": 1.286,
-     "avg_actions": 8.14,
-     "first_present_accuracy": 0.1667,
+     "episodes": 9,
+     "solved": 8,
+     "solve_rate": 0.8889,
+     "clean_solve_rate": 0.2222,
+     "avg_penalties": 1.889,
+     "avg_actions": 10.44,
+     "first_present_accuracy": 0.125,
      "statuses": {
-      "solved": 7
+      "solved": 8,
+      "lost": 1
      }
     },
     "aj": {
@@ -172,15 +173,15 @@
      }
     },
     "pw1": {
-     "episodes": 31,
-     "solved": 27,
-     "solve_rate": 0.871,
-     "clean_solve_rate": 0.5161,
-     "avg_penalties": 1.419,
-     "avg_actions": 6.0,
-     "first_present_accuracy": 0.375,
+     "episodes": 32,
+     "solved": 28,
+     "solve_rate": 0.875,
+     "clean_solve_rate": 0.5,
+     "avg_penalties": 1.438,
+     "avg_actions": 6.41,
+     "first_present_accuracy": 0.36,
      "statuses": {
-      "solved": 27,
+      "solved": 28,
       "lost": 4
      }
     },
@@ -197,16 +198,16 @@
      }
     },
     "tt": {
-     "episodes": 33,
-     "solved": 25,
-     "solve_rate": 0.7576,
-     "clean_solve_rate": 0.2424,
-     "avg_penalties": 2.121,
-     "avg_actions": 8.52,
-     "first_present_accuracy": 0.2258,
+     "episodes": 36,
+     "solved": 27,
+     "solve_rate": 0.75,
+     "clean_solve_rate": 0.2222,
+     "avg_penalties": 2.306,
+     "avg_actions": 9.25,
+     "first_present_accuracy": 0.2059,
      "statuses": {
-      "solved": 25,
-      "lost": 8
+      "solved": 27,
+      "lost": 9
      }
     }
    }
@@ -227,8 +228,10 @@
   "tt-02-05",
   "pw1-03-12",
   "tt-02-03",
+  "tt-03-03",
   "pw1-03-05",
   "tt-05-02",
+  "pw1-04-10",
   "pw1-01-03",
   "tt-03-04",
   "pw1-02-06",
@@ -264,12 +267,15 @@
   "pw1-04-09",
   "jfa-01-03",
   "jfa-04-10",
+  "tt-05-06",
   "tt-05-14",
   "pw1-03-04",
   "pw1-03-03",
+  "dd-05-04",
   "jfa-04-15",
   "tt-04-01",
   "pw1-02-02",
+  "tt-03-11",
   "tt-03-12",
   "jfa-02-08",
   "pw1-05-16",
@@ -283,13 +289,17 @@
   "pw1-02-05",
   "soj-04-04",
   "tt-02-02",
+  "jfa-04-13",
   "soj-05-08",
   "tt-02-06",
   "pw1-04-06",
   "tt-03-07",
+  "jfa-02-06",
   "jfa-04-11",
+  "dd-03-06",
   "tt-05-07",
   "tt-02-08",
+  "jfa-04-17",
   "jfa-02-10",
   "tt-05-05",
   "pw1-02-07",
@@ -327,29 +337,29 @@
  ],
  "head_to_head": {
   "anthropic/claude-sonnet-5.5": {
-   "episodes": 111,
-   "solved": 93,
-   "solve_rate": 0.8378,
-   "clean_solve_rate": 0.5495,
-   "avg_penalties": 1.297,
-   "avg_actions": 8.53,
-   "first_present_accuracy": 0.4024,
+   "episodes": 120,
+   "solved": 98,
+   "solve_rate": 0.8167,
+   "clean_solve_rate": 0.525,
+   "avg_penalties": 1.442,
+   "avg_actions": 9.23,
+   "first_present_accuracy": 0.3956,
    "statuses": {
-    "solved": 93,
-    "lost": 18
+    "solved": 98,
+    "lost": 22
    }
   },
   "anthropic/claude-opus-5.5": {
-   "episodes": 111,
-   "solved": 96,
-   "solve_rate": 0.8649,
-   "clean_solve_rate": 0.3604,
-   "avg_penalties": 1.667,
-   "avg_actions": 7.41,
-   "first_present_accuracy": 0.2784,
+   "episodes": 120,
+   "solved": 101,
+   "solve_rate": 0.8417,
+   "clean_solve_rate": 0.3333,
+   "avg_penalties": 1.833,
+   "avg_actions": 8.18,
+   "first_present_accuracy": 0.2547,
    "statuses": {
-    "solved": 96,
-    "lost": 15
+    "solved": 101,
+    "lost": 19
    }
   }
  }
