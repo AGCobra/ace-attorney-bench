@@ -53,6 +53,10 @@ In the main variant:
   names (for example, a dying message that rearranges one name into another still does).
 - **The prompt doesn't say what it is**: the system prompt leaves out "Ace Attorney", and the first
   message has no game, case or cross-examination title (the task's metadata keeps them, for results).
+- **The tools have plain names**: `probe(statement)` instead of `press`, and `show(evidence,
+  statement)` instead of `present` (and the game-state marker is `[Show evidence]`). `inspect` and
+  `choose` are unchanged. The dialogue itself still uses "press" and "present" where the characters
+  say them, as ordinary courtroom English.
 
 Every task in the main variant has the same structure, the same branches, the same solutions and
 the same oracle line as its OG task. `python3 -m aabench decontam` rebuilds the file and checks it:

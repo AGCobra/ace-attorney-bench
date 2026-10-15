@@ -52,9 +52,37 @@ When the dialogue asks you to present evidence, leave out the statement.
 
 A presentation that doesn't hold up costs a penalty. After {max_penalties} penalties you lose."""
 
-# The main benchmark doesn't say what the game is: the same prompt with the series name left out.
-SYSTEM_PROMPT_MAIN = SYSTEM_PROMPT.replace("in an Ace Attorney trial", "in a trial")
-assert SYSTEM_PROMPT_MAIN != SYSTEM_PROMPT
+# The main benchmark doesn't say what the game is: no series name, and the series' own words for
+# the two main actions are swapped for plain synonyms (press -> probe, present -> show).
+SYSTEM_PROMPT_MAIN = """\
+You are the defense attorney in a trial. A witness is testifying, and you are cross-examining them.
+
+Tools:
+- probe(statement): probe the witness about a statement.
+- show(evidence, statement): show the witness a Court Record item (evidence or profile) at a statement. \
+When the dialogue asks you to show evidence, leave out the statement.
+- inspect(item): look at a Court Record item in detail.
+- choose(option): pick one of the options the dialogue offers.
+
+Showing an item that doesn't hold up costs a penalty. After {max_penalties} penalties you lose."""
+
+
+def _main_tools(tools: list[dict]) -> list[dict]:
+    """TOOLS under the main benchmark's names; the environment maps them back."""
+    out = json.loads(json.dumps(tools))
+    for t in out:
+        f = t["function"]
+        if f["name"] == "press":
+            f.update(name="probe", description="Probe the witness about a statement.")
+        elif f["name"] == "present":
+            f.update(name="show", description="Show the witness a Court Record item (evidence or profile).")
+            f["parameters"]["properties"]["statement"]["description"] = (
+                "Statement number. Leave out when the dialogue asks you to show evidence.")
+    return out
+
+
+def tools_for(task: dict) -> list[dict]:
+    return TOOLS_MAIN if task.get("variant") == "main" else TOOLS
 
 
 def system_prompt(task: dict, max_penalties: int) -> str:
@@ -88,6 +116,9 @@ TOOLS = [
             "option": {"type": "string", "description": "The option's text or number."}},
             "required": ["option"]}}},
 ]
+
+
+TOOLS_MAIN = _main_tools(TOOLS)
 
 
 # ------------------------------------------------------------------------------------- tasks
@@ -497,7 +528,7 @@ def run_episode(task: dict, client: OpenRouter, max_penalties: int = 5, max_acti
                 incomplete = "stopped"
                 break
             emit("thinking")
-            choice, u = client.chat(messages, TOOLS)
+            choice, u = client.chat(messages, tools_for(task))
             turns += 1
             for k, v in u.items():
                 if isinstance(v, (int, float)):
