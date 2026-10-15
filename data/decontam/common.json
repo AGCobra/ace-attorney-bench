@@ -185,7 +185,19 @@
   "Turnabout": "Reversal",
   "turnabout": "reversal",
   "Hold it right there": "Stop right there",
-  "Attorney's Badge": "Attorney's Pin"
+  "Attorney's Badge": "Attorney's Pin",
+  "Pistol": "Handgun",
+  "pistol": "handgun",
+  "Guidemap": "Site Map",
+  "Newspaper Clipping": "Newspaper Cutting",
+  "Cell Phone": "Mobile Phone",
+  "Hold it": "Hold on",
+  "Wendy Oldbag": "Gertrude Crabtree",
+  "Wendy": "Gertrude",
+  "Oldbag": "Crabtree",
+  "Crime Photo": "Scene Photo",
+  "Letter of Introduction": "Letter of Referral",
+  "Magazine Clipping": "Magazine Cutting"
  },
  "strings": {},
  "leak_terms": [
