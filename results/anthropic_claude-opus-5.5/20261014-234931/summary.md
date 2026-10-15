@@ -1,6 +1,6 @@
 # Ace Attorney Bench — anthropic/claude-opus-5.5
 
-Run `20261014-234931` · **text mode** (images described in text) · max penalties 5 · max actions 40 · environment v2
+Run `20261014-234931` · **OG benchmark (original game text)** · **text mode** (images described in text) · max penalties 5 · max actions 40 · environment v2
 
 | Split | Episodes | Solved | Solve rate | Clean solve rate | Avg penalties | First-present acc. |
 |---|---|---|---|---|---|---|
