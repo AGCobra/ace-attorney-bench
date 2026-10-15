@@ -110,25 +110,25 @@
    "name": "anthropic/claude-opus-5.5",
    "mode": "text",
    "dir": "results/anthropic_claude-opus-5.5/20261014-234931",
-   "state": "running",
+   "state": "stopped",
    "note": null,
    "progress": {
     "tasks": 120,
-    "finished": 12,
-    "cut_off": 0,
-    "not_started": 108
+    "finished": 13,
+    "cut_off": 1,
+    "not_started": 106
    },
    "overall": {
-    "episodes": 12,
+    "episodes": 13,
     "solved": 9,
-    "solve_rate": 0.75,
-    "clean_solve_rate": 0.4167,
-    "avg_penalties": 1.917,
-    "avg_actions": 8.58,
-    "first_present_accuracy": 0.2222,
+    "solve_rate": 0.6923,
+    "clean_solve_rate": 0.3846,
+    "avg_penalties": 2.154,
+    "avg_actions": 9.46,
+    "first_present_accuracy": 0.2,
     "statuses": {
      "solved": 9,
-     "lost": 3
+     "lost": 4
     }
    },
    "by_game": {
@@ -170,16 +170,16 @@
      }
     },
     "pw1": {
-     "episodes": 4,
+     "episodes": 5,
      "solved": 3,
-     "solve_rate": 0.75,
-     "clean_solve_rate": 0.75,
-     "avg_penalties": 1.25,
-     "avg_actions": 6.5,
-     "first_present_accuracy": 0.5,
+     "solve_rate": 0.6,
+     "clean_solve_rate": 0.6,
+     "avg_penalties": 2.0,
+     "avg_actions": 9.2,
+     "first_present_accuracy": 0.3333,
      "statuses": {
       "solved": 3,
-      "lost": 1
+      "lost": 2
      }
     },
     "soj": {
@@ -222,33 +222,34 @@
   "pw1-05-06",
   "pw1-04-02",
   "jfa-03-07",
-  "tt-02-05"
+  "tt-02-05",
+  "pw1-03-12"
  ],
  "head_to_head": {
   "anthropic/claude-sonnet-5.5": {
-   "episodes": 12,
+   "episodes": 13,
    "solved": 10,
-   "solve_rate": 0.8333,
-   "clean_solve_rate": 0.5833,
-   "avg_penalties": 1.25,
-   "avg_actions": 8.08,
-   "first_present_accuracy": 0.2857,
+   "solve_rate": 0.7692,
+   "clean_solve_rate": 0.5385,
+   "avg_penalties": 1.538,
+   "avg_actions": 8.23,
+   "first_present_accuracy": 0.25,
    "statuses": {
     "solved": 10,
-    "lost": 2
+    "lost": 3
    }
   },
   "anthropic/claude-opus-5.5": {
-   "episodes": 12,
+   "episodes": 13,
    "solved": 9,
-   "solve_rate": 0.75,
-   "clean_solve_rate": 0.4167,
-   "avg_penalties": 1.917,
-   "avg_actions": 8.58,
-   "first_present_accuracy": 0.2222,
+   "solve_rate": 0.6923,
+   "clean_solve_rate": 0.3846,
+   "avg_penalties": 2.154,
+   "avg_actions": 9.46,
+   "first_present_accuracy": 0.2,
    "statuses": {
     "solved": 9,
-    "lost": 3
+    "lost": 4
    }
   }
  }
