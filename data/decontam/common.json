@@ -203,9 +203,15 @@
   "Sacred Urn": "Sacred Vessel",
   "Take that": "Take this",
   "Floor Plans": "Floor Layout",
-  "floor plans": "floor layout"
+  "floor plans": "floor layout",
+  "Hawthornes": "Whitmores",
+  "Eagle Mountain": "Hawk Mountain",
+  "Mystic": "Lady"
  },
- "strings": {},
+ "strings": {
+  "#983ecc3b4e": "My all-important badge. It proves I'm a defense attorney.",
+  "#7914e0a16f": "A homicide detective with the local precinct. Led the initial investigation."
+ },
  "leak_terms": [
   "Ace Attorney",
   "Turnabout",
