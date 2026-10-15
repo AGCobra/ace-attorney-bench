@@ -1,0 +1,190 @@
+{
+ "batch_id": "20261014-231646",
+ "runs": [
+  {
+   "model": "anthropic/claude-haiku-5.5",
+   "name": "anthropic/claude-haiku-5.5",
+   "mode": "text",
+   "dir": "results/anthropic_claude-haiku-5.5/20261014-231646",
+   "state": "stopped",
+   "note": null,
+   "progress": {
+    "tasks": 120,
+    "finished": 58,
+    "cut_off": 1,
+    "not_started": 61
+   },
+   "overall": {
+    "episodes": 58,
+    "solved": 47,
+    "solve_rate": 0.8103,
+    "clean_solve_rate": 0.431,
+    "avg_penalties": 1.655,
+    "avg_actions": 11.93,
+    "first_present_accuracy": 0.2619,
+    "statuses": {
+     "solved": 47,
+     "lost": 9,
+     "no_tool_calls": 2
+    }
+   },
+   "by_game": {
+    "jfa": {
+     "episodes": 13,
+     "solved": 12,
+     "solve_rate": 0.9231,
+     "clean_solve_rate": 0.6923,
+     "avg_penalties": 0.846,
+     "avg_actions": 8.62,
+     "first_present_accuracy": 0.5,
+     "statuses": {
+      "solved": 12,
+      "lost": 1
+     }
+    },
+    "dd": {
+     "episodes": 5,
+     "solved": 4,
+     "solve_rate": 0.8,
+     "clean_solve_rate": 0.2,
+     "avg_penalties": 2.0,
+     "avg_actions": 11.4,
+     "first_present_accuracy": 0.2,
+     "statuses": {
+      "solved": 4,
+      "no_tool_calls": 1
+     }
+    },
+    "aj": {
+     "episodes": 2,
+     "solved": 1,
+     "solve_rate": 0.5,
+     "clean_solve_rate": 0.5,
+     "avg_penalties": 2.5,
+     "avg_actions": 11.0,
+     "first_present_accuracy": 0.0,
+     "statuses": {
+      "solved": 1,
+      "lost": 1
+     }
+    },
+    "pw1": {
+     "episodes": 19,
+     "solved": 17,
+     "solve_rate": 0.8947,
+     "clean_solve_rate": 0.4737,
+     "avg_penalties": 1.474,
+     "avg_actions": 11.58,
+     "first_present_accuracy": 0.2308,
+     "statuses": {
+      "solved": 17,
+      "lost": 2
+     }
+    },
+    "soj": {
+     "episodes": 5,
+     "solved": 4,
+     "solve_rate": 0.8,
+     "clean_solve_rate": 0.6,
+     "avg_penalties": 1.4,
+     "avg_actions": 8.6,
+     "first_present_accuracy": 0.0,
+     "statuses": {
+      "solved": 4,
+      "lost": 1
+     }
+    },
+    "tt": {
+     "episodes": 14,
+     "solved": 9,
+     "solve_rate": 0.6429,
+     "clean_solve_rate": 0.1429,
+     "avg_penalties": 2.5,
+     "avg_actions": 17.0,
+     "first_present_accuracy": 0.2308,
+     "statuses": {
+      "solved": 9,
+      "lost": 4,
+      "no_tool_calls": 1
+     }
+    }
+   }
+  }
+ ],
+ "common_tasks": [
+  "jfa-04-14",
+  "dd-02-06",
+  "aj-02-05",
+  "pw1-02-01",
+  "soj-02-02",
+  "jfa-04-16",
+  "tt-03-01",
+  "pw1-03-11",
+  "pw1-05-06",
+  "pw1-04-02",
+  "jfa-03-07",
+  "tt-02-05",
+  "pw1-03-12",
+  "tt-02-03",
+  "tt-03-03",
+  "pw1-03-05",
+  "tt-05-02",
+  "pw1-04-10",
+  "pw1-01-03",
+  "tt-03-04",
+  "pw1-02-06",
+  "dd-05-01",
+  "jfa-03-01",
+  "tt-04-05",
+  "aj-02-04",
+  "jfa-03-03",
+  "jfa-03-05",
+  "soj-04-01",
+  "tt-03-10",
+  "jfa-02-01",
+  "pw1-02-09",
+  "pw1-04-01",
+  "jfa-04-01",
+  "jfa-04-03",
+  "dd-03-01",
+  "tt-05-13",
+  "pw1-03-02",
+  "jfa-04-07",
+  "pw1-03-10",
+  "soj-02-06",
+  "tt-02-10",
+  "tt-05-10",
+  "jfa-01-04",
+  "pw1-03-08",
+  "pw1-02-04",
+  "dd-02-03",
+  "tt-05-15",
+  "pw1-03-09",
+  "soj-05-07",
+  "soj-03-06",
+  "pw1-04-09",
+  "jfa-01-03",
+  "jfa-04-10",
+  "tt-05-06",
+  "tt-05-14",
+  "pw1-03-04",
+  "pw1-03-03",
+  "dd-05-04"
+ ],
+ "head_to_head": {
+  "anthropic/claude-haiku-5.5": {
+   "episodes": 58,
+   "solved": 47,
+   "solve_rate": 0.8103,
+   "clean_solve_rate": 0.431,
+   "avg_penalties": 1.655,
+   "avg_actions": 11.93,
+   "first_present_accuracy": 0.2619,
+   "statuses": {
+    "solved": 47,
+    "lost": 9,
+    "no_tool_calls": 2
+   }
+  }
+ }
+}

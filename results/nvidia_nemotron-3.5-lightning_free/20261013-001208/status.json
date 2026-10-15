@@ -10,14 +10,14 @@
  "note": null,
  "quota_reset": null,
  "started": "2026-10-15T00:00:20",
- "updated": "2026-10-15T00:00:41",
+ "updated": "2026-10-15T00:03:22",
  "tasks": 120,
- "finished": 49,
- "solved": 27,
- "clean": 10,
- "penalties": 134,
+ "finished": 56,
+ "solved": 32,
+ "clean": 13,
+ "penalties": 149,
  "cut_off": 0,
  "in_progress": [
-  "soj-03-06"
+  "pw1-03-03"
  ]
 }
