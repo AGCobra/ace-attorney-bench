@@ -143,7 +143,7 @@
   "Nahyuta": "Kavi",
   "Sahdmadhi": "Rajan",
   "Dhurke": "Vikram",
-  "Rayfa Padma Khura'in": "Sunaya Padma Lhantar",
+  "Rayfa Padma Khura'in": "Sunaya Kamala Lhantar",
   "Rayfa": "Sunaya",
   "Khura'inism": "Lhantarism",
   "Khura'inist": "Lhantarist",
@@ -207,7 +207,10 @@
   "Hawthornes": "Whitmores",
   "Eagle Mountain": "Hawk Mountain",
   "Mystic": "Lady",
-  "Your Baldness": "Your Hairlessness"
+  "Your Baldness": "Your Hairlessness",
+  "Khura'inese": "Lhantarese",
+  "magatama": "jade charm",
+  "Padma": "Kamala"
  },
  "strings": {
   "#983ecc3b4e": "My all-important badge. It proves I'm a defense attorney.",
