@@ -111,9 +111,13 @@ class Rewriter:
         if not self.rx or not s:
             return s
         def sub(m):
-            self.used[m.group(0)] += 1
-            return self.replace[m.group(0)]
-        return self.rx.sub(sub, s)
+            k, v = m.group(0), self.replace[m.group(0)]
+            self.used[k] += 1
+            # "Andrews' prints" -> "Price's prints", not "Price' prints"
+            if k[-1] in "sxzSXZ" and not v.endswith(("s", "S")) and re.match(r"'(?!\w)", m.string[m.end():]):
+                return v + "\x01"
+            return v
+        return self.rx.sub(sub, s).replace("\x01'", "'s")
 
     def override(self, s: str) -> str | None:
         if s in self.strings:
