@@ -1,0 +1,23 @@
+{
+ "model": "anthropic/claude-sonnet-5.5",
+ "mode": "text",
+ "batch": "20261014-234931",
+ "dir": "results/anthropic_claude-sonnet-5.5/20261014-234931",
+ "pid": 2847,
+ "host": "vm:dd3e02c2-7f1f-403a-80c3-1a1ed8ee2511",
+ "session": "20261015-000020-734a",
+ "state": "running",
+ "note": null,
+ "quota_reset": null,
+ "started": "2026-10-15T00:00:20",
+ "updated": "2026-10-15T00:00:20",
+ "tasks": 120,
+ "finished": 19,
+ "solved": 15,
+ "clean": 9,
+ "penalties": 28,
+ "cut_off": 0,
+ "in_progress": [
+  "tt-03-04"
+ ]
+}
