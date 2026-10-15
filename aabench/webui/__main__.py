@@ -60,6 +60,7 @@ class Jobs:
             return "No tasks match that selection.", {}
         mode = p.get("mode") or "auto"
         try:
+            mode = runner.variant_mode(tasks[0].get("variant", "og"), mode)
             key = runner.load_api_key()
         except SystemExit as e:
             return str(e), {}
@@ -106,7 +107,7 @@ def select_tasks(p: dict) -> list[dict]:
     ids = [x.strip() for x in str(p.get("ids") or "").replace(",", " ").split() if x.strip()]
     games = [p["game"]] if p.get("game") else None
     cases = [p["case"]] if p.get("case") else None
-    tasks = runner.load_tasks(ids or None, games, cases)
+    tasks = runner.load_tasks(ids or None, games, cases, variant=p.get("variant") or runner.DEFAULT_VARIANT)
     if p.get("sample"):
         import random
         tasks = random.Random(int(p.get("seed") or 0)).sample(tasks, min(int(p["sample"]), len(tasks)))
@@ -167,6 +168,7 @@ def _run_row(d: Path) -> dict:
     finished = st.get("finished", (summ.get("progress") or {}).get("finished", (summ.get("overall") or {}).get("episodes", 0)))
     return {"dir": str(d.relative_to(ROOT)), "model": cfg.get("model"), "run_id": cfg.get("run_id"),
             "mode": cfg.get("mode") or ("multimodal" if cfg.get("vision") else "text"), "batch": cfg.get("batch"),
+            "variant": runner.run_variant(cfg),
             "tasks": st.get("tasks", len(cfg.get("task_ids", []))), "finished": finished,
             "solved": st.get("solved", (summ.get("overall") or {}).get("solved", 0)),
             "clean": st.get("clean"), "penalties": st.get("penalties"), "cut_off": st.get("cut_off", 0),
@@ -211,7 +213,7 @@ def replay(rel: str, task_id: str) -> list:
     ep = runner.finished_episodes(d).get(task_id)
     if ep is None:
         raise ValueError("episode not found")
-    task = runner.load_tasks(ids=[task_id])[0]
+    task = runner.load_tasks(ids=[task_id], variant=runner.run_variant(cfg))[0]
     vision = ep.get("mode") == "multimodal" or bool(ep.get("vision"))
     got = runner.replay_messages(task, ep["messages"], cfg.get("max_penalties", 5), cfg.get("max_actions", 40), vision)
     if got is None:

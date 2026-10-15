@@ -1,9 +1,9 @@
 # Ace Attorney Bench
 
 A private benchmark that puts an LLM in the defense attorney's seat for cross-examinations from the
-six mainline Ace Attorney games. The model gets the game and case title, the Court Record (evidence
-and profiles with their in-game descriptions) and the witness's testimony, and plays through tool
-calls:
+six mainline Ace Attorney games. The model gets the Court Record (evidence and profiles with their
+in-game descriptions) and the witness's testimony (plus the game and case title in the OG variant,
+see below), and plays through tool calls:
 
 - `press(statement)`: plays the game's press dialogue for that statement.
 - `present(evidence, statement)`: presents a Court Record item at a statement. When the dialogue
@@ -21,12 +21,53 @@ up costs a penalty, and 5 penalties (configurable) lose the case.
 
 The model is told only this. The system prompt doesn't hint at strategy, and nothing says whether
 the testimony has a contradiction. Every line the model sees is game text, except the system
-prompt, the game and case title, short bracketed markers for game state (`[Penalties: 1/5]`,
+prompt, the game and case title (OG variant only), short bracketed markers for game state (`[Penalties: 1/5]`,
 `[Choose: 1) … | 2) …]`, `[Present evidence]`, `[Testimony updated]`) and image descriptions for
 text-only models.
 
 Models run through [OpenRouter](https://openrouter.ai), one at a time or several at once (a batch).
 The default model is `nvidia/nemotron-3-ultra-550b-a55b:free`.
+
+## Two variants: main and OG
+
+Models have very likely read these games' scripts, so the default benchmark is a **decontaminated
+copy** of every task (`data/benchmark_main.jsonl`, built by `aabench/decontam.py` from the tables in
+`data/decontam/`). The original is kept as the **OG** variant (`data/benchmark.jsonl`).
+
+In the main variant:
+
+- **Every name is changed**, consistently: people, nicknames, places, companies, shows, and the
+  series' own terms (Phoenix Wright is Marcus Hale, the Steel Samurai is the Iron Ronin, Khura'in is
+  Lhantar, "Hold it!" is "Hold on!"). The same character has the same new name in every game. New
+  names never reuse an original name.
+- **Items get close substitutes**, never different kinds of thing: a pistol is a handgun, a
+  clipping a cutting, an urn a vessel, "The Thinker" "The Discus Thrower".
+- **Every statement and Court Record description is reworded by hand** so the words differ but the
+  meaning, and so the contradiction, is exactly the same. Dialogue gets the renames, and some
+  cases a few more word changes.
+- **Times move together** where nothing depends on the exact hour: in many cases every clock time is
+  15 minutes later (a lie at 1:00 PM against a death at 4–5 PM becomes 1:15 PM against
+  4:15–5:15 PM). Words like "noon" stay as they are, and cases that tie times to "o'clock",
+  sunset, midnight or bare numbers ("around 11") keep their times. Dates move by a few days.
+- **Puzzles keep working**: misspellings, anagrams and pun-based clues are rebuilt with the new
+  names (for example, a dying message that rearranges one name into another still does).
+- **The prompt doesn't say what it is**: the system prompt leaves out "Ace Attorney", and the first
+  message has no game, case or cross-examination title (the task's metadata keeps them, for results).
+- **The tools have plain names**: `probe(statement)` instead of `press`, and `show(evidence,
+  statement)` instead of `present` (and the game-state marker is `[Show evidence]`). `inspect` and
+  `choose` are unchanged. The dialogue itself still uses "press" and "present" where the characters
+  say them, as ordinary courtroom English.
+
+Every task in the main variant has the same structure, the same branches, the same solutions and
+the same oracle line as its OG task. `python3 -m aabench decontam` rebuilds the file and checks it:
+structure, references between labels and statements, random play compared step by step against the
+OG task, the oracle's winning line, original names left anywhere in shown text (in capitals too),
+new names that clash with original ones, and table entries that match nothing.
+
+The main variant is **text mode only**: the pictures still show the original names and text.
+Pick the variant with `--variant main|og` (default `main`) on `list`, `show`, `play`, `run` and
+`oracle`. A run records its variant and a resumed run keeps it; runs from before the variants
+existed count as OG.
 
 ## Two modes
 
@@ -91,8 +132,9 @@ The server listens on 127.0.0.1 only, and the OpenRouter key never leaves it.
 pip install -r requirements.txt
 python3 -m aabench run --ids pw1-01-01 tt-05-17     # a few tasks
 python3 -m aabench run --games pw1                  # all of Phoenix Wright: Ace Attorney
-python3 -m aabench run                              # everything in the model's mode (text: 120, multimodal: 173)
-python3 -m aabench run --mode text --model <vision model>   # a vision model on the text-mode tasks
+python3 -m aabench run                              # everything: the main variant, text mode (120 tasks)
+python3 -m aabench run --variant og                 # the original text, in the model's mode (text: 120, multimodal: 173)
+python3 -m aabench run --variant og --mode text --model <vision model>   # a vision model on the text-mode tasks
 python3 -m aabench run --models <model> <model> ...  # several models at the same time (a batch)
 python3 -m aabench run --resume results/batches/<id> # continue a batch, e.g. the next day
 ```
@@ -245,7 +287,10 @@ data/
                               (testimony, statements, every press and present branch, verbatim),
                               including the ones left out of the benchmark, tagged with their gimmicks
   cases/<game>/NN Case.md     the same, as a readable script; ✅ marks the winning branches
-  benchmark.jsonl             the 173 tasks, each listing its modes (what the runner loads)
+  benchmark.jsonl             the 173 tasks, each listing its modes (the OG variant)
+  benchmark_main.jsonl        the same tasks, renamed and reworded (the main variant, built by decontam.py)
+  decontam/                   the rename and rewording tables: common.json, then one file per game
+  decontam_report.json        the last decontam check: problems and leaked words (both should be empty)
   media.json                  each item's icon, detail images and Check text
   images/                     every evidence icon, detail image and character portrait (834 files)
   images/descriptions.json    a text description of every image (for text-only models)
@@ -354,7 +399,11 @@ python3 -m aabench.legibility apply        # merge the stored image descriptions
 python3 -m aabench build                   # data/cases, data/benchmark.jsonl
 python3 -m aabench oracle                  # verify every task (both modes) is winnable
 python3 -m aabench.verify                  # verify every shown string against the wiki's rendered pages
+python3 -m aabench decontam                # data/benchmark_main.jsonl (the main variant) + its checks
 ```
+
+To change the main variant, edit `data/decontam/*.json` and rebuild. `python3 -m aabench decontam
+--worksheet pw1-01` prints a case's statements, Court Record and dialogue with the keys the tables use.
 
 The image descriptions in `data/images/descriptions/` and `data/images/descriptions_v3/` came from
 the subagent passes described above. New images would need a new description pass (instructions in
@@ -375,6 +424,7 @@ aabench/
   build.py       writes data/; image / 3D / gimmick rules
   env.py         the cross-examination game (press / present / inspect / choose, penalties)
   oracle.py      solvability check
+  decontam.py    builds and checks the main (decontaminated) variant from data/decontam/
   verify.py      text check against the wiki's rendered pages
   webui/         the web UI (server + static page); ./start.sh runs it
   models.py      hand-set multimodal table, model checks and test requests, daily quota lookup
