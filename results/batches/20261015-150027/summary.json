@@ -1,0 +1,172 @@
+{
+ "batch_id": "20261015-150027",
+ "runs": [
+  {
+   "model": "z-ai/glm-5.3",
+   "name": "z-ai/glm-5.3",
+   "mode": "text",
+   "dir": "results/z-ai_glm-5.3/20261015-150027",
+   "state": "failing",
+   "note": "OpenRouter kept failing: HTTP 402: {\"error\": {\"message\": \"batch submit failed (402): {\\\"error\\\":{\\\"message\\\":\\\"This batch is estimated to cost $3.88, which exceeds your available balance of $2.87. Add credits at https://openrouter.ai/settings/credits and resubmit.\\\",\\\"code\\\":402}}\", \"code\": 402}}",
+   "progress": {
+    "tasks": 120,
+    "finished": 48,
+    "cut_off": 72,
+    "not_started": 0
+   },
+   "overall": {
+    "episodes": 48,
+    "solved": 47,
+    "solve_rate": 0.9792,
+    "clean_solve_rate": 0.8958,
+    "avg_penalties": 0.083,
+    "avg_actions": 5.12,
+    "first_present_accuracy": 0.8182,
+    "statuses": {
+     "solved": 47,
+     "lost": 1
+    }
+   },
+   "by_game": {
+    "pw1": {
+     "episodes": 15,
+     "solved": 15,
+     "solve_rate": 1.0,
+     "clean_solve_rate": 0.9333,
+     "avg_penalties": 0.067,
+     "avg_actions": 4.8,
+     "first_present_accuracy": 0.8333,
+     "statuses": {
+      "solved": 15
+     }
+    },
+    "tt": {
+     "episodes": 7,
+     "solved": 6,
+     "solve_rate": 0.8571,
+     "clean_solve_rate": 0.7143,
+     "avg_penalties": 0.143,
+     "avg_actions": 4.86,
+     "first_present_accuracy": 0.8333,
+     "statuses": {
+      "lost": 1,
+      "solved": 6
+     }
+    },
+    "soj": {
+     "episodes": 6,
+     "solved": 6,
+     "solve_rate": 1.0,
+     "clean_solve_rate": 0.8333,
+     "avg_penalties": 0.167,
+     "avg_actions": 6.67,
+     "first_present_accuracy": 0.0,
+     "statuses": {
+      "solved": 6
+     }
+    },
+    "dd": {
+     "episodes": 5,
+     "solved": 5,
+     "solve_rate": 1.0,
+     "clean_solve_rate": 0.8,
+     "avg_penalties": 0.2,
+     "avg_actions": 5.6,
+     "first_present_accuracy": 0.5,
+     "statuses": {
+      "solved": 5
+     }
+    },
+    "aj": {
+     "episodes": 3,
+     "solved": 3,
+     "solve_rate": 1.0,
+     "clean_solve_rate": 1.0,
+     "avg_penalties": 0.0,
+     "avg_actions": 2.67,
+     "first_present_accuracy": null,
+     "statuses": {
+      "solved": 3
+     }
+    },
+    "jfa": {
+     "episodes": 12,
+     "solved": 12,
+     "solve_rate": 1.0,
+     "clean_solve_rate": 1.0,
+     "avg_penalties": 0.0,
+     "avg_actions": 5.33,
+     "first_present_accuracy": 1.0,
+     "statuses": {
+      "solved": 12
+     }
+    }
+   }
+  }
+ ],
+ "common_tasks": [
+  "jfa-04-14",
+  "dd-02-06",
+  "aj-02-05",
+  "pw1-02-01",
+  "soj-02-02",
+  "pw1-05-06",
+  "jfa-03-07",
+  "pw1-03-05",
+  "tt-05-02",
+  "soj-04-01",
+  "tt-03-10",
+  "jfa-02-01",
+  "pw1-02-09",
+  "jfa-04-01",
+  "dd-03-01",
+  "tt-05-13",
+  "pw1-03-10",
+  "soj-02-06",
+  "tt-02-10",
+  "tt-05-10",
+  "jfa-01-04",
+  "pw1-03-08",
+  "pw1-02-04",
+  "dd-02-03",
+  "pw1-03-09",
+  "soj-03-06",
+  "pw1-04-09",
+  "jfa-01-03",
+  "pw1-03-04",
+  "pw1-01-01",
+  "pw1-02-10",
+  "pw1-01-02",
+  "pw1-02-05",
+  "soj-05-08",
+  "pw1-04-06",
+  "jfa-02-10",
+  "soj-04-07",
+  "jfa-02-05",
+  "jfa-01-01",
+  "aj-02-09",
+  "tt-03-02",
+  "jfa-03-04",
+  "dd-04-01",
+  "tt-01-04",
+  "jfa-01-02",
+  "aj-02-01",
+  "jfa-04-02",
+  "dd-05-03"
+ ],
+ "head_to_head": {
+  "z-ai/glm-5.3": {
+   "episodes": 48,
+   "solved": 47,
+   "solve_rate": 0.9792,
+   "clean_solve_rate": 0.8958,
+   "avg_penalties": 0.083,
+   "avg_actions": 5.12,
+   "first_present_accuracy": 0.8182,
+   "statuses": {
+    "solved": 47,
+    "lost": 1
+   }
+  }
+ }
+}
