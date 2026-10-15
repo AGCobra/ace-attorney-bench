@@ -113,8 +113,8 @@
    "name": "nvidia/nemotron-3.5-lightning:free",
    "mode": "text",
    "dir": "results/nvidia_nemotron-3.5-lightning_free/20261013-001208",
-   "state": "stopped",
-   "note": null,
+   "state": "queued",
+   "note": "one model at a time: waits for nvidia/nemotron-3-ultra-550b-a55b:free and any before it",
    "progress": {
     "tasks": 120,
     "finished": 48,
