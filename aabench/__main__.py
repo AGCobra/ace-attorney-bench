@@ -105,6 +105,9 @@ def main(argv: list[str]) -> int:
     r.add_argument("--only", nargs="+", metavar="MODEL[@MODE]",
                    help="with --resume of a batch: run only these of its runs, in this order "
                         "(e.g. google/gemma-4-26b-a4b-it:free@text)")
+    r.add_argument("--create-only", action="store_true",
+                   help="with --models: check the models and set up the batch and its runs, but don't start "
+                        "them (start with --resume, or run each with scripts/batch_driver.py)")
     r.add_argument("--wait-for-quota", action="store_true",
                    help="when OpenRouter's daily free-model request limit is used up, wait for it to reset and "
                         "carry on (instead of stopping; resume later with --resume)")
@@ -166,7 +169,8 @@ def main(argv: list[str]) -> int:
             return 1
         if a.models:
             out = runner.run_batch(a.models, tasks, order=a.order or "shuffled", seed=a.seed,
-                                   wait_for_quota=a.wait_for_quota, sequential=bool(a.sequential), **settings)
+                                   wait_for_quota=a.wait_for_quota, sequential=bool(a.sequential),
+                                   create_only=a.create_only, **settings)
             print(f"Batch results: {out}")
         else:
             tasks = runner.order_tasks(tasks, a.order or "natural", a.seed)
