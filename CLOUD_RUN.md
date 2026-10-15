@@ -47,6 +47,9 @@ nohup python3 -u -m aabench run \
   --mode text --one-at-a-time --wait-for-quota > run.log 2>&1 &
 ```
 
+This runs the main (decontaminated) benchmark, the default. Add `--variant og` to run the original
+game text instead; a resumed batch keeps its variant.
+
 The top of `run.log` shows a check table. Both models must have "tool call" under "Test request"
 and `text` under "Mode". If either one says "not run", stop and tell the user why.
 

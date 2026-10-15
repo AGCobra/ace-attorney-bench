@@ -70,8 +70,8 @@ def solve(task: dict, max_nodes: int = 4000, max_depth: int = 16):
     return None, None
 
 
-def main(argv: list[str]) -> int:
-    tasks = load_tasks(ids=argv or None)
+def main(argv: list[str], variant: str = "main") -> int:
+    tasks = load_tasks(ids=argv or None, variant=variant)
     bad, ok = [], 0
     for t in tasks:
         path, env = solve(t)
