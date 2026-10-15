@@ -12,6 +12,12 @@
     python -m aabench status [BATCH_DIR]    progress of a batch (default: the latest) and today's free requests
     python -m aabench oracle [TASK_ID...]   check tasks are winnable in the environment
     python -m aabench verify                check every shown string against the wiki's rendered pages
+    python -m aabench decontam [CASES]      build data/benchmark_main.jsonl (the main benchmark) and check it
+
+Two variants of the benchmark: "main" (the default) is the decontaminated one: every name and many
+words are changed, the wording of statements and evidence is rewritten with the same meaning, and the
+prompt doesn't name the game, case or cross-examination. "og" is the original game text. Pick with
+--variant on list, show, play, run and oracle; a resumed run keeps its own.
 """
 
 from __future__ import annotations
@@ -26,7 +32,13 @@ from . import runner
 from .env import CrossExamination
 
 
+def _variant(p: argparse.ArgumentParser) -> None:
+    p.add_argument("--variant", choices=sorted(runner.VARIANTS), default=runner.DEFAULT_VARIANT,
+                   help="main: renamed and reworded, no game or case titles in the prompt (default); og: original text")
+
+
 def _filters(p: argparse.ArgumentParser) -> None:
+    _variant(p)
     p.add_argument("--ids", nargs="*", help="task ids (or prefixes like pw1-01)")
     p.add_argument("--games", nargs="*", help="pw1 jfa tt aj dd soj")
     p.add_argument("--cases", nargs="*", help="case titles, e.g. 'The First Turnabout'")
@@ -38,7 +50,7 @@ def _filters(p: argparse.ArgumentParser) -> None:
 
 
 def _select(a) -> list[dict]:
-    tasks = runner.load_tasks(a.ids, a.games, a.cases, a.kinds, getattr(a, "in_mode", None))
+    tasks = runner.load_tasks(a.ids, a.games, a.cases, a.kinds, getattr(a, "in_mode", None), variant=a.variant)
     if a.sample:
         tasks = random.Random(a.seed).sample(tasks, min(a.sample, len(tasks)))
     if a.limit:
@@ -56,9 +68,11 @@ def main(argv: list[str]) -> int:
     _filters(sub.add_parser("list"))
     s = sub.add_parser("show")
     s.add_argument("task_id")
+    _variant(s)
     s.add_argument("--max-penalties", type=int, default=5)
     pl = sub.add_parser("play")
     pl.add_argument("task_id")
+    _variant(pl)
     pl.add_argument("--max-penalties", type=int, default=5)
     c = sub.add_parser("check")
     c.add_argument("--models", nargs="+", required=True)
@@ -74,7 +88,8 @@ def main(argv: list[str]) -> int:
     r.add_argument("--max-actions", type=int, default=40, help="tool calls allowed per cross-examination")
     r.add_argument("--mode", choices=["auto", "text", "multimodal"], default="auto",
                    help="text: images described in text, image-answer tasks left out; multimodal: images "
-                        "shown, all tasks; auto: multimodal if OpenRouter lists image input for the model")
+                        "shown, all tasks; auto: multimodal if OpenRouter lists image input for the model "
+                        "(the main benchmark is text only)")
     r.add_argument("--temperature", type=float)
     r.add_argument("--max-tokens", type=int, default=16000)
     r.add_argument("--reasoning-effort", choices=["low", "medium", "high"])
@@ -99,6 +114,11 @@ def main(argv: list[str]) -> int:
     sm.add_argument("run_dir", help="a run directory or a batch directory")
     o = sub.add_parser("oracle")
     o.add_argument("ids", nargs="*")
+    _variant(o)
+    dc = sub.add_parser("decontam")
+    dc.add_argument("cases", nargs="*", help="check only these cases (e.g. pw1-01); the whole file is always written")
+    dc.add_argument("--worksheet", metavar="CASE", help="print a case's strings and keys for writing its table")
+    dc.add_argument("--walks", type=int, default=60, help="random lockstep walks per task")
     sub.add_parser("verify")
     a = ap.parse_args(argv)
 
@@ -114,9 +134,9 @@ def main(argv: list[str]) -> int:
             print(f"{t['id']:12} {t['game']:4} {t['case'][:32]:32} {t['title'][:40]:40} "
                   f"{len(t['statements']):2} stmts  {'+'.join(t['solution_kinds']):18} {'+'.join(t['modes'])}")
     elif a.cmd == "show":
-        t = runner.load_tasks(ids=[a.task_id])[0]
+        t = runner.load_tasks(ids=[a.task_id], variant=a.variant)[0]
         env = CrossExamination(t, a.max_penalties)
-        print(runner.SYSTEM_PROMPT.format(max_penalties=a.max_penalties))
+        print(runner.system_prompt(t, a.max_penalties))
         print("\n" + "=" * 80 + "\n")
         print(runner.initial_prompt(t, env))
     elif a.cmd == "play":
@@ -164,7 +184,12 @@ def main(argv: list[str]) -> int:
         return status(a)
     elif a.cmd == "oracle":
         from .oracle import main as oracle_main
-        return oracle_main(a.ids)
+        return oracle_main(a.ids, a.variant)
+    elif a.cmd == "decontam":
+        from .decontam import main as decontam_main
+        if a.worksheet:
+            return decontam_main(["--worksheet", a.worksheet])
+        return decontam_main([f"--walks={a.walks}"] + a.cases)
     elif a.cmd == "verify":
         from .verify import main as verify_main
         return verify_main()
@@ -185,7 +210,7 @@ def status(a) -> int:
         d = found[-1].parent
     batch = json.loads((d / "batch.json").read_text())
     s = batch["settings"]
-    print(f"Batch {d.relative_to(runner.ROOT) if d.is_absolute() else d}: "
+    print(f"Batch {d.relative_to(runner.ROOT) if d.is_absolute() else d} ({runner.run_variant(s)}): "
           f"{'one model at a time' if s.get('sequential') else 'all at once'}"
           f"{', waits for the daily limit' if s.get('wait_for_quota') else ''}")
     done = True
@@ -209,7 +234,7 @@ def status(a) -> int:
 
 
 def play(a) -> int:
-    t = runner.load_tasks(ids=[a.task_id])[0]
+    t = runner.load_tasks(ids=[a.task_id], variant=a.variant)[0]
     env = CrossExamination(t, a.max_penalties)
     print(runner.initial_prompt(t, env))
     print("\nCommands: press N | present N ITEM | present ITEM | inspect ITEM | choose OPTION | testimony | record | quit\n")

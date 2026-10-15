@@ -20,6 +20,10 @@ import re
 # aren't mixed. 1: a wrong presentation played the case's generic wrong-evidence dialogue.
 # 2: it doesn't; only the [Penalty] marker.
 ENV_VERSION = 2
+
+# The main benchmark (see aabench/decontam.py) calls the two actions by plain synonyms; the original
+# names keep working (the oracle and the checks use them).
+MAIN_ACTIONS = {"probe": "press", "show": "present"}
 from collections import Counter, defaultdict
 
 from .parse import norm, text_matches
@@ -48,6 +52,7 @@ def condition(label: str) -> str:
 class CrossExamination:
     def __init__(self, task: dict, max_penalties: int = 5):
         self.task = task
+        self.main = task.get("variant") == "main"
         self.max_penalties = max_penalties
         self.st = {s["index"]: s for s in task["statements"]}
         self.order = [s["index"] for s in task["statements"]]
@@ -116,6 +121,8 @@ class CrossExamination:
     # ------------------------------------------------------------------ actions
 
     def act(self, name: str, args: dict) -> str:
+        if self.main:  # the main benchmark's tool names
+            name = MAIN_ACTIONS.get(name, name)
         if self.done:
             return "[The cross-examination is over.]"
         self.stats["actions"] += 1
@@ -369,12 +376,12 @@ class CrossExamination:
 
     def _pending_reminder(self) -> str:
         if self.pending["kind"] == "evidence":
-            return "Present a Court Record item first."
+            return ("Show" if self.main else "Present") + " a Court Record item first."
         return f"Choose first: {self._options_text(self._labels(self.pending['choices']))}"
 
     def _pending_reminder_short(self) -> str:
         if self.pending["kind"] == "evidence":
-            return "[Present evidence]"
+            return "[Show evidence]" if self.main else "[Present evidence]"
         return f"[Choose: {self._options_text(self._labels(self.pending['choices']))}]"
 
     def _run(self, frames: list, origin: str, idx: int) -> list[str]:

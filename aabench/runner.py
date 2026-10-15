@@ -31,7 +31,10 @@ from pathlib import Path
 from .env import ENV_VERSION, CrossExamination
 
 ROOT = Path(__file__).resolve().parent.parent
-DATA = ROOT / "data" / "benchmark.jsonl"
+DATA = ROOT / "data" / "benchmark.jsonl"  # the original game text ("og")
+DATA_MAIN = ROOT / "data" / "benchmark_main.jsonl"  # the same tasks reworded and renamed (aabench/decontam.py)
+VARIANTS = {"main": DATA_MAIN, "og": DATA}
+DEFAULT_VARIANT = "main"
 RESULTS = ROOT / "results"
 OPENROUTER_URL = "https://openrouter.ai/api/v1/chat/completions"
 DEFAULT_MODEL = "nvidia/nemotron-3-ultra-550b-a55b:free"
@@ -48,6 +51,42 @@ When the dialogue asks you to present evidence, leave out the statement.
 - choose(option): pick one of the options the dialogue offers.
 
 A presentation that doesn't hold up costs a penalty. After {max_penalties} penalties you lose."""
+
+# The main benchmark doesn't say what the game is: no series name, and the series' own words for
+# the two main actions are swapped for plain synonyms (press -> probe, present -> show).
+SYSTEM_PROMPT_MAIN = """\
+You are the defense attorney in a trial. A witness is testifying, and you are cross-examining them.
+
+Tools:
+- probe(statement): probe the witness about a statement.
+- show(evidence, statement): show the witness a Court Record item (evidence or profile) at a statement. \
+When the dialogue asks you to show evidence, leave out the statement.
+- inspect(item): look at a Court Record item in detail.
+- choose(option): pick one of the options the dialogue offers.
+
+Showing an item that doesn't hold up costs a penalty. After {max_penalties} penalties you lose."""
+
+
+def _main_tools(tools: list[dict]) -> list[dict]:
+    """TOOLS under the main benchmark's names; the environment maps them back."""
+    out = json.loads(json.dumps(tools))
+    for t in out:
+        f = t["function"]
+        if f["name"] == "press":
+            f.update(name="probe", description="Probe the witness about a statement.")
+        elif f["name"] == "present":
+            f.update(name="show", description="Show the witness a Court Record item (evidence or profile).")
+            f["parameters"]["properties"]["statement"]["description"] = (
+                "Statement number. Leave out when the dialogue asks you to show evidence.")
+    return out
+
+
+def tools_for(task: dict) -> list[dict]:
+    return TOOLS_MAIN if task.get("variant") == "main" else TOOLS
+
+
+def system_prompt(task: dict, max_penalties: int) -> str:
+    return (SYSTEM_PROMPT_MAIN if task.get("variant") == "main" else SYSTEM_PROMPT).format(max_penalties=max_penalties)
 
 TOOLS = [
     {"type": "function", "function": {
@@ -79,13 +118,21 @@ TOOLS = [
 ]
 
 
+TOOLS_MAIN = _main_tools(TOOLS)
+
+
 # ------------------------------------------------------------------------------------- tasks
 
-def load_tasks(ids=None, games=None, cases=None, kinds=None, mode: str | None = None) -> list[dict]:
-    """Benchmark tasks, optionally only those in `mode` ("text" or "multimodal")."""
-    if not DATA.exists():
-        raise SystemExit("data/benchmark.jsonl not found — run `python -m aabench build` first.")
-    tasks = [json.loads(l) for l in DATA.read_text().splitlines() if l.strip()]
+def load_tasks(ids=None, games=None, cases=None, kinds=None, mode: str | None = None,
+               variant: str = DEFAULT_VARIANT) -> list[dict]:
+    """Benchmark tasks, optionally only those in `mode` ("text" or "multimodal"). `variant` picks the
+    main benchmark (names and wording changed, see aabench/decontam.py) or "og" (the original game
+    text); each task is tagged with it, which decides the prompts."""
+    path = VARIANTS[variant]
+    if not path.exists():
+        raise SystemExit(f"{path.relative_to(ROOT)} not found — run `python -m aabench "
+                         f"{'decontam' if variant == 'main' else 'build'}` first.")
+    tasks = [dict(json.loads(l), variant=variant) for l in path.read_text().splitlines() if l.strip()]
     if ids:
         want = set(ids)
         tasks = [t for t in tasks if t["id"] in want or any(t["id"].startswith(i + "-") for i in want)]
@@ -103,13 +150,17 @@ def load_tasks(ids=None, games=None, cases=None, kinds=None, mode: str | None = 
 
 def initial_prompt(task: dict, env: CrossExamination) -> str:
     """Game and case title, then the cross-examination's Court Record and testimony (game text).
+    The main benchmark leaves out the game, case and cross-examination titles.
 
     The wiki's case infobox (defendant, victim, ...) is deliberately not used: it records how the
     case turns out, e.g. a victim's true identity. Who's who comes from the Court Record profiles,
     as they read at this point in the game."""
-    lines = [f"# {task['game_title']}", f"## Case: {task['case']}", "",
-             f"## Cross-examination: {task['title']}" if task["title"] else "## Cross-examination",
-             f"Witness: {', '.join(task['witnesses'])}", "",
+    if task.get("variant") == "main":
+        head = ["## Cross-examination"]
+    else:
+        head = [f"# {task['game_title']}", f"## Case: {task['case']}", "",
+                f"## Cross-examination: {task['title']}" if task["title"] else "## Cross-examination"]
+    lines = head + [f"Witness: {', '.join(task['witnesses'])}", "",
              "## Court Record", env.record_text(), "",
              "## Testimony", env.testimony_text(), "",
              env.status_line()]
@@ -456,7 +507,7 @@ def run_episode(task: dict, client: OpenRouter, max_penalties: int = 5, max_acti
         spent, sessions = resume_from.get("seconds", 0.0), resume_from.get("sessions", 1) + 1
     else:
         env = CrossExamination(task, max_penalties=max_penalties)
-        messages = [{"role": "system", "content": SYSTEM_PROMPT.format(max_penalties=max_penalties)},
+        messages = [{"role": "system", "content": system_prompt(task, max_penalties)},
                     {"role": "user", "content": initial_prompt(task, env)}]
         image_paths, start_state, history = {}, env.snapshot(), []
         usage, turns, nudges, spent, sessions = Counter(), 0, 0, 0.0, 1
@@ -477,7 +528,7 @@ def run_episode(task: dict, client: OpenRouter, max_penalties: int = 5, max_acti
                 incomplete = "stopped"
                 break
             emit("thinking")
-            choice, u = client.chat(messages, TOOLS)
+            choice, u = client.chat(messages, tools_for(task))
             turns += 1
             for k, v in u.items():
                 if isinstance(v, (int, float)):
@@ -527,6 +578,7 @@ def run_episode(task: dict, client: OpenRouter, max_penalties: int = 5, max_acti
     record = {
         "id": task["id"], "game": task["game"], "case": task["case"], "title": task["title"],
         "solution_kinds": task["solution_kinds"], "model": client.model, "mode": mode,
+        "variant": task.get("variant", "og"),
         "image_answer": "image_answer" in task["gimmicks"], "turns": turns, "usage": dict(usage),
         "seconds": round(spent, 1), "sessions": sessions, "env_version": ENV_VERSION,
     }
@@ -578,11 +630,32 @@ def summarize(episodes: list[dict]) -> dict:
             "by_task_type": {k: block(v) for k, v in by_answer.items()}, "usage": dict(tokens)}
 
 
+def run_variant(config: dict) -> str:
+    """The benchmark variant of a run or batch; runs from before there were two are "og"."""
+    return config.get("variant", "og")
+
+
+def variant_label(config: dict) -> str:
+    return ("main benchmark (renamed and reworded, no game or case titles)" if run_variant(config) == "main"
+            else "OG benchmark (original game text)")
+
+
+def variant_mode(variant: str, mode: str) -> str:
+    """The main benchmark is text only: its images still show the original names and text."""
+    if variant != "main" or mode == "text":
+        return mode
+    if mode == "auto":
+        return "text"
+    raise SystemExit("The main benchmark runs in text mode only (its images still show the original names). "
+                     "Use --variant og for multimodal runs.")
+
+
 def summary_markdown(summary: dict, config: dict) -> str:
     o = summary["overall"]
     p = summary.get("progress") or {}
     lines = [f"# Ace Attorney Bench — {config['model']}", "",
-             f"Run `{config['run_id']}` · **{config['mode']} mode**"
+             f"Run `{config['run_id']}` · **{variant_label(config)}**"
+             f" · **{config['mode']} mode**"
              f" ({'images shown' if config['mode'] == 'multimodal' else 'images described in text'})"
              f" · max penalties {config['max_penalties']}"
              f" · max actions {config['max_actions']}"
@@ -656,11 +729,11 @@ def order_tasks(tasks: list[dict], order: str = "natural", seed: int = 0) -> lis
 def new_run(tasks: list[dict], model: str, mode: str, *, run_id: str | None = None, max_penalties: int = 5,
             max_actions: int = 40, temperature: float | None = None, max_tokens: int | None = 16000,
             reasoning_effort: str | None = None, check: dict | None = None, batch: str | None = None,
-            order: str = "natural", seed: int = 0) -> Path:
+            order: str = "natural", seed: int = 0, variant: str = DEFAULT_VARIANT) -> Path:
     """Create a run directory and its config.json; the run itself starts with run(resume=dir)."""
     run_id = run_id or datetime.now().strftime("%Y%m%d-%H%M%S")
     out_dir = _new_dir(RESULTS / _slug(model), run_id)
-    config = {"run_id": out_dir.name, "model": model, "mode": mode, "max_penalties": max_penalties,
+    config = {"run_id": out_dir.name, "model": model, "variant": variant, "mode": mode, "max_penalties": max_penalties,
               "max_actions": max_actions, "temperature": temperature, "max_tokens": max_tokens,
               "reasoning_effort": reasoning_effort, "batch": batch, "order": order, "seed": seed,
               "created": datetime.now().isoformat(timespec="seconds"), "check": check, "env_version": ENV_VERSION,
@@ -703,7 +776,7 @@ def migrate_env(out_dir: Path, quiet: bool = False) -> dict:
     config = json.loads((out_dir / "config.json").read_text())
     if config.get("env_version", 1) == ENV_VERSION:
         return {}
-    by_id = {t["id"]: t for t in load_tasks(ids=config["task_ids"])}
+    by_id = {t["id"]: t for t in load_tasks(ids=config["task_ids"], variant=run_variant(config))}
     keep, moved = [], []
     for e in _read_jsonl(out_dir / "episodes.jsonl"):
         ok = e.get("env_version") == ENV_VERSION
@@ -842,7 +915,8 @@ class Recorder:
     def write_status(self) -> None:
         with self.lock:
             res = list(self.done.values())
-            st = {"model": self.config["model"], "mode": self.config["mode"], "batch": self.config.get("batch"),
+            st = {"model": self.config["model"], "variant": run_variant(self.config), "mode": self.config["mode"],
+                  "batch": self.config.get("batch"),
                   "dir": str(self.dir.relative_to(ROOT)), "pid": os.getpid(), "host": _host_id(),
                   "session": self.session,
                   "state": self.state, "note": self.note, "quota_reset": self.quota_reset,
@@ -861,7 +935,8 @@ def run(tasks: list[dict] | None = None, model: str = DEFAULT_MODEL, *, concurre
         probe: bool = True, quiet: bool = False, label: str = "", on_event=None, cancelled=None,
         batch_dir: Path | None = None) -> Path:
     """Run one model through tasks and write results; or, with `resume`, continue a run directory
-    (its own settings and task list are used). Returns the run directory."""
+    (its own settings and task list are used). The tasks' variant (main or og, from load_tasks)
+    is the run's. Returns the run directory."""
     api_key = load_api_key()
     if resume:
         out_dir = Path(resume)
@@ -869,14 +944,15 @@ def run(tasks: list[dict] | None = None, model: str = DEFAULT_MODEL, *, concurre
             out_dir = ROOT / out_dir
     else:
         from .models import check, check_table
-        row = check(model, api_key, mode, probe)
+        variant = _tasks_variant(tasks)
+        row = check(model, api_key, variant_mode(variant, mode), probe)
         if not quiet:
             print(check_table([row]), flush=True)
         if not row["ok"]:
             raise SystemExit(f"Can't run {model}: {row['problem']}")
         out_dir = new_run(tasks, model, row["mode"], max_penalties=max_penalties, max_actions=max_actions,
                           temperature=temperature, max_tokens=max_tokens, reasoning_effort=reasoning_effort,
-                          check=row)
+                          check=row, variant=variant)
     config = json.loads((out_dir / "config.json").read_text())
     key = str(out_dir.resolve())
     with _ACTIVE_LOCK:
@@ -892,12 +968,19 @@ def run(tasks: list[dict] | None = None, model: str = DEFAULT_MODEL, *, concurre
             _ACTIVE.discard(key)
 
 
+def _tasks_variant(tasks: list[dict]) -> str:
+    variants = {t.get("variant", "og") for t in tasks}
+    if len(variants) > 1:
+        raise SystemExit("These tasks mix the main and OG benchmarks; a run uses one of them.")
+    return variants.pop() if variants else DEFAULT_VARIANT
+
+
 def _run(out_dir, config, concurrency, quiet, label, on_event, cancelled, batch_dir, api_key) -> Path:
     if config.get("env_version", 1) != ENV_VERSION:
         migrate_env(out_dir, quiet)
         config = json.loads((out_dir / "config.json").read_text())
     model = config["model"]
-    by_id = {t["id"]: t for t in load_tasks(ids=config["task_ids"])}
+    by_id = {t["id"]: t for t in load_tasks(ids=config["task_ids"], variant=run_variant(config))}
     tasks = [by_id[i] for i in config["task_ids"] if i in by_id]
     (out_dir / "STOP").unlink(missing_ok=True)
     rec = Recorder(out_dir, config, on_event)
@@ -1052,22 +1135,25 @@ def run_batch(models: list[str] | None = None, tasks: list[dict] | None = None, 
         batch_id = batch_dir.name
         if not quiet:
             print(f"Checking {len(models)} model(s)" + (" (one test request each)" if probe else "") + " …", flush=True)
-        rows = check_many(models, api_key, mode, probe)
+        variant = _tasks_variant(tasks)
+        rows = check_many(models, api_key, variant_mode(variant, mode), probe)
         table = check_table(rows)
         if not quiet:
             print(table, flush=True)
         ordered = order_tasks(tasks, order, seed)
         settings = {"max_penalties": max_penalties, "max_actions": max_actions, "temperature": temperature,
                     "max_tokens": max_tokens, "reasoning_effort": reasoning_effort, "concurrency": concurrency,
-                    "requested_mode": mode, "sequential": bool(sequential), "wait_for_quota": bool(wait_for_quota)}
+                    "requested_mode": mode, "sequential": bool(sequential), "wait_for_quota": bool(wait_for_quota),
+                    "variant": variant}
         runs = []
         for row in rows:
             if row["ok"]:
                 d = new_run(ordered, row["model"], row["mode"], run_id=batch_id, batch=batch_id, check=row,
-                            order=order, seed=seed, **{k: settings[k] for k in
+                            order=order, seed=seed, variant=variant, **{k: settings[k] for k in
                                                        ("max_penalties", "max_actions", "temperature",
                                                         "max_tokens", "reasoning_effort")})
-                runs.append({"model": row["model"], "mode": row["mode"], "dir": str(d.relative_to(ROOT))})
+                runs.append({"model": row["model"], "variant": variant, "mode": row["mode"],
+                             "dir": str(d.relative_to(ROOT))})
         batch = {"batch_id": batch_id, "created": datetime.now().isoformat(timespec="seconds"),
                  "models": models, "settings": settings, "order": order, "seed": seed,
                  "task_ids": [t["id"] for t in ordered], "checks": rows, "runs": runs, "sessions": []}
@@ -1166,6 +1252,7 @@ def write_batch_summary(batch_dir: Path) -> dict:
         return f"{b[k]:.1%}" if b and b.get(k) is not None else "—"
     how = "one at a time, in this order" if batch["settings"].get("sequential") else "at the same time"
     lines = [f"# Ace Attorney Bench — batch {batch['batch_id']}", "",
+             f"**{variant_label(batch['settings'])}.** "
              f"{len(batch['runs'])} runs, {how}, each on the same tasks in the same order "
              f"({'game order' if batch['order'] == 'natural' else 'fixed shuffle, seed ' + str(batch['seed'])}"
              f"{'; tasks in both modes first, multimodal-only ones after' if batch['order'] != 'natural' else ''}). "
