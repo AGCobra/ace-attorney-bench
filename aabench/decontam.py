@@ -424,6 +424,7 @@ def leak_terms(og_tasks: list[dict], tables: dict) -> re.Pattern | None:
         keys |= set(g.get("replace", {}))
     terms |= {k for k in keys if re.search(r"[A-Za-z]{3}", k)}
     terms = {w for w in terms if len(w) >= 3 and w not in stop and w.lower() not in stop}
+    terms |= {w.upper() for w in terms}  # shouted lines are written in capitals
     if not terms:
         return None
     alts = "|".join(re.escape(w) for w in sorted(terms, key=len, reverse=True))
