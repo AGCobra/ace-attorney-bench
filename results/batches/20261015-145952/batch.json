@@ -279,6 +279,20 @@
    },
    "sequential": true,
    "wait_for_quota": true
+  },
+  {
+   "started": "2026-10-16T07:04:55",
+   "pid": 2821,
+   "free_requests": {
+    "used": 351,
+    "limit": 1000,
+    "remaining": 649
+   },
+   "sequential": true,
+   "wait_for_quota": true,
+   "only": [
+    "nvidia/nemotron-3.5-lightning:free@text"
+   ]
   }
  ]
 }
