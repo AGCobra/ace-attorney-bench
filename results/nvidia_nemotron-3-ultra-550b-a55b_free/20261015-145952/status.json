@@ -7,18 +7,16 @@
  "pid": 254,
  "host": "vm:c6c2355f-d883-46a2-b588-b66d2e9664f3",
  "session": "20261016-050024-0e1a",
- "state": "running",
- "note": null,
+ "state": "stopped",
+ "note": "Paused: the free Nemotron Ultra endpoint is timing out (HTTP 504) for every request; Lightning runs meanwhile.",
  "quota_reset": null,
  "started": "2026-10-16T05:00:24",
- "updated": "2026-10-16T06:22:46",
+ "updated": "2026-10-16T07:04:27",
  "tasks": 120,
  "finished": 38,
  "solved": 26,
  "clean": 22,
  "penalties": 67,
- "cut_off": 0,
- "in_progress": [
-  "pw1-03-10"
- ]
+ "cut_off": 1,
+ "in_progress": []
 }
