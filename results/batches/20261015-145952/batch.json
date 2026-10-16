@@ -268,6 +268,17 @@
    },
    "sequential": true,
    "wait_for_quota": true
+  },
+  {
+   "started": "2026-10-16T05:00:23",
+   "pid": 254,
+   "free_requests": {
+    "used": 210,
+    "limit": 1000,
+    "remaining": 790
+   },
+   "sequential": true,
+   "wait_for_quota": true
   }
  ]
 }
