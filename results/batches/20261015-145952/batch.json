@@ -246,5 +246,17 @@
    "dir": "results/nvidia_nemotron-3.5-lightning_free/20261015-145952"
   }
  ],
- "sessions": []
+ "sessions": [
+  {
+   "started": "2026-10-16T00:11:57",
+   "pid": 1226,
+   "free_requests": {
+    "used": 0,
+    "limit": 1000,
+    "remaining": 1000
+   },
+   "sequential": true,
+   "wait_for_quota": true
+  }
+ ]
 }
