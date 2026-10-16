@@ -51,7 +51,7 @@ for sp in ax.spines.values():
     sp.set_visible(False)
 ax.set_xlabel("Cross-examinations solved (of 120, text mode)", color=INK2, fontsize=10.5, labelpad=8)
 
-fig.text(0.04, 0.93, "Ace Attorney Bench — original (OG) benchmark", fontsize=17, color=INK, fontweight="bold")
+fig.text(0.04, 0.93, "Ace Attorney Bench — V1", fontsize=17, color=INK, fontweight="bold")
 fig.text(0.04, 0.885, "Cross-examinations solved per model; darker part = solved without a single penalty. "
          "Max 5 penalties, 40 actions.", fontsize=10.5, color=INK2)
 # legend (two swatches, text in ink)
@@ -60,7 +60,6 @@ for k, (col, lab) in enumerate([(CLEAN, "Solved with no penalties"), (PEN, "Solv
     x = lx + k * 0.25
     fig.patches.append(Rectangle((x, ly), 0.012, 0.022, transform=fig.transFigure, color=col, lw=0))
     fig.text(x + 0.018, ly + 0.011, lab, va="center", fontsize=10.5, color=INK2)
-fig.text(0.04, 0.035, "GLM 5.3 is left out: its OG run was stopped at 48/120.", fontsize=9, color=MUTED)
 out = __import__("pathlib").Path(__file__).with_name("og_results.png")
 fig.savefig(out, dpi=DPI, facecolor=SURF)
 print(out)
