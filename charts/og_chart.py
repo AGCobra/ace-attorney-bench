@@ -40,7 +40,7 @@ for i, (name, d) in enumerate(rows):
     ax.add_patch(Rectangle((seg_x, y0), max(seg_w - r_px * x_per_px * 1.5, 0), bar_h, color=PEN, lw=0, zorder=2))
     ax.text(s + 1.5, i, f"{s}/{TOTAL}  ·  {s / TOTAL:.0%}", va="center", ha="left", fontsize=12.5, color=INK,
             fontweight="semibold", zorder=3)
-    sub = "high reasoning" if d.get("effort") == "high" else "default reasoning, free tier"
+    sub = "high reasoning" if d.get("effort") == "high" else "default reasoning"
     ax.text(-2.5, i - 0.12, name, va="center", ha="right", fontsize=12.5, color=INK, zorder=3)
     ax.text(-2.5, i + 0.2, sub, va="center", ha="right", fontsize=9.5, color=MUTED, zorder=3)
 
