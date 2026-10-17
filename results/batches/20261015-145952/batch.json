@@ -293,6 +293,20 @@
    "only": [
     "nvidia/nemotron-3.5-lightning:free@text"
    ]
+  },
+  {
+   "started": "2026-10-17T00:17:17",
+   "pid": 339,
+   "free_requests": {
+    "used": 0,
+    "limit": 1000,
+    "remaining": 1000
+   },
+   "sequential": true,
+   "wait_for_quota": true,
+   "only": [
+    "nvidia/nemotron-3.5-lightning:free@text"
+   ]
   }
  ]
 }

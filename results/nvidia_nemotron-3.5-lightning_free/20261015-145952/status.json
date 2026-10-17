@@ -4,22 +4,21 @@
  "mode": "text",
  "batch": "20261015-145952",
  "dir": "results/nvidia_nemotron-3.5-lightning_free/20261015-145952",
- "pid": 2821,
- "host": "vm:c6c2355f-d883-46a2-b588-b66d2e9664f3",
- "session": "20261016-070455-9f7b",
+ "pid": 339,
+ "host": "vm:f39ee2fc-d581-491a-8c35-902d55309aa6",
+ "session": "20261017-001719-541a",
  "state": "running",
  "note": null,
  "quota_reset": null,
- "started": "2026-10-16T07:04:55",
- "updated": "2026-10-16T17:34:36",
+ "started": "2026-10-17T00:17:19",
+ "updated": "2026-10-17T00:21:16",
  "tasks": 120,
- "finished": 27,
- "solved": 15,
- "clean": 7,
- "penalties": 68,
+ "finished": 31,
+ "solved": 18,
+ "clean": 8,
+ "penalties": 77,
  "cut_off": 0,
  "in_progress": [
-  "pw1-01-03",
-  "tt-03-10"
+  "pw1-04-01"
  ]
 }
