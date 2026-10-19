@@ -1,0 +1,291 @@
+{
+ "batch_id": "20261015-145952",
+ "runs": [
+  {
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "name": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "mode": "text",
+   "dir": "results/nvidia_nemotron-3-ultra-550b-a55b_free/20261015-145952",
+   "state": "stopped",
+   "note": "Paused: the free Nemotron Ultra endpoint answers tiny requests but times out on benchmark-sized ones; Lightning runs meanwhile.",
+   "progress": {
+    "tasks": 120,
+    "finished": 38,
+    "cut_off": 1,
+    "not_started": 81
+   },
+   "overall": {
+    "episodes": 38,
+    "solved": 26,
+    "solve_rate": 0.6842,
+    "clean_solve_rate": 0.5789,
+    "avg_penalties": 1.763,
+    "avg_actions": 11.34,
+    "first_present_accuracy": 0.3478,
+    "statuses": {
+     "solved": 26,
+     "lost": 12
+    }
+   },
+   "by_game": {
+    "jfa": {
+     "episodes": 10,
+     "solved": 7,
+     "solve_rate": 0.7,
+     "clean_solve_rate": 0.5,
+     "avg_penalties": 1.8,
+     "avg_actions": 10.9,
+     "first_present_accuracy": 0.3333,
+     "statuses": {
+      "solved": 7,
+      "lost": 3
+     }
+    },
+    "dd": {
+     "episodes": 3,
+     "solved": 2,
+     "solve_rate": 0.6667,
+     "clean_solve_rate": 0.6667,
+     "avg_penalties": 1.667,
+     "avg_actions": 9.0,
+     "first_present_accuracy": 0.5,
+     "statuses": {
+      "solved": 2,
+      "lost": 1
+     }
+    },
+    "aj": {
+     "episodes": 2,
+     "solved": 2,
+     "solve_rate": 1.0,
+     "clean_solve_rate": 0.5,
+     "avg_penalties": 1.5,
+     "avg_actions": 9.5,
+     "first_present_accuracy": 0.0,
+     "statuses": {
+      "solved": 2
+     }
+    },
+    "pw1": {
+     "episodes": 12,
+     "solved": 9,
+     "solve_rate": 0.75,
+     "clean_solve_rate": 0.75,
+     "avg_penalties": 1.25,
+     "avg_actions": 11.92,
+     "first_present_accuracy": 0.5,
+     "statuses": {
+      "solved": 9,
+      "lost": 3
+     }
+    },
+    "soj": {
+     "episodes": 2,
+     "solved": 2,
+     "solve_rate": 1.0,
+     "clean_solve_rate": 1.0,
+     "avg_penalties": 0.0,
+     "avg_actions": 3.5,
+     "first_present_accuracy": null,
+     "statuses": {
+      "solved": 2
+     }
+    },
+    "tt": {
+     "episodes": 9,
+     "solved": 4,
+     "solve_rate": 0.4444,
+     "clean_solve_rate": 0.3333,
+     "avg_penalties": 2.889,
+     "avg_actions": 14.0,
+     "first_present_accuracy": 0.25,
+     "statuses": {
+      "solved": 4,
+      "lost": 5
+     }
+    }
+   }
+  },
+  {
+   "model": "nvidia/nemotron-3.5-lightning:free",
+   "name": "nvidia/nemotron-3.5-lightning:free",
+   "mode": "text",
+   "dir": "results/nvidia_nemotron-3.5-lightning_free/20261015-145952",
+   "state": "finished",
+   "note": null,
+   "progress": {
+    "tasks": 120,
+    "finished": 120,
+    "cut_off": 0,
+    "not_started": 0
+   },
+   "overall": {
+    "episodes": 120,
+    "solved": 55,
+    "solve_rate": 0.4583,
+    "clean_solve_rate": 0.225,
+    "avg_penalties": 2.833,
+    "avg_actions": 20.98,
+    "first_present_accuracy": 0.1176,
+    "statuses": {
+     "solved": 55,
+     "out_of_actions": 35,
+     "lost": 30
+    }
+   },
+   "by_game": {
+    "jfa": {
+     "episodes": 29,
+     "solved": 15,
+     "solve_rate": 0.5172,
+     "clean_solve_rate": 0.2414,
+     "avg_penalties": 2.552,
+     "avg_actions": 21.55,
+     "first_present_accuracy": 0.16,
+     "statuses": {
+      "solved": 15,
+      "out_of_actions": 10,
+      "lost": 4
+     }
+    },
+    "dd": {
+     "episodes": 9,
+     "solved": 3,
+     "solve_rate": 0.3333,
+     "clean_solve_rate": 0.1111,
+     "avg_penalties": 2.889,
+     "avg_actions": 25.78,
+     "first_present_accuracy": 0.0,
+     "statuses": {
+      "out_of_actions": 5,
+      "solved": 3,
+      "lost": 1
+     }
+    },
+    "aj": {
+     "episodes": 5,
+     "solved": 4,
+     "solve_rate": 0.8,
+     "clean_solve_rate": 0.6,
+     "avg_penalties": 1.8,
+     "avg_actions": 14.4,
+     "first_present_accuracy": 0.0,
+     "statuses": {
+      "solved": 4,
+      "lost": 1
+     }
+    },
+    "pw1": {
+     "episodes": 32,
+     "solved": 21,
+     "solve_rate": 0.6562,
+     "clean_solve_rate": 0.2812,
+     "avg_penalties": 2.438,
+     "avg_actions": 16.06,
+     "first_present_accuracy": 0.1481,
+     "statuses": {
+      "solved": 21,
+      "out_of_actions": 5,
+      "lost": 6
+     }
+    },
+    "soj": {
+     "episodes": 9,
+     "solved": 6,
+     "solve_rate": 0.6667,
+     "clean_solve_rate": 0.3333,
+     "avg_penalties": 1.667,
+     "avg_actions": 16.89,
+     "first_present_accuracy": 0.0,
+     "statuses": {
+      "solved": 6,
+      "out_of_actions": 3
+     }
+    },
+    "tt": {
+     "episodes": 36,
+     "solved": 6,
+     "solve_rate": 0.1667,
+     "clean_solve_rate": 0.1111,
+     "avg_penalties": 3.833,
+     "avg_actions": 25.61,
+     "first_present_accuracy": 0.1176,
+     "statuses": {
+      "solved": 6,
+      "lost": 18,
+      "out_of_actions": 12
+     }
+    }
+   }
+  }
+ ],
+ "common_tasks": [
+  "jfa-04-14",
+  "dd-02-06",
+  "aj-02-05",
+  "pw1-02-01",
+  "soj-02-02",
+  "jfa-04-16",
+  "tt-03-01",
+  "pw1-03-11",
+  "pw1-05-06",
+  "pw1-04-02",
+  "jfa-03-07",
+  "tt-02-05",
+  "pw1-03-12",
+  "tt-02-03",
+  "tt-03-03",
+  "pw1-03-05",
+  "tt-05-02",
+  "pw1-04-10",
+  "pw1-01-03",
+  "tt-03-04",
+  "pw1-02-06",
+  "dd-05-01",
+  "jfa-03-01",
+  "tt-04-05",
+  "aj-02-04",
+  "jfa-03-03",
+  "jfa-03-05",
+  "soj-04-01",
+  "tt-03-10",
+  "jfa-02-01",
+  "pw1-02-09",
+  "pw1-04-01",
+  "jfa-04-01",
+  "jfa-04-03",
+  "dd-03-01",
+  "tt-05-13",
+  "pw1-03-02",
+  "jfa-04-07"
+ ],
+ "head_to_head": {
+  "nvidia/nemotron-3-ultra-550b-a55b:free": {
+   "episodes": 38,
+   "solved": 26,
+   "solve_rate": 0.6842,
+   "clean_solve_rate": 0.5789,
+   "avg_penalties": 1.763,
+   "avg_actions": 11.34,
+   "first_present_accuracy": 0.3478,
+   "statuses": {
+    "solved": 26,
+    "lost": 12
+   }
+  },
+  "nvidia/nemotron-3.5-lightning:free": {
+   "episodes": 38,
+   "solved": 22,
+   "solve_rate": 0.5789,
+   "clean_solve_rate": 0.2632,
+   "avg_penalties": 2.447,
+   "avg_actions": 19.79,
+   "first_present_accuracy": 0.1875,
+   "statuses": {
+    "solved": 22,
+    "out_of_actions": 11,
+    "lost": 5
+   }
+  }
+ }
+}
