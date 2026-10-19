@@ -1,24 +1,24 @@
 {
- "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
- "variant": "main",
- "mode": "text",
- "batch": "20261015-145952",
- "dir": "results/nvidia_nemotron-3-ultra-550b-a55b_free/20261015-145952",
- "pid": 260,
- "host": "vm:01c77f2a-d850-4119-b3ba-9338d4b31c58",
- "session": "20261019-001216-805e",
- "state": "running",
- "note": null,
- "quota_reset": null,
- "started": "2026-10-19T00:12:16",
- "updated": "2026-10-19T00:12:16",
- "tasks": 120,
- "finished": 38,
- "solved": 26,
- "clean": 22,
- "penalties": 67,
- "cut_off": 0,
- "in_progress": [
-  "pw1-03-10"
- ]
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "variant": "main",
+  "mode": "text",
+  "batch": "20261015-145952",
+  "dir": "results/nvidia_nemotron-3-ultra-550b-a55b_free/20261015-145952",
+  "pid": 260,
+  "host": "vm:01c77f2a-d850-4119-b3ba-9338d4b31c58",
+  "session": "20261019-001216-805e",
+  "state": "stopped",
+  "note": "Paused: the free Nemotron Ultra endpoint answers tiny requests but times out on benchmark-sized ones; Lightning runs meanwhile.",
+  "quota_reset": null,
+  "started": "2026-10-19T00:12:16",
+  "updated": "2026-10-19T00:12:16",
+  "tasks": 120,
+  "finished": 38,
+  "solved": 26,
+  "clean": 22,
+  "penalties": 67,
+  "cut_off": 0,
+  "in_progress": [
+    "pw1-03-10"
+  ]
 }

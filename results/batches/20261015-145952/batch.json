@@ -335,6 +335,20 @@
    "only": [
     "nvidia/nemotron-3-ultra-550b-a55b:free@text"
    ]
+  },
+  {
+   "started": "2026-10-19T00:15:14",
+   "pid": 499,
+   "free_requests": {
+    "used": 9,
+    "limit": 1000,
+    "remaining": 991
+   },
+   "sequential": true,
+   "wait_for_quota": true,
+   "only": [
+    "nvidia/nemotron-3.5-lightning:free@text"
+   ]
   }
  ]
 }
