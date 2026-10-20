@@ -6,21 +6,17 @@
 
 | Model | Mode | Finished | Solved | Solve rate | Clean solve rate | Avg penalties | First-present acc. | State |
 |---|---|---|---|---|---|---|---|---|
-| nvidia/nemotron-3-ultra-550b-a55b:free | text | 38/120 (+1 cut off) | 26 | 68.4% | 57.9% | 1.763 | 34.8% | stopped |
+| nvidia/nemotron-3-ultra-550b-a55b:free | text | 120/120 | 77 | 64.2% | 46.7% | 2.133 | 26.2% | finished |
 | nvidia/nemotron-3.5-lightning:free | text | 120/120 | 55 | 45.8% | 22.5% | 2.833 | 11.8% | finished |
 
-## Head to head: the 38 task(s) every started run finished
+## Head to head: the 120 task(s) every started run finished
 
 | Model | Mode | Solved | Solve rate | Clean solve rate | Avg penalties |
 |---|---|---|---|---|---|
-| nvidia/nemotron-3-ultra-550b-a55b:free | text | 26/38 | 68.4% | 57.9% | 1.763 |
-| nvidia/nemotron-3.5-lightning:free | text | 22/38 | 57.9% | 26.3% | 2.447 |
+| nvidia/nemotron-3-ultra-550b-a55b:free | text | 77/120 | 64.2% | 46.7% | 2.133 |
+| nvidia/nemotron-3.5-lightning:free | text | 55/120 | 45.8% | 22.5% | 2.833 |
 
-Tasks: jfa-04-14, dd-02-06, aj-02-05, pw1-02-01, soj-02-02, jfa-04-16, tt-03-01, pw1-03-11, pw1-05-06, pw1-04-02, jfa-03-07, tt-02-05, pw1-03-12, tt-02-03, tt-03-03, pw1-03-05, tt-05-02, pw1-04-10, pw1-01-03, tt-03-04, pw1-02-06, dd-05-01, jfa-03-01, tt-04-05, aj-02-04, jfa-03-03, jfa-03-05, soj-04-01, tt-03-10, jfa-02-01, pw1-02-09, pw1-04-01, jfa-04-01, jfa-04-03, dd-03-01, tt-05-13, pw1-03-02, jfa-04-07
-
-## Notes
-
-- nvidia/nemotron-3-ultra-550b-a55b:free: Paused: the free Nemotron Ultra endpoint answers tiny requests but times out on benchmark-sized ones; Lightning runs meanwhile.
+Tasks: jfa-04-14, dd-02-06, aj-02-05, pw1-02-01, soj-02-02, jfa-04-16, tt-03-01, pw1-03-11, pw1-05-06, pw1-04-02, jfa-03-07, tt-02-05, pw1-03-12, tt-02-03, tt-03-03, pw1-03-05, tt-05-02, pw1-04-10, pw1-01-03, tt-03-04, pw1-02-06, dd-05-01, jfa-03-01, tt-04-05, aj-02-04, jfa-03-03, jfa-03-05, soj-04-01, tt-03-10, jfa-02-01, pw1-02-09, pw1-04-01, jfa-04-01, jfa-04-03, dd-03-01, tt-05-13, pw1-03-02, jfa-04-07, pw1-03-10, soj-02-06, tt-02-10, tt-05-10, jfa-01-04, pw1-03-08, pw1-02-04, dd-02-03, tt-05-15, pw1-03-09, soj-05-07, soj-03-06, pw1-04-09, jfa-01-03, jfa-04-10, tt-05-06, tt-05-14, pw1-03-04, pw1-03-03, dd-05-04, jfa-04-15, tt-04-01, pw1-02-02, tt-03-11, tt-03-12, jfa-02-08, pw1-05-16, tt-05-03, tt-01-06, pw1-01-01, dd-06-03, pw1-02-10, pw1-01-02, tt-05-11, pw1-02-05, soj-04-04, tt-02-02, jfa-04-13, soj-05-08, tt-02-06, pw1-04-06, tt-03-07, jfa-02-06, jfa-04-11, dd-03-06, tt-05-07, tt-02-08, jfa-04-17, jfa-02-10, tt-05-05, pw1-02-07, soj-04-07, jfa-02-05, pw1-03-07, tt-03-05, tt-05-09, tt-02-04, jfa-01-01, tt-03-09, pw1-03-01, tt-05-17, aj-02-09, jfa-01-05, pw1-03-06, tt-01-07, pw1-04-07, tt-03-02, jfa-03-04, tt-01-02, jfa-02-04, dd-04-01, aj-02-07, jfa-04-04, tt-01-04, tt-02-01, jfa-01-02, pw1-02-03, jfa-04-08, soj-03-02, aj-02-01, jfa-04-02, dd-05-03
 
 ## Model checks
 
