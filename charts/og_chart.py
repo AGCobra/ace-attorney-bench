@@ -55,7 +55,8 @@ for sp in ax.spines.values():
     sp.set_visible(False)
 ax.set_xlabel("Cross-examinations solved (of 120, text mode)", color=INK2, fontsize=10.5, labelpad=8)
 
-fig.text(0.04, 0.93, "Ace Attorney Bench", fontsize=17, color=INK, fontweight="bold")
+fig.text(0.04, 0.93, "Ace Attorney Bench" + (" V2" if VARIANT == "main" else ""), fontsize=17, color=INK,
+         fontweight="bold")
 fig.text(0.04, 0.885, "Cross-examinations solved per model; darker part = solved without a single penalty. "
          "Max 5 penalties, 40 actions.", fontsize=10.5, color=INK2)
 if VARIANT == "main":
