@@ -37,6 +37,8 @@ for i, (name, d) in enumerate(rows):
     c, s = d["clean"], d["solved"]
     y0 = i - bar_h / 2
     ax.add_patch(Rectangle((0, y0), c, bar_h, color=CLEAN, lw=0, zorder=2))
+    ax.text(c - 1.2, i, str(c), va="center", ha="right", fontsize=11, color="#ffffff", fontweight="semibold",
+            zorder=3)
     seg_x, seg_w = c + gap, s - c - gap
     rnd = FancyBboxPatch((seg_x, y0), seg_w, bar_h, boxstyle=f"round,pad=0,rounding_size={r_px * x_per_px}",
                          mutation_aspect=y_per_px / x_per_px, color=PEN, lw=0, zorder=2)
