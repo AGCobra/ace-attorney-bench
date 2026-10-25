@@ -445,6 +445,7 @@ def replay_messages(task: dict, logged: list[dict], max_penalties: int, max_acti
     the replay doesn't reproduce the logged tool results. With `attach_images`, image file paths
     in the log are turned back into image data, so the conversation can be continued."""
     env = CrossExamination(task, max_penalties=max_penalties)
+    env.vision = vision
     start = env.snapshot()
     messages, image_paths, events, queue = [], {}, [], []
     for k, m in enumerate(logged):
@@ -507,6 +508,7 @@ def run_episode(task: dict, client: OpenRouter, max_penalties: int = 5, max_acti
         spent, sessions = resume_from.get("seconds", 0.0), resume_from.get("sessions", 1) + 1
     else:
         env = CrossExamination(task, max_penalties=max_penalties)
+        env.vision = vision
         messages = [{"role": "system", "content": system_prompt(task, max_penalties)},
                     {"role": "user", "content": initial_prompt(task, env)}]
         image_paths, start_state, history = {}, env.snapshot(), []
@@ -640,14 +642,7 @@ def variant_label(config: dict) -> str:
             else "OG benchmark (original game text)")
 
 
-def variant_mode(variant: str, mode: str) -> str:
-    """The main benchmark is text only: its images still show the original names and text."""
-    if variant != "main" or mode == "text":
-        return mode
-    if mode == "auto":
-        return "text"
-    raise SystemExit("The main benchmark runs in text mode only (its images still show the original names). "
-                     "Use --variant og for multimodal runs.")
+
 
 
 def summary_markdown(summary: dict, config: dict) -> str:
@@ -945,7 +940,7 @@ def run(tasks: list[dict] | None = None, model: str = DEFAULT_MODEL, *, concurre
     else:
         from .models import check, check_table
         variant = _tasks_variant(tasks)
-        row = check(model, api_key, variant_mode(variant, mode), probe)
+        row = check(model, api_key, mode, probe)
         if not quiet:
             print(check_table([row]), flush=True)
         if not row["ok"]:
@@ -1136,7 +1131,7 @@ def run_batch(models: list[str] | None = None, tasks: list[dict] | None = None, 
         if not quiet:
             print(f"Checking {len(models)} model(s)" + (" (one test request each)" if probe else "") + " …", flush=True)
         variant = _tasks_variant(tasks)
-        rows = check_many(models, api_key, variant_mode(variant, mode), probe)
+        rows = check_many(models, api_key, mode, probe)
         table = check_table(rows)
         if not quiet:
             print(table, flush=True)

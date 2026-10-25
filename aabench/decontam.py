@@ -26,6 +26,12 @@ and numbers such as times moved only in ways that keep every comparison the same
 Task metadata (id, game, case, title, ...) is left as it was so results stay comparable; in this
 variant none of it is shown to the model.
 
+Pictures (multimodal runs): a Court Record picture whose text names a person, place or thing, or
+shows a clock time the case moved, is swapped for an edited copy (data/decontam/images.json, made
+by aabench/imagedit.py; render them with `python -m aabench.imagedit`). Character portraits are
+marked "text_only": a multimodal run doesn't show them (a face is the easiest way to recognise the
+game), unless a solution needs that picture. Text runs are unaffected by either.
+
 The checks, all of which must pass:
 - structure: everything but shown text is identical to the original task;
 - leaks: no original name or game term is left in any shown text;
@@ -69,7 +75,7 @@ def load_tables() -> dict:
         data = json.loads(p.read_text())
         if p.stem == "common":
             tables["common"] = data
-        elif p.stem == "allowed":
+        elif p.stem in ("allowed", "images"):  # not rewrite tables
             continue
         else:
             tables["games"][p.stem] = data
@@ -177,6 +183,22 @@ def _layers(tables: dict, task: dict) -> list[dict]:
     game = tables["games"].get(task["game"], {})
     case = game.get("cases", {}).get(task["case"], {})
     return [tables["common"], game, case]
+
+
+def swap_images(task: dict, spec: dict) -> dict:
+    """The task's Court Record pictures as the main benchmark shows them (changed in place): edited
+    copies where the image spec lists the original, and portraits marked text_only unless a
+    solution of a task that needs the pictures presents that profile."""
+    from .imagedit import edited_path
+    needed = {s.get("item") for s in task["solutions"]} if "image_answer" in task["gimmicks"] else set()
+    for e in task["court_record"]:
+        if e.get("icon"):
+            e["icon"] = edited_path(e["icon"], spec) or e["icon"]
+        for img in e.get("images") or []:
+            img["path"] = edited_path(img["path"], spec) or img["path"]
+            if e["kind"] == "profile" and e["name"] not in needed:
+                img["text_only"] = True
+    return task
 
 
 def rewrite_task(task: dict, rw: Rewriter) -> dict:
@@ -443,17 +465,19 @@ def build(check: bool = True, only: list[str] | None = None, walks: int = 60) ->
     leak_examples = defaultdict(list)
     used_by_layer: dict[int, set] = defaultdict(set)
     layer_of: dict[int, tuple[str, dict]] = {}
+    from .imagedit import load_spec
+    spec = load_spec()
     for t in og_tasks:
         layers = _layers(tables, t)
         rw = Rewriter(layers)
-        n = rewrite_task(t, rw)
+        n = swap_images(rewrite_task(t, rw), spec)
         new_tasks.append(n)
         for name, layer in zip(("common", t["game"], f"{t['game']} / {t['case']}"), layers):
             layer_of[id(layer)] = (name, layer)
             used_by_layer[id(layer)] |= set(rw.used)
         if not check or (only and not any(t["id"] == o or t["id"].startswith(o + "-") for o in only)):
             continue
-        probs = structure_diff(t, n) + reference_problems(t, n)
+        probs = structure_diff(swap_images(copy.deepcopy(t), spec), n) + reference_problems(t, n)
         case_keys = [k for k in _layers(tables, t)[2].get("replace", {}) if re.search(r"[A-Za-z]{3}", k)]
         case_rx = re.compile(r"(?<![\w])(?:" + "|".join(re.escape(k) for k in sorted(case_keys, key=len, reverse=True))
                              + r")(?![\w])") if case_keys else None
@@ -495,6 +519,14 @@ def build(check: bool = True, only: list[str] | None = None, walks: int = 60) ->
         for name, ks in unused.items():
             report["problems"].setdefault(f"tables: {name}", []).append(
                 f"{len(ks)} hand-written string(s) match nothing (wrong key?): {ks[:8]}")
+    if check and not only:  # every edited picture is used, and rendered from its current edits
+        from .imagedit import stale
+        used = {Path(i["path"]).name for t in og_tasks for e in t["court_record"] for i in e.get("images") or []}
+        for f in [f for f in spec if not f.startswith("_") and f not in used]:
+            report["problems"].setdefault("images", []).append(f"{f}: no task shows this picture")
+        for f in stale(spec):
+            report["problems"].setdefault("images", []).append(
+                f"{f}: edited copy missing or out of date (run `python -m aabench.imagedit`)")
     report["leak_examples"] = dict(leak_examples)
     report["problems"] = dict(report["problems"])
     report["leaks"] = dict(report["leaks"].most_common())

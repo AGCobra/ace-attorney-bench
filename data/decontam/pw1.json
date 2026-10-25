@@ -447,7 +447,8 @@
     "Unstable Jar": "Mended Vase",
     "Fingerprinting Set": "Fingerprinting Kit",
     "Prosecutor Trophy": "Prosecutor Award",
-    "Strip of Cloth": "Scrap of Fabric"
+    "Strip of Cloth": "Scrap of Fabric",
+    "17:12": "17:27"
    },
    "strings": {
     "#118447f80b": "A folding wallet found at the crime scene. Something seems to be inside it.",
@@ -518,7 +519,8 @@
     "#2f0d77afae": "If they turned up after Darke's conviction, they're worthless.",
     "#05cdaa45de": "I'd have no reason to take part in a forgery.",
     "#16d404c06a": "Rearranging a crime scene wouldn't do me any good.",
-    "#412d53bed6": "I wouldn't be anybody's \"accomplice\" if I had nothing to gain from it."
+    "#412d53bed6": "I wouldn't be anybody's \"accomplice\" if I had nothing to gain from it.",
+    "#f6dfaad586": "Goodman\n[upside down] SL-9\n[upside down] 2/21\n\nA crumpled white sheet with \"Goodman\" printed small in the upper right corner and the rest handwritten large in black, upside down."
    }
   }
  }

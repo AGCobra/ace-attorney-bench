@@ -77,6 +77,7 @@ class CrossExamination:
         self.stats = Counter()
         self.first_present_correct: bool | None = None
         self.inspected: list[dict] = []   # images the last inspect produced, for the runner
+        self.vision = False  # set by the runner for multimodal runs: "text_only" pictures aren't shown
 
     # ------------------------------------------------------------------ views
 
@@ -210,7 +211,7 @@ class CrossExamination:
         versions = item.get("check") or []
         if versions:
             out.append(versions[min(v, len(versions) - 1)])
-        images = item.get("images") or []
+        images = [i for i in item.get("images") or [] if not (self.vision and i.get("text_only"))]
         self.inspected = [images[min(v, len(images) - 1)]] if images else []
         if not versions and not self.inspected:
             out.append(item["description"])

@@ -64,7 +64,16 @@ structure, references between labels and statements, random play compared step b
 OG task, the oracle's winning line, original names left anywhere in shown text (in capitals too),
 new names that clash with original ones, and table entries that match nothing.
 
-The main variant is **text mode only**: the pictures still show the original names and text.
+Both variants run in either mode. For multimodal runs the main variant shows edited copies of the
+69 pictures whose text named someone or something (a sign, a letter, a map label, a name written in
+blood...) or showed a clock time the case moved (a timestamp, the hands of a watch). The edits are
+listed in `data/decontam/images.json`, each with the text it replaces, and
+`python3 -m aabench.imagedit` renders them into `data/images/main/` (add `--sheet` for before/after
+sheets to review). The main variant also leaves out character portraits in multimodal runs, since a
+face is the easiest way to recognise the game; the profile's text is still in the Court Record. The
+one portrait a solution needs (comparing it with a photo) stays. Other drawings of characters
+inside evidence (photos, posters) stay too, as the evidence depends on them.
+
 Pick the variant with `--variant main|og` (default `main`) on `list`, `show`, `play`, `run` and
 `oracle`. A run records its variant and a resumed run keeps it; runs from before the variants
 existed count as OG.
@@ -289,12 +298,14 @@ data/
   cases/<game>/NN Case.md     the same, as a readable script; ✅ marks the winning branches
   benchmark.jsonl             the 173 tasks, each listing its modes (the OG variant)
   benchmark_main.jsonl        the same tasks, renamed and reworded (the main variant, built by decontam.py)
-  decontam/                   the rename and rewording tables: common.json, then one file per game
+  decontam/                   the rename and rewording tables: common.json, then one file per game;
+                              and images.json (the edits that make the main variant's pictures)
   decontam_report.json        the last decontam check: problems and leaked words (both should be empty)
   media.json                  each item's icon, detail images and Check text
   images/                     every evidence icon, detail image and character portrait (834 files)
   images/descriptions.json    a text description of every image (for text-only models)
   images/tiles/               full-resolution tiles of large images
+  images/main/                the main variant's edited pictures (rendered by aabench/imagedit.py)
   build_report.json           counts, plus anything the parser couldn't resolve
 ```
 
@@ -399,6 +410,7 @@ python3 -m aabench.legibility apply        # merge the stored image descriptions
 python3 -m aabench build                   # data/cases, data/benchmark.jsonl
 python3 -m aabench oracle                  # verify every task (both modes) is winnable
 python3 -m aabench.verify                  # verify every shown string against the wiki's rendered pages
+python3 -m aabench.imagedit                # data/images/main/ (the main variant's edited pictures)
 python3 -m aabench decontam                # data/benchmark_main.jsonl (the main variant) + its checks
 ```
 
@@ -425,6 +437,7 @@ aabench/
   env.py         the cross-examination game (press / present / inspect / choose, penalties)
   oracle.py      solvability check
   decontam.py    builds and checks the main (decontaminated) variant from data/decontam/
+  imagedit.py    renders the main variant's edited pictures from data/decontam/images.json
   verify.py      text check against the wiki's rendered pages
   webui/         the web UI (server + static page); ./start.sh runs it
   models.py      hand-set multimodal table, model checks and test requests, daily quota lookup

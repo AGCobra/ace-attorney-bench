@@ -7,7 +7,7 @@ is queued, sent together with the other pending requests as one batch (model '<i
 body minus the "model" key), and the runner gets back that request's response body unchanged, or the
 same kind of HTTP error a direct call would have raised (which the runner retries exactly as usual).
 
-Usage: python3 scripts/batch_driver.py <run dir> <batch dir> [--concurrency N] [--window S] [--poll S]
+Usage: python3 scripts/batch_driver.py <run dir> <batch dir> [--concurrency N] [--window S] [--poll S] [--max-mb MB]
 
 Set the batch up first with `python3 -m aabench run --models <model>... --create-only` (the plain
 model id, without ":batch"), then start one driver per run. Each run's config.json gets
@@ -18,6 +18,7 @@ import email.message
 import io
 import itertools
 import json
+import re
 import sys
 import threading
 import time
@@ -43,26 +44,42 @@ class _Slot:
         self.body, self.event, self.result = body, threading.Event(), None  # result: (status, bytes)
 
 
+_MODEL_KEY = re.compile(rb'^\{"model": "(?:[^"\\]|\\.)*", ')
+
+
+def _without_model(body: bytes) -> bytes:
+    """The request body (JSON bytes) minus its "model" key, without parsing it (it can be megabytes
+    of images)."""
+    out, n = _MODEL_KEY.subn(b"{", body, count=1)
+    if n:
+        return out
+    data = json.loads(body)
+    data.pop("model", None)
+    return json.dumps(data).encode()
+
+
 class Batcher:
     """Collects the runner's requests and sends them as batches; one background thread does the HTTP."""
 
-    def __init__(self, model, key, window, poll):
+    def __init__(self, model, key, window, poll, max_bytes):
         self.model, self.key, self.window, self.poll = model + ":batch", key, window, poll
+        self.max_bytes = max_bytes  # one POST /batches stays under this; more requests go in more batches
         self.pending, self.inflight, self.polled = [], {}, {}
         self.lock = threading.Lock()
         self.ids = itertools.count(1)
         threading.Thread(target=self._loop, daemon=True).start()
 
-    def request(self, body):  # called from the runner's worker threads; blocks until the result is in
-        slot = _Slot(body)
+    def request(self, body: bytes):  # called from the runner's worker threads; blocks until the result is in
+        slot = _Slot(_without_model(body))
         with self.lock:
             self.pending.append((time.time(), slot))
         slot.event.wait()
         return slot.result
 
     def _http(self, method, path, body=None):
-        req = urllib.request.Request(f"{API}{path}", method=method,
-                                     data=json.dumps(body).encode() if body is not None else None,
+        if body is not None and not isinstance(body, bytes):
+            body = json.dumps(body).encode()
+        req = urllib.request.Request(f"{API}{path}", method=method, data=body,
                                      headers={"Authorization": f"Bearer {self.key}",
                                               "Content-Type": "application/json", "X-Title": "Ace Attorney Bench"})
         try:
@@ -95,7 +112,14 @@ class Batcher:
             if due:
                 self.pending = []
         if batch:
-            self._submit(batch)
+            chunk, size = [], 0
+            for s in batch:  # split by size: request bodies carry their images
+                if chunk and size + len(s.body) > self.max_bytes:
+                    self._submit(chunk)
+                    chunk, size = [], 0
+                chunk.append(s)
+                size += len(s.body) + 64
+            self._submit(chunk)
         for bid in list(self.inflight):
             if time.time() - self.polled.get(bid, 0) >= self.poll:
                 self.polled[bid] = time.time()
@@ -103,16 +127,23 @@ class Batcher:
 
     def _submit(self, slots):
         items = {f"r{next(self.ids)}": s for s in slots}
-        payload = {"endpoint": "/v1/chat/completions", "model": self.model,  # "requests" must come last
-                   "requests": [{"custom_id": cid, "body": {k: v for k, v in s.body.items() if k != "model"}}
-                                for cid, s in items.items()]}
+        head = json.dumps({"endpoint": "/v1/chat/completions", "model": self.model})[:-1].encode()
+        payload = head + b', "requests": [' + b", ".join(  # "requests" must come last
+            b'{"custom_id": "' + cid.encode() + b'", "body": ' + s.body + b"}" for cid, s in items.items()) + b"]}"
         status, resp = None, None
         for attempt in range(6):
             status, resp = self._http("POST", "/batches", payload)
             if status in (200, 201, 202) and isinstance(resp, dict) and resp.get("id"):
                 self.inflight[resp["id"]] = items
                 self.polled[resp["id"]] = time.time()
-                log(f"submitted {resp['id']} with {len(items)} request(s)")
+                for s in items.values():
+                    s.body = None  # sent; don't keep megabytes of images around
+                log(f"submitted {resp['id']} with {len(items)} request(s), {len(payload) / 1e6:.1f} MB")
+                return
+            if status == 413 and len(slots) > 1:  # too big for one batch: send it as two
+                log(f"submit too large ({len(payload) / 1e6:.1f} MB, {len(slots)} requests); splitting")
+                self._submit(slots[:len(slots) // 2])
+                self._submit(slots[len(slots) // 2:])
                 return
             log(f"submit failed ({status}): {str(resp)[:300]}")
             if status is not None and status not in (408, 409, 425, 429, 500, 502, 503, 504):
@@ -176,7 +207,7 @@ def install(batcher):
         url = req.full_url if isinstance(req, urllib.request.Request) else req
         if url != runner.OPENROUTER_URL:
             return _real_urlopen(req, *args, **kwargs)
-        status, data = batcher.request(json.loads(req.data.decode()))
+        status, data = batcher.request(req.data)
         if status == 200:
             return _Response(status, data)
         raise urllib.error.HTTPError(url, status, "batch request failed", email.message.Message(), io.BytesIO(data))
@@ -190,6 +221,8 @@ def main():
     p.add_argument("--concurrency", type=int, default=200, help="cross-examinations in flight at once")
     p.add_argument("--window", type=float, default=20, help="seconds to gather requests before sending a batch")
     p.add_argument("--poll", type=float, default=30, help="seconds between status checks of a batch")
+    p.add_argument("--max-mb", type=float, default=50, help="largest POST /batches in MB (more requests go "
+                                                           "in more batches; image runs need this)")
     a = p.parse_args()
     run_dir = runner.ROOT / a.run_dir
     batch_dir = runner.ROOT / a.batch_dir
@@ -199,7 +232,7 @@ def main():
         (run_dir / "config.json").write_text(json.dumps(config, indent=1))
     settings = json.loads((batch_dir / "batch.json").read_text())["settings"]
     runner.QUOTA.wait = settings.get("wait_for_quota", False)  # as `run --resume <batch>` would set it
-    install(Batcher(config["model"], runner.load_api_key(), a.window, a.poll))
+    install(Batcher(config["model"], runner.load_api_key(), a.window, a.poll, int(a.max_mb * 1e6)))
     log(f"{config['model']} via {config['model']}:batch, up to {a.concurrency} cross-examinations at once")
     runner.run(resume=a.run_dir, concurrency=a.concurrency, label=config["model"].split("/")[-1] + " ",
                batch_dir=batch_dir)

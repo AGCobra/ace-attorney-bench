@@ -1,0 +1,4000 @@
+{
+ "_about": "Edits that turn an original Court Record image into its main-benchmark copy (see aabench/imagedit.py). Each edit's \"was\" is the text it replaces.",
+ "Parking_ticket-e976ead5.png": [
+  {
+   "was": "Parking Stub",
+   "text": "Parking Ticket",
+   "find": {
+    "at": [
+     192,
+     111
+    ],
+    "size": [
+     118,
+     26
+    ],
+    "angle": -24,
+    "color": "#1030f0",
+    "tol": 160,
+    "pad": 2
+   },
+   "font": "LiberationSans-Regular",
+   "color": "#1a3cf0",
+   "fill": "auto",
+   "shear": -0.15
+  },
+  {
+   "was": "Miles Edgeworth",
+   "text": "Julian Ashcroft",
+   "find": {
+    "at": [
+     177,
+     138
+    ],
+    "size": [
+     134,
+     22
+    ],
+    "angle": -24,
+    "color": "#000000",
+    "tol": 160,
+    "pad": 2
+   },
+   "font": "LiberationSans-Regular",
+   "color": "#111111",
+   "fill": "auto",
+   "shear": -0.15
+  },
+  {
+   "was": "17:12",
+   "text": "17:27",
+   "find": {
+    "at": [
+     162,
+     163
+    ],
+    "size": [
+     92,
+     27
+    ],
+    "angle": -24,
+    "color": "#000000",
+    "tol": 160,
+    "pad": 1
+   },
+   "font": "LiberationSans-Regular",
+   "color": "#111111",
+   "fill": "auto",
+   "shear": -0.15
+  }
+ ],
+ "Fey_manor_guidemap-cbe91537.png": [
+  {
+   "was": "Winding Way",
+   "text": "Twisting Path",
+   "find": {
+    "at": [
+     762,
+     390
+    ],
+    "size": [
+     270,
+     48
+    ],
+    "color": "#3a332c",
+    "tol": 120,
+    "pad": [
+     10,
+     4
+    ]
+   },
+   "font": "MPLUSRounded1c-ExtraBold",
+   "color": "#3a332c",
+   "stroke": [
+    4,
+    "#ffffff"
+   ]
+  },
+  {
+   "was": "Fey Manor Guidemap",
+   "text": "Hollis Manor Site Map",
+   "find": {
+    "at": [
+     950,
+     527
+    ],
+    "size": [
+     520,
+     54
+    ],
+    "color": "#3a332c",
+    "tol": 120,
+    "pad": [
+     12,
+     3
+    ]
+   },
+   "font": "MPLUSRounded1c-ExtraBold",
+   "color": "#3a332c",
+   "stroke": [
+    4,
+    "#ffffff"
+   ]
+  }
+ ],
+ "Circusmap-b81dd7c4.png": [
+  {
+   "was": "Berry Big Circus",
+   "text": "Cherry Big Circus",
+   "at": [
+    337,
+    421
+   ],
+   "cover": [
+    432,
+    54
+   ],
+   "font": "MPLUSRounded1c-ExtraBold",
+   "size": 54,
+   "fit": 470,
+   "color": "#3a332c",
+   "stroke": [
+    4,
+    "#ffffff"
+   ]
+  },
+  {
+   "was": "Moe",
+   "text": "Bingo",
+   "find": {
+    "at": [
+     877,
+     88
+    ],
+    "size": [
+     115,
+     52
+    ],
+    "color": "#3a332c",
+    "tol": 120,
+    "pad": [
+     8,
+     4
+    ]
+   },
+   "font": "MPLUSRounded1c-ExtraBold",
+   "color": "#3a332c",
+   "stroke": [
+    4,
+    "#ffffff"
+   ],
+   "fit_k": 1.5
+  },
+  {
+   "was": "Acro",
+   "text": "Flip",
+   "find": {
+    "at": [
+     1070,
+     233
+    ],
+    "size": [
+     125,
+     52
+    ],
+    "color": "#3a332c",
+    "tol": 120,
+    "pad": [
+     8,
+     4
+    ]
+   },
+   "font": "MPLUSRounded1c-ExtraBold",
+   "color": "#3a332c",
+   "stroke": [
+    4,
+    "#ffffff"
+   ]
+  }
+ ],
+ "Gatewaterimperial-1dd34010.png": [
+  {
+   "was": "Hotel Guidemap",
+   "text": "Hotel Site Map",
+   "find": {
+    "at": [
+     600,
+     72
+    ],
+    "size": [
+     430,
+     58
+    ],
+    "color": "#3a332c",
+    "tol": 120,
+    "pad": [
+     10,
+     4
+    ]
+   },
+   "font": "MPLUSRounded1c-ExtraBold",
+   "color": "#3a332c",
+   "stroke": [
+    4,
+    "#ffffff"
+   ]
+  },
+  {
+   "was": "Engarde",
+   "text": "Lancer",
+   "find": {
+    "at": [
+     243,
+     228
+    ],
+    "size": [
+     225,
+     58
+    ],
+    "color": "#3a332c",
+    "tol": 120,
+    "pad": [
+     10,
+     6
+    ]
+   },
+   "font": "MPLUSRounded1c-ExtraBold",
+   "color": "#3a332c",
+   "stroke": [
+    4,
+    "#ffffff"
+   ]
+  },
+  {
+   "was": "Viola Hall",
+   "text": "Cello Hall",
+   "find": {
+    "at": [
+     600,
+     362
+    ],
+    "size": [
+     250,
+     58
+    ],
+    "color": "#3a332c",
+    "tol": 120,
+    "pad": [
+     10,
+     6
+    ]
+   },
+   "font": "MPLUSRounded1c-ExtraBold",
+   "color": "#3a332c",
+   "stroke": [
+    4,
+    "#ffffff"
+   ]
+  },
+  {
+   "was": "Corrida",
+   "text": "Cortez",
+   "find": {
+    "at": [
+     243,
+     502
+    ],
+    "size": [
+     205,
+     58
+    ],
+    "color": "#3a332c",
+    "tol": 120,
+    "pad": [
+     10,
+     6
+    ]
+   },
+   "font": "MPLUSRounded1c-ExtraBold",
+   "color": "#3a332c",
+   "stroke": [
+    4,
+    "#ffffff"
+   ]
+  }
+ ],
+ "Hazakura_area-971a42c5.png": [
+  {
+   "was": "Hazakura",
+   "text": "Kirisawa",
+   "find": {
+    "at": [
+     452,
+     85
+    ],
+    "size": [
+     260,
+     52
+    ],
+    "color": "#2e2a26",
+    "tol": 120,
+    "pad": [
+     10,
+     3
+    ]
+   },
+   "font": "MPLUSRounded1c-ExtraBold",
+   "color": "#2e2a26",
+   "stroke": [
+    4,
+    "#ffffff"
+   ]
+  },
+  {
+   "was": "Heavenly",
+   "text": "Celestial",
+   "find": {
+    "at": [
+     760,
+     117
+    ],
+    "size": [
+     250,
+     52
+    ],
+    "color": "#2e2a26",
+    "tol": 120,
+    "pad": [
+     10,
+     3
+    ]
+   },
+   "font": "MPLUSRounded1c-ExtraBold",
+   "color": "#2e2a26",
+   "stroke": [
+    4,
+    "#ffffff"
+   ]
+  }
+ ],
+ "People_Park_Area-36f34013.png": [
+  {
+   "was": "People",
+   "text": "Commons",
+   "at": [
+    72,
+    26.5
+   ],
+   "cover": [
+    36,
+    10
+   ],
+   "font": "DejaVuSans-Bold",
+   "size": 8,
+   "color": "#000000",
+   "stroke": [
+    1,
+    "#ffffff"
+   ]
+  },
+  {
+   "was": "Eldoon's",
+   "text": "Soba's",
+   "at": [
+    319,
+    37.5
+   ],
+   "cover": [
+    40,
+    10
+   ],
+   "font": "DejaVuSans-Bold",
+   "size": 8,
+   "color": "#000000",
+   "stroke": [
+    1,
+    "#ffffff"
+   ]
+  },
+  {
+   "was": "Mr. Wright's",
+   "text": "Mr. Hale's",
+   "at": [
+    227.5,
+    76.5
+   ],
+   "cover": [
+    54,
+    10
+   ],
+   "font": "DejaVuSans-Bold",
+   "size": 8,
+   "color": "#000000",
+   "stroke": [
+    1,
+    "#ffffff"
+   ]
+  }
+ ],
+ "Lecture_Hall_Diagram-1ef5558c.png": [
+  {
+   "was": "(Prof. Means)",
+   "text": "(Prof. Methods)",
+   "at": [
+    107,
+    210
+   ],
+   "cover": [
+    93,
+    19
+   ],
+   "fill": "auto",
+   "font": "LiberationSans-Regular",
+   "size": 14,
+   "fit": 100,
+   "color": "#3a3a3a"
+  },
+  {
+   "was": "(Prof. Courte)",
+   "text": "(Prof. Docket)",
+   "at": [
+    389,
+    210
+   ],
+   "cover": [
+    114,
+    19
+   ],
+   "fill": "auto",
+   "font": "LiberationSans-Regular",
+   "size": 14,
+   "fit": 96,
+   "color": "#3a3a3a",
+   "cover_at": [
+    393,
+    210
+   ]
+  }
+ ],
+ "Eagle_River_Map-4b79273e.png": [
+  {
+   "was": "Eagle",
+   "text": "Hawk",
+   "at": [
+    950,
+    610
+   ],
+   "cover": [
+    222,
+    86
+   ],
+   "cover_at": [
+    950,
+    615
+   ],
+   "font": "MPLUSRounded1c-ExtraBold",
+   "size": 80,
+   "color": "#3a332c",
+   "stroke": [
+    6,
+    "#ffffff"
+   ]
+  }
+ ],
+ "Flying_Chapel_map-9ecc92c2.png": [
+  {
+   "was": "FLYIN(G)",
+   "text": "SKY",
+   "at": [
+    795,
+    452
+   ],
+   "anchor": "rm",
+   "cover": [
+    365,
+    76
+   ],
+   "cover_at": [
+    625,
+    452
+   ],
+   "font": "LiberationSerif-Bold",
+   "size": 88,
+   "color": "#b4ada6"
+  }
+ ],
+ "Reception_hall_map-0f1c2463.png": [
+  {
+   "was": "Pegacow",
+   "text": "Flycow",
+   "at": [
+    630,
+    498
+   ],
+   "cover": [
+    270,
+    66
+   ],
+   "font": "NotoSans",
+   "size": 66,
+   "color": "#9a9a9a",
+   "stroke": [
+    4,
+    "#ffffff"
+   ]
+  },
+  {
+   "was": "Pegabull",
+   "text": "Flybull",
+   "at": [
+    1455,
+    498
+   ],
+   "cover": [
+    250,
+    66
+   ],
+   "font": "NotoSans",
+   "size": 66,
+   "color": "#9a9a9a",
+   "stroke": [
+    4,
+    "#ffffff"
+   ]
+  }
+ ],
+ "Lost_item_report-2c5198cb.png": [
+  {
+   "was": "— Lost Item Report —",
+   "text": "— Missing Item Report —",
+   "at": [
+    945,
+    196
+   ],
+   "cover": [
+    1270,
+    78
+   ],
+   "fill": "auto",
+   "font": "LiberationSerif-Bold",
+   "size": 80,
+   "fit": 1240,
+   "squeeze": 1.25,
+   "min_squeeze": 0.6,
+   "color": "#3a3530"
+  },
+  {
+   "was": "Bruce Goodman",
+   "text": "Arthur Goodwin",
+   "find": {
+    "at": [
+     1150,
+     505
+    ],
+    "size": [
+     880,
+     100
+    ],
+    "color": "#3c3c3c",
+    "tol": 160,
+    "pad": [
+     14,
+     10
+    ]
+   },
+   "fill": "inpaint",
+   "font": "Kalam-Regular",
+   "size_k": 0.85,
+   "color": "#3c3c3c",
+   "strokes": {
+    "color": "#3c3c3c",
+    "tol": 230,
+    "grow": 3
+   }
+  }
+ ],
+ "Letter_to_Zak-e16d2b9a.png": [
+  {
+   "was": "Zak.",
+   "text": "Jasper.",
+   "find": {
+    "at": [
+     662,
+     117
+    ],
+    "size": [
+     92,
+     40
+    ],
+    "color": "#333333",
+    "tol": 150,
+    "pad": [
+     8,
+     8
+    ]
+   },
+   "fill": "inpaint",
+   "anchor": "lm",
+   "dx": -40,
+   "font": "Kalam-Regular",
+   "size": 50,
+   "color": "#333333",
+   "fit_k": 3,
+   "strokes": {
+    "color": "#333333",
+    "tol": 200,
+    "grow": 2
+   }
+  },
+  {
+   "was": "11:05",
+   "text": "11:20",
+   "find": {
+    "at": [
+     655,
+     318
+    ],
+    "size": [
+     150,
+     42
+    ],
+    "color": "#333333",
+    "tol": 150,
+    "pad": [
+     8,
+     8
+    ]
+   },
+   "fill": "inpaint",
+   "font": "Kalam-Regular",
+   "size": 50,
+   "color": "#333333",
+   "strokes": {
+    "color": "#333333",
+    "tol": 200,
+    "grow": 2
+   }
+  },
+  {
+   "was": "Magnifi Gramarye",
+   "text": "Magnus Valdano",
+   "find": {
+    "at": [
+     777,
+     670
+    ],
+    "size": [
+     400,
+     60
+    ],
+    "color": "#333333",
+    "tol": 150,
+    "pad": [
+     14,
+     10
+    ]
+   },
+   "fill": "inpaint",
+   "font": "Kalam-Regular",
+   "size": 50,
+   "color": "#333333",
+   "strokes": {
+    "color": "#333333",
+    "tol": 200,
+    "grow": 2
+   }
+  }
+ ],
+ "Valantletter-d189b409.png": [
+  {
+   "was": "Valant.",
+   "text": "Lucan.",
+   "find": {
+    "at": [
+     722,
+     127
+    ],
+    "size": [
+     176,
+     46
+    ],
+    "color": "#333333",
+    "tol": 150,
+    "pad": [
+     8,
+     8
+    ]
+   },
+   "fill": "inpaint",
+   "anchor": "lm",
+   "dx": -62,
+   "font": "Kalam-Regular",
+   "size": 50,
+   "color": "#333333",
+   "fit_k": 3,
+   "strokes": {
+    "color": "#333333",
+    "tol": 200,
+    "grow": 2
+   }
+  },
+  {
+   "was": "11:20",
+   "text": "11:35",
+   "find": {
+    "at": [
+     665,
+     318
+    ],
+    "size": [
+     150,
+     42
+    ],
+    "color": "#333333",
+    "tol": 150,
+    "pad": [
+     8,
+     8
+    ]
+   },
+   "fill": "inpaint",
+   "font": "Kalam-Regular",
+   "size": 50,
+   "color": "#333333",
+   "strokes": {
+    "color": "#333333",
+    "tol": 200,
+    "grow": 2
+   }
+  },
+  {
+   "was": "Magnifi Gramarye",
+   "text": "Magnus Valdano",
+   "find": {
+    "at": [
+     770,
+     685
+    ],
+    "size": [
+     420,
+     64
+    ],
+    "color": "#333333",
+    "tol": 150,
+    "pad": [
+     14,
+     10
+    ]
+   },
+   "fill": "inpaint",
+   "font": "Kalam-Regular",
+   "size": 50,
+   "color": "#333333",
+   "strokes": {
+    "color": "#333333",
+    "tol": 200,
+    "grow": 2
+   }
+  }
+ ],
+ "Gourdy_article-c167f3dc.png": [
+  {
+   "was": "APPEARS IN GOURD LAKE!",
+   "text": "APPEARS IN CALABASH LAKE!",
+   "at": [
+    1050,
+    232
+   ],
+   "cover": [
+    1220,
+    112
+   ],
+   "cover_at": [
+    1032,
+    232
+   ],
+   "font": "Anton-Regular",
+   "size": 112,
+   "fit": 1170,
+   "min_squeeze": 0.6,
+   "color": "#ffffff",
+   "stroke": [
+    7,
+    "#111111"
+   ]
+  }
+ ],
+ "Max_Poster-b9a961bb.png": [
+  {
+   "was": "Berry Big Circus",
+   "text": "Cherry Big Circus",
+   "at": [
+    1525,
+    935
+   ],
+   "cover": [
+    430,
+    78
+   ],
+   "font": "Oswald:Bold",
+   "size": 72,
+   "fit": 440,
+   "color": "#fff200",
+   "stroke": [
+    3,
+    "#e01010"
+   ]
+  }
+ ],
+ "Maya_Note-7a8cd52a.png": [
+  {
+   "was": "Maya",
+   "text": "Lena",
+   "cover_poly": [
+    [
+     60,
+     95
+    ],
+    [
+     180,
+     85
+    ],
+    [
+     262,
+     105
+    ],
+    [
+     262,
+     222
+    ],
+    [
+     175,
+     232
+    ],
+    [
+     66,
+     205
+    ]
+   ],
+   "fill": "inpaint",
+   "at": [
+    160,
+    155
+   ],
+   "angle": -6,
+   "font": "CaveatBrush-Regular",
+   "size": 112,
+   "color": "#b3121e",
+   "blur": 0.5,
+   "strokes": {
+    "color": "#b01020",
+    "tol": 200,
+    "grow": 3
+   }
+  }
+ ],
+ "Victim_s_Note_right_side_up_-54d7d135.png": [
+  {
+   "was": "SL-9",
+   "text": "TM-4",
+   "find": {
+    "at": [
+     128,
+     108
+    ],
+    "size": [
+     74,
+     36
+    ],
+    "color": "#2a2a2a",
+    "tol": 200,
+    "pad": [
+     4,
+     4
+    ]
+   },
+   "fill": "auto",
+   "font": "Kalam-Regular",
+   "size": 28,
+   "color": "#2a2a2a",
+   "angle": -3
+  },
+  {
+   "was": "Goodman",
+   "text": "Goodwin",
+   "find": {
+    "at": [
+     78,
+     155
+    ],
+    "size": [
+     32,
+     9
+    ],
+    "color": "#888888",
+    "tol": 160,
+    "pad": [
+     2,
+     1
+    ]
+   },
+   "fill": "auto",
+   "font": "LiberationSans-Regular",
+   "size": 7,
+   "color": "#8a8a8a",
+   "angle": 180
+  }
+ ],
+ "Victim_s_note_upside_down_-e64296f1.png": [
+  {
+   "was": "6-75 (that is SL-9 read upside down)",
+   "text": "TM-4",
+   "find": {
+    "at": [
+     132,
+     85
+    ],
+    "size": [
+     74,
+     36
+    ],
+    "color": "#2a2a2a",
+    "tol": 200,
+    "pad": [
+     4,
+     4
+    ]
+   },
+   "fill": "auto",
+   "font": "Kalam-Regular",
+   "size": 28,
+   "color": "#2a2a2a",
+   "angle": 177
+  },
+  {
+   "was": "Goodman",
+   "text": "Goodwin",
+   "find": {
+    "at": [
+     178,
+     35
+    ],
+    "size": [
+     32,
+     9
+    ],
+    "color": "#888888",
+    "tol": 160,
+    "pad": [
+     2,
+     1
+    ]
+   },
+   "fill": "auto",
+   "font": "LiberationSans-Regular",
+   "size": 7,
+   "color": "#8a8a8a"
+  }
+ ],
+ "Path_to_Glory-899d6fdd.png": [
+  {
+   "was": "SAMURAI",
+   "text": "RONIN",
+   "cover_poly": [
+    [
+     118,
+     55
+    ],
+    [
+     270,
+     48
+    ],
+    [
+     272,
+     108
+    ],
+    [
+     115,
+     112
+    ]
+   ],
+   "strokes": {
+    "color": "#111111",
+    "tol": 200,
+    "grow": 2
+   },
+   "at": [
+    192,
+    82
+   ],
+   "angle": 3,
+   "font": "PermanentMarker-Regular",
+   "size": 40,
+   "color": "#151515"
+  }
+ ],
+ "Steel_Samurai_Script-ff20d755.png": [
+  {
+   "was": "STEEL",
+   "text": "I  R  O  N",
+   "at": [
+    188,
+    80
+   ],
+   "cover_poly": [
+    [
+     118,
+     68
+    ],
+    [
+     262,
+     68
+    ],
+    [
+     260,
+     92
+    ],
+    [
+     114,
+     92
+    ]
+   ],
+   "strokes": {
+    "color": "#222222",
+    "tol": 200,
+    "grow": 2
+   },
+   "font": "LiberationSans-Bold",
+   "size": 15,
+   "fit": 130,
+   "color": "#1c1c1c",
+   "shear": -0.2
+  },
+  {
+   "was": "SAMURAI",
+   "text": "RONIN",
+   "at": [
+    180,
+    110
+   ],
+   "cover_poly": [
+    [
+     100,
+     92
+    ],
+    [
+     262,
+     92
+    ],
+    [
+     258,
+     131
+    ],
+    [
+     94,
+     131
+    ]
+   ],
+   "strokes": {
+    "color": "#2a2a2a",
+    "tol": 230,
+    "grow": 3
+   },
+   "font": "LuckiestGuy-Regular",
+   "size": 36,
+   "fit": 150,
+   "color": "#e8e0d0",
+   "stroke": [
+    2,
+    "#2a2a2a"
+   ],
+   "shear": -0.2
+  }
+ ],
+ "Pearl_s_Ball-6b77e559.png": [
+  {
+   "was": "STEEL SAMURAI",
+   "text": "IRON\nRONIN",
+   "cover_poly": [
+    [
+     52,
+     130
+    ],
+    [
+     218,
+     128
+    ],
+    [
+     222,
+     215
+    ],
+    [
+     48,
+     215
+    ]
+   ],
+   "at": [
+    137,
+    172
+   ],
+   "angle": -3,
+   "font": "RussoOne-Regular",
+   "size": 34,
+   "line_spacing": -4,
+   "color": "#d0102e",
+   "stroke": [
+    3,
+    "#ffffff"
+   ],
+   "squeeze": 1.1
+  }
+ ],
+ "Rubber_glove-09991dc6.png": [
+  {
+   "was": "SL-9",
+   "text": "TM-4",
+   "find": {
+    "at": [
+     181,
+     263
+    ],
+    "size": [
+     42,
+     24
+    ],
+    "angle": 8,
+    "color": "#333333",
+    "tol": 180,
+    "pad": [
+     0,
+     -2
+    ]
+   },
+   "angle": 8,
+   "fill": "auto",
+   "font": "LiberationSans-Regular",
+   "color": "#333333",
+   "size_k": 1.0,
+   "strokes": {
+    "color": "#333333",
+    "tol": 200,
+    "grow": 1
+   },
+   "size": 17
+  }
+ ],
+ "Switchblade-158febca.png": [
+  {
+   "was": "SL-9",
+   "text": "TM-4",
+   "find": {
+    "at": [
+     229,
+     196
+    ],
+    "size": [
+     52,
+     24
+    ],
+    "angle": 57,
+    "color": "#333333",
+    "tol": 180,
+    "pad": [
+     0,
+     -2
+    ]
+   },
+   "angle": 57,
+   "fill": "auto",
+   "font": "LiberationSans-Regular",
+   "color": "#333333",
+   "size_k": 1.0,
+   "strokes": {
+    "color": "#333333",
+    "tol": 200,
+    "grow": 1
+   },
+   "size": 17
+  }
+ ],
+ "Juan_s_Autograph-43b923cd.png": [
+  {
+   "op": "fill",
+   "was": "Juan (big signature)",
+   "poly": [
+    [
+     45,
+     40
+    ],
+    [
+     255,
+     30
+    ],
+    [
+     262,
+     225
+    ],
+    [
+     52,
+     245
+    ]
+   ],
+   "strokes": {
+    "color": "#111111",
+    "tol": 300,
+    "grow": 2
+   }
+  },
+  {
+   "was": "Juan (big signature)",
+   "text": "Rafael",
+   "at": [
+    152,
+    140
+   ],
+   "angle": 8,
+   "font": "MrDafoe-Regular",
+   "size": 92,
+   "fit": 205,
+   "color": "#141414"
+  },
+  {
+   "was": "To my dearest Wendy",
+   "text": "To my dearest Gertrude",
+   "cover_poly": [
+    [
+     60,
+     250
+    ],
+    [
+     240,
+     232
+    ],
+    [
+     244,
+     262
+    ],
+    [
+     62,
+     278
+    ]
+   ],
+   "strokes": {
+    "color": "#222222",
+    "tol": 260,
+    "grow": 2
+   },
+   "at": [
+    150,
+    256
+   ],
+   "angle": 6,
+   "font": "HomemadeApple-Regular",
+   "size": 13,
+   "fit": 180,
+   "color": "#1c1c1c"
+  }
+ ],
+ "Coldkiller_X-46bc016b.png": [
+  {
+   "was": "Coldkiller",
+   "text": "Coldbuster",
+   "find": {
+    "at": [
+     158,
+     175
+    ],
+    "size": [
+     140,
+     36
+    ],
+    "color": "#7f97b0",
+    "tol": 120,
+    "pad": [
+     3,
+     3
+    ]
+   },
+   "font": "Nunito:Black",
+   "color": "#7f97b0",
+   "strokes": {
+    "color": "#7f97b0",
+    "tol": 130,
+    "grow": 2
+   },
+   "size_k": 0.92
+  }
+ ],
+ "Cardboard_box-cb6a55b7.png": [
+  {
+   "was": "The Sacred Urn",
+   "text": "The Sacred Vessel",
+   "find": {
+    "at": [
+     205,
+     165
+    ],
+    "size": [
+     88,
+     26
+    ],
+    "angle": 8,
+    "color": "#111111",
+    "tol": 200,
+    "pad": [
+     2,
+     2
+    ]
+   },
+   "angle": 8,
+   "font": "LiberationSerif-Bold",
+   "color": "#111111",
+   "fit_k": 1.18,
+   "size": 14,
+   "strokes": {
+    "color": "#111111",
+    "tol": 250,
+    "grow": 1
+   }
+  }
+ ],
+ "Dead_Dustin_2-9d24c301.png": [
+  {
+   "was": "Maggie",
+   "text": "Mollie",
+   "cover_poly": [
+    [
+     290,
+     600
+    ],
+    [
+     930,
+     250
+    ],
+    [
+     1060,
+     330
+    ],
+    [
+     1080,
+     420
+    ],
+    [
+     420,
+     790
+    ],
+    [
+     300,
+     770
+    ]
+   ],
+   "at": [
+    680,
+    520
+   ],
+   "angle": 27,
+   "font": "DancingScript:Bold",
+   "size": 290,
+   "color": "#d2d2d2",
+   "stroke": [
+    7,
+    "#8c8c8c"
+   ],
+   "opacity": 0.9
+  }
+ ],
+ "Nickel_Samurai-6cb0c925.png": [
+  {
+   "was": "Nickel",
+   "text": "Silver",
+   "cover_poly": [
+    [
+     1085,
+     668
+    ],
+    [
+     1715,
+     668
+    ],
+    [
+     1715,
+     772
+    ],
+    [
+     1085,
+     772
+    ]
+   ],
+   "at": [
+    1395,
+    718
+   ],
+   "font": "RussoOne-Regular",
+   "size": 100,
+   "fit": 600,
+   "squeeze": 1.6,
+   "min_squeeze": 0.6,
+   "color": "#fff3a0",
+   "stroke": [
+    6,
+    "#3a2a55"
+   ]
+  },
+  {
+   "was": "SAMURAI",
+   "text": "RONIN",
+   "cover_poly": [
+    [
+     1065,
+     765
+    ],
+    [
+     1700,
+     765
+    ],
+    [
+     1700,
+     1030
+    ],
+    [
+     1065,
+     1030
+    ]
+   ],
+   "at": [
+    1380,
+    895
+   ],
+   "font": "RussoOne-Regular",
+   "size": 230,
+   "fit": 620,
+   "color": "#e0263a",
+   "stroke": [
+    8,
+    "#ffffff"
+   ]
+  }
+ ],
+ "Treasure_Exhibit_poster-acc4a756.png": [
+  {
+   "was": "The Sacred Urn",
+   "text": "The Sacred Vessel",
+   "cover_poly": [
+    [
+     1290,
+     262
+    ],
+    [
+     1735,
+     262
+    ],
+    [
+     1735,
+     335
+    ],
+    [
+     1290,
+     335
+    ]
+   ],
+   "anchor": "rm",
+   "at": [
+    1728,
+    298
+   ],
+   "font": "LiberationSans-Regular",
+   "size": 64,
+   "fit": 520,
+   "color": "#ffffff",
+   "stroke": [
+    3,
+    "#222222"
+   ]
+  },
+  {
+   "was": "Kurain Village",
+   "text": "Shirane Village",
+   "find": {
+    "at": [
+     1425,
+     400
+    ],
+    "size": [
+     620,
+     110
+    ],
+    "color": "#ffffff",
+    "tol": 60,
+    "pad": [
+     10,
+     10
+    ]
+   },
+   "anchor": "rm",
+   "dx": 305,
+   "font": "LiberationSans-Regular",
+   "size": 96,
+   "color": "#ffffff",
+   "stroke": [
+    4,
+    "#222222"
+   ]
+  },
+  {
+   "was": "Lordly",
+   "text": "Regal",
+   "find": {
+    "at": [
+     1610,
+     707
+    ],
+    "size": [
+     230,
+     60
+    ],
+    "color": "#ffffff",
+    "tol": 60,
+    "pad": [
+     8,
+     4
+    ]
+   },
+   "anchor": "lm",
+   "dx": -110,
+   "font": "LiberationSans-Regular",
+   "size": 64,
+   "color": "#ffffff",
+   "stroke": [
+    3,
+    "#222222"
+   ]
+  }
+ ],
+ "Newspaper_about_heist-e1de592e.png": [
+  {
+   "was": "Emanon",
+   "text": "Aurora.",
+   "cover_poly": [
+    [
+     1088,
+     1026
+    ],
+    [
+     1385,
+     1026
+    ],
+    [
+     1385,
+     1080
+    ],
+    [
+     1088,
+     1080
+    ]
+   ],
+   "fill": "auto",
+   "anchor": "lm",
+   "at": [
+    1092,
+    1070
+   ],
+   "font": "LiberationSans-Regular",
+   "size": 78,
+   "color": "#1a1a1a"
+  }
+ ],
+ "AhaHaHaHa-2af04e40.png": [
+  {
+   "was": "Bomber",
+   "text": "Blaster",
+   "cover_poly": [
+    [
+     850,
+     540
+    ],
+    [
+     1260,
+     360
+    ],
+    [
+     1335,
+     420
+    ],
+    [
+     1335,
+     480
+    ],
+    [
+     930,
+     675
+    ],
+    [
+     855,
+     665
+    ]
+   ],
+   "strokes": {
+    "color": "#707070",
+    "tol": 120,
+    "grow": 3
+   },
+   "at": [
+    1085,
+    505
+   ],
+   "angle": 25,
+   "font": "Caveat",
+   "size": 210,
+   "color": "#6c6c6c"
+  }
+ ],
+ "Tracks_photo-c78f5a00.png": [
+  {
+   "was": "院櫻葉 (葉櫻院, Hazakura-in, read right to left)",
+   "text": "院沢霧",
+   "cover_poly": [
+    [
+     352,
+     67
+    ],
+    [
+     662,
+     75
+    ],
+    [
+     662,
+     134
+    ],
+    [
+     352,
+     110
+    ]
+   ],
+   "strokes": {
+    "color": "#111111",
+    "tol": 200,
+    "grow": 2
+   },
+   "at": [
+    505,
+    92
+   ],
+   "angle": -4,
+   "font": "IPAGothic",
+   "size": 66,
+   "squeeze": 1.3,
+   "color": "#111111"
+  }
+ ],
+ "Lottery_Ad-07429d69.png": [
+  {
+   "was": "Millionaire",
+   "text": "Jackpot",
+   "cover_poly": [
+    [
+     85,
+     43
+    ],
+    [
+     272,
+     45
+    ],
+    [
+     272,
+     92
+    ],
+    [
+     85,
+     91
+    ]
+   ],
+   "at": [
+    178,
+    69
+   ],
+   "angle": 0,
+   "font": "Nunito:Black",
+   "size": 48,
+   "fit": 176,
+   "color": "#ffffff",
+   "stroke": [
+    4,
+    "#5a2a1a"
+   ]
+  }
+ ],
+ "Matchbook-673c2bfb.png": [
+  {
+   "was": "Trés Bien",
+   "text": "Bon Vivant",
+   "cover_poly": [
+    [
+     105,
+     95
+    ],
+    [
+     160,
+     90
+    ],
+    [
+     245,
+     140
+    ],
+    [
+     240,
+     165
+    ],
+    [
+     180,
+     168
+    ],
+    [
+     108,
+     125
+    ]
+   ],
+   "strokes": {
+    "color": "#ffffff",
+    "tol": 160,
+    "grow": 2
+   },
+   "at": [
+    175,
+    130
+   ],
+   "angle": -24,
+   "font": "Nunito:Black",
+   "size": 26,
+   "color": "#ffffff",
+   "blur": 0.8
+  }
+ ],
+ "WatchPhoto-09b7a7c9.png": [
+  {
+   "was": "coldkiller",
+   "text": "coldbuster",
+   "at": [
+    761,
+    510
+   ],
+   "cover": [
+    200,
+    42
+   ],
+   "angle": 38,
+   "font": "Nunito:Black",
+   "size": 40,
+   "fit": 182,
+   "color": "#585858"
+  },
+  {
+   "op": "fill",
+   "was": "hour hand at 3:05 (dial upside down)",
+   "poly": [
+    [
+     1388,
+     812
+    ],
+    [
+     1482,
+     786
+    ],
+    [
+     1488,
+     806
+    ],
+    [
+     1392,
+     834
+    ]
+   ],
+   "fill": "auto",
+   "keep": []
+  },
+  {
+   "op": "fill",
+   "was": "minute hand at 3:05",
+   "poly": [
+    [
+     1402,
+     874
+    ],
+    [
+     1470,
+     778
+    ],
+    [
+     1494,
+     794
+    ],
+    [
+     1428,
+     890
+    ],
+    [
+     1410,
+     892
+    ]
+   ],
+   "fill": "auto",
+   "keep": []
+  },
+  {
+   "op": "copy",
+   "was": "restore the XII numeral",
+   "from": [
+    1437,
+    866,
+    1462,
+    897
+   ],
+   "to": [
+    1437,
+    866
+   ]
+  },
+  {
+   "op": "hand",
+   "was": "hour hand -> 3:20",
+   "pivot": [
+    1470,
+    804
+   ],
+   "angle": 280,
+   "length": 72,
+   "width": 9,
+   "tail": 7,
+   "color": "#6e6e6e",
+   "outline": "#151515",
+   "outline_width": 2
+  },
+  {
+   "op": "hand",
+   "was": "minute hand -> 3:20",
+   "pivot": [
+    1470,
+    804
+   ],
+   "angle": 300,
+   "length": 82,
+   "width": 14,
+   "tail": 9,
+   "taper": 0.7,
+   "color": "#9a9a9a",
+   "outline": "#151515",
+   "outline_width": 3
+  }
+ ],
+ "Ninetails_6-421e33b2.png": [
+  {
+   "op": "fill",
+   "was": "NINE-TAILS",
+   "poly": [
+    [
+     1195,
+     600
+    ],
+    [
+     1430,
+     545
+    ],
+    [
+     1600,
+     470
+    ],
+    [
+     1800,
+     470
+    ],
+    [
+     1880,
+     560
+    ],
+    [
+     1925,
+     700
+    ],
+    [
+     1905,
+     880
+    ],
+    [
+     1700,
+     935
+    ],
+    [
+     1300,
+     935
+    ],
+    [
+     1200,
+     880
+    ]
+   ],
+   "fill": "#161414"
+  },
+  {
+   "was": "NINE-TAILS",
+   "text": "KITSUNE",
+   "at": [
+    1555,
+    712
+   ],
+   "angle": 4,
+   "font": "Bangers-Regular",
+   "size": 360,
+   "fit": 720,
+   "color": "#f5800f",
+   "stroke": [
+    6,
+    "#fbd38a"
+   ]
+  }
+ ],
+ "Tenma_Taro_newspaper-29151704.png": [
+  {
+   "was": "Tenma Taro",
+   "text": "Kurama Jiro",
+   "cover_poly": [
+    [
+     180,
+     192
+    ],
+    [
+     692,
+     192
+    ],
+    [
+     692,
+     372
+    ],
+    [
+     180,
+     372
+    ]
+   ],
+   "fill": "auto",
+   "anchor": "lm",
+   "at": [
+    188,
+    284
+   ],
+   "font": "LiberationSerif-Regular",
+   "size": 225,
+   "squeeze": 0.5,
+   "fit": 500,
+   "min_squeeze": 0.3,
+   "color": "#2e2e2e"
+  },
+  {
+   "was": "Tenma Taro",
+   "text": "Kurama Jiro",
+   "cover_poly": [
+    [
+     688,
+     404
+    ],
+    [
+     897,
+     404
+    ],
+    [
+     897,
+     452
+    ],
+    [
+     688,
+     452
+    ]
+   ],
+   "fill": "auto",
+   "anchor": "lm",
+   "at": [
+    688,
+    425
+   ],
+   "font": "LiberationSerif-Regular",
+   "size": 48,
+   "squeeze": 0.9,
+   "fit": 198,
+   "color": "#333333",
+   "min_squeeze": 0.7
+  },
+  {
+   "was": "Nine-Tails Vale.",
+   "text": "Kitsune Vale.",
+   "cover_poly": [
+    [
+     1668,
+     404
+    ],
+    [
+     1945,
+     404
+    ],
+    [
+     1945,
+     458
+    ],
+    [
+     1668,
+     458
+    ]
+   ],
+   "fill": "auto",
+   "anchor": "lm",
+   "at": [
+    1672,
+    425
+   ],
+   "font": "LiberationSerif-Regular",
+   "size": 48,
+   "squeeze": 0.9,
+   "color": "#333333"
+  }
+ ],
+ "Blackmail_Letter-1e326f4a.png": [
+  {
+   "was": "Nine-Tails Vale",
+   "text": "Kitsune Vale",
+   "at": [
+    296,
+    161
+   ],
+   "anchor": "lm",
+   "cover": [
+    124,
+    24
+   ],
+   "cover_at": [
+    363,
+    163
+   ],
+   "angle": -4,
+   "font": "LiberationSerif-Bold",
+   "size": 16,
+   "color": "#1c1c1c",
+   "strokes": {
+    "color": "#1c1c1c",
+    "tol": 220,
+    "grow": 1
+   },
+   "shear": -0.12
+  },
+  {
+   "was": "Tenma Town.",
+   "text": "Kurama Town.",
+   "at": [
+    211,
+    192
+   ],
+   "anchor": "lm",
+   "cover": [
+    112,
+    26
+   ],
+   "cover_at": [
+    269,
+    194
+   ],
+   "angle": -4,
+   "font": "LiberationSerif-Bold",
+   "size": 16,
+   "color": "#1c1c1c",
+   "strokes": {
+    "color": "#1c1c1c",
+    "tol": 220,
+    "grow": 1
+   },
+   "shear": -0.12
+  }
+ ],
+ "Couleur_Me_L_Belle_-cb8d4238.png": [
+  {
+   "was": "L'Belle!",
+   "text": "Le Beau!",
+   "at": [
+    268,
+    291
+   ],
+   "cover": [
+    74,
+    24
+   ],
+   "angle": 12,
+   "strokes": {
+    "color": "#202030",
+    "tol": 140,
+    "grow": 2
+   },
+   "font": "DejaVuSerif-Bold",
+   "size": 15,
+   "color": "#1e1e2e"
+  }
+ ],
+ "Hugh_Scrap-da9eb90b.png": [
+  {
+   "was": "Hugh",
+   "text": "Ian",
+   "at": [
+    194,
+    235
+   ],
+   "cover": [
+    64,
+    34
+   ],
+   "cover_at": [
+    196,
+    232
+   ],
+   "angle": 17,
+   "strokes": {
+    "color": "#202020",
+    "tol": 150,
+    "grow": 2
+   },
+   "font": "Kalam-Regular",
+   "size": 32,
+   "color": "#1e1e1e"
+  }
+ ],
+ "Stage_Set_Up_Photos-6f664f10.png": [
+  {
+   "was": "06:01 -> 01",
+   "text": "16",
+   "at": [
+    377,
+    364
+   ],
+   "cover": [
+    30,
+    25
+   ],
+   "font": "LiberationMono-Regular",
+   "size": 25,
+   "squeeze": 1.0,
+   "color": "#f2a03a",
+   "stroke": [
+    1,
+    "#3a2810"
+   ]
+  },
+  {
+   "was": "06:03 -> 03",
+   "text": "18",
+   "at": [
+    413,
+    401
+   ],
+   "cover": [
+    30,
+    25
+   ],
+   "font": "LiberationMono-Regular",
+   "size": 25,
+   "squeeze": 1.0,
+   "color": "#e8962f",
+   "stroke": [
+    1,
+    "#2a1a08"
+   ]
+  }
+ ],
+ "Noodle_stand_HD-97400019.png": [
+  {
+   "was": "ELDOON",
+   "text": "S  O  B  A",
+   "at": [
+    330,
+    269
+   ],
+   "cover_poly": [
+    [
+     214,
+     256
+    ],
+    [
+     442,
+     256
+    ],
+    [
+     442,
+     282
+    ],
+    [
+     214,
+     282
+    ]
+   ],
+   "strokes": {
+    "color": "#f4f0ea",
+    "tol": 200,
+    "grow": 2
+   },
+   "font": "LiberationSerif-Bold",
+   "size": 28,
+   "fit": 200,
+   "color": "#f4f0ea"
+  }
+ ],
+ "Slippers-f4932544.png": [
+  {
+   "was": "The Meraktis C(linic)",
+   "text": "The Brennick C",
+   "strokes": {
+    "color": "#eef8f2",
+    "tol": 45,
+    "grow": 2
+   },
+   "at": [
+    157,
+    245
+   ],
+   "angle": 55,
+   "font": "LiberationSans-Regular",
+   "size": 19,
+   "fit": 150,
+   "color": "#eef8f2",
+   "cover": [
+    180,
+    72
+   ],
+   "cover_at": [
+    152,
+    243
+   ]
+  },
+  {
+   "was": "The Meraktis (Clinic)",
+   "text": "The Brennick",
+   "at": [
+    231,
+    145
+   ],
+   "cover": [
+    150,
+    62
+   ],
+   "angle": 58,
+   "strokes": {
+    "color": "#eef8f2",
+    "tol": 45,
+    "grow": 2
+   },
+   "font": "LiberationSans-Regular",
+   "size": 19,
+   "fit": 120,
+   "color": "#eef8f2"
+  }
+ ],
+ "Wocky_Kitaki_s_Medical_Chart-220f5374.png": [
+  {
+   "was": "Wocky Kitaki",
+   "text": "Ricky Takeda",
+   "at": [
+    56,
+    94.5
+   ],
+   "cover": [
+    96,
+    15
+   ],
+   "font": "LiberationMono-Regular",
+   "size": 13,
+   "fit": 92,
+   "color": "#4a4a4a",
+   "strokes": {
+    "color": "#505050",
+    "tol": 160,
+    "grow": 1
+   }
+  },
+  {
+   "was": "Pal Meraktis",
+   "text": "Hal Brennick",
+   "at": [
+    141.5,
+    74
+   ],
+   "cover": [
+    64,
+    11
+   ],
+   "font": "LiberationMono-Regular",
+   "size": 10,
+   "fit": 62,
+   "color": "#4a4a4a",
+   "strokes": {
+    "color": "#505050",
+    "tol": 160,
+    "grow": 1
+   }
+  },
+  {
+   "was": "Alita Tiala",
+   "text": "Nadia Ridley",
+   "at": [
+    142,
+    101
+   ],
+   "cover": [
+    60,
+    11
+   ],
+   "font": "LiberationMono-Regular",
+   "size": 10,
+   "fit": 60,
+   "color": "#4a4a4a",
+   "strokes": {
+    "color": "#505050",
+    "tol": 160,
+    "grow": 1
+   }
+  }
+ ],
+ "Brushel_s_card-d06ea056.png": [
+  {
+   "was": "Spark Brushel",
+   "text": "Buzz Scribner",
+   "find": {
+    "at": [
+     300,
+     196
+    ],
+    "size": [
+     272,
+     50
+    ],
+    "angle": -11,
+    "color": "#111111",
+    "tol": 150,
+    "pad": [
+     4,
+     3
+    ]
+   },
+   "angle": -11,
+   "strokes": {
+    "color": "#111111",
+    "tol": 200,
+    "grow": 2
+   },
+   "font": "LiberationSans-BoldItalic",
+   "color": "#121212"
+  }
+ ],
+ "Forged_letter-69e8dfc1.png": [
+  {
+   "was": "Magnifi Gramarye",
+   "text": "Magnus Valdano",
+   "at": [
+    388,
+    342
+   ],
+   "cover": [
+    270,
+    44
+   ],
+   "strokes": {
+    "color": "#555555",
+    "tol": 200,
+    "grow": 2
+   },
+   "font": "Caveat",
+   "size": 38,
+   "fit": 245,
+   "color": "#5a5a5a",
+   "shear": -0.15,
+   "blur": 0.7
+  }
+ ],
+ "Letter_to_Trucy_HD-b7433a4f.png": [
+  {
+   "was": "GRAMARYE MAGIC INC",
+   "text": "VALDANO MAGIC INC",
+   "at": [
+    140,
+    272
+   ],
+   "cover": [
+    140,
+    15
+   ],
+   "angle": -27,
+   "strokes": {
+    "color": "#5a1050",
+    "tol": 160,
+    "grow": 1
+   },
+   "font": "LiberationSans-Bold",
+   "size": 9,
+   "fit": 112,
+   "color": "#5a1452",
+   "blur": 0.5,
+   "cover_at": [
+    148,
+    273
+   ]
+  }
+ ],
+ "Magic_show_ticket-e19db417.png": [
+  {
+   "was": "VALANT GRAMARYE",
+   "text": "LUCAN VALDANO",
+   "at": [
+    226,
+    322
+   ],
+   "cover": [
+    168,
+    22
+   ],
+   "angle": -21,
+   "strokes": {
+    "color": "#f0a020",
+    "tol": 140,
+    "grow": 2
+   },
+   "font": "LiberationSans-Bold",
+   "size": 15,
+   "fit": 150,
+   "color": "#f2a21c"
+  },
+  {
+   "was": "Valant Gramarye On Stage",
+   "text": "Lucan Valdano On Stage",
+   "at": [
+    424,
+    286
+   ],
+   "cover": [
+    120,
+    19
+   ],
+   "angle": -22,
+   "fill": "auto",
+   "font": "LiberationSans-Regular",
+   "size": 11,
+   "fit": 110,
+   "squeeze": 0.8,
+   "color": "#000000"
+  },
+  {
+   "was": "10:00",
+   "text": "10:15",
+   "at": [
+    428,
+    375
+   ],
+   "cover": [
+    34,
+    16
+   ],
+   "angle": -25,
+   "fill": "auto",
+   "font": "LiberationSans-Regular",
+   "size": 13,
+   "squeeze": 0.8,
+   "color": "#111111"
+  }
+ ],
+ "Vera_s_card_HD-87c29cbf.png": [
+  {
+   "was": "DREW STUDIO",
+   "text": "P E N N   S T U D I O",
+   "at": [
+    298,
+    190
+   ],
+   "cover": [
+    252,
+    30
+   ],
+   "angle": -10,
+   "strokes": {
+    "color": "#111111",
+    "tol": 200,
+    "grow": 2
+   },
+   "font": "LiberationSans-Bold",
+   "size": 21,
+   "fit": 240,
+   "color": "#151515",
+   "stroke": [
+    1,
+    "#ffffff"
+   ]
+  },
+  {
+   "was": "VERA MISHAM",
+   "text": "G R E T A   C O P L E Y",
+   "at": [
+    302,
+    261
+   ],
+   "cover": [
+    300,
+    46
+   ],
+   "angle": -9,
+   "strokes": {
+    "color": "#111111",
+    "tol": 200,
+    "grow": 2
+   },
+   "font": "LiberationSans-Regular",
+   "size": 30,
+   "fit": 290,
+   "color": "#151515"
+  }
+ ],
+ "Aa51map-cdcb6554.png": [
+  {
+   "was": "WOODS",
+   "text": "ASHBY",
+   "at": [
+    316,
+    202
+   ],
+   "cover": [
+    50,
+    14
+   ],
+   "angle": -27,
+   "strokes": {
+    "color": "#1a1a1a",
+    "tol": 230,
+    "grow": 1
+   },
+   "font": "Kalam-Bold",
+   "size": 13,
+   "fit": 46,
+   "color": "#1a1a1a"
+  }
+ ],
+ "Apollo_s_Assault_Photo_1-45ea46b2.png": [
+  {
+   "was": "WOODS",
+   "text": "ASHBY",
+   "at": [
+    382,
+    198
+   ],
+   "cover": [
+    188,
+    50
+   ],
+   "angle": -27,
+   "strokes": {
+    "color": "#8a3040",
+    "tol": 110,
+    "grow": 2
+   },
+   "font": "ShadowsIntoLight",
+   "size": 84,
+   "fit": 180,
+   "color": "#8c3242",
+   "blur": 0.6,
+   "cover_at": [
+    383,
+    197
+   ]
+  }
+ ],
+ "Stone_Lantern-d7557ff6.png": [
+  {
+   "was": "Maya (blood, written sideways)",
+   "text": "Nora",
+   "at": [
+    165,
+    189
+   ],
+   "cover": [
+    54,
+    50
+   ],
+   "angle": 90,
+   "strokes": {
+    "color": "#c01020",
+    "tol": 170,
+    "grow": 2
+   },
+   "font": "CaveatBrush-Regular",
+   "size": 28,
+   "fit": 46,
+   "color": "#c4141e",
+   "cover_at": [
+    168,
+    190
+   ]
+  }
+ ],
+ "Hand_Cream-b852e4b9.png": [
+  {
+   "was": "L'Belle!",
+   "text": "Le Beau!",
+   "at": [
+    248,
+    323
+   ],
+   "cover": [
+    104,
+    32
+   ],
+   "angle": -12,
+   "strokes": {
+    "color": "#202030",
+    "tol": 140,
+    "grow": 2
+   },
+   "font": "DejaVuSerif-Bold",
+   "size": 18,
+   "fit": 90,
+   "color": "#1e1e2e",
+   "cover_at": [
+    248,
+    322
+   ]
+  }
+ ],
+ "Swashbuckler_Spectacular-750a9c4e.png": [
+  {
+   "was": "Orla",
+   "text": "Lulu",
+   "at": [
+    512,
+    118
+   ],
+   "cover": [
+    80,
+    40
+   ],
+   "angle": 9,
+   "font": "LuckiestGuy-Regular",
+   "size": 46,
+   "fit": 80,
+   "color": "#f5901c",
+   "stroke": [
+    4,
+    "#2a1410"
+   ]
+  },
+  {
+   "was": "Redstache,",
+   "text": "Redbeard,",
+   "at": [
+    822,
+    118
+   ],
+   "cover": [
+    244,
+    44
+   ],
+   "angle": 9,
+   "font": "LuckiestGuy-Regular",
+   "size": 42,
+   "fit": 236,
+   "color": "#e8164a",
+   "stroke": [
+    4,
+    "#140a10"
+   ]
+  },
+  {
+   "was": "Shipshape Aquarium",
+   "text": "Seaworthy Aquarium",
+   "find": {
+    "box": [
+     720,
+     482,
+     1024,
+     520
+    ],
+    "color": "#6a70f0",
+    "tol": 120,
+    "pad": [
+     6,
+     5
+    ]
+   },
+   "font": "LiberationMono-Bold",
+   "color": "#6f74ff",
+   "stroke": [
+    2,
+    "#141428"
+   ]
+  }
+ ],
+ "Handmade_Sign-01adb0f2.png": [
+  {
+   "op": "fill",
+   "was": "ORLA's (pink letters)",
+   "poly": [
+    [
+     95.4,
+     252.3
+    ],
+    [
+     400.3,
+     34.1
+    ],
+    [
+     480.6,
+     146.3
+    ],
+    [
+     175.7,
+     364.5
+    ]
+   ],
+   "strokes": {
+    "color": "#ff5aa8",
+    "tol": 150,
+    "grow": 2
+   },
+   "keep": [
+    {
+     "color": "#808080",
+     "tol": 14
+    },
+    {
+     "color": "#000000",
+     "tol": 200
+    }
+   ]
+  },
+  {
+   "op": "fill",
+   "was": "SWASHBUCKLER / SPECTACULAR! (blue letters)",
+   "poly": [
+    [
+     62.9,
+     275.6
+    ],
+    [
+     400.3,
+     34.1
+    ],
+    [
+     480.6,
+     146.3
+    ],
+    [
+     143.2,
+     387.8
+    ]
+   ],
+   "strokes": {
+    "color": "#8a90e8",
+    "tol": 110,
+    "grow": 2
+   },
+   "keep": [
+    {
+     "color": "#808080",
+     "tol": 14
+    },
+    {
+     "color": "#000000",
+     "tol": 200
+    }
+   ]
+  },
+  {
+   "op": "fill",
+   "was": "letter outlines (yellow)",
+   "poly": [
+    [
+     62.9,
+     275.6
+    ],
+    [
+     347.4,
+     71.9
+    ],
+    [
+     427.7,
+     184.1
+    ],
+    [
+     143.2,
+     387.8
+    ]
+   ],
+   "strokes": {
+    "color": "#fff07a",
+    "tol": 60,
+    "grow": 1
+   },
+   "keep": [
+    {
+     "color": "#808080",
+     "tol": 14
+    },
+    {
+     "color": "#000000",
+     "tol": 200
+    }
+   ]
+  },
+  {
+   "was": "ORLA's",
+   "text": "LULU'S",
+   "at": [
+    192.4,
+    241.9
+   ],
+   "angle": 35.6,
+   "font": "LuckiestGuy-Regular",
+   "size": 64,
+   "fit": 190,
+   "color": "#ff4f9f",
+   "stroke": [
+    3,
+    "#ffd84a"
+   ]
+  },
+  {
+   "was": "SWASHBUCKLER",
+   "text": "BUCCANEER",
+   "at": [
+    253.4,
+    254.8
+   ],
+   "angle": 35.6,
+   "font": "LuckiestGuy-Regular",
+   "size": 56,
+   "fit": 270,
+   "color": "#7a8cf0",
+   "stroke": [
+    3,
+    "#ffe25a"
+   ]
+  },
+  {
+   "was": "SPECTACULAR!",
+   "text": "SPECTACULAR!",
+   "at": [
+    366.8,
+    210.6
+   ],
+   "angle": 35.6,
+   "font": "LuckiestGuy-Regular",
+   "size": 22,
+   "fit": 160,
+   "color": "#8a9af2",
+   "stroke": [
+    2,
+    "#ffe25a"
+   ]
+  }
+ ],
+ "Security_Card-88ea1515.png": [
+  {
+   "was": "Sasha Buckler",
+   "text": "Tessa Cutlass",
+   "at": [
+    172,
+    277
+   ],
+   "cover": [
+    200,
+    36
+   ],
+   "angle": 13,
+   "font": "LiberationSans-Regular",
+   "size": 26,
+   "fit": 186,
+   "color": "#f4faff"
+  },
+  {
+   "was": "Shipshape Aquarium",
+   "text": "Seaworthy Aquarium",
+   "at": [
+    378,
+    338
+   ],
+   "cover": [
+    184,
+    30
+   ],
+   "angle": 11,
+   "font": "LiberationSans-Bold",
+   "size": 19,
+   "fit": 170,
+   "color": "#4a68a4",
+   "stroke": [
+    1,
+    "#b0e0ff"
+   ]
+  }
+ ],
+ "Canceled-8e1345b3.png": [
+  {
+   "was": "Troupe Gramarye",
+   "text": "Troupe Valdano",
+   "at": [
+    2350,
+    1838
+   ],
+   "cover": [
+    1260,
+    220
+   ],
+   "font": "DancingScript:Bold",
+   "size": 210,
+   "fit": 1180,
+   "color": "#5a2a9e",
+   "stroke": [
+    10,
+    "#f2f0ff"
+   ],
+   "shear": -0.1
+  }
+ ],
+ "Troupeposter-0302ecf5.png": [
+  {
+   "was": "Troupe Gramarye",
+   "text": "Troupe Valdano",
+   "at": [
+    1175,
+    919
+   ],
+   "cover": [
+    630,
+    110
+   ],
+   "font": "DancingScript:Bold",
+   "size": 105,
+   "fit": 590,
+   "color": "#5a2a9e",
+   "stroke": [
+    5,
+    "#f2f0ff"
+   ],
+   "shear": -0.1
+  }
+ ],
+ "Phony_contract-27ee3183.png": [
+  {
+   "op": "fill",
+   "was": "Roger Retinz (signature)",
+   "poly": [
+    [
+     770,
+     385
+    ],
+    [
+     1460,
+     385
+    ],
+    [
+     1560,
+     590
+    ],
+    [
+     1560,
+     640
+    ],
+    [
+     770,
+     640
+    ]
+   ],
+   "strokes": {
+    "color": "#303030",
+    "tol": 330,
+    "grow": 3
+   }
+  },
+  {
+   "op": "fill",
+   "was": "Trucy Wright (signature)",
+   "poly": [
+    [
+     700,
+     610
+    ],
+    [
+     1500,
+     610
+    ],
+    [
+     1500,
+     900
+    ],
+    [
+     700,
+     900
+    ]
+   ],
+   "strokes": {
+    "color": "#303030",
+    "tol": 330,
+    "grow": 3
+   }
+  },
+  {
+   "op": "copy",
+   "was": "restore 'First Party'",
+   "from": [
+    399,
+    578,
+    766,
+    645
+   ],
+   "to": [
+    399,
+    578
+   ]
+  },
+  {
+   "op": "copy",
+   "was": "restore 'Second Party'",
+   "from": [
+    399,
+    810,
+    822,
+    885
+   ],
+   "to": [
+    399,
+    810
+   ]
+  },
+  {
+   "op": "line",
+   "was": "first signature line",
+   "from": [
+    399,
+    569
+   ],
+   "to": [
+    1709,
+    569
+   ],
+   "width": 7,
+   "color": "#000000"
+  },
+  {
+   "op": "line",
+   "was": "second signature line",
+   "from": [
+    399,
+    800.5
+   ],
+   "to": [
+    1709,
+    800.5
+   ],
+   "width": 8,
+   "color": "#000000"
+  },
+  {
+   "was": "Roger Retinz",
+   "text": "Rodney Nielsen",
+   "at": [
+    1080,
+    500
+   ],
+   "angle": 6,
+   "font": "HomemadeApple-Regular",
+   "size": 86,
+   "fit": 640,
+   "color": "#353535"
+  },
+  {
+   "was": "Trucy Wright",
+   "text": "Poppy Hale",
+   "at": [
+    1060,
+    720
+   ],
+   "angle": 8,
+   "font": "HomemadeApple-Regular",
+   "size": 90,
+   "fit": 560,
+   "color": "#353535"
+  }
+ ],
+ "Trucy_s_Note_1-1f08dbef.png": [
+  {
+   "was": "Bonny",
+   "text": "Hattie",
+   "find": {
+    "box": [
+     745,
+     455,
+     940,
+     515
+    ],
+    "color": "#3a3a3a",
+    "tol": 200,
+    "pad": [
+     6,
+     6
+    ]
+   },
+   "anchor": "lm",
+   "dx": -85,
+   "font": "LiberationSerif-Regular",
+   "color": "#3c3c3c",
+   "fit_k": 2,
+   "size": 50,
+   "tracking": 8
+  },
+  {
+   "was": "Mr. Reus",
+   "text": "Mr. Feint",
+   "find": {
+    "box": [
+     895,
+     665,
+     1165,
+     722
+    ],
+    "color": "#3a3a3a",
+    "tol": 200,
+    "pad": [
+     4,
+     6
+    ]
+   },
+   "anchor": "lm",
+   "font": "LiberationSerif-Regular",
+   "size": 50,
+   "tracking": 8,
+   "fit_k": 1.6,
+   "color": "#3c3c3c",
+   "dx": -130
+  },
+  {
+   "was": "Trucy Wright",
+   "text": "Poppy Hale",
+   "find": {
+    "box": [
+     940,
+     990,
+     1200,
+     1078
+    ],
+    "color": "#555555",
+    "tol": 220,
+    "pad": [
+     6,
+     4
+    ]
+   },
+   "strokes": {
+    "color": "#555555",
+    "tol": 260,
+    "grow": 2
+   },
+   "font": "HomemadeApple-Regular",
+   "color": "#555555",
+   "size": 34
+  }
+ ],
+ "Whetsobadeed-9ba71c66.png": [
+  {
+   "was": "Mr. Bucky Whet",
+   "text": "Mr. Barley Short",
+   "at": [
+    181,
+    278
+   ],
+   "cover": [
+    80,
+    15
+   ],
+   "angle": 12,
+   "fill": "auto",
+   "font": "LiberationSerif-Bold",
+   "size": 11,
+   "fit": 84,
+   "color": "#3a3a3a"
+  }
+ ],
+ "Simonsinvitation-883f7e8a.png": [
+  {
+   "was": "Toneido Time",
+   "text": "Kotoba Time",
+   "at": [
+    136,
+    175
+   ],
+   "cover": [
+    128,
+    30
+   ],
+   "angle": 12,
+   "fill": "auto",
+   "font": "Nunito:Black",
+   "size": 24,
+   "fit": 122,
+   "color": "#141414"
+  },
+  {
+   "was": "Toneido Time (stub)",
+   "text": "Kotoba Time",
+   "at": [
+    249,
+    142
+   ],
+   "cover": [
+    58,
+    14
+   ],
+   "angle": 14,
+   "fill": "auto",
+   "font": "Nunito:Black",
+   "size": 11,
+   "fit": 56,
+   "color": "#141414"
+  },
+  {
+   "was": "Mr. Simon Bl(ackquill)",
+   "text": "Mr. Gideon Cr",
+   "at": [
+    360,
+    222
+   ],
+   "cover": [
+    225,
+    44
+   ],
+   "angle": -85,
+   "strokes": {
+    "color": "#222222",
+    "tol": 220,
+    "grow": 2
+   },
+   "keep": [
+    {
+     "color": "#000000",
+     "tol": 30
+    }
+   ],
+   "font": "Kalam-Regular",
+   "size": 40,
+   "fit": 215,
+   "color": "#262626"
+  },
+  {
+   "was": "Taifu Toneido",
+   "text": "Arashi Kotoba",
+   "at": [
+    303,
+    410
+   ],
+   "angle": 8,
+   "strokes": {
+    "color": "#505050",
+    "tol": 260,
+    "grow": 2
+   },
+   "font": "HomemadeApple-Regular",
+   "size": 26,
+   "fit": 158,
+   "color": "#3a3a3a",
+   "cover_poly": [
+    [
+     222,
+     384
+    ],
+    [
+     396,
+     380
+    ],
+    [
+     396,
+     413
+    ],
+    [
+     222,
+     439
+    ]
+   ]
+  }
+ ],
+ "Karutacards1-f0c0c1fa.png": [
+  {
+   "op": "fill",
+   "was": "E card (becomes R, moved right)",
+   "poly": [
+    [
+     273,
+     150
+    ],
+    [
+     345,
+     151
+    ],
+    [
+     343,
+     256
+    ],
+    [
+     269,
+     255
+    ]
+   ],
+   "fill": "inpaint"
+  },
+  {
+   "op": "move",
+   "was": "E card -> R position",
+   "poly": [
+    [
+     273,
+     150
+    ],
+    [
+     345,
+     151
+    ],
+    [
+     343,
+     256
+    ],
+    [
+     269,
+     255
+    ]
+   ],
+   "dx": 46,
+   "dy": 0
+  },
+  {
+   "op": "move",
+   "was": "copy of the O card (bottom row) -> top row, 3rd place",
+   "poly": [
+    [
+     195,
+     273
+    ],
+    [
+     263,
+     274
+    ],
+    [
+     262,
+     377
+    ],
+    [
+     194,
+     376
+    ]
+   ],
+   "dx": 53,
+   "dy": -122
+  },
+  {
+   "was": "W",
+   "text": "S",
+   "at": [
+    78,
+    157
+   ],
+   "cover_poly": [
+    [
+     89.5,
+     157.0
+    ],
+    [
+     88.9,
+     160.6
+    ],
+    [
+     87.3,
+     163.8
+    ],
+    [
+     84.8,
+     166.3
+    ],
+    [
+     81.6,
+     167.9
+    ],
+    [
+     78.0,
+     168.5
+    ],
+    [
+     74.4,
+     167.9
+    ],
+    [
+     71.2,
+     166.3
+    ],
+    [
+     68.7,
+     163.8
+    ],
+    [
+     67.1,
+     160.6
+    ],
+    [
+     66.5,
+     157.0
+    ],
+    [
+     67.1,
+     153.4
+    ],
+    [
+     68.7,
+     150.2
+    ],
+    [
+     71.2,
+     147.7
+    ],
+    [
+     74.4,
+     146.1
+    ],
+    [
+     78.0,
+     145.5
+    ],
+    [
+     81.6,
+     146.1
+    ],
+    [
+     84.8,
+     147.7
+    ],
+    [
+     87.3,
+     150.2
+    ],
+    [
+     88.9,
+     153.4
+    ]
+   ],
+   "fill": "#6c1c26",
+   "font": "DancingScript:Bold",
+   "size": 21,
+   "color": "#ffffff"
+  },
+  {
+   "was": "avy",
+   "text": "pice",
+   "at": [
+    90,
+    158
+   ],
+   "anchor": "lm",
+   "cover_poly": [
+    [
+     89,
+     150
+    ],
+    [
+     114,
+     150
+    ],
+    [
+     114,
+     165
+    ],
+    [
+     89,
+     165
+    ]
+   ],
+   "strokes": {
+    "color": "#8a2a34",
+    "tol": 150,
+    "grow": 1
+   },
+   "font": "Satisfy-Regular",
+   "size": 11,
+   "color": "#7a1a24"
+  },
+  {
+   "was": "E",
+   "text": "R",
+   "at": [
+    341,
+    163
+   ],
+   "cover_poly": [
+    [
+     352.5,
+     163.0
+    ],
+    [
+     351.9,
+     166.6
+    ],
+    [
+     350.3,
+     169.8
+    ],
+    [
+     347.8,
+     172.3
+    ],
+    [
+     344.6,
+     173.9
+    ],
+    [
+     341.0,
+     174.5
+    ],
+    [
+     337.4,
+     173.9
+    ],
+    [
+     334.2,
+     172.3
+    ],
+    [
+     331.7,
+     169.8
+    ],
+    [
+     330.1,
+     166.6
+    ],
+    [
+     329.5,
+     163.0
+    ],
+    [
+     330.1,
+     159.4
+    ],
+    [
+     331.7,
+     156.2
+    ],
+    [
+     334.2,
+     153.7
+    ],
+    [
+     337.4,
+     152.1
+    ],
+    [
+     341.0,
+     151.5
+    ],
+    [
+     344.6,
+     152.1
+    ],
+    [
+     347.8,
+     153.7
+    ],
+    [
+     350.3,
+     156.2
+    ],
+    [
+     351.9,
+     159.4
+    ]
+   ],
+   "fill": "#6c1c26",
+   "font": "DancingScript:Bold",
+   "size": 21,
+   "color": "#ffffff"
+  },
+  {
+   "was": "quipment",
+   "text": "ods",
+   "at": [
+    353,
+    167
+   ],
+   "anchor": "lm",
+   "cover_poly": [
+    [
+     351,
+     160
+    ],
+    [
+     389,
+     160
+    ],
+    [
+     389,
+     176
+    ],
+    [
+     351,
+     176
+    ]
+   ],
+   "strokes": {
+    "color": "#8a2a34",
+    "tol": 150,
+    "grow": 1
+   },
+   "font": "Satisfy-Regular",
+   "size": 11,
+   "color": "#7a1a24"
+  }
+ ],
+ "Buff_research_notes-2859af80.png": [
+  {
+   "was": "Khura'in",
+   "text": "Lhantar",
+   "find": {
+    "box": [
+     390,
+     1290,
+     880,
+     1445
+    ],
+    "color": "#2a2a2a",
+    "tol": 200,
+    "pad": [
+     10,
+     8
+    ]
+   },
+   "strokes": {
+    "color": "#2a2a2a",
+    "tol": 230,
+    "grow": 3
+   },
+   "font": "Kalam-Regular",
+   "color": "#2a2a2a",
+   "squeeze": 0.85,
+   "size": 120,
+   "fit_k": 1.2
+  },
+  {
+   "was": "Holy Mother return",
+   "text": "Sacred Mother return",
+   "cover_poly": [
+    [
+     2758,
+     1442
+    ],
+    [
+     3625,
+     1548
+    ],
+    [
+     3625,
+     1660
+    ],
+    [
+     2758,
+     1556
+    ]
+   ],
+   "strokes": {
+    "color": "#2a2a2a",
+    "tol": 230,
+    "grow": 3
+   },
+   "anchor": "lm",
+   "at": [
+    2768,
+    1498
+   ],
+   "angle": -7,
+   "font": "Kalam-Regular",
+   "size": 116,
+   "squeeze": 0.74,
+   "color": "#2a2a2a"
+  }
+ ],
+ "Gloomsbury_Note-2dff24ff.png": [
+  {
+   "was": "Ellen",
+   "text": "Grace",
+   "find": {
+    "box": [
+     690,
+     430,
+     880,
+     530
+    ],
+    "color": "#333333",
+    "tol": 200,
+    "pad": [
+     6,
+     6
+    ],
+    "angle": 0
+   },
+   "strokes": {
+    "color": "#333333",
+    "tol": 220,
+    "grow": 2
+   },
+   "font": "Kalam-Regular",
+   "color": "#363636",
+   "angle": 0,
+   "size_k": 1.15
+  }
+ ],
+ "Id_card-accaf263.png": [
+  {
+   "was": "Bruce Goodman",
+   "text": "Arthur Goodwin",
+   "find": {
+    "box": [
+     172,
+     143,
+     272,
+     164
+    ],
+    "color": "#5a7a5e",
+    "tol": 110,
+    "pad": [
+     4,
+     3
+    ]
+   },
+   "font": "LiberationSans-Bold",
+   "color": "#6a8a6c",
+   "blur": 1.4,
+   "strokes": {
+    "color": "#5a7a5e",
+    "tol": 70,
+    "grow": 2
+   }
+  }
+ ],
+ "Prescription_Bag-1f61a838.png": [
+  {
+   "was": "Glen Elg",
+   "text": "Wes Kroll",
+   "find": {
+    "box": [
+     95,
+     88,
+     190,
+     112
+    ],
+    "color": "#606060",
+    "tol": 150,
+    "pad": [
+     4,
+     3
+    ]
+   },
+   "font": "DejaVuSans-Bold",
+   "color": "#5c5c5c",
+   "blur": 1.6,
+   "strokes": {
+    "color": "#606060",
+    "tol": 200,
+    "grow": 2
+   },
+   "size_k": 0.95
+  }
+ ],
+ "Yashichi-0a7f943b.png": [
+  {
+   "was": "Buff (in Doc_Buff)",
+   "text": "Delve",
+   "cover_poly": [
+    [
+     3335,
+     372
+    ],
+    [
+     3600,
+     372
+    ],
+    [
+     3600,
+     470
+    ],
+    [
+     3335,
+     470
+    ]
+   ],
+   "fill": "#f9fcf8",
+   "anchor": "lm",
+   "at": [
+    3338,
+    423
+   ],
+   "font": "NotoSans",
+   "size": 92,
+   "tracking": 12,
+   "color": "#1e1e1e"
+  },
+  {
+   "was": "Buff, (in > Dr. Buff,)",
+   "text": "Delve,",
+   "cover_poly": [
+    [
+     2285,
+     1240
+    ],
+    [
+     2560,
+     1240
+    ],
+    [
+     2560,
+     1360
+    ],
+    [
+     2285,
+     1360
+    ]
+   ],
+   "fill": "#f9fcf8",
+   "anchor": "lm",
+   "at": [
+    2300,
+    1292
+   ],
+   "font": "NotoSans",
+   "size": 94,
+   "tracking": 2,
+   "color": "#1e1e1e"
+  }
+ ],
+ "TurnaboutAcademyPicture1-d86415e4.png": [
+  {
+   "op": "fill",
+   "was": "minute hand at 7:05",
+   "poly": [
+    [
+     340,
+     340
+    ],
+    [
+     370,
+     284
+    ],
+    [
+     380,
+     290
+    ],
+    [
+     349,
+     346
+    ]
+   ],
+   "fill": "inpaint"
+  },
+  {
+   "op": "fill",
+   "was": "hour hand at 7:05",
+   "poly": [
+    [
+     328,
+     352
+    ],
+    [
+     300,
+     392
+    ],
+    [
+     306,
+     398
+    ],
+    [
+     339,
+     358
+    ]
+   ],
+   "fill": "inpaint"
+  },
+  {
+   "op": "hand",
+   "was": "minute hand -> 7:20 (the recording moved from 7:10 to 7:25)",
+   "pivot": [
+    337,
+    348
+   ],
+   "angle": 120,
+   "length": 64,
+   "width": 4,
+   "tail": 4,
+   "taper": 0.6,
+   "color": "#5c5d5c"
+  },
+  {
+   "op": "hand",
+   "was": "hour hand -> 7:20",
+   "pivot": [
+    337,
+    348
+   ],
+   "angle": 220,
+   "length": 48,
+   "width": 7,
+   "tail": 4,
+   "taper": 0.5,
+   "color": "#5c5d5c"
+  },
+  {
+   "op": "move",
+   "was": "hub (back on top of the new hands)",
+   "poly": [
+    [
+     343.0,
+     347.0
+    ],
+    [
+     342.5,
+     349.3
+    ],
+    [
+     341.2,
+     351.2
+    ],
+    [
+     339.3,
+     352.5
+    ],
+    [
+     337.0,
+     353.0
+    ],
+    [
+     334.7,
+     352.5
+    ],
+    [
+     332.8,
+     351.2
+    ],
+    [
+     331.5,
+     349.3
+    ],
+    [
+     331.0,
+     347.0
+    ],
+    [
+     331.5,
+     344.7
+    ],
+    [
+     332.8,
+     342.8
+    ],
+    [
+     334.7,
+     341.5
+    ],
+    [
+     337.0,
+     341.0
+    ],
+    [
+     339.3,
+     341.5
+    ],
+    [
+     341.2,
+     342.8
+    ],
+    [
+     342.5,
+     344.7
+    ]
+   ],
+   "dx": 0,
+   "dy": 0
+  }
+ ]
+}
