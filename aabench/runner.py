@@ -180,8 +180,9 @@ def image_views(img: dict) -> list[tuple[str, str]]:
     return views
 
 
-def image_data_url(path: str, max_side: int = 1568) -> str:
-    """PNG data URL for an image, downscaled so its longest side is at most `max_side`."""
+def model_image(path: str, max_side: int = 1568) -> Path:
+    """The PNG a model is sent for an image: downscaled so its longest side is at most `max_side`
+    (made on first use, kept in data/images/model/)."""
     src = ROOT / path
     cache = ROOT / "data" / "images" / "model" / f"{src.parent.name}-{src.stem}-{max_side}.png"
     if not cache.exists():
@@ -191,7 +192,12 @@ def image_data_url(path: str, max_side: int = 1568) -> str:
             im = im.convert("RGBA") if im.mode in ("P", "LA") else im
             im.thumbnail((max_side, max_side))
             im.save(cache, "PNG")
-    return "data:image/png;base64," + base64.b64encode(cache.read_bytes()).decode()
+    return cache
+
+
+def image_data_url(path: str, max_side: int = 1568) -> str:
+    """PNG data URL for an image, downscaled so its longest side is at most `max_side`."""
+    return "data:image/png;base64," + base64.b64encode(model_image(path, max_side).read_bytes()).decode()
 
 
 def _strip_images(messages: list[dict], image_paths: dict[int, list[str]]) -> list[dict]:

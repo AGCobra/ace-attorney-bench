@@ -12,6 +12,11 @@ Usage: python3 scripts/batch_driver.py <run dir> <batch dir> [--concurrency N] [
 Set the batch up first with `python3 -m aabench run --models <model>... --create-only` (the plain
 model id, without ":batch"), then start one driver per run. Each run's config.json gets
 "via": "<model>:batch". Resume a stopped driver by starting it again with the same arguments.
+
+Multimodal runs: the Batch API takes images only as public http(s) URLs, not inline data. Publish
+the model-size copies the runner sends (data/images/model/*.png, see runner.model_image) somewhere
+public, and pass --image-base <URL of that folder>: each image is
+then sent as <URL>/<file name> instead of inline, with exactly the same bytes.
 """
 import argparse
 import email.message
@@ -202,6 +207,13 @@ class _Response:
         return False
 
 
+def use_image_urls(base: str):
+    """Send images as links to the published model-size copies instead of inline data."""
+    def image_url(path: str, max_side: int = 1568) -> str:
+        return f"{base.rstrip('/')}/{runner.model_image(path, max_side).name}"
+    runner.image_data_url = image_url
+
+
 def install(batcher):
     def urlopen(req, *args, **kwargs):
         url = req.full_url if isinstance(req, urllib.request.Request) else req
@@ -221,6 +233,7 @@ def main():
     p.add_argument("--concurrency", type=int, default=200, help="cross-examinations in flight at once")
     p.add_argument("--window", type=float, default=20, help="seconds to gather requests before sending a batch")
     p.add_argument("--poll", type=float, default=30, help="seconds between status checks of a batch")
+    p.add_argument("--image-base", help="public URL of a copy of data/images/model/ (needed for images)")
     p.add_argument("--max-mb", type=float, default=50, help="largest POST /batches in MB (more requests go "
                                                            "in more batches; image runs need this)")
     a = p.parse_args()
@@ -232,6 +245,12 @@ def main():
         (run_dir / "config.json").write_text(json.dumps(config, indent=1))
     settings = json.loads((batch_dir / "batch.json").read_text())["settings"]
     runner.QUOTA.wait = settings.get("wait_for_quota", False)  # as `run --resume <batch>` would set it
+    if a.image_base:
+        use_image_urls(a.image_base)
+        config["image_base"] = a.image_base
+        (run_dir / "config.json").write_text(json.dumps(config, indent=1))
+    elif config.get("mode") == "multimodal":
+        raise SystemExit("A multimodal run needs --image-base: the Batch API rejects inline images.")
     install(Batcher(config["model"], runner.load_api_key(), a.window, a.poll, int(a.max_mb * 1e6)))
     log(f"{config['model']} via {config['model']}:batch, up to {a.concurrency} cross-examinations at once")
     runner.run(resume=a.run_dir, concurrency=a.concurrency, label=config["model"].split("/")[-1] + " ",
