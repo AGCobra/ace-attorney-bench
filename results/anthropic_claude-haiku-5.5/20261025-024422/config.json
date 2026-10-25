@@ -207,5 +207,6 @@
   "aj-01-04"
  ],
  "skipped": [],
- "via": "anthropic/claude-haiku-5.5:batch"
+ "via": "anthropic/claude-haiku-5.5:batch",
+ "image_base": "https://raw.githubusercontent.com/AGCobra/aabench-run-images/06c08d8c0d798910b02b9324cb89cf7b044cee79/model"
 }
