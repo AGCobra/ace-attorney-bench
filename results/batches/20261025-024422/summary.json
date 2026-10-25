@@ -122,52 +122,52 @@
    "name": "anthropic/claude-sonnet-5.5",
    "mode": "multimodal",
    "dir": "results/anthropic_claude-sonnet-5.5/20261025-024422",
-   "state": "running",
+   "state": "finished",
    "note": null,
    "progress": {
     "tasks": 173,
-    "finished": 160,
+    "finished": 173,
     "cut_off": 0,
-    "not_started": 13
+    "not_started": 0
    },
    "overall": {
-    "episodes": 160,
-    "solved": 135,
-    "solve_rate": 0.8438,
-    "clean_solve_rate": 0.5563,
-    "avg_penalties": 1.319,
-    "avg_actions": 8.68,
-    "first_present_accuracy": 0.4964,
+    "episodes": 173,
+    "solved": 141,
+    "solve_rate": 0.815,
+    "clean_solve_rate": 0.5202,
+    "avg_penalties": 1.509,
+    "avg_actions": 9.77,
+    "first_present_accuracy": 0.46,
     "statuses": {
-     "solved": 135,
-     "lost": 25
+     "solved": 141,
+     "lost": 32
     }
    },
    "by_game": {
     "pw1": {
-     "episodes": 36,
-     "solved": 32,
-     "solve_rate": 0.8889,
-     "clean_solve_rate": 0.7222,
-     "avg_penalties": 0.917,
-     "avg_actions": 7.0,
-     "first_present_accuracy": 0.5833,
+     "episodes": 38,
+     "solved": 33,
+     "solve_rate": 0.8684,
+     "clean_solve_rate": 0.6842,
+     "avg_penalties": 1.053,
+     "avg_actions": 7.76,
+     "first_present_accuracy": 0.5385,
      "statuses": {
-      "solved": 32,
-      "lost": 4
+      "solved": 33,
+      "lost": 5
      }
     },
     "tt": {
-     "episodes": 46,
-     "solved": 38,
-     "solve_rate": 0.8261,
-     "clean_solve_rate": 0.413,
-     "avg_penalties": 1.783,
-     "avg_actions": 10.54,
-     "first_present_accuracy": 0.4222,
+     "episodes": 49,
+     "solved": 39,
+     "solve_rate": 0.7959,
+     "clean_solve_rate": 0.3878,
+     "avg_penalties": 1.939,
+     "avg_actions": 11.08,
+     "first_present_accuracy": 0.3958,
      "statuses": {
-      "solved": 38,
-      "lost": 8
+      "solved": 39,
+      "lost": 10
      }
     },
     "aj": {
@@ -184,41 +184,41 @@
      }
     },
     "soj": {
-     "episodes": 20,
-     "solved": 16,
-     "solve_rate": 0.8,
-     "clean_solve_rate": 0.6,
-     "avg_penalties": 1.3,
-     "avg_actions": 8.55,
-     "first_present_accuracy": 0.5294,
+     "episodes": 23,
+     "solved": 17,
+     "solve_rate": 0.7391,
+     "clean_solve_rate": 0.5652,
+     "avg_penalties": 1.565,
+     "avg_actions": 11.0,
+     "first_present_accuracy": 0.5,
      "statuses": {
-      "solved": 16,
-      "lost": 4
+      "solved": 17,
+      "lost": 6
      }
     },
     "jfa": {
-     "episodes": 33,
-     "solved": 28,
-     "solve_rate": 0.8485,
-     "clean_solve_rate": 0.5152,
-     "avg_penalties": 1.242,
-     "avg_actions": 8.91,
-     "first_present_accuracy": 0.4839,
+     "episodes": 37,
+     "solved": 30,
+     "solve_rate": 0.8108,
+     "clean_solve_rate": 0.4595,
+     "avg_penalties": 1.568,
+     "avg_actions": 10.59,
+     "first_present_accuracy": 0.4286,
      "statuses": {
-      "solved": 28,
-      "lost": 5
+      "solved": 30,
+      "lost": 7
      }
     },
     "dd": {
-     "episodes": 17,
-     "solved": 14,
-     "solve_rate": 0.8235,
-     "clean_solve_rate": 0.5882,
-     "avg_penalties": 1.294,
-     "avg_actions": 7.94,
-     "first_present_accuracy": 0.5333,
+     "episodes": 18,
+     "solved": 15,
+     "solve_rate": 0.8333,
+     "clean_solve_rate": 0.5556,
+     "avg_penalties": 1.389,
+     "avg_actions": 8.61,
+     "first_present_accuracy": 0.5,
      "statuses": {
-      "solved": 14,
+      "solved": 15,
       "lost": 3
      }
     }
@@ -338,18 +338,23 @@
   "pw1-02-01",
   "soj-02-02",
   "jfa-04-16",
+  "tt-03-01",
   "pw1-03-11",
   "pw1-05-06",
   "pw1-04-02",
   "jfa-03-07",
   "tt-02-05",
+  "pw1-03-12",
   "tt-02-03",
+  "tt-03-03",
+  "pw1-03-05",
   "tt-05-02",
   "pw1-04-10",
   "pw1-01-03",
   "tt-03-04",
   "pw1-02-06",
   "dd-05-01",
+  "jfa-03-01",
   "tt-04-05",
   "aj-02-04",
   "jfa-03-03",
@@ -380,14 +385,17 @@
   "pw1-04-09",
   "jfa-01-03",
   "jfa-04-10",
+  "tt-05-06",
   "tt-05-14",
   "pw1-03-04",
   "pw1-03-03",
+  "dd-05-04",
   "jfa-04-15",
   "tt-04-01",
   "pw1-02-02",
   "tt-03-11",
   "tt-03-12",
+  "jfa-02-08",
   "pw1-05-16",
   "tt-05-03",
   "tt-01-06",
@@ -397,11 +405,14 @@
   "pw1-01-02",
   "tt-05-11",
   "pw1-02-05",
+  "soj-04-04",
   "tt-02-02",
+  "jfa-04-13",
   "soj-05-08",
   "tt-02-06",
   "pw1-04-06",
   "tt-03-07",
+  "jfa-02-06",
   "jfa-04-11",
   "dd-03-06",
   "tt-05-07",
@@ -457,6 +468,7 @@
   "aj-04-08",
   "jfa-03-06",
   "jfa-02-03",
+  "soj-06-08",
   "pw1-02-08",
   "pw1-04-04",
   "dd-04-02",
@@ -488,6 +500,7 @@
   "tt-03-14",
   "pw1-05-03",
   "tt-04-06",
+  "soj-05-03",
   "soj-03-07",
   "soj-04-02",
   "dd-01-04",
@@ -495,44 +508,44 @@
  ],
  "head_to_head": {
   "anthropic/claude-haiku-5.5": {
-   "episodes": 160,
-   "solved": 114,
-   "solve_rate": 0.7125,
-   "clean_solve_rate": 0.45,
-   "avg_penalties": 1.731,
-   "avg_actions": 16.33,
-   "first_present_accuracy": 0.3385,
+   "episodes": 173,
+   "solved": 120,
+   "solve_rate": 0.6936,
+   "clean_solve_rate": 0.4162,
+   "avg_penalties": 1.867,
+   "avg_actions": 17.7,
+   "first_present_accuracy": 0.3077,
    "statuses": {
-    "solved": 114,
-    "lost": 13,
-    "out_of_actions": 22,
-    "no_tool_calls": 11
+    "solved": 120,
+    "lost": 15,
+    "out_of_actions": 26,
+    "no_tool_calls": 12
    }
   },
   "anthropic/claude-sonnet-5.5": {
-   "episodes": 160,
-   "solved": 135,
-   "solve_rate": 0.8438,
-   "clean_solve_rate": 0.5563,
-   "avg_penalties": 1.319,
-   "avg_actions": 8.68,
-   "first_present_accuracy": 0.4964,
+   "episodes": 173,
+   "solved": 141,
+   "solve_rate": 0.815,
+   "clean_solve_rate": 0.5202,
+   "avg_penalties": 1.509,
+   "avg_actions": 9.77,
+   "first_present_accuracy": 0.46,
    "statuses": {
-    "lost": 25,
-    "solved": 135
+    "lost": 32,
+    "solved": 141
    }
   },
   "anthropic/claude-opus-5.5": {
-   "episodes": 160,
-   "solved": 145,
-   "solve_rate": 0.9062,
-   "clean_solve_rate": 0.5687,
-   "avg_penalties": 1.062,
-   "avg_actions": 7.94,
-   "first_present_accuracy": 0.4963,
+   "episodes": 173,
+   "solved": 155,
+   "solve_rate": 0.896,
+   "clean_solve_rate": 0.5491,
+   "avg_penalties": 1.145,
+   "avg_actions": 8.73,
+   "first_present_accuracy": 0.4726,
    "statuses": {
-    "solved": 145,
-    "lost": 15
+    "solved": 155,
+    "lost": 18
    }
   }
  }
