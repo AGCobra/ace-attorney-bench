@@ -60,7 +60,6 @@ class Jobs:
             return "No tasks match that selection.", {}
         mode = p.get("mode") or "auto"
         try:
-            mode = runner.variant_mode(tasks[0].get("variant", "og"), mode)
             key = runner.load_api_key()
         except SystemExit as e:
             return str(e), {}

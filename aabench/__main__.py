@@ -88,8 +88,7 @@ def main(argv: list[str]) -> int:
     r.add_argument("--max-actions", type=int, default=40, help="tool calls allowed per cross-examination")
     r.add_argument("--mode", choices=["auto", "text", "multimodal"], default="auto",
                    help="text: images described in text, image-answer tasks left out; multimodal: images "
-                        "shown, all tasks; auto: multimodal if OpenRouter lists image input for the model "
-                        "(the main benchmark is text only)")
+                        "shown, all tasks; auto: multimodal if OpenRouter lists image input for the model")
     r.add_argument("--temperature", type=float)
     r.add_argument("--max-tokens", type=int, default=16000)
     r.add_argument("--reasoning-effort", choices=["low", "medium", "high"])
