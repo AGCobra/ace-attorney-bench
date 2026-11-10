@@ -7,19 +7,16 @@
  "pid": 320,
  "host": "vm:7499ecbd-dde0-4065-86d2-5e8789581c2f",
  "session": "20261110-171709-e414",
- "state": "running",
+ "state": "finished",
  "note": null,
  "quota_reset": null,
  "started": "2026-11-10T17:17:09",
- "updated": "2026-11-10T20:46:10",
+ "updated": "2026-11-10T21:27:45",
  "tasks": 120,
- "finished": 118,
+ "finished": 120,
  "solved": 110,
  "clean": 82,
- "penalties": 81,
+ "penalties": 85,
  "cut_off": 0,
- "in_progress": [
-  "jfa-02-06",
-  "pw1-03-12"
- ]
+ "in_progress": []
 }
