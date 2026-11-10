@@ -7,23 +7,16 @@
  "pid": 321,
  "host": "vm:7499ecbd-dde0-4065-86d2-5e8789581c2f",
  "session": "20261110-171709-20b1",
- "state": "running",
+ "state": "finished",
  "note": null,
  "quota_reset": null,
  "started": "2026-11-10T17:17:09",
- "updated": "2026-11-10T19:08:25",
+ "updated": "2026-11-10T20:12:56",
  "tasks": 120,
- "finished": 114,
- "solved": 113,
+ "finished": 120,
+ "solved": 115,
  "clean": 80,
- "penalties": 50,
+ "penalties": 72,
  "cut_off": 0,
- "in_progress": [
-  "dd-03-06",
-  "dd-05-04",
-  "jfa-04-13",
-  "pw1-03-01",
-  "pw1-03-03",
-  "pw1-03-12"
- ]
+ "in_progress": []
 }
