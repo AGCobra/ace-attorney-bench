@@ -1,15 +1,15 @@
 {
  "overall": {
-  "episodes": 119,
+  "episodes": 120,
   "solved": 90,
-  "solve_rate": 0.7563,
-  "clean_solve_rate": 0.395,
-  "avg_penalties": 1.782,
-  "avg_actions": 9.51,
-  "first_present_accuracy": 0.3069,
+  "solve_rate": 0.75,
+  "clean_solve_rate": 0.3917,
+  "avg_penalties": 1.808,
+  "avg_actions": 9.71,
+  "first_present_accuracy": 0.3039,
   "statuses": {
    "solved": 90,
-   "lost": 29
+   "lost": 30
   }
  },
  "by_game": {
@@ -27,16 +27,16 @@
    }
   },
   "jfa": {
-   "episodes": 28,
+   "episodes": 29,
    "solved": 22,
-   "solve_rate": 0.7857,
-   "clean_solve_rate": 0.4286,
-   "avg_penalties": 1.607,
-   "avg_actions": 8.79,
-   "first_present_accuracy": 0.3333,
+   "solve_rate": 0.7586,
+   "clean_solve_rate": 0.4138,
+   "avg_penalties": 1.724,
+   "avg_actions": 9.62,
+   "first_present_accuracy": 0.32,
    "statuses": {
     "solved": 22,
-    "lost": 6
+    "lost": 7
    }
   },
   "aj": {
@@ -107,16 +107,16 @@
    }
   },
   "press": {
-   "episodes": 25,
+   "episodes": 26,
    "solved": 19,
-   "solve_rate": 0.76,
-   "clean_solve_rate": 0.4,
-   "avg_penalties": 1.6,
-   "avg_actions": 8.4,
-   "first_present_accuracy": 0.125,
+   "solve_rate": 0.7308,
+   "clean_solve_rate": 0.3846,
+   "avg_penalties": 1.731,
+   "avg_actions": 9.35,
+   "first_present_accuracy": 0.1176,
    "statuses": {
     "solved": 19,
-    "lost": 6
+    "lost": 7
    }
   },
   "press_until": {
@@ -148,33 +148,33 @@
  },
  "by_task_type": {
   "text-mode task": {
-   "episodes": 119,
+   "episodes": 120,
    "solved": 90,
-   "solve_rate": 0.7563,
-   "clean_solve_rate": 0.395,
-   "avg_penalties": 1.782,
-   "avg_actions": 9.51,
-   "first_present_accuracy": 0.3069,
+   "solve_rate": 0.75,
+   "clean_solve_rate": 0.3917,
+   "avg_penalties": 1.808,
+   "avg_actions": 9.71,
+   "first_present_accuracy": 0.3039,
    "statuses": {
     "solved": 90,
-    "lost": 29
+    "lost": 30
    }
   }
  },
  "usage": {
-  "prompt_tokens": 4394070,
-  "completion_tokens": 241469,
-  "total_tokens": 4635539,
+  "prompt_tokens": 4599962,
+  "completion_tokens": 247539,
+  "total_tokens": 4847501,
   "cost": 0,
-  "is_byok": 1119
+  "is_byok": 1152
  },
  "progress": {
   "tasks": 120,
-  "finished": 119,
+  "finished": 120,
   "cut_off": 0,
-  "not_started": 1
+  "not_started": 0
  },
  "env_versions": {
-  "2": 119
+  "2": 120
  }
 }
