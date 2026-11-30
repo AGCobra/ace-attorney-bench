@@ -7,19 +7,16 @@
  "pid": 1827,
  "host": "vm:64b6d61d-3621-4ba5-a72b-456e61a14993",
  "session": "20261130-010439-4012",
- "state": "running",
+ "state": "stopped",
  "note": null,
  "quota_reset": null,
  "started": "2026-11-30T01:04:39",
- "updated": "2026-11-30T01:05:29",
+ "updated": "2026-11-30T01:07:15",
  "tasks": 120,
  "finished": 4,
  "solved": 4,
  "clean": 4,
  "penalties": 0,
- "cut_off": 4,
- "in_progress": [
-  "dd-02-06",
-  "jfa-04-14"
- ]
+ "cut_off": 6,
+ "in_progress": []
 }

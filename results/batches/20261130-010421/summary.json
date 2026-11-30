@@ -1,0 +1,138 @@
+{
+ "batch_id": "20261130-010421",
+ "runs": [
+  {
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "name": "deepseek/deepseek-v4.1-flash-1017",
+   "mode": "text",
+   "dir": "results/deepseek_deepseek-v4.1-flash-1017/20261130-010421",
+   "state": "stopped",
+   "note": null,
+   "progress": {
+    "tasks": 120,
+    "finished": 4,
+    "cut_off": 6,
+    "not_started": 110
+   },
+   "overall": {
+    "episodes": 4,
+    "solved": 4,
+    "solve_rate": 1.0,
+    "clean_solve_rate": 1.0,
+    "avg_penalties": 0.0,
+    "avg_actions": 3.25,
+    "first_present_accuracy": null,
+    "statuses": {
+     "solved": 4
+    }
+   },
+   "by_game": {
+    "pw1": {
+     "episodes": 2,
+     "solved": 2,
+     "solve_rate": 1.0,
+     "clean_solve_rate": 1.0,
+     "avg_penalties": 0.0,
+     "avg_actions": 3.0,
+     "first_present_accuracy": null,
+     "statuses": {
+      "solved": 2
+     }
+    },
+    "aj": {
+     "episodes": 1,
+     "solved": 1,
+     "solve_rate": 1.0,
+     "clean_solve_rate": 1.0,
+     "avg_penalties": 0.0,
+     "avg_actions": 1.0,
+     "first_present_accuracy": null,
+     "statuses": {
+      "solved": 1
+     }
+    },
+    "soj": {
+     "episodes": 1,
+     "solved": 1,
+     "solve_rate": 1.0,
+     "clean_solve_rate": 1.0,
+     "avg_penalties": 0.0,
+     "avg_actions": 6.0,
+     "first_present_accuracy": null,
+     "statuses": {
+      "solved": 1
+     }
+    }
+   }
+  },
+  {
+   "model": "minimax/minimax-m3.1-flash",
+   "name": "minimax/minimax-m3.1-flash",
+   "mode": "text",
+   "dir": "results/minimax_minimax-m3.1-flash/20261130-010421",
+   "state": "stopped",
+   "note": null,
+   "progress": {
+    "tasks": 120,
+    "finished": 1,
+    "cut_off": 5,
+    "not_started": 114
+   },
+   "overall": {
+    "episodes": 1,
+    "solved": 1,
+    "solve_rate": 1.0,
+    "clean_solve_rate": 1.0,
+    "avg_penalties": 0.0,
+    "avg_actions": 1.0,
+    "first_present_accuracy": null,
+    "statuses": {
+     "solved": 1
+    }
+   },
+   "by_game": {
+    "aj": {
+     "episodes": 1,
+     "solved": 1,
+     "solve_rate": 1.0,
+     "clean_solve_rate": 1.0,
+     "avg_penalties": 0.0,
+     "avg_actions": 1.0,
+     "first_present_accuracy": null,
+     "statuses": {
+      "solved": 1
+     }
+    }
+   }
+  }
+ ],
+ "common_tasks": [
+  "aj-02-05"
+ ],
+ "head_to_head": {
+  "deepseek/deepseek-v4.1-flash-1017": {
+   "episodes": 1,
+   "solved": 1,
+   "solve_rate": 1.0,
+   "clean_solve_rate": 1.0,
+   "avg_penalties": 0.0,
+   "avg_actions": 1.0,
+   "first_present_accuracy": null,
+   "statuses": {
+    "solved": 1
+   }
+  },
+  "minimax/minimax-m3.1-flash": {
+   "episodes": 1,
+   "solved": 1,
+   "solve_rate": 1.0,
+   "clean_solve_rate": 1.0,
+   "avg_penalties": 0.0,
+   "avg_actions": 1.0,
+   "first_present_accuracy": null,
+   "statuses": {
+    "solved": 1
+   }
+  }
+ }
+}
