@@ -2,7 +2,7 @@
 
 Run `20261130-010423` · **main benchmark (renamed and reworded, no game or case titles)** · **text mode** (images described in text) · max penalties 5 · max actions 40 · environment v2
 
-**Partial run: 46 of 120 tasks finished.** 0 cut off and 74 not started yet; resume the run to continue (cut-off cross-examinations continue from where they stopped). Only finished tasks are scored.
+**Partial run: 46 of 120 tasks finished.** 6 cut off and 68 not started yet; resume the run to continue (cut-off cross-examinations continue from where they stopped). Only finished tasks are scored.
 
 | Split | Episodes | Solved | Solve rate | Clean solve rate | Avg penalties | First-present acc. |
 |---|---|---|---|---|---|---|
