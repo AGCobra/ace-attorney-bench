@@ -1,0 +1,22 @@
+{
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "variant": "main",
+ "mode": "text",
+ "batch": "20261130-010423",
+ "dir": "results/deepseek_deepseek-v4.1-flash-1017/20261130-010423",
+ "pid": 1829,
+ "host": "vm:64b6d61d-3621-4ba5-a72b-456e61a14993",
+ "session": "20261130-010439-f282",
+ "state": "stopped",
+ "note": null,
+ "quota_reset": null,
+ "started": "2026-11-30T01:04:39",
+ "updated": "2026-11-30T01:05:13",
+ "tasks": 120,
+ "finished": 5,
+ "solved": 5,
+ "clean": 5,
+ "penalties": 0,
+ "cut_off": 6,
+ "in_progress": []
+}

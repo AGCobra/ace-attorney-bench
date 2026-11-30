@@ -1,0 +1,25 @@
+{
+ "model": "minimax/minimax-m3.1-flash",
+ "variant": "og",
+ "mode": "text",
+ "batch": "20261130-010421",
+ "dir": "results/minimax_minimax-m3.1-flash/20261130-010421",
+ "pid": 1828,
+ "host": "vm:64b6d61d-3621-4ba5-a72b-456e61a14993",
+ "session": "20261130-010439-797d",
+ "state": "running",
+ "note": null,
+ "quota_reset": null,
+ "started": "2026-11-30T01:04:39",
+ "updated": "2026-11-30T01:05:58",
+ "tasks": 120,
+ "finished": 1,
+ "solved": 1,
+ "clean": 1,
+ "penalties": 0,
+ "cut_off": 3,
+ "in_progress": [
+  "jfa-04-16",
+  "pw1-02-01"
+ ]
+}
