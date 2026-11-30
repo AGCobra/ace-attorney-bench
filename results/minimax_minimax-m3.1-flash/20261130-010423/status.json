@@ -11,19 +11,19 @@
  "note": null,
  "quota_reset": null,
  "started": "2026-11-30T02:25:55",
- "updated": "2026-11-30T02:25:55",
+ "updated": "2026-11-30T03:00:34",
  "tasks": 120,
- "finished": 2,
- "solved": 2,
- "clean": 2,
- "penalties": 0,
+ "finished": 30,
+ "solved": 21,
+ "clean": 12,
+ "penalties": 46,
  "cut_off": 0,
  "in_progress": [
-  "dd-02-06",
-  "jfa-04-14",
-  "jfa-04-16",
-  "pw1-03-11",
-  "soj-02-02",
-  "tt-03-01"
+  "dd-03-01",
+  "jfa-03-05",
+  "jfa-04-03",
+  "tt-03-10",
+  "tt-04-05",
+  "tt-05-13"
  ]
 }
