@@ -13,6 +13,9 @@ Set the batch up first with `python3 -m aabench run --models <model>... --create
 model id, without ":batch"), then start one driver per run. Each run's config.json gets
 "via": "<model>:batch". Resume a stopped driver by starting it again with the same arguments.
 
+With --require-byok, every result must be billed to the account's own provider key (usage.is_byok);
+the first batch that isn't halts the driver and writes STOP in the run and batch directories.
+
 Multimodal runs: the Batch API takes images only as public http(s) URLs, not inline data. Publish
 the model-size copies the runner sends (data/images/model/*.png, see runner.model_image) somewhere
 public, and pass --image-base <URL of that folder>: each image is
@@ -66,20 +69,36 @@ def _without_model(body: bytes) -> bytes:
 class Batcher:
     """Collects the runner's requests and sends them as batches; one background thread does the HTTP."""
 
-    def __init__(self, model, key, window, poll, max_bytes):
+    def __init__(self, model, key, window, poll, max_bytes, require_byok=False, stop_files=()):
         self.model, self.key, self.window, self.poll = model + ":batch", key, window, poll
         self.max_bytes = max_bytes  # one POST /batches stays under this; more requests go in more batches
         self.pending, self.inflight, self.polled = [], {}, {}
         self.lock = threading.Lock()
         self.ids = itertools.count(1)
+        # require_byok: every result must say it was billed to the account's own provider key. The
+        # first one that doesn't halts the driver: nothing more is sent, and the STOP files make the
+        # runner stop cleanly (cut-off cross-examinations are saved and resume as usual).
+        self.require_byok, self.stop_files, self.halted = require_byok, list(stop_files), None
         threading.Thread(target=self._loop, daemon=True).start()
 
     def request(self, body: bytes):  # called from the runner's worker threads; blocks until the result is in
+        if self.halted:
+            return 402, json.dumps({"error": {"message": self.halted, "code": 402}}).encode()
         slot = _Slot(_without_model(body))
         with self.lock:
             self.pending.append((time.time(), slot))
         slot.event.wait()
         return slot.result
+
+    def _halt(self, reason):
+        if not self.halted:
+            self.halted = reason
+            log(f"HALTED: {reason}")
+            for f in self.stop_files:
+                Path(f).touch()
+        with self.lock:
+            pending, self.pending = [s for _, s in self.pending], []
+        self._fail(pending, 402, reason)
 
     def _http(self, method, path, body=None):
         if body is not None and not isinstance(body, bytes):
@@ -131,6 +150,9 @@ class Batcher:
                 self._check(bid)
 
     def _submit(self, slots):
+        if self.halted:
+            self._fail(slots, 402, self.halted)
+            return
         items = {f"r{next(self.ids)}": s for s in slots}
         head = json.dumps({"endpoint": "/v1/chat/completions", "model": self.model})[:-1].encode()
         payload = head + b', "requests": [' + b", ".join(  # "requests" must come last
@@ -170,6 +192,7 @@ class Batcher:
         results = {r.get("custom_id"): r for r in b.get("results") or []}
         log(f"{bid} {b['status']}: {b.get('request_counts')}")
         batch_usage = b.get("usage") or {}
+        not_byok = 0
         for cid, s in items.items():
             r = results.get(cid) or {}
             resp, err = r.get("response"), r.get("error")
@@ -182,6 +205,9 @@ class Batcher:
                     u.setdefault("cost", 0)
                 if "is_byok" in batch_usage:
                     u.setdefault("is_byok", batch_usage["is_byok"])
+                not_byok += not u.get("is_byok")
+            elif resp and resp.get("body") is not None:
+                not_byok += 1  # no usage to show how it was billed
             if resp and resp.get("body") is not None:
                 s.result = (resp.get("status_code") or 200, json.dumps(resp["body"]).encode())
                 s.event.set()
@@ -191,6 +217,9 @@ class Batcher:
                 self._fail([s], code, f"batch item error: {json.dumps(err)[:500]}")
             else:
                 self._fail([s], 502, f"batch {bid} {b['status']}, no result: {json.dumps(b.get('error'))[:300]}")
+        if self.require_byok and not_byok:
+            self._halt(f"batch {bid}: {not_byok} result(s) not billed to the account's own provider key "
+                       f"(batch usage: {json.dumps(batch_usage)[:300]}); stopping (--require-byok)")
 
 
 class _Response:
@@ -236,6 +265,9 @@ def main():
     p.add_argument("--image-base", help="public URL of a copy of data/images/model/ (needed for images)")
     p.add_argument("--max-mb", type=float, default=50, help="largest POST /batches in MB (more requests go "
                                                            "in more batches; image runs need this)")
+    p.add_argument("--require-byok", action="store_true",
+                   help="stop as soon as a result is not billed to the account's own provider key (BYOK); "
+                        "writes STOP in the run and batch directories (delete them to resume)")
     a = p.parse_args()
     run_dir = runner.ROOT / a.run_dir
     batch_dir = runner.ROOT / a.batch_dir
@@ -251,8 +283,10 @@ def main():
         (run_dir / "config.json").write_text(json.dumps(config, indent=1))
     elif config.get("mode") == "multimodal":
         raise SystemExit("A multimodal run needs --image-base: the Batch API rejects inline images.")
-    install(Batcher(config["model"], runner.load_api_key(), a.window, a.poll, int(a.max_mb * 1e6)))
-    log(f"{config['model']} via {config['model']}:batch, up to {a.concurrency} cross-examinations at once")
+    install(Batcher(config["model"], runner.load_api_key(), a.window, a.poll, int(a.max_mb * 1e6),
+                    require_byok=a.require_byok, stop_files=(run_dir / "STOP", batch_dir / "STOP")))
+    log(f"{config['model']} via {config['model']}:batch, up to {a.concurrency} cross-examinations at once"
+        + (", BYOK required" if a.require_byok else ""))
     runner.run(resume=a.run_dir, concurrency=a.concurrency, label=config["model"].split("/")[-1] + " ",
                batch_dir=batch_dir)
 
