@@ -108,6 +108,10 @@ def main():
     p.add_argument("--provider", required=True, help="OpenRouter provider slug, e.g. together")
     p.add_argument("--provider-name", help="the provider name replies carry (default: the slug, any case)")
     p.add_argument("--concurrency", type=int, default=6, help="cross-examinations in flight at once")
+    p.add_argument("--keep-going", action="store_true",
+                   help="a cross-examination that keeps failing (e.g. the provider rejects its conversation) "
+                        "cools down and retries instead of stopping the whole run (the runner's unattended "
+                        "mode); stop the run with STOP once everything else has finished")
     a = p.parse_args()
     run_dir = runner.ROOT / a.run_dir
     batch_dir = runner.ROOT / a.batch_dir
@@ -116,7 +120,7 @@ def main():
     config["provider_routing"] = dict(guard.routing, byok_required=True)
     (run_dir / "config.json").write_text(json.dumps(config, indent=1))
     settings = json.loads((batch_dir / "batch.json").read_text())["settings"]
-    runner.QUOTA.wait = settings.get("wait_for_quota", False)  # as `run --resume <batch>` would set it
+    runner.QUOTA.wait = settings.get("wait_for_quota", False) or a.keep_going  # as `run --resume <batch>` would
     urllib.request.urlopen = guard.urlopen
     log(f"{config['model']} pinned to {a.provider}, BYOK required, up to {a.concurrency} cross-examinations at once")
     runner.run(resume=a.run_dir, concurrency=a.concurrency, label=config["model"].split("/")[-1] + " ",
