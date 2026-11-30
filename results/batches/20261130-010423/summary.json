@@ -121,13 +121,13 @@
    "name": "minimax/minimax-m3.1-flash",
    "mode": "text",
    "dir": "results/minimax_minimax-m3.1-flash/20261130-010423",
-   "state": "running",
+   "state": "stopped",
    "note": null,
    "progress": {
     "tasks": 120,
     "finished": 46,
-    "cut_off": 0,
-    "not_started": 74
+    "cut_off": 6,
+    "not_started": 68
    },
    "overall": {
     "episodes": 46,

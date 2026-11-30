@@ -7,7 +7,7 @@
 | Model | Mode | Finished | Solved | Solve rate | Clean solve rate | Avg penalties | First-present acc. | State |
 |---|---|---|---|---|---|---|---|---|
 | deepseek/deepseek-v4.1-flash-1017 | text | 120/120 | 86 | 71.7% | 53.3% | 1.05 | 39.7% | finished |
-| minimax/minimax-m3.1-flash | text | 46/120 | 32 | 69.6% | 39.1% | 1.435 | 16.7% | running |
+| minimax/minimax-m3.1-flash | text | 46/120 (+6 cut off) | 32 | 69.6% | 39.1% | 1.435 | 16.7% | stopped |
 
 ## Head to head: the 46 task(s) every started run finished
 

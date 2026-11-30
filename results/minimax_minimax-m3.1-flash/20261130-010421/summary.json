@@ -1,16 +1,16 @@
 {
  "overall": {
-  "episodes": 34,
-  "solved": 28,
-  "solve_rate": 0.8235,
-  "clean_solve_rate": 0.5588,
-  "avg_penalties": 1.235,
-  "avg_actions": 16.56,
+  "episodes": 37,
+  "solved": 30,
+  "solve_rate": 0.8108,
+  "clean_solve_rate": 0.5676,
+  "avg_penalties": 1.135,
+  "avg_actions": 15.49,
   "first_present_accuracy": 0.35,
   "statuses": {
-   "solved": 28,
+   "solved": 30,
    "out_of_actions": 1,
-   "lost": 5
+   "lost": 6
   }
  },
  "by_game": {
@@ -28,27 +28,27 @@
    }
   },
   "soj": {
-   "episodes": 2,
-   "solved": 2,
+   "episodes": 3,
+   "solved": 3,
    "solve_rate": 1.0,
    "clean_solve_rate": 1.0,
    "avg_penalties": 0.0,
-   "avg_actions": 3.5,
+   "avg_actions": 3.67,
    "first_present_accuracy": null,
    "statuses": {
-    "solved": 2
+    "solved": 3
    }
   },
   "pw1": {
-   "episodes": 11,
-   "solved": 9,
-   "solve_rate": 0.8182,
-   "clean_solve_rate": 0.6364,
-   "avg_penalties": 1.0,
-   "avg_actions": 16.0,
+   "episodes": 12,
+   "solved": 10,
+   "solve_rate": 0.8333,
+   "clean_solve_rate": 0.6667,
+   "avg_penalties": 0.917,
+   "avg_actions": 15.08,
    "first_present_accuracy": 0.4286,
    "statuses": {
-    "solved": 9,
+    "solved": 10,
     "out_of_actions": 1,
     "lost": 1
    }
@@ -79,43 +79,43 @@
    }
   },
   "tt": {
-   "episodes": 8,
+   "episodes": 9,
    "solved": 6,
-   "solve_rate": 0.75,
-   "clean_solve_rate": 0.375,
-   "avg_penalties": 1.875,
-   "avg_actions": 25.88,
+   "solve_rate": 0.6667,
+   "clean_solve_rate": 0.3333,
+   "avg_penalties": 1.667,
+   "avg_actions": 23.11,
    "first_present_accuracy": 0.4286,
    "statuses": {
     "solved": 6,
-    "lost": 2
+    "lost": 3
    }
   }
  },
  "by_solution_kind": {
   "press": {
-   "episodes": 8,
+   "episodes": 9,
    "solved": 6,
-   "solve_rate": 0.75,
-   "clean_solve_rate": 0.625,
-   "avg_penalties": 1.5,
-   "avg_actions": 15.25,
+   "solve_rate": 0.6667,
+   "clean_solve_rate": 0.5556,
+   "avg_penalties": 1.333,
+   "avg_actions": 13.67,
    "first_present_accuracy": 0.3333,
    "statuses": {
     "solved": 6,
-    "lost": 2
+    "lost": 3
    }
   },
   "press_until": {
-   "episodes": 11,
-   "solved": 11,
+   "episodes": 13,
+   "solved": 13,
    "solve_rate": 1.0,
-   "clean_solve_rate": 0.8182,
-   "avg_penalties": 0.182,
-   "avg_actions": 7.82,
+   "clean_solve_rate": 0.8462,
+   "avg_penalties": 0.154,
+   "avg_actions": 7.31,
    "first_present_accuracy": 0.0,
    "statuses": {
-    "solved": 11
+    "solved": 13
    }
   },
   "present": {
@@ -147,34 +147,34 @@
  },
  "by_task_type": {
   "text-mode task": {
-   "episodes": 34,
-   "solved": 28,
-   "solve_rate": 0.8235,
-   "clean_solve_rate": 0.5588,
-   "avg_penalties": 1.235,
-   "avg_actions": 16.56,
+   "episodes": 37,
+   "solved": 30,
+   "solve_rate": 0.8108,
+   "clean_solve_rate": 0.5676,
+   "avg_penalties": 1.135,
+   "avg_actions": 15.49,
    "first_present_accuracy": 0.35,
    "statuses": {
-    "solved": 28,
+    "solved": 30,
     "out_of_actions": 1,
-    "lost": 5
+    "lost": 6
    }
   }
  },
  "usage": {
-  "prompt_tokens": 7638973,
-  "completion_tokens": 1064298,
-  "total_tokens": 8703271,
+  "prompt_tokens": 7740812,
+  "completion_tokens": 1102399,
+  "total_tokens": 8843211,
   "cost": 0,
-  "is_byok": 362
+  "is_byok": 373
  },
  "progress": {
   "tasks": 120,
-  "finished": 34,
-  "cut_off": 1,
-  "not_started": 85
+  "finished": 37,
+  "cut_off": 5,
+  "not_started": 78
  },
  "env_versions": {
-  "2": 34
+  "2": 37
  }
 }
