@@ -42,8 +42,7 @@ SHORT = {
     "minimax/minimax-m3.1-flash": "MiniMax M3.1 Flash",
     "anthropic/claude-fable-5.2": "Claude Fable 5.2",
 }
-CLAUDE, OTHER = "#d4a373", "#d9541e"  # beige / deep orange: all-pairs normal-vision ΔE 17.3, CVD 13.4 (beige is
-# below the chroma floor by nature; every dot is direct-labeled, so identity never rests on color alone)
+CLAUDE, OTHER = "#257de0", "#d9541e"  # blue / deep orange: all-pairs normal-vision ΔE 33.4, CVD 27.2, both >= 3:1
 
 # label position per (model, variant): (dx px, dy px, horizontal alignment); default: right of the dot
 PLACE = {
