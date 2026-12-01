@@ -151,12 +151,12 @@ def legend(fig, pts, x, y):
                fontsize=10.5, labelcolor=INK2, handletextpad=0.4, columnspacing=2.2)
 
 
-def chart(variant, runs, out, clean=False):
+def chart(variant, runs, out, clean=False, ylim=None):
     pts = points(runs, variant, clean)
     W, H = 1400, 820
     fig = plt.figure(figsize=(W / 100, H / 100), dpi=100, facecolor=SURF)
     ax = fig.add_axes([0.075, 0.13, 0.88, 0.61], facecolor=SURF)
-    lo, hi = (10, 80) if clean else (40, 100)
+    lo, hi = ylim or ((10, 80) if clean else (40, 100))
     draw(ax, pts, variant, clean, lo, hi)
 
     title, sub = TITLES[variant]

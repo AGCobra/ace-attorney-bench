@@ -36,7 +36,7 @@ PLACE = {
 }
 
 
-def main(variant="main"):
+def main(variant="main", out=None):
     runs = load()
     pts = [(m, PARAMS[m], rate(r)) for (m, v, mode), r in runs.items()
            if mode == "text" and v == variant and m in PARAMS]
@@ -74,7 +74,7 @@ def main(variant="main"):
              "character, place and item renamed and reworded.", fontsize=10.5, color=INK2, va="top")
     fig.text(0.04, 1 - 106 / H, "Max 5 penalties, 40 actions per cross-examination; default reasoning effort. "
              "Parameter counts as stated on each model's Hugging Face card.", fontsize=10.5, color=INK2, va="top")
-    out = Path(__file__).with_name(f"params_{variant}.png")
+    out = out or Path(__file__).with_name(f"params_{variant}.png")
     fig.savefig(out, dpi=200, facecolor=SURF)
     print(f"wrote {out.relative_to(Path(__file__).resolve().parent.parent)}")
 
