@@ -42,7 +42,8 @@ SHORT = {
     "minimax/minimax-m3.1-flash": "MiniMax M3.1 Flash",
     "anthropic/claude-fable-5.2": "Claude Fable 5.2",
 }
-CLAUDE, OTHER = "#257de0", "#f47230"  # categorical slots 1-2 (validated, all pairs)
+CLAUDE, OTHER = "#d4a373", "#d9541e"  # beige / deep orange: all-pairs normal-vision ΔE 17.3, CVD 13.4 (beige is
+# below the chroma floor by nature; every dot is direct-labeled, so identity never rests on color alone)
 
 # label position per (model, variant): (dx px, dy px, horizontal alignment); default: right of the dot
 PLACE = {
@@ -105,8 +106,8 @@ def chart(variant, runs, out):
              fontsize=10.5, color=INK2, va="top")
     fig.text(0.04, 1 - 106 / H, "Max 5 penalties, 40 actions per cross-examination; Claude models at high reasoning "
              "effort, others at their default.", fontsize=10.5, color=INK2, va="top")
-    handles = [Line2D([], [], ls="", marker="o", ms=10, mfc=CLAUDE, mec=SURF, mew=1.5, label="Claude (Anthropic)"),
-               Line2D([], [], ls="", marker="o", ms=10, mfc=OTHER, mec=SURF, mew=1.5, label="Other labs")]
+    handles = [Line2D([], [], ls="", marker="o", ms=10, mfc=CLAUDE, mec=SURF, mew=1.5, label="Claude"),
+               Line2D([], [], ls="", marker="o", ms=10, mfc=OTHER, mec=SURF, mew=1.5, label="Open weight")]
     if any(r["finished"] < r["total"] - 1 for _, _, _, r in pts):
         handles.append(Line2D([], [], ls="", marker="o", ms=9, mfc=SURF, mec=MUTED, mew=2,
                               label="Run stopped early (rate over the tasks it finished)"))
