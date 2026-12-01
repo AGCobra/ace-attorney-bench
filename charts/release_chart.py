@@ -3,6 +3,7 @@
     python3 charts/release_chart.py          # writes charts/release_main.png
     python3 charts/release_chart.py og main  # either or both variants
     python3 charts/release_chart.py --clean og main   # solved with 0 penalties: charts/release_clean_<variant>.png
+    python3 charts/release_chart.py --pair            # both side by side, same y scale: charts/release_pair_main.png
 
 Scores are read from results/ (same loader as all_results.py). Release date = the day OpenRouter first
 listed the model (its models API `created` field, read 2026-12-01).
@@ -84,17 +85,15 @@ TITLES = {
 }
 
 
-def chart(variant, runs, out, clean=False):
+def points(runs, variant, clean):
     value_of = (lambda r: 100 * r["clean"] / r["finished"]) if clean else rate
-    pts = []
-    for (model, v, mode), r in runs.items():
-        if mode == "text" and v == variant and model in RELEASED:
-            pts.append((model, RELEASED[model], value_of(r), r))
-    W, H = 1400, 820
-    fig = plt.figure(figsize=(W / 100, H / 100), dpi=100, facecolor=SURF)
-    ax = fig.add_axes([0.075, 0.13, 0.88, 0.61], facecolor=SURF)
+    return [(model, RELEASED[model], value_of(r), r) for (model, v, mode), r in runs.items()
+            if mode == "text" and v == variant and model in RELEASED]
+
+
+def draw(ax, pts, variant, clean, lo, hi, ylabel=True):
+    """Dots, labels and the Anthropic frontier on one axes."""
     ax.set_xlim(date(2025, 8, 1), date(2026, 12, 31))
-    lo, hi = (10, 80) if clean else (40, 100)
     ax.set_ylim(lo, hi)
     for s in ax.spines.values():
         s.set_visible(False)
@@ -105,7 +104,9 @@ def chart(variant, runs, out, clean=False):
     ax.tick_params(length=0, colors=MUTED, labelsize=10, pad=6)
     ax.grid(True, color=GRID, lw=0.8, zorder=0)
     ax.set_axisbelow(True)
-    ax.set_ylabel("Solved with 0 penalties" if clean else "Cross-examinations solved", color=INK2, fontsize=10.5, labelpad=10)
+    if ylabel:
+        ax.set_ylabel("Solved with 0 penalties" if clean else "Cross-examinations solved", color=INK2, fontsize=10.5,
+                      labelpad=10)
     ax.set_xlabel("Model release date", color=INK2, fontsize=10.5, labelpad=8)
 
     # Anthropic frontier: the best Claude model available at each release date (each new high score)
@@ -138,6 +139,26 @@ def chart(variant, runs, out, clean=False):
         ax.annotate(f"{name}  {value}", (d, y), xytext=(dx, dy), textcoords="offset points",
                     ha=ha, va="center", fontsize=11, color=INK, zorder=5)
 
+
+def legend(fig, pts, x, y):
+    handles = [Line2D([], [], ls="", marker="o", ms=10, mfc=CLAUDE, mec=SURF, mew=1.5, label="Claude"),
+               Line2D([], [], ls="", marker="o", ms=10, mfc=OTHER, mec=SURF, mew=1.5, label="Open weight"),
+               Line2D([], [], color=CLAUDE, lw=2, label="Anthropic frontier")]
+    if any(r["finished"] < r["total"] - 1 for _, _, _, r in pts):
+        handles.append(Line2D([], [], ls="", marker="o", ms=9, mfc=SURF, mec=MUTED, mew=2,
+                              label="Run stopped early (rate over the tasks it finished)"))
+    fig.legend(handles=handles, loc="upper left", bbox_to_anchor=(x, y), ncol=len(handles), frameon=False,
+               fontsize=10.5, labelcolor=INK2, handletextpad=0.4, columnspacing=2.2)
+
+
+def chart(variant, runs, out, clean=False):
+    pts = points(runs, variant, clean)
+    W, H = 1400, 820
+    fig = plt.figure(figsize=(W / 100, H / 100), dpi=100, facecolor=SURF)
+    ax = fig.add_axes([0.075, 0.13, 0.88, 0.61], facecolor=SURF)
+    lo, hi = (10, 80) if clean else (40, 100)
+    draw(ax, pts, variant, clean, lo, hi)
+
     title, sub = TITLES[variant]
     fig.text(0.04, 1 - 40 / H, "Ace Attorney Bench", fontsize=17, color=INK,
              fontweight="bold", va="top")
@@ -152,14 +173,38 @@ def chart(variant, runs, out, clean=False):
                  "others at their default.")
     fig.text(0.04, 1 - 82 / H, line1, fontsize=10.5, color=INK2, va="top")
     fig.text(0.04, 1 - 106 / H, line2, fontsize=10.5, color=INK2, va="top")
-    handles = [Line2D([], [], ls="", marker="o", ms=10, mfc=CLAUDE, mec=SURF, mew=1.5, label="Claude"),
-               Line2D([], [], ls="", marker="o", ms=10, mfc=OTHER, mec=SURF, mew=1.5, label="Open weight"),
-               Line2D([], [], color=CLAUDE, lw=2, label="Anthropic frontier")]
-    if any(r["finished"] < r["total"] - 1 for _, _, _, r in pts):
-        handles.append(Line2D([], [], ls="", marker="o", ms=9, mfc=SURF, mec=MUTED, mew=2,
-                              label="Run stopped early (rate over the tasks it finished)"))
-    fig.legend(handles=handles, loc="upper left", bbox_to_anchor=(0.075, 1 - 132 / H), ncol=len(handles), frameon=False,
-               fontsize=10.5, labelcolor=INK2, handletextpad=0.4, columnspacing=2.2)
+    legend(fig, pts, 0.075, 1 - 132 / H)
+    fig.savefig(out, dpi=200, facecolor=SURF)
+    print(f"wrote {out.relative_to(Path(__file__).resolve().parent.parent)}")
+
+
+def pair(variant, runs, out, lo=20, hi=100):
+    """Penalties allowed and 0 penalties side by side, on the same y scale."""
+    W, H = 2700, 900
+    fig = plt.figure(figsize=(W / 100, H / 100), dpi=100, facecolor=SURF)
+    panels = [(False, "Penalties allowed", "every win counts, even after wrong presentations"),
+              (True, "0 penalties", "only wins without a single wrong presentation")]
+    left, width, gap, bottom, height = 0.045, 0.43, 0.07, 0.11, 0.6
+    allpts = []
+    for i, (clean, head, note) in enumerate(panels):
+        x0 = left + i * (width + gap)
+        ax = fig.add_axes([x0, bottom, width, height], facecolor=SURF)
+        pts = points(runs, variant, clean)
+        allpts += pts
+        draw(ax, pts, variant, clean, lo, hi, ylabel=False)
+        if i == 0:
+            ax.set_ylabel("Cross-examinations solved", color=INK2, fontsize=10.5, labelpad=10)
+        top = bottom + height
+        t = fig.text(x0, top + 22 / H, head, fontsize=13, color=INK, fontweight="semibold", va="bottom")
+        right = t.get_window_extent(renderer=fig.canvas.get_renderer()).x1  # measured, so the note never overlaps
+        fig.text((right + 12) / fig.bbox.width, top + 23 / H, note, fontsize=10.5, color=MUTED, va="bottom")
+    title, sub = TITLES[variant]
+    fig.text(0.025, 1 - 40 / H, "Ace Attorney Bench", fontsize=17, color=INK, fontweight="bold", va="top")
+    fig.text(0.025, 1 - 82 / H, f"{CLEAN_NAMES[variant]}: share of the 120 text-mode cross-examinations solved; "
+             f"{sub}.", fontsize=10.5, color=INK2, va="top")
+    fig.text(0.025, 1 - 106 / H, "Max 5 penalties, 40 actions per cross-examination; Claude models at high reasoning "
+             "effort, others at their default.", fontsize=10.5, color=INK2, va="top")
+    legend(fig, allpts, left, 1 - 130 / H)
     fig.savefig(out, dpi=200, facecolor=SURF)
     print(f"wrote {out.relative_to(Path(__file__).resolve().parent.parent)}")
 
@@ -169,4 +214,7 @@ if __name__ == "__main__":
     here = Path(__file__).resolve().parent
     clean = "--clean" in sys.argv
     for v in [a for a in sys.argv[1:] if not a.startswith("--")] or ["main"]:
-        chart(v, runs, here / (f"release_clean_{v}.png" if clean else f"release_{v}.png"), clean=clean)
+        if "--pair" in sys.argv:
+            pair(v, runs, here / f"release_pair_{v}.png")
+        else:
+            chart(v, runs, here / (f"release_clean_{v}.png" if clean else f"release_{v}.png"), clean=clean)
