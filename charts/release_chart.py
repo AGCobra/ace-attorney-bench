@@ -1,6 +1,7 @@
 """Solve rate against model release date, one chart per variant (text mode, 120 cross-examinations).
 
-    python3 charts/release_chart.py          # writes charts/release_og.png and charts/release_main.png
+    python3 charts/release_chart.py          # writes charts/release_main.png
+    python3 charts/release_chart.py og main  # either or both variants
 
 Scores are read from results/ (same loader as all_results.py). Release date = the day OpenRouter first
 listed the model (its models API `created` field, read 2026-12-01).
@@ -123,7 +124,7 @@ def chart(variant, runs, out):
                     ha=ha, va="center", fontsize=11, color=INK, zorder=5)
 
     title, sub = TITLES[variant]
-    fig.text(0.04, 1 - 40 / H, f"Ace Attorney Bench, {title}: score by release date", fontsize=17, color=INK,
+    fig.text(0.04, 1 - 40 / H, "Ace Attorney Bench", fontsize=17, color=INK,
              fontweight="bold", va="top")
     fig.text(0.04, 1 - 82 / H, f"Share of the 120 text-mode cross-examinations solved; {sub}.",
              fontsize=10.5, color=INK2, va="top")
@@ -144,5 +145,5 @@ def chart(variant, runs, out):
 if __name__ == "__main__":
     runs = load()
     here = Path(__file__).resolve().parent
-    for v in ("og", "main"):
+    for v in sys.argv[1:] or ["main"]:
         chart(v, runs, here / f"release_{v}.png")
