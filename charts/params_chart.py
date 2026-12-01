@@ -27,9 +27,12 @@ PARAMS = {
 }
 SUB = {}  # second label line, where the plain "total · active" needs more detail
 COLOR = "#d9541e"  # the open-weight orange of release_chart.py
-PLACE = {  # label side per model: (dx px, horizontal alignment)
-    "minimax/minimax-m3.1-flash": (-12, "right"),
-    "deepseek/deepseek-v4.1-flash-1017": (-12, "right"),
+# label block per model: (dx, dy of the block's middle, in points; horizontal alignment). Labels in the 400-750B
+# cluster fan out in the dots' own left-to-right order (left / above / right), so no label reaches past a
+# neighbour and suggests a different parameter count.
+PLACE = {
+    "minimax/minimax-m3.1-flash": (-12, -1, "right"),
+    "nvidia/nemotron-3-ultra-550b-a55b:free": (0, 24, "center"),
 }
 
 
@@ -59,10 +62,11 @@ def main(variant="main"):
 
     for m, (name, total, active), y in pts:
         ax.scatter([total], [y], s=150, color=COLOR, edgecolors=SURF, linewidths=2, zorder=4)
-        dx, ha = PLACE.get(m, (12, "left"))
-        ax.annotate(f"{name}  {y:.0f}%", (total, y), xytext=(dx, 6), textcoords="offset points",
+        dx, dy, ha = PLACE.get(m, (12, -1, "left"))
+        ax.annotate(f"{name}  {y:.0f}%", (total, y), xytext=(dx, dy + 7), textcoords="offset points",
                     ha=ha, va="center", fontsize=11, color=INK, zorder=5)
-        ax.annotate(SUB.get(m, f"{total}B total · {active}B active"), (total, y), xytext=(dx, -8), textcoords="offset points",
+        ax.annotate(SUB.get(m, f"{total}B total · {active}B active"), (total, y), xytext=(dx, dy - 7),
+                    textcoords="offset points",
                     ha=ha, va="center", fontsize=9, color=MUTED, zorder=5)
 
     fig.text(0.04, 1 - 40 / H, "Ace Attorney Bench", fontsize=17, color=INK, fontweight="bold", va="top")
