@@ -1,0 +1,77 @@
+"""Open-weight models: main-version solve rate against parameter count (text mode, 120 cross-examinations).
+
+    python3 charts/params_chart.py           # writes charts/params_main.png
+
+Scores are read from results/ (same loader as all_results.py). Parameter counts are the ones each model's
+Hugging Face card states (read 2026-12-01).
+"""
+import sys
+from pathlib import Path
+
+import matplotlib
+matplotlib.use("Agg")
+import matplotlib.pyplot as plt  # noqa: E402
+from matplotlib.ticker import FixedLocator, NullLocator  # noqa: E402
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from all_results import load, rate, SURF, INK, INK2, MUTED, GRID  # noqa: E402
+
+# total / active parameters, in billions, as stated on the Hugging Face model cards
+PARAMS = {
+    "nvidia/nemotron-3.5-lightning:free": ("Nemotron 3.5 Lightning", 30, 3),     # 30B total / 3B active
+    "minimax/minimax-m3.1-flash": ("MiniMax M3.1 Flash", 428, 23),               # ~428B total; 23B activated
+    "nvidia/nemotron-3-ultra-550b-a55b:free": ("Nemotron 3 Ultra", 550, 55),     # 550B total / 55B active
+    # DeepSeek-V4.1-Flash card (the -1017 card is a minor update of it): 552B backbone parameters, 16B active
+    # in decode (8B in prefill); its 196B Engram conditional memory is counted separately and left out here
+    "deepseek/deepseek-v4.1-flash-1017": ("DeepSeek V4.1 Flash", 552, 16),
+}
+COLOR = "#d9541e"  # the open-weight orange of release_chart.py
+PLACE = {  # label side per model: (dx px, horizontal alignment)
+    "minimax/minimax-m3.1-flash": (-12, "right"),
+}
+
+
+def main(variant="main"):
+    runs = load()
+    pts = [(m, PARAMS[m], rate(r)) for (m, v, mode), r in runs.items()
+           if mode == "text" and v == variant and m in PARAMS]
+    W, H = 1400, 820
+    fig = plt.figure(figsize=(W / 100, H / 100), dpi=100, facecolor=SURF)
+    ax = fig.add_axes([0.075, 0.13, 0.88, 0.66], facecolor=SURF)
+    ax.set_xscale("log")
+    ax.set_xlim(15, 2000)
+    ax.set_ylim(40, 80)
+    for s in ax.spines.values():
+        s.set_visible(False)
+    ticks = [20, 50, 100, 200, 500, 1000]
+    ax.xaxis.set_major_locator(FixedLocator(ticks))
+    ax.xaxis.set_minor_locator(NullLocator())
+    ax.set_xticklabels([f"{t // 1000}T" if t >= 1000 else f"{t}B" for t in ticks])
+    ax.set_yticks(range(40, 81, 10))
+    ax.set_yticklabels([f"{y}%" for y in range(40, 81, 10)])
+    ax.tick_params(length=0, colors=MUTED, labelsize=10, pad=6)
+    ax.grid(True, color=GRID, lw=0.8, zorder=0)
+    ax.set_axisbelow(True)
+    ax.set_ylabel("Cross-examinations solved", color=INK2, fontsize=10.5, labelpad=10)
+    ax.set_xlabel("Total parameters (log scale)", color=INK2, fontsize=10.5, labelpad=8)
+
+    for m, (name, total, active), y in pts:
+        ax.scatter([total], [y], s=150, color=COLOR, edgecolors=SURF, linewidths=2, zorder=4)
+        dx, ha = PLACE.get(m, (12, "left"))
+        ax.annotate(f"{name}  {y:.0f}%", (total, y), xytext=(dx, 6), textcoords="offset points",
+                    ha=ha, va="center", fontsize=11, color=INK, zorder=5)
+        ax.annotate(f"{total}B total · {active}B active", (total, y), xytext=(dx, -8), textcoords="offset points",
+                    ha=ha, va="center", fontsize=9, color=MUTED, zorder=5)
+
+    fig.text(0.04, 1 - 40 / H, "Ace Attorney Bench", fontsize=17, color=INK, fontweight="bold", va="top")
+    fig.text(0.04, 1 - 82 / H, "Open-weight models: share of the 120 text-mode cross-examinations solved; every "
+             "character, place and item renamed and reworded.", fontsize=10.5, color=INK2, va="top")
+    fig.text(0.04, 1 - 106 / H, "Max 5 penalties, 40 actions per cross-examination; default reasoning effort. "
+             "Parameter counts as stated on each model's Hugging Face card.", fontsize=10.5, color=INK2, va="top")
+    out = Path(__file__).with_name(f"params_{variant}.png")
+    fig.savefig(out, dpi=200, facecolor=SURF)
+    print(f"wrote {out.relative_to(Path(__file__).resolve().parent.parent)}")
+
+
+if __name__ == "__main__":
+    main(*(sys.argv[1:2] or ["main"]))
