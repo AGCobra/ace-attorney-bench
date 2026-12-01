@@ -23,7 +23,6 @@ RELEASED = {  # OpenRouter `created`, UTC date
     "anthropic/claude-opus-4.5": date(2025, 11, 24),
     "nvidia/nemotron-3-ultra-550b-a55b:free": date(2026, 6, 4),
     "nvidia/nemotron-3.5-lightning:free": date(2026, 8, 11),
-    "z-ai/glm-5.3": date(2026, 8, 18),
     "anthropic/claude-opus-5.5": date(2026, 9, 22),
     "anthropic/claude-sonnet-5.5": date(2026, 9, 28),
     "anthropic/claude-haiku-5.5": date(2026, 10, 7),
@@ -36,7 +35,6 @@ SHORT = {
     "anthropic/claude-opus-4.5": "Claude Opus 4.5",
     "nvidia/nemotron-3-ultra-550b-a55b:free": "Nemotron 3 Ultra",
     "nvidia/nemotron-3.5-lightning:free": "Nemotron 3.5 Lightning",
-    "z-ai/glm-5.3": "GLM 5.3",
     "anthropic/claude-opus-5.5": "Claude Opus 5.5",
     "anthropic/claude-sonnet-5.5": "Claude Sonnet 5.5",
     "anthropic/claude-haiku-5.5": "Claude Haiku 5.5",
@@ -60,8 +58,6 @@ PLACE = {
     ("minimax/minimax-m3.1-flash", "main"): (12, -6, "left"),
     ("anthropic/claude-fable-5.2", "og"): (0, 15, "center"),
     ("anthropic/claude-fable-5.2", "main"): (0, 15, "center"),
-    ("z-ai/glm-5.3", "og"): (-12, 0, "right"),
-    ("z-ai/glm-5.3", "main"): (-12, 0, "right"),
 }
 TITLES = {
     "og": ("OG version", "the original game text"),
@@ -110,10 +106,11 @@ def chart(variant, runs, out):
     fig.text(0.04, 1 - 106 / H, "Max 5 penalties, 40 actions per cross-examination; Claude models at high reasoning "
              "effort, others at their default.", fontsize=10.5, color=INK2, va="top")
     handles = [Line2D([], [], ls="", marker="o", ms=10, mfc=CLAUDE, mec=SURF, mew=1.5, label="Claude (Anthropic)"),
-               Line2D([], [], ls="", marker="o", ms=10, mfc=OTHER, mec=SURF, mew=1.5, label="Other labs"),
-               Line2D([], [], ls="", marker="o", ms=9, mfc=SURF, mec=MUTED, mew=2,
-                      label="Run stopped early (rate over the tasks it finished)")]
-    fig.legend(handles=handles, loc="upper left", bbox_to_anchor=(0.075, 1 - 132 / H), ncol=3, frameon=False,
+               Line2D([], [], ls="", marker="o", ms=10, mfc=OTHER, mec=SURF, mew=1.5, label="Other labs")]
+    if any(r["finished"] < r["total"] - 1 for _, _, _, r in pts):
+        handles.append(Line2D([], [], ls="", marker="o", ms=9, mfc=SURF, mec=MUTED, mew=2,
+                              label="Run stopped early (rate over the tasks it finished)"))
+    fig.legend(handles=handles, loc="upper left", bbox_to_anchor=(0.075, 1 - 132 / H), ncol=len(handles), frameon=False,
                fontsize=10.5, labelcolor=INK2, handletextpad=0.4, columnspacing=2.2)
     fig.savefig(out, dpi=200, facecolor=SURF)
     print(f"wrote {out.relative_to(Path(__file__).resolve().parent.parent)}")
