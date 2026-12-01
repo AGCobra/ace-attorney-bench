@@ -45,6 +45,7 @@ def load():
         total = len(set(c.get("task_ids", [])) - set(c.get("skipped", [])))
         key = (c["model"], c.get("variant") or "og", c["mode"])  # runs from before the variants count as OG
         run = {"finished": len(eps), "total": total, "solved": sum(e["result"]["solved"] for e in eps),
+               "clean": sum(1 for e in eps if e["result"]["solved"] and e["result"]["penalties"] == 0),
                "effort": c.get("reasoning_effort")}
         if key not in runs or run["finished"] > runs[key]["finished"]:
             runs[key] = run

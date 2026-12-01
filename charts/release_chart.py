@@ -2,6 +2,7 @@
 
     python3 charts/release_chart.py          # writes charts/release_main.png
     python3 charts/release_chart.py og main  # either or both variants
+    python3 charts/release_chart.py --clean og main   # solved with 0 penalties: charts/release_clean_<variant>.png
 
 Scores are read from results/ (same loader as all_results.py). Release date = the day OpenRouter first
 listed the model (its models API `created` field, read 2026-12-01).
@@ -65,32 +66,46 @@ PLACE = {
     ("anthropic/claude-fable-5.2", "og"): (0, 15, "center"),
     ("anthropic/claude-fable-5.2", "main"): (0, 15, "center"),
 }
+# label positions for the 0-penalty charts (the dots sit elsewhere); default: right of the dot
+PLACE_CLEAN = {
+    ("anthropic/claude-sonnet-4.5", "og"): (0, 15, "center"),
+    ("anthropic/claude-sonnet-4.5", "main"): (12, -12, "left"),
+    ("anthropic/claude-opus-4.5", "main"): (-12, 0, "right"),
+    ("anthropic/claude-sonnet-5.5", "og"): (-12, 10, "right"),
+    ("anthropic/claude-opus-5.5", "main"): (-12, 10, "right"),
+    ("nvidia/nemotron-3-ultra-550b-a55b:free", "main"): (12, -12, "left"),
+    ("anthropic/claude-fable-5.2", "og"): (0, 15, "center"),
+    ("anthropic/claude-fable-5.2", "main"): (0, 15, "center"),
+}
+CLEAN_NAMES = {"og": "OG version", "main": "Reworded version"}
 TITLES = {
     "og": ("OG version", "the original game text"),
     "main": ("Main version", "every character, place and item renamed and reworded; same testimonies and contradictions"),
 }
 
 
-def chart(variant, runs, out):
+def chart(variant, runs, out, clean=False):
+    value_of = (lambda r: 100 * r["clean"] / r["finished"]) if clean else rate
     pts = []
     for (model, v, mode), r in runs.items():
         if mode == "text" and v == variant and model in RELEASED:
-            pts.append((model, RELEASED[model], rate(r), r))
+            pts.append((model, RELEASED[model], value_of(r), r))
     W, H = 1400, 820
     fig = plt.figure(figsize=(W / 100, H / 100), dpi=100, facecolor=SURF)
     ax = fig.add_axes([0.075, 0.13, 0.88, 0.61], facecolor=SURF)
     ax.set_xlim(date(2025, 8, 1), date(2026, 12, 31))
-    ax.set_ylim(40, 100)
+    lo, hi = (10, 80) if clean else (40, 100)
+    ax.set_ylim(lo, hi)
     for s in ax.spines.values():
         s.set_visible(False)
-    ax.set_yticks(range(40, 101, 10))
-    ax.set_yticklabels([f"{y}%" for y in range(40, 101, 10)])
+    ax.set_yticks(range(lo, hi + 1, 10))
+    ax.set_yticklabels([f"{y}%" for y in range(lo, hi + 1, 10)])
     ax.xaxis.set_major_locator(mdates.MonthLocator(bymonth=(1, 4, 7, 10)))
     ax.xaxis.set_major_formatter(mdates.DateFormatter("%b %Y"))
     ax.tick_params(length=0, colors=MUTED, labelsize=10, pad=6)
     ax.grid(True, color=GRID, lw=0.8, zorder=0)
     ax.set_axisbelow(True)
-    ax.set_ylabel("Cross-examinations solved", color=INK2, fontsize=10.5, labelpad=10)
+    ax.set_ylabel("Solved with 0 penalties" if clean else "Cross-examinations solved", color=INK2, fontsize=10.5, labelpad=10)
     ax.set_xlabel("Model release date", color=INK2, fontsize=10.5, labelpad=8)
 
     # Anthropic frontier: the best Claude model available at each release date (each new high score)
@@ -117,7 +132,7 @@ def chart(variant, runs, out):
         partial = r["finished"] < r["total"] - 1  # one task left unscored still counts as a full run
         ax.scatter([d], [y], s=150, color=SURF if partial else color, edgecolors=color if partial else SURF,
                    linewidths=2.4 if partial else 2, zorder=4)
-        dx, dy, ha = PLACE.get((model, variant), (12, 0, "left"))
+        dx, dy, ha = (PLACE_CLEAN if clean else PLACE).get((model, variant), (12, 0, "left"))
         name = SHORT[model]
         value = f"{y:.0f}%" + (f"  (stopped at {r['finished']}/{r['total']})" if partial else "")
         ax.annotate(f"{name}  {value}", (d, y), xytext=(dx, dy), textcoords="offset points",
@@ -126,10 +141,17 @@ def chart(variant, runs, out):
     title, sub = TITLES[variant]
     fig.text(0.04, 1 - 40 / H, "Ace Attorney Bench", fontsize=17, color=INK,
              fontweight="bold", va="top")
-    fig.text(0.04, 1 - 82 / H, f"Share of the 120 text-mode cross-examinations solved; {sub}.",
-             fontsize=10.5, color=INK2, va="top")
-    fig.text(0.04, 1 - 106 / H, "Max 5 penalties, 40 actions per cross-examination; Claude models at high reasoning "
-             "effort, others at their default.", fontsize=10.5, color=INK2, va="top")
+    if clean:
+        line1 = (f"{CLEAN_NAMES[variant]}: share of the 120 text-mode cross-examinations solved with 0 penalties, "
+                 "i.e. without a single wrong presentation.")
+        line2 = (f"{sub[0].upper() + sub[1:]}. Max 5 penalties, 40 actions; Claude models at high reasoning effort, "
+                 "others at their default.")
+    else:
+        line1 = f"Share of the 120 text-mode cross-examinations solved; {sub}."
+        line2 = ("Max 5 penalties, 40 actions per cross-examination; Claude models at high reasoning effort, "
+                 "others at their default.")
+    fig.text(0.04, 1 - 82 / H, line1, fontsize=10.5, color=INK2, va="top")
+    fig.text(0.04, 1 - 106 / H, line2, fontsize=10.5, color=INK2, va="top")
     handles = [Line2D([], [], ls="", marker="o", ms=10, mfc=CLAUDE, mec=SURF, mew=1.5, label="Claude"),
                Line2D([], [], ls="", marker="o", ms=10, mfc=OTHER, mec=SURF, mew=1.5, label="Open weight"),
                Line2D([], [], color=CLAUDE, lw=2, label="Anthropic frontier")]
@@ -145,5 +167,6 @@ def chart(variant, runs, out):
 if __name__ == "__main__":
     runs = load()
     here = Path(__file__).resolve().parent
-    for v in sys.argv[1:] or ["main"]:
-        chart(v, runs, here / f"release_{v}.png")
+    clean = "--clean" in sys.argv
+    for v in [a for a in sys.argv[1:] if not a.startswith("--")] or ["main"]:
+        chart(v, runs, here / (f"release_clean_{v}.png" if clean else f"release_{v}.png"), clean=clean)
