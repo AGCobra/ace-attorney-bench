@@ -34,35 +34,42 @@ PLACE = {
     "minimax/minimax-m3.1-flash": (-12, -1, "right"),
     "nvidia/nemotron-3-ultra-550b-a55b:free": (0, 24, "center"),
 }
+# 0-penalty chart: MiniMax drops well below Nemotron 3 Ultra, so Nemotron's label can sit on its left
+PLACE_CLEAN = {
+    "minimax/minimax-m3.1-flash": (-12, -1, "right"),
+    "nvidia/nemotron-3-ultra-550b-a55b:free": (-12, -1, "right"),
+}
 
 
-def main(variant="main", out=None):
+def main(variant="main", out=None, clean=False):
     runs = load()
-    pts = [(m, PARAMS[m], rate(r)) for (m, v, mode), r in runs.items()
+    value_of = (lambda r: 100 * r["clean"] / r["finished"]) if clean else rate
+    pts = [(m, PARAMS[m], value_of(r)) for (m, v, mode), r in runs.items()
            if mode == "text" and v == variant and m in PARAMS]
+    lo, hi = (20, 80) if clean else (40, 80)
     W, H = 1400, 820
     fig = plt.figure(figsize=(W / 100, H / 100), dpi=100, facecolor=SURF)
     ax = fig.add_axes([0.075, 0.13, 0.88, 0.66], facecolor=SURF)
     ax.set_xscale("log")
     ax.set_xlim(15, 2000)
-    ax.set_ylim(40, 80)
+    ax.set_ylim(lo, hi)
     for s in ax.spines.values():
         s.set_visible(False)
     ticks = [20, 50, 100, 200, 500, 1000]
     ax.xaxis.set_major_locator(FixedLocator(ticks))
     ax.xaxis.set_minor_locator(NullLocator())
     ax.set_xticklabels([f"{t // 1000}T" if t >= 1000 else f"{t}B" for t in ticks])
-    ax.set_yticks(range(40, 81, 10))
-    ax.set_yticklabels([f"{y}%" for y in range(40, 81, 10)])
+    ax.set_yticks(range(lo, hi + 1, 10))
+    ax.set_yticklabels([f"{y}%" for y in range(lo, hi + 1, 10)])
     ax.tick_params(length=0, colors=MUTED, labelsize=10, pad=6)
     ax.grid(True, color=GRID, lw=0.8, zorder=0)
     ax.set_axisbelow(True)
-    ax.set_ylabel("Cross-examinations solved", color=INK2, fontsize=10.5, labelpad=10)
+    ax.set_ylabel("Solved with 0 penalties" if clean else "Cross-examinations solved", color=INK2, fontsize=10.5, labelpad=10)
     ax.set_xlabel("Total parameters (log scale)", color=INK2, fontsize=10.5, labelpad=8)
 
     for m, (name, total, active), y in pts:
         ax.scatter([total], [y], s=150, color=COLOR, edgecolors=SURF, linewidths=2, zorder=4)
-        dx, dy, ha = PLACE.get(m, (12, -1, "left"))
+        dx, dy, ha = (PLACE_CLEAN if clean else PLACE).get(m, (12, -1, "left"))
         ax.annotate(f"{name}  {y:.0f}%", (total, y), xytext=(dx, dy + 7), textcoords="offset points",
                     ha=ha, va="center", fontsize=11, color=INK, zorder=5)
         ax.annotate(SUB.get(m, f"{total}B total · {active}B active"), (total, y), xytext=(dx, dy - 7),
@@ -70,14 +77,18 @@ def main(variant="main", out=None):
                     ha=ha, va="center", fontsize=9, color=MUTED, zorder=5)
 
     fig.text(0.04, 1 - 40 / H, "Ace Attorney Bench", fontsize=17, color=INK, fontweight="bold", va="top")
-    fig.text(0.04, 1 - 82 / H, "Open-weight models: share of the 120 text-mode cross-examinations solved; every "
-             "character, place and item renamed and reworded.", fontsize=10.5, color=INK2, va="top")
+    line1 = ("Open-weight models: share of the 120 text-mode cross-examinations solved with 0 penalties (no wrong "
+             "presentation); every character, place and item renamed and reworded." if clean else
+             "Open-weight models: share of the 120 text-mode cross-examinations solved; every character, place and "
+             "item renamed and reworded.")
+    fig.text(0.04, 1 - 82 / H, line1, fontsize=10.5, color=INK2, va="top")
     fig.text(0.04, 1 - 106 / H, "Max 5 penalties, 40 actions per cross-examination; default reasoning effort. "
              "Parameter counts as stated on each model's Hugging Face card.", fontsize=10.5, color=INK2, va="top")
-    out = out or Path(__file__).with_name(f"params_{variant}.png")
+    out = out or Path(__file__).with_name(f"params_{'clean_' if clean else ''}{variant}.png")
     fig.savefig(out, dpi=200, facecolor=SURF)
     print(f"wrote {out.relative_to(Path(__file__).resolve().parent.parent)}")
 
 
 if __name__ == "__main__":
-    main(*(sys.argv[1:2] or ["main"]))
+    args = [a for a in sys.argv[1:] if not a.startswith("--")]
+    main(*(args[:1] or ["main"]), clean="--clean" in sys.argv)

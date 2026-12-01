@@ -20,3 +20,4 @@ if __name__ == "__main__":
     chart("main", runs, OUT / "score_by_release_date.png", ylim=(20, 100))
     chart("main", runs, OUT / "score_by_release_date_0_penalties.png", clean=True, ylim=(20, 100))
     params_chart.main("main", OUT / "open_weight_score_by_parameters.png")
+    params_chart.main("main", OUT / "open_weight_score_by_parameters_0_penalties.png", clean=True)
