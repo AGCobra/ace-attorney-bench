@@ -5,6 +5,7 @@
 Scores are read from results/ (same loader as all_results.py). Release date = the day OpenRouter first
 listed the model (its models API `created` field, read 2026-12-01).
 """
+import math
 import sys
 from datetime import date
 from pathlib import Path
@@ -46,8 +47,12 @@ CLAUDE, OTHER = "#257de0", "#d9541e"  # blue / deep orange: all-pairs normal-vis
 
 # label position per (model, variant): (dx px, dy px, horizontal alignment); default: right of the dot
 PLACE = {
-    ("anthropic/claude-opus-5.5", "og"): (-12, 0, "right"),
-    ("anthropic/claude-opus-5.5", "main"): (-12, 0, "right"),
+    ("anthropic/claude-sonnet-4.5", "og"): (12, -12, "left"),
+    ("anthropic/claude-sonnet-4.5", "main"): (12, -12, "left"),
+    ("anthropic/claude-opus-4.5", "og"): (-12, 0, "right"),
+    ("anthropic/claude-opus-4.5", "main"): (-12, 0, "right"),
+    ("anthropic/claude-opus-5.5", "og"): (-12, 11, "right"),
+    ("anthropic/claude-opus-5.5", "main"): (-12, 11, "right"),
     ("anthropic/claude-sonnet-5.5", "og"): (-12, -14, "right"),
     ("anthropic/claude-sonnet-5.5", "main"): (-12, 0, "right"),
     ("anthropic/claude-haiku-5.5", "og"): (-12, 0, "right"),
@@ -87,6 +92,25 @@ def chart(variant, runs, out):
     ax.set_ylabel("Cross-examinations solved", color=INK2, fontsize=10.5, labelpad=10)
     ax.set_xlabel("Model release date", color=INK2, fontsize=10.5, labelpad=8)
 
+    # Anthropic frontier: the best Claude model available at each release date (each new high score)
+    frontier, best = [], -1
+    for model, d, y, r in sorted((p for p in pts if p[0].startswith("anthropic/")), key=lambda p: p[1]):
+        if y > best:
+            frontier.append((d, y))
+            best = y
+    if len(frontier) > 1:
+        ax.plot([d for d, _ in frontier], [y for _, y in frontier], color=CLAUDE, lw=2, zorder=3,
+                solid_capstyle="round", solid_joinstyle="round")
+        disp = [ax.transData.transform((mdates.date2num(d), y)) for d, y in frontier]
+        k = max(range(len(disp) - 1), key=lambda i: math.dist(disp[i], disp[i + 1]))  # longest segment
+        (x0, y0), (x1, y1) = disp[k], disp[k + 1]
+        angle = math.degrees(math.atan2(y1 - y0, x1 - x0))
+        (d0, v0), (d1, v1) = frontier[k], frontier[k + 1]
+        mid = (mdates.num2date((mdates.date2num(d0) + mdates.date2num(d1)) / 2), (v0 + v1) / 2)
+        ax.annotate("Anthropic frontier", mid, xytext=(-7 * math.sin(math.radians(angle)), 7 * math.cos(math.radians(angle))),
+                    textcoords="offset points", rotation=angle, rotation_mode="anchor", ha="center", va="bottom",
+                    fontsize=11, color=INK2, fontweight="semibold", zorder=5)
+
     for model, d, y, r in pts:
         color = CLAUDE if model.startswith("anthropic/") else OTHER
         partial = r["finished"] < r["total"] - 1  # one task left unscored still counts as a full run
@@ -106,7 +130,8 @@ def chart(variant, runs, out):
     fig.text(0.04, 1 - 106 / H, "Max 5 penalties, 40 actions per cross-examination; Claude models at high reasoning "
              "effort, others at their default.", fontsize=10.5, color=INK2, va="top")
     handles = [Line2D([], [], ls="", marker="o", ms=10, mfc=CLAUDE, mec=SURF, mew=1.5, label="Claude"),
-               Line2D([], [], ls="", marker="o", ms=10, mfc=OTHER, mec=SURF, mew=1.5, label="Open weight")]
+               Line2D([], [], ls="", marker="o", ms=10, mfc=OTHER, mec=SURF, mew=1.5, label="Open weight"),
+               Line2D([], [], color=CLAUDE, lw=2, label="Anthropic frontier")]
     if any(r["finished"] < r["total"] - 1 for _, _, _, r in pts):
         handles.append(Line2D([], [], ls="", marker="o", ms=9, mfc=SURF, mec=MUTED, mew=2,
                               label="Run stopped early (rate over the tasks it finished)"))
