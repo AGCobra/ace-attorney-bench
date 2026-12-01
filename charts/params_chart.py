@@ -21,13 +21,17 @@ PARAMS = {
     "nvidia/nemotron-3.5-lightning:free": ("Nemotron 3.5 Lightning", 30, 3),     # 30B total / 3B active
     "minimax/minimax-m3.1-flash": ("MiniMax M3.1 Flash", 428, 23),               # ~428B total; 23B activated
     "nvidia/nemotron-3-ultra-550b-a55b:free": ("Nemotron 3 Ultra", 550, 55),     # 550B total / 55B active
-    # DeepSeek-V4.1-Flash card (the -1017 card is a minor update of it): 552B backbone parameters, 16B active
-    # in decode (8B in prefill); its 196B Engram conditional memory is counted separately and left out here
-    "deepseek/deepseek-v4.1-flash-1017": ("DeepSeek V4.1 Flash", 552, 16),
+    # DeepSeek-V4.1-Flash card (the -1017 card is a minor update of it): 552B backbone parameters plus 196B
+    # Engram conditional memory (sparsely accessed via token lookup) = 748B; 16B active in decode (8B in prefill)
+    "deepseek/deepseek-v4.1-flash-1017": ("DeepSeek V4.1 Flash", 748, 16),
+}
+SUB = {  # second label line, where the plain "total · active" needs more detail
+    "deepseek/deepseek-v4.1-flash-1017": "748B total (552B backbone + 196B Engram) · 16B active",
 }
 COLOR = "#d9541e"  # the open-weight orange of release_chart.py
 PLACE = {  # label side per model: (dx px, horizontal alignment)
     "minimax/minimax-m3.1-flash": (-12, "right"),
+    "deepseek/deepseek-v4.1-flash-1017": (-12, "right"),
 }
 
 
@@ -60,7 +64,7 @@ def main(variant="main"):
         dx, ha = PLACE.get(m, (12, "left"))
         ax.annotate(f"{name}  {y:.0f}%", (total, y), xytext=(dx, 6), textcoords="offset points",
                     ha=ha, va="center", fontsize=11, color=INK, zorder=5)
-        ax.annotate(f"{total}B total · {active}B active", (total, y), xytext=(dx, -8), textcoords="offset points",
+        ax.annotate(SUB.get(m, f"{total}B total · {active}B active"), (total, y), xytext=(dx, -8), textcoords="offset points",
                     ha=ha, va="center", fontsize=9, color=MUTED, zorder=5)
 
     fig.text(0.04, 1 - 40 / H, "Ace Attorney Bench", fontsize=17, color=INK, fontweight="bold", va="top")
