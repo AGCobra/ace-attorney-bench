@@ -25,9 +25,7 @@ PARAMS = {
     # Engram conditional memory (sparsely accessed via token lookup) = 748B; 16B active in decode (8B in prefill)
     "deepseek/deepseek-v4.1-flash-1017": ("DeepSeek V4.1 Flash", 748, 16),
 }
-SUB = {  # second label line, where the plain "total · active" needs more detail
-    "deepseek/deepseek-v4.1-flash-1017": "748B total (552B backbone + 196B Engram) · 16B active",
-}
+SUB = {}  # second label line, where the plain "total · active" needs more detail
 COLOR = "#d9541e"  # the open-weight orange of release_chart.py
 PLACE = {  # label side per model: (dx px, horizontal alignment)
     "minimax/minimax-m3.1-flash": (-12, "right"),
