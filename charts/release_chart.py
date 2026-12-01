@@ -85,7 +85,7 @@ def chart(variant, runs, out):
     ax.grid(True, color=GRID, lw=0.8, zorder=0)
     ax.set_axisbelow(True)
     ax.set_ylabel("Cross-examinations solved", color=INK2, fontsize=10.5, labelpad=10)
-    ax.set_xlabel("Model release date (first listed on OpenRouter)", color=INK2, fontsize=10.5, labelpad=8)
+    ax.set_xlabel("Model release date", color=INK2, fontsize=10.5, labelpad=8)
 
     for model, d, y, r in pts:
         color = CLAUDE if model.startswith("anthropic/") else OTHER
