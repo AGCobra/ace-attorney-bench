@@ -91,7 +91,8 @@ def main(argv: list[str]) -> int:
                         "shown, all tasks; auto: multimodal if OpenRouter lists image input for the model")
     r.add_argument("--temperature", type=float)
     r.add_argument("--max-tokens", type=int, default=16000)
-    r.add_argument("--reasoning-effort", choices=["low", "medium", "high"])
+    r.add_argument("--reasoning-effort", choices=["none", "minimal", "low", "medium", "high", "xhigh", "max"],
+                   help="OpenRouter reasoning effort; \"none\" turns reasoning off where the model allows it")
     r.add_argument("--resume", help="continue a run directory or a batch directory (results/batches/...)")
     r.add_argument("--order", choices=["natural", "shuffled"],
                    help="task order: natural (game order; default for one model) or shuffled (fixed by "
