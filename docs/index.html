@@ -1,0 +1,436 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ace Attorney Bench</title>
+<meta name="description" content="A benchmark that puts language models in the defense attorney's seat: find the contradiction in a witness's testimony and prove it with evidence.">
+<style>
+:root {
+  --surface: #fcfcfb; --card: #ffffff; --ink: #0b0b0b; --ink2: #52514e; --muted: #7d7b75; --line: #e1e0d9;
+  --blue: #257de0; --orange: #d9541e; --blue-soft: #e6f0fc; --orange-soft: #fbe9e1; --blue-ink: #0f4a96;
+  --orange-ink: #8a3410; --track: #efeee8; --code: #f4f3ee;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --surface: #141413; --card: #1c1c1a; --ink: #f2f1ec; --ink2: #c9c8be; --muted: #9a988f; --line: #34332f;
+    --blue: #4a9af0; --orange: #ec7038; --blue-soft: #16283f; --orange-soft: #3a2015; --blue-ink: #a9cdf8;
+    --orange-ink: #f6b596; --track: #2a2926; --code: #232320;
+  }
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 72px; }
+body {
+  margin: 0; background: var(--surface); color: var(--ink);
+  font: 16px/1.6 Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+a { color: var(--blue); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+nav {
+  position: sticky; top: 0; z-index: 10; background: color-mix(in srgb, var(--surface) 92%, transparent);
+  backdrop-filter: blur(8px); border-bottom: 1px solid var(--line);
+}
+nav .wrap { display: flex; align-items: center; gap: 28px; height: 56px; overflow-x: auto; white-space: nowrap; }
+nav .brand { font-weight: 700; color: var(--ink); letter-spacing: -0.01em; }
+nav a.link { color: var(--ink2); font-size: 14.5px; }
+nav a.link:hover { color: var(--ink); text-decoration: none; }
+header.hero { padding: 72px 0 40px; }
+h1 { font-size: clamp(2.2rem, 5vw, 3.4rem); line-height: 1.08; letter-spacing: -0.03em; margin: 0 0 20px; }
+.lede { font-size: 1.2rem; color: var(--ink2); max-width: 46rem; margin: 0 0 36px; }
+.stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+.stat { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 18px 20px; }
+.stat b { display: block; font-size: 1.9rem; line-height: 1.1; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
+.stat span { color: var(--ink2); font-size: 0.92rem; }
+section { padding: 48px 0; border-top: 1px solid var(--line); }
+h2 { font-size: 1.75rem; letter-spacing: -0.02em; margin: 0 0 8px; }
+h3 { font-size: 1.15rem; letter-spacing: -0.01em; margin: 40px 0 8px; }
+p { margin: 0 0 14px; }
+.intro { color: var(--ink2); max-width: 46rem; margin-bottom: 24px; }
+.prose { max-width: 46rem; }
+.prose li { margin-bottom: 6px; }
+ul, ol { padding-left: 1.25rem; }
+code { font: 0.88em ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; background: var(--code); padding: 0.1em 0.38em; border-radius: 5px; }
+.two { display: grid; grid-template-columns: 1.25fr 1fr; gap: 20px; align-items: start; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 22px 24px; }
+.card h4 { margin: 0 0 10px; font-size: 0.8rem; letter-spacing: 0.07em; text-transform: uppercase; color: var(--muted); }
+.card h4:not(:first-child) { margin-top: 20px; }
+.record, .testimony { margin: 0; padding-left: 1.3rem; font-size: 0.93rem; }
+.record li, .testimony li { margin-bottom: 5px; }
+.record b { font-weight: 600; }
+.testimony li.hit { background: var(--orange-soft); border-radius: 6px; padding: 2px 6px; margin-left: -6px; }
+.record li.hit { background: var(--blue-soft); border-radius: 6px; padding: 2px 6px; margin-left: -6px; }
+.tools { margin: 0; padding: 0; list-style: none; font-size: 0.95rem; }
+.tools li { padding: 9px 0; border-top: 1px solid var(--line); }
+.tools li:first-child { border-top: 0; padding-top: 0; }
+.caption, figcaption { color: var(--ink2); font-size: 0.92rem; margin-top: 10px; max-width: 46rem; }
+figure { margin: 24px 0 0; }
+figure a { display: block; }
+figure img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 12px; background: #fcfcfb; }
+.table-wrap { overflow-x: auto; margin-top: 16px; border: 1px solid var(--line); border-radius: 12px; background: var(--card); }
+table { border-collapse: collapse; width: 100%; font-size: 0.94rem; font-variant-numeric: tabular-nums; }
+th, td { padding: 10px 12px; text-align: left; border-top: 1px solid var(--line); white-space: nowrap; }
+thead th { border-top: 0; font-size: 0.78rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
+td.num, th.num { text-align: right; }
+td.rank { color: var(--muted); width: 1%; }
+td.wrapok { white-space: normal; min-width: 16rem; }
+.tag { display: inline-block; font-size: 0.72rem; font-weight: 600; padding: 2px 8px; border-radius: 999px; margin-left: 8px; vertical-align: 1px; }
+.tag.claude { background: var(--blue-soft); color: var(--blue-ink); }
+.tag.open { background: var(--orange-soft); color: var(--orange-ink); }
+.bar { display: flex; align-items: center; gap: 8px; min-width: 124px; }
+.bar .track { flex: 1; height: 8px; background: var(--track); border-radius: 4px; overflow: hidden; }
+.bar .fill { display: block; height: 100%; border-radius: 4px; }
+.bar .fill.claude { background: var(--blue); }
+.bar .fill.open { background: var(--orange); }
+.bar .val { width: 3.4em; text-align: right; font-weight: 600; }
+.up { color: #1a7f37; } .down { color: #b3261e; }
+@media (prefers-color-scheme: dark) { .up { color: #4cc26a; } .down { color: #f0857d; } }
+.findings { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; margin-top: 20px; }
+.findings .card p { margin: 0; color: var(--ink2); font-size: 0.96rem; }
+.findings .card b.h { display: block; margin-bottom: 6px; font-size: 1.02rem; }
+.grid2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+.grid2 > *, .two > *, .findings > * { min-width: 0; }  /* let wide tables scroll inside their column */
+.grid2 h3 { margin-top: 28px; }
+footer { border-top: 1px solid var(--line); padding: 28px 0 56px; color: var(--muted); font-size: 0.9rem; }
+@media (max-width: 820px) {
+  .stats { grid-template-columns: repeat(2, 1fr); }
+  .two, .findings, .grid2 { grid-template-columns: 1fr; }
+  header.hero { padding-top: 48px; }
+}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="brand" href="#top">Ace Attorney Bench</a>
+  <a class="link" href="#how">How it works</a>
+  <a class="link" href="#results">Results</a>
+  <a class="link" href="#findings">Findings</a>
+  <a class="link" href="#method">Methodology</a>
+  <a class="link" href="#caveats">Caveats</a>
+</div></nav>
+
+<header class="hero" id="top"><div class="wrap">
+  <h1>Ace Attorney Bench</h1>
+  <p class="lede">A benchmark that puts a language model in the defense attorney's seat. It reads a witness's
+  testimony and the evidence on file, then has to find the lie and prove it, with a limited number of mistakes.</p>
+  <div class="stats">
+    <div class="stat"><b>120</b><span>cross-examinations in text mode (173 with pictures)</span></div>
+    <div class="stat"><b>6</b><span>games' worth of courtroom testimony, renamed and reworded</span></div>
+    <div class="stat"><b>11</b><span>models run so far, from 4 labs</span></div>
+    <div class="stat"><b>92%</b><span>best score so far (Claude Fable 5.2)</span></div>
+  </div>
+</div></header>
+
+<section id="how"><div class="wrap">
+  <h2>How it works</h2>
+  <p class="intro">Each task is one cross-examination. The model gets the Court Record (evidence and character
+  profiles) and the witness's numbered statements, and plays by calling four tools. Nothing tells it whether
+  the testimony contains a contradiction, or what to do about it.</p>
+  <div class="two">
+    <div class="card">
+      <h4>Court Record (excerpt)</h4>
+      <ul class="record">
+        <li class="hit"><b>Tanya's Autopsy Report</b>: Time of death: 8/14, 4:15PM-5:15PM. Cause: blood loss from a blunt-force blow.</li>
+        <li><b>Sculpture</b>: A sculpture shaped like "The Discus Thrower." It weighs quite a bit.</li>
+        <li><b>Passport</b>: According to this, the victim flew home from Brussels on 8/13, the day before the murder.</li>
+        <li><b>Power Outage Report</b>: On the day of the crime, Ms. Rhodes's building had no power from noon until 6:15 PM.</li>
+      </ul>
+      <h4>Testimony (excerpt)</h4>
+      <ol class="testimony" start="6">
+        <li>"My first thought was to phone the police right away!"</li>
+        <li>"But the telephone in her apartment wouldn't work."</li>
+        <li>"So I went over to a park nearby and found a pay phone there."</li>
+        <li class="hit">"I recall the exact time: it was 1:15 PM."</li>
+        <li>"The man who ran off was, no question about it, the defendant sitting right over there."</li>
+      </ol>
+      <p class="caption">From the first task, in the reworded version. The witness puts his discovery of the body
+      at 1:15 PM; the autopsy report puts the death at 4:15&ndash;5:15 PM. Showing the report at statement 9 wins.</p>
+    </div>
+    <div class="card">
+      <h4>The four tools</h4>
+      <ul class="tools">
+        <li><code>probe(statement)</code><br>Question the witness about one statement and hear the dialogue that follows.</li>
+        <li><code>show(evidence, statement)</code><br>Present a Court Record item against a statement. A wrong one costs a penalty.</li>
+        <li><code>inspect(item)</code><br>Look at an item in detail: its full text, or its picture.</li>
+        <li><code>choose(option)</code><br>Pick an answer when the dialogue offers a choice.</li>
+      </ul>
+      <h4>The rules</h4>
+      <ul class="tools">
+        <li><b>Win</b> by reaching the dialogue that follows the cross-examination in the game.</li>
+        <li><b>Lose</b> at 5 penalties, or after 40 tool calls without a win.</li>
+      </ul>
+    </div>
+  </div>
+  <p class="caption">Most tasks are won by showing the right item at the right statement. Some are won by a
+  dialogue choice. About a quarter have nothing to contradict yet: they end once the right statements have been
+  probed, and showing anything there only costs penalties.</p>
+</div></section>
+
+<section id="results"><div class="wrap">
+  <h2>Results</h2>
+  <p class="intro">All scores below are on the main benchmark: the reworded version, in text mode, 120
+  cross-examinations. <b>Solved</b> counts every win. <b>0 penalties</b> counts only wins without a single
+  wrong presentation.</p>
+
+  <div class="table-wrap"><table>
+    <thead><tr><th></th><th>Model</th><th>Reasoning</th><th>Solved</th><th>0 penalties</th>
+      <th class="num">Penalties</th><th class="num">First show</th></tr></thead>
+    <tbody>
+      <tr><td class="rank">1</td><td>Claude Fable 5.2<span class="tag claude">Claude</span></td><td>high</td><td><div class="bar"><span class="track"><span class="fill claude" style="width:91.7%"></span></span><span class="val">91.7%</span></div></td><td><div class="bar"><span class="track"><span class="fill claude" style="width:68.3%"></span></span><span class="val">68.3%</span></div></td><td class="num">0.71</td><td class="num">58%</td></tr>
+      <tr><td class="rank">2</td><td>Claude Opus 5.5<span class="tag claude">Claude</span></td><td>high</td><td><div class="bar"><span class="track"><span class="fill claude" style="width:85.8%"></span></span><span class="val">85.8%</span></div></td><td><div class="bar"><span class="track"><span class="fill claude" style="width:50.0%"></span></span><span class="val">50.0%</span></div></td><td class="num">1.43</td><td class="num">37%</td></tr>
+      <tr><td class="rank">3</td><td>Claude Opus 5.5<span class="tag claude">Claude</span></td><td>low</td><td><div class="bar"><span class="track"><span class="fill claude" style="width:84.2%"></span></span><span class="val">84.2%</span></div></td><td><div class="bar"><span class="track"><span class="fill claude" style="width:35.0%"></span></span><span class="val">35.0%</span></div></td><td class="num">1.88</td><td class="num">28%</td></tr>
+      <tr><td class="rank">4</td><td>Claude Opus 5<span class="tag claude">Claude</span></td><td>off</td><td><div class="bar"><span class="track"><span class="fill claude" style="width:80.8%"></span></span><span class="val">80.8%</span></div></td><td><div class="bar"><span class="track"><span class="fill claude" style="width:65.8%"></span></span><span class="val">65.8%</span></div></td><td class="num">1.18</td><td class="num">51%</td></tr>
+      <tr><td class="rank">5</td><td>Claude Sonnet 5.5<span class="tag claude">Claude</span></td><td>high</td><td><div class="bar"><span class="track"><span class="fill claude" style="width:80.0%"></span></span><span class="val">80.0%</span></div></td><td><div class="bar"><span class="track"><span class="fill claude" style="width:48.3%"></span></span><span class="val">48.3%</span></div></td><td class="num">1.69</td><td class="num">36%</td></tr>
+      <tr><td class="rank">6</td><td>Claude Opus 4.5<span class="tag claude">Claude</span></td><td>off</td><td><div class="bar"><span class="track"><span class="fill claude" style="width:72.5%"></span></span><span class="val">72.5%</span></div></td><td><div class="bar"><span class="track"><span class="fill claude" style="width:37.5%"></span></span><span class="val">37.5%</span></div></td><td class="num">1.93</td><td class="num">30%</td></tr>
+      <tr><td class="rank">7</td><td>DeepSeek V4.1 Flash<span class="tag open">Open weight</span></td><td>default</td><td><div class="bar"><span class="track"><span class="fill open" style="width:71.7%"></span></span><span class="val">71.7%</span></div></td><td><div class="bar"><span class="track"><span class="fill open" style="width:53.3%"></span></span><span class="val">53.3%</span></div></td><td class="num">1.05</td><td class="num">40%</td></tr>
+      <tr><td class="rank">8</td><td>Claude Haiku 5.5<span class="tag claude">Claude</span></td><td>high</td><td><div class="bar"><span class="track"><span class="fill claude" style="width:70.8%"></span></span><span class="val">70.8%</span></div></td><td><div class="bar"><span class="track"><span class="fill claude" style="width:44.2%"></span></span><span class="val">44.2%</span></div></td><td class="num">1.88</td><td class="num">26%</td></tr>
+      <tr><td class="rank">9</td><td>Claude Opus 4.5<span class="tag claude">Claude</span></td><td>high</td><td><div class="bar"><span class="track"><span class="fill claude" style="width:68.3%"></span></span><span class="val">68.3%</span></div></td><td><div class="bar"><span class="track"><span class="fill claude" style="width:39.2%"></span></span><span class="val">39.2%</span></div></td><td class="num">2.12</td><td class="num">29%</td></tr>
+      <tr><td class="rank">10</td><td>Nemotron 3 Ultra<span class="tag open">Open weight</span></td><td>default</td><td><div class="bar"><span class="track"><span class="fill open" style="width:64.2%"></span></span><span class="val">64.2%</span></div></td><td><div class="bar"><span class="track"><span class="fill open" style="width:46.7%"></span></span><span class="val">46.7%</span></div></td><td class="num">2.13</td><td class="num">26%</td></tr>
+      <tr><td class="rank">11</td><td>MiniMax M3.1 Flash<span class="tag open">Open weight</span></td><td>default</td><td><div class="bar"><span class="track"><span class="fill open" style="width:63.3%"></span></span><span class="val">63.3%</span></div></td><td><div class="bar"><span class="track"><span class="fill open" style="width:37.5%"></span></span><span class="val">37.5%</span></div></td><td class="num">1.78</td><td class="num">20%</td></tr>
+      <tr><td class="rank">12</td><td>Claude Sonnet 4.5<span class="tag claude">Claude</span></td><td>high</td><td><div class="bar"><span class="track"><span class="fill claude" style="width:55.8%"></span></span><span class="val">55.8%</span></div></td><td><div class="bar"><span class="track"><span class="fill claude" style="width:25.8%"></span></span><span class="val">25.8%</span></div></td><td class="num">2.81</td><td class="num">20%</td></tr>
+      <tr><td class="rank">13</td><td>Nemotron 3.5 Lightning<span class="tag open">Open weight</span></td><td>default</td><td><div class="bar"><span class="track"><span class="fill open" style="width:45.8%"></span></span><span class="val">45.8%</span></div></td><td><div class="bar"><span class="track"><span class="fill open" style="width:22.5%"></span></span><span class="val">22.5%</span></div></td><td class="num">2.83</td><td class="num">12%</td></tr>
+    </tbody>
+  </table></div>
+  <p class="caption">Reasoning is each run&#x27;s effort setting: &quot;default&quot; leaves it to the provider, &quot;off&quot; disables it. GLM 5.3 is not ranked: its run stopped early with 96 of 120 tasks finished (87 solved). "Penalties" is the average per task. "First show" is how often a
+  model's first presentation in a task was right, among tasks where it presented anything.</p>
+
+  <h3>Score by release date</h3>
+  <figure>
+    <a href="images/score_by_release_date.png" title="Open full size"><img src="images/score_by_release_date.png" width="2800" height="1640" loading="lazy"
+         alt="Scatter chart of share of cross-examinations solved against model release date. Claude models in blue, open-weight models in orange, with a line through the best Claude model at each date."></a>
+    <figcaption>Every win counts. The line connects each Claude model that beat every earlier Claude model.
+    The charts show Claude models at high reasoning effort and other models at their default.</figcaption>
+  </figure>
+  <figure>
+    <a href="images/score_by_release_date_0_penalties.png" title="Open full size"><img src="images/score_by_release_date_0_penalties.png" width="2800" height="1640" loading="lazy"
+         alt="The same chart counting only cross-examinations solved with zero penalties."></a>
+    <figcaption>Only wins with no wrong presentation count. Same vertical scale as the chart above.</figcaption>
+  </figure>
+
+  <h3>Open-weight models by size</h3>
+  <div class="grid2">
+    <figure>
+      <a href="images/open_weight_score_by_parameters.png" title="Open full size"><img src="images/open_weight_score_by_parameters.png" width="2800" height="1640" loading="lazy"
+           alt="Open-weight models: share solved against total parameter count on a log scale."></a>
+      <figcaption>Every win counts.</figcaption>
+    </figure>
+    <figure>
+      <a href="images/open_weight_score_by_parameters_0_penalties.png" title="Open full size"><img src="images/open_weight_score_by_parameters_0_penalties.png" width="2800" height="1640" loading="lazy"
+           alt="Open-weight models: share solved with zero penalties against total parameter count."></a>
+      <figcaption>Only wins with no wrong presentation. Note the different vertical scale.</figcaption>
+    </figure>
+  </div>
+
+  <h3>Does reasoning effort matter?</h3>
+  <p class="intro">Three Claude Opus models were also run at the lowest reasoning setting each one allows.
+  Opus 4.5 and Opus 5 can switch reasoning off; Opus 5.5 cannot, so its lowest is "low".</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Model</th><th>Reasoning</th><th class="num">Solved</th><th class="num">0 penalties</th>
+      <th class="num">Avg penalties</th><th class="num">Output tokens</th></tr></thead>
+    <tbody>
+      <tr><td>Claude Opus 4.5</td><td>off</td><td class="num">72.5%</td><td class="num">37.5%</td><td class="num">1.93</td><td class="num">0.18M</td></tr>
+      <tr><td>Claude Opus 4.5</td><td>high</td><td class="num">68.3%</td><td class="num">39.2%</td><td class="num">2.12</td><td class="num">0.27M</td></tr>
+      <tr><td>Claude Opus 5</td><td>off</td><td class="num">80.8%</td><td class="num">65.8%</td><td class="num">1.18</td><td class="num">0.15M</td></tr>
+      <tr><td>Claude Opus 5.5</td><td>low</td><td class="num">84.2%</td><td class="num">35.0%</td><td class="num">1.88</td><td class="num">0.22M</td></tr>
+      <tr><td>Claude Opus 5.5</td><td>high</td><td class="num">85.8%</td><td class="num">50.0%</td><td class="num">1.43</td><td class="num">0.47M</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>Original text against reworded text</h3>
+  <p class="intro">The same tasks exist in two versions: the games' original text, and a version where every
+  name is changed and every statement reworded. A model that scores much higher on the original may be
+  leaning on having read the script.</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Model</th><th class="num">Original</th><th class="num">Reworded</th><th class="num">Change</th></tr></thead>
+    <tbody>
+      <tr><td>Claude Fable 5.2<span class="tag claude">Claude</span></td><td class="num">95.8%</td><td class="num">91.7%</td><td class="num down">−4.2</td></tr>
+      <tr><td>Claude Opus 5.5<span class="tag claude">Claude</span></td><td class="num">84.2%</td><td class="num">85.8%</td><td class="num up">+1.7</td></tr>
+      <tr><td>Claude Sonnet 5.5<span class="tag claude">Claude</span></td><td class="num">81.7%</td><td class="num">80.0%</td><td class="num down">−1.7</td></tr>
+      <tr><td>DeepSeek V4.1 Flash<span class="tag open">Open weight</span></td><td class="num">81.7%</td><td class="num">71.7%</td><td class="num down">−10.0</td></tr>
+      <tr><td>Claude Haiku 5.5<span class="tag claude">Claude</span></td><td class="num">73.3%</td><td class="num">70.8%</td><td class="num down">−2.5</td></tr>
+      <tr><td>Claude Opus 4.5<span class="tag claude">Claude</span></td><td class="num">75.0%</td><td class="num">68.3%</td><td class="num down">−6.7</td></tr>
+      <tr><td>Nemotron 3 Ultra<span class="tag open">Open weight</span></td><td class="num">65.8%</td><td class="num">64.2%</td><td class="num down">−1.7</td></tr>
+      <tr><td>MiniMax M3.1 Flash<span class="tag open">Open weight</span></td><td class="num">66.4%</td><td class="num">63.3%</td><td class="num down">−3.1</td></tr>
+      <tr><td>Claude Sonnet 4.5<span class="tag claude">Claude</span></td><td class="num">65.8%</td><td class="num">55.8%</td><td class="num down">−10.0</td></tr>
+      <tr><td>Nemotron 3.5 Lightning<span class="tag open">Open weight</span></td><td class="num">48.3%</td><td class="num">45.8%</td><td class="num down">−2.5</td></tr>
+    </tbody>
+  </table></div>
+  <p class="caption">Text mode, same reasoning setting in both columns. Change is in percentage points.</p>
+
+  <h3>With pictures</h3>
+  <p class="intro">In multimodal mode the model sees the evidence pictures, and 53 extra tasks whose
+  answer is a picture are included, for 173 in all.</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Model</th><th class="num">Solved</th><th class="num">0 penalties</th><th class="num">Avg penalties</th></tr></thead>
+    <tbody>
+      <tr><td>Claude Opus 5.5<span class="tag claude">Claude</span></td><td class="num">89.6%</td><td class="num">54.9%</td><td class="num">1.14</td></tr>
+      <tr><td>Claude Sonnet 5.5<span class="tag claude">Claude</span></td><td class="num">81.5%</td><td class="num">52.0%</td><td class="num">1.51</td></tr>
+      <tr><td>Claude Haiku 5.5<span class="tag claude">Claude</span></td><td class="num">69.4%</td><td class="num">41.6%</td><td class="num">1.87</td></tr>
+    </tbody>
+  </table></div>
+</div></section>
+
+<section id="findings"><div class="wrap">
+  <h2>Findings</h2>
+  <div class="findings">
+    <div class="card"><b class="h">Claude Fable 5.2 leads at 92%</b><p>It solves 110 of the 120 reworded cross-examinations, and 68% without a single wrong presentation. Claude Opus 5.5 is next at 86%.</p></div>
+    <div class="card"><b class="h">3 models lose ground on reworded text</b><p>DeepSeek V4.1 Flash, Claude Opus 4.5 and Claude Sonnet 4.5 score 7 to 10 points lower on the reworded text than on the original, which is consistent with leaning on a memorized script. The other 7 models move by about 4 points or less.</p></div>
+    <div class="card"><b class="h">Winning without a mistake is much harder</b><p>Every model scores far lower when wrong presentations aren&#x27;t allowed: Claude Fable 5.2 goes from 92% to 68%. The order changes too: Claude Fable 5.2 68%, Claude Opus 5 (reasoning off) 66%, DeepSeek V4.1 Flash 53%, Claude Opus 5.5 50%.</p></div>
+    <div class="card"><b class="h">Less reasoning costs first-try accuracy more than wins</b><p>At low reasoning Opus 5.5 solves 84% against 86% at high, but its wins with no wrong presentation fall from 50% to 35%. Opus 5 is the exception: with reasoning off it still solves 66% without a mistake.</p></div>
+    <div class="card"><b class="h">Among open-weight models, size isn&#x27;t everything</b><p>DeepSeek V4.1 Flash leads at 72%. Nemotron 3 Ultra (64%) and MiniMax M3.1 Flash (63%) are level despite different sizes, and DeepSeek uses the fewest active parameters of the three. The 30B Nemotron 3.5 Lightning is far behind at 46%.</p></div>
+    <div class="card"><b class="h">Pictures don&#x27;t hold the strongest models back</b><p>Claude Opus 5.5 solves 90% of the 173 tasks with pictures, against 86% of the 120 text tasks. The two sets differ, so this isn&#x27;t a like-for-like comparison.</p></div>
+  </div>
+</div></section>
+
+<section id="method"><div class="wrap">
+  <h2>Methodology</h2>
+
+  <h3>Where the tasks come from</h3>
+  <div class="prose">
+    <p>The tasks are the cross-examinations of the six mainline Ace Attorney games. All text comes from the
+    English transcripts, Court Record lists and evidence pages of the fan-run Ace Attorney Wiki. Each
+    cross-examination is parsed into its statements and every branch a player can reach by pressing a
+    statement or presenting an item, with the exact dialogue. The environment replays those branches. It never
+    writes dialogue of its own.</p>
+    <p>The games contain 272 cross-examinations. 173 are kept. The rest need something the format can't
+    give a model fairly:</p>
+  </div>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Left out because</th><th class="num">Cross-examinations</th></tr></thead>
+    <tbody>
+      <tr><td class="wrapok">The answer is a physical object in a case where evidence is a rotatable 3D model</td><td class="num">70</td></tr>
+      <tr><td class="wrapok">The answer is pointing at a spot in a photo or map</td><td class="num">17</td></tr>
+      <tr><td class="wrapok">A Court Record item is song lyrics that can't be reproduced for text-only models</td><td class="num">16</td></tr>
+      <tr><td class="wrapok">The contradiction takes several presentations in sequence</td><td class="num">14</td></tr>
+      <tr><td class="wrapok">It depends on a special mechanic (Perceive, Examine)</td><td class="num">8</td></tr>
+      <tr><td class="wrapok">No winning line could be found in the transcript or the environment</td><td class="num">6</td></tr>
+    </tbody>
+  </table></div>
+  <p class="caption">The reasons overlap, so the counts add up to more than the number left out.</p>
+
+  <div class="grid2">
+    <div>
+      <h3>Tasks by game</h3>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Game</th><th class="num">Text</th><th class="num">With pictures</th></tr></thead>
+        <tbody>
+          <tr><td>Phoenix Wright: Ace Attorney</td><td class="num">32</td><td class="num">38</td></tr>
+          <tr><td>Justice for All</td><td class="num">29</td><td class="num">37</td></tr>
+          <tr><td>Trials and Tribulations</td><td class="num">36</td><td class="num">49</td></tr>
+          <tr><td>Apollo Justice</td><td class="num">5</td><td class="num">8</td></tr>
+          <tr><td>Dual Destinies</td><td class="num">9</td><td class="num">18</td></tr>
+          <tr><td>Spirit of Justice</td><td class="num">9</td><td class="num">23</td></tr>
+          <tr><td><b>Total</b></td><td class="num"><b>120</b></td><td class="num"><b>173</b></td></tr>
+        </tbody>
+      </table></div>
+    </div>
+    <div>
+      <h3>How a task is won</h3>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Winning move</th><th class="num">Text</th><th class="num">With pictures</th></tr></thead>
+        <tbody>
+          <tr><td>Presenting a contradiction</td><td class="num">67</td><td class="num">117</td></tr>
+          <tr><td>Pressing the right statements</td><td class="num">34</td><td class="num">34</td></tr>
+          <tr><td>A dialogue choice</td><td class="num">16</td><td class="num">18</td></tr>
+          <tr><td>Either a presentation or a choice</td><td class="num">3</td><td class="num">4</td></tr>
+        </tbody>
+      </table></div>
+    </div>
+  </div>
+
+  <h3>Guarding against memorized scripts</h3>
+  <div class="prose">
+    <p>Models have very likely read these games' scripts, so the main benchmark is a reworded copy of every
+    task. The original text is kept as a second version for comparison.</p>
+    <ul>
+      <li><b>Every name is changed</b>, consistently across all six games: people, places, companies and the
+      series' own terms.</li>
+      <li><b>Every statement and evidence description is reworded by hand</b>, so the words differ but the
+      meaning, and so the contradiction, stays exactly the same.</li>
+      <li><b>Items get close substitutes</b> of the same kind, and clock times shift together where nothing
+      depends on the exact hour.</li>
+      <li><b>Puzzles that depend on spelling</b>, such as anagrams and misspelled names, are rebuilt around
+      the new names.</li>
+      <li><b>The prompt doesn't say what it is</b>: no series name, and no game, case or testimony title.</li>
+      <li><b>Pictures are edited</b> where their text named someone or showed a shifted time, and character
+      portraits are left out.</li>
+    </ul>
+    <p>An automated check confirms each reworded task has the same structure, branches and winning line as
+    its original, and that no original name is left anywhere in the text a model can see. The latest run
+    covered all 173 tasks with no problems and no leaks.</p>
+  </div>
+
+  <h3>Text and pictures</h3>
+  <div class="prose">
+    <p>In <b>text mode</b>, pictures are replaced by written descriptions that say only what is visible and
+    transcribe any text exactly. Tasks whose answer is a picture are left out, which gives 120 tasks.
+    In <b>multimodal mode</b> the model sees the pictures themselves, and all 173 tasks are included.</p>
+  </div>
+
+  <h3>How the text was checked</h3>
+  <div class="prose">
+    <p>Every string a model can be shown from the original version was compared against the wiki's own
+    rendering of the page: statements, speaker names, dialogue, choice labels, evidence names and
+    descriptions. The latest run checked 18,025 strings with no mismatches. Separately, a search over
+    the environment's actions confirms that every task can be won.</p>
+  </div>
+
+  <h3>How models are run</h3>
+  <div class="prose">
+    <ul>
+      <li>Every model gets the same system prompt, the same tools and the same tasks in the same fixed order.</li>
+      <li>The prompt gives no strategy and no hint about whether a testimony has a contradiction.</li>
+      <li>Each task allows 5 penalties and 40 tool calls, with up to 16,000 output tokens per turn.</li>
+      <li>A reply with no tool call gets a short nudge. Four in a row ends the task as a loss.</li>
+      <li>Models run through OpenRouter. API errors are retried and never scored: a task counts only once it
+      really ends.</li>
+      <li>Unless stated otherwise, Claude models run at high reasoning effort and other models at their
+      provider's default.</li>
+    </ul>
+  </div>
+
+  <h3>Models</h3>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Model</th><th>Released</th><th class="num">Parameters</th></tr></thead>
+    <tbody>
+      <tr><td>Claude Sonnet 4.5<span class="tag claude">Claude</span></td><td>Sep 29, 2025</td><td class="num">not published</td></tr>
+      <tr><td>Claude Opus 4.5<span class="tag claude">Claude</span></td><td>Nov 24, 2025</td><td class="num">not published</td></tr>
+      <tr><td>Nemotron 3 Ultra<span class="tag open">Open weight</span></td><td>Jun 4, 2026</td><td class="num">550B total, 55B active</td></tr>
+      <tr><td>Claude Opus 5<span class="tag claude">Claude</span></td><td>Jul 24, 2026</td><td class="num">not published</td></tr>
+      <tr><td>Nemotron 3.5 Lightning<span class="tag open">Open weight</span></td><td>Aug 11, 2026</td><td class="num">30B total, 3B active</td></tr>
+      <tr><td>Claude Opus 5.5<span class="tag claude">Claude</span></td><td>Sep 22, 2026</td><td class="num">not published</td></tr>
+      <tr><td>Claude Sonnet 5.5<span class="tag claude">Claude</span></td><td>Sep 28, 2026</td><td class="num">not published</td></tr>
+      <tr><td>Claude Haiku 5.5<span class="tag claude">Claude</span></td><td>Oct 7, 2026</td><td class="num">not published</td></tr>
+      <tr><td>DeepSeek V4.1 Flash<span class="tag open">Open weight</span></td><td>Oct 17, 2026</td><td class="num">748B total, 16B active</td></tr>
+      <tr><td>MiniMax M3.1 Flash<span class="tag open">Open weight</span></td><td>Oct 19, 2026</td><td class="num">428B total, 23B active</td></tr>
+      <tr><td>Claude Fable 5.2<span class="tag claude">Claude</span></td><td>Nov 9, 2026</td><td class="num">not published</td></tr>
+    </tbody>
+  </table></div>
+  <p class="caption">Release date is the day the model was first listed on OpenRouter. Parameter counts are
+  the totals stated on each open-weight model's Hugging Face page.</p>
+</div></section>
+
+<section id="caveats"><div class="wrap">
+  <h2>Caveats</h2>
+  <div class="prose">
+    <ul>
+      <li><b>One run per model.</b> With 120 tasks, a score near 80% has a standard error of about
+      3.7 points, and one near 50% about 4.6. Gaps of a few points between models are within noise.</li>
+      <li><b>The source is a fan transcription.</b> The text matches the wiki exactly, but the wiki can't be
+      checked against the games' own script data.</li>
+      <li><b>Rewording reduces memorization, but can't rule it out.</b> A model may still recognise a case
+      from its plot.</li>
+      <li><b>GLM 5.3 is not ranked.</b> Its runs stopped early after repeated API failures (96 of 120 tasks on the reworded text and 48 of 120 tasks on the original text).</li>
+      <li><b>MiniMax M3.1 Flash's original-text score covers 119 of 120 tasks.</b> One conversation could not continue after the provider rejected a malformed tool call.</li>
+      <li><b>Opus 4.5 scored higher with reasoning off</b> (72.5%) than at high (68.3%). That gap is about one standard error, so it may be chance.</li>
+      <li><b>DeepSeek V4.1 Flash's parameter count</b> includes its 196B conditional-memory table, which the model card lists apart from the 552B backbone.</li>
+    </ul>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  Built from the run records in <code>results/</code> by <code>charts/build_site.py</code>. Last built December 4, 2026.
+</div></footer>
+</body>
+</html>

@@ -28,6 +28,17 @@ text-only models.
 Models run through [OpenRouter](https://openrouter.ai), one at a time or several at once (a batch).
 The default model is `nvidia/nemotron-3-ultra-550b-a55b:free`.
 
+## Website
+
+[`docs/index.html`](docs/index.html) is a one-page summary of the project: how the benchmark works, the
+results with charts, and the methodology. Open it in a browser, or serve the `docs/` folder with GitHub
+Pages. Its tables are computed from `results/`, so rebuild it after new runs:
+
+```bash
+python3 charts/benchmark_images.py   # the charts, into benchmark_images/
+python3 charts/build_site.py         # docs/index.html and docs/images/
+```
+
 ## Two variants: main and OG
 
 Models have very likely read these games' scripts, so the default benchmark is a **decontaminated
