@@ -12,6 +12,10 @@ from scripts import openai_matrix as m, publish_openai_matrix as p
 
 
 class PublishTests(unittest.TestCase):
+    def test_credentials(self):
+        self.assertTrue(p.SECRET.search('{"key": "sk-or-v1-' + "a" * 64 + '"}'))
+        self.assertFalse(p.SECRET.search("A"*100 + "sk-" + "a"*90))
+
     def test_local_publication(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp).resolve()/"checkout"

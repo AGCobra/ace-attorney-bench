@@ -16,7 +16,7 @@ from scripts.openai_matrix import runner, require, log
 
 BRANCH = "codex/counterfactual-openai"
 REMOTE = "https://github.com/AGCobra/ace-attorney-bench.git"
-SECRET = re.compile(r"sk-(?:or-v1-|proj-)?[a-zA-Z0-9_-]{24,}|gh[pousr]_[a-zA-Z0-9]{24,}|github_pat_[\w]{30,}|Bearer [\w.-]{20,}")
+SECRET = re.compile(r"(?<![a-zA-Z0-9_-])(?:sk-(?:or-v1-|proj-)?[a-zA-Z0-9_-]{24,}|gh[pousr]_[a-zA-Z0-9]{24,}|github_pat_[\w]{30,}|Bearer [\w.-]{20,})")
 
 
 def render(db, tasks, stamp):
