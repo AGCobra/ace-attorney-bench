@@ -72,7 +72,11 @@ It sleeps between polls. Each tool turn can require a separate asynchronous batc
 
 The local SQLite ledger in `.openai-batch/` controls the combined $200 limit.
 It reserves the full output allowance plus a conservative input allowance and a
-possible BYOK fee for outstanding requests. On collection it uses the larger of
+possible BYOK fee for outstanding requests. The byte estimate includes encrypted
+reasoning fields. At 272,000 estimated input tokens the runner reserves the
+long-context rate and continues with the complete request. On collection the
+token estimate applies the premium only to individual prompts that actually
+reach the threshold, even when the batch total exceeds it. The ledger uses the larger of
 reported upstream cost and token-based cost, plus the OpenRouter charge. This is
 a client-side spending guard and cannot cap unrelated account activity. The
 driver stops when the next request cannot fit. Uncertain submissions keep their

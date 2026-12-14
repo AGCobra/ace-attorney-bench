@@ -26,6 +26,17 @@ RATES = {
     "openai/gpt-6.2-sol": (1, 5, 0.05, 1.25),
     "openai/gpt-6.3-astra": (4, 20, 0.20, 5),
 }
+LONG_THRESHOLD = 272_000
+PRICE_FIELDS = ("prompt", "completion", "input_cache_read", "input_cache_write")
+
+
+def rates_for(model, tokens):
+    a, b, c, d = RATES[model]
+    if tokens >= LONG_THRESHOLD:
+        return 2*a, 1.5*b, 2*c, 2*d
+    return a, b, c, d
+
+
 VARIANTS = ("og", "main", "counterfactual")
 CAP = 200.0
 MAX_TOKENS = 16000
@@ -81,13 +92,14 @@ class APIClient:
 
     def prices(self):
         models = {m["id"]: m for m in self.call("/models")["data"]}
-        for model, rates in RATES.items():
+        for model in RATES:
             meta = models[model + ":batch"]
             p = meta["pricing"]
-            for name, rate in zip(("prompt", "completion", "input_cache_read", "input_cache_write"), rates):
-                require(float(p[name])*1e6 <= rate + 1e-8, f"Price changed: {model}/{name}")
-            require(all(t.get("min_prompt_tokens", 0) >= 272000 for t in p.get("overrides", [])),
-                    f"Check pricing tiers for {model}")
+            for tier in [p, *p.get("overrides", [])]:
+                rates = rates_for(model, tier.get("min_prompt_tokens", 0))
+                for name, rate in zip(PRICE_FIELDS, rates):
+                    require(float(tier.get(name, p[name]))*1e6 <= rate + 1e-8,
+                            f"Price changed: {model}/{name}")
             require({"tools", "reasoning", "tool_choice"} <= set(meta["supported_parameters"]),
                     f"{model} lacks tools or reasoning")
             efforts = (meta.get("reasoning") or {}).get("supported_efforts")
@@ -98,8 +110,9 @@ def reserve(model, body):
     # Upper envelope: byte count + protocol framing, most expensive input
     # rate, full generation budget (reasoning included), possible 5% BYOK fee.
     n = len(encode(body)) + 2048 + 64 * len(body["messages"])
-    require(n < 272000, "Long-context price tier requires separate accounting")
-    _, output, _, write = RATES[model]
+    # Opaque reasoning fields can be large. Crossing the threshold with
+    # this byte bound only raises the reservation, never truncates a turn.
+    _, output, _, write = rates_for(model, n)
     return (write * n + output * MAX_TOKENS) * 1.05 / 1e6
 
 
@@ -112,8 +125,22 @@ def charge(model, usage):
     written = breakdown.get("cache_write_tokens") or 0
     require(i > 0 and o >= 0 and 0 <= cached <= i and written >= 0, "Unexpected usage")
     estimate = ((i - cached)*a + o*b + cached*c + written*d) / 1e6
+    # The API aggregates token totals over the entire batch. Only individual
+    # requests at the threshold incur a premium. Old ledger rows have none.
+    estimate += usage.get("matrix_long_context_premium_usd", 0)
     upstream = (usage.get("cost_details") or {}).get("upstream_inference_cost") or 0
     return max(estimate, upstream) + (usage.get("cost") or 0)
+
+
+def long_context_premium(model, usage):
+    i = usage.get("prompt_tokens", 0)
+    if i < LONG_THRESHOLD:
+        return 0.0
+    o = usage["completion_tokens"]
+    written = (usage.get("prompt_tokens_details") or {}).get("cache_write_tokens") or 0
+    a, b, _, d = RATES[model]
+    # Conservatively price cached long inputs as uncached for the surcharge.
+    return (a*i + 0.5*b*o + d*written) / 1e6
 
 
 class OneTurn:
@@ -204,10 +231,12 @@ def select_requests(db, tasks, model, available):
                                (model,)):
         body = body_for(tasks[cid], json.loads(raw))
         extra = reserve(model, body)
-        if amount + extra > available or size + len(raw) > 16_000_000:
+        # Split at the packing target. A single larger turn goes on its own.
+        encoded_size = len(encode(body))
+        if amount + extra > available or (requests and size + encoded_size > 16_000_000):
             break
         requests.append({"custom_id": cid, "body": body})
-        size += len(raw)
+        size += encoded_size
         amount += extra
         if first and len(requests) == 3:
             break
@@ -239,20 +268,22 @@ def collect(db, tasks, model, bid, ids, batch):
     usage = batch.get("usage") or {}
     require(batch.get("status") == "completed", f"{bid}: {batch.get('status')} {str(batch.get('error'))[:500]}")
     require(str(batch.get("provider")).lower() == "openai", f"{bid}: provider not verified")
-    paid = charge(model, usage)
+    require(usage.get("is_byok") is True, "Missing or false BYOK flag")
     rows = {r["custom_id"]: r for r in batch.get("results") or []}
     require(set(rows) == set(ids) and len(batch["results"]) == len(ids), f"{bid}: incomplete batch results")
     failures = []
+    premium = 0.0
     with db:
         for cid in ids:
             item = rows[cid]
             resp = item.get("response") or {}
             result = resp.get("body") or {}
+            u = result.get("usage") or {}
+            premium += long_context_premium(model, u)
             if resp.get("status_code", 200) != 200 or not result.get("choices") or item.get("error"):
                 failures.append(str(item.get("error") or result.get("error"))[:300])
                 db.execute("UPDATE episodes SET errors=errors+1 WHERE model=? AND cid=?", (model, cid))
                 continue
-            u = result.get("usage") or {}
             require(u.get("is_byok", True) is True and "prompt_tokens" in u, f"{bid}: invalid item usage")
             require(str(result.get("provider") or "OpenAI").lower() == "openai", "Unexpected provider")
             raw, done = db.execute("SELECT record,done FROM episodes WHERE model=? AND cid=?", (model, cid)).fetchone()
@@ -260,6 +291,9 @@ def collect(db, tasks, model, bid, ids, batch):
             rec = advance(tasks[cid], model, json.loads(raw), result)
             db.execute("UPDATE episodes SET round=round+1,record=?,done=?,errors=0 WHERE model=? AND cid=?",
                        (json.dumps(rec), int("result" in rec), model, cid))
+        if premium:
+            usage = dict(usage, matrix_long_context_premium_usd=premium)
+        paid = charge(model, usage)
         db.execute("UPDATE batches SET paid=?,usage=? WHERE bid=? AND paid IS NULL", (paid, json.dumps(usage), bid))
     log("Collected", model, bid, len(ids), "BYOK", f"${paid:.5f}", "errors", len(failures))
     if failures:

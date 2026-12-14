@@ -85,3 +85,35 @@ class BatchTests(unittest.TestCase):
             m.collect(self.db, self.tasks, self.model, "1", list(self.tasks), batch)
         self.assertEqual(m.totals(self.db)[0], 0)
         self.assertGreater(m.totals(self.db)[1], 0)
+
+    def test_encrypted_history_does_not_stop_queue(self):
+        model = self.model
+        cid = next(iter(self.tasks))
+        raw, = self.db.execute("SELECT record FROM episodes WHERE model=? AND cid=?", (model, cid)).fetchone()
+        record = json.loads(raw)
+        blob = "x"*300_000
+        record["messages"].append({"role": "assistant", "reasoning_details": [{"data": blob}]})
+        self.db.execute("UPDATE episodes SET record=? WHERE model=? AND cid=?", (json.dumps(record), model, cid))
+        requests, amount = m.select_requests(self.db, self.tasks, model, m.CAP)
+        self.assertEqual(len(requests), 3)
+        self.assertEqual(requests[0]["body"]["messages"][-1]["reasoning_details"][0]["data"], blob)
+        self.assertGreater(amount, 0)
+        for model in m.RATES:
+            self.assertEqual(m.rates_for(model, m.LONG_THRESHOLD-1), m.RATES[model])
+            _, b, _, d = m.RATES[model]
+            body = requests[0]["body"]
+            n = len(m.encode(body)) + 2048 + 64*len(body["messages"])
+            self.assertAlmostEqual(m.reserve(model, body), (2*d*n + 1.5*b*m.MAX_TOKENS)*1.05/1e6)
+
+    def test_long_pricing_per_request(self):
+        model = self.model
+        m.submit(self.db, self.tasks, self.api, model)
+        batch = self.api.call("/batches/1")
+        batch["usage"]["prompt_tokens"] = 274000
+        batch["results"][0]["response"]["body"]["usage"]["prompt_tokens"] = 272000
+        a, b, _, _ = m.RATES[model]
+        self.assertAlmostEqual(m.charge(model, batch["usage"]), (274000*a + 300*b)/1e6)
+        m.collect(self.db, self.tasks, model, "1", list(self.tasks), batch)
+        paid, raw = self.db.execute("SELECT paid, usage FROM batches").fetchone()
+        self.assertAlmostEqual(paid, (546000*a + 350*b)/1e6)
+        self.assertAlmostEqual(m.charge(model, json.loads(raw)), paid)
