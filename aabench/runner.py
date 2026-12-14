@@ -33,7 +33,7 @@ from .env import ENV_VERSION, CrossExamination
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data" / "benchmark.jsonl"  # the original game text ("og")
 DATA_MAIN = ROOT / "data" / "benchmark_main.jsonl"  # the same tasks reworded and renamed (aabench/decontam.py)
-VARIANTS = {"main": DATA_MAIN, "og": DATA}
+VARIANTS = {"main": DATA_MAIN, "og": DATA, "counterfactual": DATA_MAIN}
 DEFAULT_VARIANT = "main"
 RESULTS = ROOT / "results"
 OPENROUTER_URL = "https://openrouter.ai/api/v1/chat/completions"
@@ -82,11 +82,12 @@ def _main_tools(tools: list[dict]) -> list[dict]:
 
 
 def tools_for(task: dict) -> list[dict]:
-    return TOOLS_MAIN if task.get("variant") == "main" else TOOLS
+    return TOOLS_MAIN if task.get("variant") in ("main", "counterfactual") else TOOLS
 
 
 def system_prompt(task: dict, max_penalties: int) -> str:
-    return (SYSTEM_PROMPT_MAIN if task.get("variant") == "main" else SYSTEM_PROMPT).format(max_penalties=max_penalties)
+    prompt = SYSTEM_PROMPT_MAIN if task.get("variant") in ("main", "counterfactual") else SYSTEM_PROMPT
+    return prompt.format(max_penalties=max_penalties)
 
 TOOLS = [
     {"type": "function", "function": {
@@ -127,12 +128,15 @@ def load_tasks(ids=None, games=None, cases=None, kinds=None, mode: str | None = 
                variant: str = DEFAULT_VARIANT) -> list[dict]:
     """Benchmark tasks, optionally only those in `mode` ("text" or "multimodal"). `variant` picks the
     main benchmark (names and wording changed, see aabench/decontam.py) or "og" (the original game
-    text); each task is tagged with it, which decides the prompts."""
+    text). The counterfactual variant compiles new testimony on the main text cohort."""
     path = VARIANTS[variant]
     if not path.exists():
         raise SystemExit(f"{path.relative_to(ROOT)} not found — run `python -m aabench "
-                         f"{'decontam' if variant == 'main' else 'build'}` first.")
+                         f"{'decontam' if variant != 'og' else 'build'}` first.")
     tasks = [dict(json.loads(l), variant=variant) for l in path.read_text().splitlines() if l.strip()]
+    if variant == "counterfactual":
+        from .counterfactual import compile_tasks
+        tasks = compile_tasks([t for t in tasks if "text" in t["modes"]])
     if ids:
         want = set(ids)
         tasks = [t for t in tasks if t["id"] in want or any(t["id"].startswith(i + "-") for i in want)]
@@ -155,7 +159,7 @@ def initial_prompt(task: dict, env: CrossExamination) -> str:
     The wiki's case infobox (defendant, victim, ...) is deliberately not used: it records how the
     case turns out, e.g. a victim's true identity. Who's who comes from the Court Record profiles,
     as they read at this point in the game."""
-    if task.get("variant") == "main":
+    if task.get("variant") in ("main", "counterfactual"):
         head = ["## Cross-examination"]
     else:
         head = [f"# {task['game_title']}", f"## Case: {task['case']}", "",
@@ -644,6 +648,8 @@ def run_variant(config: dict) -> str:
 
 
 def variant_label(config: dict) -> str:
+    if run_variant(config) == "counterfactual":
+        return "counterfactual benchmark (alternate testimony and solutions)"
     return ("main benchmark (renamed and reworded, no game or case titles)" if run_variant(config) == "main"
             else "OG benchmark (original game text)")
 
@@ -676,6 +682,8 @@ def summary_markdown(summary: dict, config: dict) -> str:
         fpa = "—" if b["first_present_accuracy"] is None else f"{b['first_present_accuracy']:.1%}"
         lines.append(f"| {name} | {b['episodes']} | {b['solved']} | {b['solve_rate']:.1%} | "
                      f"{b['clean_solve_rate']:.1%} | {b['avg_penalties']} | {fpa} |")
+    if not o:
+        return "\n".join(lines[:-2] + ["No scored episodes yet.", ""])
     row("**Overall**", o)
     for g, b in summary["by_game"].items():
         row(g, b)
@@ -946,6 +954,10 @@ def run(tasks: list[dict] | None = None, model: str = DEFAULT_MODEL, *, concurre
     else:
         from .models import check, check_table
         variant = _tasks_variant(tasks)
+        if variant == "counterfactual":
+            if mode == "multimodal":
+                raise SystemExit("The counterfactual variant is text-only.")
+            mode = "text"
         row = check(model, api_key, mode, probe)
         if not quiet:
             print(check_table([row]), flush=True)
@@ -955,6 +967,8 @@ def run(tasks: list[dict] | None = None, model: str = DEFAULT_MODEL, *, concurre
                           temperature=temperature, max_tokens=max_tokens, reasoning_effort=reasoning_effort,
                           check=row, variant=variant)
     config = json.loads((out_dir / "config.json").read_text())
+    if config.get("driver") == "openai_matrix":
+        raise SystemExit("Use scripts/openai_matrix.py with the existing budget ledger to resume this run.")
     key = str(out_dir.resolve())
     with _ACTIVE_LOCK:
         st = run_status(out_dir)
@@ -1137,6 +1151,10 @@ def run_batch(models: list[str] | None = None, tasks: list[dict] | None = None, 
         if not quiet:
             print(f"Checking {len(models)} model(s)" + (" (one test request each)" if probe else "") + " …", flush=True)
         variant = _tasks_variant(tasks)
+        if variant == "counterfactual":
+            if mode == "multimodal":
+                raise SystemExit("The counterfactual variant is text-only.")
+            mode = "text"
         rows = check_many(models, api_key, mode, probe)
         table = check_table(rows)
         if not quiet:

@@ -7,7 +7,7 @@ dialogue choices or requests for evidence pause until the player answers. The
 cross-examination is won when a branch leads to the dialogue that follows it in the transcript,
 or, for testimonies with nothing to contradict, once the required statements have been pressed.
 
-All dialogue comes from the game. The only other text is short bracketed markers for game state:
+Counterfactual tasks supply their own alternate dialogue. The only other text is short bracketed markers for game state:
 choices on offer, penalties, testimony and Court Record changes, and the end of the
 cross-examination.
 """
@@ -52,7 +52,7 @@ def condition(label: str) -> str:
 class CrossExamination:
     def __init__(self, task: dict, max_penalties: int = 5):
         self.task = task
-        self.main = task.get("variant") == "main"
+        self.main = task.get("variant") in ("main", "counterfactual")
         self.max_penalties = max_penalties
         self.st = {s["index"]: s for s in task["statements"]}
         self.order = [s["index"] for s in task["statements"]]

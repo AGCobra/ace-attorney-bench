@@ -14,9 +14,10 @@
     python -m aabench verify                check every shown string against the wiki's rendered pages
     python -m aabench decontam [CASES]      build data/benchmark_main.jsonl (the main benchmark) and check it
 
-Two variants of the benchmark: "main" (the default) is the decontaminated one: every name and many
+Three variants of the benchmark: "main" (the default) is the decontaminated one: every name and many
 words are changed, the wording of statements and evidence is rewritten with the same meaning, and the
-prompt doesn't name the game, case or cross-examination. "og" is the original game text. Pick with
+prompt doesn't name the game, case or cross-examination. "og" is the original game text.
+"counterfactual" changes the testimony and winning actions on the 120 text tasks. Pick with
 --variant on list, show, play, run and oracle; a resumed run keeps its own.
 """
 
@@ -34,7 +35,7 @@ from .env import CrossExamination
 
 def _variant(p: argparse.ArgumentParser) -> None:
     p.add_argument("--variant", choices=sorted(runner.VARIANTS), default=runner.DEFAULT_VARIANT,
-                   help="main: renamed and reworded, no game or case titles in the prompt (default); og: original text")
+                   help="main: renamed and reworded, no game or case titles in the prompt (default); og: original text; counterfactual: alternate facts and solutions")
 
 
 def _filters(p: argparse.ArgumentParser) -> None:
@@ -256,9 +257,9 @@ def play(a) -> int:
             print(env.testimony_text())
         elif cmd == "record":
             print(env.record_text())
-        elif cmd == "press":
+        elif cmd in ("press", "probe"):
             print(env.act("press", {"statement": rest}))
-        elif cmd == "present":
+        elif cmd in ("present", "show"):
             num, _, item = rest.partition(" ")
             if not num.isdigit():
                 num, item = None, rest

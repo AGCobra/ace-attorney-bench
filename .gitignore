@@ -18,3 +18,6 @@ results/**/.*.tmp
 # before/after review sheets from `python -m aabench.imagedit --sheet`
 data/images/main/_sheets/
 data/decontam/fonts/
+
+# Local budget ledger and resumable queue for the OpenAI batch comparison
+/.openai-batch/

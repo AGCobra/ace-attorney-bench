@@ -20,7 +20,7 @@ have been pressed; presenting anything there just costs penalties. A presentatio
 up costs a penalty, and 5 penalties (configurable) lose the case.
 
 The model is told only this. The system prompt doesn't hint at strategy, and nothing says whether
-the testimony has a contradiction. Every line the model sees is game text, except the system
+the testimony has a contradiction. In OG the model sees game text, except the system
 prompt, the game and case title (OG variant only), short bracketed markers for game state (`[Penalties: 1/5]`,
 `[Choose: 1) … | 2) …]`, `[Present evidence]`, `[Testimony updated]`) and image descriptions for
 text-only models.
@@ -39,7 +39,14 @@ python3 charts/benchmark_images.py   # the charts, into benchmark_images/
 python3 charts/build_site.py         # docs/index.html and docs/images/
 ```
 
-## Two variants: main and OG
+## Three variants
+
+The [counterfactual benchmark](COUNTERFACTUAL.md) pairs all 120 text tasks with alternate
+testimony, new probe replies and different solutions. It uses the main version's initial
+Court Record, prompt and tools. Run `python3 -m aabench oracle --variant counterfactual`
+to check the full set offline.
+
+### Main and OG
 
 Models have very likely read these games' scripts, so the default benchmark is a **decontaminated
 copy** of every task (`data/benchmark_main.jsonl`, built by `aabench/decontam.py` from the tables in
@@ -75,7 +82,7 @@ structure, references between labels and statements, random play compared step b
 OG task, the oracle's winning line, original names left anywhere in shown text (in capitals too),
 new names that clash with original ones, and table entries that match nothing.
 
-Both variants run in either mode. For multimodal runs the main variant shows edited copies of the
+OG and main run in either mode. Counterfactual supports text only. For multimodal runs the main variant shows edited copies of the
 69 pictures whose text named someone or something (a sign, a letter, a map label, a name written in
 blood...) or showed a clock time the case moved (a timestamp, the hands of a watch). The edits are
 listed in `data/decontam/images.json`, each with the text it replaces, and
@@ -85,7 +92,7 @@ face is the easiest way to recognise the game; the profile's text is still in th
 one portrait a solution needs (comparing it with a photo) stays. Other drawings of characters
 inside evidence (photos, posters) stay too, as the evidence depends on them.
 
-Pick the variant with `--variant main|og` (default `main`) on `list`, `show`, `play`, `run` and
+Pick the variant with `--variant main|og|counterfactual` (default `main`) on `list`, `show`, `play`, `run` and
 `oracle`. A run records its variant and a resumed run keeps it; runs from before the variants
 existed count as OG.
 
