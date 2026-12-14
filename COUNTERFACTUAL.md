@@ -85,3 +85,20 @@ changes. Starting with an empty ledger schedules a new paid evaluation.
 `.openai-batch/progress.json` shows the counts and budget after each update.
 Per-run configs, resumable records, episodes and summaries are under results/.
 The SQLite file and API credential are never part of the tracked results.
+
+### Publishing completed results
+
+The publisher uses only the existing ledger and run files. It checks all 1,440
+finished episodes against the original ledger, validates all batch costs and BYOK
+flags, and checks the exported configs, task IDs and scores. It preserves all five
+files in each run directory byte for byte, including provider response fields
+retained by the runner. It also includes the final batch progress file, aggregate
+billing and a Markdown comparison. The ledger itself stays local.
+
+Use the UTC run timestamp from the results folder with
+`python3 scripts/publish_openai_matrix.py --stamp YYYYMMDD-HHMMSS` for validation.
+With `--push-from BASE` the publisher may make a single results commit on the
+specified source commit of `codex/counterfactual-openai` and push it to the
+original repository. It checks the committed bytes before pushing and verifies
+the remote commit afterward. It never force pushes. Repeating the same invocation
+after a network interruption verifies or retries the existing result commit.
