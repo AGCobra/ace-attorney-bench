@@ -1,5 +1,7 @@
 # Ace Attorney Bench
 
+The [audit](reports/20261214-032738/README.md) found that the grader rejected the correct photo in three tasks and that *The Last Testimony* omitted key clues and the warning that players could press only once.
+
 Language models cross-examine witnesses across six Ace Attorney games.
 **0-shot** measures wins with zero penalties. **Game Mode** counts all wins.
 
