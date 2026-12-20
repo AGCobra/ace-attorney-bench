@@ -2,7 +2,15 @@
 
 We [excluded **5/120 questions**](reports/20261214-032738/README.md) from both versions’ scores because three had incorrect answer keys and two lacked essential clues.
 
-Language models cross-examine witnesses across six Ace Attorney games.
+Language models cross-examine witnesses from the **six mainline Ace Attorney games**.
+
+1. *Phoenix Wright: Ace Attorney*
+2. *Phoenix Wright: Ace Attorney - Justice for All*
+3. *Phoenix Wright: Ace Attorney - Trials and Tribulations*
+4. *Apollo Justice: Ace Attorney*
+5. *Phoenix Wright: Ace Attorney - Dual Destinies*
+6. *Phoenix Wright: Ace Attorney - Spirit of Justice*
+
 **0-shot** measures wins with zero penalties. **Game Mode** counts all wins.
 
 ## 0-shot leaderboard

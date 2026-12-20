@@ -89,8 +89,9 @@ Use `--wait-for-quota` to wait for the daily free-request limit to reset.
 ## Data and checks
 
 The [Ace Attorney Wiki](https://aceattorney.fandom.com) supplies the transcripts
-and Court Records. The benchmark covers six games and excludes interactions
-such as rotating 3D evidence or pointing at a location on a map.
+and Court Records for the [six mainline Ace Attorney games](README.md).
+The benchmark excludes interactions such as rotating 3D evidence or pointing
+at a location on a map.
 
 Run `python3 -m aabench oracle` to check for winning paths and
 `python3 -m aabench verify` to compare displayed text with the wiki.
