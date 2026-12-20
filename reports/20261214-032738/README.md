@@ -5,10 +5,10 @@ with one exhibit mapping corrected raises that to **359 of 360 (99.72%)**. All s
 changed results are from *Turnabout Samurai*. The remaining loss involves a
 one-chance rule missing from the prompt. It stays a loss in both score sets.
 
-This snapshot covers **1,430 of 1,440 OpenAI episodes** as of 2026-12-20 00:59 UTC.
-Luna still had seven original and three renamed episodes in progress. Both tables
-use finished episodes as denominators. The [experiment branch][experiment] hosts
-the runner and is the destination for the final batch export.
+**All 1,440 OpenAI episodes are complete.** Luna finished its last seven original
+and three renamed episodes through the regular API using the saved conversations.
+It solved two of those ten, both in the original set. Its final recorded total
+is **310/360 (86.11%)**. The photo correction raises it to **314/360 (87.22%)**.
 
 ## Recorded scores
 
@@ -22,7 +22,7 @@ outcome, action count and penalties for every finished task in both score sets.
 | GPT-6.3 Astra | 117/120 (97.50%) | 116/120 (96.67%) | 120/120 (100%) |
 | GPT-6.2 Sol | 115/120 (95.83%) | 113/120 (94.17%) | 120/120 (100%) |
 | GPT-6.1 Terra | 113/120 (94.17%) | 110/120 (91.67%) | 120/120 (100%) |
-| GPT-6 Luna | 96/113 (84.96%) | 92/117 (78.63%) | 120/120 (100%) |
+| GPT-6 Luna | 98/120 (81.67%) | 92/120 (76.67%) | 120/120 (100%) |
 | Claude Fable 5.2, prior runs | 115/120 (95.83%) | 110/120 (91.67%) | — |
 
 Fable's [original][fable-og] and [renamed][fable-main] runs predate this matrix.
@@ -42,7 +42,7 @@ dialogue. The ceiling on this set limits comparisons of difficulty and memory.
 | GPT-6.3 Astra | 120/120 (100%) | 119/120 (99.17%) | 120/120 (100%) |
 | GPT-6.2 Sol | 118/120 (98.33%) | 116/120 (96.67%) | 120/120 (100%) |
 | GPT-6.1 Terra | 116/120 (96.67%) | 113/120 (94.17%) | 120/120 (100%) |
-| GPT-6 Luna | 98/113 (86.73%) | 94/117 (80.34%) | 120/120 (100%) |
+| GPT-6 Luna | 100/120 (83.33%) | 94/120 (78.33%) | 120/120 (100%) |
 | Claude Fable 5.2, prior runs | 118/120 (98.33%) | 113/120 (94.17%) | — |
 
 The replay changes **28 losses into wins** across the five models. Astra, Sol,
@@ -69,7 +69,7 @@ harder reveals statement 7, stored internally as index 8.
 | [pw1-03-03][photo2] | Witness's Account, cont. | 3 | 1 | 6 |
 | [pw1-03-12][photo3] | After Finding the Body | 7 | 5 | 7 |
 
-For each of the 1,670 finished episodes, including 240 from Fable, the audit
+For each of the 1,680 finished episodes, including 240 from Fable, the audit
 first reproduced the recorded tool replies, result, action count and penalties.
 On copies of the three affected tasks in each of the original and renamed sets,
 it replaced E2 with E6 only on correct branches explicitly labelled for the photo.
@@ -105,16 +105,27 @@ the missing context.
 
 ## Run details and reproduction
 
-The [unmodified OpenAI exports](runs/) contain each configuration, both transcript
-files and both summaries. The same 120 text task IDs were used for original
+The [OpenAI exports](runs/) contain each initial configuration, the full
+transcripts and both summaries. The same 120 text task IDs were used for original
 (`og`), renamed (`main`) and counterfactual. All runs used high reasoning,
 a 40-action limit, five penalties and up to 16,000 output tokens per turn.
 
-OpenAI ran through OpenRouter Batch. All 146 settled batches reported BYOK, as
-did every exported OpenAI turn. At this snapshot the reported upstream cost was
-$15.5862, the OpenRouter charge was $0 and the runner's conservative budget
-estimate was $25.7587. These interim totals exclude the outstanding batch and
-the earlier Fable runs.
+The [experiment runner][experiment] supplied 8,945 turns from 146 settled
+OpenRouter batches. The final 67 turns used regular OpenRouter Chat Completions
+with GPT-6 Luna, OpenAI as the only provider and fallback disabled. Every scored
+turn reported BYOK. The initial configurations identify the original batch route.
+The [continuation log](luna-continuation.json) lists the route change, turn
+counts and usage per request. The [checkpoints](batch-checkpoints/) preserve the
+exact conversations at the switch. Each completed transcript retains its entire
+earlier conversation, including penalties and actions already taken.
+
+Reported upstream costs were $15.5862 for the settled batches and $0.0582 for
+the regular API, **$15.6445** combined before rounding. OpenRouter reported $0
+in additional charges. The earlier Fable runs are separate. One ten-request
+batch submitted before the switch was still in progress at 2026-12-20 01:27 UTC
+with zero completed requests. OpenRouter declined cancellation for this
+organization. Any later charges are outside these totals. Its responses are
+excluded from scoring so that each task counts once.
 
 To check the CSVs, run these commands from the repository root. The separate
 checkout supplies the [exact benchmark revision][source] and saved Fable records.

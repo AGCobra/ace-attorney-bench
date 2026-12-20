@@ -37,6 +37,25 @@ def files(source, model, variant):
             [json.loads(line) for line in read("episodes.jsonl").splitlines()], [])
 
 
+def check_continuation(log, variant, done):
+    """Verify the switch to regular Chat Completions at the saved Luna turns."""
+    path = HERE / "batch-checkpoints" / f"{variant}.jsonl"
+    original = {e["id"]: e for e in map(json.loads, path.read_bytes().splitlines())}
+    entries = [row for row in log["episodes"] if row["variant"] == variant]
+    assert len(entries) == len(original) == {"og": 7, "main": 3}[variant]
+    assert set(original) == {row["task"] for row in entries}
+    final = {e["id"]: e for e in done}
+    for row in entries:
+        before, after = original[row["task"]], final[row["task"]]
+        assert before["turns"] == before["usage"]["is_byok"] == row["batch_turns"]
+        assert after["messages"][:len(before["messages"])] == before["messages"]
+        assert after["turns"] - before["turns"] == len(row["usage"]) == row["regular_turns"]
+        assert all(turn["is_byok"] is True for turn in row["usage"])
+        for field in ("prompt_tokens", "completion_tokens", "total_tokens"):
+            assert after["usage"][field] == before["usage"][field] + sum(
+                turn[field] for turn in row["usage"])
+
+
 def check_context(runner, task, messages):
     """Verify the omitted warning and every possible first press in The Last Testimony."""
     env = runner.CrossExamination(task)
@@ -126,6 +145,10 @@ def main():
     tasks = {v: {t["id"]: t for t in runner.load_tasks(mode="text", variant=v)} for v in variants}
     ids = set(tasks["og"])
     assert len(ids) == 120 and all(set(group) == ids for group in tasks.values())
+    log = json.loads((HERE / "luna-continuation.json").read_bytes())
+    assert log["model"] == "openai/gpt-6-luna" and log["provider"] == "OpenAI"
+    assert log["reasoning_effort"] == "high" and log["allow_fallbacks"] is False
+    assert sum(r["regular_turns"] for r in log["episodes"]) == log["regular_turns"] == 67
     scores, details = [], []
     for model in MODELS:
         for v in variants if model.startswith("openai/") else FABLE:
@@ -133,11 +156,13 @@ def main():
             assert cfg["variant"] == v and cfg["model"] == model and cfg["mode"] == "text"
             assert (cfg["reasoning_effort"], cfg["max_penalties"], cfg["max_actions"],
                     cfg["max_tokens"]) == ("high", 5, 40, 16000)
-            assert len(done) + len(pending) == 120
+            assert len(done) == 120 and not pending
             assert {e["id"] for e in done + pending} == set(cfg["task_ids"]) == ids
             if model.startswith("openai/"):
                 assert cfg["require_byok"] is True and cfg["via"] == model + ":batch"
                 assert all(e["usage"]["is_byok"] == e["turns"] > 0 for e in done + pending)
+                if model == log["model"] and v in ("og", "main"):
+                    check_continuation(log, v, done)
             counts = dict(model=model, variant=v, finished=len(done), pending=len(pending),
                           recorded_solved=0, recorded_clean=0, replay_solved=0, replay_clean=0)
             for e in sorted(done, key=lambda e: e["id"]):
