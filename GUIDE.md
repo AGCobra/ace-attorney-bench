@@ -28,8 +28,8 @@ to contradict yet. Pressing the right statements can be enough to win.
 
 ## Results and scoring
 
-**0-shot** is the share of finished episodes won with zero penalties.
-**Game Mode** counts every win. Both use the same run and allow multiple
+**0-shot** is the share of scored episodes won with zero penalties.
+**Game Mode** counts every win on those episodes. Both allow multiple
 actions. A model that wins 9 of 10 episodes with penalties in 2 of its wins
 scores 70% in 0-shot and 90% in Game Mode.
 
@@ -38,8 +38,9 @@ without a win ends the episode. Some mistakes cause an immediate loss.
 Interrupted episodes only count once finished.
 
 The [leaderboard](README.md) ranks models by 0-shot on the renamed tasks.
-To reproduce its scores, exclude `pw1-03-01`, `pw1-03-03`, `pw1-03-12` and
-`tt-02-10` from both versions before calculating either rate (116 questions each).
+Text runs keep all 120 episodes. Scoring skips `pw1-03-01`, `pw1-03-03`,
+`pw1-03-12`, `tt-02-10` and `tt-04-01` in both versions, leaving 115.
+The [question review](reports/20261214-032738/task_review.csv) explains each decision.
 
 The runner on this branch uses the original text. The [evaluation revision][source]
 also supports renamed tasks. These keep the same contradictions, omit game
@@ -63,7 +64,7 @@ or `--sample 10 --seed 0` to select tasks.
 
 | Input mode | Tasks | Images |
 |---|---:|---|
-| `--mode text` | 120 | Written descriptions. Excludes 53 tasks that require an image to solve. |
+| `--mode text` | 120 (115 scored) | Written descriptions. Omits 53 image-answer tasks. |
 | `--mode multimodal` | 173 | Actual images, with full-resolution tiles for large ones. |
 
 The default, `--mode auto`, selects multimodal for vision models. Use

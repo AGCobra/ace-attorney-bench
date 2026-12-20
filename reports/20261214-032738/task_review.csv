@@ -1,0 +1,121 @@
+task,title,decision,finding,example_actions
+pw1-01-01,Witness's Account,keep,The stated discovery time precedes the autopsy's death window.,"present(E2,9)"
+pw1-01-02,The Time of Discovery,keep,The blackout rules out a working television at the stated time.,"present(E5,1)"
+pw1-01-03,Hearing the Time,keep,"The only listed weapon looks like a statue, which calls for an explanation of the clock claim.","present(E3,2)"
+pw1-02-01,Maya Fey's Arrest,keep,Question why a witness account justified the arrest to elicit the claim of hard evidence.,press(5)
+pw1-02-02,Hard Evidence,keep,Instant death rules out writing the name after the blow.,"present(E6,2)"
+pw1-02-03,Witness's Account,keep,Challenge the witness's identification of the attacker through the dialogue options.,press(3) choose(2)
+pw1-02-04,Witness's Account,keep,The weapon looks like a statue. Question how the witness recognized a clock.,"present(E2,5)"
+pw1-02-05,Miss May's Room Service,keep,Press the last two room service statements to complete the account.,press(4) press(5)
+pw1-02-06,Witness's Account,keep,Press for the direction of flight and compare it with the earlier account.,"press(8) present(E10,8)"
+pw1-02-07,"She Ran to the ""Left""",keep,"The autopsy describes a blow and possible survival. Its wording is weaker than the claim of a single blow in the resolution, but it directly bears on the two-hit account.","present(E6,4)"
+pw1-02-09,The Wiretapping,keep,Press through the wiretapping account. The grader counts the third statement on the first pass.,press(1) press(2) press(3) press(4)
+pw1-02-10,The Wiretapping,keep,The light stand was bought after the alleged visit.,"present(E4,1)"
+pw1-03-01,Witness's Account,exclude,The source requires the photo. The grader rejects it and accepts the unrelated attorney request.,
+pw1-03-02,The Man in the Photo,keep,Ask about the person in the photo and follow the account through the final statements.,press(2) press(4) press(5)
+pw1-03-03,"Witness's Account, cont.",exclude,The source requires the photo to challenge the single visitor claim. Only the letter scores.,
+pw1-03-04,The Other Person,keep,Ask who was in the discarded photo.,press(4)
+pw1-03-05,My Lips Were Sealed,keep,Question the other attendees and ask for a break to investigate.,press(2) choose(2)
+pw1-03-06,The Day of the Murder,keep,Establish the steak break and challenge the claim that nobody left their seat.,press(5) choose(3) press(7) choose(1)
+pw1-03-07,The Break,keep,Follow up on the length of the break and the claim that murder was impossible.,press(1) press(3)
+pw1-03-08,Witness's Account,keep,The camera description says the witness always carries it.,"present(E15,9)"
+pw1-03-09,What I Saw,keep,Press for what the witness actually saw when the action stopped.,press(4) choose(2)
+pw1-03-10,No Photo?,keep,Compare the deleted shots with the album documenting every victory.,"press(5) choose(1) present(E14,5)"
+pw1-03-11,The Day of the Murder,keep,Pressing singles out the steak claim. The bone on the other plate provides a comparison even though the trailer plates are unseen.,"present(E17,6)"
+pw1-03-12,After Finding the Body,exclude,The photo is rejected on the revealed injury statement. The unrelated letter wins.,
+pw1-04-01,The Arrest of Edgeworth,keep,Press about the arrest and the updated final statement. The weapon exhibits are unnecessary.,press(5) press(6)
+pw1-04-02,Witness's Account,keep,Follow up on the eyewitness details using the available options.,press(2) choose(1) press(4) choose(1) press(5) press(6) choose(1)
+pw1-04-06,The Night of the Murder,keep,Question the identification and reported words of the man leaving the scene.,press(6) press(7)
+pw1-04-07,The Night of the Murder,keep,"The earlier deposition reports two shots, contradicting the single shot.","present(E12,6)"
+pw1-04-09,Why I Left Court,keep,Ask why the witness left the courtroom and follow up on the explanation.,press(4) press(5)
+pw1-04-10,Who Is Your Owner?,keep,Compare the safe code and the parrot's name with the date and fiancée in the case file.,press(1) choose(3) choose(1) present(E19) choose(1) press(1) choose(2) choose(1) present(E19) choose(3)
+pw1-05-06,"Crime Report, Sir!",keep,Press through the five statements of the crime report.,press(1) press(2) press(3) press(4) press(5)
+pw1-05-16,Evidence & Forgery,keep,The defendant's family ties and authority identify a plausible accomplice.,press(5) press(5) choose(2) present(P4)
+jfa-01-01,Decisive Evidence,keep,The name written on the ground is spelled differently from the defendant's profile in each version.,"present(P1,3)"
+jfa-01-02,Dustin and Maggey,keep,Pursue the gift and insist that its details matter.,press(5) choose(1) choose(1)
+jfa-01-03,Writing on the Ground,keep,The description omits which hand the glove fits. A custom baseball glove is the one personal item that tests the claimed handedness.,"present(E6,6)"
+jfa-01-04,What I Saw That Day,keep,The glove's bright yellow color explains what the witness mistook for a banana.,"present(E7,6)"
+jfa-01-05,What Happened Next,keep,Compare the stated call time with the time of death and the claim of an immediate call.,"present(E3,2)"
+jfa-02-01,Cause of Death,keep,Press the cause of death and weapon statements. No exhibit is required.,press(1) press(2) press(3) press(5)
+jfa-02-04,Witness's Account,keep,Follow the witness account through the dialogue options about the folding screen.,press(1) press(2) press(3) press(4) choose(1) press(5) choose(1)
+jfa-02-05,"Witness' Account, Pt.2",keep,Press the claim about taking a photograph to bring out the second shot.,press(4)
+jfa-02-06,Maya's Escape,keep,Question the account of the escape before declining further questions.,press(2) choose(1) press(3) choose(1) press(4) press(6) choose(2)
+jfa-02-08,"After the Murder, Pt.2",keep,The urn description places the child repairing it in the hallway the witness crossed.,"press(3) press(4) choose(2) choose(1) choose(1) present(E15,5) present(P3)"
+jfa-02-10,I Wouldn't Be Allowed,keep,Press for the car's UK origin and compare the right door in the interview with the claimed seat.,"present(E7,5)"
+jfa-03-01,Details of the Events,keep,Follow up on the box contents and press for the remaining details.,press(5) choose(3) press(6) press(1)
+jfa-03-03,About the Proposal,keep,The engraved ring is in the record despite the claim that it is still in the witness's pocket.,"present(E11,3)"
+jfa-03-04,Witnessing Max,keep,Asking about the greeting reveals hostility. The grader also accepts the profile of the person the witness was waiting for.,"present(E8,4)"
+jfa-03-05,What You Witnessed,keep,Press the window account to change it and challenge what the witness could see.,press(3) choose(2) press(6) choose(2)
+jfa-03-07,"The Silhouette, Part 2",keep,The hat left at the scene challenges the claim that the figure wore it throughout.,"present(E4,4)"
+jfa-04-01,Bare Facts of the Case,keep,Press through the account of the crime scene. No exhibit is required.,press(3) press(4) press(5)
+jfa-04-02,Why Arrest Engarde?,keep,The hotel engraving on the knife undermines the claim that the defendant bought it.,"present(E16,6)"
+jfa-04-03,What You Witnessed,keep,Ask about the clothing and compare the jacket with the bloody button found in the costume.,"press(5) choose(3) choose(2) present(E17,6)"
+jfa-04-04,Who I Saw,keep,The costume's mechanical arm and the fingerprints on the knife call the stabbing account into question.,"present(E16,5)"
+jfa-04-07,The Guitar Case,keep,Compare the marks on the guitar case with the witness's prints on the glass.,"present(E8,2) choose(2) present(E9)"
+jfa-04-08,Protecting Matt,keep,"The autopsy puts the bleeding wound after death, undermining the account of the bloody button.","press(4) present(E15,4)"
+jfa-04-10,"My ""Crime""",keep,Question the witness about each part of the admitted crime.,press(1) press(2) press(3) press(4) press(5) press(6)
+jfa-04-11,Visit to Matt's Room,keep,Return to the bellboy after questioning the visit and follow up on the tip.,press(4) press(3) press(3) choose(2)
+jfa-04-13,Their Second Meeting,keep,"Ask about the object until the witness describes a wooden statue, then compare the figurine.","press(2) choose(1) press(2) choose(2) present(E26,3)"
+jfa-04-14,The Bear Figurine,keep,Press through the five statements about the figurine.,press(1) press(2) press(3) press(4) press(5)
+jfa-04-15,About My Client,keep,Follow up on trust and the offer to disclose the client's name.,press(3) press(2) press(4)
+jfa-04-16,"About My Client, Pt. 2",keep,Bringing a full drink to the victim casts doubt on knowing he was dead.,"present(E9,5)"
+jfa-04-17,Request Taking,keep,Press for the client's identity and compare the pronoun with the manager's profile.,"press(3) choose(1) choose(2) choose(1) present(P8,4)"
+tt-01-02,What Really Happened,keep,Pursue the pharmacology department and the events of the encounter.,press(2) choose(2) press(6)
+tt-01-04,What I Witnessed,keep,The earlier account records a loud noise when the victim fell on the umbrella.,"press(3) choose(2) present(E6,4)"
+tt-01-06,How I Met My Feenie,keep,Inspect the police report to find a different reason for the courthouse visit.,"press(2) choose(2) present(E10,3)"
+tt-01-07,The Poisoning,keep,The victim's pharmacology background gives the witness a possible source of poison.,"present(P3,5)"
+tt-02-01,Mask☆DeMasque's Crimes,keep,Compare the plain urn and its stated value with the thief's usual targets.,"present(E4,4)"
+tt-02-02,What I Witnessed,keep,The torn brooch suggests contact despite the claim of being knocked out immediately.,"present(E14,3)"
+tt-02-03,Fight With The Thief,keep,"With the witness's back to the wall, a blow to the back of the head needs explaining.","press(5) choose(3) choose(2) present(E6,5)"
+tt-02-04,Mask☆DeMasque's Identity,keep,The wallet and office key card tie the suspect to a different location that night.,"present(E11,2)"
+tt-02-05,My Visit To KB Security,keep,The threat of exposure and the relationship in the profiles point to the suspect's wife.,"press(2) choose(1) present(P10,3)"
+tt-02-06,At the CEO's Office,keep,The timed buzzer alert conflicts with spending ten minutes hiding the body.,"press(3) press(3) choose(2) present(E18,5)"
+tt-02-08,The Sacred Urn Heist,keep,The calling card describes the spots before the thief claims to have seen the urn.,"present(E6,2)"
+tt-02-10,The Last Testimony,exclude,The only winning press depends on when the costume was disclosed and who could hear it. The prompt omits both facts and the one-chance rule.,
+tt-03-01,The Incident,keep,"Press harder about the scene, the cup and the ticket. The testimony suffices without presenting any items.",press(1) choose(2) press(3) choose(2) press(5) choose(2)
+tt-03-02,The Investigation,keep,Ask about the prescription bag. Its missing contents challenge the claim that nothing else was missing.,"press(4) choose(2) present(E17,6)"
+tt-03-03,What I Witnessed,keep,The apron has conspicuous stains that the witness should have noticed from the front.,"press(4) choose(2) press(5) choose(3) present(E15,6)"
+tt-03-04,About the Victim,keep,The scene description places the cup near the right hand despite the newspaper occupying that hand. The rim description alone is incomplete.,"present(E13,5)"
+tt-03-05,Left Hand or Right Hand,keep,"The hearing injury is omitted. The profile shows the visor on the left, the cup is near the right hand, and the witness links the earpiece side to both. The grader accepts the profile.","present(P7,1)"
+tt-03-07,At Trés Bien,keep,Press for the mirror explanation and compare the reflected side to the actual visor in the profile.,"present(P7,5)"
+tt-03-09,In the Restaurant,keep,Ask about arrival time and check the lottery broadcast time on the flyer.,"present(E20,5)"
+tt-03-10,The Confession,keep,The loan contract and the lender's profile explain who could exert pressure.,"present(E9,2) present(P11)"
+tt-03-11,The Tiger's Alibi,keep,The victim's calendar records a meeting with the witness under his nickname.,"press(2) choose(1) present(E21,3)"
+tt-03-12,"The Victim, Glen Elg",keep,Restaurant matches at the lender's office challenge the claim of never visiting.,"present(E25,5)"
+tt-04-01,Summary of the Incident,exclude,The note specifies a white scarf. The announced trunk photo never appears in the record and no available text reports the scarf's absence.,
+tt-04-05,Melissa Foster's History,keep,Compare the scarf's actual color with the confidential instructions the witness appears to know.,"press(4) choose(2) choose(1) present(E6,5) present(E4)"
+tt-05-02,After My Bath,keep,"The autopsy puts the fall after death, reversing the claimed sequence.","present(E12,5)"
+tt-05-03,Further Details,keep,Inspect the branched blade to challenge the description of a smooth withdrawal.,"press(3) choose(2) present(E11,3)"
+tt-05-05,What I Saw,keep,The hospitalized friend's profile places him on the bridge.,"present(P8,4)"
+tt-05-06,"What I Saw, Pt. 2",keep,The lightning time and fire duration conflict with the short walk and nearly extinguished fire.,"press(4) choose(2) present(E8,5)"
+tt-05-07,The Missing 15 Minutes,keep,"The sketch and the hood transfer are missing. The new statement singles out a white hood as the identifying detail, and the hood is available to challenge that identification.","press(2) choose(2) present(E7,3)"
+tt-05-09,The Real Murderer,keep,Pressing the new line singles out discarding the staff as odd. The staff is available even though its concealed blade is explained later.,"press(3) choose(2) present(E10,4)"
+tt-05-10,The Battle,keep,Compare the direction of the attack with the wound in the victim's back.,"present(E12,4)"
+tt-05-11,Sister Iris's Cover-Up,keep,Compare the claimed crossing after snowfall with the weather report and bridge fire.,"present(E8,4)"
+tt-05-13,The Plan,keep,Press for a personal revenge motive. The older sister's profile and the writing on the lantern offer a lead.,"press(1) press(2) press(3) press(4) press(5) present(P2,6)"
+tt-05-14,At the Inner Temple,keep,The stone lantern was unlit and could not have illuminated the attacker.,"press(4) choose(2) present(E21,5)"
+tt-05-15,The Killer,keep,The writing still visible on the lantern challenges the claimed cleanup.,"press(3) press(4) press(2) present(E21,3)"
+tt-05-17,The Time of the Murder,keep,The scream and return attack point to the dagger bearing someone else's blood.,press(5) choose(1) present(E20)
+aj-02-01,"Wocky Kitaki's ""Truth""",keep,Follow up on the defendant's account by pressing the final three statements.,press(3) press(4) press(5)
+aj-02-04,From Shot to Call,keep,Press through the account and answer the dialogue prompt about the scene.,press(1) press(2) press(3) press(4) choose(1)
+aj-02-05,From Shot to Call,keep,Ask about the claimed phone call to bring up the call record.,press(3)
+aj-02-07,Wocky's Plan,keep,P6 has a placeholder name and a wrong portrait. The other unnamed woman is the detective. The witness's relationship and access support choosing P6 by elimination.,press(5) choose(2) present(P6)
+aj-02-09,The Meraktis Clinic 2,keep,Challenge the witness's dismissal of where the shot struck.,press(5)
+dd-02-03,Guarding the Foyer,keep,Inspect the wrestling schedule and compare it with the claim of uninterrupted watch.,"present(E14,3)"
+dd-02-06,What L'Belle Saw,keep,Compare the claimed escape toward the phone with the eyewitness account of flight toward the foyer.,"present(E13,5)"
+dd-03-01,The Similarity of the Case and the Script,keep,Press the first and fourth statements about the script and crime.,press(1) press(4)
+dd-03-06,Prof. Means's Work of Art,keep,Question the short time to complete the statue and follow the dialogue to a concession.,press(2) choose(1)
+dd-04-01,Details of the Case,keep,Ask about the details of the case. No exhibit is required to finish.,press(1) press(2) press(3) press(5)
+dd-05-01,Aura Blackquill's Theory,keep,Question who could fit inside the case and take the offered bluff.,press(5) choose(1)
+dd-05-03,Apollo Justice's Accusation,keep,Press through all four statements of the accusation.,press(1) press(2) press(3) press(4)
+dd-05-04,The Embodiment of Justice,keep,Ask about the prints. Compare the right-hand prints with the account of holding the lighter in the left hand.,"press(2) choose(1) present(E18,5)"
+dd-06-03,Hearing the Noise,keep,Question the scattered props and revisit the changed testimony about the costume.,press(4) choose(1) press(4) choose(2)
+soj-02-02,The Understage Passage,keep,Press the last two statements about the passage.,press(4) press(5)
+soj-02-06,My Perfect Alibi,keep,Question the events underlying the alibi.,press(1) press(3) press(4)
+soj-03-02,The Night of the Murder (Amended),keep,Inspect the rites guide for the moon's position when testing the claimed shadows.,"present(E2,2)"
+soj-03-06,I Have an Alibi,keep,Press all three alibi statements.,press(1) press(2) press(3)
+soj-04-01,What Simon Saw,keep,Press through the account of what the witness saw.,press(1) press(2) press(3) press(4) press(5)
+soj-04-04,Uendo's Alibi,keep,The invitation's program is illegible. The master's specialty in soba stories makes the invitation relevant to testing who was due to perform the named routine.,"press(3) choose(2) choose(1) present(E6,5)"
+soj-04-07,Geiru's Buckwheat Allergy,keep,Press the full account of the allergy.,press(1) press(2) press(3) press(4) press(5)
+soj-05-07,What Rayfa Witnessed,keep,The dog and the stolen hat contradict the claim that nobody else entered the courtyard.,"press(2) press(3) choose(3) present(E26,4)"
+soj-05-08,Channeling the Minister,keep,Question the opportunity for channeling and follow the account to the final statement.,press(2) press(3) press(5)

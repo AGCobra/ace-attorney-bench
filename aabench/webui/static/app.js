@@ -20,7 +20,7 @@ function score(count, finished) {
   return count == null || !finished ? '—' : (100 * count / finished).toFixed(1) + '%';
 }
 function scoreLine(row) {
-  return `<div class="scoreline"><strong>0-shot ${score(row.clean, row.finished)}</strong> <span class="meta">Game Mode ${score(row.solved, row.finished)}</span></div>`;
+  return `<div class="scoreline"><strong>0-shot ${score(row.clean, row.scored)}</strong> <span class="meta">Game Mode ${score(row.solved, row.scored)}</span></div>`;
 }
 
 let META = null;
@@ -280,10 +280,11 @@ function renderQueue() {
     return `<li class="${v.current === t.id ? 'sel' : ''}" data-ep="${esc(t.id)}"><span class="id">${esc(t.id)}</span><span class="t">${esc(t.title || t.case)}</span><span class="pill ${esc(status)}">${esc(outcome(status, pen))}${pen !== null ? ' · ' + pen + '!' : ''}</span></li>`;
   }).join('');
   if (row && row.finished) {
-    const avg = row.penalties != null ? row.penalties / row.finished : row.avg_penalties;
+    const avg = row.penalties != null && row.scored ? row.penalties / row.scored : row.avg_penalties;
     $('#tally').innerHTML = `<table><tr><td>Finished</td><td>${row.finished} / ${row.tasks}${row.cut_off ? ` (+${row.cut_off} cut off)` : ''}</td></tr>
-      <tr><td><strong>0-shot</strong></td><td><strong>${row.clean ?? '—'} (${score(row.clean, row.finished)})</strong></td></tr>
-      <tr><td>Game Mode</td><td>${row.solved ?? '—'} (${score(row.solved, row.finished)})</td></tr>
+      <tr><td>Scored</td><td>${row.scored}</td></tr>
+      <tr><td><strong>0-shot</strong></td><td><strong>${row.clean ?? '—'} (${score(row.clean, row.scored)})</strong></td></tr>
+      <tr><td>Game Mode</td><td>${row.solved ?? '—'} (${score(row.solved, row.scored)})</td></tr>
       <tr><td>Avg penalties</td><td>${avg == null ? '—' : avg.toFixed(2)}</td></tr></table>`;
   } else $('#tally').innerHTML = '';
 }

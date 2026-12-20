@@ -191,10 +191,13 @@ def status(a) -> int:
           f"{', waits for the daily limit' if s.get('wait_for_quota') else ''}")
     done = True
     for r in batch["runs"]:
-        st = runner.run_status(runner.ROOT / r["dir"])
+        path = runner.ROOT / r["dir"]
+        cfg = json.loads((path / "config.json").read_text()) if (path / "config.json").exists() else r
+        st = runner.display_status(path, cfg)
         state = st.get("state") or "not started"
         done &= state == "finished"
         print(f"  {r['model']:44} {r['mode']:10} {state:12} {st.get('finished', 0):3}/{st.get('tasks', '?'):<3} "
+              f"scored {st.get('scored', st.get('finished', 0)):3}  "
               f"0-shot {st.get('clean', '—'):>3}  Game Mode {st.get('solved', 0):3}  cut off {st.get('cut_off', 0)}"
               f"{'  now ' + ' '.join(st['in_progress']) if st.get('in_progress') else ''}"
               f"{'  — ' + st['note'] if st.get('note') else ''}")

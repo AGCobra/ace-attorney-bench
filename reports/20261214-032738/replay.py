@@ -1,7 +1,7 @@
-"""Reproduce the recorded scores and the photo-only audit without model calls.
+"""Verify the text review, leaderboard and historical scores without model calls.
 
-Use a checkout of SOURCE for --benchmark. The default checks both CSV files.
-Pass --write to regenerate them. All changes to tasks are in memory.
+Use a checkout of SOURCE for --benchmark. Pass --write to regenerate the score
+and episode CSVs. All changes to tasks are in memory.
 """
 import argparse
 import copy
@@ -9,26 +9,37 @@ import csv
 import io
 import json
 from pathlib import Path
+import re
 import subprocess
 import sys
 
 SOURCE = "c55c52f6a40fa4a9ea5d14b54aef3481254543b8"
 HERE = Path(__file__).resolve().parent
 STAMP = "20261214-032738"
-MODELS = ("openai/gpt-6.3-astra", "openai/gpt-6.2-sol", "openai/gpt-6.1-terra",
-          "openai/gpt-6-luna", "anthropic/claude-fable-5.2")
-FABLE = {"og": "20261110-171652", "main": "20261110-171657"}
+OPENAI = ("openai/gpt-6.3-astra", "openai/gpt-6.2-sol", "openai/gpt-6.1-terra", "openai/gpt-6-luna")
+FABLE = "anthropic/claude-fable-5.2"
+CLAUDE = (
+    (FABLE, "high", {"og": "20261110-171652", "main": "20261110-171657"}),
+    ("anthropic/claude-opus-5.5", "high", {"og": "20261014-234931", "main": "20261015-145849"}),
+    ("anthropic/claude-sonnet-5.5", "high", {"og": "20261014-234931", "main": "20261015-145849"}),
+    ("anthropic/claude-haiku-5.5", "high", {"og": "20261014-231646", "main": "20261015-145849"}),
+    ("anthropic/claude-opus-4.5", "high", {"og": "20261130-010150", "main": "20261130-010152"}),
+    ("anthropic/claude-sonnet-4.5", "high", {"og": "20261130-010150", "main": "20261130-010152"}),
+    ("anthropic/claude-opus-5", "none", {"main": "20261202-150555"}),
+    ("anthropic/claude-opus-4.5", "none", {"main": "20261202-150555"}),
+    ("anthropic/claude-opus-5.5", "low", {"main": "20261202-150601"}),
+)
 PHOTO = {"pw1-03-01": [7, 8], "pw1-03-03": [2, 3, 4], "pw1-03-12": [8]}
 
 
-def files(source, model, variant):
+def files(source, model, run_id):
     slug = model.replace("/", "_")
-    if model.startswith("openai/"):
-        base = HERE / "runs" / slug / f"{STAMP}-{variant}"
+    if model in OPENAI:
+        base = HERE / "runs" / slug / run_id
         return [json.loads((base / name).read_bytes()) if name.endswith(".json")
                 else [json.loads(line) for line in (base / name).read_bytes().splitlines()]
                 for name in ("config.json", "summary.json", "episodes.jsonl", "partial.jsonl")]
-    prefix = f"{SOURCE}:results/{slug}/{FABLE[variant]}/"
+    prefix = f"{SOURCE}:results/{slug}/{run_id}/"
 
     def read(name):
         return subprocess.check_output(["git", "-C", source, "show", prefix + name])
@@ -73,18 +84,74 @@ def check_context(runner, task, messages):
         assert fresh.result()["status"] == ("solved" if statement == 9 else "lost")
 
 
+def check_review(runner, tasks):
+    """Replay the same public actions in each version. Never select by hidden item name."""
+    with (HERE / "task_review.csv").open(encoding="utf-8") as f:
+        review = list(csv.DictReader(f))
+    ids = {row["task"] for row in review}
+    assert len(review) == len(ids) and ids == set(tasks["og"]) == set(tasks["main"])
+    for variant in ("og", "main"):
+        aliases = {"press": "probe", "present": "show"} if variant == "main" else {}
+        for row in review:
+            tid = row["task"]
+            assert row["decision"] in ("keep", "exclude") and row["finding"]
+            if row["decision"] == "exclude":
+                assert not row["example_actions"]
+                continue
+            env = runner.CrossExamination(tasks[variant][tid])
+            for action in row["example_actions"].split():
+                name, first, statement = re.fullmatch(
+                    r"(press|choose|present)\(([EP]?\d+)(?:,(\d+))?\)", action).groups()
+                if name == "present":
+                    assert first in {item["slot"] for item in env.record}
+                    args = {"evidence": first}
+                    if statement:
+                        args["statement"] = int(statement)
+                else:
+                    args = {"option" if name == "choose" else "statement": int(first)}
+                assert not env.done, (tid, action)
+                env.act(aliases.get(name, name), args)
+                assert not env.stats["invalid"], (tid, variant, action)
+            result = env.result()
+            assert result["solved"] and not result["penalties"] and result["actions"] <= 40, (tid, variant)
+
+        # The detective announces a photo but it is never added. Only the note is available.
+        env = runner.CrossExamination(tasks[variant]["tt-04-01"])
+        for number in (1, 4):
+            reply = env.act(aliases.get("press", "press"), {"statement": number})
+        assert "Photo added to the Court Record" in reply
+        assert "white scarf" in env.act("inspect", {"item": "E4"}).lower()
+        assert not env.incoming and not any("photo" in item["display_name"].lower() for item in env.record)
+    kept = {row["task"] for row in review if row["decision"] == "keep"}
+    print("task_review.csv verified", len(review), "paired tasks,", len(kept), "winning paths per version")
+    return kept
+
+
+def verify_episode(runner, task, episode):
+    saved, messages = episode["result"], episode["messages"]
+    # Early Claude runs predate the variant field. Verify the actual prompts.
+    if episode["model"] not in OPENAI:
+        assert messages[0]["content"] == runner.system_prompt(task, 5)
+        assert messages[1]["content"] == runner.initial_prompt(task, runner.CrossExamination(task))
+    original = runner.replay_messages(task, messages, 5, 40, False)
+    assert original is not None, (episode["model"], task["id"])
+    result = original[0].result()
+    if result["status"] == "playing":  # runner finalizes these outside the environment
+        if result["actions"] >= 40:
+            result["status"] = "out_of_actions"
+        else:
+            replies = [m for m in messages if m["role"] == "assistant"]
+            assert len(replies) >= 4 and not any(m.get("tool_calls") for m in replies[-4:])
+            result["status"] = "no_tool_calls"
+    for key in ("solved", "status", "actions", "penalties"):
+        assert saved[key] == result[key], (episode["model"], task["id"], key)
+
+
 def audit(runner, task, episode):
     from aabench.parse import present_targets
     from aabench.records import RecordItem
 
     saved, messages = episode["result"], episode["messages"]
-    original = runner.replay_messages(task, messages, 5, 40, False)
-    assert original is not None, (episode["model"], task["id"])
-    result = original[0].result()
-    if result["status"] == "playing" and result["actions"] >= 40:
-        result["status"] = "out_of_actions"  # runner finalizes this outside the environment
-    for key in ("solved", "status", "actions", "penalties"):
-        assert saved[key] == result[key], (episode["model"], task["id"], key)
     if task["variant"] == "counterfactual" or task["id"] not in PHOTO:
         return saved, ("", "", "", "")
 
@@ -116,16 +183,27 @@ def audit(runner, task, episode):
     return saved, ("E2 " + letter, "E6 " + photo, "", "")
 
 
+def leaderboard_row(model, variant, effort, run_id, done, kept):
+    results = [e["result"] for e in done if e["id"] in kept]
+    assert len(results) == len(kept) == 115
+    solved = sum(r["solved"] for r in results)
+    clean = sum(r["solved"] and not r["penalties"] for r in results)
+    return dict(model=model, variant=variant, reasoning_effort=effort, run_id=run_id,
+                scored=len(results), clean=clean, solved=solved,
+                clean_pct=f"{clean / len(results):.2%}", solved_pct=f"{solved / len(results):.2%}")
+
+
 def output(name, rows, write):
     buf = io.StringIO()
     writer = csv.DictWriter(buf, fieldnames=list(rows[0]), lineterminator="\n")
     writer.writeheader()
     writer.writerows(rows)
     data = buf.getvalue().encode()
-    if write:
-        (HERE / name).write_bytes(data)
-    elif (HERE / name).read_bytes() != data:
-        raise SystemExit(f"{name} differs from replay")
+    path = HERE / name
+    if not path.exists() or path.read_bytes() != data:
+        if not write:
+            raise SystemExit(f"{name} differs from replay")
+        path.write_bytes(data)
     print(f"{name} verified ({len(rows)} rows)")
 
 
@@ -145,30 +223,48 @@ def main():
     tasks = {v: {t["id"]: t for t in runner.load_tasks(mode="text", variant=v)} for v in variants}
     ids = set(tasks["og"])
     assert len(ids) == 120 and all(set(group) == ids for group in tasks.values())
+    kept = check_review(runner, tasks)
     log = json.loads((HERE / "luna-continuation.json").read_bytes())
     assert log["model"] == "openai/gpt-6-luna" and log["provider"] == "OpenAI"
     assert log["reasoning_effort"] == "high" and log["allow_fallbacks"] is False
     assert sum(r["regular_turns"] for r in log["episodes"]) == log["regular_turns"] == 67
-    scores, details = [], []
-    for model in MODELS:
-        for v in variants if model.startswith("openai/") else FABLE:
-            cfg, summary, done, pending = files(source, model, v)
-            assert cfg["variant"] == v and cfg["model"] == model and cfg["mode"] == "text"
+    scores, details, leaderboard = [], [], []
+    openai_runs = {v: f"{STAMP}-{v}" for v in variants}
+    runs = [(model, "high", openai_runs) for model in OPENAI]
+    for model, effort, by_variant in [*runs, *CLAUDE]:
+        for v, run_id in by_variant.items():
+            cfg, summary, done, pending = files(source, model, run_id)
+            assert cfg.get("variant", "og") == v and cfg["model"] == model and cfg["mode"] == "text"
+            assert cfg["run_id"] == run_id
             assert (cfg["reasoning_effort"], cfg["max_penalties"], cfg["max_actions"],
-                    cfg["max_tokens"]) == ("high", 5, 40, 16000)
+                    cfg["max_tokens"]) == (effort, 5, 40, 16000)
             assert len(done) == 120 and not pending
             assert {e["id"] for e in done + pending} == set(cfg["task_ids"]) == ids
-            if model.startswith("openai/"):
+            if model in OPENAI:
                 assert cfg["require_byok"] is True and cfg["via"] == model + ":batch"
                 assert all(e["usage"]["is_byok"] == e["turns"] > 0 for e in done + pending)
                 if model == log["model"] and v in ("og", "main"):
                     check_continuation(log, v, done)
+            for e in done:
+                assert e["model"] == model and e.get("variant", "og") == v and not e.get("error")
+                assert e["mode"] == "text"
+                verify_episode(runner, tasks[v][e["id"]], e)
+            overall = summary["overall"]
+            assert overall["episodes"] == len(done)
+            assert overall["solved"] == sum(e["result"]["solved"] for e in done)
+            assert round(overall["clean_solve_rate"] * len(done)) == sum(
+                e["result"]["solved"] and not e["result"]["penalties"] for e in done)
+            if v in ("og", "main"):
+                leaderboard.append(leaderboard_row(model, v, effort, run_id, done, kept))
+
+            # The historical photo audit covered only the four OpenAI models and Fable.
+            if model not in OPENAI and model != FABLE:
+                continue
             counts = dict(model=model, variant=v, finished=len(done), pending=len(pending),
                           recorded_solved=0, recorded_clean=0, replay_solved=0, replay_clean=0)
             for e in sorted(done, key=lambda e: e["id"]):
-                assert e["model"] == model and e["variant"] == v and not e.get("error")
                 task = tasks[v][e["id"]]
-                if e["id"] == "tt-02-10" and model == MODELS[0] and v != "counterfactual":
+                if e["id"] == "tt-02-10" and model == OPENAI[0] and v != "counterfactual":
                     check_context(runner, task, e["messages"])
                 new, (key, photo, action, statement) = audit(runner, task, e)
                 row = dict(model=model, variant=v, task=e["id"], game=e["game"])
@@ -180,14 +276,13 @@ def main():
                 row.update(graded_item=key, source_item=photo, first_changed_action=action,
                            visible_statement=statement)
                 details.append(row)
-            assert summary["overall"]["episodes"] == len(done)
-            assert summary["overall"]["solved"] == counts["recorded_solved"]
             for label in ("recorded", "replay"):
                 for kind in ("solved", "clean"):
                     counts[f"{label}_{kind}_pct"] = f"{counts[f'{label}_{kind}'] / len(done):.2%}"
             scores.append(counts)
     output("scores.csv", scores, args.write)
     output("episodes.csv", details, args.write)
+    output("leaderboard.csv", leaderboard, args.write)
 
 
 if __name__ == "__main__":

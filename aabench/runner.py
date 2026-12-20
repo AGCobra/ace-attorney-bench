@@ -2,7 +2,7 @@
 
 A run is one model in one mode, in results/<model>/<run id>/:
   config.json     settings, the mode, the model check and the task order
-  episodes.jsonl  one line per finished cross-examination; only these are scored
+  episodes.jsonl  one line per finished cross-examination, including unscored tasks
   partial.jsonl   cross-examinations cut off by an API failure, the daily free-request cap or a stop.
                   Resuming continues each from where it stopped, with the same conversation.
   status.json     progress, for the web UI
@@ -26,6 +26,7 @@ import urllib.request
 from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timezone
+from functools import lru_cache
 from pathlib import Path
 
 from .env import ENV_VERSION, CrossExamination
@@ -36,8 +37,14 @@ RESULTS = ROOT / "results"
 OPENROUTER_URL = "https://openrouter.ai/api/v1/chat/completions"
 DEFAULT_MODEL = "nvidia/nemotron-3-ultra-550b-a55b:free"
 PRIMARY_METRIC = "clean_solve_rate"
+# The paired text review is in reports/20261214-032738/task_review.csv.
+UNSCORED_TEXT_IDS = frozenset({
+    "pw1-03-01", "pw1-03-03", "pw1-03-12",  # the grader expects a letter for the photo
+    "tt-02-10",  # the single press depends on omitted trial dialogue
+    "tt-04-01",  # the trunk photo never becomes available
+})
 SCORE_NOTE = ("**0-shot** counts wins with zero penalties. **Game Mode** counts all wins, "
-              "including those after a penalty. Both rates use finished episodes.")
+              "including those after a penalty. Both rates use the scored episodes.")
 
 SYSTEM_PROMPT = """\
 You are the defense attorney in an Ace Attorney trial. A witness is testifying, and you are \
@@ -548,6 +555,11 @@ def run_episode(task: dict, client: OpenRouter, max_penalties: int = 5, max_acti
 
 # --------------------------------------------------------------------------------------- runs
 
+def is_scored(task_id: str, mode: str = "text", variant: str = "og") -> bool:
+    """Only the original and renamed text sets were reviewed. Other sets reuse IDs."""
+    return not (mode == "text" and variant in ("og", "main") and task_id in UNSCORED_TEXT_IDS)
+
+
 def zero_shot(result: dict) -> bool:
     return result["solved"] and result["penalties"] == 0
 
@@ -569,28 +581,36 @@ def _score_cells(block: dict) -> str:
     return f"{first} | {block['solved']} ({block['solve_rate']:.1%})"
 
 
-def summarize(episodes: list[dict]) -> dict:
-    def block(eps):
-        n = len(eps)
-        if not n:
-            return {}
-        solved = [e for e in eps if e["result"]["solved"]]
-        clean = sum(zero_shot(e["result"]) for e in eps)
-        presenting = [e for e in eps if e["result"]["first_present_correct"] is not None]
-        return {
-            "episodes": n,
-            "clean": clean,
-            "clean_solve_rate": round(clean / n, 4),
-            "solved": len(solved),
-            "solve_rate": round(len(solved) / n, 4),
-            "avg_penalties": round(sum(e["result"]["penalties"] for e in eps) / n, 3),
-            "avg_actions": round(sum(e["result"]["actions"] for e in eps) / n, 2),
-            "first_present_accuracy": round(sum(e["result"]["first_present_correct"] for e in presenting)
-                                            / len(presenting), 4) if presenting else None,
-            "statuses": dict(Counter(e["result"]["status"] for e in eps)),
-        }
-    by_game, by_kind, by_answer = defaultdict(list), defaultdict(list), defaultdict(list)
+def _score_block(eps: list[dict]) -> dict:
+    n = len(eps)
+    if not n:
+        return {}
+    solved = [e for e in eps if e["result"]["solved"]]
+    clean = sum(zero_shot(e["result"]) for e in eps)
+    presenting = [e for e in eps if e["result"]["first_present_correct"] is not None]
+    return {
+        "episodes": n,
+        "clean": clean,
+        "clean_solve_rate": round(clean / n, 4),
+        "solved": len(solved),
+        "solve_rate": round(len(solved) / n, 4),
+        "avg_penalties": round(sum(e["result"]["penalties"] for e in eps) / n, 3),
+        "avg_actions": round(sum(e["result"]["actions"] for e in eps) / n, 2),
+        "first_present_accuracy": round(sum(e["result"]["first_present_correct"] for e in presenting)
+                                        / len(presenting), 4) if presenting else None,
+        "statuses": dict(Counter(e["result"]["status"] for e in eps)),
+    }
+
+
+def summarize(episodes: list[dict], *, mode: str = "text", variant: str = "og") -> dict:
+    scored, excluded = [], []
     for e in episodes:
+        if is_scored(e["id"], e.get("mode", mode), e.get("variant", variant)):
+            scored.append(e)
+        else:
+            excluded.append(e["id"])
+    by_game, by_kind, by_answer = defaultdict(list), defaultdict(list), defaultdict(list)
+    for e in scored:
         by_game[e["game"]].append(e)
         by_kind["+".join(e["solution_kinds"])].append(e)
         by_answer["image answer" if e.get("image_answer") else "text-mode task"].append(e)
@@ -599,10 +619,10 @@ def summarize(episodes: list[dict]) -> dict:
         for k, v in e.get("usage", {}).items():
             if isinstance(v, (int, float)):
                 tokens[k] += v
-    return {"primary_metric": PRIMARY_METRIC, "overall": block(episodes),
-            "by_game": {g: block(v) for g, v in by_game.items()},
-            "by_solution_kind": {k: block(v) for k, v in by_kind.items()},
-            "by_task_type": {k: block(v) for k, v in by_answer.items()}, "usage": dict(tokens)}
+    return {"primary_metric": PRIMARY_METRIC, "overall": _score_block(scored), "excluded": sorted(excluded),
+            "by_game": {g: _score_block(v) for g, v in by_game.items()},
+            "by_solution_kind": {k: _score_block(v) for k, v in by_kind.items()},
+            "by_task_type": {k: _score_block(v) for k, v in by_answer.items()}, "usage": dict(tokens)}
 
 
 def summary_markdown(summary: dict, config: dict) -> str:
@@ -619,9 +639,11 @@ def summary_markdown(summary: dict, config: dict) -> str:
     if p and p["finished"] < p["tasks"]:
         lines += [f"**Partial run: {p['finished']} of {p['tasks']} tasks finished.** "
                   f"{p['cut_off']} cut off and {p['not_started']} not started yet; resume the run to continue "
-                  f"(cut-off cross-examinations continue from where they stopped). Only finished tasks are scored.", ""]
+                  f"(cut-off cross-examinations continue from where they stopped). Only eligible finished tasks are scored.", ""]
+    if summary.get("excluded"):
+        lines += ["Excluded from both scores: " + ", ".join(summary["excluded"]), ""]
     lines += [SCORE_NOTE, "",
-              "| Split | Finished | 0-shot | Game Mode | Avg penalties | First-present acc. |",
+              "| Split | Scored | 0-shot | Game Mode | Avg penalties | First-present acc. |",
               "|---|---:|---:|---:|---:|---:|"]
 
     def row(name, b):
@@ -717,7 +739,7 @@ def _read_jsonl(path: Path) -> list[dict]:
 
 
 def finished_episodes(out_dir: Path) -> dict[str, dict]:
-    """The scored episodes of a run, by task id."""
+    """Every completed episode, including unscored ones, for resume and replay."""
     return {e["id"]: e for e in _read_jsonl(out_dir / "episodes.jsonl")
             if "result" in e and not e.get("error") and not e.get("incomplete")}
 
@@ -788,6 +810,28 @@ def run_status(out_dir: Path) -> dict:
         return {}
     if st.get("state") in ("running", "queued") and not _alive(st.get("pid"), st.get("host")):
         st["state"] = "interrupted"
+    return st
+
+
+@lru_cache(maxsize=128)
+def _archive_scores(out_dir: Path, mode: str, variant: str, mtime_ns: int) -> dict:
+    """Cache only small aggregates, keyed by the timestamp of the original episode log."""
+    eps = list(finished_episodes(out_dir).values())
+    s = summarize(eps, mode=mode, variant=variant)
+    return {"overall": s["overall"], "finished": len(eps), "scored": len(eps) - len(s["excluded"])}
+
+
+def display_status(out_dir: Path, config: dict) -> dict:
+    """Show current scores for archived runs without modifying their files."""
+    st = run_status(out_dir)
+    mode = config.get("mode") or ("multimodal" if config.get("vision") else "text")
+    variant = config.get("variant", "og")
+    log = out_dir / "episodes.jsonl"
+    if ("scored" not in st and log.exists()
+            and any(not is_scored(t, mode, variant) for t in config.get("task_ids", []))):
+        scores = _archive_scores(out_dir, mode, variant, log.stat().st_mtime_ns)
+        overall = scores["overall"]
+        st.update(scores, clean=overall.get("clean", 0), solved=overall.get("solved", 0), penalties=None)
     return st
 
 
@@ -868,13 +912,15 @@ class Recorder:
 
     def write_status(self) -> None:
         with self.lock:
-            res = list(self.done.values())
+            res = [result for tid, result in self.done.items()
+                   if is_scored(tid, self.config["mode"], self.config.get("variant", "og"))]
             st = {"model": self.config["model"], "mode": self.config["mode"], "batch": self.config.get("batch"),
                   "dir": str(self.dir.relative_to(ROOT)), "pid": os.getpid(), "host": _host_id(),
                   "session": self.session,
                   "state": self.state, "note": self.note, "quota_reset": self.quota_reset,
                   "started": self.started, "updated": datetime.now().isoformat(timespec="seconds"),
-                  "tasks": len(self.task_ids), "finished": len(res), "solved": sum(r["solved"] for r in res),
+                  "tasks": len(self.task_ids), "finished": len(self.done), "scored": len(res),
+                  "solved": sum(r["solved"] for r in res),
                   "clean": sum(zero_shot(r) for r in res),
                   "penalties": sum(r["penalties"] for r in res),
                   "cut_off": len([i for i in self.partials if i not in self.done and i not in self.in_progress]),
@@ -967,7 +1013,9 @@ def _run(out_dir, config, concurrency, quiet, label, on_event, cancelled, batch_
                     fails["n"], fails["since"] = 0, None
                 r = ep["result"]
                 outcome = r["status"].upper()
-                if r["solved"]:
+                if not is_scored(t["id"], config["mode"], config.get("variant", "og")):
+                    outcome = "unscored"
+                elif r["solved"]:
                     outcome = "0-shot win" if zero_shot(r) else "Game Mode win"
                 say(f"[{t['id']}] {outcome:14} penalties={r['penalties']} "
                     f"actions={r['actions']} ({ep['seconds']}s)")
@@ -1045,10 +1093,11 @@ def _run(out_dir, config, concurrency, quiet, label, on_event, cancelled, batch_
 def write_summary(out_dir: Path) -> dict:
     config = json.loads((out_dir / "config.json").read_text())
     eps = finished_episodes(out_dir)
-    summary = summarize(list(eps.values()))
+    summary = summarize(list(eps.values()), mode=config["mode"], variant=config.get("variant", "og"))
     cut = {e["id"] for e in _read_jsonl(out_dir / "partial.jsonl")} - set(eps)
     total = len(config["task_ids"])
-    summary["progress"] = {"tasks": total, "finished": len(eps), "cut_off": len(cut),
+    summary["progress"] = {"tasks": total, "finished": len(eps), "scored": len(eps) - len(summary["excluded"]),
+                           "cut_off": len(cut),
                            "not_started": total - len(eps) - len(cut)}
     summary["env_versions"] = dict(Counter(str(e.get("env_version", 1)) for e in eps.values()))
     _write(out_dir / "summary.json", json.dumps(summary, indent=1))
@@ -1179,7 +1228,7 @@ def write_batch_summary(batch_dir: Path) -> dict:
         st = run_status(d)
         twin = sum(x["model"] == r["model"] for x in batch["runs"]) > 1
         name = r["model"] + (f" ({r['mode']})" if twin else "")
-        finished[r["dir"]] = eps
+        finished[r["dir"]] = {tid: ep for tid, ep in eps.items() if tid not in s["excluded"]}
         rows.append({"model": r["model"], "name": name, "mode": r["mode"], "dir": r["dir"], "state": st.get("state"),
                      "note": st.get("note"), "progress": s["progress"], "overall": s["overall"],
                      "by_game": s["by_game"]})
@@ -1187,7 +1236,7 @@ def write_batch_summary(batch_dir: Path) -> dict:
     common = set.intersection(*(set(finished[r["dir"]]) for r in started)) if started else set()
     order = {t: i for i, t in enumerate(batch["task_ids"])}
     common_ids = sorted(common, key=lambda t: order.get(t, 1e9))
-    head = {r["dir"]: summarize([finished[r["dir"]][t] for t in common_ids])["overall"] for r in started}
+    head = {r["dir"]: _score_block([finished[r["dir"]][t] for t in common_ids]) for r in started}
     rows.sort(key=lambda r: r["overall"].get(PRIMARY_METRIC, -1), reverse=True)
     started.sort(key=lambda r: head[r["dir"]].get(PRIMARY_METRIC, -1), reverse=True)
     summary = {"batch_id": batch["batch_id"], "primary_metric": PRIMARY_METRIC,
@@ -1205,19 +1254,19 @@ def write_batch_summary(batch_dir: Path) -> dict:
              f"Max penalties {batch['settings']['max_penalties']}, max actions {batch['settings']['max_actions']}. "
              "Cut-off cross-examinations continue when the batch resumes.", "",
              SCORE_NOTE + " Tables are ranked by 0-shot rate.", "",
-             "## Every finished task", "",
-             "| Model | Input | Finished | 0-shot | Game Mode | Avg penalties | First-present acc. | State |",
-             "|---|---|---:|---:|---:|---:|---:|---|"]
+             "## All scored tasks", "",
+             "| Model | Input | Finished | Scored | 0-shot | Game Mode | Avg penalties | First-present acc. | State |",
+             "|---|---|---:|---:|---:|---:|---:|---:|---|"]
     for r in rows:
         o, p = r["overall"] or {}, r["progress"]
         cut = f" (+{p['cut_off']} cut off)" if p["cut_off"] else ""
-        lines.append(f"| {r['name']} | {r['mode']} | {p['finished']}/{p['tasks']}{cut} | "
+        lines.append(f"| {r['name']} | {r['mode']} | {p['finished']}/{p['tasks']}{cut} | {p['scored']} | "
                      f"{_score_cells(o)} | {o.get('avg_penalties', '—')} | "
                      f"{pct(o, 'first_present_accuracy')} | {r['state'] or '—'} |")
     waiting = [r["name"] for r in rows if not finished[r["dir"]]]
-    lines += ["", f"## Head to head: the {len(common_ids)} task(s) every started run finished", ""]
+    lines += ["", f"## Head to head: {len(common_ids)} shared scored task(s)", ""]
     if waiting:
-        lines += [f"Runs with nothing finished yet are left out: {', '.join(waiting)}.", ""]
+        lines += [f"Runs with no scored tasks yet are left out: {', '.join(waiting)}.", ""]
     if common_ids:
         lines += ["| Model | Input | 0-shot | Game Mode | Avg penalties |", "|---|---|---:|---:|---:|"]
         for r in started:

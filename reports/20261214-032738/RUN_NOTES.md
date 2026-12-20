@@ -1,10 +1,15 @@
-# OpenAI run notes
+# Run notes
 
-Four models each ran 120 text tasks in three versions, for **1,440 episodes**.
+The [score sheet](leaderboard.csv) covers 23 runs on 115 scored questions each.
+It lists 8 OpenAI and 15 [Claude runs][claude]. Each run includes all 120 text tasks.
+We verified Claude's saved prompts against the corresponding version, including
+three early original runs that omitted the version field.
+
+## OpenAI runs before exclusions
+
+Four OpenAI models each ran 120 text tasks in three versions, for **1,440 episodes**.
 Each used high reasoning, up to 16,000 output tokens per turn and 40 actions
 per episode. A fifth penalty ended the episode.
-
-## Results
 
 Arrows show recorded wins → [replay wins](README.md) across all three
 versions. **0-shot** counts penalty-free wins. **Game Mode** counts
@@ -22,22 +27,23 @@ usually have shorter dialogue. Every model won all 120 in Game Mode, so these
 scores alone tell us little about memorization. The photo correction had no
 effect on this set.
 
-## Cost and routing
+## OpenAI cost and routing
 
-All scored turns used OpenAI BYOK through OpenRouter. The [runs](runs/) include
+All OpenAI turns used OpenAI BYOK through OpenRouter. The [runs](runs/) include
 8,945 turns from 146 settled batches and 67 regular API turns to finish Luna's
 last ten episodes. See the [checkpoints](batch-checkpoints/) and
 [continuation log](luna-continuation.json).
 
 Upstream cost was **$15.6445** in total ($15.5862 batch and $0.0582 regular,
-rounded separately). OpenRouter charged $0 extra. This excludes Fable and any
+rounded separately). OpenRouter charged $0 extra. This excludes Claude and any
 later charges for an unscored ten-request batch still pending on 2026-12-20
 at 01:27 UTC.
 
 ## Verify the scores
 
-From the repository root, use Python 3.10+ to check both CSVs against 1,680
-saved episodes, including 240 from Fable. The replay needs no API key.
+Use Python 3.10+ from the repository root. The offline replay checks the
+115 example paths in both versions, the leaderboard and the historical audit.
+It replays 3,240 saved episodes (1,440 OpenAI and 1,800 Claude) without an API key.
 
 ```sh
 git fetch origin codex/counterfactual-openai
@@ -45,4 +51,5 @@ git worktree add --detach ../ace-audit-source c55c52f6a40fa4a9ea5d14b54aef348125
 python3 reports/20261214-032738/replay.py --benchmark ../ace-audit-source
 ```
 
+[claude]: https://github.com/AGCobra/ace-attorney-bench/tree/c55c52f6a40fa4a9ea5d14b54aef3481254543b8/results
 [cf]: https://github.com/AGCobra/ace-attorney-bench/blob/c55c52f6a40fa4a9ea5d14b54aef3481254543b8/COUNTERFACTUAL.md

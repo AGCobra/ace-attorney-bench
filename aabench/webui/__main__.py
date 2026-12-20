@@ -157,19 +157,22 @@ def _run_dirs() -> list[Path]:
 
 def _run_row(d: Path) -> dict:
     cfg = json.loads((d / "config.json").read_text())
-    st = runner.run_status(d)
+    st = runner.display_status(d, cfg)
     summ = {}
     if (d / "summary.json").exists():
         try:
             summ = json.loads((d / "summary.json").read_text())
         except ValueError:
             pass
-    overall = summ.get("overall") or {}
-    finished = st.get("finished", (summ.get("progress") or {}).get("finished", overall.get("episodes", 0)))
+    overall = st.get("overall", summ.get("overall")) or {}
+    progress = summ.get("progress") or {}
+    finished = st.get("finished", progress.get("finished", overall.get("episodes", 0)))
+    mode = cfg.get("mode") or ("multimodal" if cfg.get("vision") else "text")
     # A running batch can have a summary from an earlier checkpoint.
-    current = overall if finished == overall.get("episodes") else {}
+    current = overall if "overall" in st or finished == progress.get("finished", overall.get("episodes")) else {}
+    scored = st.get("scored", progress.get("scored", finished))
     return {"dir": str(d.relative_to(ROOT)), "model": cfg.get("model"), "run_id": cfg.get("run_id"),
-            "mode": cfg.get("mode") or ("multimodal" if cfg.get("vision") else "text"), "batch": cfg.get("batch"),
+            "mode": mode, "batch": cfg.get("batch"), "scored": scored,
             "tasks": st.get("tasks", len(cfg.get("task_ids", []))), "finished": finished,
             "clean": st.get("clean", runner.clean_count(current)), "solved": st.get("solved", current.get("solved")),
             "penalties": st.get("penalties"), "avg_penalties": current.get("avg_penalties"),
