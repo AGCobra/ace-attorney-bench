@@ -266,21 +266,39 @@ def submit(db, tasks, api, model):
 
 def collect(db, tasks, model, bid, ids, batch):
     usage = batch.get("usage") or {}
-    require(batch.get("status") == "completed", f"{bid}: {batch.get('status')} {str(batch.get('error'))[:500]}")
+    status = batch.get("status")
+    require(status in ("completed", "expired"), f"{bid}: {status} {str(batch.get('error'))[:500]}")
     require(str(batch.get("provider")).lower() == "openai", f"{bid}: provider not verified")
     require(usage.get("is_byok") is True, "Missing or false BYOK flag")
     rows = {r["custom_id"]: r for r in batch.get("results") or []}
-    require(set(rows) == set(ids) and len(batch["results"]) == len(ids), f"{bid}: incomplete batch results")
+    require(set(rows) == set(ids) and len(rows) == len(ids) == len(batch["results"]),
+            f"{bid}: incomplete batch results")
+    require(db.execute("SELECT 1 FROM batches WHERE bid=? AND model=? AND paid IS NULL", (bid, model)).fetchone(),
+            f"{bid}: no pending batch")
+    expired = []
+    if status == "expired":
+        # OpenRouter can return charged, usable completions alongside requests
+        # that never ran. Only explicit expiration errors can repeat a turn.
+        counts = batch.get("request_counts") or {}
+        expired = [cid for cid, row in rows.items() if not row.get("response")
+                   and (row.get("error") or {}).get("type") == "batch_expired"]
+        require(counts.get("total") == len(ids) and counts.get("failed") == len(expired)
+                and counts.get("completed") == len(ids) - len(expired),
+                f"{bid}: ambiguous expired batch")
+        usage = dict(usage, matrix_expired_ids=expired)
     failures = []
     premium = 0.0
     with db:
         for cid in ids:
+            if cid in expired:
+                continue
             item = rows[cid]
             resp = item.get("response") or {}
             result = resp.get("body") or {}
             u = result.get("usage") or {}
             premium += long_context_premium(model, u)
             if resp.get("status_code", 200) != 200 or not result.get("choices") or item.get("error"):
+                require(status != "expired", f"{bid}: missing completion for {cid}")
                 failures.append(str(item.get("error") or result.get("error"))[:300])
                 db.execute("UPDATE episodes SET errors=errors+1 WHERE model=? AND cid=?", (model, cid))
                 continue
@@ -296,6 +314,8 @@ def collect(db, tasks, model, bid, ids, batch):
         paid = charge(model, usage)
         db.execute("UPDATE batches SET paid=?,usage=? WHERE bid=? AND paid IS NULL", (paid, json.dumps(usage), bid))
     log("Collected", model, bid, len(ids), "BYOK", f"${paid:.5f}", "errors", len(failures))
+    if expired:
+        log("Expired before execution", len(expired), "retained for retry")
     if failures:
         log("First item failure", failures[0])
     require(len(failures) < len(ids), "All items failed. Stop for review.")

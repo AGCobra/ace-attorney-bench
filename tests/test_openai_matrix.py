@@ -117,3 +117,33 @@ class BatchTests(unittest.TestCase):
         paid, raw = self.db.execute("SELECT paid, usage FROM batches").fetchone()
         self.assertAlmostEqual(paid, (546000*a + 350*b)/1e6)
         self.assertAlmostEqual(m.charge(model, json.loads(raw)), paid)
+
+    def test_partial_expiry_replays_only_unexecuted_turns(self):
+        model = self.model
+        m.submit(self.db, self.tasks, self.api, model)
+        batch = self.api.call("/batches/1")
+        item = batch["results"][0]
+        cid = item["custom_id"]
+        item.update(response=None, error={"type": "batch_expired"})
+        batch.update(status="expired", request_counts={"total": 3, "completed": 2, "failed": 1})
+        batch["usage"].update(prompt_tokens=2000, completion_tokens=200)
+        def collect():
+            m.collect(self.db, self.tasks, model, "1", list(self.tasks), batch)
+        batch["usage"]["is_byok"] = False
+        with self.assertRaisesRegex(RuntimeError, "BYOK"):
+            collect()
+        batch["usage"]["is_byok"] = True
+        item["error"]["type"] = "unknown"
+        with self.assertRaisesRegex(RuntimeError, "ambiguous"):
+            collect()
+        item["error"]["type"] = "batch_expired"
+        collect()
+        with self.assertRaisesRegex(RuntimeError, "no pending batch"):
+            collect()
+        paid, raw = self.db.execute("SELECT paid, usage FROM batches").fetchone()
+        self.assertAlmostEqual(paid, m.charge(model, batch["usage"]))
+        self.assertEqual(json.loads(raw)["matrix_expired_ids"], [cid])
+        pending, _ = m.select_requests(self.db, self.tasks, model, m.CAP)
+        self.assertEqual(len(pending), 3)
+        before = {r["custom_id"]: r["body"] for r in self.api.posted[0]["requests"]}
+        self.assertEqual([r["custom_id"] for r in pending if r["body"] == before[r["custom_id"]]], [cid])
