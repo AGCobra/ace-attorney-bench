@@ -38,6 +38,9 @@ without a win ends the episode. Some mistakes cause an immediate loss.
 Interrupted episodes only count once finished.
 
 The [leaderboard](README.md) ranks models by 0-shot on the renamed tasks.
+To reproduce its scores, exclude `pw1-03-01`, `pw1-03-03`, `pw1-03-12` and
+`tt-02-10` from both versions before calculating either rate (116 questions each).
+
 The runner on this branch uses the original text. The [evaluation revision][source]
 also supports renamed tasks. These keep the same contradictions, omit game
 and case titles, and rename `press` to `probe` and `present` to `show`.

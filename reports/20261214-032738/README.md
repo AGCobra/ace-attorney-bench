@@ -1,14 +1,25 @@
 # 0-shot scores and grading audit
 
-**Astra led both versions** with 107 penalty-free wins on renamed testimony and
-112 on the original. Correcting a photo in the answer key raised those counts
-to 109 and 115 in an offline replay.
+The [leaderboard](../../README.md) scores **116 of 120 questions** in both versions.
+We excluded the three photo questions and *The Last Testimony* for every model,
+even when it answered correctly.
 
-## Recorded → replay
-
-Each model used high reasoning on 120 matched text tasks per version.
 **0-shot** counts wins with zero penalties. **Game Mode** counts all wins.
-The [leaderboard](../../README.md) uses the recorded scores.
+All models used high reasoning.
+
+| Model | Renamed · 0-shot | Original · 0-shot | Renamed · Game Mode | Original · Game Mode |
+|---|---:|---:|---:|---:|
+| GPT-6.3 Astra | 92.24% | 95.69% | 100.00% | 100.00% |
+| GPT-6.2 Sol | 82.76% | 83.62% | 97.41% | 98.28% |
+| GPT-6.1 Terra | 80.17% | 75.86% | 94.83% | 96.55% |
+| Claude Fable 5.2 | 70.69% | 68.97% | 94.83% | 99.14% |
+| GPT-6 Luna | 53.45% | 53.45% | 79.31% | 84.48% |
+
+<details>
+<summary>All 120 questions before exclusions, recorded → replay</summary>
+
+The replay corrected only the photo answer key. The [saved scores](scores.csv)
+and [episode results](episodes.csv) retain all 120 questions per version.
 
 | Model | Renamed · 0-shot | Original · 0-shot | Renamed · Game Mode | Original · Game Mode |
 |---|---:|---:|---:|---:|
@@ -21,6 +32,8 @@ The [leaderboard](../../README.md) uses the recorded scores.
 Fable's [renamed][fable-main] and [original][fable-og] runs predate the OpenAI
 runs. Its 79.3% 0-shot score covers only the renamed *Justice for All* subset
 (23 of 29 tasks).
+
+</details>
 
 ## Why the grader rejected the photo
 
@@ -36,7 +49,7 @@ always awarded a win. We made no new model calls and kept the recorded grades.
 The correction added **24 zero-penalty wins** and **28 Game Mode wins**.
 In four of those episodes, the model had already taken a penalty.
 
-## Why Astra still lost one case
+## Why we excluded *The Last Testimony*
 
 In `tt-02-10`, *The Last Testimony*, the player gets one chance to press a
 statement. Only statement 9 about the costume wins. Astra chose it in the
@@ -45,10 +58,10 @@ lost immediately, even with zero penalties.
 
 The [prompt][prompt] omits the [one-chance warning][warning] and a
 [key fact][resolution]. The costume came up that morning while the witness
-was on trial next door. We kept the loss because replay cannot tell us what
-Astra would have chosen with that context.
+was on trial next door. The replay preserves the loss because we cannot know
+what Astra would have chosen with that context.
 
-[Scores](scores.csv) · [Episode results](episodes.csv) · [Run notes and reproduction](RUN_NOTES.md)
+[Run notes and reproduction](RUN_NOTES.md)
 
 [fable-og]: https://github.com/AGCobra/ace-attorney-bench/blob/c55c52f6a40fa4a9ea5d14b54aef3481254543b8/results/anthropic_claude-fable-5.2/20261110-171652/summary.md
 [fable-main]: https://github.com/AGCobra/ace-attorney-bench/blob/c55c52f6a40fa4a9ea5d14b54aef3481254543b8/results/anthropic_claude-fable-5.2/20261110-171657/summary.md
