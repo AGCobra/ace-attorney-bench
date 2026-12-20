@@ -1,9 +1,9 @@
 # Run notes
 
-The [score sheet](leaderboard.csv) covers 23 runs on 115 scored questions each.
-It lists 8 OpenAI and 15 [Claude runs][claude]. Each run includes all 120 text tasks.
+The [score sheet](leaderboard.csv) covers 16 runs on 115 scored questions each.
+It lists 8 OpenAI and 8 [Claude runs][claude]. Each run includes all 120 text tasks.
 We verified Claude's saved prompts against the corresponding version, including
-three early original runs that omitted the version field.
+two early original runs that omitted the version field.
 
 ## OpenAI runs before exclusions
 
@@ -42,14 +42,17 @@ at 01:27 UTC.
 ## Verify the scores
 
 Use Python 3.10+ from the repository root. The offline replay checks the
-115 example paths in both versions, the leaderboard and the historical audit.
-It replays 3,240 saved episodes (1,440 OpenAI and 1,800 Claude) without an API key.
+115 example paths in both versions, the leaderboard, both charts and the historical audit.
+It replays 2,400 saved episodes (1,440 OpenAI and 960 Claude) without an API key.
 
 ```sh
 git fetch origin codex/counterfactual-openai
 git worktree add --detach ../ace-audit-source c55c52f6a40fa4a9ea5d14b54aef3481254543b8
 python3 reports/20261214-032738/replay.py --benchmark ../ace-audit-source
 ```
+
+Add `--write` to regenerate the CSVs and the [0-shot](../../charts/zero_shot.svg)
+and [Game Mode](../../charts/game_mode.svg) charts.
 
 [claude]: https://github.com/AGCobra/ace-attorney-bench/tree/c55c52f6a40fa4a9ea5d14b54aef3481254543b8/results
 [cf]: https://github.com/AGCobra/ace-attorney-bench/blob/c55c52f6a40fa4a9ea5d14b54aef3481254543b8/COUNTERFACTUAL.md

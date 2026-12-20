@@ -10,6 +10,8 @@ Language models cross-examine witnesses across six Ace Attorney games.
 Scores cover the same 115 text questions per version at high reasoning effort.
 The renamed version changes the wording but keeps the same contradictions.
 
+![0-shot win rates on the renamed and original questions for all eight models](charts/zero_shot.svg)
+
 | Model | Renamed | Original |
 |---|---:|---:|
 | GPT-6.3 Astra | **92.17%** (106/115) | 95.65% (110/115) |
@@ -17,15 +19,11 @@ The renamed version changes the wording but keeps the same contradictions.
 | GPT-6.1 Terra | **80.00%** (92/115) | 76.52% (88/115) |
 | Claude Fable 5.2 | **70.43%** (81/115) | 68.70% (79/115) |
 | GPT-6 Luna | **53.91%** (62/115) | 53.91% (62/115) |
-| Claude Opus 5.5 | **52.17%** (60/115) | 34.78% (40/115) |
 | Claude Sonnet 5.5 | **50.43%** (58/115) | 53.91% (62/115) |
 | Claude Haiku 5.5 | **46.09%** (53/115) | 38.26% (44/115) |
-| Claude Opus 4.5 | **40.00%** (46/115) | 40.87% (47/115) |
 | Claude Sonnet 4.5 | **26.09%** (30/115) | 45.22% (52/115) |
 
-[Claude Opus 5](reports/20261214-032738/README.md#other-claude-runs) scored **68.70%** (79/115) in its only text run, on the renamed version with reasoning off.
-
-[Game Mode scores and grading audit](reports/20261214-032738/README.md) · [Benchmark guide](GUIDE.md)
+[Game Mode chart and scores](reports/20261214-032738/README.md#high-reasoning-on-both-versions) · [Grading audit](reports/20261214-032738/README.md#grading-audit) · [Benchmark guide](GUIDE.md)
 
 ## Quick start
 

@@ -1,7 +1,7 @@
 """Verify the text review, leaderboard and historical scores without model calls.
 
-Use a checkout of SOURCE for --benchmark. Pass --write to regenerate the score
-and episode CSVs. All changes to tasks are in memory.
+Use a checkout of SOURCE for --benchmark. Pass --write to regenerate the CSVs
+and leaderboard charts. All changes to tasks are in memory.
 """
 import argparse
 import copy
@@ -13,22 +13,19 @@ import re
 import subprocess
 import sys
 
+from leaderboard_charts import chart
+
 SOURCE = "c55c52f6a40fa4a9ea5d14b54aef3481254543b8"
 HERE = Path(__file__).resolve().parent
 STAMP = "20261214-032738"
 OPENAI = ("openai/gpt-6.3-astra", "openai/gpt-6.2-sol", "openai/gpt-6.1-terra", "openai/gpt-6-luna")
 FABLE = "anthropic/claude-fable-5.2"
-CLAUDE = (
-    (FABLE, "high", {"og": "20261110-171652", "main": "20261110-171657"}),
-    ("anthropic/claude-opus-5.5", "high", {"og": "20261014-234931", "main": "20261015-145849"}),
-    ("anthropic/claude-sonnet-5.5", "high", {"og": "20261014-234931", "main": "20261015-145849"}),
-    ("anthropic/claude-haiku-5.5", "high", {"og": "20261014-231646", "main": "20261015-145849"}),
-    ("anthropic/claude-opus-4.5", "high", {"og": "20261130-010150", "main": "20261130-010152"}),
-    ("anthropic/claude-sonnet-4.5", "high", {"og": "20261130-010150", "main": "20261130-010152"}),
-    ("anthropic/claude-opus-5", "none", {"main": "20261202-150555"}),
-    ("anthropic/claude-opus-4.5", "none", {"main": "20261202-150555"}),
-    ("anthropic/claude-opus-5.5", "low", {"main": "20261202-150601"}),
-)
+CLAUDE = {
+    FABLE: {"og": "20261110-171652", "main": "20261110-171657"},
+    "anthropic/claude-sonnet-5.5": {"og": "20261014-234931", "main": "20261015-145849"},
+    "anthropic/claude-haiku-5.5": {"og": "20261014-231646", "main": "20261015-145849"},
+    "anthropic/claude-sonnet-4.5": {"og": "20261130-010150", "main": "20261130-010152"},
+}
 PHOTO = {"pw1-03-01": [7, 8], "pw1-03-03": [2, 3, 4], "pw1-03-12": [8]}
 
 
@@ -193,17 +190,20 @@ def leaderboard_row(model, variant, effort, run_id, done, kept):
                 clean_pct=f"{clean / len(results):.2%}", solved_pct=f"{solved / len(results):.2%}")
 
 
+def verify_file(path, data, write):
+    if not path.exists() or path.read_bytes() != data:
+        if not write:
+            raise SystemExit(f"{path.name} differs from replay")
+        path.write_bytes(data)
+
+
 def output(name, rows, write):
     buf = io.StringIO()
     writer = csv.DictWriter(buf, fieldnames=list(rows[0]), lineterminator="\n")
     writer.writeheader()
     writer.writerows(rows)
     data = buf.getvalue().encode()
-    path = HERE / name
-    if not path.exists() or path.read_bytes() != data:
-        if not write:
-            raise SystemExit(f"{name} differs from replay")
-        path.write_bytes(data)
+    verify_file(HERE / name, data, write)
     print(f"{name} verified ({len(rows)} rows)")
 
 
@@ -230,14 +230,15 @@ def main():
     assert sum(r["regular_turns"] for r in log["episodes"]) == log["regular_turns"] == 67
     scores, details, leaderboard = [], [], []
     openai_runs = {v: f"{STAMP}-{v}" for v in variants}
-    runs = [(model, "high", openai_runs) for model in OPENAI]
-    for model, effort, by_variant in [*runs, *CLAUDE]:
+    runs = {model: openai_runs for model in OPENAI}
+    runs.update(CLAUDE)
+    for model, by_variant in runs.items():
         for v, run_id in by_variant.items():
             cfg, summary, done, pending = files(source, model, run_id)
             assert cfg.get("variant", "og") == v and cfg["model"] == model and cfg["mode"] == "text"
             assert cfg["run_id"] == run_id
             assert (cfg["reasoning_effort"], cfg["max_penalties"], cfg["max_actions"],
-                    cfg["max_tokens"]) == (effort, 5, 40, 16000)
+                    cfg["max_tokens"]) == ("high", 5, 40, 16000)
             assert len(done) == 120 and not pending
             assert {e["id"] for e in done + pending} == set(cfg["task_ids"]) == ids
             if model in OPENAI:
@@ -255,7 +256,7 @@ def main():
             assert round(overall["clean_solve_rate"] * len(done)) == sum(
                 e["result"]["solved"] and not e["result"]["penalties"] for e in done)
             if v in ("og", "main"):
-                leaderboard.append(leaderboard_row(model, v, effort, run_id, done, kept))
+                leaderboard.append(leaderboard_row(model, v, cfg["reasoning_effort"], run_id, done, kept))
 
             # The historical photo audit covered only the four OpenAI models and Fable.
             if model not in OPENAI and model != FABLE:
@@ -283,6 +284,9 @@ def main():
     output("scores.csv", scores, args.write)
     output("episodes.csv", details, args.write)
     output("leaderboard.csv", leaderboard, args.write)
+    for metric, filename in (("clean", "zero_shot.svg"), ("solved", "game_mode.svg")):
+        verify_file(HERE.parents[1] / "charts" / filename, chart(leaderboard, metric).encode(), args.write)
+        print(f"{filename} verified")
 
 
 if __name__ == "__main__":

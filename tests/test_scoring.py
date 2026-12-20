@@ -5,6 +5,7 @@ import tempfile
 import unittest
 from pathlib import Path
 from unittest.mock import patch
+from xml.etree import ElementTree
 
 from aabench import runner
 from aabench.webui import __main__ as web
@@ -56,34 +57,41 @@ class ScoringTests(unittest.TestCase):
                 self.assertEqual((scores["episodes"], scores["clean"], scores["solved"]),
                                  (115, int(entry["clean"]), int(entry["solved"])))
 
-    def test_leaderboards_include_paired_and_renamed_only_runs(self):
+    def test_leaderboards_match_paired_high_reasoning_runs(self):
         report = runner.ROOT / "reports" / "20261214-032738"
         with (report / "leaderboard.csv").open() as f:
             rows = list(csv.DictReader(f))
         board = (runner.ROOT / "README.md").read_text().replace("**", "")
-        audit, other = (report / "README.md").read_text().split("<details>")[0].split("## Other Claude runs")
+        audit = (report / "README.md").read_text().split("<details>")[0]
         names = {"openai/gpt-6.3-astra": "GPT-6.3 Astra", "openai/gpt-6.2-sol": "GPT-6.2 Sol",
                  "openai/gpt-6.1-terra": "GPT-6.1 Terra", "openai/gpt-6-luna": "GPT-6 Luna"}
         paired = {}
-        self.assertEqual(len(rows), 23)
+        self.assertEqual(len(rows), 16)
         for r in rows:
             name = names.get(r["model"]) or r["model"].split("/")[1].replace("-", " ").title()
             self.assertEqual(r["scored"], "115")
             for key in ("clean", "solved"):
                 self.assertEqual(r[key + "_pct"], f"{int(r[key]) / 115:.2%}")
             clean = f"{r['clean_pct']} ({r['clean']}/115)"
-            if r["reasoning_effort"] == "high":
-                paired.setdefault(name, {})[r["variant"]] = (clean, r["clean_pct"], r["solved_pct"])
-            else:
-                self.assertEqual(r["variant"], "main")
-                effort = {"none": "Off", "low": "Low"}[r["reasoning_effort"]]
-                game = f"{r['solved_pct']} ({r['solved']}/115)"
-                self.assertIn(f"| {name} | {effort} | {clean} | {game} |", other)
-        self.assertEqual(len(paired), 10)
+            self.assertEqual(r["reasoning_effort"], "high")
+            paired.setdefault(name, {})[r["variant"]] = (clean, r["clean_pct"], r["solved_pct"])
+        self.assertEqual(len(paired), 8)
+        for page in (board, audit):
+            models = [line.split("|")[1].strip() for line in page.splitlines()
+                      if line.startswith("| ") and not line.startswith("| Model |")]
+            self.assertCountEqual(models, paired.keys())
         for name, runs in paired.items():
+            self.assertEqual(set(runs), {"main", "og"})
             main, og = runs["main"], runs["og"]
             self.assertIn(f"| {name} | {main[0]} | {og[0]} |", board)
             self.assertIn(f"| {name} | {main[1]} | {og[1]} | {main[2]} | {og[2]} |", audit)
+        for chart, field in (("zero_shot.svg", 1), ("game_mode.svg", 2)):
+            svg = ElementTree.parse(runner.ROOT / "charts" / chart)
+            labels = [node.text for node in svg.findall(".//{*}text")]
+            self.assertEqual(sum(label.endswith("%") for label in labels), len(rows))
+            for name, runs in paired.items():
+                start = labels.index(name) + 1
+                self.assertEqual(labels[start:start + 2], [runs["main"][field], runs["og"][field]])
 
     def test_finished_progress_includes_unscored_tasks(self):
         with tempfile.TemporaryDirectory() as tmp, patch.object(runner, "ROOT", Path(tmp)), \

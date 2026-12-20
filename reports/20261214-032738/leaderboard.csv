@@ -9,16 +9,9 @@ openai/gpt-6-luna,og,high,20261214-032738-og,115,62,97,53.91%,84.35%
 openai/gpt-6-luna,main,high,20261214-032738-main,115,62,92,53.91%,80.00%
 anthropic/claude-fable-5.2,og,high,20261110-171652,115,79,114,68.70%,99.13%
 anthropic/claude-fable-5.2,main,high,20261110-171657,115,81,109,70.43%,94.78%
-anthropic/claude-opus-5.5,og,high,20261014-234931,115,40,100,34.78%,86.96%
-anthropic/claude-opus-5.5,main,high,20261015-145849,115,60,102,52.17%,88.70%
 anthropic/claude-sonnet-5.5,og,high,20261014-234931,115,62,96,53.91%,83.48%
 anthropic/claude-sonnet-5.5,main,high,20261015-145849,115,58,95,50.43%,82.61%
 anthropic/claude-haiku-5.5,og,high,20261014-231646,115,44,88,38.26%,76.52%
 anthropic/claude-haiku-5.5,main,high,20261015-145849,115,53,85,46.09%,73.91%
-anthropic/claude-opus-4.5,og,high,20261130-010150,115,47,90,40.87%,78.26%
-anthropic/claude-opus-4.5,main,high,20261130-010152,115,46,80,40.00%,69.57%
 anthropic/claude-sonnet-4.5,og,high,20261130-010150,115,52,78,45.22%,67.83%
 anthropic/claude-sonnet-4.5,main,high,20261130-010152,115,30,66,26.09%,57.39%
-anthropic/claude-opus-5,main,none,20261202-150555,115,79,97,68.70%,84.35%
-anthropic/claude-opus-4.5,main,none,20261202-150555,115,45,86,39.13%,74.78%
-anthropic/claude-opus-5.5,main,low,20261202-150601,115,42,100,36.52%,86.96%

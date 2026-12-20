@@ -10,9 +10,11 @@ We replayed each retained example without penalties in both versions.
 In the renamed version, read `press` as `probe` and `present` as `show`.
 
 **0-shot** counts wins with zero penalties. **Game Mode** counts all wins.
-The [score sheet](leaderboard.csv) gives the win counts and run IDs for both tables.
+The [score sheet](leaderboard.csv) gives the win counts and run IDs for both versions.
 
 ## High reasoning on both versions
+
+![Game Mode win rates on the renamed and original questions for all eight models](../../charts/game_mode.svg)
 
 | Model | Renamed · 0-shot | Original · 0-shot | Renamed · Game Mode | Original · Game Mode |
 |---|---:|---:|---:|---:|
@@ -21,21 +23,9 @@ The [score sheet](leaderboard.csv) gives the win counts and run IDs for both tab
 | GPT-6.1 Terra | 80.00% | 76.52% | 94.78% | 96.52% |
 | Claude Fable 5.2 | 70.43% | 68.70% | 94.78% | 99.13% |
 | GPT-6 Luna | 53.91% | 53.91% | 80.00% | 84.35% |
-| Claude Opus 5.5 | 52.17% | 34.78% | 88.70% | 86.96% |
 | Claude Sonnet 5.5 | 50.43% | 53.91% | 82.61% | 83.48% |
 | Claude Haiku 5.5 | 46.09% | 38.26% | 73.91% | 76.52% |
-| Claude Opus 4.5 | 40.00% | 40.87% | 69.57% | 78.26% |
 | Claude Sonnet 4.5 | 26.09% | 45.22% | 57.39% | 67.83% |
-
-## Other Claude runs
-
-These runs cover the same 115 renamed questions. No original runs were available at these settings.
-
-| Model | Reasoning | 0-shot | Game Mode |
-|---|---|---:|---:|
-| Claude Opus 5 | Off | 68.70% (79/115) | 84.35% (97/115) |
-| Claude Opus 4.5 | Off | 39.13% (45/115) | 74.78% (86/115) |
-| Claude Opus 5.5 | Low | 36.52% (42/115) | 86.96% (100/115) |
 
 ## Grading audit
 

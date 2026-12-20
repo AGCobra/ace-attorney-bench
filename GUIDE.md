@@ -97,7 +97,9 @@ Run `python3 -m aabench oracle` to check for winning paths and
 A winning path can still rely on an incorrect answer key. The [grading audit](reports/20261214-032738/README.md)
 documents one such error and a missing trial instruction.
 
-Earlier release charts are available for [0-shot](charts/release_main.png)
-and [Game Mode](charts/release_game_mode.png).
+Compare both versions on 115 questions in the [0-shot](charts/zero_shot.svg)
+and [Game Mode](charts/game_mode.svg) charts. The earlier release-date charts
+for [0-shot](charts/release_main.png) and [Game Mode](charts/release_game_mode.png)
+use all 120 renamed questions.
 
 [source]: https://github.com/AGCobra/ace-attorney-bench/tree/c55c52f6a40fa4a9ea5d14b54aef3481254543b8
