@@ -65,12 +65,13 @@ def main(argv: list[str]) -> int:
     c.add_argument("--mode", choices=["auto", "text", "multimodal"], default="auto")
     c.add_argument("--probe", action="store_true", help="also send each model one test request "
                    "(a tool call, plus a test image for multimodal models)")
-    r = sub.add_parser("run")
+    r = sub.add_parser("run", description="Rank by 0-shot wins (zero penalties). Game Mode counts all wins.")
     _filters(r)
     r.add_argument("--model", default=runner.DEFAULT_MODEL)
     r.add_argument("--models", nargs="+", help="run several models at the same time (a batch)")
     r.add_argument("--concurrency", type=int, default=1, help="cross-examinations at a time, per model")
-    r.add_argument("--max-penalties", type=int, default=5)
+    r.add_argument("--max-penalties", type=int, default=5,
+                   help="Game Mode loss threshold (default 5). The first penalty rules out a 0-shot win.")
     r.add_argument("--max-actions", type=int, default=40, help="tool calls allowed per cross-examination")
     r.add_argument("--mode", choices=["auto", "text", "multimodal"], default="auto",
                    help="text: images described in text, image-answer tasks left out; multimodal: images "
@@ -194,7 +195,7 @@ def status(a) -> int:
         state = st.get("state") or "not started"
         done &= state == "finished"
         print(f"  {r['model']:44} {r['mode']:10} {state:12} {st.get('finished', 0):3}/{st.get('tasks', '?'):<3} "
-              f"won {st.get('solved', 0):3}  cut off {st.get('cut_off', 0)}"
+              f"0-shot {st.get('clean', '—'):>3}  Game Mode {st.get('solved', 0):3}  cut off {st.get('cut_off', 0)}"
               f"{'  now ' + ' '.join(st['in_progress']) if st.get('in_progress') else ''}"
               f"{'  — ' + st['note'] if st.get('note') else ''}")
     try:

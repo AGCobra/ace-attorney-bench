@@ -164,15 +164,19 @@ def _run_row(d: Path) -> dict:
             summ = json.loads((d / "summary.json").read_text())
         except ValueError:
             pass
-    finished = st.get("finished", (summ.get("progress") or {}).get("finished", (summ.get("overall") or {}).get("episodes", 0)))
+    overall = summ.get("overall") or {}
+    finished = st.get("finished", (summ.get("progress") or {}).get("finished", overall.get("episodes", 0)))
+    # A running batch can have a summary from an earlier checkpoint.
+    current = overall if finished == overall.get("episodes") else {}
     return {"dir": str(d.relative_to(ROOT)), "model": cfg.get("model"), "run_id": cfg.get("run_id"),
             "mode": cfg.get("mode") or ("multimodal" if cfg.get("vision") else "text"), "batch": cfg.get("batch"),
             "tasks": st.get("tasks", len(cfg.get("task_ids", []))), "finished": finished,
-            "solved": st.get("solved", (summ.get("overall") or {}).get("solved", 0)),
-            "clean": st.get("clean"), "penalties": st.get("penalties"), "cut_off": st.get("cut_off", 0),
+            "clean": st.get("clean", runner.clean_count(current)), "solved": st.get("solved", current.get("solved")),
+            "penalties": st.get("penalties"), "avg_penalties": current.get("avg_penalties"),
+            "cut_off": st.get("cut_off", 0),
             "state": st.get("state") or ("finished" if summ else "—"), "note": st.get("note"),
             "in_progress": st.get("in_progress", []), "updated": st.get("updated") or cfg.get("created") or "",
-            "overall": summ.get("overall", {})}
+            "overall": overall}
 
 
 def runs() -> list:

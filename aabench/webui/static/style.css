@@ -48,6 +48,8 @@ h2 { margin: 0 0 8px; font-size: 13px; text-transform: uppercase; letter-spacing
 .cardhead h2 { margin: 0; }
 .muted, .hint { color: var(--muted); }
 .hint { font-size: 12px; font-weight: 400; }
+.score-guide { color: var(--muted); font-size: 12px; line-height: 1.45; margin: 0 0 10px; }
+.score-guide strong, .tally strong { color: var(--gold); }
 .empty { color: var(--muted); text-align: center; padding: 28px 8px; }
 
 /* ---- form ---- */
@@ -92,6 +94,10 @@ button.small { padding: 2px 8px; }
 .tally table { width: 100%; border-collapse: collapse; }
 .tally td { padding: 2px 0; } .tally td:last-child { text-align: right; font-variant-numeric: tabular-nums; }
 .runs .meta { font-size: 11px; color: var(--muted); }
+.runs .scoreline { grid-column: 1 / -1; font-variant-numeric: tabular-nums; }
+.runs .scoreline strong { color: var(--gold); }
+.runs .model-id { overflow-wrap: anywhere; }
+.runs .scoreline .meta { margin-left: 8px; }
 .runs.live li { grid-template-columns: 1fr auto; }
 .runs.live .nm { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-weight: 600; }
 .runs.live .right { display: flex; gap: 4px; align-items: center; }

@@ -70,8 +70,9 @@ up first.
 
 ## While it runs
 
-- `python3 -m aabench status` shows each run's state, tasks finished and won, and today's free
-  requests.
+- `python3 -m aabench status` shows each run's state, tasks finished, 0-shot wins,
+  Game Mode wins and today's free requests. Report the 0-shot rate first. It counts only
+  wins with zero penalties. Game Mode includes every win.
 - **The daily limit is normal.** OpenRouter allows 1,000 free-model requests a day on this key,
   and the count resets at 00:00 UTC. A note like "Daily free-model request limit used up; waiting
   until it resets" is expected, and the run carries on by itself after the reset.

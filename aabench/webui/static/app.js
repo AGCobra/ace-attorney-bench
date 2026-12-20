@@ -12,6 +12,17 @@ const STATUS_LABEL = {
 const RUN_STATE = { running: 'running', queued: 'queued', finished: 'finished', quota: 'daily limit', stopped: 'stopped', interrupted: 'interrupted',
   failing: 'API failing', crashed: 'crashed', incomplete: 'incomplete' };
 
+function outcome(status, penalties) {
+  if (status === 'solved') return penalties === 0 ? '0-shot win' : 'Game Mode win';
+  return STATUS_LABEL[status] || status;
+}
+function score(count, finished) {
+  return count == null || !finished ? '—' : (100 * count / finished).toFixed(1) + '%';
+}
+function scoreLine(row) {
+  return `<div class="scoreline"><strong>0-shot ${score(row.clean, row.finished)}</strong> <span class="meta">Game Mode ${score(row.solved, row.finished)}</span></div>`;
+}
+
 let META = null;
 let MODELS = [];
 
@@ -63,7 +74,7 @@ function apply(v, ev, animate) {
       ep.error = ev.error;
       ep.state = ev.state || ep.state;
       ep.items.push({ k: 'end', result: ev.result, error: ev.error });
-      if (animate && v.current === ev.ep && v === view()) banner(ev.result.status);
+      if (animate && v.current === ev.ep && v === view()) banner(ev.result);
       break;
     case 'episode_paused':
       if (!ep) break;
@@ -98,9 +109,9 @@ function shout(text, cls) {
   const el = $('#shout');
   el.className = 'shout ' + cls; el.textContent = text; void el.offsetWidth; el.classList.add('go');
 }
-function banner(status) {
+function banner({ status, penalties }) {
   const el = $('#banner');
-  const txt = { solved: 'CROSS-EXAMINATION WON', lost: 'GUILTY' }[status] || String(STATUS_LABEL[status] || status).toUpperCase();
+  const txt = status === 'lost' ? 'GUILTY' : String(outcome(status, penalties)).toUpperCase();
   el.className = 'banner ' + (status === 'solved' ? 'solved' : 'lost'); el.textContent = txt; void el.offsetWidth; el.classList.add('go');
 }
 
@@ -127,7 +138,7 @@ function renderCourt() {
   $('#cGame').textContent = t.game_title;
   $('#cCase').textContent = t.case;
   $('#cCE').textContent = `${t.title ? 'Cross-examination: ' + t.title : 'Cross-examination'} · Witness: ${t.witnesses.join(', ')} · ${t.id}`;
-  $('#cBadges').innerHTML = `<span class="pill">${esc(ep.mode)} mode</span><span class="pill ${esc(ep.status)}">${esc(STATUS_LABEL[ep.status] || ep.status)}</span>`;
+  $('#cBadges').innerHTML = `<span class="pill">${esc(ep.mode)} mode</span><span class="pill ${esc(ep.status)}">${esc(outcome(ep.status, ep.state.penalties))}</span>`;
   const st = ep.state;
   $('#cPen').innerHTML = Array.from({ length: st.max_penalties }, (_, i) => `<span class="${i < st.penalties ? 'used' : ''}">!</span>`).join('');
 
@@ -191,7 +202,7 @@ function renderItem(it, ep) {
   if (it.k === 'end') {
     const r = it.result;
     const cls = r.status === 'solved' ? 'solved' : (r.status === 'lost' || r.status === 'error' || r.status === 'no_tool_calls') ? 'lost' : 'other';
-    const how = r.status === 'solved' ? `Won (${r.solved_by === 'press_until' ? 'by pressing' : r.solved_by})` : (STATUS_LABEL[r.status] || r.status);
+    const how = outcome(r.status, r.penalties) + (r.solved_by ? ` (${r.solved_by === 'press_until' ? 'by pressing' : r.solved_by})` : '');
     return `<div class="endcard ${cls}">${esc(how)} · ${r.penalties} penalt${r.penalties === 1 ? 'y' : 'ies'} · ${r.actions} actions (${r.presses} press, ${r.presents} present, ${r.inspects || 0} inspect)${it.error && it.error !== 'stopped' ? '<div class="log error">' + esc(it.error) + '</div>' : ''}</div>`;
   }
   return '';
@@ -266,13 +277,14 @@ function renderQueue() {
     const earlier = live.finished[t.id];
     const status = ep ? ep.status : earlier ? earlier.status : 'pending';
     const pen = ep && ep.state ? ep.state.penalties : earlier ? earlier.penalties : null;
-    return `<li class="${v.current === t.id ? 'sel' : ''}" data-ep="${esc(t.id)}"><span class="id">${esc(t.id)}</span><span class="t">${esc(t.title || t.case)}</span><span class="pill ${esc(status)}">${esc(STATUS_LABEL[status] || status)}${pen !== null ? ' · ' + pen + '!' : ''}</span></li>`;
+    return `<li class="${v.current === t.id ? 'sel' : ''}" data-ep="${esc(t.id)}"><span class="id">${esc(t.id)}</span><span class="t">${esc(t.title || t.case)}</span><span class="pill ${esc(status)}">${esc(outcome(status, pen))}${pen !== null ? ' · ' + pen + '!' : ''}</span></li>`;
   }).join('');
   if (row && row.finished) {
+    const avg = row.penalties != null ? row.penalties / row.finished : row.avg_penalties;
     $('#tally').innerHTML = `<table><tr><td>Finished</td><td>${row.finished} / ${row.tasks}${row.cut_off ? ` (+${row.cut_off} cut off)` : ''}</td></tr>
-      <tr><td>Won</td><td>${row.solved} (${Math.round(100 * row.solved / row.finished)}%)</td></tr>
-      <tr><td>Won with no penalties</td><td>${row.clean ?? '—'}</td></tr>
-      <tr><td>Avg penalties</td><td>${row.penalties != null ? (row.penalties / row.finished).toFixed(2) : '—'}</td></tr></table>`;
+      <tr><td><strong>0-shot</strong></td><td><strong>${row.clean ?? '—'} (${score(row.clean, row.finished)})</strong></td></tr>
+      <tr><td>Game Mode</td><td>${row.solved ?? '—'} (${score(row.solved, row.finished)})</td></tr>
+      <tr><td>Avg penalties</td><td>${avg == null ? '—' : avg.toFixed(2)}</td></tr></table>`;
   } else $('#tally').innerHTML = '';
 }
 
@@ -281,13 +293,13 @@ function renderRuns() {
   box.innerHTML = RUNS.length ? RUNS.map((r) => {
     const name = (r.model || '').split('/').pop();
     const pctDone = r.tasks ? (100 * r.finished / r.tasks) : 0;
-    const pctWon = r.tasks ? (100 * r.solved / r.tasks) : 0;
-    const won = r.finished ? `${Math.round(100 * r.solved / r.finished)}% won` : '—';
+    const pctClean = r.tasks ? (100 * (r.clean ?? 0) / r.tasks) : 0;
     return `<li data-dir="${esc(r.dir)}" class="${live.dir === r.dir ? 'sel' : ''}" title="${esc(r.model)} · ${esc(r.dir)}${r.note ? '\n' + esc(r.note) : ''}">
       <span class="nm">${esc(name)}</span>
       <span class="right"><span class="pill">${esc(r.mode === 'multimodal' ? 'mm' : 'text')}</span><span class="pill ${esc(r.state)}">${esc(RUN_STATE[r.state] || r.state)}</span></span>
-      <span class="meta">${r.finished}/${r.tasks} done${r.cut_off ? ` · ${r.cut_off} cut off` : ''} · ${won}</span><span class="meta">${r.in_progress && r.in_progress.length ? esc(r.in_progress.join(' ')) : ''}</span>
-      <div class="bar"><span class="won" style="width:${pctWon}%"></span><span style="width:${pctDone - pctWon}%;float:left"></span></div></li>`;
+      ${scoreLine(r)}
+      <span class="meta">${r.finished}/${r.tasks} done${r.cut_off ? ` · ${r.cut_off} cut off` : ''}</span><span class="meta">${r.in_progress && r.in_progress.length ? esc(r.in_progress.join(' ')) : ''}</span>
+      <div class="bar" title="Green shows 0-shot wins. Gold shows other finished episodes."><span class="won" style="width:${pctClean}%"></span><span style="width:${pctDone - pctClean}%;float:left"></span></div></li>`;
   }).join('') : '<li class="muted">No runs yet.</li>';
   const running = RUNS.filter((r) => r.state === 'running' || r.state === 'queued').length;
   $('#stopAll').disabled = !running;
@@ -514,9 +526,10 @@ let pastDir = null;
 async function loadRuns() {
   const runs = await (await fetch('/api/runs')).json();
   $('#runs').innerHTML = runs.length ? runs.map((r) => {
-    const o = r.overall || {};
-    const prog = r.finished < r.tasks ? ` · ${r.finished}/${r.tasks} done · ${RUN_STATE[r.state] || r.state}` : '';
-    return `<li data-dir="${esc(r.dir)}" class="${pastDir === r.dir ? 'sel' : ''}"><span class="pill">${esc(r.mode)}</span><span><div>${esc(r.model)}</div><div class="meta">${esc(r.run_id)}${esc(prog)}</div></span><span class="pill ${o.solve_rate >= .5 ? 'solved' : ''}">${o.episodes ? Math.round(100 * o.solve_rate) + '% of ' + o.episodes : '—'}</span></li>`;
+    const prog = r.finished < r.tasks ? ` · ${RUN_STATE[r.state] || r.state}` : '';
+    return `<li data-dir="${esc(r.dir)}" class="${pastDir === r.dir ? 'sel' : ''}"><span class="pill">${esc(r.mode)}</span>
+      <span class="model-id">${esc(r.model)}<div class="meta">${esc(r.run_id)}${esc(prog)}</div></span>
+      <span class="meta">${r.finished}/${r.tasks} done</span>${scoreLine(r)}</li>`;
   }).join('') : '<li class="muted">No runs yet.</li>';
 }
 $('#refreshRuns').addEventListener('click', loadRuns);
@@ -526,7 +539,7 @@ $('#runs').addEventListener('click', async (e) => {
   [...$('#runs').children].forEach((x) => x.classList.toggle('sel', x === li));
   const eps = await (await fetch('/api/episodes?dir=' + encodeURIComponent(pastDir))).json();
   $('#epHead').textContent = `Episodes (${eps.length})`;
-  $('#episodes').innerHTML = eps.map((e) => `<li data-id="${esc(e.id)}"><span class="id">${esc(e.id)}</span><span class="t">${esc(e.title || e.case)}</span><span class="pill ${esc(e.result.status)}">${esc(STATUS_LABEL[e.result.status] || e.result.status)} · ${e.result.penalties}!</span></li>`).join('');
+  $('#episodes').innerHTML = eps.map((e) => `<li data-id="${esc(e.id)}"><span class="id">${esc(e.id)}</span><span class="t">${esc(e.title || e.case)}</span><span class="pill ${esc(e.result.status)}">${esc(outcome(e.result.status, e.result.penalties))} · ${e.result.penalties}!</span></li>`).join('');
 });
 $('#episodes').addEventListener('click', async (e) => {
   const li = e.target.closest('li[data-id]'); if (!li) return;

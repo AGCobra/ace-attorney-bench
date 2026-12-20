@@ -35,6 +35,9 @@ DATA = ROOT / "data" / "benchmark.jsonl"
 RESULTS = ROOT / "results"
 OPENROUTER_URL = "https://openrouter.ai/api/v1/chat/completions"
 DEFAULT_MODEL = "nvidia/nemotron-3-ultra-550b-a55b:free"
+PRIMARY_METRIC = "clean_solve_rate"
+SCORE_NOTE = ("**0-shot** counts wins with zero penalties. **Game Mode** counts all wins, "
+              "including those after a penalty. Both rates use finished episodes.")
 
 SYSTEM_PROMPT = """\
 You are the defense attorney in an Ace Attorney trial. A witness is testifying, and you are \
@@ -545,18 +548,41 @@ def run_episode(task: dict, client: OpenRouter, max_penalties: int = 5, max_acti
 
 # --------------------------------------------------------------------------------------- runs
 
+def zero_shot(result: dict) -> bool:
+    return result["solved"] and result["penalties"] == 0
+
+
+def clean_count(block: dict) -> int | None:
+    """Older summaries saved the rate to four decimals, enough for up to 173 tasks."""
+    if "clean" in block:
+        return block["clean"]
+    if block.get(PRIMARY_METRIC) is not None:
+        return round(block[PRIMARY_METRIC] * block["episodes"])
+    return None
+
+
+def _score_cells(block: dict) -> str:
+    if not block or not block["episodes"]:
+        return "— | —"
+    clean = clean_count(block)
+    first = f"**{clean} ({block[PRIMARY_METRIC]:.1%})**" if clean is not None else "—"
+    return f"{first} | {block['solved']} ({block['solve_rate']:.1%})"
+
+
 def summarize(episodes: list[dict]) -> dict:
     def block(eps):
         n = len(eps)
         if not n:
             return {}
         solved = [e for e in eps if e["result"]["solved"]]
+        clean = sum(zero_shot(e["result"]) for e in eps)
         presenting = [e for e in eps if e["result"]["first_present_correct"] is not None]
         return {
             "episodes": n,
+            "clean": clean,
+            "clean_solve_rate": round(clean / n, 4),
             "solved": len(solved),
             "solve_rate": round(len(solved) / n, 4),
-            "clean_solve_rate": round(sum(e["result"]["penalties"] == 0 for e in solved) / n, 4),
             "avg_penalties": round(sum(e["result"]["penalties"] for e in eps) / n, 3),
             "avg_actions": round(sum(e["result"]["actions"] for e in eps) / n, 2),
             "first_present_accuracy": round(sum(e["result"]["first_present_correct"] for e in presenting)
@@ -573,7 +599,8 @@ def summarize(episodes: list[dict]) -> dict:
         for k, v in e.get("usage", {}).items():
             if isinstance(v, (int, float)):
                 tokens[k] += v
-    return {"overall": block(episodes), "by_game": {g: block(v) for g, v in by_game.items()},
+    return {"primary_metric": PRIMARY_METRIC, "overall": block(episodes),
+            "by_game": {g: block(v) for g, v in by_game.items()},
             "by_solution_kind": {k: block(v) for k, v in by_kind.items()},
             "by_task_type": {k: block(v) for k, v in by_answer.items()}, "usage": dict(tokens)}
 
@@ -593,15 +620,15 @@ def summary_markdown(summary: dict, config: dict) -> str:
         lines += [f"**Partial run: {p['finished']} of {p['tasks']} tasks finished.** "
                   f"{p['cut_off']} cut off and {p['not_started']} not started yet; resume the run to continue "
                   f"(cut-off cross-examinations continue from where they stopped). Only finished tasks are scored.", ""]
-    lines += ["| Split | Episodes | Solved | Solve rate | Clean solve rate | Avg penalties | First-present acc. |",
-              "|---|---|---|---|---|---|---|"]
+    lines += [SCORE_NOTE, "",
+              "| Split | Finished | 0-shot | Game Mode | Avg penalties | First-present acc. |",
+              "|---|---:|---:|---:|---:|---:|"]
 
     def row(name, b):
         if not b:
             return
         fpa = "—" if b["first_present_accuracy"] is None else f"{b['first_present_accuracy']:.1%}"
-        lines.append(f"| {name} | {b['episodes']} | {b['solved']} | {b['solve_rate']:.1%} | "
-                     f"{b['clean_solve_rate']:.1%} | {b['avg_penalties']} | {fpa} |")
+        lines.append(f"| {name} | {b['episodes']} | {_score_cells(b)} | {b['avg_penalties']} | {fpa} |")
     row("**Overall**", o)
     for g, b in summary["by_game"].items():
         row(g, b)
@@ -848,7 +875,7 @@ class Recorder:
                   "state": self.state, "note": self.note, "quota_reset": self.quota_reset,
                   "started": self.started, "updated": datetime.now().isoformat(timespec="seconds"),
                   "tasks": len(self.task_ids), "finished": len(res), "solved": sum(r["solved"] for r in res),
-                  "clean": sum(r["solved"] and r["penalties"] == 0 for r in res),
+                  "clean": sum(zero_shot(r) for r in res),
                   "penalties": sum(r["penalties"] for r in res),
                   "cut_off": len([i for i in self.partials if i not in self.done and i not in self.in_progress]),
                   "in_progress": sorted(self.in_progress)}
@@ -939,7 +966,10 @@ def _run(out_dir, config, concurrency, quiet, label, on_event, cancelled, batch_
                 with lock:
                     fails["n"], fails["since"] = 0, None
                 r = ep["result"]
-                say(f"[{t['id']}] {'SOLVED' if r['solved'] else r['status'].upper():14} penalties={r['penalties']} "
+                outcome = r["status"].upper()
+                if r["solved"]:
+                    outcome = "0-shot win" if zero_shot(r) else "Game Mode win"
+                say(f"[{t['id']}] {outcome:14} penalties={r['penalties']} "
                     f"actions={r['actions']} ({ep['seconds']}s)")
                 return
             rec.pause(ep)
@@ -1158,7 +1188,10 @@ def write_batch_summary(batch_dir: Path) -> dict:
     order = {t: i for i, t in enumerate(batch["task_ids"])}
     common_ids = sorted(common, key=lambda t: order.get(t, 1e9))
     head = {r["dir"]: summarize([finished[r["dir"]][t] for t in common_ids])["overall"] for r in started}
-    summary = {"batch_id": batch["batch_id"], "runs": rows, "common_tasks": common_ids,
+    rows.sort(key=lambda r: r["overall"].get(PRIMARY_METRIC, -1), reverse=True)
+    started.sort(key=lambda r: head[r["dir"]].get(PRIMARY_METRIC, -1), reverse=True)
+    summary = {"batch_id": batch["batch_id"], "primary_metric": PRIMARY_METRIC,
+               "runs": rows, "common_tasks": common_ids,
                "head_to_head": {r["name"]: head[r["dir"]] for r in started}}
     _write(batch_dir / "summary.json", json.dumps(summary, indent=1))
 
@@ -1170,27 +1203,26 @@ def write_batch_summary(batch_dir: Path) -> dict:
              f"({'game order' if batch['order'] == 'natural' else 'fixed shuffle, seed ' + str(batch['seed'])}"
              f"{'; tasks in both modes first, multimodal-only ones after' if batch['order'] != 'natural' else ''}). "
              f"Max penalties {batch['settings']['max_penalties']}, max actions {batch['settings']['max_actions']}. "
-             "Only finished cross-examinations are scored; ones cut off by API failures or the daily "
-             "free-request limit are continued when the batch is resumed.", "",
+             "Cut-off cross-examinations continue when the batch resumes.", "",
+             SCORE_NOTE + " Tables are ranked by 0-shot rate.", "",
              "## Every finished task", "",
-             "| Model | Mode | Finished | Solved | Solve rate | Clean solve rate | Avg penalties | First-present acc. | State |",
-             "|---|---|---|---|---|---|---|---|---|"]
-    for r in sorted(rows, key=lambda r: -(r["overall"] or {}).get("solve_rate", -1)):
+             "| Model | Input | Finished | 0-shot | Game Mode | Avg penalties | First-present acc. | State |",
+             "|---|---|---:|---:|---:|---:|---:|---|"]
+    for r in rows:
         o, p = r["overall"] or {}, r["progress"]
         cut = f" (+{p['cut_off']} cut off)" if p["cut_off"] else ""
-        lines.append(f"| {r['name']} | {r['mode']} | {p['finished']}/{p['tasks']}{cut} | {o.get('solved', 0)} | "
-                     f"{pct(o, 'solve_rate')} | {pct(o, 'clean_solve_rate')} | {o.get('avg_penalties', '—')} | "
+        lines.append(f"| {r['name']} | {r['mode']} | {p['finished']}/{p['tasks']}{cut} | "
+                     f"{_score_cells(o)} | {o.get('avg_penalties', '—')} | "
                      f"{pct(o, 'first_present_accuracy')} | {r['state'] or '—'} |")
     waiting = [r["name"] for r in rows if not finished[r["dir"]]]
     lines += ["", f"## Head to head: the {len(common_ids)} task(s) every started run finished", ""]
     if waiting:
         lines += [f"Runs with nothing finished yet are left out: {', '.join(waiting)}.", ""]
     if common_ids:
-        lines += ["| Model | Mode | Solved | Solve rate | Clean solve rate | Avg penalties |", "|---|---|---|---|---|---|"]
-        for r in sorted(started, key=lambda r: -head[r["dir"]].get("solve_rate", -1)):
+        lines += ["| Model | Input | 0-shot | Game Mode | Avg penalties |", "|---|---|---:|---:|---:|"]
+        for r in started:
             h = head[r["dir"]]
-            lines.append(f"| {r['name']} | {r['mode']} | {h['solved']}/{h['episodes']} | {pct(h, 'solve_rate')} | "
-                         f"{pct(h, 'clean_solve_rate')} | {h['avg_penalties']} |")
+            lines.append(f"| {r['name']} | {r['mode']} | {_score_cells(h)} | {h['avg_penalties']} |")
         lines += ["", "Tasks: " + ", ".join(common_ids)]
     else:
         lines.append("None yet.")

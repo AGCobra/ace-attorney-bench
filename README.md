@@ -1,11 +1,38 @@
 # Ace Attorney Bench
 
-See the [OpenAI scores and grading audit](reports/20261214-032738/README.md) for results on the original, renamed and counterfactual text tasks, including a comparison with Claude Fable 5.2.
+Ace Attorney Bench tests how well language models cross-examine witnesses across the six
+mainline Ace Attorney games. **0-shot is the primary score.** It measures the share of
+finished cross-examinations a model wins with **zero penalties**.
 
-A private benchmark that puts an LLM in the defense attorney's seat for cross-examinations from the
-six mainline Ace Attorney games. The model gets the game and case title, the Court Record (evidence
-and profiles with their in-game descriptions) and the witness's testimony, and plays through tool
-calls:
+The model can inspect evidence, press witnesses and follow dialogue branches over multiple
+turns. A penalty rules out a 0-shot win for that episode. If the model recovers and wins,
+it still earns credit in **Game Mode**, which counts every win. A win without penalties
+counts in both scores.
+
+## 0-shot results
+
+Each column covers the same 120 text tasks at high reasoning effort. The renamed version
+changes names and wording while keeping the underlying contradictions. The table ranks
+models by their recorded 0-shot score on the renamed tasks.
+
+| Model | Renamed · 0-shot | Original · 0-shot |
+|---|---:|---:|
+| GPT-6.3 Astra | **107/120 (89.17%)** | 112/120 (93.33%) |
+| GPT-6.2 Sol | **96/120 (80.00%)** | 98/120 (81.67%) |
+| GPT-6.1 Terra | **93/120 (77.50%)** | 89/120 (74.17%) |
+| Claude Fable 5.2 | **82/120 (68.33%)** | 80/120 (66.67%) |
+| GPT-6 Luna | **62/120 (51.67%)** | 62/120 (51.67%) |
+
+The [grading audit](reports/20261214-032738/README.md) shows both scores and a separate
+replay correcting a photo that the grader treated as a letter. The table above uses the
+original grades. For earlier models, see the [0-shot release chart](charts/release_main.png)
+and the [Game Mode release chart](charts/release_game_mode.png).
+
+## How a cross-examination works
+
+The model gets the Court Record (evidence and profiles with their in-game descriptions)
+and the witness's testimony. The original version also gives the game and case title.
+The model uses four tools.
 
 - `press(statement)`: plays the game's press dialogue for that statement.
 - `present(evidence, statement)`: presents a Court Record item at a statement. When the dialogue
@@ -18,19 +45,23 @@ calls:
 A cross-examination is won when the model reaches the dialogue that follows it in the game. Usually
 that means presenting the right item at the right statement. Some are won by picking the right
 dialogue choice. Some testimonies have nothing to contradict yet and end once the right statements
-have been pressed; presenting anything there just costs penalties. A presentation that doesn't hold
-up costs a penalty, and 5 penalties (configurable) lose the case.
+have been pressed. An incorrect presentation costs a penalty. By default the fifth penalty
+ends the episode. A case can also end immediately on a decisive mistake.
 
-The model is told only this. The system prompt doesn't hint at strategy, and nothing says whether
-the testimony has a contradiction. Every line the model sees is game text, except the system
-prompt, the game and case title, short bracketed markers for game state (`[Penalties: 1/5]`,
-`[Choose: 1) … | 2) …]`, `[Present evidence]`, `[Testimony updated]`) and image descriptions for
-text-only models.
+The system prompt explains the tools and penalty limit without revealing whether the
+testimony has a contradiction. The model also sees short markers for game state
+(`[Penalties: 1/5]`, `[Choose: 1) … | 2) …]`, `[Present evidence]`, `[Testimony updated]`).
+The runner here loads the original tasks. The [evaluation revision](https://github.com/AGCobra/ace-attorney-bench/tree/c55c52f6a40fa4a9ea5d14b54aef3481254543b8)
+also supports the renamed version, which calls `press` and `present` by the names
+`probe` and `show` and omits the titles.
 
 Models run through [OpenRouter](https://openrouter.ai), one at a time or several at once (a batch).
 The default model is `nvidia/nemotron-3-ultra-550b-a55b:free`.
 
-## Two modes
+## Input modes
+
+The input mode determines which tasks and images the model sees. Both input modes report
+0-shot first and Game Mode second.
 
 | Mode | Images | Tasks |
 |---|---|---|
@@ -72,7 +103,7 @@ PORT=9000 ./start.sh       # another port
 - **Live run.** Add one or more models, pick a mode and tasks (by game, case, IDs or a random sample)
   and start. Several models run at the same time. The **Runs** list shows every run going now,
   including ones started from the command line, plus the latest batch. For each run it shows
-  progress, wins and state ("daily limit", "stopped", "interrupted", and so on). Click a run to
+  progress, 0-shot and Game Mode scores, and state ("daily limit", "stopped", "interrupted", and so on). Click a run to
   watch it. You see:
   - the testimony, with pressed, presented and newly added statements highlighted
   - the game dialogue as it plays
@@ -118,7 +149,8 @@ Run options:
 - `--model` (one model) or `--models` (several at once)
 - `--mode auto|text|multimodal`
 - `--concurrency`: cross-examinations at a time, per model
-- `--max-penalties 5`
+- `--max-penalties 5` sets the Game Mode loss threshold. Use `--max-penalties 1` to
+  stop at the first penalty. Changing this limit also changes the prompt.
 - `--max-actions 40`: tool calls per cross-examination
 - `--temperature`, `--max-tokens`, `--reasoning-effort`
 - `--order natural|shuffled`
@@ -163,6 +195,11 @@ demand, so they aren't in the repo.
 
 ## Results and scoring
 
+**0-shot** divides zero-penalty wins by finished episodes. **Game Mode** divides all wins
+by the same denominator. For example, a model that wins 9 of 10 cases and takes penalties
+in 2 of those wins scores 70% in 0-shot and 90% in Game Mode. A loss with zero penalties
+earns no credit. A cut-off episode enters neither denominator until it finishes.
+
 Each run writes to `results/<model>/<timestamp>/`:
 
 - `config.json`: the settings, mode, model check and task order.
@@ -185,16 +222,20 @@ A batch also writes `results/batches/<id>/`:
 | End state | Meaning |
 |---|---|
 | solved | won the cross-examination |
-| lost | reached the penalty limit |
+| lost | reached the penalty limit or triggered an immediate loss |
 | out of actions | used all 40 tool calls without winning |
 | stopped using tools | 4 replies in a row without a tool call (each non-call gets a `[Use a tool.]` nudge) |
 
 | Metric | Meaning |
 |---|---|
-| solve rate | share of cross-examinations won (the headline number) |
-| clean solve rate | share won with zero penalties |
+| **0-shot** (`clean_solve_rate`) | share won with zero penalties, used to rank both batch tables |
+| Game Mode (`solve_rate`) | share won, including wins after penalties |
 | avg penalties | mean penalties per task |
 | first-present accuracy | among tasks where the model presented anything, how often its first presentation was right |
+
+The JSON summaries keep their existing rate fields. New summaries set `primary_metric` to
+`clean_solve_rate` and include counts under `clean` and `solved`. The historical exports
+use the labels “Clean solve rate” for 0-shot and “Solve rate” for Game Mode.
 
 ## The benchmark
 
