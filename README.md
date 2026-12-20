@@ -1,5 +1,7 @@
 # Ace Attorney Bench
 
+See the [OpenAI scores and grading audit](reports/20261214-032738/README.md) for results on the original, renamed and counterfactual text tasks, including a comparison with Claude Fable 5.2.
+
 A private benchmark that puts an LLM in the defense attorney's seat for cross-examinations from the
 six mainline Ace Attorney games. The model gets the game and case title, the Court Record (evidence
 and profiles with their in-game descriptions) and the witness's testimony, and plays through tool

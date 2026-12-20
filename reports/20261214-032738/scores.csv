@@ -1,0 +1,15 @@
+model,variant,finished,pending,recorded_solved,recorded_clean,replay_solved,replay_clean,recorded_solved_pct,recorded_clean_pct,replay_solved_pct,replay_clean_pct
+openai/gpt-6.3-astra,og,120,0,117,112,120,115,97.50%,93.33%,100.00%,95.83%
+openai/gpt-6.3-astra,main,120,0,116,107,119,109,96.67%,89.17%,99.17%,90.83%
+openai/gpt-6.3-astra,counterfactual,120,0,120,120,120,120,100.00%,100.00%,100.00%,100.00%
+openai/gpt-6.2-sol,og,120,0,115,98,118,101,95.83%,81.67%,98.33%,84.17%
+openai/gpt-6.2-sol,main,120,0,113,96,116,99,94.17%,80.00%,96.67%,82.50%
+openai/gpt-6.2-sol,counterfactual,120,0,120,116,120,116,100.00%,96.67%,100.00%,96.67%
+openai/gpt-6.1-terra,og,120,0,113,89,116,91,94.17%,74.17%,96.67%,75.83%
+openai/gpt-6.1-terra,main,120,0,110,93,113,95,91.67%,77.50%,94.17%,79.17%
+openai/gpt-6.1-terra,counterfactual,120,0,120,120,120,120,100.00%,100.00%,100.00%,100.00%
+openai/gpt-6-luna,og,113,7,96,62,98,64,84.96%,54.87%,86.73%,56.64%
+openai/gpt-6-luna,main,117,3,92,62,94,63,78.63%,52.99%,80.34%,53.85%
+openai/gpt-6-luna,counterfactual,120,0,120,113,120,113,100.00%,94.17%,100.00%,94.17%
+anthropic/claude-fable-5.2,og,120,0,115,80,118,83,95.83%,66.67%,98.33%,69.17%
+anthropic/claude-fable-5.2,main,120,0,110,82,113,85,91.67%,68.33%,94.17%,70.83%
